@@ -1,0 +1,515 @@
+[
+{
+"i": "sword-sushi-x",
+"vg": 1,
+"v": 1,
+"gf": 0,
+"h": 0,
+"src": [
+{
+"d": "vg",
+"t": "Spinach guide: outstanding for vegans",
+"u": "https://spinach.guide/venues/sword-sushi-71141/"
+},
+{
+"d": "vg",
+"t": "HappyCow listing",
+"u": "https://happycow.net/reviews/sword-sushi-glasgow-418894"
+},
+{
+"d": "v",
+"t": "HappyCow listing",
+"u": "https://happycow.net/reviews/sword-sushi-glasgow-418894"
+}
+],
+"note": "Well reviewed vegan sushi range including tofu inari and vegan burritos.",
+"closed": false
+},
+{
+"i": "tattu-edinburgh-x",
+"vg": 1,
+"v": 1,
+"gf": 0,
+"h": 1,
+"src": [
+{
+"d": "vg",
+"t": "HappyCow listing",
+"u": "https://www.happycow.net/reviews/tattu-edinburgh-354921"
+},
+{
+"d": "vg",
+"t": "Spinach guide: very vegan-friendly",
+"u": "https://spinach.guide/venues/tattu-edinburgh-70696/"
+},
+{
+"d": "v",
+"t": "Tattu Edinburgh vegetarian menu PDF",
+"u": "https://tattu.co.uk/wp-content/uploads/2024/04/ONLINE-VEGETARIAN-EDINBURGH_23RD.pdf"
+},
+{
+"d": "h",
+"t": "Tattu menu marks halal options",
+"u": "https://tattu.co.uk/wp-content/uploads/2024/04/ONLINE-VEGETARIAN-EDINBURGH_23RD.pdf"
+}
+],
+"note": "Separate vegetarian menu; halal options marked on menu, ask server.",
+"closed": false
+},
+{
+"i": "tempura-ayr-x",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [
+{
+"d": "gf",
+"t": "Find Me Gluten Free review: whole menu can be made GF",
+"u": "https://www.findmeglutenfree.com/biz/tempura/5150576114008064/reviews/6392333108641792"
+},
+{
+"d": "gf",
+"t": "Find Me Gluten Free: dedicated GF fryer (Tempura 2go)",
+"u": "https://www.findmeglutenfree.com/biz/tempura-2go/6422660366598144"
+}
+],
+"note": "Coeliac reviewer says whole menu can be made gluten free; dedicated fryer reported.",
+"closed": false
+},
+{
+"i": "the-anchor-at-the-abbey-paisley",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "No clear dietary evidence found.",
+"closed": false
+},
+{
+"i": "the-ben-nevis-x",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Whisky pub; no clear dietary evidence found.",
+"closed": false
+},
+{
+"i": "the-boarding-house-howwood",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Only generic listing tags for vegan and GF options.",
+"closed": false
+},
+{
+"i": "the-boathouse-cameron-house-loch-lomond",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Only generic resort dietary claims; venue may now be La Vista.",
+"closed": false
+},
+{
+"i": "the-buttery-x",
+"vg": 1,
+"v": 1,
+"gf": 1,
+"h": 0,
+"src": [
+{
+"d": "vg",
+"t": "Visit Glasgow: dedicated vegan and vegetarian menu",
+"u": "https://www.visitglasgow.com/eat-drink/vegan-and-vegetarian"
+},
+{
+"d": "v",
+"t": "Visit Glasgow: dedicated vegan and vegetarian menu",
+"u": "https://www.visitglasgow.com/eat-drink/vegan-and-vegetarian"
+},
+{
+"d": "vg",
+"t": "Spinach guide: outstanding for vegans",
+"u": "https://spinach.guide/venues/the-buttery-69245/"
+},
+{
+"d": "gf",
+"t": "Find Me Gluten Free: coeliac rates safety very confident",
+"u": "https://www.findmeglutenfree.com/biz/the-buttery/4762337283801088"
+},
+{
+"d": "gf",
+"t": "Atly: accommodating gluten-free",
+"u": "https://www.atly.com/gluten-free/location/TheButtery"
+}
+],
+"note": "Dedicated vegan and vegetarian menu; GF marked and coeliac reviewed well.",
+"closed": false
+},
+{
+"i": "the-corset-club-x",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Cocktail bar; vegan and GF pizza bases but shared utensils.",
+"closed": false
+},
+{
+"i": "the-east-end-fox-glasgow",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "No clear dietary evidence found.",
+"closed": false
+},
+{
+"i": "the-glenturret-lalique-restaurant-crieff",
+"vg": 0,
+"v": 1,
+"gf": 1,
+"h": 0,
+"src": [
+{
+"d": "v",
+"t": "Michelin Guide: vegetarian menus",
+"u": "https://guide.michelin.com/tr/en/perth-and-kinross/crieff/restaurant/the-glenturret-lalique"
+},
+{
+"d": "v",
+"t": "SquareMeal: separate vegetarian tasting menu",
+"u": "https://www.squaremeal.co.uk/restaurants/the-glenturret-lalique-restaurant_22758"
+},
+{
+"d": "gf",
+"t": "AA listing via RatedTrips: gluten free menu",
+"u": "https://www.ratedtrips.com/node/354416"
+}
+],
+"note": "Separate vegetarian tasting menu; AA lists a gluten free menu.",
+"closed": false
+},
+{
+"i": "the-kinneuchar-inn-kilconquhar",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "No clear dietary evidence found.",
+"closed": false
+},
+{
+"i": "the-pakora-bar-x",
+"vg": 1,
+"v": 1,
+"gf": 1,
+"h": 0,
+"src": [
+{
+"d": "vg",
+"t": "HappyCow: lots of clearly marked vegan options",
+"u": "https://www.happycow.net/reviews/murphys-pakora-bar-glasgow-288007"
+},
+{
+"d": "vg",
+"t": "Spinach guide: outstanding for vegans",
+"u": "https://spinach.guide/venues/murphy-s-pakora-bar-70213/"
+},
+{
+"d": "v",
+"t": "HappyCow listing",
+"u": "https://www.happycow.net/reviews/murphys-pakora-bar-glasgow-288007"
+},
+{
+"d": "gf",
+"t": "Find Me Gluten Free: dedicated GF fryer",
+"u": "https://www.findmeglutenfree.com/biz/murphys-pakora-bar/5083353679790080"
+},
+{
+"d": "gf",
+"t": "Atly: celiac friendly, pakoras fried separately",
+"u": "https://www.atly.com/gluten-free/location/Murphy’s-Pakora-Bar"
+}
+],
+"note": "Now Murphy's Pakora Bar; vegan labelled pakoras, dedicated GF fryer.",
+"closed": false
+},
+{
+"i": "the-parlour-x",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "West End cocktail bar; no clear dietary evidence found.",
+"closed": false
+},
+{
+"i": "the-spence-x",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Only generic dietary listings; no coeliac-aware evidence.",
+"closed": false
+},
+{
+"i": "thundercat-pub-diner-x",
+"vg": 0,
+"v": 0,
+"gf": 1,
+"h": 1,
+"src": [
+{
+"d": "gf",
+"t": "Find Me Gluten Free: separate GF menu, dedicated fryer",
+"u": "https://www.findmeglutenfree.com/biz/thundercat-pub-and-diner/6707414049619968"
+},
+{
+"d": "gf",
+"t": "Atly: coeliacs praise GF menu",
+"u": "https://www.atly.com/gluten-free/location/Thundercat-Pub-Diner"
+},
+{
+"d": "h",
+"t": "Deliveroo menu: fried chicken items labelled halal",
+"u": "https://deliveroo.co.uk/menu/glasgow/glasgow-city-centre/thundercat-pub-and-diner"
+}
+],
+"note": "Separate GF menu with dedicated fryer; halal chicken labelled on menu.",
+"closed": false
+},
+{
+"i": "two-fat-ladies-at-the-buttery-glasgow",
+"vg": 1,
+"v": 1,
+"gf": 1,
+"h": 0,
+"src": [
+{
+"d": "vg",
+"t": "Allplants Glasgow vegan guide: vegan menu",
+"u": "https://allplants.com/blog/lifestyle/vegan-restaurants-in-glasgow"
+},
+{
+"d": "v",
+"t": "Visit Glasgow: dedicated vegan and vegetarian menu",
+"u": "https://www.visitglasgow.com/eat-drink/vegan-and-vegetarian"
+},
+{
+"d": "gf",
+"t": "Find Me Gluten Free (The Buttery, same venue)",
+"u": "https://www.findmeglutenfree.com/biz/the-buttery/4762337283801088"
+}
+],
+"note": "Same venue as The Buttery; vegan menu and GF well reviewed.",
+"closed": false
+},
+{
+"i": "wild-flours-bakery-x",
+"vg": 1,
+"v": 1,
+"gf": 2,
+"h": 0,
+"src": [
+{
+"d": "gf",
+"t": "Coeliac Sanctuary: 100% gluten free bakery",
+"u": "https://www.coeliacsanctuary.co.uk/wheretoeat/glasgow/giffnock/wild-flours"
+},
+{
+"d": "gf",
+"t": "Atly: 100% dedicated gluten-free",
+"u": "https://www.atly.com/gluten-free/location/WildFloursBakery1"
+},
+{
+"d": "vg",
+"t": "HappyCow listing: vegan sourdough and cakes",
+"u": "https://happycow.net/reviews/276148"
+},
+{
+"d": "v",
+"t": "HappyCow listing",
+"u": "https://happycow.net/reviews/276148"
+}
+],
+"note": "Fully gluten free bakery; vegan bakes listed on HappyCow.",
+"closed": false
+},
+{
+"i": "wild-ginger-aberdeen",
+"vg": 1,
+"v": 1,
+"gf": 0,
+"h": 0,
+"src": [
+{
+"d": "vg",
+"t": "Press and Journal: independent vegan takeaway list",
+"u": "https://www.pressandjournal.co.uk/fp/lifestyle/food-and-drink/3824010/10-independent-places-vegan-takeaway-aberdeen/"
+},
+{
+"d": "v",
+"t": "Press and Journal: vegan and vegetarian dishes",
+"u": "https://www.pressandjournal.co.uk/fp/lifestyle/food-and-drink/3824010/10-independent-places-vegan-takeaway-aberdeen/"
+}
+],
+"note": "Named in a newspaper list of Aberdeen vegan takeaways.",
+"closed": false
+},
+{
+"i": "wings-edinburgh",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Chicken wing specialist; no clear dietary evidence found.",
+"closed": false
+},
+{
+"i": "yianni-s-x",
+"vg": 1,
+"v": 1,
+"gf": 0,
+"h": 0,
+"src": [
+{
+"d": "vg",
+"t": "HappyCow listing: vegan seitan and tofu gyros",
+"u": "https://www.happycow.net/reviews/yiannis-glasgow-276281"
+},
+{
+"d": "vg",
+"t": "Spinach guide: very vegan-friendly",
+"u": "https://spinach.guide/venues/yianni-s-70120/"
+},
+{
+"d": "v",
+"t": "HappyCow listing",
+"u": "https://www.happycow.net/reviews/yiannis-glasgow-276281"
+}
+],
+"note": "Vegan seitan and tofu gyros praised on HappyCow.",
+"closed": false
+},
+{
+"i": "yippon-x",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Only aggregator claims of halal and vegan options.",
+"closed": false
+},
+{
+"i": "yummy-roast-glasgow-x",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "No clear dietary evidence found.",
+"closed": false
+},
+{
+"i": "zhima-x",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Diner reviews mention halal options; not confirmed by venue.",
+"closed": false
+},
+{
+"i": "313-detroit-pizza-x",
+"vg": 0,
+"v": 0,
+"gf": 1,
+"h": 1,
+"src": [
+{
+"d": "gf",
+"t": "Atly: celiac friendly, dedicated GF oven and fryer",
+"u": "https://www.atly.com/gluten-free/location/313DETROITPIZZA"
+},
+{
+"d": "gf",
+"t": "itison: separate fryer and oven, all pizzas can be GF",
+"u": "https://itison.com/Glasgow/deals/313-detroit-pizza"
+},
+{
+"d": "h",
+"t": "Deliveroo menu: halal beef pizzas labelled",
+"u": "https://deliveroo.co.uk/menu/Glasgow/glasgow-city-centre/313-detroit-pizza-51-cochrane-street"
+}
+],
+"note": "Separate GF oven and fryer; some pizzas labelled halal.",
+"closed": false
+},
+{
+"i": "agacan-glasgow",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Dundee Turkish restaurant; no clear dietary evidence found.",
+"closed": false
+},
+{
+"i": "alston-bar-beef-x",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Steakhouse; only generic gluten free options tags.",
+"closed": false
+},
+{
+"i": "applecross-inn-x",
+"vg": 1,
+"v": 1,
+"gf": 0,
+"h": 0,
+"src": [
+{
+"d": "vg",
+"t": "HappyCow listing: marked vegan dishes",
+"u": "https://www.happycow.net/reviews/applecross-inn-239035"
+},
+{
+"d": "v",
+"t": "HappyCow listing",
+"u": "https://www.happycow.net/reviews/applecross-inn-239035"
+}
+],
+"note": "Small range of marked vegan dishes listed on HappyCow.",
+"closed": false
+},
+{
+"i": "ardler-tavern-dundee",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Review reports GF items fried in shared fryer.",
+"closed": false
+}
+]

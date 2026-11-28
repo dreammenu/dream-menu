@@ -1,0 +1,354 @@
+[
+{
+"i": "automat-mayfair-london",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "American diner, no dietary evidence found",
+"closed": false
+},
+{
+"i": "baern-cafe-bowhouse-st-monans",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Seasonal bakery cafe, only general claims of catering for diets",
+"closed": false
+},
+{
+"i": "bar-dani-glasgow",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Basque pintxo bar, no dietary evidence found",
+"closed": false
+},
+{
+"i": "bar-nestor-san-sebastian",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Famous steak and tortilla pintxo bar, no dietary evidence",
+"closed": false
+},
+{
+"i": "basta-glasgow",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Neapolitan pizza bar, no clear vegan or GF evidence",
+"closed": false
+},
+{
+"i": "bavaria-brauhaus-glasgow",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "German beer hall, only passing mentions of veggie options",
+"closed": false
+},
+{
+"i": "beijing-banquet-gb",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Chinese buffet chain, no clear dietary evidence",
+"closed": false
+},
+{
+"i": "bibis-restaurant-x",
+"vg": 0,
+"v": 0,
+"gf": 1,
+"h": 0,
+"src": [
+{
+"d": "gf",
+"t": "OpenTable review praising GF menu",
+"u": "https://www.opentable.com/r/bibis-cantina-glasgow"
+},
+{
+"d": "gf",
+"t": "Atly GF Mexican lists",
+"u": "https://www.atly.com/gluten-free/location/Bibis"
+}
+],
+"note": "Mexican cantina with a praised gluten free menu",
+"closed": false
+},
+{
+"i": "big-slope-x",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Finnieston pub, unverified on Atly, no clear evidence",
+"closed": false
+},
+{
+"i": "bolt-burger-glasgow",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "No dietary information found",
+"closed": false
+},
+{
+"i": "bone-daddies-soho-x",
+"vg": 1,
+"v": 1,
+"gf": 0,
+"h": 0,
+"src": [
+{
+"d": "vg",
+"t": "HappyCow listing, vegan ramen",
+"u": "https://logs.happycow.net/reviews/bone-daddies-ramen-bar-london-339280"
+}
+],
+"note": "Vegan ramen on menu; GF broth cross contamination risk",
+"closed": false
+},
+{
+"i": "boteco-do-brasil-x",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Some GF and vegan items, mixed coeliac reviews",
+"closed": false
+},
+{
+"i": "brat-x",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Michelin grill, fish and meat focus, no dietary evidence",
+"closed": false
+},
+{
+"i": "brutti-compadres-glasgow",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Tapas bar, only generic veggie and vegan claims",
+"closed": false
+},
+{
+"i": "butley-orford-oysterage-orford",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Seafood restaurant, vegetarians reportedly need to preorder",
+"closed": false
+},
+{
+"i": "cafe-andaluz-glasgow",
+"vg": 1,
+"v": 1,
+"gf": 1,
+"h": 0,
+"src": [
+{
+"d": "gf",
+"t": "Atly celiac friendly, GF marked",
+"u": "https://www.atly.com/gluten-free/location/Caf%C3%A9-Andaluz"
+},
+{
+"d": "vg",
+"t": "HappyCow, separate vegan menu",
+"u": "https://happycow.net/reviews/cafe-andaluz-glasgow-145053"
+}
+],
+"note": "GF options marked, knowledgeable staff; separate vegan menu but limited",
+"closed": false
+},
+{
+"i": "cafe-calton-x",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Only generic listing tags for vegan and GF",
+"closed": false
+},
+{
+"i": "cairn-kilmacolm",
+"vg": 1,
+"v": 1,
+"gf": 0,
+"h": 0,
+"src": [
+{
+"d": "vg",
+"t": "HappyCow listing and review",
+"u": "https://www.happycow.net/reviews/cairn-kilmacolm-336221"
+}
+],
+"note": "Cafe praised for marked vegan dishes and GF breads",
+"closed": false
+},
+{
+"i": "canton-lane-gb",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "No dietary information found",
+"closed": false
+},
+{
+"i": "caprese-don-costanzo-x",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Family Italian, unverified on Atly, no clear evidence",
+"closed": false
+},
+{
+"i": "cardo-perth",
+"vg": 1,
+"v": 1,
+"gf": 1,
+"h": 0,
+"src": [
+{
+"d": "vg",
+"t": "HappyCow listing",
+"u": "https://www.happycow.net/reviews/cardo-perth-248048"
+},
+{
+"d": "gf",
+"t": "Atly GF menu, trained staff",
+"u": "https://www.atly.com/gluten-free/location/Cardo1"
+}
+],
+"note": "GF menu with pizzas and burgers; vegan options listed",
+"closed": false
+},
+{
+"i": "cardosi-s-x",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "No dietary information found",
+"closed": false
+},
+{
+"i": "castle-terrace-edinburgh",
+"vg": 0,
+"v": 1,
+"gf": 0,
+"h": 0,
+"src": [
+{
+"d": "v",
+"t": "Andy Hayler review, full veg menu",
+"u": "https://www.andyhayler.com/restaurant/castle-terrace"
+}
+],
+"note": "Closed in 2020; previously offered a full vegetarian menu",
+"closed": true
+},
+{
+"i": "china-sea-restaurant-x",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Long running Cantonese restaurant, no dietary evidence",
+"closed": false
+},
+{
+"i": "chinatown-restaurant-glasgow-x",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Chinese restaurant, no dietary evidence found",
+"closed": false
+},
+{
+"i": "chinois-santa-monica",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Only generic listing tags for vegetarian and GF",
+"closed": false
+},
+{
+"i": "choux-x",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Choux pastry patisserie, no vegan or GF evidence",
+"closed": false
+},
+{
+"i": "ciao-roma-edinburgh",
+"vg": 1,
+"v": 1,
+"gf": 1,
+"h": 0,
+"src": [
+{
+"d": "gf",
+"t": "Atly celiac friendly, GF marked",
+"u": "https://www.atly.com/gluten-free/location/CiaoRoma"
+},
+{
+"d": "vg",
+"t": "Spinach guide, good vegan options",
+"u": "https://spinach.guide/venues/ciao-roma-70620/"
+}
+],
+"note": "GF pizza and pasta, knowledgeable staff; good vegan options",
+"closed": false
+},
+{
+"i": "colpi-x",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Historic ice cream shop, no dietary evidence found",
+"closed": false
+}
+]

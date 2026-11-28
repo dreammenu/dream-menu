@@ -1,0 +1,510 @@
+[
+{
+"i": "mosob-bar-restaurant-x",
+"vg": 1,
+"v": 1,
+"gf": 1,
+"h": 0,
+"src": [
+{
+"d": "vg",
+"t": "HappyCow: clearly marked vegan options, vegan platter",
+"u": "https://www.happycow.net/reviews/mosob-glasgow-298693"
+},
+{
+"d": "v",
+"t": "HappyCow listing",
+"u": "https://www.happycow.net/reviews/mosob-glasgow-298693"
+},
+{
+"d": "gf",
+"t": "Atly: GF options, GF injera on request",
+"u": "https://www.atly.com/gluten-free/location/Mosob-Bar-Restaurant"
+}
+],
+"note": "Mostly vegan menu, praised. Standard injera has gluten, ask for GF version.",
+"closed": false
+},
+{
+"i": "moss-edinburgh",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Farm-to-table fine dining; only general vegetarian options mentioned.",
+"closed": false
+},
+{
+"i": "mother-india-s-cafe-edinburgh-x",
+"vg": 1,
+"v": 1,
+"gf": 0,
+"h": 1,
+"src": [
+{
+"d": "vg",
+"t": "HappyCow: vegan options clearly labelled",
+"u": "https://www.happycow.net/reviews/mother-india-edinburgh-199298"
+},
+{
+"d": "v",
+"t": "Time Out: vegetarians well catered for",
+"u": "https://www.timeout.com/edinburgh/restaurants/mother-indias-cafe"
+},
+{
+"d": "h",
+"t": "Zabihah: staff verbally confirmed halal",
+"u": "https://www.zabihah.com/restaurants/cb0552ac-7767-11ef-95ae-6045bdeb9f57/mother-indias-caf-old-town-city-of-edinburgh"
+}
+],
+"note": "Halal per Zabihah (verbal confirmation only). Labelled vegan options.",
+"closed": false
+},
+{
+"i": "muna-s-ethiopian-cuisine-edinburgh",
+"vg": 1,
+"v": 1,
+"gf": 1,
+"h": 0,
+"src": [
+{
+"d": "vg",
+"t": "HappyCow: clear vegan options on menu",
+"u": "https://www.happycow.net/reviews/munas-ethiopian-cuisine-edinburgh-429271"
+},
+{
+"d": "v",
+"t": "HappyCow listing",
+"u": "https://www.happycow.net/reviews/munas-ethiopian-cuisine-edinburgh-429271"
+},
+{
+"d": "gf",
+"t": "Atly: teff injera, GF diners catered for",
+"u": "https://www.atly.com/gluten-free/location/Muna's-Ethiopian-Cuisine"
+}
+],
+"note": "Vegan stews clearly marked; teff injera praised by gluten-free diners.",
+"closed": false
+},
+{
+"i": "murphy-s-pakora-glasgow",
+"vg": 1,
+"v": 1,
+"gf": 1,
+"h": 1,
+"src": [
+{
+"d": "vg",
+"t": "HappyCow: lots of clearly marked vegan options",
+"u": "https://www.happycow.net/reviews/murphys-pakora-bar-glasgow-288007"
+},
+{
+"d": "v",
+"t": "HappyCow listing",
+"u": "https://www.happycow.net/reviews/murphys-pakora-bar-glasgow-288007"
+},
+{
+"d": "gf",
+"t": "Find Me Gluten Free: dedicated GF fryer",
+"u": "https://www.findmeglutenfree.com/biz/murphys-pakora-bar/5083353679790080"
+},
+{
+"d": "gf",
+"t": "Atly: pakoras fried separately for GF",
+"u": "https://www.atly.com/gluten-free/location/Murphy’s-Pakora-Bar"
+},
+{
+"d": "h",
+"t": "Deliveroo menu: chicken and lamb labelled halal",
+"u": "https://deliveroo.co.uk/menu/glasgow/finnieston/murphys-pakora-bar-finnieston"
+}
+],
+"note": "Most menu GF with separate frying; halal meat labelled; shared kitchen.",
+"closed": false
+},
+{
+"i": "ninety-nine-aberdeen",
+"vg": 1,
+"v": 1,
+"gf": 0,
+"h": 0,
+"src": [
+{
+"d": "vg",
+"t": "Trend Magazine: plant-based pub classics menu",
+"u": "https://trendmagazine.co.uk/?p=15301"
+},
+{
+"d": "vg",
+"t": "Press and Journal vegan and vegetarian Aberdeen list",
+"u": "https://pressandjournal.co.uk/fp/uncategorized/6588957/vegan-vegetarian-aberdeen"
+},
+{
+"d": "v",
+"t": "Press and Journal vegan and vegetarian Aberdeen list",
+"u": "https://pressandjournal.co.uk/fp/uncategorized/6588957/vegan-vegetarian-aberdeen"
+}
+],
+"note": "Bar with a plant-based menu; many GF dishes but no coeliac evidence.",
+"closed": false
+},
+{
+"i": "nok-s-kitchen-on-stockbridge-x",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Thai restaurant; only aggregator tags for vegan and halal options.",
+"closed": false
+},
+{
+"i": "norah-edinburgh",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Irish-inspired cafe; only two or three vegan dishes reported.",
+"closed": false
+},
+{
+"i": "nuku-nuku-x",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 2,
+"src": [
+{
+"d": "h",
+"t": "Deliveroo: all meat from a halal butcher",
+"u": "https://deliveroo.co.uk/menu/Glasgow/glasgow-city-centre/nuku-nuku"
+}
+],
+"note": "Japanese; venue says all meat sourced from halal butcher. 189 Hope St.",
+"closed": false
+},
+{
+"i": "okome-paisley-x",
+"vg": 1,
+"v": 1,
+"gf": 0,
+"h": 0,
+"src": [
+{
+"d": "vg",
+"t": "HappyCow: tons of vegan options",
+"u": "https://happycow.net/reviews/okome-paisley-306333"
+},
+{
+"d": "v",
+"t": "HappyCow listing",
+"u": "https://happycow.net/reviews/okome-paisley-306333"
+}
+],
+"note": "Asian bowls with plenty of vegan options; no GF or halal evidence.",
+"closed": false
+},
+{
+"i": "ondine-oyster-grill-edinburgh",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Seafood restaurant; does not serve halal meat; GF options limited.",
+"closed": false
+},
+{
+"i": "pablo-eggs-go-bao-edinburgh",
+"vg": 1,
+"v": 1,
+"gf": 0,
+"h": 0,
+"src": [
+{
+"d": "vg",
+"t": "HappyCow: vegan breakfast bao",
+"u": "https://www.happycow.net/reviews/pablo-eggsgobao-edinburgh-371071"
+},
+{
+"d": "v",
+"t": "Morningside Traders: every bao in veggie and vegan version",
+"u": "https://www.morningside-traders.co.uk/partner/pablo-eggsgobao/"
+}
+],
+"note": "Every bao available vegetarian or vegan; small menu.",
+"closed": false
+},
+{
+"i": "paz-taqueria-x",
+"vg": 1,
+"v": 1,
+"gf": 0,
+"h": 0,
+"src": [
+{
+"d": "vg",
+"t": "HappyCow: most dishes can be made vegan",
+"u": "https://happycow.net/reviews/paz-taqueria-edinburgh-409434"
+},
+{
+"d": "v",
+"t": "HappyCow listing",
+"u": "https://happycow.net/reviews/paz-taqueria-edinburgh-409434"
+}
+],
+"note": "Tacos adaptable to vegan on request; no labelled vegan menu.",
+"closed": false
+},
+{
+"i": "pica-luna-pizza-small-plates-x",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "No dietary evidence found in search.",
+"closed": false
+},
+{
+"i": "pomelo-edinburgh",
+"vg": 1,
+"v": 1,
+"gf": 0,
+"h": 0,
+"src": [
+{
+"d": "vg",
+"t": "Spinach guide: very vegan-friendly, clearly marked",
+"u": "https://spinach.guide/venues/pomelo-70953/"
+},
+{
+"d": "v",
+"t": "Scotsman review: vegan Buddha bowl",
+"u": "https://www.scotsman.com/general/pomelo-edinburgh-restaurant-review/"
+}
+],
+"note": "Clearly marked vegan dishes; Atly reports only two GF options.",
+"closed": false
+},
+{
+"i": "rafa-s-glasgow",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "No clear dietary evidence found in search.",
+"closed": false
+},
+{
+"i": "ranjit-s-kitchen-x",
+"vg": 1,
+"v": 2,
+"gf": 1,
+"h": 0,
+"src": [
+{
+"d": "v",
+"t": "The Skinny: a meat-free zone",
+"u": "https://www.theskinny.co.uk/whats-on/glasgow/restaurants/ranjits-kitchen"
+},
+{
+"d": "vg",
+"t": "HappyCow: vegan thali, dairy removed on request",
+"u": "https://www.happycow.net/reviews/ranjits-kitchen-glasgow-57422"
+},
+{
+"d": "gf",
+"t": "Atly: almost everything GF including bread",
+"u": "https://www.atly.com/gluten-free/location/Ranjit's-Kitchen"
+}
+],
+"note": "Fully vegetarian Punjabi cafe; vegan thali; mostly gluten-free.",
+"closed": false
+},
+{
+"i": "restaurant-andrew-fairlie-auchterarder",
+"vg": 0,
+"v": 1,
+"gf": 0,
+"h": 0,
+"src": [
+{
+"d": "v",
+"t": "Own site: vegetarian a la carte and degustation menus",
+"u": "https://andrewfairlie.co.uk/cookie-policy"
+}
+],
+"note": "Two Michelin stars; dedicated vegetarian menus.",
+"closed": false
+},
+{
+"i": "restaurant-martin-wishart-edinburgh",
+"vg": 0,
+"v": 1,
+"gf": 0,
+"h": 0,
+"src": [
+{
+"d": "v",
+"t": "Michelin Guide: offers vegetarian menus",
+"u": "https://guide.michelin.com/gb/en/city-of-edinburgh/leith/restaurant/martin-wishart?millesime=um3g85"
+},
+{
+"d": "v",
+"t": "People's Friend: vegetarian tasting menu review",
+"u": "https://www.thepeoplesfriend.co.uk/?p=33500"
+}
+],
+"note": "Fine dining with a vegetarian tasting menu.",
+"closed": false
+},
+{
+"i": "revolution-x",
+"vg": 1,
+"v": 1,
+"gf": 0,
+"h": 0,
+"src": [
+{
+"d": "v",
+"t": "SquareMeal: range of vegetarian options",
+"u": "https://www.squaremeal.co.uk/restaurants/revolution-mitchell-street-glasgow_26214"
+},
+{
+"d": "vg",
+"t": "Revolution menu: VG labelled dishes",
+"u": "https://activity-superstore-res.cloudinary.com/image/upload/v1767969608/web/pdfs/ASZZ_2026.pdf"
+}
+],
+"note": "Chain bar with labelled vegan dishes; cannot guarantee allergen-free.",
+"closed": false
+},
+{
+"i": "roasters-paisley",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Cafe; limited vegan options, GF options not marked.",
+"closed": false
+},
+{
+"i": "sushisamba-edinburgh-x",
+"vg": 1,
+"v": 1,
+"gf": 0,
+"h": 0,
+"src": [
+{
+"d": "vg",
+"t": "Own menu: V and VG labels, vegetarian omakase",
+"u": "https://www.sushisamba.com/propeller/uploads/2025/10/SUSHISAMBA-Edinburgh-All-Day-Dining-Menu-Q1-2026-003.pdf"
+},
+{
+"d": "v",
+"t": "Own menu: V and VG labels",
+"u": "https://www.sushisamba.com/locations/uk/edinburgh/menus"
+}
+],
+"note": "Menu labels vegetarian and vegan dishes; no GF or halal evidence.",
+"closed": false
+},
+{
+"i": "sapori-di-italia-gb",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "No dietary evidence found in search.",
+"closed": false
+},
+{
+"i": "scarpetta-edinburgh-x",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Italian; only aggregator tags, no clear dietary evidence.",
+"closed": false
+},
+{
+"i": "scran-edinburgh",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 1,
+"src": [
+{
+"d": "h",
+"t": "Feed the Lion: halal chicken prepped separately",
+"u": "https://feedthelion.co.uk/?p=42924"
+}
+],
+"note": "Halal chicken only, alcohol served. Atly warns not coeliac safe.",
+"closed": false
+},
+{
+"i": "shrimpwreck-x",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Seafood street food shack; no dietary evidence found.",
+"closed": false
+},
+{
+"i": "sub126-x",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "No dietary evidence found in search.",
+"closed": false
+},
+{
+"i": "sunny-acre-x",
+"vg": 0,
+"v": 1,
+"gf": 0,
+"h": 0,
+"src": [
+{
+"d": "v",
+"t": "Visit Glasgow vegan and vegetarian guide",
+"u": "https://www.visitglasgow.com/eat-drink/vegan-and-vegetarian"
+}
+],
+"note": "Listed by Visit Glasgow for veggie-friendly dishes.",
+"closed": false
+},
+{
+"i": "sweet-october-edinburgh",
+"vg": 1,
+"v": 1,
+"gf": 0,
+"h": 0,
+"src": [
+{
+"d": "vg",
+"t": "Spinach guide: very vegan-friendly bakery",
+"u": "https://spinach.guide/venues/sweet-october-257532/"
+},
+{
+"d": "v",
+"t": "Spinach guide",
+"u": "https://spinach.guide/venues/sweet-october-257532/"
+}
+],
+"note": "Bakery cafe with vegan pastries; evidence from one guide only.",
+"closed": false
+}
+]

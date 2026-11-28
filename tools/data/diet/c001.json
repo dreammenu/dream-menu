@@ -1,0 +1,450 @@
+[
+{
+"i": "paloma-edinburgh",
+"vg": 1,
+"v": 1,
+"gf": 2,
+"h": 0,
+"src": [
+{
+"d": "gf",
+"t": "SquareMeal: restaurant is 100% gluten-free",
+"u": "https://www.squaremeal.co.uk/restaurants/paloma_28927"
+},
+{
+"d": "gf",
+"t": "OpenTable review: kitchen completely gluten free",
+"u": "https://www.opentable.de/r/paloma-edinburgh"
+},
+{
+"d": "vg",
+"t": "Spinach guide: good vegan options",
+"u": "https://spinach.guide/venues/paloma-71444/"
+},
+{
+"d": "v",
+"t": "Spinach guide: good vegan options",
+"u": "https://spinach.guide/venues/paloma-71444/"
+}
+],
+"note": "Fully gluten-free taco kitchen with good vegan options.",
+"closed": false
+},
+{
+"i": "panang-x",
+"vg": 1,
+"v": 1,
+"gf": 0,
+"h": 0,
+"src": [
+{
+"d": "vg",
+"t": "HappyCow listing, vegan options",
+"u": "https://happycow.net/reviews/panang-glasgow-423136"
+},
+{
+"d": "v",
+"t": "HappyCow listing, vegan options",
+"u": "https://happycow.net/reviews/panang-glasgow-423136"
+}
+],
+"note": "Thai with vegan options listed on HappyCow; GF accommodating only.",
+"closed": false
+},
+{
+"i": "partick-duck-club-x",
+"vg": 0,
+"v": 1,
+"gf": 0,
+"h": 0,
+"src": [
+{
+"d": "v",
+"t": "AA listing: vegetarian menu",
+"u": "https://www.ratedtrips.com/establishments/partick-duck-club"
+}
+],
+"note": "Vegetarian menu; coeliac options reported as limited.",
+"closed": false
+},
+{
+"i": "piatto-glasgow",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "No clear dietary evidence found.",
+"closed": false
+},
+{
+"i": "pickled-ginger-x",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Limited vegan options per Spinach; no clear GF or halal evidence.",
+"closed": false
+},
+{
+"i": "pickles-edinburgh",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Charcuterie wine bar; only generic GF options mentioned.",
+"closed": false
+},
+{
+"i": "ubiquitous-chip-x",
+"vg": 1,
+"v": 1,
+"gf": 0,
+"h": 0,
+"src": [
+{
+"d": "vg",
+"t": "HappyCow: separate vegan menu",
+"u": "https://stats.happycow.net/reviews/ubiquitous-chip-glasgow-103703"
+},
+{
+"d": "v",
+"t": "HappyCow: separate vegan menu",
+"u": "https://stats.happycow.net/reviews/ubiquitous-chip-glasgow-103703"
+}
+],
+"note": "Separate vegan menu, staff know about veganism.",
+"closed": false
+},
+{
+"i": "whirlybird-edinburgh",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "New 2026 tavern; no dietary evidence found.",
+"closed": false
+},
+{
+"i": "alby-s-edinburgh",
+"vg": 1,
+"v": 1,
+"gf": 0,
+"h": 0,
+"src": [
+{
+"d": "vg",
+"t": "SquareMeal: plenty of vegan options",
+"u": "https://www.squaremeal.co.uk/restaurants/albys_23877"
+},
+{
+"d": "v",
+"t": "SquareMeal: plenty of vegan options",
+"u": "https://www.squaremeal.co.uk/restaurants/albys_23877"
+}
+],
+"note": "Sandwich shop with plenty of vegan options.",
+"closed": false
+},
+{
+"i": "baba-edinburgh",
+"vg": 1,
+"v": 1,
+"gf": 1,
+"h": 0,
+"src": [
+{
+"d": "gf",
+"t": "Find Me Gluten Free: separate GF menu, celiac-aware staff",
+"u": "https://www.findmeglutenfree.com/biz/baba/6646287251931136"
+},
+{
+"d": "gf",
+"t": "Atly: celiac friendly",
+"u": "https://www.atly.com/gluten-free/location/BABA"
+},
+{
+"d": "vg",
+"t": "SquareMeal best vegan restaurants Edinburgh",
+"u": "https://www.squaremeal.co.uk/restaurants/best-for/best-vegan-restaurants-edinburgh_9972"
+},
+{
+"d": "v",
+"t": "Scotsman best vegan dishes Edinburgh",
+"u": "https://foodanddrink.scotsman.com/food/8-of-the-best-vegan-dishes-to-try-in-edinburgh-restaurants/"
+}
+],
+"note": "Levantine; separate GF menu, strong vegan mezze. Halal claims conflict.",
+"closed": false
+},
+{
+"i": "bamboleo-x",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "No venue-specific dietary evidence found.",
+"closed": false
+},
+{
+"i": "banca-di-roma-x",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Only generic vegan and GF tags on booking sites.",
+"closed": false
+},
+{
+"i": "il-pavone-x",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Generic GF options only; Atly listing unverified.",
+"closed": false
+},
+{
+"i": "joia-italian-restaurant-and-bar-x",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "GF pasta swap only; no clear vegan or halal evidence.",
+"closed": false
+},
+{
+"i": "kome-izakaya-edinburgh",
+"vg": 1,
+"v": 1,
+"gf": 0,
+"h": 0,
+"src": [
+{
+"d": "vg",
+"t": "Spinach guide: vegan menu, very vegan-friendly",
+"u": "https://spinach.guide/venues/kome-izakaya-245369/"
+},
+{
+"d": "v",
+"t": "Spinach guide: vegan menu, very vegan-friendly",
+"u": "https://spinach.guide/venues/kome-izakaya-245369/"
+}
+],
+"note": "Izakaya rated very vegan-friendly with a vegan menu.",
+"closed": false
+},
+{
+"i": "kampong-ah-lee-x",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 1,
+"src": [
+{
+"d": "h",
+"t": "Bite magazine: halal meat from local butcher",
+"u": "https://www.bite-magazine.com/post/kampong-ah-lee"
+}
+],
+"note": "Uses halal chicken from local butcher; also serves pork. Ask.",
+"closed": false
+},
+{
+"i": "koi-x",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "No dietary evidence found.",
+"closed": false
+},
+{
+"i": "loma-by-graeme-cheevers-x",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "No dietary evidence found.",
+"closed": false
+},
+{
+"i": "la-vita-x",
+"vg": 0,
+"v": 0,
+"gf": 1,
+"h": 0,
+"src": [
+{
+"d": "gf",
+"t": "Find Me Gluten Free: separate GF menu, dedicated GF fryer",
+"u": "https://www.findmeglutenfree.com/biz/la-vita-spuntini/6433451317788672"
+}
+],
+"note": "Separate GF menu and dedicated GF fryer reported.",
+"closed": false
+},
+{
+"i": "lebowskis-x",
+"vg": 1,
+"v": 1,
+"gf": 0,
+"h": 0,
+"src": [
+{
+"d": "vg",
+"t": "HappyCow: vegan burgers and hot dogs",
+"u": "https://www.happycow.net/reviews/lebowskis-glasgow-286453"
+},
+{
+"d": "vg",
+"t": "Spinach guide: vegan menu, clearly marked",
+"u": "https://spinach.guide/venues/lebowskis-70197"
+},
+{
+"d": "v",
+"t": "HappyCow listing",
+"u": "https://www.happycow.net/reviews/lebowskis-glasgow-286453"
+}
+],
+"note": "Many clearly marked vegan burgers and dogs; no dedicated GF menu.",
+"closed": false
+},
+{
+"i": "leith-depot-edinburgh",
+"vg": 1,
+"v": 1,
+"gf": 0,
+"h": 0,
+"src": [
+{
+"d": "vg",
+"t": "HappyCow: vegan dishes clearly marked VG",
+"u": "https://logs.happycow.net/reviews/leith-depot-edinburgh-70675"
+},
+{
+"d": "v",
+"t": "HappyCow listing",
+"u": "https://logs.happycow.net/reviews/leith-depot-edinburgh-70675"
+}
+],
+"note": "Clearly marked vegan dishes praised on HappyCow.",
+"closed": false
+},
+{
+"i": "leopardo-pizza-x",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Only generic vegan topping mentions.",
+"closed": false
+},
+{
+"i": "little-vietnam-restaurant-x",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Reviews say much is GF, but no coeliac-aware evidence.",
+"closed": false
+},
+{
+"i": "macau-kitchen-progressive-macanese-cuisine-x",
+"vg": 1,
+"v": 1,
+"gf": 0,
+"h": 0,
+"src": [
+{
+"d": "vg",
+"t": "HappyCow listing, vegan reviews",
+"u": "https://logs.happycow.net/reviews/macau-kitchen-edinburgh-217606"
+},
+{
+"d": "vg",
+"t": "Spinach guide: good vegan options, vegan duck",
+"u": "https://spinach.guide/venues/macau-kitchen-69689/"
+},
+{
+"d": "v",
+"t": "Spinach guide: good vegan options",
+"u": "https://spinach.guide/venues/macau-kitchen-69689/"
+}
+],
+"note": "Signature vegan duck; small but praised plant-based section.",
+"closed": false
+},
+{
+"i": "mara-gb",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Only generic vegan and GF tags found.",
+"closed": false
+},
+{
+"i": "meze-meze-x",
+"vg": 1,
+"v": 1,
+"gf": 0,
+"h": 0,
+"src": [
+{
+"d": "vg",
+"t": "HappyCow: vegan choice in every menu category",
+"u": "https://stats.happycow.net/reviews/meze-meze-glasgow-257843"
+},
+{
+"d": "v",
+"t": "HappyCow listing",
+"u": "https://stats.happycow.net/reviews/meze-meze-glasgow-257843"
+}
+],
+"note": "Turkish/Persian with vegan choice in every category, menu marked.",
+"closed": false
+},
+{
+"i": "mini-grill-steakhouse-glasgow-x",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Mixed GF reports; no clear coeliac or halal evidence.",
+"closed": false
+},
+{
+"i": "monachyle-mhor-balquhidder",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "No dietary evidence found.",
+"closed": false
+},
+{
+"i": "monster-munchies-x",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Limited vegan options per Spinach guide.",
+"closed": false
+}
+]

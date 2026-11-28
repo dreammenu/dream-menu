@@ -1,0 +1,330 @@
+[
+{
+"i": "il-pastaio-by-otello-glasgow",
+"vg": 1,
+"v": 1,
+"gf": 0,
+"h": 0,
+"src": [
+{
+"d": "vg",
+"t": "HappyCow listing",
+"u": "https://logs.happycow.net/reviews/il-pastaio-glasgow-396929"
+},
+{
+"d": "v",
+"t": "HappyCow listing",
+"u": "https://logs.happycow.net/reviews/il-pastaio-glasgow-396929"
+}
+],
+"note": "Well labelled vegan pastas; GF pasta praised but no coeliac safety evidence.",
+"closed": false
+},
+{
+"i": "impala-gb",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "No dietary evidence found for a Glasgow Impala.",
+"closed": false
+},
+{
+"i": "iro-sushi-gb",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 1,
+"src": [
+{
+"d": "h",
+"t": "Iro Sushi chain Deliveroo menu, halal items labelled",
+"u": "https://deliveroo.co.uk/menu/london/maidenhead/iro-sushi-maidenhead"
+}
+],
+"note": "Chain labels many items halal; Glasgow branch menu not directly checked.",
+"closed": false
+},
+{
+"i": "joelato-x",
+"vg": 1,
+"v": 1,
+"gf": 0,
+"h": 0,
+"src": [
+{
+"d": "vg",
+"t": "HappyCow, daily vegan flavours",
+"u": "https://www.happycow.net/reviews/joelato-edinburgh-385866"
+},
+{
+"d": "v",
+"t": "Bonnie & Wild, dairy-free and vegan options",
+"u": "https://bonnieandwildmarket.com/joelato"
+}
+],
+"note": "Gelato with daily vegan sorbets and flavours.",
+"closed": false
+},
+{
+"i": "kochchi-glasgow-x",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Sri Lankan; no clear dietary evidence found.",
+"closed": false
+},
+{
+"i": "kahawa-mzuri-specialty-coffee-x",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Coffee shop; only generic vegan options tag found.",
+"closed": false
+},
+{
+"i": "katsu-gb",
+"vg": 0,
+"v": 1,
+"gf": 1,
+"h": 0,
+"src": [
+{
+"d": "gf",
+"t": "Atly, labelled GF menu, coeliac review",
+"u": "https://www.atly.com/gluten-free/location/Katsu1"
+},
+{
+"d": "v",
+"t": "Deliveroo menu, tofu, okra, courgette katsu",
+"u": "https://deliveroo.co.uk/menu/glasgow/glasgow-city-centre/katsu-glasgow"
+}
+],
+"note": "GF labelled menu and GF soy sauce; several veggie katsu dishes.",
+"closed": false
+},
+{
+"i": "kava-glasgow",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Could not identify venue or dietary evidence.",
+"closed": false
+},
+{
+"i": "kawaneko-katsu-coffee-edinburgh",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Japanese cafe; no clear dietary evidence found.",
+"closed": false
+},
+{
+"i": "kiln-london",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Thai grill in Soho; only generic listing tags found.",
+"closed": false
+},
+{
+"i": "kinara-glasgow",
+"vg": 1,
+"v": 1,
+"gf": 0,
+"h": 1,
+"src": [
+{
+"d": "vg",
+"t": "OpenTable, vegan options clearly labelled",
+"u": "https://www.opentable.co.uk/r/kinara-glasgow"
+},
+{
+"d": "v",
+"t": "SquareMeal, extensive vegan options",
+"u": "https://www.squaremeal.co.uk/restaurants/kinara_28644"
+},
+{
+"d": "h",
+"t": "Deliveroo menu, meat dishes marked halal",
+"u": "https://deliveroo.co.uk/menu/Glasgow/glasgow-city-centre/kinara-glasgow"
+}
+],
+"note": "Labelled vegan range, halal meat dishes; GF options lack coeliac detail.",
+"closed": false
+},
+{
+"i": "kozi-cafe-gb",
+"vg": 1,
+"v": 1,
+"gf": 0,
+"h": 0,
+"src": [
+{
+"d": "vg",
+"t": "HappyCow, clearly marked vegan food",
+"u": "https://www.happycow.net/reviews/kozi-cafe-glasgow-459723"
+},
+{
+"d": "v",
+"t": "HappyCow, clearly marked vegan food",
+"u": "https://www.happycow.net/reviews/kozi-cafe-glasgow-459723"
+}
+],
+"note": "Clearly marked vegan brunch; GF bread available only.",
+"closed": false
+},
+{
+"i": "krepes-n-kones-aberdeen",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Dessert parlour; no dietary evidence found.",
+"closed": false
+},
+{
+"i": "la-porchetta-soho-london",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "GF pasta and vegan pizza offered, no coeliac safety evidence.",
+"closed": false
+},
+{
+"i": "lake-road-kitchen-ambleside",
+"vg": 1,
+"v": 1,
+"gf": 1,
+"h": 0,
+"src": [
+{
+"d": "gf",
+"t": "SquareMeal, GF menu version, allergies catered",
+"u": "https://squaremeal.co.uk/restaurants/lake-road-kitchen_10503"
+},
+{
+"d": "v",
+"t": "SquareMeal, dietary menu versions",
+"u": "https://squaremeal.co.uk/restaurants/lake-road-kitchen_10503"
+},
+{
+"d": "vg",
+"t": "Spinach guide, vegan options clearly marked",
+"u": "https://spinach.guide/venues/lake-road-kitchen-67330/"
+}
+],
+"note": "Tasting menu offered in GF, vegetarian and vegan versions.",
+"closed": false
+},
+{
+"i": "lannan-bakery-pantry-x",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Acclaimed bakery; no dietary evidence found.",
+"closed": false
+},
+{
+"i": "le-gavroche-london",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Permanently closed January 2024.",
+"closed": true
+},
+{
+"i": "li-hao-x",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Chinese takeaway; no dietary evidence found.",
+"closed": false
+},
+{
+"i": "los-colemanos-kilmarnock",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "No dietary evidence found.",
+"closed": false
+},
+{
+"i": "louis-london",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Could not identify venue or dietary evidence.",
+"closed": false
+},
+{
+"i": "lucky-yu-x",
+"vg": 1,
+"v": 1,
+"gf": 1,
+"h": 0,
+"src": [
+{
+"d": "gf",
+"t": "Atly, trained staff, coeliac review",
+"u": "https://www.atly.com/gluten-free/location/LuckyYu"
+},
+{
+"d": "vg",
+"t": "Spinach guide, outstanding for vegans",
+"u": "https://spinach.guide/venues/lucky-yu-70683/"
+},
+{
+"d": "v",
+"t": "Spinach guide, many vegan dishes",
+"u": "https://spinach.guide/venues/lucky-yu-70683/"
+}
+],
+"note": "Many vegan plates; GF accommodating though some cross-contamination risk.",
+"closed": false
+},
+{
+"i": "macgochan-s-tobermory",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Pub with a couple of vegan dishes only.",
+"closed": false
+},
+{
+"i": "mactassos-x",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Greek gyros; only generic dietary tags found.",
+"closed": false
+}
+]

@@ -1,0 +1,435 @@
+[
+{
+"i": "coros-gb",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Chocolate cafe; GF cakes but coeliac reviews report cross-contamination.",
+"closed": false
+},
+{
+"i": "crazy-wok-x",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Hong Kong style Chinese; no clear dietary evidence found.",
+"closed": false
+},
+{
+"i": "curious-liquids-x",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Wine shop and bar; no dietary food evidence.",
+"closed": false
+},
+{
+"i": "damasqino-restaurant-cafe-x",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 1,
+"src": [
+{
+"d": "h",
+"t": "VisitGlasgow halal restaurants list",
+"u": "https://www.visitglasgow.com/food-and-drink/specialist-restaurants/halal-restaurants-and-cafes-glasgow/"
+},
+{
+"d": "h",
+"t": "Uber Eats listing tagged Halal",
+"u": "https://www.ubereats.com/gb/store/damasqino/B07_j4VjSYSSwGniJGB4jQ"
+}
+],
+"note": "Syrian Lebanese, listed as halal, no alcohol served.",
+"closed": false
+},
+{
+"i": "de-buddha-gb",
+"vg": 1,
+"v": 1,
+"gf": 0,
+"h": 0,
+"src": [
+{
+"d": "vg",
+"t": "HappyCow Johnstone listing",
+"u": "https://www.happycow.net/europe/scotland/johnstone/print"
+},
+{
+"d": "vg",
+"t": "Spinach guide: separate vegan menu",
+"u": "https://spinach.guide/venues/de-buddha-71198/"
+}
+],
+"note": "Nepalese with separate vegan menu; GF options unverified.",
+"closed": false
+},
+{
+"i": "dim-sum-restaurant-x",
+"vg": 1,
+"v": 1,
+"gf": 0,
+"h": 1,
+"src": [
+{
+"d": "vg",
+"t": "HappyCow listing",
+"u": "https://www.happycow.net/reviews/dim-sum-restaurant-glasgow-422345"
+},
+{
+"d": "h",
+"t": "Review: meat except pork halal certified",
+"u": "https://www.sluurpy.com/it/glasgow/restaurant/8006412/dimsum"
+}
+],
+"note": "Several vegan dim sum; halal meat per review; coeliac glutened report.",
+"closed": false
+},
+{
+"i": "duck-waffle-x",
+"vg": 1,
+"v": 1,
+"gf": 1,
+"h": 0,
+"src": [
+{
+"d": "vg",
+"t": "HappyCow listing, labelled vegan items",
+"u": "https://www.happycow.net/reviews/duck-and-waffle-london-423084"
+},
+{
+"d": "gf",
+"t": "Atly: accommodating, strict allergen procedures",
+"u": "https://www.atly.com/gluten-free/location/Duck-Waffle-London"
+},
+{
+"d": "v",
+"t": "Menu marks V, VG and GF",
+"u": "https://www.duckandwaffle.com/london/menu/dinner"
+}
+],
+"note": "Labelled vegan, vegetarian and gluten conscious options; GF waffles praised.",
+"closed": false
+},
+{
+"i": "dumpling-time-liverpool",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "No clear dietary evidence found; delisted from Uber Eats.",
+"closed": false
+},
+{
+"i": "dune-bakery-x",
+"vg": 1,
+"v": 1,
+"gf": 0,
+"h": 0,
+"src": [
+{
+"d": "vg",
+"t": "Spinach guide: outstanding for vegans",
+"u": "https://spinach.guide/venues/dune-bakery-71160/"
+},
+{
+"d": "vg",
+"t": "Evening News: specialising in vegan bakes",
+"u": "https://pressreader.com/uk/edinburgh-evening-news/20240503/281797109072393"
+}
+],
+"note": "Bakery known for vegan pastries alongside standard bakes.",
+"closed": false
+},
+{
+"i": "dunya-restaurant-glasgow-x",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Kurdish grill; no clear halal or dietary evidence found.",
+"closed": false
+},
+{
+"i": "dusit-edinburgh",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Thai; GF dishes labelled but no coeliac safety evidence.",
+"closed": false
+},
+{
+"i": "epicures-x",
+"vg": 1,
+"v": 1,
+"gf": 1,
+"h": 0,
+"src": [
+{
+"d": "gf",
+"t": "Find Me Gluten Free: GF menu, dedicated fryer",
+"u": "https://www.findmeglutenfree.com/biz/epicures/4647670884466688"
+},
+{
+"d": "vg",
+"t": "Sunday Post: separate GF and vegan menus",
+"u": "https://sundaypost.com/fp/epicures159-hyndland-road-glasgow"
+}
+],
+"note": "Separate gluten free and vegan menus; dedicated GF fryer reported.",
+"closed": false
+},
+{
+"i": "evergreen-edinburgh",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Small plates bar; only generic booking site tags.",
+"closed": false
+},
+{
+"i": "fat-hippo-glasgow-x",
+"vg": 1,
+"v": 1,
+"gf": 1,
+"h": 1,
+"src": [
+{
+"d": "vg",
+"t": "HappyCow Fat Hippo Glasgow",
+"u": "https://logs.happycow.net/reviews/fat-hippo-glasgow-352964"
+},
+{
+"d": "gf",
+"t": "Deliveroo NGCI menu",
+"u": "https://deliveroo.co.uk/menu/Glasgow/glasgow-city-centre/fat-hippo-glasgow"
+},
+{
+"d": "h",
+"t": "Feed the Lion: halal chicken, prepped separately",
+"u": "https://feedthelion.co.uk/?p=51889"
+}
+],
+"note": "Vegan burgers, NGCI menu, halal chicken; pork and alcohol served.",
+"closed": false
+},
+{
+"i": "flout-belfast",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "No dietary evidence found; may have moved to Donegall Street.",
+"closed": false
+},
+{
+"i": "focaccia-by-pulp-glasgow",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "No information found for this venue.",
+"closed": false
+},
+{
+"i": "gamba-x",
+"vg": 0,
+"v": 0,
+"gf": 1,
+"h": 0,
+"src": [
+{
+"d": "gf",
+"t": "Atly: gluten and dairy free menu",
+"u": "https://www.atly.com/gluten-free/location/Gamba"
+},
+{
+"d": "gf",
+"t": "Tagvenue: extensive gluten-free menu",
+"u": "https://www.tagvenue.com/rooms/glasgow-city/110910/gamba/entire-venue"
+}
+],
+"note": "Seafood restaurant with a dedicated gluten free menu.",
+"closed": false
+},
+{
+"i": "gidi-grill-aberdeen",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "West African grill; serves pork, few vegan options.",
+"closed": false
+},
+{
+"i": "giuliano-s-on-the-shore-edinburgh",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "No dietary evidence found in search.",
+"closed": false
+},
+{
+"i": "glaschu-restaurant-bar-x",
+"vg": 1,
+"v": 1,
+"gf": 0,
+"h": 0,
+"src": [
+{
+"d": "vg",
+"t": "Harden's: vegetarian and vegan dishes a feature",
+"u": "https://hardens.com/az/restaurants/glasgow/g1/glaschu.htm"
+}
+],
+"note": "Harden's notes vegetarian and vegan dishes are a feature.",
+"closed": false
+},
+{
+"i": "grandtully-hotel-grandtully",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Hotel restaurant; no clear dietary evidence found.",
+"closed": false
+},
+{
+"i": "grilled-by-ajay-kumar-glasgow",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Indian grill; no clear halal, vegan or GF evidence.",
+"closed": false
+},
+{
+"i": "haar-st-andrews",
+"vg": 1,
+"v": 1,
+"gf": 0,
+"h": 0,
+"src": [
+{
+"d": "vg",
+"t": "HappyCow: vegan menu available",
+"u": "https://www.happycow.net/reviews/haar-st-andrews-279406"
+},
+{
+"d": "vg",
+"t": "Spinach guide: vegan tasting menu",
+"u": "https://spinach.guide/venues/haar-70143"
+}
+],
+"note": "Fine dining with full vegan tasting menu.",
+"closed": false
+},
+{
+"i": "happy-meal-polish-cafe-glasgow",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Polish cafe; no dietary evidence found.",
+"closed": false
+},
+{
+"i": "henrys-cafe-bar-restaurant-x",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Shawlands cafe bar; no clear dietary evidence found.",
+"closed": false
+},
+{
+"i": "hickory-s-smokehouse-chester",
+"vg": 0,
+"v": 0,
+"gf": 1,
+"h": 0,
+"src": [
+{
+"d": "gf",
+"t": "Find Me Gluten Free: separate GF menu",
+"u": "https://www.findmeglutenfree.com/biz/hickorys/5428747585060864"
+},
+{
+"d": "gf",
+"t": "Coeliac Sanctuary: NGCI menu",
+"u": "https://www.coeliacsanctuary.co.uk/wheretoeat/cheshire/chester/hickorys-smokehouse"
+}
+],
+"note": "BBQ chain with dedicated no gluten ingredients menu.",
+"closed": false
+},
+{
+"i": "honeytrap-bakery-x",
+"vg": 2,
+"v": 2,
+"gf": 0,
+"h": 0,
+"src": [
+{
+"d": "vg",
+"t": "HappyCow: vegan bakery",
+"u": "https://stats.happycow.net/reviews/honeytrap-bakery-glasgow-202075"
+}
+],
+"note": "Fully vegan bakery; only a couple of GF items.",
+"closed": false
+},
+{
+"i": "hou-hou-mei-inverness",
+"vg": 1,
+"v": 1,
+"gf": 1,
+"h": 0,
+"src": [
+{
+"d": "vg",
+"t": "HappyCow listing",
+"u": "https://happycow.net/reviews/hou-hou-mei-inverness-383640"
+},
+{
+"d": "gf",
+"t": "Atly: accommodating, trained staff, coeliac praise",
+"u": "https://www.atly.com/gluten-free/location/HouHouMei"
+}
+],
+"note": "Modern Asian; great vegan options, GF clearly marked, coeliac praised.",
+"closed": false
+},
+{
+"i": "il-paradiso-del-cibo-york",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Sardinian Italian; no clear dietary evidence found.",
+"closed": false
+}
+]

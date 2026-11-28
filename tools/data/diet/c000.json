@@ -1,0 +1,460 @@
+[
+{
+"i": "barry-fish-x",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Seafood restaurant; no clear dietary evidence found.",
+"closed": false
+},
+{
+"i": "gost-bar-restaurant-x",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Steak and seafood house; no clear dietary evidence found.",
+"closed": false
+},
+{
+"i": "maki-ramen-x",
+"vg": 1,
+"v": 1,
+"gf": 0,
+"h": 1,
+"src": [
+{
+"d": "h",
+"t": "Maki & Ramen FAQ: halal-certified chicken and beef",
+"u": "https://makiramen.com/?p=6717"
+},
+{
+"d": "vg",
+"t": "HappyCow reviews praise vegan ramen",
+"u": "https://www.happycow.net/reviews/maki-ramen-glasgow-274429"
+},
+{
+"d": "v",
+"t": "HappyCow reviews praise vegan ramen",
+"u": "https://www.happycow.net/reviews/maki-ramen-glasgow-274429"
+}
+],
+"note": "Halal chicken and beef, well-reviewed vegan ramen; GF noodles but gluten kitchen.",
+"closed": false
+},
+{
+"i": "santa-lucia-merchant-city-glasgow-x",
+"vg": 1,
+"v": 1,
+"gf": 1,
+"h": 0,
+"src": [
+{
+"d": "gf",
+"t": "Atly: accommodating GF, praised GF menu",
+"u": "https://www.atly.com/gluten-free/location/SantaLuciaMerchantCityGlasgow"
+},
+{
+"d": "vg",
+"t": "Listing: dedicated vegan and GF menus",
+"u": "https://www.poyst.com/business/santa-lucia-merchant-city-glasgow"
+},
+{
+"d": "v",
+"t": "Listing: dedicated vegan and GF menus",
+"u": "https://www.poyst.com/business/santa-lucia-merchant-city-glasgow"
+}
+],
+"note": "Italian with separate vegan and gluten free menus.",
+"closed": false
+},
+{
+"i": "six-by-nico-x",
+"vg": 1,
+"v": 1,
+"gf": 0,
+"h": 0,
+"src": [
+{
+"d": "vg",
+"t": "HappyCow: vegan tasting menus available",
+"u": "https://stats.happycow.net/reviews/six-by-nico-glasgow-318219"
+},
+{
+"d": "v",
+"t": "HappyCow: vegan tasting menus available",
+"u": "https://stats.happycow.net/reviews/six-by-nico-glasgow-318219"
+}
+],
+"note": "Tasting menu with vegan and vegetarian versions; book ahead.",
+"closed": false
+},
+{
+"i": "barras-market-x",
+"vg": 1,
+"v": 1,
+"gf": 0,
+"h": 0,
+"src": [
+{
+"d": "vg",
+"t": "HappyCow: Sgaia vegan Italian stall at the Barras",
+"u": "https://www.happycow.net/reviews/sgaia-italian-deli-glasgow-406168"
+},
+{
+"d": "v",
+"t": "HappyCow: Sgaia vegan Italian stall at the Barras",
+"u": "https://www.happycow.net/reviews/sgaia-italian-deli-glasgow-406168"
+}
+],
+"note": "Market with a fully vegan Italian stall; other stalls vary.",
+"closed": false
+},
+{
+"i": "kelvingrove-cafe-x",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Finnieston cocktail bar; no clear dietary evidence. Not the museum cafe.",
+"closed": false
+},
+{
+"i": "lobo-x",
+"vg": 1,
+"v": 1,
+"gf": 0,
+"h": 0,
+"src": [
+{
+"d": "vg",
+"t": "Spinach guide: dedicated vegan menu",
+"u": "https://spinach.guide/venues/lobo-70334/"
+},
+{
+"d": "v",
+"t": "Spinach guide: dedicated vegan menu",
+"u": "https://spinach.guide/venues/lobo-70334/"
+}
+],
+"note": "Veg-focused Mediterranean small plates with a dedicated vegan menu.",
+"closed": false
+},
+{
+"i": "old-pal-bar-and-kitchen-x",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Cocktail bar and kitchen; no clear dietary evidence found.",
+"closed": false
+},
+{
+"i": "sannio-italian-restaurant-bar-x",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Only a generic claim of catering for vegan and gluten free.",
+"closed": false
+},
+{
+"i": "the-ivy-buchanan-street-glasgow",
+"vg": 1,
+"v": 1,
+"gf": 0,
+"h": 0,
+"src": [
+{
+"d": "vg",
+"t": "Ivy menus include Vegetarian & Vegan menu",
+"u": "https://ivycollection.com/restaurants-near-me/the-ivy-scotland/the-ivy-glasgow/2095-two-course-heritage-menu"
+},
+{
+"d": "v",
+"t": "Ivy menus include Vegetarian & Vegan menu",
+"u": "https://ivycollection.com/restaurants-near-me/the-ivy-scotland/the-ivy-glasgow/2095-two-course-heritage-menu"
+}
+],
+"note": "Separate vegetarian and vegan menu; GF toast but no coeliac evidence.",
+"closed": false
+},
+{
+"i": "the-real-wan-x",
+"vg": 1,
+"v": 1,
+"gf": 0,
+"h": 0,
+"src": [
+{
+"d": "vg",
+"t": "HappyCow: clearly labelled vegan menu",
+"u": "https://www.happycow.net/reviews/the-real-wan-glasgow-284317"
+},
+{
+"d": "v",
+"t": "HappyCow: clearly labelled vegan menu",
+"u": "https://www.happycow.net/reviews/the-real-wan-glasgow-284317"
+}
+],
+"note": "Guizhou street food with many clearly labelled vegan dishes.",
+"closed": false
+},
+{
+"i": "loon-fung-cantonese-restaurant-x",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Cantonese institution; no clear dietary evidence found.",
+"closed": false
+},
+{
+"i": "outlier-x",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Bakery cafe; some GF dishes but no coeliac safety evidence.",
+"closed": false
+},
+{
+"i": "ottoman-coffeehouse-x",
+"vg": 1,
+"v": 1,
+"gf": 0,
+"h": 0,
+"src": [
+{
+"d": "vg",
+"t": "HappyCow: good vegan options, vegan shawarma",
+"u": "https://www.happycow.net/reviews/ottoman-coffeehouse-glasgow-288332"
+},
+{
+"d": "v",
+"t": "HappyCow: good vegan options",
+"u": "https://www.happycow.net/reviews/ottoman-coffeehouse-glasgow-288332"
+}
+],
+"note": "Turkish coffeehouse praised for vegan shawarma; GF cakes but not coeliac-safe.",
+"closed": false
+},
+{
+"i": "pad-taye-hamilton-x",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Search found no information on this venue.",
+"closed": false
+},
+{
+"i": "the-delphine-glasgow-x",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "New all-day cafe bar; no clear dietary evidence found.",
+"closed": false
+},
+{
+"i": "sarti-x",
+"vg": 1,
+"v": 1,
+"gf": 1,
+"h": 0,
+"src": [
+{
+"d": "gf",
+"t": "Atly: accommodating GF, careful allergen handling",
+"u": "https://www.atly.com/gluten-free/location/Sarti1"
+},
+{
+"d": "gf",
+"t": "Find Me Gluten Free: 6 ratings, very confident",
+"u": "https://www.findmeglutenfree.com/biz/sarti/6030064318283776"
+},
+{
+"d": "vg",
+"t": "HappyCow: staff accommodating of vegans",
+"u": "https://stats.happycow.net/reviews/sarti-glasgow-464746"
+},
+{
+"d": "v",
+"t": "HappyCow listing",
+"u": "https://stats.happycow.net/reviews/sarti-glasgow-464746"
+}
+],
+"note": "GF pasta, pizza and bread with good coeliac reviews; vegan options.",
+"closed": false
+},
+{
+"i": "sotto-edinburgh",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Stockbridge Italian wine bar; no clear dietary evidence found.",
+"closed": false
+},
+{
+"i": "the-big-taquero-x",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Only an unverified Atly listing for another site; no evidence.",
+"closed": false
+},
+{
+"i": "the-seafood-shack-ullapool",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Seafood trailer; some naturally GF dishes, no coeliac evidence.",
+"closed": false
+},
+{
+"i": "vinette-edinburgh",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Search found no information on this venue.",
+"closed": false
+},
+{
+"i": "yorokobi-by-cj-x",
+"vg": 0,
+"v": 1,
+"gf": 1,
+"h": 0,
+"src": [
+{
+"d": "gf",
+"t": "Find Me Gluten Free: separate GF menu, very confident",
+"u": "https://www.findmeglutenfree.com/biz/yorokobi/5777354976264192"
+},
+{
+"d": "gf",
+"t": "Atly: dedicated GF menu, knowledgeable staff",
+"u": "https://www.atly.com/gluten-free/location/YorokobiByCJ"
+},
+{
+"d": "v",
+"t": "HappyCow: clearly marked vegetarian dishes",
+"u": "https://www.happycow.net/reviews/yorokobi-by-cj-aberdeen-264176"
+}
+],
+"note": "Separate gluten free menu praised by coeliacs; marked vegetarian dishes.",
+"closed": false
+},
+{
+"i": "tipo-x",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Italian restaurant; no clear dietary evidence found.",
+"closed": false
+},
+{
+"i": "1610-at-the-globe-inn-dumfries",
+"vg": 0,
+"v": 1,
+"gf": 0,
+"h": 0,
+"src": [
+{
+"d": "v",
+"t": "AA listing: vegetarian menu and GF menu",
+"u": "https://www.ratedtrips.com/establishments/the-globe-inn"
+}
+],
+"note": "Fine dining with a vegetarian menu; GF menu listed, no coeliac detail.",
+"closed": false
+},
+{
+"i": "amalfi-x",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Italian trattoria; only aggregator tags, no clear evidence.",
+"closed": false
+},
+{
+"i": "anxious-pete-s-x",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Search found no dietary information on this venue.",
+"closed": false
+},
+{
+"i": "babs-glasgow",
+"vg": 1,
+"v": 1,
+"gf": 0,
+"h": 0,
+"src": [
+{
+"d": "vg",
+"t": "HappyCow: vegan steak shish marked on menu",
+"u": "https://logs.happycow.net/reviews/babs-glasgow-160652"
+},
+{
+"d": "vg",
+"t": "Glasgow Live: PETA top 10 UK vegan kebabs",
+"u": "https://www.inkl.com/news/glasgow-restaurant-on-top-10-list-for-best-vegan-kebabs-in-the-uk"
+},
+{
+"d": "v",
+"t": "HappyCow listing",
+"u": "https://logs.happycow.net/reviews/babs-glasgow-160652"
+}
+],
+"note": "Kebab house with PETA-listed vegan kebab; halal status unconfirmed.",
+"closed": false
+},
+{
+"i": "bantawala-by-masala-twist-x",
+"vg": 1,
+"v": 1,
+"gf": 0,
+"h": 0,
+"src": [
+{
+"d": "vg",
+"t": "Spinach guide: vegan menu, outstanding for vegans",
+"u": "https://spinach.guide/venues/bantawala-by-masala-twist-52283/"
+},
+{
+"d": "v",
+"t": "Spinach guide: vegan menu",
+"u": "https://spinach.guide/venues/bantawala-by-masala-twist-52283/"
+}
+],
+"note": "Indian with vegan menu; halal only a delivery tag, unconfirmed.",
+"closed": false
+}
+]
