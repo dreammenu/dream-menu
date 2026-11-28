@@ -1,0 +1,356 @@
+[
+{
+"i": "barolo-italian-bar-kitchen-x",
+"vg": 0,
+"v": 0,
+"gf": 1,
+"h": 0,
+"src": [
+{
+"d": "gf",
+"t": "Find Me Gluten Free: separate GF menu",
+"u": "https://www.findmeglutenfree.com/biz/barolo-italian-bar-and-kitchen/5807774687166464"
+},
+{
+"d": "gf",
+"t": "Atly: dedicated GF menu praised",
+"u": "https://www.atly.com/gluten-free/location/Barolo-Italian-Bar-Kitchen"
+}
+],
+"note": "Separate gluten free menu praised by coeliac guides.",
+"closed": false
+},
+{
+"i": "bloc-x",
+"vg": 1,
+"v": 1,
+"gf": 1,
+"h": 0,
+"src": [
+{
+"d": "vg",
+"t": "HappyCow listing, strong vegan reviews",
+"u": "https://happycow.net/reviews/bloc-bar-glasgow-78988"
+},
+{
+"d": "v",
+"t": "Spinach guide: very vegan friendly",
+"u": "https://spinach.guide/venues/bloc-bar-glasgow-68921/"
+},
+{
+"d": "gf",
+"t": "Find Me Gluten Free: dedicated GF fryer",
+"u": "https://www.findmeglutenfree.com/biz/blocand/6086553927024640"
+}
+],
+"note": "Big vegan menu; GF items marked, dedicated GF fryer reported.",
+"closed": false
+},
+{
+"i": "bonnar-s-at-the-scott-edinburgh",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Only generic dietary tags on booking sites.",
+"closed": false
+},
+{
+"i": "burnfield-bakery-x",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Few GF bakes made in shared kitchen; limited vegan.",
+"closed": false
+},
+{
+"i": "cardinal-edinburgh",
+"vg": 1,
+"v": 1,
+"gf": 1,
+"h": 0,
+"src": [
+{
+"d": "v",
+"t": "Venue text: caters vegan, veggie, GF across menus",
+"u": "https://theatresonline.com/business/cardinal-2"
+},
+{
+"d": "vg",
+"t": "Venue text: caters vegan, veggie, GF across menus",
+"u": "https://theatresonline.com/business/cardinal-2"
+},
+{
+"d": "gf",
+"t": "OpenTable review: veggie GF tasting menu delivered",
+"u": "https://opentable.com.au/r/cardinal-edinburgh"
+}
+],
+"note": "Tasting menu adapted for vegan, veggie and GF with notice.",
+"closed": false
+},
+{
+"i": "chez-bruce-london",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "No clear dietary reputation; cannot guarantee allergen free.",
+"closed": false
+},
+{
+"i": "cocktails-and-steak-uddingston",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Steakhouse; GF options on request only, no clear evidence.",
+"closed": false
+},
+{
+"i": "coorie-inn-restaurant-rooms-x",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Only generic dietary tags found.",
+"closed": false
+},
+{
+"i": "cottonrake-cafe-x",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "No clear dietary evidence found.",
+"closed": false
+},
+{
+"i": "cuvee-glasgow-x",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Champagne bar with small plates; no dietary evidence.",
+"closed": false
+},
+{
+"i": "dakota-glasgow-glasgow",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Hotel grill; no clear dietary evidence found.",
+"closed": false
+},
+{
+"i": "don-padrino-dundee",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Steak and seafood; no dietary evidence found.",
+"closed": false
+},
+{
+"i": "dulse-seafood-wine-edinburgh-west-end-x",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Seafood restaurant; only generic GF option tags.",
+"closed": false
+},
+{
+"i": "eastfield-dundee",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "No dietary evidence found for this venue.",
+"closed": false
+},
+{
+"i": "eusebi-deli-x",
+"vg": 0,
+"v": 0,
+"gf": 1,
+"h": 0,
+"src": [
+{
+"d": "gf",
+"t": "Find Me Gluten Free: GF marked, 6 ratings",
+"u": "https://www.findmeglutenfree.com/biz/eusebi-deli/6322477966426112"
+},
+{
+"d": "gf",
+"t": "Atly: GF pasta and cakes",
+"u": "https://www.atly.com/gluten-free/location/EusebiDeli"
+}
+],
+"note": "GF pasta, cakes and beer, marked on menu.",
+"closed": false
+},
+{
+"i": "festa-x",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "No dietary evidence found.",
+"closed": false
+},
+{
+"i": "falafel-to-go-x",
+"vg": 1,
+"v": 2,
+"gf": 0,
+"h": 0,
+"src": [
+{
+"d": "vg",
+"t": "HappyCow: vegan falafel, one halloumi item",
+"u": "https://stats.happycow.net/reviews/falafel-to-go-glasgow-102994"
+},
+{
+"d": "v",
+"t": "Spinach guide: vegetarian venue",
+"u": "https://spinach.guide/venues/falafel-to-go-69019/"
+}
+],
+"note": "Meat free falafel stall; mostly vegan, one halloumi pie.",
+"closed": false
+},
+{
+"i": "fallow-london",
+"vg": 1,
+"v": 1,
+"gf": 0,
+"h": 0,
+"src": [
+{
+"d": "vg",
+"t": "Michelin Guide: good veggie and vegan selection",
+"u": "https://guide.michelin.com/hk/en/greater-london/london/restaurant/fallow-1198621"
+},
+{
+"d": "v",
+"t": "Spinach guide: good vegan options, clearly marked",
+"u": "https://spinach.guide/venues/fallow-237071/"
+}
+],
+"note": "Homegrown mushroom dishes; strong veggie and vegan range.",
+"closed": false
+},
+{
+"i": "fook-mei-x",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Tofu options only; no clear dietary evidence.",
+"closed": false
+},
+{
+"i": "gleneagles-townhouse-x",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Only generic dietary tags on tourism listings.",
+"closed": false
+},
+{
+"i": "halloumi-glasgow-x",
+"vg": 1,
+"v": 1,
+"gf": 1,
+"h": 0,
+"src": [
+{
+"d": "vg",
+"t": "Spinach guide: separate vegan menu",
+"u": "https://spinach.guide/venues/halloumi-glasgow-242290/"
+},
+{
+"d": "v",
+"t": "Scotsman: new meat free menu items",
+"u": "https://foodanddrink.scotsman.com/food/the-best-new-vegan-and-vegetarian-dishes-to-try-in-glasgow-this-summer/"
+},
+{
+"d": "gf",
+"t": "Atly: reviews say great for gluten free",
+"u": "https://www.atly.com/gluten-free/location/HalloumiGlasgow"
+}
+],
+"note": "Greek meze with vegan menu; GF dishes labelled.",
+"closed": false
+},
+{
+"i": "henry-healy-mitchell-street-x",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "No dietary evidence found.",
+"closed": false
+},
+{
+"i": "himalayan-dine-glasgow",
+"vg": 1,
+"v": 1,
+"gf": 0,
+"h": 0,
+"src": [
+{
+"d": "vg",
+"t": "Dishcult guide: caters vegan and GF diets",
+"u": "https://www.dishcult.com/articles/where-to-go-for-nepalese-food-in-glasgow"
+},
+{
+"d": "v",
+"t": "Dishcult guide: caters vegan and GF diets",
+"u": "https://www.dishcult.com/articles/where-to-go-for-nepalese-food-in-glasgow"
+}
+],
+"note": "Nepalese; caters vegan. Halal not confirmed.",
+"closed": false
+},
+{
+"i": "ichiban-x",
+"vg": 1,
+"v": 1,
+"gf": 0,
+"h": 0,
+"src": [
+{
+"d": "vg",
+"t": "HappyCow listing: lots of vegan plates",
+"u": "https://d1mvj2ulps5lli.cloudfront.net/reviews/ichiban-glasgow-156599"
+},
+{
+"d": "v",
+"t": "Spinach guide: outstanding for vegans",
+"u": "https://spinach.guide/venues/ichiban-69288/"
+}
+],
+"note": "Japanese noodles with many vegan dishes; GF reviews mixed.",
+"closed": false
+}
+]

@@ -860,6 +860,20 @@ section.blk h3 small{font-weight:500;letter-spacing:.04em;text-transform:none}
 .quote{margin:0 0 10px;padding-left:12px;border-left:2px solid var(--accent)}
 .quote small{display:block;font:600 10.5px/1.4 var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
 .chips{display:flex;flex-wrap:wrap;gap:6px}
+.diet{display:flex;flex-wrap:wrap;align-items:center;gap:6px 8px;padding:8px 0 10px;border-top:1px solid var(--rule)}
+.diet-l{font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-right:4px}
+.diet button{font:600 13px/1 var(--body);padding:8px 13px;border-radius:999px;border:1.5px solid var(--rule-strong);background:var(--card);color:var(--ink);cursor:pointer}
+.diet button[aria-pressed="true"]{background:var(--good);border-color:var(--good);color:#fff}
+.diet button[aria-pressed="true"]::before{content:"\2713  "}
+.diet-ded{font-size:13px;display:inline-flex;gap:6px;align-items:center;margin-left:6px;color:var(--muted)}
+.diet-n{font-size:13px;color:var(--muted);margin-left:auto}
+.dtags{display:flex;flex-wrap:wrap;gap:6px}
+.dtag{font-size:12.5px;font-weight:600;padding:5px 10px;border-radius:99px;background:rgba(31,107,58,.1);color:var(--good)}
+.dtag.ded{background:var(--good);color:#fff}
+.dsrc{font-size:12px;color:var(--muted);margin:.4em 0 0}
+.diet-note{background:rgba(31,107,58,.08);border-left:3px solid var(--good);padding:8px 10px}
+.dmini{font:700 9.5px/1 var(--body);font-style:normal;padding:2px 4px;margin-left:5px;border-radius:4px;background:rgba(31,107,58,.12);color:var(--good);vertical-align:1px}
+.dmini.ded{background:var(--good);color:#fff}
 .chip{font-size:12.5px;padding:4px 9px;border-radius:99px;background:var(--panel)}
 .method{border-top:1px solid var(--rule);margin-top:10px;padding-top:14px;font-size:12.5px;color:var(--muted);display:grid;gap:6px}
 .foot{border-top:1px solid var(--rule)}
@@ -949,6 +963,15 @@ section.blk h3 small{font-weight:500;letter-spacing:.04em;text-transform:none}
       <div class="results" id="results" hidden></div>
     </div>
   </div>
+  <div class="diet" id="diet" role="group" aria-label="Dietary choices">
+    <span class="diet-l">Dietary</span>
+    <button type="button" data-d="0" aria-pressed="false">Vegan</button>
+    <button type="button" data-d="1" aria-pressed="false">Vegetarian</button>
+    <button type="button" data-d="2" aria-pressed="false">Gluten free</button>
+    <button type="button" data-d="3" aria-pressed="false">Halal</button>
+    <label class="diet-ded"><input type="checkbox" id="dDed"> Dedicated only</label>
+    <span class="diet-n" id="dietN" aria-live="polite"></span>
+  </div>
 </div></nav>
 
 <main class="app"><div class="wrap">
@@ -993,6 +1016,7 @@ section.blk h3 small{font-weight:500;letter-spacing:.04em;text-transform:none}
 <script>window.DM_TILES=true;</script>
 <script src="/dish-groups.js"></script>
 <script src="/dm.js"></script>
+<script src="/diet.js" onerror="void 0"></script>
 <script src="/world-topo.js"></script>
 <script src="/partner/map-trends.js" onerror="void 0"></script>
 <script>if(window.DM_TRENDS){window.DM.markets.forEach(function(m){if(DM_TRENDS[m.id])m.qs=DM_TRENDS[m.id]})}</script>
@@ -1097,7 +1121,14 @@ var areaLayer=L.layerGroup().addTo(map);
 var markers={}, selected=null;
 function size(v){return v.m>=8?20:v.m>=3?16:13}
 function pinIcon(v,sel){var s=size(v);return L.divIcon({className:'dm-pin '+(v.t==='L'?'is-located':'is-approx')+(sel?' is-sel':''),html:'<i></i>',iconSize:[s,s]})}
-function passCourse(v){var f=filt();return f.g?DG.count(v,f.g)>0:(!f.c||(v.cs&&v.cs[f.c]))}
+/* Dietary toggles (28 Nov 2026): diet.js scores every venue 0, 1 (good options) or 2 (dedicated) for vegan, vegetarian,
+   gluten free and halal, with sources. Several toggles together mean a venue must fit all of them. */
+var DIET=(window.DM_DIET&&window.DM_DIET.v)||{}, DNAME=['Vegan','Vegetarian','Gluten free','Halal'], DLONG=[['Fully vegan','Good vegan options'],['Fully vegetarian','Good vegetarian options'],['Gluten free kitchen or Coeliac UK accredited','Good gluten free options'],['Fully halal','Halal options']];
+var dSel=[], dDed=document.getElementById('dDed');
+function dietOn(){return dSel.length>0}
+function passDiet(v){if(!dSel.length)return true;var r=DIET[v.i];if(!r)return false;var min=dDed.checked?2:1;for(var i=0;i<dSel.length;i++)if((r[dSel[i]]||0)<min)return false;return true}
+function dietLabel(){return dSel.map(function(d){return DNAME[d]}).join(' + ')+(dDed.checked?' (dedicated)':'')}
+function passCourse(v){var f=filt();return (f.g?DG.count(v,f.g)>0:(!f.c||(v.cs&&v.cs[f.c])))&&passDiet(v)}
 function buildPins(){
   cluster.clearLayers(); markers={};
   var showA=document.getElementById('fApprox').checked, list=[];
@@ -1159,6 +1190,18 @@ map.on('zoomend moveend',drawLabels);
 ['fApprox','fArea'].forEach(function(id){document.getElementById(id).addEventListener('change',function(){buildPins();buildAreas()})});
 function refilter(){buildPins();buildAreas();renderCurrent();try{var q=new URLSearchParams(location.search);fDish.value?q.set('dish',fDish.value):q.delete('dish');var qs=q.toString();history.replaceState(history.state,'',location.pathname+(qs?'?'+qs:'')+location.hash)}catch(e){}}
 fCourse.addEventListener('change',function(){if(fCourse.value)fDish.value='';refilter()});
+(function(){
+  var box=document.getElementById('diet'); if(!box)return;
+  if(!Object.keys(DIET).length){box.hidden=true;return}
+  function count(){var n=0;D.venues.forEach(function(v){if(dietOn()&&passDiet(v)&&v.la!=null)n++});document.getElementById('dietN').textContent=dietOn()?fmt(n)+' on the map':''}
+  function sync(){[].slice.call(box.querySelectorAll('button')).forEach(function(b){b.setAttribute('aria-pressed',dSel.indexOf(+b.dataset.d)>=0?'true':'false')});
+    try{var q=new URLSearchParams(location.search);dSel.length?q.set('diet',dSel.map(function(d){return ['vegan','vegetarian','gluten-free','halal'][d]}).join(',')):q.delete('diet');dDed.checked?q.set('dedicated','1'):q.delete('dedicated');var qs=q.toString();history.replaceState(history.state,'',location.pathname+(qs?'?'+qs:'')+location.hash)}catch(e){}
+    count()}
+  try{var p=new URLSearchParams(location.search);(p.get('diet')||'').split(',').forEach(function(x){var i=['vegan','vegetarian','gluten-free','halal'].indexOf(x);if(i>=0)dSel.push(i)});dDed.checked=p.get('dedicated')==='1'}catch(e){}
+  box.addEventListener('click',function(e){var b=e.target.closest('button[data-d]');if(!b)return;var d=+b.dataset.d,i=dSel.indexOf(d);if(i>=0)dSel.splice(i,1);else dSel.push(d);sync();refilter()});
+  dDed.addEventListener('change',function(){sync();refilter()});
+  sync(); if(dSel.length)setTimeout(refilter,0);
+})();
 fDish.addEventListener('change',function(){if(fDish.value)fCourse.value='';refilter()});
 
 function quant(arr,q){var a=arr.slice().sort(function(x,y){return x-y});var i=Math.min(a.length-1,Math.max(0,Math.round(q*(a.length-1))));return a[i]}
@@ -1236,9 +1279,9 @@ function marketHTML(m){
   }
   if(m.to)h+=sparkline(m);
   var top;
-  if(F.label){
+  if(F.label||dietOn()){
     /* A course or dish is picked: rank this market's venues by their mentions for it, not the overall order. */
-    top=D.venues.filter(function(v){return inMk(v,m)&&fval(v,F)>0}).sort(function(a,b){
+    top=D.venues.filter(function(v){return inMk(v,m)&&fval(v,F)>0&&passDiet(v)}).sort(function(a,b){
       return fval(b,F)-fval(a,F)||(b.m||0)-(a.m||0)||(b.g||0)-(a.g||0)||a.n.localeCompare(b.n)}).slice(0,10);
   }else{
     top=(m.top||[]).map(function(id){return VN[id]}).filter(Boolean);
@@ -1246,7 +1289,7 @@ function marketHTML(m){
   if(top.length){
     var _den=0; D.venues.forEach(function(x){if(inMk(x,m))_den+=fval(x,F)});
     var _sv=function(x){return fval(x,F)}, _top=top.length?_sv(top[0]):0;
-    h+='<section class="blk"><h3>Most named venues <small>share of '+(F.label?esc(F.label.toLowerCase())+' ':'')+'mentions in '+esc(m.n)+'</small></h3><ol class="rank">'+top.map(function(v){
+    h+=(dietOn()?'<p class="note diet-note">Showing places that fit: <b>'+esc(dietLabel())+'</b>. '+(top.length?'':'None found here yet. ')+'Based on Dream Menu interviews, the venue\'s own information and dietary guides and reviews; always check with the venue.</p>':'')+'<section class="blk"><h3>Most named venues <small>share of '+(F.label?esc(F.label.toLowerCase())+' ':'')+'mentions in '+esc(m.n)+'</small></h3><ol class="rank">'+top.map(function(v){
       var sub=[v.tw||v.c,m.k==='city'?'':(v.co!=='United Kingdom'?v.co:'')].filter(Boolean).join(', ');
       return '<li><button type="button" data-v="'+esc(v.i)+'"><i class="dot '+v.t+'" title="'+esc(PREC[v.p]||'')+'"></i><span class="nm">'+esc(v.n)+(sub?'<span class="sub">'+esc(sub)+(v.s==='closed'?' · closed':'')+'</span>':'')+'</span><span class="n"><span class="rkb" aria-hidden="true"><s style="width:'+(_top?Math.max(3,_sv(v)/_top*100):0).toFixed(0)+'%"></s></span>'+(_den?pctS(_sv(v)/_den*100):'')+'</span></button></li>'}).join('')+'</ol></section>';
   }
@@ -1262,6 +1305,14 @@ function marketHTML(m){
   h+='<div class="method"><div><i class="dot L"></i> Address confirmed: located from a verified address or postcode.</div><div><i class="dot A"></i> Approximate: placed on the right street, in the right neighbourhood or town from the guest\'s own words or venue research.</div><div><i class="dot U"></i> Not yet pinned: counted in its city or country until an address is confirmed.</div></div>';
   return h;
 }
+function dietHTML(v){
+  var r=DIET[v.i]; if(!r)return '';
+  var tags=[0,1,2,3].filter(function(d){return r[d]>0}); if(!tags.length)return '';
+  if(r[0]===2)tags=tags.filter(function(d){return d!==1});   /* fully vegan says it all */
+  var src=(r[4]||[]).map(function(x){return '<a href="'+esc(x[2])+'" target="_blank" rel="noopener">'+esc(x[1])+'</a>'}).filter(function(x,i,a){return a.indexOf(x)===i}).slice(0,4).join(' · ');
+  return '<section class="blk"><h3>Dietary</h3><div class="dtags">'+tags.map(function(d){return '<span class="dtag'+(r[d]===2?' ded':'')+'">'+esc(DLONG[d][r[d]===2?0:1])+'</span>'}).join('')+'</div>'+
+    (r[5]?'<p class="note">'+esc(r[5])+'</p>':'')+(src?'<p class="dsrc">Sources: '+src+'</p>':'')+'<p class="dsrc">Always confirm allergies and dietary needs with the venue.</p></section>';
+}
 function venueHTML(v){
   var m=MK[state.market], where=PREC[v.p]||'';
   var place=[v.tw,v.c,v.na&&v.na!==v.c?v.na:'',v.co].filter(function(x,i,a){return x&&a.indexOf(x)===i}).join(', ');
@@ -1269,7 +1320,7 @@ function venueHTML(v){
     '<div class="kind"><span class="eyebrow">'+esc(v.y==='chain'?'Chain':v.y==='producer'?'Producer':v.y==='area'?'Area':'Venue')+'</span>'+(v.s==='closed'?'<span class="badge closed">Closed</span>':'')+(v.u?'<span class="badge early">Needs checking</span>':'')+'</div>'+
     '<h2>'+esc(v.n)+'</h2><p class="lede">'+esc(place||'Location not yet known')+'</p>'+
     '<div class="where"><i class="dot '+v.t+'" style="margin-top:4px;flex:none"></i><div><b>'+esc(where)+'</b>'+(v.ad?'<br>'+esc(v.ad):'')+(v.no?'<br><span style="color:var(--muted)">'+esc(v.no)+'</span>':'')+(v.su?'<br><a href="'+esc(v.su)+'" target="_blank" rel="noopener">Source for this location</a>':'')+'</div></div>'+
-    awardsForVenueHTML(v)+
+    dietHTML(v)+awardsForVenueHTML(v)+
     (v.m?venueShares(v)
         :'<p class="note"><b>On the Dream Menu list.</b> A place Dream Menu has saved; no guest has named it in an interview yet.</p>');
   if(v.cs&&Object.keys(v.cs).length){h+='<section class="blk"><h3>Named for</h3><ol class="menu">'+Object.keys(COURSE).filter(function(k){return v.cs[k]}).map(function(k){return '<li><span class="dish">'+COURSE[k]+'</span><span class="dots"></span><span class="price">'+pctS(v.cs[k]/(v.m||1)*100)+'</span></li>'}).join('')+'</ol></section>'}
@@ -1340,7 +1391,7 @@ function search(){
     as.sort(function(a,b){return (a.n.toLowerCase().indexOf(s)===0?0:1)-(b.n.toLowerCase().indexOf(s)===0?0:1)||a.t-b.t});as=as.slice(0,6)}
   if(!ms.length&&!vs.length&&!as.length){res.innerHTML='<div style="padding:10px;font-size:13px;color:var(--muted)">No venue or place matches "'+esc(q.value)+'".</div>';res.hidden=false;return}
   res.innerHTML=ms.map(function(m){return '<button type="button" data-m="'+esc(m.id)+'"><span>'+esc(m.n)+(m.k==='city'?', '+esc(m.co):'')+'</span><small>'+KIND[m.k]+'</small></button>'}).join('')+
-    vs.map(function(v){return '<button type="button" data-v="'+esc(v.i)+'"><span>'+esc(v.n)+'</span><small>'+esc(v.c||v.co||'Venue')+'</small></button>'}).join('')+
+    vs.map(function(v){var r=DIET[v.i],b=r?[0,1,2,3].filter(function(d){return r[d]>0&&!(d===1&&r[0]===2)}).map(function(d){return '<i class="dmini'+(r[d]===2?' ded':'')+'">'+['VG','V','GF','H'][d]+'</i>'}).join(''):'';return '<button type="button" data-v="'+esc(v.i)+'"><span>'+esc(v.n)+b+'</span><small>'+esc(v.c||v.co||'Venue')+'</small></button>'}).join('')+
     as.map(function(a){return '<button type="button" data-a="'+esc(a.i)+'"><span><i class="mk '+a.g+'"></i> '+esc(a.n)+'</span><small>'+esc(a.c)+' · award</small></button>'}).join('');
   res.hidden=false;
 }

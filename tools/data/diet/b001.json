@@ -1,0 +1,392 @@
+[
+{
+"i": "bread-butter-gb",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "No address given; several UK venues share this name, could not identify",
+"closed": false
+},
+{
+"i": "casa-italian-kitchen-x",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "No dietary evidence found online",
+"closed": false
+},
+{
+"i": "chez-jules-x",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Only generic listings mention vegan or GF choices",
+"closed": false
+},
+{
+"i": "dishoom-x",
+"vg": 1,
+"v": 1,
+"gf": 1,
+"h": 1,
+"src": [
+{
+"d": "vg",
+"t": "Dishoom Glasgow vegan page",
+"u": "https://www.dishoom.com/glasgow/vegan-restaurant-glasgow/"
+},
+{
+"d": "v",
+"t": "Dishoom Glasgow vegetarian page",
+"u": "https://www.dishoom.com/glasgow/vegetarian-restaurant-glasgow/"
+},
+{
+"d": "gf",
+"t": "Dishoom gluten allergy menu",
+"u": "https://dishoom.com/menu/gluten-allergy-main"
+},
+{
+"d": "h",
+"t": "Dishoom Glasgow halal page",
+"u": "https://www.dishoom.com/glasgow/halal-restaurant-glasgow/"
+}
+],
+"note": "Separate vegan menu, GF menu; lamb, chicken, turkey halal certified",
+"closed": false
+},
+{
+"i": "fallachan-kitchen-x",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Chef's table tasting menu, no clear dietary evidence",
+"closed": false
+},
+{
+"i": "mowgli-street-food-glasgow-x",
+"vg": 1,
+"v": 1,
+"gf": 1,
+"h": 2,
+"src": [
+{
+"d": "vg",
+"t": "Mowgli Glasgow FAQ, vegan menu",
+"u": "https://www.mowglistreetfood.com/restaurants/glasgow"
+},
+{
+"d": "v",
+"t": "Mowgli Glasgow FAQ",
+"u": "https://www.mowglistreetfood.com/restaurants/glasgow"
+},
+{
+"d": "gf",
+"t": "Atly celiac friendly",
+"u": "https://www.atly.com/gluten-free/location/MowgliStreetFood1"
+},
+{
+"d": "gf",
+"t": "Find Me Gluten Free",
+"u": "https://www.findmeglutenfree.com/biz/mowgli-street-food/5095072477085696"
+},
+{
+"d": "h",
+"t": "Zabihah fully halal",
+"u": "https://www.zabihah.com/restaurants/08ddb9ad-c668-4e75-8061-e202e1e8546f/mowgli-street-food-glasgow-glasgow-city"
+}
+],
+"note": "Vegan and gluten friendly menus; Zabihah lists all meat halal",
+"closed": false
+},
+{
+"i": "paesano-pizza-west-end-x",
+"vg": 1,
+"v": 1,
+"gf": 0,
+"h": 0,
+"src": [
+{
+"d": "vg",
+"t": "HappyCow Paesano Glasgow",
+"u": "https://www.happycow.net/reviews/paesano-pizza-glasgow-123396"
+},
+{
+"d": "v",
+"t": "HappyCow Paesano Glasgow",
+"u": "https://www.happycow.net/reviews/paesano-pizza-glasgow-123396"
+}
+],
+"note": "Vegan marinara and weekly vegan special; no vegan cheese",
+"closed": false
+},
+{
+"i": "sabzi-edinburgh",
+"vg": 1,
+"v": 1,
+"gf": 0,
+"h": 0,
+"src": [
+{
+"d": "vg",
+"t": "HappyCow Sabzi Edinburgh",
+"u": "https://www.happycow.net/reviews/sabzi-edinburgh-234511"
+},
+{
+"d": "vg",
+"t": "Spinach guide, very vegan-friendly",
+"u": "https://spinach.guide/venues/sabzi-69787/"
+},
+{
+"d": "v",
+"t": "HappyCow Sabzi Edinburgh",
+"u": "https://www.happycow.net/reviews/sabzi-edinburgh-234511"
+}
+],
+"note": "Punjabi street food in Leith with well-reviewed vegan dishes",
+"closed": false
+},
+{
+"i": "brett-x",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Only generic vegan/GF mentions, one unverified Atly review",
+"closed": false
+},
+{
+"i": "el-jefes-x",
+"vg": 1,
+"v": 1,
+"gf": 1,
+"h": 0,
+"src": [
+{
+"d": "gf",
+"t": "Atly El Jefe's, separate GF menu",
+"u": "https://www.atly.com/gluten-free/location/El-Jefe%E2%80%99s"
+},
+{
+"d": "vg",
+"t": "Atly review, separate vegan menu",
+"u": "https://www.atly.com/gluten-free/location/El-Jefe%E2%80%99s"
+},
+{
+"d": "v",
+"t": "Atly review, separate vegetarian menu",
+"u": "https://www.atly.com/gluten-free/location/El-Jefe%E2%80%99s"
+}
+],
+"note": "Separate gluten free, vegan and vegetarian menu reported",
+"closed": false
+},
+{
+"i": "el-santo-bar-and-restaurant-x",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Mixed coeliac reviews; halal only a listing tag",
+"closed": false
+},
+{
+"i": "hey-palu-x",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "No dietary evidence found online",
+"closed": false
+},
+{
+"i": "ramen-dayo-x",
+"vg": 1,
+"v": 1,
+"gf": 0,
+"h": 0,
+"src": [
+{
+"d": "vg",
+"t": "HappyCow Ramen Dayo",
+"u": "https://happycow.net/reviews/ramen-dayo-glasgow-340044"
+},
+{
+"d": "v",
+"t": "HappyCow Ramen Dayo",
+"u": "https://happycow.net/reviews/ramen-dayo-glasgow-340044"
+}
+],
+"note": "Clearly labelled vegan ramen, katsu and gyoza",
+"closed": false
+},
+{
+"i": "the-gannet-x",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Atly says accommodating only, some cross-contamination risk",
+"closed": false
+},
+{
+"i": "elements-x",
+"vg": 1,
+"v": 1,
+"gf": 0,
+"h": 0,
+"src": [
+{
+"d": "vg",
+"t": "HappyCow Bearsden, full vegan tasting menu",
+"u": "https://www.happycow.net/europe/scotland/bearsden/print"
+},
+{
+"d": "vg",
+"t": "Spinach guide",
+"u": "https://spinach.guide/venues/elements-71245/"
+},
+{
+"d": "v",
+"t": "Michelin Guide, vegetarian menus",
+"u": "https://guide.michelin.com/en/glasgow-city/glasgow/restaurant/elements-1212493"
+}
+],
+"note": "Full vegan and vegetarian tasting menus",
+"closed": false
+},
+{
+"i": "gleneagles-x",
+"vg": 0,
+"v": 0,
+"gf": 1,
+"h": 0,
+"src": [
+{
+"d": "gf",
+"t": "The Courier, Dormy review, separate GF prep",
+"u": "https://www.thecourier.co.uk/fp/lifestyle/food-drink/restaurant-reviews/4899112/restaurant-review-dormy-gleneagles-hotel/"
+}
+],
+"note": "Dormy has separate gluten free prep area and GF pizza",
+"closed": false
+},
+{
+"i": "non-viet-restaurant-x",
+"vg": 1,
+"v": 1,
+"gf": 0,
+"h": 1,
+"src": [
+{
+"d": "vg",
+"t": "Spinach guide, outstanding for vegans",
+"u": "https://spinach.guide/venues/non-viet-restaurant-71397/"
+},
+{
+"d": "v",
+"t": "Spinach guide",
+"u": "https://spinach.guide/venues/non-viet-restaurant-71397/"
+},
+{
+"d": "h",
+"t": "Deliveroo menu, halal-labelled items",
+"u": "https://deliveroo.co.uk/menu/Glasgow/glasgow-city-centre/non-viet-sauchiehall-street"
+}
+],
+"note": "Vegan menu; halal chicken and prawn labelled, pork also served",
+"closed": false
+},
+{
+"i": "the-caravan-shop-x",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Wine bar, no dietary evidence found",
+"closed": false
+},
+{
+"i": "the-clarence-glasgow-x",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Gastropub, no dietary evidence found",
+"closed": false
+},
+{
+"i": "west-side-tavern-x",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Only generic listing tags for vegan and GF",
+"closed": false
+},
+{
+"i": "battlefield-rest-x",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "GF pizza offered but no coeliac-safety evidence; limited vegan",
+"closed": false
+},
+{
+"i": "gaga-kitchen-bar-x",
+"vg": 1,
+"v": 1,
+"gf": 0,
+"h": 0,
+"src": [
+{
+"d": "vg",
+"t": "Spinach guide, outstanding for vegans",
+"u": "https://spinach.guide/venues/gaga-kitchen-bar-70165/"
+},
+{
+"d": "v",
+"t": "Spinach guide",
+"u": "https://spinach.guide/venues/gaga-kitchen-bar-70165/"
+}
+],
+"note": "Many clearly marked vegan dishes",
+"closed": false
+},
+{
+"i": "grosso-x",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "No dietary evidence found online",
+"closed": false
+},
+{
+"i": "ho-lee-fook-x",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Rated poor for vegan options; no other evidence",
+"closed": false
+}
+]

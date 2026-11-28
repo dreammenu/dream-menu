@@ -298,3 +298,9 @@ Counts for dishes the site tracks come from `partner-data.js`, so they match the
   - Home, dish pages (`/trends/<dish>`), State of the Menu and Specials: `tools/build_gate.py` writes their /open/ copies too (`chart_pages()`), and `middleware.js` (`CHARTPAGE`) serves those copies to signed-out visitors, so the figures never reach their browser. Rerun `build_gate.py` after any rebuild of those pages (it is already last in the pipeline).
   - Left open on purpose, as foodie tools rather than analysis: the venue map, rankings, city, area and venue pages, Build your dream menu, Check my menu, and the dream menu card at the top of the home page.
 - **Icons and figures**: `dm-visual.js` / `dm-visual.css` (added to every page by `tools/build_nav.py`, `VIS_TAGS`) put one set of Dream Menu line icons on the figures band, the dream menu card, course cards, finding cards, fact tiles and "Use it to" boxes, count figures up as they come into view, and style the partner placeholders. Icons are matched by the words on the page, so new cards pick them up without a rebuild.
+
+## Added 28 November 2026: dietary toggles on the map
+
+- The map has Vegan, Vegetarian, Gluten free and Halal toggles plus "Dedicated only", and each venue panel shows its dietary labels with sources. Search results carry small VG / V / GF / H tags.
+- Data: `tools/data/diet/*.json`, compiled by `tools/build_diet.py` into `diet.js`. Scores per diet: 2 dedicated (fully vegan or vegetarian, 100% gluten free or Coeliac UK accredited, fully halal), 1 good options, 0 no clear evidence. The method is in `tools/data/diet/RULES.md`; every score needs a source URL. `own.json` holds Dream Menu interview evidence and curated lists; `b###.json` are the venue-by-venue web checks.
+- Venues are checked most-named first; `tools/data/diet/todo.txt` lists those not yet checked (written by build_diet.py). Web checks are capped at about 200 searches per working session.

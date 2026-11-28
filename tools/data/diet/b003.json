@@ -1,0 +1,425 @@
+[
+{
+"i": "the-malletsheugh-x",
+"vg": 1,
+"v": 1,
+"gf": 0,
+"h": 0,
+"src": [
+{
+"d": "vg",
+"t": "HappyCow: separate vegan menu",
+"u": "https://logs.happycow.net/europe/scotland/newton_mearns/print"
+},
+{
+"d": "v",
+"t": "HappyCow: separate vegan menu",
+"u": "https://logs.happycow.net/europe/scotland/newton_mearns/print"
+}
+],
+"note": "Separate vegan menu listed on HappyCow; GF and halal unclear.",
+"closed": false
+},
+{
+"i": "ting-thai-caravan-glasgow",
+"vg": 1,
+"v": 1,
+"gf": 0,
+"h": 0,
+"src": [
+{
+"d": "vg",
+"t": "Deliveroo Byres Road: vegan mains section",
+"u": "https://deliveroo.co.uk/menu/glasgow/university-of-glasgow/ting-thai-caravan-byers-road"
+},
+{
+"d": "v",
+"t": "Glasgow Times review: GF and vegan options",
+"u": "https://www.eveningtimes.co.uk/lifestyle/lifestyle/23668719.ting-thai-caravan-glasgow-quick-cool-well-priced/"
+}
+],
+"note": "Dedicated vegan mains section; GF dishes marked but no coeliac evidence.",
+"closed": false
+},
+{
+"i": "cafe-gandolfi-x",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Only generic diet tags and GF on request found.",
+"closed": false
+},
+{
+"i": "cail-bruich-x",
+"vg": 0,
+"v": 1,
+"gf": 1,
+"h": 0,
+"src": [
+{
+"d": "v",
+"t": "Dish Cult vegetarian restaurants Glasgow list",
+"u": "https://www.dishcult.com/articles/vegetarian-restaurants-glasgow"
+},
+{
+"d": "gf",
+"t": "Atly: GF guests well catered",
+"u": "https://www.atly.com/gluten-free/location/CailBruich"
+},
+{
+"d": "gf",
+"t": "Secret Glasgow: gluten-free tasting menu",
+"u": "https://secretglasgow.com/cail-bruich-glasgow-chef-lorna-mcnee/"
+}
+],
+"note": "Michelin star; gluten-free tasting menu offered; vegetarian guide listing.",
+"closed": false
+},
+{
+"i": "chateau-x-steakhouse-glasgow-west-end-x",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Steakhouse; only generic OpenTable diet tags found.",
+"closed": false
+},
+{
+"i": "crabshakk-botanics-x",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "No dietary evidence found.",
+"closed": false
+},
+{
+"i": "daddy-marmalades-x",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "No dietary evidence found.",
+"closed": false
+},
+{
+"i": "devil-of-brooklyn-x",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "No dietary evidence found.",
+"closed": false
+},
+{
+"i": "eight-coffee-co-x",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "No dietary evidence found.",
+"closed": false
+},
+{
+"i": "fazenda-edinburgh",
+"vg": 1,
+"v": 1,
+"gf": 0,
+"h": 1,
+"src": [
+{
+"d": "h",
+"t": "Fazenda site: halal selection with 48h notice",
+"u": "https://www.fazenda.co.uk/blog/plant-based-south-american-flavour-meatless-menu"
+},
+{
+"d": "vg",
+"t": "Fazenda blog: plant-based meatless menu",
+"u": "https://www.fazenda.co.uk/blog/plant-based-south-american-flavour-meatless-menu"
+},
+{
+"d": "v",
+"t": "Fazenda blog: plant-based meatless menu",
+"u": "https://www.fazenda.co.uk/blog/plant-based-south-american-flavour-meatless-menu"
+}
+],
+"note": "Halal selection pre-booked 48 hours ahead; plant-based menu offered.",
+"closed": false
+},
+{
+"i": "finsbay-flatiron-glasgow",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "No dietary evidence found for this site.",
+"closed": false
+},
+{
+"i": "heytea-byres-road-x",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Bubble tea shop; no dietary evidence found.",
+"closed": false
+},
+{
+"i": "kyloe-x",
+"vg": 0,
+"v": 0,
+"gf": 1,
+"h": 0,
+"src": [
+{
+"d": "gf",
+"t": "Find Me Gluten Free: separate GF menu, GF bread",
+"u": "https://www.findmeglutenfree.com/biz/kyloe/5135720538439680"
+},
+{
+"d": "gf",
+"t": "OpenTable review: fab for gluten free",
+"u": "https://www.opentable.com/restaurant/profile/87283/reserve?rid=87283"
+}
+],
+"note": "GF menu praised; Find Me Gluten Free lists it closed, check status.",
+"closed": false
+},
+{
+"i": "la-masa-x",
+"vg": 0,
+"v": 0,
+"gf": 1,
+"h": 0,
+"src": [
+{
+"d": "gf",
+"t": "Atly: celiac friendly",
+"u": "https://www.atly.com/gluten-free/location/LaMasaTacoBar"
+}
+],
+"note": "Rated celiac friendly on Atly.",
+"closed": false
+},
+{
+"i": "little-capo-edinburgh",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "No clear dietary evidence found.",
+"closed": false
+},
+{
+"i": "madurai-x",
+"vg": 1,
+"v": 1,
+"gf": 2,
+"h": 0,
+"src": [
+{
+"d": "gf",
+"t": "Atly: 100% GF, Coeliac UK certified",
+"u": "https://www.atly.com/gluten-free/location/Madurai"
+},
+{
+"d": "gf",
+"t": "First Table: Coeliac UK accreditation",
+"u": "https://www.firsttable.co.uk/glasgow/glasgow-city-centre/madurai"
+},
+{
+"d": "vg",
+"t": "OpenTable: dedicated vegetarian/vegan section",
+"u": "https://opentable.ca/r/madurai-glasgow"
+},
+{
+"d": "v",
+"t": "OpenTable: dedicated vegetarian/vegan section",
+"u": "https://opentable.ca/r/madurai-glasgow"
+}
+],
+"note": "Fully gluten-free South Indian, Coeliac UK accredited; vegan section.",
+"closed": false
+},
+{
+"i": "maggie-s-grill-aberdeen",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "No clear dietary evidence; call ahead advised.",
+"closed": false
+},
+{
+"i": "maison-by-glaschu-x",
+"vg": 1,
+"v": 1,
+"gf": 0,
+"h": 0,
+"src": [
+{
+"d": "vg",
+"t": "Spinach guide: vegan menu, very vegan-friendly",
+"u": "https://spinach.guide/venues/maison-by-glaschu-71297/"
+},
+{
+"d": "v",
+"t": "Spinach guide: vegan menu",
+"u": "https://spinach.guide/venues/maison-by-glaschu-71297/"
+}
+],
+"note": "Rated very vegan-friendly with a vegan menu.",
+"closed": false
+},
+{
+"i": "makars-mash-bar-x",
+"vg": 1,
+"v": 1,
+"gf": 1,
+"h": 0,
+"src": [
+{
+"d": "vg",
+"t": "HappyCow: vegan haggis, several vegan mashes",
+"u": "https://www.happycow.net/reviews/makars-mash-bar-edinburgh-367456"
+},
+{
+"d": "v",
+"t": "HappyCow listing",
+"u": "https://www.happycow.net/reviews/makars-mash-bar-edinburgh-367456"
+},
+{
+"d": "gf",
+"t": "Atly: celiac friendly, most menu GF",
+"u": "https://www.atly.com/gluten-free/location/Makars-Mash-Bar-Edinburgh"
+}
+],
+"note": "Celiac friendly with most of menu GF; good vegan choices.",
+"closed": false
+},
+{
+"i": "malaga-tapas-bearsden-x",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "No clear dietary evidence found.",
+"closed": false
+},
+{
+"i": "mono-x",
+"vg": 2,
+"v": 2,
+"gf": 1,
+"h": 0,
+"src": [
+{
+"d": "vg",
+"t": "HappyCow: fully vegan cafe bar",
+"u": "https://www.happycow.net/reviews/mono-glasgow-4274"
+},
+{
+"d": "v",
+"t": "Time Out: vegan cafe-bar",
+"u": "https://www.timeout.com/glasgow/restaurants-and-cafes/mono"
+},
+{
+"d": "gf",
+"t": "Scotsman review: gluten and dairy free feast",
+"u": "https://foodanddrink.scotsman.com/food/mono-cafe-bar-glasgow-review/"
+},
+{
+"d": "gf",
+"t": "HappyCow reviews: GF menu and options",
+"u": "https://logs.happycow.net/reviews/mono-glasgow-4274?page=12"
+}
+],
+"note": "Fully vegan cafe bar with good gluten-free options.",
+"closed": false
+},
+{
+"i": "mother-india-restaurant-x",
+"vg": 0,
+"v": 1,
+"gf": 0,
+"h": 2,
+"src": [
+{
+"d": "h",
+"t": "Zabihah: fully halal, certificate on site",
+"u": "https://www.zabihah.com/restaurants/ca175d6f-7767-11ef-95ae-6045bdeb9f57/mother-india-glasgow-glasgow-city"
+},
+{
+"d": "v",
+"t": "Mother India menu: vegetarian section",
+"u": "https://www.motherindia.co.uk/wp-content/uploads/2024/04/Mother-India-Cellar-Menu-2024.pdf"
+}
+],
+"note": "Zabihah lists it fully halal certified; vegetarian menu section.",
+"closed": false
+},
+{
+"i": "nippon-kitchen-glasgow",
+"vg": 1,
+"v": 1,
+"gf": 1,
+"h": 0,
+"src": [
+{
+"d": "vg",
+"t": "HappyCow: separate two-page vegan menu",
+"u": "https://www.happycow.net/reviews/nippon-kitchen-glasgow-83103"
+},
+{
+"d": "v",
+"t": "HappyCow listing",
+"u": "https://logs.happycow.net/reviews/nippon-kitchen-glasgow-83103"
+},
+{
+"d": "gf",
+"t": "Find Me Gluten Free: separate GF menu",
+"u": "https://www.findmeglutenfree.com/biz/nippon-kitchen/6108014042546176"
+},
+{
+"d": "gf",
+"t": "Atly: dedicated GF menu, GF soy sauce",
+"u": "https://www.atly.com/gluten-free/location/NipponKitchen"
+}
+],
+"note": "Separate vegan and gluten-free menus; some cross-contact risk.",
+"closed": false
+},
+{
+"i": "noodles-and-dumplings-x",
+"vg": 1,
+"v": 1,
+"gf": 0,
+"h": 0,
+"src": [
+{
+"d": "vg",
+"t": "Spinach guide: vegan menu, outstanding for vegans",
+"u": "https://spinach.guide/venues/noodles-and-dumplings-234909/"
+},
+{
+"d": "v",
+"t": "Spinach guide: vegan menu",
+"u": "https://spinach.guide/venues/noodles-and-dumplings-234909/"
+}
+],
+"note": "Clearly marked vegan menu rated outstanding for vegans.",
+"closed": false
+}
+]

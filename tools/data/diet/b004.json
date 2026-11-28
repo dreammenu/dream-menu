@@ -1,0 +1,432 @@
+[
+{
+"i": "aroma-coffee-kitchen-x",
+"vg": 0,
+"v": 0,
+"gf": 1,
+"h": 0,
+"src": [
+{
+"d": "gf",
+"t": "Find Me Gluten Free: all batter GF, very safe rating",
+"u": "https://www.findmeglutenfree.com/biz/aroma/5112331615469568"
+}
+],
+"note": "Coeliac reviewers praise GF batter, pancakes and cakes.",
+"closed": false
+},
+{
+"i": "cibo-x",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "No clear dietary evidence found.",
+"closed": false
+},
+{
+"i": "cafe-andaluz-x",
+"vg": 1,
+"v": 1,
+"gf": 1,
+"h": 0,
+"src": [
+{
+"d": "vg",
+"t": "HappyCow: separate vegan menu on request",
+"u": "https://stats.happycow.net/reviews/cafe-andaluz-glasgow-387648"
+},
+{
+"d": "v",
+"t": "HappyCow: separate vegan menu on request",
+"u": "https://stats.happycow.net/reviews/cafe-andaluz-glasgow-387648"
+},
+{
+"d": "gf",
+"t": "Atly: celiac friendly, GF options marked",
+"u": "https://www.atly.com/gluten-free/location/CafeAndaluz2"
+}
+],
+"note": "Separate vegan menu on request; GF tapas marked, staff aware.",
+"closed": false
+},
+{
+"i": "chaophraya-x",
+"vg": 1,
+"v": 1,
+"gf": 1,
+"h": 0,
+"src": [
+{
+"d": "vg",
+"t": "Chaophraya: separate vegan and GF menus",
+"u": "https://chaophraya.co.uk/blog/new-menu"
+},
+{
+"d": "v",
+"t": "Chaophraya: separate vegan and GF menus",
+"u": "https://chaophraya.co.uk/blog/new-menu"
+},
+{
+"d": "gf",
+"t": "Find Me Gluten Free: separate GF menu",
+"u": "https://www.findmeglutenfree.com/biz/chaophraya/5841094177325056/reviews/5434435500113920"
+}
+],
+"note": "Separate vegan and GF menus. Halal-friendly dishes but not certified.",
+"closed": false
+},
+{
+"i": "fin-grape-x",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Seafood restaurant; no clear dietary evidence found.",
+"closed": false
+},
+{
+"i": "frank-s-pizzeria-x",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "No clear dietary evidence found.",
+"closed": false
+},
+{
+"i": "l-escargot-bleu-edinburgh",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Meat-focused French bistro; only weak GF mentions.",
+"closed": false
+},
+{
+"i": "lychee-oriental-x",
+"vg": 1,
+"v": 1,
+"gf": 1,
+"h": 0,
+"src": [
+{
+"d": "gf",
+"t": "Coeliac Sanctuary: GF menu available",
+"u": "https://www.coeliacsanctuary.co.uk/wheretoeat/glasgow/glasgow/lychee-oriental"
+},
+{
+"d": "gf",
+"t": "Dish Cult: exceptional gluten-free menu",
+"u": "https://www.dishcult.com/articles/dish-cult-dines-sampling-glasgows-best-chinese-food-at-lychee-oriental"
+},
+{
+"d": "vg",
+"t": "Dish Cult: vegan and gluten-free menu on offer",
+"u": "https://dishcult.com/articles/scotland/vegetarian-restaurants-glasgow"
+},
+{
+"d": "v",
+"t": "Dish Cult vegetarian Glasgow list",
+"u": "https://dishcult.com/articles/scotland/vegetarian-restaurants-glasgow"
+}
+],
+"note": "Dedicated GF menu praised; vegan menu also offered.",
+"closed": false
+},
+{
+"i": "mcdonald-s-x",
+"vg": 1,
+"v": 1,
+"gf": 0,
+"h": 0,
+"src": [
+{
+"d": "vg",
+"t": "McDonald's UK: McPlant Vegetarian Society vegan, cooked separately",
+"u": "https://mcdonalds.com/gb/en-gb/newsroom/article/mcplant.html"
+},
+{
+"d": "v",
+"t": "McDonald's UK vegan items FAQ",
+"u": "https://www.mcdonalds.com/gb/en-gb/help/faq/are-the-veggie-burgers-suitable-for-vegans.html"
+}
+],
+"note": "Certified vegan McPlant and wrap. No GF or halal assurance.",
+"closed": false
+},
+{
+"i": "mirin-edinburgh",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Only generic vegan options tags found.",
+"closed": false
+},
+{
+"i": "nauticus-x",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Cocktail bar; no food dietary evidence found.",
+"closed": false
+},
+{
+"i": "pakistani-street-food-pollokshields-x",
+"vg": 1,
+"v": 1,
+"gf": 0,
+"h": 1,
+"src": [
+{
+"d": "h",
+"t": "HalalSpy Glasgow guide lists it as halal",
+"u": "https://halalspy.com/halal-food-guide/uk/glasgow/"
+},
+{
+"d": "vg",
+"t": "HappyCow listing: vegan choices",
+"u": "https://happycow.net/reviews/pakistani-street-food-glasgow-235019"
+},
+{
+"d": "v",
+"t": "HappyCow listing",
+"u": "https://happycow.net/reviews/pakistani-street-food-glasgow-235019"
+}
+],
+"note": "Listed in halal guide; some vegan street food like samosas, chaat.",
+"closed": false
+},
+{
+"i": "quality-chop-house-london",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Meat-focused chop house; only one GF anecdote.",
+"closed": false
+},
+{
+"i": "ssamm-korean-bbq-x",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "No clear dietary evidence found.",
+"closed": false
+},
+{
+"i": "sticks-n-sushi-gb",
+"vg": 1,
+"v": 1,
+"gf": 1,
+"h": 0,
+"src": [
+{
+"d": "vg",
+"t": "Sticks'n'Sushi Glasgow menu: vegan menu available",
+"u": "https://a.storyblok.com/f/286316/x/110d0620d5/oct-26-sns_web_brunch-glasgow.pdf"
+},
+{
+"d": "v",
+"t": "Sticks'n'Sushi Glasgow vegan menu",
+"u": "https://a.storyblok.com/f/286316/x/110d0620d5/oct-26-sns_web_brunch-glasgow.pdf"
+},
+{
+"d": "gf",
+"t": "Sticks'n'Sushi Scotland gluten free menu",
+"u": "https://a.storyblok.com/f/286316/x/bb974a55fe/sns-menu-sct-2026-01-glutenfree-210x210.pdf"
+},
+{
+"d": "gf",
+"t": "Find Me Gluten Free: dedicated GF menu, separate fryer",
+"u": "https://www.findmeglutenfree.com/biz/sticks-n-sushi/5672917588901888"
+}
+],
+"note": "Separate vegan and gluten free menus.",
+"closed": false
+},
+{
+"i": "swadish-glasgow",
+"vg": 1,
+"v": 1,
+"gf": 0,
+"h": 0,
+"src": [
+{
+"d": "vg",
+"t": "Foodie Explorers: separate vegan menu",
+"u": "https://foodieexplorers.co.uk/?p=61068"
+},
+{
+"d": "v",
+"t": "Foodie Explorers: vegetarian and vegan menus",
+"u": "https://foodieexplorers.co.uk/?p=61068"
+}
+],
+"note": "Well-regarded separate vegan menu.",
+"closed": false
+},
+{
+"i": "the-alchemist-glasgow-x",
+"vg": 1,
+"v": 1,
+"gf": 1,
+"h": 0,
+"src": [
+{
+"d": "vg",
+"t": "Spinach guide: very vegan-friendly, clearly marked",
+"u": "https://spinach.guide/venues/the-alchemist-70759/"
+},
+{
+"d": "v",
+"t": "Bruncher: vegetarian and vegan options",
+"u": "https://bruncher.com/glasgow/the-alchemist-george-square"
+},
+{
+"d": "gf",
+"t": "Atly (Alchemist Edinburgh): allergen menu, separate fryer",
+"u": "https://www.atly.com/gluten-free/location/TheAlchemistGeorgeStreet"
+}
+],
+"note": "Chain with marked vegan dishes and non-gluten menu, separate fryer.",
+"closed": false
+},
+{
+"i": "the-anchor-line-x",
+"vg": 0,
+"v": 0,
+"gf": 1,
+"h": 0,
+"src": [
+{
+"d": "gf",
+"t": "Find Me Gluten Free: separate GF menu, dedicated fryer",
+"u": "https://www.findmeglutenfree.com/biz/the-anchor-line/4826510400290816"
+},
+{
+"d": "gf",
+"t": "Atly: celiac friendly, dedicated GF menu",
+"u": "https://www.atly.com/gluten-free/location/TheAnchorLine"
+}
+],
+"note": "Separate GF menu and dedicated fryer.",
+"closed": false
+},
+{
+"i": "the-dipping-lugger-ullapool",
+"vg": 0,
+"v": 1,
+"gf": 0,
+"h": 0,
+"src": [
+{
+"d": "v",
+"t": "i-escape: vegetarian menu alternative",
+"u": "https://www.i-escape.com/the-dipping-lugger"
+}
+],
+"note": "Tasting menu with a vegetarian alternative.",
+"closed": false
+},
+{
+"i": "the-kitchin-x",
+"vg": 0,
+"v": 1,
+"gf": 0,
+"h": 0,
+"src": [
+{
+"d": "v",
+"t": "Menuweb: full vegetarian tasting menu",
+"u": "https://menuweb.menu/restaurants/edinburgh/kitchin"
+}
+],
+"note": "Full vegetarian tasting menu; GF adaptations on request.",
+"closed": false
+},
+{
+"i": "thunderdog-x",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "No clear dietary evidence found.",
+"closed": false
+},
+{
+"i": "turkiye-efes-restaurant-x",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 1,
+"src": [
+{
+"d": "h",
+"t": "VisitGlasgow halal restaurants guide",
+"u": "https://www.visitglasgow.com/eat-drink/restaurants/halal-restaurants"
+}
+],
+"note": "Listed in VisitGlasgow halal guide.",
+"closed": false
+},
+{
+"i": "wagamama-gb",
+"vg": 1,
+"v": 1,
+"gf": 1,
+"h": 0,
+"src": [
+{
+"d": "vg",
+"t": "Wagamama: vegan dishes registered with Vegan Society",
+"u": "https://wagamama.com/sustainability/our-menu"
+},
+{
+"d": "v",
+"t": "Wagamama: vegan menu",
+"u": "https://wagamama.com/sustainability/our-menu"
+},
+{
+"d": "gf",
+"t": "Wagamama FAQ: non-gluten menu, separate wok",
+"u": "https://Wagamama.com/faqs"
+}
+],
+"note": "Vegan Society menu; non-gluten menu cooked with separate utensils.",
+"closed": false
+},
+{
+"i": "wetherspoons-gb",
+"vg": 1,
+"v": 1,
+"gf": 0,
+"h": 0,
+"src": [
+{
+"d": "vg",
+"t": "Plant Based News: extensive vegan menu",
+"u": "https://plantbasednews.org/?p=297490"
+},
+{
+"d": "v",
+"t": "Wetherspoon responsible retailing: veg options",
+"u": "https://www.jdwetherspoon.com/about-us/responsible-retailing/"
+}
+],
+"note": "Labelled vegan range. States meat is not halal.",
+"closed": false
+}
+]

@@ -1,0 +1,217 @@
+[
+ {
+  "i": "suissi-vegan-kitchen-x",
+  "vg": 2,
+  "v": 2,
+  "gf": 0,
+  "h": 0,
+  "note": "Fully vegan kitchen, named by guests for its laksa and lettuce wraps",
+  "src": [
+   {
+    "d": "vg",
+    "t": "Dream Menu interviews",
+    "u": "https://www.dream-menu.com/venue/suissi-vegan-kitchen"
+   }
+  ]
+ },
+ {
+  "i": "the-vegan-sora-glasgow",
+  "vg": 2,
+  "v": 2,
+  "gf": 0,
+  "h": 0,
+  "note": "Fully vegan",
+  "src": [
+   {
+    "d": "vg",
+    "t": "Dream Menu interviews",
+    "u": "https://www.dream-menu.com/map#venue-the-vegan-sora-glasgow"
+   }
+  ]
+ },
+ {
+  "i": "soul-vegan-edinburgh",
+  "vg": 2,
+  "v": 2,
+  "gf": 0,
+  "h": 0,
+  "note": "Fully vegan",
+  "src": [
+   {
+    "d": "vg",
+    "t": "HappyCow top 10, Edinburgh",
+    "u": "https://www.happycow.net/best-vegan-restaurants/edinburgh-scotland"
+   }
+  ]
+ },
+ {
+  "i": "mono-x",
+  "vg": 2,
+  "v": 2,
+  "gf": 0,
+  "h": 0,
+  "note": "Fully vegan cafe bar; guests recommend it vegan or not",
+  "src": [
+   {
+    "d": "vg",
+    "t": "Time Out Glasgow, best vegan",
+    "u": "https://timeout.com/glasgow/restaurants/best-vegan-restaurants-in-glasgow"
+   }
+  ]
+ },
+ {
+  "i": "madurai-x",
+  "vg": 0,
+  "v": 0,
+  "gf": 2,
+  "h": 0,
+  "note": "Guests describe a 100% gluten free menu",
+  "src": [
+   {
+    "d": "gf",
+    "t": "Dream Menu interviews",
+    "u": "https://www.dream-menu.com/venue/madurai"
+   }
+  ]
+ },
+ {
+  "i": "dakhin-x",
+  "vg": 0,
+  "v": 0,
+  "gf": 2,
+  "h": 0,
+  "note": "100% gluten free South Indian kitchen, Coeliac UK accredited",
+  "src": [
+   {
+    "d": "gf",
+    "t": "Atly, dedicated gluten free",
+    "u": "https://www.atly.com/best/gluten-free/100%25-gf-united-kingdom-scotland"
+   },
+   {
+    "d": "gf",
+    "t": "Dream Menu interviews",
+    "u": "https://www.dream-menu.com/venue/dakhin"
+   }
+  ]
+ },
+ {
+  "i": "stailinn-scottish-kitchen-x",
+  "vg": 0,
+  "v": 0,
+  "gf": 2,
+  "h": 0,
+  "note": "Guests describe a fully gluten free restaurant",
+  "src": [
+   {
+    "d": "gf",
+    "t": "Dream Menu interviews",
+    "u": "https://www.dream-menu.com/map#venue-stailinn-scottish-kitchen-x"
+   }
+  ]
+ },
+ {
+  "i": "wild-flours-bakery-x",
+  "vg": 0,
+  "v": 0,
+  "gf": 2,
+  "h": 0,
+  "note": "100% gluten free bakery",
+  "src": [
+   {
+    "d": "gf",
+    "t": "Atly, dedicated gluten free",
+    "u": "https://www.atly.com/best/gluten-free/dairy-free-united-kingdom-scotland"
+   }
+  ]
+ },
+ {
+  "i": "verveine-cambridge-ma",
+  "vg": 0,
+  "v": 0,
+  "gf": 2,
+  "h": 0,
+  "note": "Guests say everything is gluten free",
+  "src": [
+   {
+    "d": "gf",
+    "t": "Dream Menu interviews",
+    "u": "https://www.dream-menu.com/venue/verveine-cambridge-ma"
+   }
+  ]
+ },
+ {
+  "i": "david-bann-edinburgh",
+  "vg": 1,
+  "v": 2,
+  "gf": 0,
+  "h": 0,
+  "note": "Long-standing vegetarian restaurant",
+  "src": [
+   {
+    "d": "v",
+    "t": "The Scotsman, best vegetarian Edinburgh",
+    "u": "https://foodanddrink.scotsman.com/food/5-of-the-best-vegetarian-restaurants-in-edinburgh/"
+   }
+  ]
+ },
+ {
+  "i": "chef-kenny-us",
+  "vg": 2,
+  "v": 2,
+  "gf": 0,
+  "h": 0,
+  "note": "Guests describe a vegan restaurant",
+  "src": [
+   {
+    "d": "vg",
+    "t": "Dream Menu interviews",
+    "u": "https://www.dream-menu.com/map#venue-chef-kenny-us"
+   }
+  ]
+ },
+ {
+  "i": "heavenly-desserts-glasgow-x",
+  "vg": 1,
+  "v": 1,
+  "gf": 0,
+  "h": 0,
+  "note": "Guests praise its vegan desserts",
+  "src": [
+   {
+    "d": "vg",
+    "t": "Dream Menu interviews",
+    "u": "https://www.dream-menu.com/map#venue-heavenly-desserts-glasgow-x"
+   }
+  ]
+ },
+ {
+  "i": "chaakoo-bombay-cafe-x",
+  "vg": 0,
+  "v": 0,
+  "gf": 0,
+  "h": 2,
+  "note": "Halal certified suppliers",
+  "src": [
+   {
+    "d": "h",
+    "t": "DesignMyNight, best halal Glasgow",
+    "u": "https://www.designmynight.com/glasgow/restaurants/halal-restaurants-in-glasgow"
+   }
+  ]
+ },
+ {
+  "i": "babs-glasgow",
+  "vg": 0,
+  "v": 0,
+  "gf": 0,
+  "h": 2,
+  "note": "Halal chicken and lamb",
+  "src": [
+   {
+    "d": "h",
+    "t": "DesignMyNight, best halal Glasgow",
+    "u": "https://www.designmynight.com/glasgow/restaurants/halal-restaurants-in-glasgow"
+   }
+  ]
+ }
+]

@@ -1,0 +1,313 @@
+[
+{
+"i": "qasba-glasgow",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "No dietary evidence found online beyond hygiene listings.",
+"closed": false
+},
+{
+"i": "rocco-s-glasgow",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "No dietary evidence found for this venue.",
+"closed": false
+},
+{
+"i": "sear-s-pizza-x",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Only a single vegan cheese pizza seen on delivery menu.",
+"closed": false
+},
+{
+"i": "shakedown-gb",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Burger chain; one aggregator says halal but no confirmation found.",
+"closed": false
+},
+{
+"i": "sisi-glasgow",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Only generic 'options available' notes on a deals site.",
+"closed": false
+},
+{
+"i": "st-john-x",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Nose to tail meat restaurant; no clear dietary reputation found.",
+"closed": false
+},
+{
+"i": "station-kitchen-glasgow",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Sichuan Chinese restaurant; no dietary evidence found.",
+"closed": false
+},
+{
+"i": "stockbridge-eating-house-x",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "No dietary evidence found for this venue.",
+"closed": false
+},
+{
+"i": "stravaigin-x",
+"vg": 0,
+"v": 1,
+"gf": 0,
+"h": 0,
+"src": [
+{
+"d": "v",
+"t": "OpenTable: loved for vegetarian-friendly",
+"u": "https://www.opentable.co.uk/restaurant/profile/26517"
+}
+],
+"note": "Diners rate it veggie friendly; vegan reviews say options have declined.",
+"closed": false
+},
+{
+"i": "sylvan-x",
+"vg": 1,
+"v": 2,
+"gf": 1,
+"h": 0,
+"src": [
+{
+"d": "v",
+"t": "HappyCow: vegetarian cafe and bar",
+"u": "https://happycow.net/reviews/sylvan-glasgow-238801"
+},
+{
+"d": "vg",
+"t": "Scotsman: best vegetarian and vegan restaurants",
+"u": "https://www.scotsman.com/lifestyle/ive-found-the-best-five-vegetarian-restaurants-in-scotland-8960114"
+},
+{
+"d": "gf",
+"t": "Atly: many gluten free options",
+"u": "https://www.atly.com/gluten-free/location/Sylvan"
+}
+],
+"note": "Fully vegetarian with lots of vegan dishes and many GF options.",
+"closed": false
+},
+{
+"i": "tatties-x",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Venue could not be identified online.",
+"closed": false
+},
+{
+"i": "the-braided-fig-x",
+"vg": 1,
+"v": 1,
+"gf": 1,
+"h": 0,
+"src": [
+{
+"d": "vg",
+"t": "HappyCow: whole vegan menu",
+"u": "https://www.happycow.net/reviews/the-braided-fig-aberdeen-102130"
+},
+{
+"d": "vg",
+"t": "Spinach: separate vegan menu",
+"u": "https://spinach.guide/venues/the-braided-fig-69011/"
+},
+{
+"d": "gf",
+"t": "Atly: dedicated gluten free menu",
+"u": "https://www.atly.com/gluten-free/location/TheBraidedFig"
+}
+],
+"note": "Separate vegan menu and a whole gluten free menu.",
+"closed": false
+},
+{
+"i": "the-butchershop-x",
+"vg": 0,
+"v": 0,
+"gf": 1,
+"h": 0,
+"src": [
+{
+"d": "gf",
+"t": "Atly: fully labelled GF menu, staff know prep",
+"u": "https://www.atly.com/gluten-free/location/TheButchershop"
+}
+],
+"note": "Steakhouse with a fully labelled gluten free menu.",
+"closed": false
+},
+{
+"i": "the-duke-s-umbrella-x",
+"vg": 1,
+"v": 1,
+"gf": 1,
+"h": 0,
+"src": [
+{
+"d": "gf",
+"t": "Find Me GF: separate GF menu, dedicated fryer",
+"u": "https://www.findmeglutenfree.com/biz/the-dukes-umbrella/6208415972589568"
+},
+{
+"d": "vg",
+"t": "Spinach: separate vegan menu",
+"u": "https://spinach.guide/venues/the-duke-s-umbrella-70887/"
+},
+{
+"d": "vg",
+"t": "HappyCow listing",
+"u": "https://www.happycow.net/reviews/the-dukes-umbrella-glasgow-380762"
+}
+],
+"note": "Gastropub with separate vegan menu and GF menu with dedicated fryer.",
+"closed": false
+},
+{
+"i": "the-gilded-saloon-x",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Pub and venue; only generic vegan options listing found.",
+"closed": false
+},
+{
+"i": "the-italian-kitchen-x",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Only generic 'options available' listings found.",
+"closed": false
+},
+{
+"i": "the-keelson-edinburgh",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Rotisserie chicken pub; no dietary evidence found.",
+"closed": false
+},
+{
+"i": "the-last-bookstore-x",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Bookshop; no food or dietary evidence found.",
+"closed": false
+},
+{
+"i": "the-locale-x",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Bar with some vegan options only; no strong reputation.",
+"closed": false
+},
+{
+"i": "the-merchant-steakhouse-glasgow",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "One unverified GF review only; not enough for a score.",
+"closed": false
+},
+{
+"i": "the-pastry-section-x",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Bakery; reviewers say gluten free options are limited.",
+"closed": false
+},
+{
+"i": "the-pig-s-wings-restaurant-and-cocktail-bar-x",
+"vg": 1,
+"v": 1,
+"gf": 0,
+"h": 0,
+"src": [
+{
+"d": "vg",
+"t": "Spinach: very vegan-friendly",
+"u": "https://spinach.guide/venues/the-pig-s-wings-240898/"
+},
+{
+"d": "vg",
+"t": "Press and Journal: vegan takeaway pick",
+"u": "https://www.pressandjournal.co.uk/fp/lifestyle/food-and-drink/3824010/10-independent-places-vegan-takeaway-aberdeen/"
+}
+],
+"note": "Plenty of labelled vegan dishes; GF items marked but no coeliac evidence.",
+"closed": false
+},
+{
+"i": "the-pot-still-x",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Whisky pub; just one vegan pie reported.",
+"closed": false
+},
+{
+"i": "the-witchery-x",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Meat and seafood led; only a few V or GF dishes.",
+"closed": false
+}
+]

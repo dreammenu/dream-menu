@@ -1,0 +1,422 @@
+[
+{
+"i": "sebb-s-x",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Live-fire basement bar; only a few vegetarian options reported.",
+"closed": false
+},
+{
+"i": "crabshakk-finnieston-x",
+"vg": 0,
+"v": 0,
+"gf": 1,
+"h": 0,
+"src": [
+{
+"d": "gf",
+"t": "Atly: wide range of GF seafood, positive reviews",
+"u": "https://www.atly.com/gluten-free/location/Crabshakk"
+}
+],
+"note": "Seafood specialist; GF diners praise range and attentive staff.",
+"closed": false
+},
+{
+"i": "ka-pao-x",
+"vg": 1,
+"v": 1,
+"gf": 1,
+"h": 0,
+"src": [
+{
+"d": "vg",
+"t": "HappyCow: clearly labelled menu, many vegan options",
+"u": "https://stats.happycow.net/reviews/ka-pao-glasgow-253813"
+},
+{
+"d": "v",
+"t": "HappyCow listing",
+"u": "https://happycow.net/reviews/ka-pao-glasgow-253813"
+},
+{
+"d": "gf",
+"t": "Atly: trained staff, dedicated appliances, GF marked",
+"u": "https://www.atly.com/gluten-free/location/KaPaoGlasgow"
+},
+{
+"d": "gf",
+"t": "Find Me Gluten Free: GF marked on menu",
+"u": "https://www.findmeglutenfree.com/biz/ka-pao/6486656460390400"
+}
+],
+"note": "Labelled vegan options and GF-aware kitchen with dedicated appliances.",
+"closed": false
+},
+{
+"i": "margo-x",
+"vg": 1,
+"v": 1,
+"gf": 0,
+"h": 0,
+"src": [
+{
+"d": "vg",
+"t": "Spinach guide: very vegan-friendly, clearly marked menu",
+"u": "https://spinach.guide/venues/margo-71420/"
+},
+{
+"d": "v",
+"t": "SquareMeal: range of vegetarian options",
+"u": "https://squaremeal.co.uk/restaurants/margo_26208"
+}
+],
+"note": "Several clearly marked vegan dishes; no clear GF evidence.",
+"closed": false
+},
+{
+"i": "sugo-pasta-x",
+"vg": 1,
+"v": 1,
+"gf": 0,
+"h": 0,
+"src": [
+{
+"d": "vg",
+"t": "HappyCow: three vegan pastas, staff help",
+"u": "https://www.happycow.net/reviews/sugo-pasta-glasgow-301203"
+},
+{
+"d": "v",
+"t": "HappyCow listing",
+"u": "https://www.happycow.net/reviews/sugo-pasta-glasgow-301203"
+}
+],
+"note": "Vegan pastas available; SquareMeal says no GF pasta.",
+"closed": false
+},
+{
+"i": "big-counter-x",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Meat and fish led weekly menu; no dietary evidence found.",
+"closed": false
+},
+{
+"i": "corner-shop-x",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Basque-Catalan wine bar; no dietary evidence found.",
+"closed": false
+},
+{
+"i": "hawksmoor-edinburgh-x",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Steakhouse; GF reviews mixed, vegan only generic listings.",
+"closed": false
+},
+{
+"i": "porter-rye-x",
+"vg": 0,
+"v": 0,
+"gf": 1,
+"h": 0,
+"src": [
+{
+"d": "gf",
+"t": "Atly: accommodating, trained staff, coeliac praise",
+"u": "https://www.atly.com/gluten-free/location/Porter-Rye"
+},
+{
+"d": "gf",
+"t": "Good Food Guide reader: most of menu GF",
+"u": "https://www.thegoodfoodguide.co.uk/restaurant/porter-and-rye/id/29178"
+}
+],
+"note": "Steakhouse; coeliac diners report loads of GF choices.",
+"closed": false
+},
+{
+"i": "ox-and-finch-x",
+"vg": 1,
+"v": 1,
+"gf": 1,
+"h": 0,
+"src": [
+{
+"d": "vg",
+"t": "HappyCow: separate veggie and vegan menu",
+"u": "https://logs.happycow.net/reviews/ox-and-finch-glasgow-287206"
+},
+{
+"d": "v",
+"t": "Dish Cult: entire vegetarian menu",
+"u": "https://dishcult.com/articles/glasgow/vegetarian-restaurants-glasgow-2"
+},
+{
+"d": "gf",
+"t": "Find Me Gluten Free: dedicated GF fryer",
+"u": "https://www.findmeglutenfree.com/biz/ox-and-finch/5492073842737152"
+}
+],
+"note": "Separate vegan and veggie menus; dedicated GF fryer reported.",
+"closed": false
+},
+{
+"i": "malocchio-x",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "New Italian opened 2025 in old Mediterraneo site; no evidence yet.",
+"closed": false
+},
+{
+"i": "the-loveable-rogue-x",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Only unverified GF mentions; no clear dietary evidence.",
+"closed": false
+},
+{
+"i": "the-spanish-butcher-glasgow-x",
+"vg": 0,
+"v": 0,
+"gf": 1,
+"h": 0,
+"src": [
+{
+"d": "gf",
+"t": "Atly: coeliac diners say most of menu GF",
+"u": "https://www.atly.com/gluten-free/location/TheSpanishButcherGlasgow"
+}
+],
+"note": "Steakhouse; coeliacs report most dishes and sauces GF.",
+"closed": false
+},
+{
+"i": "roya-x",
+"vg": 1,
+"v": 1,
+"gf": 1,
+"h": 2,
+"src": [
+{
+"d": "h",
+"t": "Dish Cult: all menus are halal",
+"u": "https://www.dishcult.com/articles/where-to-go-for-turkish-food-in-glasgow"
+},
+{
+"d": "vg",
+"t": "Dish Cult: separate vegan menu",
+"u": "https://www.dishcult.com/articles/where-to-go-for-turkish-food-in-glasgow"
+},
+{
+"d": "v",
+"t": "Deliveroo: vegan and vegetarian dishes labelled",
+"u": "https://deliveroo.co.uk/menu/Glasgow/glasgow-city-centre/roya-glasgow"
+},
+{
+"d": "gf",
+"t": "Dish Cult: separate gluten-free menu",
+"u": "https://www.dishcult.com/articles/where-to-go-for-turkish-food-in-glasgow"
+}
+],
+"note": "Middle Eastern; all-halal menus plus separate vegan and GF menus.",
+"closed": false
+},
+{
+"i": "dogstar-x",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Scottish seafood small plates; no dietary evidence found.",
+"closed": false
+},
+{
+"i": "five-march-x",
+"vg": 1,
+"v": 1,
+"gf": 0,
+"h": 0,
+"src": [
+{
+"d": "vg",
+"t": "DesignMyNight best vegan list",
+"u": "https://www.designmynight.com/glasgow/restaurants/vegan-restaurants-glasgow"
+},
+{
+"d": "vg",
+"t": "HappyCow listing",
+"u": "https://stats.happycow.net/reviews/five-march-glasgow-301537"
+},
+{
+"d": "v",
+"t": "SquareMeal: plenty of veggie and vegan options",
+"u": "https://www.squaremeal.co.uk/restaurants/five-march_16483"
+}
+],
+"note": "Strong meat-free menu in vegan guides; GF evidence unverified.",
+"closed": false
+},
+{
+"i": "gloriosa-x",
+"vg": 1,
+"v": 1,
+"gf": 0,
+"h": 0,
+"src": [
+{
+"d": "vg",
+"t": "HappyCow listing: vegan-friendly",
+"u": "https://happycow.net/reviews/gloriosa-glasgow-196780"
+},
+{
+"d": "v",
+"t": "HappyCow listing",
+"u": "https://happycow.net/reviews/gloriosa-glasgow-196780"
+}
+],
+"note": "Listed on HappyCow; some reviews note inconsistent vegan labelling.",
+"closed": false
+},
+{
+"i": "miller-carter-glasgow-x",
+"vg": 0,
+"v": 0,
+"gf": 2,
+"h": 0,
+"src": [
+{
+"d": "gf",
+"t": "Miller & Carter: GF menu accredited by Coeliac UK",
+"u": "https://millerandcarter.co.uk/menus/gluten-free-menu"
+},
+{
+"d": "gf",
+"t": "Atly: dedicated fryer and pans, checked",
+"u": "https://www.atly.com/gluten-free/location/Miller-Carter-Glasgow"
+}
+],
+"note": "Coeliac UK accredited GF menu. Site mentions a closure period, check.",
+"closed": false
+},
+{
+"i": "suissi-vegan-kitchen-x",
+"vg": 2,
+"v": 2,
+"gf": 1,
+"h": 0,
+"src": [
+{
+"d": "vg",
+"t": "HappyCow: fully vegan restaurant",
+"u": "https://www.happycow.net/reviews/suissi-vegan-kitchen-glasgow-160574"
+},
+{
+"d": "v",
+"t": "Visit Glasgow vegan guide",
+"u": "https://www.visitglasgow.com/eat-drink/vegan-and-vegetarian"
+},
+{
+"d": "gf",
+"t": "Atly: accommodating, trained staff, most dishes GF",
+"u": "https://www.atly.com/gluten-free/location/SuissiVeganKitchen"
+}
+],
+"note": "Fully vegan Malaysian kitchen; menu states gluten clearly.",
+"closed": false
+},
+{
+"i": "the-palmerston-x",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "West End bistro; no dietary evidence found.",
+"closed": false
+},
+{
+"i": "ardfern-x",
+"vg": 0,
+"v": 0,
+"gf": 1,
+"h": 0,
+"src": [
+{
+"d": "gf",
+"t": "Atly: dedicated GF menu, careful allergen handling",
+"u": "https://www.atly.com/gluten-free/location/Ardfern"
+}
+],
+"note": "Cafe wine bar with a dedicated gluten-free menu.",
+"closed": false
+},
+{
+"i": "celentano-s-x",
+"vg": 0,
+"v": 0,
+"gf": 1,
+"h": 0,
+"src": [
+{
+"d": "gf",
+"t": "Atly: caters well for GF",
+"u": "https://www.atly.com/gluten-free/location/Celentano's"
+},
+{
+"d": "gf",
+"t": "Find Me Gluten Free: very confident on cross-contact",
+"u": "https://www.findmeglutenfree.com/biz/celentanos/4573001612394496"
+}
+],
+"note": "GF evidence is from previous Cathedral Square site; now at Bath St.",
+"closed": false
+},
+{
+"i": "celino-s-partick-x",
+"vg": 0,
+"v": 0,
+"gf": 1,
+"h": 0,
+"src": [
+{
+"d": "gf",
+"t": "Atly: accommodating, great GF options",
+"u": "https://www.atly.com/gluten-free/location/Celino's"
+}
+],
+"note": "Italian deli restaurant with well-reviewed gluten-free options.",
+"closed": false
+},
+{
+"i": "eleven-fifty-five-glasgow",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "New 2026 bistro, aged beef and fish; no dietary evidence.",
+"closed": false
+}
+]

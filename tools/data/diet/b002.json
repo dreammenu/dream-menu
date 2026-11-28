@@ -1,0 +1,396 @@
+[
+{
+"i": "alma-mexicana-glasgow",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "No dietary evidence found online for this venue.",
+"closed": false
+},
+{
+"i": "amore-ristorante-e-pizzeria-x",
+"vg": 0,
+"v": 0,
+"gf": 1,
+"h": 0,
+"src": [
+{
+"d": "gf",
+"t": "Atly: separate GF menu, trained staff",
+"u": "https://www.atly.com/gluten-free/location/AmoreRistoranteEPizzeria"
+}
+],
+"note": "Separate gluten free menu praised by coeliac diners.",
+"closed": false
+},
+{
+"i": "civerinos-finnieston-x",
+"vg": 1,
+"v": 1,
+"gf": 0,
+"h": 0,
+"src": [
+{
+"d": "vg",
+"t": "Spinach guide: good vegan options, vegan slices",
+"u": "https://spinach.guide/venues/civerinos-finnieston-70952/"
+},
+{
+"d": "v",
+"t": "Spinach guide: good vegan options",
+"u": "https://spinach.guide/venues/civerinos-finnieston-70952/"
+}
+],
+"note": "Good vegan pizza options.",
+"closed": false
+},
+{
+"i": "dumpling-monkey-x",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Some veggie dumplings but no clear dietary reputation.",
+"closed": false
+},
+{
+"i": "eleanore-x",
+"vg": 1,
+"v": 1,
+"gf": 0,
+"h": 0,
+"src": [
+{
+"d": "vg",
+"t": "Michelin: vegetarian and vegan menus on request",
+"u": "https://guide.michelin.com/hk/en/city-of-edinburgh/edinburgh/restaurant/eleanore"
+},
+{
+"d": "v",
+"t": "Michelin: vegetarian menu",
+"u": "https://guide.michelin.com/hk/en/city-of-edinburgh/edinburgh/restaurant/eleanore"
+}
+],
+"note": "Vegetarian and vegan tasting menus available on request.",
+"closed": false
+},
+{
+"i": "gaucho-edinburgh-x",
+"vg": 1,
+"v": 1,
+"gf": 0,
+"h": 0,
+"src": [
+{
+"d": "vg",
+"t": "Gaucho site: vegan and vegetarian menus",
+"u": "https://www.gauchorestaurants.com/restaurants/edinburgh/"
+},
+{
+"d": "v",
+"t": "Gaucho site: vegan and vegetarian menus",
+"u": "https://www.gauchorestaurants.com/restaurants/edinburgh/"
+}
+],
+"note": "Steakhouse with dedicated vegan and vegetarian dishes, vegan Sunday roast.",
+"closed": false
+},
+{
+"i": "lyla-x",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Seafood tasting menu; SquareMeal says dietary needs not accommodated.",
+"closed": false
+},
+{
+"i": "la-bodega-x",
+"vg": 0,
+"v": 0,
+"gf": 1,
+"h": 0,
+"src": [
+{
+"d": "gf",
+"t": "Atly: celiac friendly, naturally GF food",
+"u": "https://www.atly.com/gluten-free/location/LaBodega1"
+}
+],
+"note": "Cafe praised by coeliacs; food made from naturally gluten free ingredients.",
+"closed": false
+},
+{
+"i": "la-gelatessa-gelato-coffee-x",
+"vg": 1,
+"v": 1,
+"gf": 0,
+"h": 0,
+"src": [
+{
+"d": "vg",
+"t": "Spinach guide: outstanding for vegans",
+"u": "https://spinach.guide/venues/la-gelatessa-70886/"
+},
+{
+"d": "v",
+"t": "Spinach guide: vegan sorbets and gelato",
+"u": "https://spinach.guide/venues/la-gelatessa-70886/"
+}
+],
+"note": "Gelato shop with a reliable range of vegan sorbets.",
+"closed": false
+},
+{
+"i": "la-lanterna-x",
+"vg": 1,
+"v": 1,
+"gf": 1,
+"h": 0,
+"src": [
+{
+"d": "v",
+"t": "Dish Cult: best vegetarian restaurants Glasgow",
+"u": "https://dishcult.com/articles/scotland/vegetarian-restaurants-glasgow"
+},
+{
+"d": "vg",
+"t": "Dish Cult: vegan menu on offer",
+"u": "https://dishcult.com/articles/scotland/vegetarian-restaurants-glasgow"
+},
+{
+"d": "gf",
+"t": "Dish Cult: gluten free menu on offer",
+"u": "https://dishcult.com/articles/scotland/vegetarian-restaurants-glasgow"
+}
+],
+"note": "Italian with separate vegan and gluten free menus.",
+"closed": false
+},
+{
+"i": "loop-scoop-x",
+"vg": 1,
+"v": 1,
+"gf": 0,
+"h": 0,
+"src": [
+{
+"d": "vg",
+"t": "HappyCow listing, lots of vegan options",
+"u": "https://www.happycow.net/reviews/loop-and-scoop-glasgow-108926"
+},
+{
+"d": "v",
+"t": "Spinach guide: good vegan options",
+"u": "https://spinach.guide/venues/loop-scoop-69047/"
+}
+],
+"note": "Vegan churros and ice cream well reviewed on HappyCow.",
+"closed": false
+},
+{
+"i": "nonna-said-x",
+"vg": 1,
+"v": 1,
+"gf": 0,
+"h": 0,
+"src": [
+{
+"d": "vg",
+"t": "Vegconomist: full vegan version of menu",
+"u": "https://vegconomist.com/gastronomy-food-service/food-service/glasgow-pizzeria-nonna-said-vegan-version-entire-menu/"
+},
+{
+"d": "v",
+"t": "HappyCow: full vegan menu",
+"u": "https://www.happycow.net/reviews/nonna-said-glasgow-334513"
+}
+],
+"note": "Whole menu has a vegan version; only low gluten bases, not GF.",
+"closed": false
+},
+{
+"i": "noto-x",
+"vg": 1,
+"v": 1,
+"gf": 1,
+"h": 0,
+"src": [
+{
+"d": "vg",
+"t": "Spinach guide: separate vegan menu",
+"u": "https://spinach.guide/venues/noto-69895/"
+},
+{
+"d": "v",
+"t": "Spinach guide: separate vegan menu",
+"u": "https://spinach.guide/venues/noto-69895/"
+},
+{
+"d": "gf",
+"t": "Atly: separate GF menu, coeliac praise",
+"u": "https://www.atly.com/gluten-free/location/Noto1"
+}
+],
+"note": "Separate vegan and gluten free menus; coeliacs report no issues.",
+"closed": false
+},
+{
+"i": "oro-x",
+"vg": 0,
+"v": 0,
+"gf": 1,
+"h": 0,
+"src": [
+{
+"d": "gf",
+"t": "Atly: GF menu incl. pizza and pasta",
+"u": "https://www.atly.com/gluten-free/location/ORO3"
+}
+],
+"note": "Known for gluten free pizza and pasta menu.",
+"closed": false
+},
+{
+"i": "smokey-trotters-kitchen-x",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "No dietary evidence found online.",
+"closed": false
+},
+{
+"i": "table-twenty-eight-x",
+"vg": 1,
+"v": 1,
+"gf": 0,
+"h": 0,
+"src": [
+{
+"d": "vg",
+"t": "Spinach guide: vegan menu, very vegan friendly",
+"u": "https://spinach.guide/venues/table-twenty-eight-70981/"
+},
+{
+"d": "v",
+"t": "HappyCow listing",
+"u": "https://www.happycow.net/reviews/table-twenty-eight-glasgow-396452"
+}
+],
+"note": "Vegan menu and HappyCow listed; GF options unverified.",
+"closed": false
+},
+{
+"i": "the-kirkmichael-arms-x",
+"vg": 1,
+"v": 1,
+"gf": 0,
+"h": 0,
+"src": [
+{
+"d": "vg",
+"t": "HappyCow: separate vegan and veggie menu on request",
+"u": "https://logs.happycow.net/europe/scotland/maybole/print"
+},
+{
+"d": "v",
+"t": "HappyCow: separate vegetarian menu",
+"u": "https://logs.happycow.net/europe/scotland/maybole/print"
+}
+],
+"note": "Separate vegan and vegetarian menu available on request.",
+"closed": false
+},
+{
+"i": "the-mcmillan-bar-chop-house-x",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Chop house with some labelled v and gf dishes only.",
+"closed": false
+},
+{
+"i": "unalome-by-graeme-cheevers-x",
+"vg": 0,
+"v": 1,
+"gf": 0,
+"h": 0,
+"src": [
+{
+"d": "v",
+"t": "Michelin: vegetarian menus offered",
+"u": "https://guide.michelin.com/gb/en/glasgow-city/glasgow/restaurant/unalome-by-graeme-cheevers?millesime=um3g85"
+}
+],
+"note": "Michelin starred, offers a vegetarian tasting menu.",
+"closed": false
+},
+{
+"i": "ardnamurchan-scottish-restaurant-bar-x",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Some vegan and GF options, no clear reputation.",
+"closed": false
+},
+{
+"i": "bar-vini-x",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "No dietary evidence found online.",
+"closed": false
+},
+{
+"i": "bramble-x",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Cocktail bar; no dietary evidence found.",
+"closed": false
+},
+{
+"i": "errol-s-hot-pizza-glasgow",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Spinach guide rates vegan options as limited.",
+"closed": false
+},
+{
+"i": "kelp-glasgow",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Seafood restaurant; only generic booking site diet tags.",
+"closed": false
+},
+{
+"i": "little-hoi-an-x",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Tofu and veggie dishes but no clear dietary reputation.",
+"closed": false
+}
+]

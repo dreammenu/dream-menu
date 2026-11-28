@@ -1,0 +1,387 @@
+[
+{
+"i": "beirut-star-x",
+"vg": 1,
+"v": 1,
+"gf": 0,
+"h": 2,
+"src": [
+{
+"d": "h",
+"t": "Deliveroo listing: always fully halal",
+"u": "https://deliveroo.co.uk/menu/glasgow/ibrox-and-cessnock/beirutstar"
+},
+{
+"d": "vg",
+"t": "Deliveroo listing: lots of veggie and vegan options",
+"u": "https://deliveroo.co.uk/menu/glasgow/ibrox-and-cessnock/beirutstar"
+},
+{
+"d": "v",
+"t": "Dish Cult Lebanese guide, Meat Free Mondays",
+"u": "https://www.dishcult.com/articles/where-to-go-for-lebanese-food-in-glasgow"
+}
+],
+"note": "Family Lebanese, says it is always fully halal, plenty of veggie and vegan dishes",
+"closed": false
+},
+{
+"i": "brel-x",
+"vg": 0,
+"v": 0,
+"gf": 1,
+"h": 0,
+"src": [
+{
+"d": "gf",
+"t": "Find Me Gluten Free review, GF marked, staff knowledgeable",
+"u": "https://www.findmeglutenfree.com/biz/brel/5430314272555008/reviews/6566389736931328"
+},
+{
+"d": "gf",
+"t": "DesignMyNight best gluten-free Glasgow",
+"u": "https://designmynight.com/glasgow/gluten-free-restaurants-glasgow"
+}
+],
+"note": "GF items marked on menu and praised by coeliac reviewers; vegan choice poor",
+"closed": false
+},
+{
+"i": "bucks-bar-trongate-x",
+"vg": 1,
+"v": 1,
+"gf": 1,
+"h": 1,
+"src": [
+{
+"d": "gf",
+"t": "Find Me Gluten Free: separate GF menu, dedicated fryer",
+"u": "https://www.findmeglutenfree.com/biz/bucks-bar/4986051694821376"
+},
+{
+"d": "h",
+"t": "Deliveroo menu: chicken burgers marked halal",
+"u": "https://deliveroo.co.uk/menu/glasgow/glasgow-city-centre/bucks-bar-trongate"
+},
+{
+"d": "vg",
+"t": "Deliveroo menu: vegan and vegetarian version of any burger",
+"u": "https://deliveroo.co.uk/menu/Glasgow/glasgow-city-centre/bucks-bar-trongate"
+}
+],
+"note": "Separate GF menu and fryer, halal chicken, vegan jackfruit burger options",
+"closed": false
+},
+{
+"i": "chaakoo-bombay-cafe-x",
+"vg": 1,
+"v": 1,
+"gf": 1,
+"h": 1,
+"src": [
+{
+"d": "h",
+"t": "Zabihah: halal clearly marked, partially halal",
+"u": "https://www.zabihah.com/restaurants/cb98c676-7767-11ef-95ae-6045bdeb9f57/chakoo-bombay-caf-glasgow-glasgow-city"
+},
+{
+"d": "h",
+"t": "DesignMyNight best halal restaurants Glasgow",
+"u": "https://www.designmynight.com/glasgow/restaurants/halal-restaurants-in-glasgow"
+},
+{
+"d": "gf",
+"t": "Atly: accommodating, allergy-friendly menu",
+"u": "https://www.atly.com/gluten-free/location/Chaakoo"
+},
+{
+"d": "vg",
+"t": "Dish Cult: vegan and gluten-free menu",
+"u": "https://www.dishcult.com/articles/vegetarian-restaurants-glasgow"
+}
+],
+"note": "Halal meat from certified suppliers, vegan and GF menu, alcohol served",
+"closed": false
+},
+{
+"i": "cheese-box-glasgow-x",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "No dietary evidence found for this cheese toastie takeaway",
+"closed": false
+},
+{
+"i": "dakhin-x",
+"vg": 1,
+"v": 1,
+"gf": 2,
+"h": 2,
+"src": [
+{
+"d": "gf",
+"t": "Find Me Gluten Free: dedicated gluten-free establishment",
+"u": "https://www.findmeglutenfree.com/biz/dakhin/5883665196777472/reviews/6720790756720640"
+},
+{
+"d": "gf",
+"t": "What's On Glasgow: 100% gluten-free Indian",
+"u": "https://whatsonglasgow.co.uk/listings/dakhin"
+},
+{
+"d": "h",
+"t": "Zabihah: fully halal, certificate visible",
+"u": "https://www.zabihah.com/restaurants/ca19af44-7767-11ef-95ae-6045bdeb9f57/dakhin-glasgow-glasgow-city"
+},
+{
+"d": "vg",
+"t": "HappyCow: loads of vegan options",
+"u": "https://www.happycow.net/reviews/dakhin-glasgow-84806"
+}
+],
+"note": "Entire menu gluten free, fully halal certified, many labelled vegan dishes",
+"closed": false
+},
+{
+"i": "dakota-hotel-edinburgh-x",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Hotel grill caters on request only; no clear diet reputation found",
+"closed": false
+},
+{
+"i": "haylynn-canteen-x",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Brunch cafe; no clear dietary evidence found",
+"closed": false
+},
+{
+"i": "heron-x",
+"vg": 1,
+"v": 1,
+"gf": 1,
+"h": 0,
+"src": [
+{
+"d": "vg",
+"t": "Spinach guide: separate vegan tasting menu",
+"u": "https://spinach.guide/venues/heron-71286/"
+},
+{
+"d": "v",
+"t": "SquareMeal: vegetarian and vegan options",
+"u": "https://www.squaremeal.co.uk/restaurants/heron_22630"
+},
+{
+"d": "gf",
+"t": "Review: gluten intolerance fully accommodated, GF bread",
+"u": "https://bouquetsbrickbatsreviews.com/tag/leith-shore/"
+}
+],
+"note": "Michelin-starred, separate vegan tasting menu, adapts menu well for gluten free",
+"closed": false
+},
+{
+"i": "ho-wong-x",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Cantonese fine dining; no clear dietary evidence found",
+"closed": false
+},
+{
+"i": "inver-strachur",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Green Michelin star lochside restaurant; no diet-specific evidence found",
+"closed": false
+},
+{
+"i": "kaf-glasgow",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Speciality coffee and bakery; vegan choice reported as limited",
+"closed": false
+},
+{
+"i": "koko-house-x",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Japanese and Chinese cafe; no clear dietary evidence found",
+"closed": false
+},
+{
+"i": "kultura-aberdeen",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "New family Filipino restaurant; no dietary evidence found",
+"closed": false
+},
+{
+"i": "la-vita-spuntini-city-centre-x",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "GF praise found for Byres Road branch only, not this site",
+"closed": false
+},
+{
+"i": "locanda-de-gusti-x",
+"vg": 0,
+"v": 0,
+"gf": 1,
+"h": 0,
+"src": [
+{
+"d": "gf",
+"t": "SquareMeal: high range of gluten-free dishes",
+"u": "https://squaremeal.co.uk/restaurants/locanda-de-gusti_3692"
+},
+{
+"d": "gf",
+"t": "The List: best for gluten free in Edinburgh",
+"u": "https://list.co.uk/news/best-for-gluten-free-food-and-other-dietary-requirements-in-edinburgh-12712"
+}
+],
+"note": "Southern Italian with a wide gluten-free range; vegan only on request",
+"closed": false
+},
+{
+"i": "mary-s-milk-bar-x",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Gelato shop with only one or two vegan flavours daily",
+"closed": false
+},
+{
+"i": "montrose-edinburgh",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Small plates wine bar from Timberyard team; no diet evidence found",
+"closed": false
+},
+{
+"i": "mr-singh-s-india-glasgow",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 1,
+"src": [
+{
+"d": "h",
+"t": "TableJourney Glasgow dietary guide: halal Indian kitchen",
+"u": "https://tablejourney.com/united-kingdom/glasgow/dietary/"
+}
+],
+"note": "Listed in a Glasgow halal guide; vegan and GF evidence unclear",
+"closed": false
+},
+{
+"i": "mrs-falafel-x",
+"vg": 1,
+"v": 1,
+"gf": 0,
+"h": 2,
+"src": [
+{
+"d": "h",
+"t": "Zabihah: fully halal, no alcohol",
+"u": "https://www.zabihah.com/restaurants/cbea3fc3-7767-11ef-95ae-6045bdeb9f57/mrs-falafel-glasgow-glasgow-city"
+},
+{
+"d": "vg",
+"t": "HappyCow listing and reviews",
+"u": "https://www.happycow.net/reviews/mrs-falafel-glasgow-208509"
+},
+{
+"d": "vg",
+"t": "Spinach guide: very vegan-friendly",
+"u": "https://spinach.guide/venues/mrs-falafel-69635/"
+}
+],
+"note": "Fully halal Levantine spot, vegan falafel wraps and salads",
+"closed": false
+},
+{
+"i": "munros-restaurant-x",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "New Scottish restaurant in Paisley; no dietary evidence found",
+"closed": false
+},
+{
+"i": "nando-s-glasgow-west-end-x",
+"vg": 0,
+"v": 0,
+"gf": 1,
+"h": 0,
+"src": [
+{
+"d": "gf",
+"t": "Coeliac Sanctuary: Nando's Glasgow GF guidance",
+"u": "https://www.coeliacsanctuary.co.uk/wheretoeat/nationwide/nandos/glasgow-g2-6ay"
+},
+{
+"d": "gf",
+"t": "Find Me Gluten Free: Nando's Glasgow coeliac review",
+"u": "https://www.findmeglutenfree.com/biz/nandos/6694629358043136/reviews/5098990229651456"
+}
+],
+"note": "Chain GF procedures praised by coeliacs; not on Nando's halal branch list",
+"closed": false
+},
+{
+"i": "nowita-ice-cream-x",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Ice cream shop with only two or three vegan sorbets",
+"closed": false
+},
+{
+"i": "number-16-x",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Modern Scottish bistro; only generic diet tags found",
+"closed": false
+}
+]
