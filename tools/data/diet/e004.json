@@ -1,0 +1,348 @@
+[
+{
+"i": "caithness-a-x",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Cannot identify a single venue from this name; not searched.",
+"closed": false
+},
+{
+"i": "cajun-x",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Generic cuisine description, not a single identifiable venue; not searched.",
+"closed": false
+},
+{
+"i": "cala-cala-edinburgh",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Search found no information about this venue.",
+"closed": false
+},
+{
+"i": "calabash-restaurant-x",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 2,
+"src": [
+{
+"d": "h",
+"t": "Zabihah: fully halal, certified",
+"u": "https://www.zabihah.com/restaurants/ca291220-7767-11ef-95ae-6045bdeb9f57/the-calabash-glasgow-glasgow-city"
+}
+],
+"note": "African restaurant on Union St; Zabihah lists all food as certified halal.",
+"closed": false
+},
+{
+"i": "caley-bar-edinburgh",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Cocktail bar; only generic OpenTable vegan and GF tags found.",
+"closed": false
+},
+{
+"i": "cameron-grill-x",
+"vg": 1,
+"v": 1,
+"gf": 1,
+"h": 0,
+"src": [
+{
+"d": "vg",
+"t": "HappyCow: separate vegan menu",
+"u": "https://logs.happycow.net/europe/scotland/alexandria/print"
+},
+{
+"d": "v",
+"t": "HappyCow: separate vegan menu",
+"u": "https://logs.happycow.net/europe/scotland/alexandria/print"
+},
+{
+"d": "gf",
+"t": "Cameron House site: GF and vegan menus",
+"u": "https://www.cameronhouse.co.uk/dining-bars/cameron-grill"
+}
+],
+"note": "Hotel restaurant with separate vegan and gluten free menus.",
+"closed": false
+},
+{
+"i": "camille-london",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "French bistro; only generic OpenTable vegan and GF tags.",
+"closed": false
+},
+{
+"i": "camp-trippalindee-madison",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Rooftop bar at Graduate Madison; no dietary evidence found.",
+"closed": false
+},
+{
+"i": "candlenut-singapore",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Peranakan restaurant serving pork; only generic GF tag found.",
+"closed": false
+},
+{
+"i": "candy-s-dream-cake-aberdeen",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Hong Kong style bakery; no dietary evidence found.",
+"closed": false
+},
+{
+"i": "cannon-dundee",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Brunch cafe; some GF options but no separate menu.",
+"closed": false
+},
+{
+"i": "cape-verde-glasgow",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Could not identify a Glasgow venue of this name.",
+"closed": false
+},
+{
+"i": "caper-cure-glasgow",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Search found no dietary information for this venue.",
+"closed": false
+},
+{
+"i": "carrigan-s-blantyre-x",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Search found no information about this venue.",
+"closed": false
+},
+{
+"i": "carroll-gardens-new-york",
+"vg": 1,
+"v": 1,
+"gf": 0,
+"h": 0,
+"src": [
+{
+"d": "vg",
+"t": "Vegan Victuals: outstanding vegan pizza",
+"u": "https://veganvictuals.com/ff-pizzeria-🇮🇹-in-carroll-gardens-brooklyn"
+},
+{
+"d": "v",
+"t": "Vegan Victuals: vegan slices and pies",
+"u": "https://veganvictuals.com/ff-pizzeria-🇮🇹-in-carroll-gardens-brooklyn"
+}
+],
+"note": "Scored as F&F Pizzeria; praised vegan pizza by the slice.",
+"closed": false
+},
+{
+"i": "cartmel-edinburgh",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Could not identify an Edinburgh venue of this name.",
+"closed": false
+},
+{
+"i": "carvoeiro-pt",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "A town in Portugal, not a single venue; not searched.",
+"closed": false
+},
+{
+"i": "casa-bonita-glasgow",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Search found no information about this venue.",
+"closed": false
+},
+{
+"i": "casa-mia-x",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Only a Dumfries Casa Mia found; Glasgow venue unverified.",
+"closed": false
+},
+{
+"i": "cassajojo-bakes-the-barras-glasgow",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Market bakery; search found no dietary information.",
+"closed": false
+},
+{
+"i": "castle-view-indian-x",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Search found no information about this venue.",
+"closed": false
+},
+{
+"i": "cataria-x",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Michelin listed grill and seafood restaurant; no dietary evidence.",
+"closed": false
+},
+{
+"i": "cavendish-x",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Could not identify a Glasgow venue of this name.",
+"closed": false
+},
+{
+"i": "celantano-glasgow",
+"vg": 0,
+"v": 0,
+"gf": 1,
+"h": 0,
+"src": [
+{
+"d": "gf",
+"t": "Find Me Gluten Free: fresh GF pasta, very safe",
+"u": "https://www.findmeglutenfree.com/biz/celentanos/4573001612394496"
+}
+],
+"note": "Fresh gluten free pasta and bread, staff knowledgeable per GF reviews.",
+"closed": false
+},
+{
+"i": "champagne-central-bar-glasgow",
+"vg": 0,
+"v": 1,
+"gf": 0,
+"h": 0,
+"src": [
+{
+"d": "v",
+"t": "OpenTable: veggie afternoon tea reviewed",
+"u": "https://opentable.sg/champagne-central"
+}
+],
+"note": "Vegetarian afternoon tea available; GF only on request.",
+"closed": false
+},
+{
+"i": "chandni-chowk-glasgow",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Search found no information about this venue.",
+"closed": false
+},
+{
+"i": "charlie-browns-glasgow",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Sandwich takeaway; no dietary evidence found.",
+"closed": false
+},
+{
+"i": "chawt-pet-noi-glasgow",
+"vg": 1,
+"v": 1,
+"gf": 1,
+"h": 1,
+"src": [
+{
+"d": "vg",
+"t": "Uber Eats: vegetarian/vegan menu section",
+"u": "https://www.ubereats.com/gb/store/chawp-pet-noi-thai-street-food/7u9QbucXX6qEl1pYg8A1pw"
+},
+{
+"d": "v",
+"t": "Uber Eats: vegetarian/vegan menu section",
+"u": "https://www.ubereats.com/gb/store/chawp-pet-noi-thai-street-food/7u9QbucXX6qEl1pYg8A1pw"
+},
+{
+"d": "h",
+"t": "Uber Eats: listed as Halal",
+"u": "https://www.ubereats.com/gb/store/chawp-pet-noi-thai-street-food/7u9QbucXX6qEl1pYg8A1pw"
+},
+{
+"d": "gf",
+"t": "Atly: safe, lots of GF options",
+"u": "https://www.atly.com/gluten-free/location/Chawp-Pet-Noi---Thai-street-food"
+}
+],
+"note": "Chawp Pet Noi Thai street food; halal listed, veggie section, GF praised.",
+"closed": false
+}
+]

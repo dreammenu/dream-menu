@@ -1,0 +1,401 @@
+[
+{
+"i": "ballymaloe-cookery-school-x",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Cookery school; runs vegetarian and GF courses but no dining reputation found",
+"closed": false
+},
+{
+"i": "balmaha-glasgow",
+"vg": 1,
+"v": 1,
+"gf": 1,
+"h": 0,
+"src": [
+{
+"d": "vg",
+"t": "HappyCow: vegan dishes labelled",
+"u": "https://www.happycow.net/reviews/the-oak-tree-inn-balmaha-241756"
+},
+{
+"d": "v",
+"t": "HappyCow listing",
+"u": "https://www.happycow.net/reviews/the-oak-tree-inn-balmaha-241756"
+},
+{
+"d": "gf",
+"t": "Find Me Gluten Free: separate GF menu",
+"u": "https://www.findmeglutenfree.com/biz/oak-tree-inn/4510193455071232"
+}
+],
+"note": "Oak Tree Inn: labelled vegan dishes and a separate gluten friendly menu",
+"closed": false
+},
+{
+"i": "bambi-e8-x",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "No clear dietary evidence found",
+"closed": false
+},
+{
+"i": "banana-leaf-glasgow",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "South Indian; only aggregator tags found, halal info conflicting",
+"closed": false
+},
+{
+"i": "banana-tree-x",
+"vg": 1,
+"v": 1,
+"gf": 0,
+"h": 1,
+"src": [
+{
+"d": "vg",
+"t": "Veganuary: over 40% of menu vegan",
+"u": "https://veganuary.com/restaurants/banana-tree/"
+},
+{
+"d": "v",
+"t": "HappyCow: separate veggie/vegan menu",
+"u": "https://happycow.net/reviews/banana-tree-london-85628"
+},
+{
+"d": "h",
+"t": "Banana Tree: Halal Friendly List certified",
+"u": "https://bananatree.co.uk/halal-friendly-restaurant"
+}
+],
+"note": "Chain-level evidence; Glasgow branch not confirmed. GF labelled but shared kitchen",
+"closed": false
+},
+{
+"i": "bancone-covent-garden-london",
+"vg": 1,
+"v": 1,
+"gf": 1,
+"h": 0,
+"src": [
+{
+"d": "vg",
+"t": "Bancone: full vegan offering",
+"u": "https://bancone.co.uk/journal/theveganedition"
+},
+{
+"d": "v",
+"t": "HappyCow listing",
+"u": "https://www.happycow.net/reviews/bancone-london-417842"
+},
+{
+"d": "gf",
+"t": "Atly: trained staff, praised GF pasta",
+"u": "https://www.atly.com/gluten-free/location/BanconeCoventGarden5"
+},
+{
+"d": "gf",
+"t": "Find Me Gluten Free reviews",
+"u": "https://www.findmeglutenfree.com/biz/bancone/6595304414117888"
+}
+],
+"note": "Fresh pasta bar with vegan menu and well rated gluten free pasta",
+"closed": false
+},
+{
+"i": "banffshire-edinburgh",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Could not identify a venue by this name in Edinburgh",
+"closed": false
+},
+{
+"i": "bangkok-diners-club-glasgow",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Manchester Thai restaurant; no clear dietary evidence found",
+"closed": false
+},
+{
+"i": "bank-street-bar-kitchen-x",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "No clear dietary evidence found",
+"closed": false
+},
+{
+"i": "bao-borough-london",
+"vg": 1,
+"v": 1,
+"gf": 0,
+"h": 0,
+"src": [
+{
+"d": "vg",
+"t": "Spinach: separate vegan menu",
+"u": "https://spinach.guide/venues/bao-borough-14868/"
+},
+{
+"d": "v",
+"t": "HappyCow listing",
+"u": "https://www.happycow.net/reviews/bao-borough-south-east-london-352437"
+}
+],
+"note": "Vegan options on a separate menu, listed on HappyCow",
+"closed": false
+},
+{
+"i": "bar-canete-x",
+"vg": 0,
+"v": 0,
+"gf": 1,
+"h": 0,
+"src": [
+{
+"d": "gf",
+"t": "Find Me Gluten Free: knowledgeable, GF bread",
+"u": "https://www.findmeglutenfree.com/biz/canete/5819042743582720"
+},
+{
+"d": "gf",
+"t": "Atly: accommodating, trained staff",
+"u": "https://www.atly.com/gluten-free/location/Cañete"
+}
+],
+"note": "Coeliac diners praise staff knowledge and gluten free bread",
+"closed": false
+},
+{
+"i": "bar-dacaio-hamburg",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "No clear dietary evidence found",
+"closed": false
+},
+{
+"i": "bar-glue-liverpool",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Cocktail bar; no dietary evidence found",
+"closed": false
+},
+{
+"i": "bar-iberico-nottingham",
+"vg": 1,
+"v": 1,
+"gf": 1,
+"h": 0,
+"src": [
+{
+"d": "vg",
+"t": "HappyCow: separate vegan menu",
+"u": "https://www.happycow.net/reviews/bar-iberico-nottingham-133031"
+},
+{
+"d": "v",
+"t": "Bar Iberico vegan menu",
+"u": "https://www.visit-nottinghamshire.co.uk/downloads/dmsimgs/1589_Bar_Iberico_A5_Vegan_Menu_AW_1838741599.pdf"
+},
+{
+"d": "gf",
+"t": "Atly: GF friendly, food kept separate",
+"u": "https://www.atly.com/gluten-free/location/BarIberico"
+}
+],
+"note": "Separate vegan menu; gluten free diners report careful handling",
+"closed": false
+},
+{
+"i": "bar-italia-x",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Historic Soho cafe; no dietary evidence found",
+"closed": false
+},
+{
+"i": "bar-napoli-edinburgh",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Only aggregator tags found; no clear dietary evidence",
+"closed": false
+},
+{
+"i": "bar-vitrine-copenhagen",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Wine bar; no dietary evidence found",
+"closed": false
+},
+{
+"i": "barrio-fiesta-filipino-festival-glasgow",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "A festival, not a single venue",
+"closed": false
+},
+{
+"i": "bartenders-lounge-aberdeen",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Cocktail bar; no food dietary evidence found",
+"closed": false
+},
+{
+"i": "basement-gelato-edinburgh",
+"vg": 1,
+"v": 1,
+"gf": 0,
+"h": 0,
+"src": [
+{
+"d": "vg",
+"t": "HappyCow: dairy-free clearly marked",
+"u": "https://www.happycow.net/reviews/basement-gelato-co-edinburgh-411616"
+},
+{
+"d": "v",
+"t": "Spinach: very vegan friendly",
+"u": "https://spinach.guide/venues/basement-gelato-co-71087/"
+}
+],
+"note": "Gelato shop with clearly labelled vegan flavours",
+"closed": false
+},
+{
+"i": "basement-jazz-cafe-x",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Could not identify this venue in Glasgow",
+"closed": false
+},
+{
+"i": "basil-co-whitstable",
+"vg": 1,
+"v": 1,
+"gf": 0,
+"h": 0,
+"src": [
+{
+"d": "vg",
+"t": "HappyCow: vegan options",
+"u": "https://www.happycow.net/europe/england/whitstable/print"
+},
+{
+"d": "v",
+"t": "Spinach: staff knowledgeable about vegan",
+"u": "https://spinach.guide/venues/basil-co-60712/"
+}
+],
+"note": "Italian bistro with several vegan dishes; GF options but no coeliac detail",
+"closed": false
+},
+{
+"i": "battipaglia-spots-x",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Generic description, not a single venue",
+"closed": false
+},
+{
+"i": "bayswell-park-hotel-dunbar",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Only booking site tags found; no clear dietary evidence",
+"closed": false
+},
+{
+"i": "beastie-brews-x",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "No information found for this venue",
+"closed": false
+},
+{
+"i": "beat-6-glasgow",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Charity restaurant; no clear dietary evidence found",
+"closed": false
+},
+{
+"i": "beatnik-edinburgh",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Coffee shop; only one or two vegan bakes",
+"closed": false
+},
+{
+"i": "beaufort-hotel-x",
+"vg": 0,
+"v": 0,
+"gf": 1,
+"h": 0,
+"src": [
+{
+"d": "gf",
+"t": "Find Me Gluten Free: dedicated GF fryer",
+"u": "https://www.findmeglutenfree.com/biz/beaufort-hotel-inverness/5805654724444160"
+}
+],
+"note": "Chef adapts dishes and uses a dedicated gluten free fryer",
+"closed": false
+}
+]

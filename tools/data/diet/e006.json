@@ -1,0 +1,361 @@
+[
+{
+"i": "clydeside-containers-x",
+"vg": 1,
+"v": 1,
+"gf": 0,
+"h": 0,
+"src": [
+{
+"d": "vg",
+"t": "Glasgow Chamber: Rabbit Food vegan vendor",
+"u": "https://glasgowchamberofcommerce.com/glasgow-city-hub/city-hub-updates/2025/march/20/rabbit-food-joins-clydeside-containers-project-bringing-punk-rock-vegan-junk-food-to-glasgow"
+},
+{
+"d": "v",
+"t": "Glasgow Chamber: Rabbit Food vegan vendor",
+"u": "https://glasgowchamberofcommerce.com/glasgow-city-hub/city-hub-updates/2025/march/20/rabbit-food-joins-clydeside-containers-project-bringing-punk-rock-vegan-junk-food-to-glasgow"
+}
+],
+"note": "Street food hub with an all-vegan vendor; one GF crumble stall only.",
+"closed": false
+},
+{
+"i": "coach-and-horses-london",
+"vg": 1,
+"v": 1,
+"gf": 0,
+"h": 0,
+"src": [
+{
+"d": "v",
+"t": "HappyCow: London's first vegetarian pub",
+"u": "https://happycow.net/reviews/the-coach-and-horses-london-33232?page=4"
+},
+{
+"d": "vg",
+"t": "HappyCow reviews: vegan tofish and pies",
+"u": "https://www.happycow.net/reviews/the-coach-and-horses-london-33232?page=1"
+}
+],
+"note": "Long known as veggie pub; Time Out now says it may not serve food.",
+"closed": false
+},
+{
+"i": "coatbridge-mum-glasgow",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Not a venue (a person), so not searched.",
+"closed": false
+},
+{
+"i": "cocktail-geeks-edinburgh",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Cocktail bar; no clear dietary evidence found.",
+"closed": false
+},
+{
+"i": "cocovaa-chocolatier-madison",
+"vg": 1,
+"v": 1,
+"gf": 0,
+"h": 0,
+"src": [
+{
+"d": "vg",
+"t": "HappyCow: vegan range of bonbons and bark",
+"u": "https://happycow.net/reviews/cocovaa-chocolatier-madison-436415"
+},
+{
+"d": "v",
+"t": "HappyCow listing",
+"u": "https://happycow.net/reviews/cocovaa-chocolatier-madison-436415"
+}
+],
+"note": "Chocolatier listed on HappyCow with a vegan range.",
+"closed": false
+},
+{
+"i": "cocobana-x",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "No clear dietary or halal evidence found.",
+"closed": false
+},
+{
+"i": "cocorico-edinburgh",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Only aggregator mentions of GF options; no solid evidence.",
+"closed": false
+},
+{
+"i": "coffee-non-cocktail-x",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Not a venue (generic description), so not searched.",
+"closed": false
+},
+{
+"i": "cofradia-de-pescadores-newcastle-upon-tyne",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Seafood restaurant in Arguineguin; no clear dietary evidence found.",
+"closed": false
+},
+{
+"i": "coia-glasgow",
+"vg": 0,
+"v": 0,
+"gf": 1,
+"h": 0,
+"src": [
+{
+"d": "gf",
+"t": "Atly: GF options, coeliac reviewer praise",
+"u": "https://www.atly.com/gluten-free/location/Coia's-Cafe-Restaurant"
+}
+],
+"note": "Listed on Atly with GF options; coeliac diner says staff check.",
+"closed": false
+},
+{
+"i": "cologne-glasgow",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Could not identify a Glasgow venue by this name.",
+"closed": false
+},
+{
+"i": "colombian-bites-glasgow-x",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Barras street food stall; no clear dietary evidence found.",
+"closed": false
+},
+{
+"i": "compton-mcrae-x",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Could not find any information on this venue.",
+"closed": false
+},
+{
+"i": "connies-x",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Could not identify a Glasgow venue by this name.",
+"closed": false
+},
+{
+"i": "coopers-hawk-glasgow",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Cooper's Hawk is a US chain; no Glasgow venue found.",
+"closed": false
+},
+{
+"i": "copal-x",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Could not identify a Glasgow venue by this name.",
+"closed": false
+},
+{
+"i": "corner-tree-cafe-aberdeen",
+"vg": 0,
+"v": 0,
+"gf": 1,
+"h": 0,
+"src": [
+{
+"d": "gf",
+"t": "Press and Journal: best GF takeaway in Aberdeen",
+"u": "https://pressandjournal.co.uk/fp/lifestyle/food-and-drink/3973353/the-6-best-gluten-free-takeaway-options-in-aberdeen"
+},
+{
+"d": "gf",
+"t": "Atly listing",
+"u": "https://www.atly.com/gluten-free/location/CornerTreeCafe"
+}
+],
+"note": "Newspaper GF list pick; vegan options reported as limited.",
+"closed": false
+},
+{
+"i": "corrochio-s-glasgow",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Dalston Mexican; only booking-site tags, no clear evidence.",
+"closed": false
+},
+{
+"i": "corvis-chippy-x",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Could not identify this chippy.",
+"closed": false
+},
+{
+"i": "cosi-paris",
+"vg": 1,
+"v": 1,
+"gf": 0,
+"h": 0,
+"src": [
+{
+"d": "v",
+"t": "Paris by Mouth: vegetarian friendly, vegan options",
+"u": "https://parisbymouth.com/?p=22905"
+},
+{
+"d": "vg",
+"t": "Paris by Mouth: vegan options",
+"u": "https://parisbymouth.com/?p=22905"
+}
+],
+"note": "Focaccia sandwich shop praised for veggie and vegan choices.",
+"closed": false
+},
+{
+"i": "costco-glasgow-x",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Warehouse food court; no venue-specific dietary evidence.",
+"closed": false
+},
+{
+"i": "cottage-restaurant-glasgow",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Small Inveraray restaurant; no clear dietary evidence found.",
+"closed": false
+},
+{
+"i": "coupette-london",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Cocktail bar; only booking-site tags, no clear evidence.",
+"closed": false
+},
+{
+"i": "courtyard-cafe-glasgow",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Fintry cafe; no clear dietary evidence found.",
+"closed": false
+},
+{
+"i": "cowshed-liverpool",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Steakhouse; only unverified Atly listing.",
+"closed": false
+},
+{
+"i": "crab-shak-glasgow",
+"vg": 0,
+"v": 0,
+"gf": 1,
+"h": 0,
+"src": [
+{
+"d": "gf",
+"t": "Atly: wide variety of GF dishes",
+"u": "https://www.atly.com/gluten-free/location/Crabshakk"
+}
+],
+"note": "Assumed Crabshakk; seafood with many GF dishes, one veggie dish.",
+"closed": false
+},
+{
+"i": "crabshaak-glasgow",
+"vg": 0,
+"v": 0,
+"gf": 1,
+"h": 0,
+"src": [
+{
+"d": "gf",
+"t": "Atly: wide variety of GF dishes",
+"u": "https://www.atly.com/top/gluten-free/location/Crabshakk"
+}
+],
+"note": "Assumed Crabshakk; seafood with many GF dishes, one veggie dish.",
+"closed": false
+},
+{
+"i": "crabskak-glasgow",
+"vg": 0,
+"v": 0,
+"gf": 1,
+"h": 0,
+"src": [
+{
+"d": "gf",
+"t": "Atly: wide variety of GF dishes",
+"u": "https://www.atly.com/gluten-free/location/Crabshakk"
+}
+],
+"note": "Assumed Crabshakk; seafood with many GF dishes, one veggie dish.",
+"closed": false
+}
+]

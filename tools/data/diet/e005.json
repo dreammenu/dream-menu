@@ -1,0 +1,407 @@
+[
+{
+"i": "chazito-s-latin-cuisine-x",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "No dietary evidence found for this venue.",
+"closed": false
+},
+{
+"i": "cheeca-lodge-islamorada",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Resort restaurants list only generic options; no clear dietary reputation.",
+"closed": false
+},
+{
+"i": "chef-kenny-us",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "No New York venue identified; Chef Kenny's vegan restaurants are in Las Vegas.",
+"closed": false
+},
+{
+"i": "chennai-s-marina-x",
+"vg": 1,
+"v": 1,
+"gf": 0,
+"h": 1,
+"src": [
+{
+"d": "vg",
+"t": "HappyCow listing, vegan options clearly marked",
+"u": "https://www.happycow.net/reviews/chennais-marina-edinburgh-386062"
+},
+{
+"d": "v",
+"t": "HappyCow listing",
+"u": "https://www.happycow.net/reviews/chennais-marina-edinburgh-386062"
+},
+{
+"d": "h",
+"t": "Deliveroo menu labels chicken dishes halal",
+"u": "https://deliveroo.co.uk/menu/edinburgh/southwest-edinburgh/chennais-marina-edingburgh-west-central"
+}
+],
+"note": "South Indian with clearly marked vegan dishes; chicken labelled halal.",
+"closed": false
+},
+{
+"i": "chettinad-mess-edinburgh",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Only generic directory tags for vegan and halal options; unverified.",
+"closed": false
+},
+{
+"i": "chez-janou-paris",
+"vg": 0,
+"v": 0,
+"gf": 1,
+"h": 0,
+"src": [
+{
+"d": "gf",
+"t": "Find Me Gluten Free reviews, separate allergen menu",
+"u": "https://www.findmeglutenfree.com/biz/chez-janou/5816069442371584"
+}
+],
+"note": "Allergen menu and good GF reviews; some cross-contamination risk.",
+"closed": false
+},
+{
+"i": "chez-lahlou-s-x",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "No dietary evidence found for this venue.",
+"closed": false
+},
+{
+"i": "chilli-grill-glasgow",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 2,
+"src": [
+{
+"d": "h",
+"t": "Zabihah: fully halal, certified",
+"u": "https://www.zabihah.com/restaurants/ca358c19-7767-11ef-95ae-6045bdeb9f57/chilli-glasgow-glasgow-city"
+}
+],
+"note": "Fully halal peri peri grill on Hillington Road, per Zabihah.",
+"closed": false
+},
+{
+"i": "chilli-padi-newcastle",
+"vg": 1,
+"v": 1,
+"gf": 0,
+"h": 2,
+"src": [
+{
+"d": "h",
+"t": "NewcastleGateshead halal guide: fully halal menu",
+"u": "https://newcastlegateshead.com/blog/halal-dining-in-newcastlegateshead"
+},
+{
+"d": "vg",
+"t": "HappyCow listing with vegan menu reviews",
+"u": "https://www.happycow.net/reviews/chilli-padi-newcastle-upon-tyne-290250"
+},
+{
+"d": "v",
+"t": "HappyCow listing",
+"u": "https://www.happycow.net/reviews/chilli-padi-newcastle-upon-tyne-290250"
+}
+],
+"note": "Fully halal Malaysian; HappyCow-listed vegan menu, some availability gaps.",
+"closed": false
+},
+{
+"i": "chilli-pickle-brighton-x",
+"vg": 1,
+"v": 1,
+"gf": 0,
+"h": 0,
+"src": [
+{
+"d": "vg",
+"t": "HappyCow listing",
+"u": "https://www.happycow.net/reviews/the-chilli-pickle-brighton-297935"
+},
+{
+"d": "vg",
+"t": "The Infatuation: perfect for vegans",
+"u": "https://www.theinfatuation.com/london/reviews/the-chilli-pickle"
+},
+{
+"d": "v",
+"t": "HappyCow listing",
+"u": "https://www.happycow.net/reviews/the-chilli-pickle-brighton-297935"
+}
+],
+"note": "Well reviewed vegan dishes; now at Meeting House Lane, not Jubilee Street.",
+"closed": false
+},
+{
+"i": "china-one-wishaw",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "No dietary evidence found for this venue.",
+"closed": false
+},
+{
+"i": "chinaskis-x",
+"vg": 1,
+"v": 1,
+"gf": 0,
+"h": 0,
+"src": [
+{
+"d": "vg",
+"t": "HappyCow: separate vegan menu",
+"u": "https://www.happycow.net/reviews/chinaskis-glasgow-77984"
+},
+{
+"d": "v",
+"t": "HappyCow listing",
+"u": "https://www.happycow.net/reviews/chinaskis-glasgow-77984"
+}
+],
+"note": "Bourbon bar with a separate vegan menu.",
+"closed": false
+},
+{
+"i": "choco-cartel-x",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "No dietary evidence found for this venue.",
+"closed": false
+},
+{
+"i": "chocolate-general-glasgow",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Generic food category, not a single venue.",
+"closed": false
+},
+{
+"i": "chocolate-fondant-x",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "A dish, not a venue.",
+"closed": false
+},
+{
+"i": "choola-x",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Venue could not be identified in search.",
+"closed": false
+},
+{
+"i": "chop-chop-x",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "No dietary evidence found for this venue.",
+"closed": false
+},
+{
+"i": "chop-grill-bar-x",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Hotel grill; only generic gluten-free options tag.",
+"closed": false
+},
+{
+"i": "chorrita-cantina-x",
+"vg": 0,
+"v": 1,
+"gf": 2,
+"h": 0,
+"src": [
+{
+"d": "gf",
+"t": "Atly: dedicated GF place, everything gluten free",
+"u": "https://www.atly.com/gluten-free/location/ChorritoCantina"
+},
+{
+"d": "gf",
+"t": "TableJourney: 100% gluten-free cantina",
+"u": "https://tablejourney.com/united-kingdom/edinburgh/dietary/gluten-free/"
+},
+{
+"d": "v",
+"t": "Palate review: many plates vegetarian",
+"u": "https://www.palatemag.co.uk/?p=6576"
+}
+],
+"note": "Venue is Chorrito; fully gluten-free kitchen, few vegan options.",
+"closed": false
+},
+{
+"i": "chow-glasgow",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "No dietary evidence found for this venue.",
+"closed": false
+},
+{
+"i": "chunky-doughs-airdrie",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "No dietary evidence found for this venue.",
+"closed": false
+},
+{
+"i": "church-on-the-hill-x",
+"vg": 1,
+"v": 1,
+"gf": 0,
+"h": 0,
+"src": [
+{
+"d": "vg",
+"t": "Spinach guide: vegan menu, very vegan-friendly",
+"u": "https://spinach.guide/venues/church-on-the-hill-69138/"
+},
+{
+"d": "v",
+"t": "Spinach guide",
+"u": "https://spinach.guide/venues/church-on-the-hill-69138/"
+}
+],
+"note": "Gastropub with a vegan menu; mixed gluten-free reports.",
+"closed": false
+},
+{
+"i": "city-centre-ice-cream-van-glasgow",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Generic description, not an identifiable venue.",
+"closed": false
+},
+{
+"i": "civerinos-edinburgh",
+"vg": 1,
+"v": 1,
+"gf": 0,
+"h": 0,
+"src": [
+{
+"d": "vg",
+"t": "HappyCow: plant-based menu items",
+"u": "https://www.happycow.net/reviews/civerinos-slice-edinburgh-231316"
+},
+{
+"d": "vg",
+"t": "HappyCow listing Forrest Road",
+"u": "https://happycow.net/reviews/civerinos-edinburgh-329671"
+},
+{
+"d": "v",
+"t": "HappyCow listing",
+"u": "https://happycow.net/reviews/civerinos-edinburgh-329671"
+}
+],
+"note": "Pizza group with a dedicated plant-based range.",
+"closed": false
+},
+{
+"i": "cladach-beach-x",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Likely Cladach Beach House drinks maker; no dietary evidence.",
+"closed": false
+},
+{
+"i": "clarets-x",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "New Rocca Group brasserie, opened 2026; no dietary evidence yet.",
+"closed": false
+},
+{
+"i": "claridge-s-x",
+"vg": 1,
+"v": 1,
+"gf": 0,
+"h": 0,
+"src": [
+{
+"d": "vg",
+"t": "Claridge's own separate vegan menu",
+"u": "https://www.claridges.co.uk/siteassets/restaurants--bars/foyer--reading-room/menus/2025/11.-november/the-foyer-and-reading-room-vegan-menu-november-2025.pdf"
+},
+{
+"d": "v",
+"t": "Claridge's vegan menu",
+"u": "https://www.claridges.co.uk/siteassets/restaurants--bars/foyer--reading-room/menus/2025/11.-november/the-foyer-and-reading-room-vegan-menu-november-2025.pdf"
+}
+],
+"note": "Separate vegan menus; GF reviews positive but unverified.",
+"closed": false
+},
+{
+"i": "club-a-steakhouse-new-york",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Classic steakhouse; no clear dietary evidence.",
+"closed": false
+}
+]

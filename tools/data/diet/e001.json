@@ -1,0 +1,444 @@
+[
+{
+"i": "beck-hall-x",
+"vg": 2,
+"v": 2,
+"gf": 1,
+"h": 0,
+"src": [
+{
+"d": "vg",
+"t": "Good Hotel Guide: 100% plant-based hotel",
+"u": "https://goodhotelguide.com/review/beck-hall"
+},
+{
+"d": "v",
+"t": "VegNews: 100 percent vegan hotel",
+"u": "https://vegnews.com/beck-hall-england-vegan-hotel-yorkshire-dales"
+},
+{
+"d": "gf",
+"t": "Atly: accommodating, dedicated GF menu, trained staff",
+"u": "https://www.atly.com/gluten-free/location/BeckHall"
+}
+],
+"note": "Fully vegan hotel restaurant in Malham; dedicated gluten free menu.",
+"closed": false
+},
+{
+"i": "beefy-boys-x",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Only a single vegan burger and GF bun swap found; no Glasgow detail.",
+"closed": false
+},
+{
+"i": "belfast-and-i-x",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Could not identify a single venue by this name.",
+"closed": false
+},
+{
+"i": "bella-vita-glasgow",
+"vg": 1,
+"v": 1,
+"gf": 1,
+"h": 0,
+"src": [
+{
+"d": "vg",
+"t": "Spinach: separate vegan menu, outstanding for vegans",
+"u": "https://spinach.guide/venues/bella-vita-69151/"
+},
+{
+"d": "v",
+"t": "Spinach: separate vegan menu",
+"u": "https://spinach.guide/venues/bella-vita-69151/"
+},
+{
+"d": "gf",
+"t": "Atly: accommodating, GF menu and pasta",
+"u": "https://www.atly.com/gluten-free/location/BellaVita2"
+}
+],
+"note": "Separate vegan menu and gluten free menu praised by reviewers.",
+"closed": false
+},
+{
+"i": "benares-x",
+"vg": 1,
+"v": 1,
+"gf": 0,
+"h": 2,
+"src": [
+{
+"d": "h",
+"t": "Zabihah: halal certificate visible, fully halal",
+"u": "https://app.zabihah.com/restaurants/ca15caba-7767-11ef-95ae-6045bdeb9f57/benares-mayfair-greater-london"
+},
+{
+"d": "h",
+"t": "TripAligner: fully Halal certified",
+"u": "https://tripaligner.com/countries/united-kingdom-34/destinations/london-38198/places/benares-restaurant-bar-731399"
+},
+{
+"d": "v",
+"t": "OpenTable: vegetarian tasting menu",
+"u": "https://www.opentable.com/r/benares-london?ref=11291"
+},
+{
+"d": "vg",
+"t": "Deliveroo menu: labelled vegan dishes",
+"u": "https://deliveroo.co.uk/menu/london/mayfair/benares-restaurant-and-bar"
+}
+],
+"note": "Michelin Indian, halal certified, vegetarian tasting menu, labelled vegan dishes.",
+"closed": false
+},
+{
+"i": "benoit-paris",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Classic French bistro; diets only on request, no clear evidence.",
+"closed": false
+},
+{
+"i": "bensons-x",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Could not identify this Glasgow venue in search.",
+"closed": false
+},
+{
+"i": "bento-glasgow",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Only Edinburgh Bento results found; Glasgow venue not identified.",
+"closed": false
+},
+{
+"i": "bertie-s-x",
+"vg": 1,
+"v": 1,
+"gf": 1,
+"h": 1,
+"src": [
+{
+"d": "vg",
+"t": "Dish Cult: vegan fish and chips, vegan haggis",
+"u": "https://www.dishcult.com/articles/a-spotlight-on-sustainability-berties"
+},
+{
+"d": "v",
+"t": "Dish Cult: veggie and vegan options",
+"u": "https://www.dishcult.com/articles/a-spotlight-on-sustainability-berties"
+},
+{
+"d": "gf",
+"t": "Deliveroo: GF menu cooked separately in veg oil",
+"u": "https://deliveroo.co.uk/menu/edinburgh/old-town/berties-proper-fish-and-chips"
+},
+{
+"d": "h",
+"t": "Deliveroo: GF range suggested for halal customers",
+"u": "https://deliveroo.co.uk/menu/edinburgh/old-town/berties-proper-fish-and-chips"
+}
+],
+"note": "Separate GF menu fried apart in veg oil; vegan fish; halal fish option.",
+"closed": false
+},
+{
+"i": "bianca-x",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Italian neighbourhood bistro; no dietary evidence found.",
+"closed": false
+},
+{
+"i": "bianchi-s-x",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Could not identify this Glasgow venue in search.",
+"closed": false
+},
+{
+"i": "bibimbap-glasgow",
+"vg": 1,
+"v": 1,
+"gf": 0,
+"h": 0,
+"src": [
+{
+"d": "vg",
+"t": "HappyCow: several vegan options, staff vegan-aware",
+"u": "https://stats.happycow.net/reviews/bibimbap-glasgow-116059"
+},
+{
+"d": "v",
+"t": "HappyCow listing",
+"u": "https://happycow.net/reviews/bibimbap-glasgow-116059"
+}
+],
+"note": "HappyCow listed with plenty of vegan dishes; GF labels but no coeliac evidence.",
+"closed": false
+},
+{
+"i": "bibury-trout-farm-x",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Trout cafe; only generic vegetarian and GF options mentioned.",
+"closed": false
+},
+{
+"i": "bicocchis-fraserburgh",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Venue exists but no dietary information found.",
+"closed": false
+},
+{
+"i": "bier-halle-glasgow",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Vegan and GF pizza bases offered; Atly unverified, not enough evidence.",
+"closed": false
+},
+{
+"i": "big-bear-bakery-glasgow",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Only one or two rotating vegan bakes; rated poor for vegans.",
+"closed": false
+},
+{
+"i": "big-licks-skypark-x",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 2,
+"src": [
+{
+"d": "h",
+"t": "Feed the Lion: Big Licks fully halal",
+"u": "https://www.feedthelion.co.uk/?p=62630"
+}
+],
+"note": "Scottish dessert and burger chain described as fully halal.",
+"closed": false
+},
+{
+"i": "billy-ho-x",
+"vg": 0,
+"v": 0,
+"gf": 1,
+"h": 0,
+"src": [
+{
+"d": "gf",
+"t": "Atly: separate gluten-free menu",
+"u": "https://www.atly.com/gluten-free/location/BillyHoJapaneseRestaurant.md"
+}
+],
+"note": "Japanese spot with separate gluten free menu; some cross-contact complaints.",
+"closed": false
+},
+{
+"i": "bimber-x",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "No location given; could not identify a single venue.",
+"closed": false
+},
+{
+"i": "bishopgate-gordon-ramsay-x",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Only generic 'can cater for dietary requirements' found for this branch.",
+"closed": false
+},
+{
+"i": "bistro-freddie-x",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Anglo-French bistro; only generic listing tags, no clear evidence.",
+"closed": false
+},
+{
+"i": "bistro-verde-aberdeen",
+"vg": 1,
+"v": 1,
+"gf": 0,
+"h": 0,
+"src": [
+{
+"d": "vg",
+"t": "Press and Journal: vegan, veggie, GF clearly marked",
+"u": "https://www.pressandjournal.co.uk/fp/lifestyle/food-and-drink/3550662/restaurant-review-bistro-verde-aberdeen/"
+},
+{
+"d": "v",
+"t": "Press and Journal review",
+"u": "https://www.pressandjournal.co.uk/fp/lifestyle/food-and-drink/3550662/restaurant-review-bistro-verde-aberdeen/"
+}
+],
+"note": "Seafood bistro with clearly labelled vegan and veggie range.",
+"closed": false
+},
+{
+"i": "black-bear-burger-london",
+"vg": 1,
+"v": 1,
+"gf": 0,
+"h": 1,
+"src": [
+{
+"d": "vg",
+"t": "QSR Media: full vegan menu at Brixton",
+"u": "https://qsrmedia.com/menu-innovations/news/black-bear-burger-offers-fully-vegan-menu-brixton-restaurant"
+},
+{
+"d": "v",
+"t": "QSR Media: vegan menu alongside regular",
+"u": "https://qsrmedia.com/menu-innovations/news/black-bear-burger-offers-fully-vegan-menu-brixton-restaurant"
+},
+{
+"d": "h",
+"t": "Deliveroo: chicken items labelled halal",
+"u": "https://deliveroo.co.uk/menu/london/brixton/black-bear-burger-brixton"
+}
+],
+"note": "Vegan menu at Brixton, halal chicken; beef and bacon not halal.",
+"closed": false
+},
+{
+"i": "black-pine-glasgow",
+"vg": 1,
+"v": 1,
+"gf": 0,
+"h": 0,
+"src": [
+{
+"d": "vg",
+"t": "Spinach: very vegan-friendly, many vegan options",
+"u": "https://spinach.guide/venues/black-pine-coffee-co-70568/"
+},
+{
+"d": "v",
+"t": "HappyCow listing",
+"u": "https://www.happycow.net/reviews/black-pine-coffee-co-glasgow-333461"
+}
+],
+"note": "Coffee shop praised for many vegan bakes and plant milks.",
+"closed": false
+},
+{
+"i": "black-rabbit-x",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Only Edinburgh vegan cafe found; Glasgow venue not identified.",
+"closed": false
+},
+{
+"i": "black-sheep-coffee-x",
+"vg": 1,
+"v": 1,
+"gf": 0,
+"h": 0,
+"src": [
+{
+"d": "vg",
+"t": "Spinach: very vegan-friendly, vegan toasts",
+"u": "https://spinach.guide/venues/black-sheep-coffee-70616/"
+},
+{
+"d": "v",
+"t": "HappyCow chain listing: vegan items",
+"u": "https://www.happycow.net/reviews/black-sheep-coffee-cardiff-497821"
+}
+],
+"note": "Coffee chain with plant milks and vegan pastries; Glasgow branch unspecified.",
+"closed": false
+},
+{
+"i": "black-truffle-looks-unreal-x",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Not a venue name; looks like a comment or caption.",
+"closed": false
+},
+{
+"i": "blackbeards-beach-bar-x",
+"vg": 1,
+"v": 1,
+"gf": 1,
+"h": 0,
+"src": [
+{
+"d": "vg",
+"t": "HappyCow: clearly labelled vegan options",
+"u": "https://happycow.net/reviews/blackbeards-beach-bar-grill-mallorca-345314"
+},
+{
+"d": "v",
+"t": "Wanderlog: separate vegan menu",
+"u": "https://wanderlog.com/place/details/2688007/blackbeards-beach-bar--grill"
+},
+{
+"d": "gf",
+"t": "Find Me Gluten Free: GF menu, dedicated fryer",
+"u": "https://www.findmeglutenfree.com/biz/blackbeards/5527707007451136"
+}
+],
+"note": "Magaluf beach bar with separate vegan and GF menus, dedicated GF fryer.",
+"closed": false
+}
+]

@@ -1,0 +1,412 @@
+[
+{
+"i": "brennan-carr-new-york",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "No dietary evidence found for this Brooklyn roast beef spot",
+"closed": false
+},
+{
+"i": "brew-culture-edinburgh",
+"vg": 1,
+"v": 1,
+"gf": 0,
+"h": 0,
+"src": [
+{
+"d": "vg",
+"t": "HappyCow listing, vegan pastries praised",
+"u": "https://happycow.net/reviews/brew-culture-queensferry-279134"
+},
+{
+"d": "v",
+"t": "HappyCow listing",
+"u": "https://happycow.net/reviews/brew-culture-queensferry-279134"
+}
+],
+"note": "South Queensferry cafe with a good range of vegan cakes and pastries",
+"closed": false
+},
+{
+"i": "brewstone-swansea",
+"vg": 1,
+"v": 1,
+"gf": 1,
+"h": 0,
+"src": [
+{
+"d": "vg",
+"t": "Eat Out Vegan Wales, own vegan menu",
+"u": "https://eatoutvegan.wales/restaurant/brewstone"
+},
+{
+"d": "v",
+"t": "Eat Out Vegan Wales",
+"u": "https://eatoutvegan.wales/restaurant/brewstone"
+},
+{
+"d": "gf",
+"t": "Atly, accommodating, dedicated GF menu, trained staff",
+"u": "https://www.atly.com/gluten-free/location/BrewStone"
+}
+],
+"note": "Separate vegan menu and dedicated gluten free menu; some cross-contamination risk",
+"closed": false
+},
+{
+"i": "brian-maule-x",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Closed in 2023 after 22 years, per SLTN and SquareMeal",
+"closed": true
+},
+{
+"i": "bricklayers-arms-putney-london",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Real ale pub; no food dietary evidence found",
+"closed": false
+},
+{
+"i": "broomieknowe-golf-club-bonnyrigg",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Clubhouse menu labels v, vg and GF options but no wider reputation",
+"closed": false
+},
+{
+"i": "brunswick-house-vauxhall-london",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Diets catered on request only; no clear reputation found",
+"closed": false
+},
+{
+"i": "bucksbar-glasgow",
+"vg": 1,
+"v": 1,
+"gf": 0,
+"h": 1,
+"src": [
+{
+"d": "h",
+"t": "Deliveroo menu, chicken burgers marked Halal",
+"u": "https://deliveroo.co.uk/menu/glasgow/glasgow-city-centre/bucks-bar-west-regent-street"
+},
+{
+"d": "vg",
+"t": "OpenTable, praised for vegetarian and vegan options",
+"u": "https://opentable.com.au/phrase/3646278"
+},
+{
+"d": "v",
+"t": "Deliveroo, vegetarian jackfruit version of any burger",
+"u": "https://deliveroo.co.uk/menu/glasgow/glasgow-city-centre/bucks-bar-west-regent-street"
+}
+],
+"note": "Halal fried chicken; veggie and vegan burgers cannot be made gluten free",
+"closed": false
+},
+{
+"i": "buddha-bar-crete",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Could not identify a specific venue in Crete; no evidence found",
+"closed": false
+},
+{
+"i": "bullhouse-glasgow",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Venue could not be identified in search results",
+"closed": false
+},
+{
+"i": "bundobust-edinburgh",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Search returned no evidence for an Edinburgh branch; worth rechecking",
+"closed": false
+},
+{
+"i": "bunhouse-chinatown-london",
+"vg": 1,
+"v": 1,
+"gf": 0,
+"h": 0,
+"src": [
+{
+"d": "vg",
+"t": "HappyCow, many labelled vegan dishes",
+"u": "https://happycow.net/reviews/bun-house-london-277489"
+},
+{
+"d": "v",
+"t": "HappyCow listing",
+"u": "https://happycow.net/reviews/bun-house-london-277489"
+}
+],
+"note": "Labelled vegan buns; Time Out lists it closed, HappyCow shows hours",
+"closed": false
+},
+{
+"i": "buoy-and-oyster-x",
+"vg": 1,
+"v": 1,
+"gf": 1,
+"h": 0,
+"src": [
+{
+"d": "vg",
+"t": "Visit Kent, additional vegan menu",
+"u": "https://www.visitkent.co.uk/attractions/buoy-and-oyster-1916"
+},
+{
+"d": "v",
+"t": "Visit Kent, vegetarian options",
+"u": "https://www.visitkent.co.uk/attractions/buoy-and-oyster-1916"
+},
+{
+"d": "gf",
+"t": "Atly, accommodating, praised GF reviews",
+"u": "https://www.atly.com/gluten-free/location/BuoyAndOyster"
+}
+],
+"note": "Seafood restaurant with a separate vegan menu and well reviewed GF options",
+"closed": false
+},
+{
+"i": "bury-market-edinburgh",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Large market in Bury, not a single venue; some vegan stalls exist",
+"closed": false
+},
+{
+"i": "buyers-club-liverpool",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Only vegan sorbets and an unverified GF review found",
+"closed": false
+},
+{
+"i": "cava-brasserie-glasgow",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Giffnock brasserie; no dietary evidence found",
+"closed": false
+},
+{
+"i": "caesars-social-x",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Venue could not be identified in search results",
+"closed": false
+},
+{
+"i": "cafe-boheme-edinburgh",
+"vg": 1,
+"v": 1,
+"gf": 0,
+"h": 0,
+"src": [
+{
+"d": "vg",
+"t": "Sunday Post review, plenty of vegan options",
+"u": "https://sundaypost.com/fp/cafe-boheme-windmill-brae-aberdeen"
+},
+{
+"d": "v",
+"t": "Sunday Post review",
+"u": "https://sundaypost.com/fp/cafe-boheme-windmill-brae-aberdeen"
+}
+],
+"note": "Aberdeen French restaurant with plenty of vegan and vegetarian options",
+"closed": false
+},
+{
+"i": "cafe-canna-glasgow",
+"vg": 1,
+"v": 1,
+"gf": 0,
+"h": 0,
+"src": [
+{
+"d": "vg",
+"t": "Cafe Canna 2026 menu, vegan versions marked",
+"u": "https://cafecanna.co.uk/files/cafe-canna-2026-menu.pdf"
+},
+{
+"d": "v",
+"t": "Cafe Canna 2026 menu",
+"u": "https://cafecanna.co.uk/files/cafe-canna-2026-menu.pdf"
+}
+],
+"note": "Isle of Canna cafe; mains offered in vegetarian and vegan versions",
+"closed": false
+},
+{
+"i": "cafe-continental-stalybridge",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Stalybridge bistro; no dietary evidence found",
+"closed": false
+},
+{
+"i": "cafe-domenico-edinburgh",
+"vg": 1,
+"v": 1,
+"gf": 0,
+"h": 0,
+"src": [
+{
+"d": "vg",
+"t": "Spinach guide, vegan menu, outstanding for vegans",
+"u": "https://spinach.guide/venues/cafe-domenico-70542/"
+},
+{
+"d": "v",
+"t": "Spinach guide",
+"u": "https://spinach.guide/venues/cafe-domenico-70542/"
+}
+],
+"note": "Leith Italian with good vegan choices; GF pasta reports unverified",
+"closed": false
+},
+{
+"i": "cafe-du-monde-us",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Beignets and coffee only; no dietary evidence found",
+"closed": false
+},
+{
+"i": "cafe-harmony-aberdeen",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Limited vegan options; GF reports unverified",
+"closed": false
+},
+{
+"i": "cafe-rojano-padstow",
+"vg": 1,
+"v": 1,
+"gf": 1,
+"h": 0,
+"src": [
+{
+"d": "gf",
+"t": "Atly, celiac friendly, dedicated GF menu and appliances",
+"u": "https://www.atly.com/gluten-free/location/Caffè-Rojano-by-Paul-Ainsworth"
+},
+{
+"d": "vg",
+"t": "HappyCow, separate vegan menu",
+"u": "https://www.happycow.net/reviews/rojanos-in-the-square-padstow-189528"
+},
+{
+"d": "v",
+"t": "HappyCow listing",
+"u": "https://www.happycow.net/reviews/rojanos-in-the-square-padstow-189528"
+}
+],
+"note": "Separate gluten free menu with dedicated appliances, plus a vegan menu",
+"closed": false
+},
+{
+"i": "cafe-royal-edinburgh",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Historic oyster bar; only generic vegan and GF tags found",
+"closed": false
+},
+{
+"i": "caffe-parma-x",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "GF pasta available but no coeliac safety evidence",
+"closed": false
+},
+{
+"i": "cafe-cuil-x",
+"vg": 1,
+"v": 1,
+"gf": 0,
+"h": 0,
+"src": [
+{
+"d": "vg",
+"t": "HappyCow, marked vegan options, good reviews",
+"u": "https://www.happycow.net/reviews/cafe-cuil-isle-of-skye-291549"
+},
+{
+"d": "v",
+"t": "HappyCow listing",
+"u": "https://www.happycow.net/reviews/cafe-cuil-isle-of-skye-291549"
+}
+],
+"note": "Skye cafe with a few clearly marked, well reviewed vegan dishes",
+"closed": false
+},
+{
+"i": "cairngorm-coffee-edinburgh",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "HappyCow lists Frederick St branch closed; reopened 2022, status unclear",
+"closed": false
+}
+]

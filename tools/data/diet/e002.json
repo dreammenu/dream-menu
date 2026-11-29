@@ -1,0 +1,400 @@
+[
+{
+"i": "blackberry-farm-glasgow",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Venue not found in search; no dietary evidence",
+"closed": false
+},
+{
+"i": "blacklock-glasgow",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "No Glasgow-specific dietary evidence found",
+"closed": false
+},
+{
+"i": "bleu-bao-x",
+"vg": 1,
+"v": 1,
+"gf": 0,
+"h": 0,
+"src": [
+{
+"d": "vg",
+"t": "HappyCow listing, vegan bao, rolls, noodles",
+"u": "https://www.happycow.net/reviews/bleu-bao-paris-344660"
+},
+{
+"d": "v",
+"t": "HappyCow listing",
+"u": "https://www.happycow.net/reviews/bleu-bao-paris-344660"
+}
+],
+"note": "HappyCow lists vegan bao and noodles; ask to specify vegan",
+"closed": false
+},
+{
+"i": "blondies-x",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Venue could not be identified in search",
+"closed": false
+},
+{
+"i": "blue-barbican-x",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Venue could not be identified in search",
+"closed": false
+},
+{
+"i": "blue-dog-x",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Cocktail bar; no clear dietary evidence found",
+"closed": false
+},
+{
+"i": "bob-bob-ricard-edinburgh",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Address given is London; no dietary evidence found",
+"closed": false
+},
+{
+"i": "bodega-x",
+"vg": 1,
+"v": 1,
+"gf": 1,
+"h": 0,
+"src": [
+{
+"d": "gf",
+"t": "Atly: 100% gluten-free menu",
+"u": "https://www.atly.com/gluten-free/location/Bodega10"
+},
+{
+"d": "gf",
+"t": "Sunday Post: separate GF area and fryers",
+"u": "https://www.pressreader.com/uk/the-sunday-post-inverness/20221106/283862987219777"
+},
+{
+"d": "vg",
+"t": "Spinach guide: outstanding for vegans",
+"u": "https://spinach.guide/venues/bodega-71035/"
+},
+{
+"d": "v",
+"t": "Sunday Post: every veggie dish can be vegan",
+"u": "https://www.pressreader.com/uk/the-sunday-post-inverness/20221106/283862987219777"
+}
+],
+"note": "Reportedly all-GF taco menu; strong vegan options",
+"closed": false
+},
+{
+"i": "bohemia-jazz-cafe-granada",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Jazz cafe bar; no dietary evidence found",
+"closed": false
+},
+{
+"i": "bold-octopus-pt",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Seafood beach restaurant; only generic GF options tag",
+"closed": false
+},
+{
+"i": "bolifrit-x",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Venue could not be identified in search",
+"closed": false
+},
+{
+"i": "bon-bon-edinburgh",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Venue could not be identified in search",
+"closed": false
+},
+{
+"i": "boneheads-x",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Venue could not be identified in search",
+"closed": false
+},
+{
+"i": "bonheur-by-matt-abe-london",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Two Michelin star fine dining; no dietary evidence found",
+"closed": false
+},
+{
+"i": "bonnar-edinburgh",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Only generic booking-site diet tags found",
+"closed": false
+},
+{
+"i": "bonnie-wild-x",
+"vg": 1,
+"v": 1,
+"gf": 0,
+"h": 0,
+"src": [
+{
+"d": "vg",
+"t": "Bonnie & Wild site: caters vegan, veggie, GF",
+"u": "https://bonnieandwildmarket.com/sorry-we-cant-take-online-orders"
+},
+{
+"d": "v",
+"t": "Edinburgh.org listing: vegetarian meals",
+"u": "https://edinburgh.org/point-of-interest/bonnie-wilds-scottish-marketplace"
+}
+],
+"note": "Food hall with many stalls; vegan restaurant stall closed 2022",
+"closed": false
+},
+{
+"i": "boquerones-heaton-x",
+"vg": 1,
+"v": 1,
+"gf": 0,
+"h": 0,
+"src": [
+{
+"d": "vg",
+"t": "Spinach guide: very vegan-friendly",
+"u": "https://spinach.guide/venues/boquerones-tapas-and-cocktails-243804/"
+},
+{
+"d": "v",
+"t": "Atly reviews: plenty for vegetarians",
+"u": "https://www.atly.com/gluten-free/location/BoqueronesTapasAndCocktails"
+}
+],
+"note": "Good vegan tapas; GF options exist but no coeliac evidence",
+"closed": false
+},
+{
+"i": "borsalino-x",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Venue could not be identified in search",
+"closed": false
+},
+{
+"i": "bostock-bakery-x",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Artisan bakery; no dietary evidence found",
+"closed": false
+},
+{
+"i": "botany-glasgow",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Only a token gluten-free dessert mentioned",
+"closed": false
+},
+{
+"i": "bothy-glasgow-x",
+"vg": 1,
+"v": 1,
+"gf": 1,
+"h": 0,
+"src": [
+{
+"d": "gf",
+"t": "Atly: celiac friendly, most dishes GF",
+"u": "https://www.atly.com/gluten-free/location/BothyGlasgow"
+},
+{
+"d": "vg",
+"t": "Spinach guide: separate vegan menu",
+"u": "https://spinach.guide/venues/bothy-glasgow-245390/"
+},
+{
+"d": "v",
+"t": "HappyCow listing, vegan options",
+"u": "https://stats.happycow.net/reviews/the-bothy-glasgow-390209"
+}
+],
+"note": "Separate vegan menu; nearly everything can be made gluten free",
+"closed": false
+},
+{
+"i": "bottega-caruso-margate",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Italian restaurant; no dietary evidence found",
+"closed": false
+},
+{
+"i": "bowhouse-gb",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Farm food hub and market, not a single venue",
+"closed": false
+},
+{
+"i": "braemar-glasgow",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Venue could not be identified in search",
+"closed": false
+},
+{
+"i": "braidwoods-dalry",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Harden's lists it as closed; no dietary evidence",
+"closed": true
+},
+{
+"i": "brasserie-prince-x",
+"vg": 1,
+"v": 1,
+"gf": 0,
+"h": 0,
+"src": [
+{
+"d": "vg",
+"t": "Spinach guide: separate vegan menu",
+"u": "https://spinach.guide/venues/brasserie-prince-71345/"
+},
+{
+"d": "v",
+"t": "Menu labels vegetarian dishes",
+"u": "https://www.roccofortehotels.com/media/tjeem3hg/brasserie-prince-f-b-menu-winter-1.pdf"
+}
+],
+"note": "Separate vegan menu; GF only labelled as non gluten ingredients",
+"closed": false
+},
+{
+"i": "brea-x",
+"vg": 1,
+"v": 1,
+"gf": 1,
+"h": 0,
+"src": [
+{
+"d": "vg",
+"t": "Spinach guide: separate vegan menu",
+"u": "https://spinach.guide/venues/brea-52220/"
+},
+{
+"d": "v",
+"t": "Vegan Stirling guide",
+"u": "https://justinpluslauren.com/vegan-stirling-scotland/"
+},
+{
+"d": "gf",
+"t": "Atly: staff well-versed in coeliac disease",
+"u": "https://www.atly.com/gluten-free/location/Brea---Scottish-Restaurant1"
+}
+],
+"note": "Separate vegan menu; coeliac-aware staff, some cross-contamination risk",
+"closed": false
+},
+{
+"i": "bread-meats-bread-x",
+"vg": 1,
+"v": 1,
+"gf": 1,
+"h": 1,
+"src": [
+{
+"d": "gf",
+"t": "Atly: celiac friendly, dedicated fryer",
+"u": "https://www.atly.com/gluten-free/location/BreadMeatsBread3"
+},
+{
+"d": "vg",
+"t": "Spinach guide: outstanding for vegans",
+"u": "https://spinach.guide/venues/bread-meats-bread-68964"
+},
+{
+"d": "v",
+"t": "HappyCow: several vegan burgers",
+"u": "https://www.happycow.net/reviews/bread-meats-bread-glasgow-93200"
+},
+{
+"d": "h",
+"t": "DesignMyNight: halal options",
+"u": "https://www.designmynight.com/glasgow/bars/glasgow-city-centre/bread-meats-bread"
+}
+],
+"note": "GF buns and separate fryer; vegan and halal options",
+"closed": false
+}
+]
