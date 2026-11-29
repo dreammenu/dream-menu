@@ -1,0 +1,414 @@
+[
+{
+"i": "malo-glasgow",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Wine bar with snacks; no clear dietary evidence found",
+"closed": false
+},
+{
+"i": "mara-fish-bar-deli-corrie",
+"vg": 1,
+"v": 1,
+"gf": 0,
+"h": 0,
+"src": [
+{
+"d": "vg",
+"t": "Spinach guide: very vegan-friendly, clearly marked",
+"u": "https://spinach.guide/venues/mara-fish-bar-deli-69425/"
+},
+{
+"d": "v",
+"t": "HappyCow Arran listing",
+"u": "https://www.happycow.net/widget/europe/scotland/isle_of_arran"
+}
+],
+"note": "Seafood deli with well-reviewed, clearly marked vegan options",
+"closed": false
+},
+{
+"i": "maxwell-s-london",
+"vg": 0,
+"v": 0,
+"gf": 1,
+"h": 0,
+"src": [
+{
+"d": "gf",
+"t": "Find Me Gluten Free: separate GF menu",
+"u": "https://www.findmeglutenfree.com/biz/maxwells-bar-and-grill/6148104624144384"
+},
+{
+"d": "gf",
+"t": "Atly: dedicated chip fryer",
+"u": "https://www.atly.com/gluten-free/location/Maxwell's-Bar-Grill1"
+}
+],
+"note": "Covent Garden grill with separate GF menu and dedicated chip fryer",
+"closed": false
+},
+{
+"i": "meat-joint-scottish-steakhouse-x",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Steakhouse; no clear dietary evidence found",
+"closed": false
+},
+{
+"i": "mharsanta-scottish-restaurant-bar-x",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Some GF bread swaps and veggie dishes, nothing more substantial found",
+"closed": false
+},
+{
+"i": "mi-tierra-grill-cocktail-bar-helensburgh",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "No dietary information found for this venue",
+"closed": false
+},
+{
+"i": "momo-hub-mother-nepal-x",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "No clear dietary evidence found for the Glasgow branch",
+"closed": false
+},
+{
+"i": "mondo-coatbridge",
+"vg": 0,
+"v": 0,
+"gf": 1,
+"h": 0,
+"src": [
+{
+"d": "gf",
+"t": "Find Me Gluten Free: separate GF menu, celiac friendly votes",
+"u": "https://www.findmeglutenfree.com/biz/mondo/6332300066947072"
+},
+{
+"d": "gf",
+"t": "Coeliac Sanctuary listing",
+"u": "https://www.coeliacsanctuary.co.uk/wheretoeat/north-lanarkshire/coatbridge/mondo"
+}
+],
+"note": "Extensive separate GF menu; one report of wrong items served",
+"closed": false
+},
+{
+"i": "nyc-bar-and-grill-gb",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Burger bar on Hope St; no clear dietary evidence found",
+"closed": false
+},
+{
+"i": "naked-soup-glasgow",
+"vg": 1,
+"v": 1,
+"gf": 0,
+"h": 0,
+"src": [
+{
+"d": "vg",
+"t": "HappyCow: vegan bagels, daily vegan soup",
+"u": "https://happycow.net/reviews/naked-soup-glasgow-308620"
+},
+{
+"d": "vg",
+"t": "Spinach guide: separate vegan menu",
+"u": "https://spinach.guide/venues/naked-soup-70405/"
+}
+],
+"note": "West End soup cafe with separate vegan menu and daily vegan soup",
+"closed": false
+},
+{
+"i": "namak-mandi-x",
+"vg": 1,
+"v": 1,
+"gf": 0,
+"h": 2,
+"src": [
+{
+"d": "h",
+"t": "Tagvenue venue profile: Halal restaurant",
+"u": "https://tagvenue.com/venues/glasgow/46825/namak-mandi"
+},
+{
+"d": "vg",
+"t": "Spinach guide: vegan options clearly marked",
+"u": "https://spinach.guide/venues/namak-mandi-236959/"
+},
+{
+"d": "v",
+"t": "HappyCow listing",
+"u": "https://www.happycow.net/reviews/namak-mandi-glasgow-488194"
+}
+],
+"note": "Halal Peshawari restaurant with marked vegan options",
+"closed": false
+},
+{
+"i": "namaste-inbhir-nis-inverness",
+"vg": 1,
+"v": 1,
+"gf": 1,
+"h": 0,
+"src": [
+{
+"d": "vg",
+"t": "Spinach guide: many vegan options",
+"u": "https://spinach.guide/venues/namaste-inbhir-nis-70994/"
+},
+{
+"d": "gf",
+"t": "Atly: menu clearly marks GF, praised by GF diners",
+"u": "https://www.atly.com/gluten-free/location/NAMASTEINBHIRNIS"
+}
+],
+"note": "Market street food stall, clear GF and vegan labelling praised",
+"closed": false
+},
+{
+"i": "nanika-glasgow",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "No dietary information found for this venue",
+"closed": false
+},
+{
+"i": "nishiki-edinburgh",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Japanese izakaya; no clear dietary evidence found",
+"closed": false
+},
+{
+"i": "noble-rot-london",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "No clear dietary evidence found",
+"closed": false
+},
+{
+"i": "nobles-edinburgh",
+"vg": 0,
+"v": 0,
+"gf": 1,
+"h": 0,
+"src": [
+{
+"d": "gf",
+"t": "Atly: plenty of GF options, coeliac review",
+"u": "https://www.atly.com/gluten-free/location/Nobles-Cafe-Bar-Restaurant"
+}
+],
+"note": "Leith gastropub praised by a coeliac diner for GF choice",
+"closed": false
+},
+{
+"i": "number-one-the-balmoral-x",
+"vg": 0,
+"v": 1,
+"gf": 1,
+"h": 0,
+"src": [
+{
+"d": "v",
+"t": "Michelin Guide: vegetarian menu",
+"u": "https://guide.Michelin.com/it/it/city-of-edinburgh/edinburgh/ristorante/number-one"
+},
+{
+"d": "gf",
+"t": "Atly: GF tasting menu accommodated",
+"u": "https://www.atly.com/gluten-free/location/NumberOne2"
+}
+],
+"note": "Michelin dining room with vegetarian menu and GF tasting menu",
+"closed": false
+},
+{
+"i": "o-sole-mio-glasgow",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "GF pizza mentioned once, not enough coeliac evidence",
+"closed": false
+},
+{
+"i": "oban-seafood-hut-glasgow",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Seafood shack on Oban pier; no dietary evidence found",
+"closed": false
+},
+{
+"i": "opo-glasgow",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "No dietary information found for this venue",
+"closed": false
+},
+{
+"i": "osteria-finestra-pop-up-glasgow",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Pop-up; no dietary information found",
+"closed": false
+},
+{
+"i": "ottolenghi-edinburgh",
+"vg": 1,
+"v": 1,
+"gf": 0,
+"h": 0,
+"src": [
+{
+"d": "vg",
+"t": "SquareMeal: vegan friendly, ve options marked",
+"u": "https://www.squaremeal.co.uk/restaurants/ottolenghi-edinburgh_31408"
+},
+{
+"d": "v",
+"t": "Foursquare reviews: great for vegetarians and vegans",
+"u": "https://www.foursquare.com/venue/5b2c234425fb7b002cdc965e"
+}
+],
+"note": "Veg-led Middle Eastern menu with marked vegan options",
+"closed": false
+},
+{
+"i": "palm-tree-kitchen-gb",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "No dietary information found for this venue",
+"closed": false
+},
+{
+"i": "parveen-s-glasgow",
+"vg": 2,
+"v": 2,
+"gf": 0,
+"h": 0,
+"src": [
+{
+"d": "vg",
+"t": "Spinach guide: fully vegan",
+"u": "https://spinach.guide/venues/parveen-s-70602/"
+},
+{
+"d": "vg",
+"t": "HappyCow reviews",
+"u": "https://www.happycow.net/reviews/parveens-glasgow-339555"
+}
+],
+"note": "Fully vegan Pakistani canteen in Civic House, weekdays only",
+"closed": false
+},
+{
+"i": "pasha-glasgow",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 1,
+"src": [
+{
+"d": "h",
+"t": "Carluke Gazette: 10 best halal restaurants in Glasgow",
+"u": "https://www.carlukegazette.co.uk/whats-on/things-to-do/top-10-halal-restaurants-in-glasgow-3362362"
+},
+{
+"d": "h",
+"t": "Uber Eats: listed as Halal",
+"u": "https://ubereats.com/gb/store/pasha/GALY7wy3QeWTcPFHqQUQiA"
+}
+],
+"note": "Middle Eastern grill on halal restaurant lists",
+"closed": false
+},
+{
+"i": "piada-x",
+"vg": 1,
+"v": 1,
+"gf": 0,
+"h": 1,
+"src": [
+{
+"d": "h",
+"t": "Deliveroo menu: halal chicken",
+"u": "https://deliveroo.co.uk/menu/glasgow/shawlands-queens-park/piada-southside"
+},
+{
+"d": "vg",
+"t": "Deliveroo menu: labelled vegan dishes",
+"u": "https://deliveroo.co.uk/menu/glasgow/shawlands-queens-park/piada-southside"
+}
+],
+"note": "Piadina cafe with halal chicken and labelled vegan dishes",
+"closed": false
+},
+{
+"i": "pizzeria-1926-edinburgh",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Neapolitan pizzeria; only a token vegan pizza found",
+"closed": false
+},
+{
+"i": "poor-boys-kingston-upon-thames",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Po boy restaurant; mixed GF reports, no clear evidence",
+"closed": false
+}
+]

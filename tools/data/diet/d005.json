@@ -1,0 +1,347 @@
+[
+{
+"i": "alinea-x",
+"vg": 0,
+"v": 1,
+"gf": 1,
+"h": 0,
+"src": [
+{
+"d": "gf",
+"t": "Find Me Gluten Free coeliac reviews",
+"u": "https://www.findmeglutenfree.com/biz/alinea/4806096944627712"
+},
+{
+"d": "gf",
+"t": "Atly accommodating GF",
+"u": "https://www.atly.com/gluten-free/location/Alinea2"
+},
+{
+"d": "v",
+"t": "Elite Traveler dietary: vegetarian",
+"u": "https://elitetraveler.com/restaurants/ETRR91/alinea"
+}
+],
+"note": "Adapts tasting menu for vegetarian and gluten free with 72 hours notice",
+"closed": false
+},
+{
+"i": "allanwater-cafe-bridge-of-allan",
+"vg": 0,
+"v": 0,
+"gf": 1,
+"h": 0,
+"src": [
+{
+"d": "gf",
+"t": "Atly Bridge of Allan list, GF Wednesdays",
+"u": "https://atly.com/best/gluten-free/cafe-united-kingdom-bridge-of-allan"
+},
+{
+"d": "gf",
+"t": "Atly listing",
+"u": "https://www.atly.com/gluten-free/location/The-Allanwater-Café"
+}
+],
+"note": "Weekly gluten free day with gluten kept separate; GF fish and chips",
+"closed": false
+},
+{
+"i": "amano-auckland",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "GF on request but cross-contamination risk; vegan options rated poor",
+"closed": false
+},
+{
+"i": "amber-regent-x",
+"vg": 0,
+"v": 0,
+"gf": 1,
+"h": 0,
+"src": [
+{
+"d": "gf",
+"t": "Atly reviews of GF menu",
+"u": "https://www.atly.com/gluten-free/location/AmberRegent"
+},
+{
+"d": "gf",
+"t": "Quandoo: wealth of GF options",
+"u": "https://www.quandoo.co.uk/place/amber-regent-38560/about"
+}
+],
+"note": "Separate gluten free menu praised by diners; ask about cross-contact",
+"closed": false
+},
+{
+"i": "amisto-x",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "No dietary evidence found",
+"closed": false
+},
+{
+"i": "amsterdam-i-edinburgh",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Venue not identified; no dietary evidence found",
+"closed": false
+},
+{
+"i": "amuse-by-kevin-dalgleish-edinburgh",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "No dietary evidence found",
+"closed": false
+},
+{
+"i": "an-darna-glasgow",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "No dietary evidence found",
+"closed": false
+},
+{
+"i": "ana-y-jose-tulum",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "No dietary evidence found",
+"closed": false
+},
+{
+"i": "andanza-tapas-x",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "No dietary evidence found",
+"closed": false
+},
+{
+"i": "andrea-filosi-x",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Appears to be a person, not a venue; no evidence",
+"closed": false
+},
+{
+"i": "andys-golden-glasgow",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "No dietary evidence found",
+"closed": false
+},
+{
+"i": "angelina-s-glasgow",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "No dietary evidence found",
+"closed": false
+},
+{
+"i": "angels-with-bagpipes-edinburgh",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Only an unverified Atly listing; no clear dietary evidence",
+"closed": false
+},
+{
+"i": "angethi-glasgow",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Michelin-listed Indian; no clear dietary evidence found",
+"closed": false
+},
+{
+"i": "anna-maria-island-us",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "A place, not a single venue",
+"closed": false
+},
+{
+"i": "antica-porta-terra-glasgow",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Cefalu venue; only unverified Atly GF listing",
+"closed": false
+},
+{
+"i": "antiparos-glasgow",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "No Glasgow venue found; likely refers to Greek island",
+"closed": false
+},
+{
+"i": "antler-x",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Generic vegan and GF options listed only; nothing coeliac-specific",
+"closed": false
+},
+{
+"i": "antlers-restaurant-x",
+"vg": 1,
+"v": 1,
+"gf": 0,
+"h": 0,
+"src": [
+{
+"d": "vg",
+"t": "HappyCow Antlers Cafe",
+"u": "https://www.happycow.net/reviews/antlers-cafe-newtonmore-118913"
+},
+{
+"d": "vg",
+"t": "Spinach guide: very vegan-friendly",
+"u": "https://spinach.guide/venues/antlers-cafe-69091/"
+}
+],
+"note": "Vegan options clearly marked, vegan cheese and breakfast praised",
+"closed": false
+},
+{
+"i": "antojitos-aberdeen",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "No Aberdeen location found; Antojitos brand is vegan in Glasgow/Edinburgh",
+"closed": false
+},
+{
+"i": "ao-nang-th",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "A place, not a single venue",
+"closed": false
+},
+{
+"i": "ar-bord-x",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "No dietary evidence found",
+"closed": false
+},
+{
+"i": "ardshiel-glasgow",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Generic vegan and GF options mentioned; nothing clear enough",
+"closed": false
+},
+{
+"i": "arigato-x",
+"vg": 1,
+"v": 1,
+"gf": 1,
+"h": 0,
+"src": [
+{
+"d": "vg",
+"t": "HappyCow listing",
+"u": "https://happycow.net/reviews/arigato-sushi-santa-barbara-332388"
+},
+{
+"d": "vg",
+"t": "Yummy Mummy Kitchen: vegan menu section",
+"u": "https://www.yummymummykitchen.com/?p=36587"
+},
+{
+"d": "gf",
+"t": "Atly: knowledgeable GF staff",
+"u": "https://www.atly.com/gluten-free/location/ArigatoSushi1"
+}
+],
+"note": "Vegan menu section with 20+ items; GF-aware staff",
+"closed": false
+},
+{
+"i": "arnold-palmer-edinburgh",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "No Edinburgh venue found; likely a drink name",
+"closed": false
+},
+{
+"i": "arrochar-glasgow",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "A village, not a single venue",
+"closed": false
+},
+{
+"i": "ashiq-dunfermline",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Limited vegan options reported; no halal or GF evidence",
+"closed": false
+}
+]

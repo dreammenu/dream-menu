@@ -1,0 +1,364 @@
+[
+{
+"i": "1925-0-edinburgh",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Likely 1925 at the Pompadour; only generic veggie option tags found",
+"closed": false
+},
+{
+"i": "21-newcastle",
+"vg": 1,
+"v": 1,
+"gf": 0,
+"h": 0,
+"src": [
+{
+"d": "vg",
+"t": "Time Out Newcastle best restaurants",
+"u": "https://www.timeout.com/newcastle/restaurants/best-restaurants-in-newcastle"
+},
+{
+"d": "v",
+"t": "Time Out Newcastle best restaurants",
+"u": "https://www.timeout.com/newcastle/restaurants/best-restaurants-in-newcastle"
+}
+],
+"note": "Time Out praises plenty of plant-based options; GF praise lacks coeliac detail",
+"closed": false
+},
+{
+"i": "8848-0-aberdeen",
+"vg": 1,
+"v": 1,
+"gf": 1,
+"h": 0,
+"src": [
+{
+"d": "vg",
+"t": "HappyCow listing, vegan menu section",
+"u": "https://happycow.net/reviews/8848-restaurant-aberdeen-323039"
+},
+{
+"d": "v",
+"t": "HappyCow listing, vegetarian menu section",
+"u": "https://happycow.net/reviews/8848-restaurant-aberdeen-323039"
+},
+{
+"d": "gf",
+"t": "Atly, top GF spots Aberdeen",
+"u": "https://www.atly.com/gluten-free/location/8848"
+}
+],
+"note": "Nepalese/Indian with vegan section and well rated on Atly for GF",
+"closed": false
+},
+{
+"i": "9-75-x",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "No location given; venue could not be identified",
+"closed": false
+},
+{
+"i": "alba-indian-x",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "No dietary evidence found for this venue",
+"closed": false
+},
+{
+"i": "askr-edinburgh",
+"vg": 1,
+"v": 1,
+"gf": 0,
+"h": 0,
+"src": [
+{
+"d": "vg",
+"t": "Edinburgh Reporter, garden menu",
+"u": "https://theedinburghreporter.co.uk/2024/07/askr-unveils-new-a-la-carte-menu-creating-a-new-experience-for-diners"
+},
+{
+"d": "v",
+"t": "Edinburgh Reporter, garden menu",
+"u": "https://theedinburghreporter.co.uk/2024/07/askr-unveils-new-a-la-carte-menu-creating-a-new-experience-for-diners"
+}
+],
+"note": "Had a vegetarian and vegan garden menu; Hardens lists it closed",
+"closed": true
+},
+{
+"i": "abby-s-cakes-glasgow",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "No dietary evidence found for this bakery",
+"closed": false
+},
+{
+"i": "acadia-new-york",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Midtown Mediterranean spot; no clear dietary evidence found",
+"closed": false
+},
+{
+"i": "acai-parlour-stirling",
+"vg": 1,
+"v": 1,
+"gf": 0,
+"h": 0,
+"src": [
+{
+"d": "vg",
+"t": "Deliveroo, own description: vegan acai base",
+"u": "https://deliveroo.co.uk/menu/glasgow/glasgow-city-centre/the-acai-parlour-the-acai-parlour-rmu-wilko-c13-almondvale-centre"
+},
+{
+"d": "v",
+"t": "Deliveroo, own description: vegan acai base",
+"u": "https://deliveroo.co.uk/menu/glasgow/glasgow-city-centre/the-acai-parlour-the-acai-parlour-rmu-wilko-c13-almondvale-centre"
+}
+],
+"note": "Acai sorbet base is vegan; toppings vary. GF base only, no coeliac info",
+"closed": false
+},
+{
+"i": "achill-island-ie",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "This is an island, not a single venue; not scored",
+"closed": false
+},
+{
+"i": "ada-turkish-grill-x",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Halal and vegan only in aggregator tags; no solid evidence",
+"closed": false
+},
+{
+"i": "adeel-tandoori-x",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Listed on Zabihah but unverified with no halal summary",
+"closed": false
+},
+{
+"i": "africola-adelaide",
+"vg": 1,
+"v": 1,
+"gf": 1,
+"h": 0,
+"src": [
+{
+"d": "vg",
+"t": "Spinach guide, outstanding for vegans",
+"u": "https://spinach.guide/venues/africola-245927/"
+},
+{
+"d": "vg",
+"t": "HappyCow listing",
+"u": "https://www.happycow.net/reviews/africola-adelaide-486030"
+},
+{
+"d": "v",
+"t": "Sitchu best vegetarian restaurants Adelaide",
+"u": "https://sitchu.com.au/adelaide/restaurants/adelaides-best-vegetarian-restaurants"
+},
+{
+"d": "gf",
+"t": "Atly, knowledgeable GF staff",
+"u": "https://www.atly.com/gluten-free/location/Africola"
+}
+],
+"note": "Well regarded for vegan options; Atly says most menu available gluten free",
+"closed": false
+},
+{
+"i": "afternoon-glasgow",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Venue could not be identified in search",
+"closed": false
+},
+{
+"i": "aftertaste-manchester",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Venue could not be identified in search",
+"closed": false
+},
+{
+"i": "akbar-x",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 1,
+"src": [
+{
+"d": "h",
+"t": "Carluke Gazette, 10 best halal restaurants Glasgow",
+"u": "https://www.carlukegazette.co.uk/whats-on/things-to-do/top-10-halal-restaurants-in-glasgow-3362362"
+}
+],
+"note": "Assumed Akbar's, Sauchiehall St; on a newspaper best halal list",
+"closed": false
+},
+{
+"i": "akiko-glasgow",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Poke and sushi bar with a few labelled vegan dishes only",
+"closed": false
+},
+{
+"i": "akshaya-x",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Venue could not be identified in search",
+"closed": false
+},
+{
+"i": "al-forno-takapuna-auckland",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Only generic booking-site dietary tags found",
+"closed": false
+},
+{
+"i": "al-malky-x",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "No evidence found for this Cairo venue",
+"closed": false
+},
+{
+"i": "alain-edinburgh",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Location conflicts with Paris address; no evidence found",
+"closed": false
+},
+{
+"i": "alandas-glasgow",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Alandas found in Edinburgh, not Glasgow; only two or three vegan flavours",
+"closed": false
+},
+{
+"i": "albers-edinburgh",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Venue could not be identified in search",
+"closed": false
+},
+{
+"i": "albert-schloss-manchester",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Vegan options rated poor; GF evidence thin",
+"closed": false
+},
+{
+"i": "albis-southside-edinburgh",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Venue could not be identified in search",
+"closed": false
+},
+{
+"i": "alburito-edinburgh",
+"vg": 0,
+"v": 0,
+"gf": 1,
+"h": 0,
+"src": [
+{
+"d": "gf",
+"t": "Atly, accommodating GF, trained staff",
+"u": "https://www.atly.com/gluten-free/location/Alaburrito"
+}
+],
+"note": "Atly checked: trained staff, coeliac praise, some cross-contamination risk",
+"closed": false
+},
+{
+"i": "alby-s-x",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Alby's found in Edinburgh, not Glasgow; one vegan sandwich only",
+"closed": false
+},
+{
+"i": "alchemy-x",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Ambiguous name; could not confirm which Glasgow venue",
+"closed": false
+}
+]

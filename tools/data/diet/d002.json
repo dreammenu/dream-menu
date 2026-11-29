@@ -1,0 +1,415 @@
+[
+{
+"i": "taal-carluke",
+"vg": 1,
+"v": 1,
+"gf": 0,
+"h": 0,
+"src": [
+{
+"d": "vg",
+"t": "HappyCow: separate vegan menu",
+"u": "https://happycow.net/reviews/taal-restaurant-carluke-306991"
+},
+{
+"d": "v",
+"t": "HappyCow: separate vegan menu",
+"u": "https://happycow.net/reviews/taal-restaurant-carluke-306991"
+}
+],
+"note": "Separate vegan menu praised on HappyCow. No halal or GF evidence found.",
+"closed": false
+},
+{
+"i": "taco-libre-glasgow",
+"vg": 0,
+"v": 1,
+"gf": 0,
+"h": 0,
+"src": [
+{
+"d": "v",
+"t": "Poyst reviews: many vegetarian options",
+"u": "https://www.poyst.com/business/taco-libre"
+}
+],
+"note": "Venue is in Edinburgh. Veggie options praised; halal only an unconfirmed listing tag.",
+"closed": false
+},
+{
+"i": "tada-leeds",
+"vg": 1,
+"v": 1,
+"gf": 0,
+"h": 0,
+"src": [
+{
+"d": "vg",
+"t": "Spinach guide: vegan menu, outstanding for vegans",
+"u": "https://spinach.guide/venues/tada-65118/"
+},
+{
+"d": "vg",
+"t": "Best vegan restaurants in Leeds list",
+"u": "https://mystudenthalls.com/?p=62347"
+},
+{
+"d": "v",
+"t": "Discover Leeds: vegetarian and vegan options",
+"u": "https://discoverleeds.co.uk/things-to-see-and-do/food-and-drink/tada"
+}
+],
+"note": "Vegan bento and sushi well reviewed. GF options mentioned but no coeliac evidence.",
+"closed": false
+},
+{
+"i": "taisteal-x",
+"vg": 1,
+"v": 1,
+"gf": 0,
+"h": 0,
+"src": [
+{
+"d": "vg",
+"t": "HappyCow: vegan tasting menu",
+"u": "https://www.happycow.net/reviews/taisteal-edinburgh-463750"
+},
+{
+"d": "v",
+"t": "HappyCow: vegan tasting menu",
+"u": "https://www.happycow.net/reviews/taisteal-edinburgh-463750"
+}
+],
+"note": "Offers a full vegan tasting menu, well reviewed on HappyCow.",
+"closed": false
+},
+{
+"i": "tayvallich-inn-tayvallich",
+"vg": 0,
+"v": 1,
+"gf": 0,
+"h": 0,
+"src": [
+{
+"d": "v",
+"t": "Wild About Argyll vegetarian and vegan guide listing",
+"u": "https://www.wildaboutargyll.co.uk/eat-and-drink/vegetarian/?page=3"
+}
+],
+"note": "Seafood inn listed in Argyll's vegetarian and vegan guide. Little detail.",
+"closed": false
+},
+{
+"i": "terry-blacks-bbq-austin",
+"vg": 0,
+"v": 0,
+"gf": 1,
+"h": 0,
+"src": [
+{
+"d": "gf",
+"t": "Atly: accommodating gluten-free, GF marked",
+"u": "https://www.atly.com/gluten-free/location/Terry-Black's-Barbecue1"
+},
+{
+"d": "gf",
+"t": "Find Me Gluten Free: 4.0, no reactions",
+"u": "https://www.findmeglutenfree.com/biz/terry-blacks-barbecue/4918147650420736"
+}
+],
+"note": "Meat-focused BBQ. Meats largely gluten free and well rated by GF diners.",
+"closed": false
+},
+{
+"i": "the-basement-edinburgh",
+"vg": 1,
+"v": 1,
+"gf": 1,
+"h": 0,
+"src": [
+{
+"d": "vg",
+"t": "HappyCow: vegan-friendly, labelled menu",
+"u": "https://www.happycow.net/reviews/the-basement-edinburgh-279431"
+},
+{
+"d": "v",
+"t": "HappyCow: vegan-friendly, labelled menu",
+"u": "https://www.happycow.net/reviews/the-basement-edinburgh-279431"
+},
+{
+"d": "gf",
+"t": "Atly: trained staff, almost all menu GF",
+"u": "https://www.atly.com/gluten-free/location/TheBasement2"
+}
+],
+"note": "Mexican with labelled vegan dishes and a coeliac-praised, largely GF menu.",
+"closed": false
+},
+{
+"i": "the-blair-restaurant-kilwinning",
+"vg": 1,
+"v": 1,
+"gf": 0,
+"h": 0,
+"src": [
+{
+"d": "vg",
+"t": "Spinach guide: vegan menu, very vegan-friendly",
+"u": "https://spinach.guide/venues/the-blair-71076/"
+},
+{
+"d": "v",
+"t": "Spinach guide: vegan menu",
+"u": "https://spinach.guide/venues/the-blair-71076/"
+}
+],
+"note": "Country inn reported to have a vegan menu with several dishes.",
+"closed": false
+},
+{
+"i": "the-boathouse-gigha-isle-of-gigha",
+"vg": 0,
+"v": 1,
+"gf": 0,
+"h": 0,
+"src": [
+{
+"d": "v",
+"t": "Wild About Argyll vegetarian and vegan guide listing",
+"u": "https://wildaboutargyll.co.uk/page-templates-do-not-publish/eat-and-drink/vegan"
+}
+],
+"note": "Seafood focused. Usually one vegan dish only; listed in Argyll veggie guide.",
+"closed": false
+},
+{
+"i": "the-bonnie-badger-pub-x",
+"vg": 1,
+"v": 1,
+"gf": 0,
+"h": 0,
+"src": [
+{
+"d": "vg",
+"t": "HappyCow: separate vegan menu",
+"u": "https://happycow.net/reviews/the-bonnie-badger-gullane-148074"
+},
+{
+"d": "v",
+"t": "HappyCow: separate vegan menu",
+"u": "https://happycow.net/reviews/the-bonnie-badger-gullane-148074"
+}
+],
+"note": "Separate vegan menu. GF options marked but no clear coeliac evidence.",
+"closed": false
+},
+{
+"i": "the-bridge-inn-x",
+"vg": 0,
+"v": 0,
+"gf": 1,
+"h": 0,
+"src": [
+{
+"d": "gf",
+"t": "Atly: celiac friendly, dedicated GF menu",
+"u": "https://www.atly.com/gluten-free/location/TheBridgeInn7"
+}
+],
+"note": "Full gluten-free menu praised by coeliacs. Veggie options only generic.",
+"closed": false
+},
+{
+"i": "the-burnside-hotel-x",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "No dietary evidence found.",
+"closed": false
+},
+{
+"i": "the-canmore-dunfermline",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Some GF options noted, but no clear coeliac-aware evidence.",
+"closed": false
+},
+{
+"i": "the-connaught-london",
+"vg": 1,
+"v": 1,
+"gf": 1,
+"h": 0,
+"src": [
+{
+"d": "vg",
+"t": "Connaught site: vegan, vegetarian, GF menus",
+"u": "https://the-connaught.co.uk/restaurants-bars/jean-georges-at-the-connaught"
+},
+{
+"d": "v",
+"t": "Connaught site: vegetarian menu",
+"u": "https://the-connaught.co.uk/restaurants-bars/jean-georges-at-the-connaught"
+},
+{
+"d": "gf",
+"t": "Connaught site: separate gluten free menu",
+"u": "https://the-connaught.co.uk/restaurants-bars/jean-georges-at-the-connaught"
+}
+],
+"note": "Hotel restaurants offer separate vegan, vegetarian and gluten free menus.",
+"closed": false
+},
+{
+"i": "the-finnieston-x",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Few veggie dishes; GF diners report very limited options.",
+"closed": false
+},
+{
+"i": "the-free-company-gb",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Farm-to-table, whole-animal kitchen. No dietary evidence found.",
+"closed": false
+},
+{
+"i": "the-gate-x",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Bar with toasties; one vegan toastie only.",
+"closed": false
+},
+{
+"i": "the-grange-north-berwick",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Steakhouse with some veggie options; GF praise unverified.",
+"closed": false
+},
+{
+"i": "the-iron-duke-glasgow",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Deal listings say gluten free options not available.",
+"closed": false
+},
+{
+"i": "the-jolly-tamil-x",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "No venue-specific dietary evidence found.",
+"closed": false
+},
+{
+"i": "the-liquor-store-glasgow",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "No dietary evidence found.",
+"closed": false
+},
+{
+"i": "the-little-chartroom-x",
+"vg": 0,
+"v": 0,
+"gf": 1,
+"h": 0,
+"src": [
+{
+"d": "gf",
+"t": "Atly: accommodating, separate GF menu given",
+"u": "https://www.atly.com/gluten-free/location/TheLittleChartroom"
+}
+],
+"note": "Gluten free diners given their own menu. No vegan evidence.",
+"closed": false
+},
+{
+"i": "the-noble-glasgow",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "No results found for this venue.",
+"closed": false
+},
+{
+"i": "the-nook-abernethy",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Village cafe; no dietary evidence found.",
+"closed": false
+},
+{
+"i": "the-olive-house-glasgow",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "No results found for this venue.",
+"closed": false
+},
+{
+"i": "the-pizzaioli-ayr-x",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Review says advertised vegan cheese was unavailable.",
+"closed": false
+},
+{
+"i": "the-raglan-walthamstow-london",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Pub; no food dietary evidence found.",
+"closed": false
+},
+{
+"i": "the-red-herring-tarbert",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Seafood restaurant; only a passing GF mention in one review.",
+"closed": false
+}
+]

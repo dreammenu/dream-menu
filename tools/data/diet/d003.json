@@ -1,0 +1,356 @@
+[
+{
+"i": "the-riverside-1901-x",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "No dietary evidence found for this Cathcart venue.",
+"closed": false
+},
+{
+"i": "the-scran-and-scallie-x",
+"vg": 0,
+"v": 0,
+"gf": 1,
+"h": 0,
+"src": [
+{
+"d": "gf",
+"t": "Atly: accommodating GF, trained staff, homemade GF bread",
+"u": "https://www.atly.com/gluten-free/location/TheScranAndScallie"
+}
+],
+"note": "Gluten-free well regarded on Atly; some cross-contamination risk.",
+"closed": false
+},
+{
+"i": "the-taybank-dunkeld",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Says it caters for GF and vegan; Atly says GF not coeliac-safe.",
+"closed": false
+},
+{
+"i": "the-wee-hurrie-x",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "GF batter offered but no dedicated fryer; not coeliac safe per Atly.",
+"closed": false
+},
+{
+"i": "the-wee-taqueria-glasgow",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "No results found for this venue.",
+"closed": false
+},
+{
+"i": "westroom-edinburgh",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Only generic vegan/GF tags; reviewer found GF mains very limited.",
+"closed": false
+},
+{
+"i": "the-white-cross-london",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "No evidence found for the London pub.",
+"closed": false
+},
+{
+"i": "three-little-pigs-falkirk",
+"vg": 0,
+"v": 0,
+"gf": 1,
+"h": 0,
+"src": [
+{
+"d": "gf",
+"t": "Find Me GF: separate GF menu, dedicated GF fryer",
+"u": "https://www.findmeglutenfree.com/biz/three-little-pigs/6752626986844160"
+},
+{
+"d": "gf",
+"t": "Atly: dedicated GF menu, trained staff",
+"u": "https://www.atly.com/gluten-free/location/ThreeLittlePigs1"
+}
+],
+"note": "Dedicated GF menu and fryer; vegan options limited.",
+"closed": false
+},
+{
+"i": "toast-tea-x",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 1,
+"src": [
+{
+"d": "h",
+"t": "Deliveroo menu: chicken is halal",
+"u": "https://deliveroo.co.uk/menu/glasgow/glasgow-city-centre/toast-tea-glasgow"
+}
+],
+"note": "Halal chicken stated on menu; vegan options rated poor.",
+"closed": false
+},
+{
+"i": "top-cut-glasgow",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "No dietary evidence found.",
+"closed": false
+},
+{
+"i": "trinity-london",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Clapham Michelin restaurant; only generic booking-site tags found.",
+"closed": false
+},
+{
+"i": "trust-by-modou-x",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "No-menu tasting concept. Actually at 1132 Argyle St, not Cleveden Rd.",
+"closed": false
+},
+{
+"i": "verveine-cambridge-ma",
+"vg": 0,
+"v": 0,
+"gf": 2,
+"h": 0,
+"src": [
+{
+"d": "gf",
+"t": "Atly: 100% dedicated gluten-free",
+"u": "https://www.atly.com/best/gluten-free/cafe-united-states-massachusetts-cambridge"
+},
+{
+"d": "gf",
+"t": "Boston Uncovered: fully dedicated GF cafe",
+"u": "https://bostonuncovered.com/?p=15885"
+}
+],
+"note": "Fully gluten-free cafe and bakery.",
+"closed": false
+},
+{
+"i": "vietfresh-restaurant-x",
+"vg": 1,
+"v": 1,
+"gf": 0,
+"h": 0,
+"src": [
+{
+"d": "vg",
+"t": "Spinach guide: very vegan-friendly, clearly marked",
+"u": "https://spinach.guide/venues/viet-fresh-71025/"
+}
+],
+"note": "Clearly marked vegan dishes such as tofu pho and banh mi.",
+"closed": false
+},
+{
+"i": "watan-grill-x",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Only hygiene listing found; halal not confirmed.",
+"closed": false
+},
+{
+"i": "whip-bakes-by-amy-glasgow",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "No results found for this baker.",
+"closed": false
+},
+{
+"i": "white-cart-chip-shop-glasgow",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "No dietary evidence for the chip shop.",
+"closed": false
+},
+{
+"i": "white-house-oyster-seafood-bar-edinburgh",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Seafood bar; no clear dietary evidence. Real name White Horse.",
+"closed": false
+},
+{
+"i": "whos-cafe-paisley",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "No dietary evidence found.",
+"closed": false
+},
+{
+"i": "yamato-edinburgh",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Only generic vegan/GF tags on booking sites.",
+"closed": false
+},
+{
+"i": "zucca-east-kilbride",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 1,
+"src": [
+{
+"d": "h",
+"t": "Zabihah: chicken reported halal, partially halal",
+"u": "https://app.zabihah.com/restaurants/cabc2831-7767-11ef-95ae-6045bdeb9f57/zucca-east-kilbride-south-lanarkshire"
+}
+],
+"note": "Halal chicken reported; serves alcohol, partially halal.",
+"closed": false
+},
+{
+"i": "radicibus-x",
+"vg": 1,
+"v": 1,
+"gf": 1,
+"h": 0,
+"src": [
+{
+"d": "vg",
+"t": "Spinach guide: very vegan-friendly, vegan tasting menu",
+"u": "https://spinach.guide/venues/radicibus-71361/"
+},
+{
+"d": "gf",
+"t": "Atly: coeliac aware, flexible for GF",
+"u": "https://www.atly.com/gluten-free/location/RadiCibus"
+}
+],
+"note": "Vegan tasting menu and coeliac-aware service.",
+"closed": false
+},
+{
+"i": "10-tib-lane-manchester",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Only generic vegan/GF tags on OpenTable.",
+"closed": false
+},
+{
+"i": "100-princes-street-glasgow",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "No evidence found; address is Edinburgh, not Glasgow.",
+"closed": false
+},
+{
+"i": "101-bakery-edinburgh",
+"vg": 1,
+"v": 1,
+"gf": 0,
+"h": 0,
+"src": [
+{
+"d": "vg",
+"t": "Spinach guide: very vegan-friendly, vegan cinnamon rolls",
+"u": "https://spinach.guide/venues/101-bakery-69536"
+},
+{
+"d": "vg",
+"t": "Atly: good selection of vegan and GF options",
+"u": "https://www.atly.com/gluten-free/location/101Bakery"
+}
+],
+"note": "Praised vegan bakes; GF options but no coeliac safety info.",
+"closed": false
+},
+{
+"i": "111-or-studio-by-modou-i-glasgow",
+"vg": 1,
+"v": 1,
+"gf": 0,
+"h": 0,
+"src": [
+{
+"d": "vg",
+"t": "Spinach guide: 111 by Modou outstanding for vegans, vegan menu",
+"u": "https://spinach.guide/venues/111-by-modou-251672/"
+}
+],
+"note": "Scored for 111 by Modou vegan menu; Studio Modou unverified.",
+"closed": false
+},
+{
+"i": "17ngon-greenock-2",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "No results found for this venue.",
+"closed": false
+},
+{
+"i": "18-at-the-russacks-edinburgh",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Actually St Andrews; diets need advance notice, no halal.",
+"closed": false
+}
+]

@@ -1,0 +1,380 @@
+[
+{
+"i": "ashoka-ashton-lane-x",
+"vg": 1,
+"v": 1,
+"gf": 0,
+"h": 1,
+"src": [
+{
+"d": "vg",
+"t": "HappyCow: dedicated vegan and vegetarian menu section",
+"u": "https://www.happycow.net/reviews/ashoka-glasgow-372213"
+},
+{
+"d": "v",
+"t": "Spinach guide: separate vegan/veggie menu",
+"u": "https://spinach.guide/venues/ashoka-ashton-lane-70840/"
+},
+{
+"d": "h",
+"t": "Zabihah: all food certified halal (verbal assurance)",
+"u": "https://app.zabihah.com/restaurants/ca1649cc-7767-11ef-95ae-6045bdeb9f57/ashoka-ashton-lane-glasgow-glasgow-city"
+}
+],
+"note": "Separate vegan menu; Zabihah says all food halal. GF dishes labelled only. Halal on staff assurance only.",
+"closed": false
+},
+{
+"i": "ashoka-finnieston-x",
+"vg": 1,
+"v": 1,
+"gf": 0,
+"h": 1,
+"src": [
+{
+"d": "vg",
+"t": "Spinach guide: dedicated vegan and vegetarian section",
+"u": "https://spinach.guide/venues/ashoka-finnieston-71185/"
+},
+{
+"d": "v",
+"t": "HappyCow: vegan and vegetarian section",
+"u": "https://www.happycow.net/reviews/ashoka-glasgow-372213"
+},
+{
+"d": "h",
+"t": "First Table listing: Halal",
+"u": "https://www.firsttable.co.uk/glasgow/west-end/finnieston/ashoka-finnieston"
+}
+],
+"note": "Clearly labelled vegan section; listed as halal. GF dishes labelled only.",
+"closed": false
+},
+{
+"i": "ashton-ln-x",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Not a single venue (a street, area or description)"
+},
+{
+"i": "asia-edinburgh",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Could not identify a specific venue called Asia in Edinburgh.",
+"closed": false
+},
+{
+"i": "asia-i-x",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Not a single venue (a street, area or description)"
+},
+{
+"i": "asian-noodles-x",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Not a single venue (a street, area or description)"
+},
+{
+"i": "at-home-medium-rare-glasgow",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "No venue found matching this name in Glasgow.",
+"closed": false
+},
+{
+"i": "atami-dundalk-x",
+"vg": 1,
+"v": 1,
+"gf": 0,
+"h": 0,
+"src": [
+{
+"d": "vg",
+"t": "Spinach guide: many clearly marked vegan dishes",
+"u": "https://spinach.guide/venues/atami-japanese-cuisine-106932/"
+},
+{
+"d": "v",
+"t": "HappyCow listing",
+"u": "https://happycow.net/reviews/atami-japanese-cuisine-dundalk-264184"
+}
+],
+"note": "Japanese with clearly marked vegan dishes. No GF or halal evidence.",
+"closed": false
+},
+{
+"i": "atico-lounge-madison",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Rooftop lounge at Moxy Hotel; no dietary evidence found.",
+"closed": false
+},
+{
+"i": "atlantic-bar-brasserie-x",
+"vg": 0,
+"v": 1,
+"gf": 1,
+"h": 0,
+"src": [
+{
+"d": "gf",
+"t": "Atly: special gluten and dairy free menu, praised",
+"u": "https://www.atly.com/gluten-free/location/Atlantic-Bar-Brasserie"
+},
+{
+"d": "v",
+"t": "Dish Cult review: menu packed with vegetarian options",
+"u": "https://www.dishcult.com/articles/atlantic-glasgow-review"
+}
+],
+"note": "French brasserie with separate GF menu praised by coeliac reviewers.",
+"closed": false
+},
+{
+"i": "au-cheval-chicago",
+"vg": 0,
+"v": 0,
+"gf": 1,
+"h": 0,
+"src": [
+{
+"d": "gf",
+"t": "Find Me Gluten Free: coeliac praises allergy protocol",
+"u": "https://www.findmeglutenfree.com/biz/au-cheval/27435003"
+},
+{
+"d": "gf",
+"t": "The Infatuation: best gluten-free restaurants Chicago",
+"u": "https://www.theinfatuation.com/chicago/guides/gluten-free-restaurants-chicago"
+}
+],
+"note": "GF marked menu and hash brown bun; one cross-contamination report.",
+"closed": false
+},
+{
+"i": "auld-hag-london",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "No venue or dietary evidence found.",
+"closed": false
+},
+{
+"i": "authentic-malaysian-flavours-edinburgh",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Not a single venue (a street, area or description)"
+},
+{
+"i": "authentic-cozy-sushi-bars-x",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Not a single venue (a street, area or description)"
+},
+{
+"i": "ave-mario-glasgow",
+"vg": 1,
+"v": 1,
+"gf": 0,
+"h": 0,
+"src": [
+{
+"d": "vg",
+"t": "HappyCow: numerous vegan options",
+"u": "https://www.happycow.net/reviews/ave-mario-london-272627"
+},
+{
+"d": "v",
+"t": "Spinach guide: good vegan options",
+"u": "https://spinach.guide/venues/ave-mario-16648/"
+}
+],
+"note": "Actually in Covent Garden, London. Atly says not coeliac safe.",
+"closed": false
+},
+{
+"i": "avoca-express-x",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Airdrie takeaway; no dietary evidence found.",
+"closed": false
+},
+{
+"i": "awabu-x",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "No venue found matching this name in Glasgow.",
+"closed": false
+},
+{
+"i": "azzurro-auckland",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Only generic listing tags found; no reputable dietary evidence.",
+"closed": false
+},
+{
+"i": "bao-soho-london",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "A couple of vegan bao only; no clear dietary reputation.",
+"closed": false
+},
+{
+"i": "babas-american-candy-stirling",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Sweet shop; no venue-specific dietary evidence found.",
+"closed": false
+},
+{
+"i": "babyfaced-bakery-leith-walk-x",
+"vg": 1,
+"v": 1,
+"gf": 0,
+"h": 0,
+"src": [
+{
+"d": "vg",
+"t": "HappyCow: large selection of vegan cakes",
+"u": "https://www.happycow.net/reviews/babyfaced-baker-edinburgh-254850"
+},
+{
+"d": "v",
+"t": "Spinach guide: outstanding for vegans",
+"u": "https://spinach.guide/venues/babyfaced-baker-69986/"
+}
+],
+"note": "Bakery with big, well labelled vegan range. One source claims fully vegan.",
+"closed": false
+},
+{
+"i": "bacco-glasgow",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Could not confirm venue; no dietary evidence found.",
+"closed": false
+},
+{
+"i": "bagel-society-x",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Results mostly for Aberdeen branch; no Glasgow dietary evidence confirmed.",
+"closed": false
+},
+{
+"i": "bahamas-bucks-glasgow",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "No venue found by this name; may be Bucks Bar. Unverified.",
+"closed": false
+},
+{
+"i": "bahn-mi-bros-edinburgh",
+"vg": 1,
+"v": 1,
+"gf": 0,
+"h": 0,
+"src": [
+{
+"d": "vg",
+"t": "HappyCow: tofu vegan banh mi and bowls",
+"u": "https://stats.happycow.net/reviews/banh-mi-brothers-edinburgh-414596"
+},
+{
+"d": "v",
+"t": "Spinach guide listing",
+"u": "https://spinach.guide/venues/banh-mi-brothers-71113/"
+}
+],
+"note": "Banh Mi Brothers; vegan tofu options in several dishes.",
+"closed": false
+},
+{
+"i": "balgove-larder-x",
+"vg": 0,
+"v": 0,
+"gf": 1,
+"h": 0,
+"src": [
+{
+"d": "gf",
+"t": "Atly: staff knowledgeable about cross contamination",
+"u": "https://www.atly.com/gluten-free/location/BalgoveLarder"
+}
+],
+"note": "Farm shop cafe with large GF cake range, cross-contamination aware.",
+"closed": false
+},
+{
+"i": "balkans-xk",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Not a single venue (a street, area or description)"
+},
+{
+"i": "ballykilcavan-farm-x",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Farm brewery; no dietary evidence found.",
+"closed": false
+}
+]

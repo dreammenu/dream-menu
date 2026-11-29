@@ -1,0 +1,382 @@
+[
+{
+"i": "puffin-rooms-edinburgh",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Cigar and whisky bar restaurant; no dietary evidence found",
+"closed": false
+},
+{
+"i": "radio-buena-vida-glasgow",
+"vg": 1,
+"v": 1,
+"gf": 0,
+"h": 0,
+"src": [
+{
+"d": "vg",
+"t": "Spinach guide: outstanding for vegans, vegan cakes",
+"u": "https://spinach.guide/venues/radio-buena-vida-70958/"
+},
+{
+"d": "v",
+"t": "Spinach guide: outstanding for vegans",
+"u": "https://spinach.guide/venues/radio-buena-vida-70958/"
+}
+],
+"note": "Community radio cafe rated outstanding for vegans; vegan cakes and cookies",
+"closed": false
+},
+{
+"i": "raja-rani-restaurant-x",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Award-winning Indian; no dietary evidence found",
+"closed": false
+},
+{
+"i": "restaurant-gordon-ramsay-london",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Three Michelin star flagship; no specific dietary evidence found",
+"closed": false
+},
+{
+"i": "richmond-east-kilbride",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Likely Richmond Oriental Chinese; no dietary evidence found",
+"closed": false
+},
+{
+"i": "rickshaw-co-x",
+"vg": 1,
+"v": 1,
+"gf": 0,
+"h": 0,
+"src": [
+{
+"d": "vg",
+"t": "HappyCow listing with vegan choices",
+"u": "https://www.happycow.net/reviews/rickshaw-co-glasgow-319627"
+},
+{
+"d": "v",
+"t": "Spinach guide: very vegan-friendly",
+"u": "https://spinach.guide/venues/rickshaw-co-70495/"
+}
+],
+"note": "Indian street food on HappyCow with many vegan dishes; halal status conflicting",
+"closed": false
+},
+{
+"i": "riley-s-fish-shack-x",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Beach seafood shack; GF options limited per Atly reviews",
+"closed": false
+},
+{
+"i": "riva-x",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Italian in Bothwell; only unverified Atly listing",
+"closed": false
+},
+{
+"i": "rocco-s-edinburgh",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "No dietary evidence found for this venue",
+"closed": false
+},
+{
+"i": "roots-and-fruits-glasgow",
+"vg": 1,
+"v": 1,
+"gf": 0,
+"h": 0,
+"src": [
+{
+"d": "vg",
+"t": "HappyCow: best vegan breakfast in Glasgow",
+"u": "https://logs.happycow.net/reviews/roots-fruits-and-flowers-glasgow-28899"
+},
+{
+"d": "v",
+"t": "HappyCow: vegetarian/vegan heaven",
+"u": "https://happycow.net/reviews/roots-fruits-and-flowers-glasgow-28899"
+}
+],
+"note": "Organic grocer, deli and cafe praised on HappyCow for vegan food",
+"closed": false
+},
+{
+"i": "rude-cookies-x",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Cookie bakery; no dietary evidence found",
+"closed": false
+},
+{
+"i": "saffron-by-paradise-gb",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Persian restaurant; one review praises GF but no coeliac evidence",
+"closed": false
+},
+{
+"i": "saint-alice-auckland",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Viaduct bar eatery; only generic GF and vegetarian options mentioned",
+"closed": false
+},
+{
+"i": "salandini-s-x",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "No dietary evidence found",
+"closed": false
+},
+{
+"i": "salt-hamilton-x",
+"vg": 1,
+"v": 1,
+"gf": 0,
+"h": 0,
+"src": [
+{
+"d": "vg",
+"t": "HappyCow: 27 vegan items clearly listed",
+"u": "https://www.happycow.net/reviews/salt-hamilton-275086"
+},
+{
+"d": "v",
+"t": "HappyCow listing",
+"u": "https://www.happycow.net/reviews/salt-hamilton-275086"
+}
+],
+"note": "Sushi spot with extensive labelled vegan menu; halal options mentioned only",
+"closed": false
+},
+{
+"i": "sandro-s-glasgow",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Family Italian; no dietary evidence found",
+"closed": false
+},
+{
+"i": "scorrybreac-restaurant-x",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Michelin-listed Skye restaurant; no clear dietary evidence",
+"closed": false
+},
+{
+"i": "scotts-bar-restaurant-x",
+"vg": 1,
+"v": 1,
+"gf": 0,
+"h": 0,
+"src": [
+{
+"d": "vg",
+"t": "HappyCow South Queensferry listing",
+"u": "https://www.happycow.net/widget/europe/scotland/south_queensferry"
+},
+{
+"d": "v",
+"t": "Spinach guide: separate vegan menu",
+"u": "https://spinach.guide/venues/scotts-69977/"
+}
+],
+"note": "Separate vegan menu but limited; GF fryer reportedly removed",
+"closed": false
+},
+{
+"i": "shawarma-king-x",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 2,
+"src": [
+{
+"d": "h",
+"t": "Feed the Lion: halal status fully halal",
+"u": "https://www.feedthelion.co.uk/?p=56923"
+}
+],
+"note": "Award-winning shawarma, fully halal; only one vegan falafel option",
+"closed": false
+},
+{
+"i": "simply-greek-edinburgh",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Family Greek restaurant; no dietary evidence found",
+"closed": false
+},
+{
+"i": "smokeys-17-stirling",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 2,
+"src": [
+{
+"d": "h",
+"t": "Zabihah: fully halal, certificate on file",
+"u": "https://app.zabihah.com/restaurants/cbe30c8b-7767-11ef-95ae-6045bdeb9f57/smokeys-stirling-stirling"
+}
+],
+"note": "Smash burger and peri chicken spot, fully halal certified",
+"closed": false
+},
+{
+"i": "soku-newcastle",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Kitchen residency at Assemble; no dietary evidence found",
+"closed": false
+},
+{
+"i": "sprigg-x",
+"vg": 1,
+"v": 1,
+"gf": 0,
+"h": 0,
+"src": [
+{
+"d": "vg",
+"t": "Spinach guide: outstanding for vegans",
+"u": "https://spinach.guide/venues/sprigg-69372/"
+},
+{
+"d": "v",
+"t": "HappyCow listing",
+"u": "https://happycow.net/reviews/sprigg-glasgow-165956"
+}
+],
+"note": "Salad bowl takeaway with many vegan options; some GF options",
+"closed": false
+},
+{
+"i": "spry-edinburgh",
+"vg": 1,
+"v": 1,
+"gf": 0,
+"h": 0,
+"src": [
+{
+"d": "vg",
+"t": "Spinach guide: separate vegan menu, outstanding",
+"u": "https://spinach.guide/venues/spry-wines-70817/"
+},
+{
+"d": "v",
+"t": "Spinach guide: outstanding for vegans",
+"u": "https://spinach.guide/venues/spry-wines-70817/"
+}
+],
+"note": "Natural wine bar with separate vegan small plates menu",
+"closed": false
+},
+{
+"i": "st-luke-s-glasgow",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Bar and venue; only generic GF and vegan options listed",
+"closed": false
+},
+{
+"i": "sub-rosa-pizza-x",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Detroit style pizza in Castlemilk; no dietary evidence found",
+"closed": false
+},
+{
+"i": "sushi-den-aberdeen",
+"vg": 0,
+"v": 0,
+"gf": 0,
+"h": 0,
+"src": [],
+"note": "Small sushi spot; limited vegan, GF items only marked",
+"closed": false
+},
+{
+"i": "timberyard-x",
+"vg": 1,
+"v": 1,
+"gf": 0,
+"h": 0,
+"src": [
+{
+"d": "vg",
+"t": "Spinach guide: vegan menu, outstanding for vegans",
+"u": "https://spinach.guide/venues/timberyard-69259/"
+},
+{
+"d": "v",
+"t": "SquareMeal: vegetarian friendly",
+"u": "https://www.squaremeal.co.uk/restaurant/timberyard-10-lady-lawson-street-edinburgh"
+}
+],
+"note": "Michelin star restaurant with vegan menu; GF options but no coeliac detail",
+"closed": false
+}
+]
