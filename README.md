@@ -301,6 +301,6 @@ Counts for dishes the site tracks come from `partner-data.js`, so they match the
 
 ## Added 28 November 2026: dietary toggles on the map
 
-- The map has Vegan, Vegetarian, Gluten free and Halal toggles plus "Dedicated only", and each venue panel shows its dietary labels with sources. Search results carry small VG / V / GF / H tags.
+- The map filter row has a Dietary dropdown with tickboxes (Vegetarian, Vegan, Gluten free, Halal, "Dedicated only") beside Dish, Course and Location, and each venue panel shows its dietary labels with sources. Search results carry small VG / V / GF / H tags.
 - Data: `tools/data/diet/*.json`, compiled by `tools/build_diet.py` into `diet.js`. Scores per diet: 2 dedicated (fully vegan or vegetarian, 100% gluten free or Coeliac UK accredited, fully halal), 1 good options, 0 no clear evidence. The method is in `tools/data/diet/RULES.md`; every score needs a source URL. `own.json` holds Dream Menu interview evidence and curated lists; `b###.json` are the venue-by-venue web checks.
 - Venues are checked most-named first; `tools/data/diet/todo.txt` lists those not yet checked (written by build_diet.py). Web checks are capped at about 200 searches per working session.

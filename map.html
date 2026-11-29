@@ -860,13 +860,20 @@ section.blk h3 small{font-weight:500;letter-spacing:.04em;text-transform:none}
 .quote{margin:0 0 10px;padding-left:12px;border-left:2px solid var(--accent)}
 .quote small{display:block;font:600 10.5px/1.4 var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
 .chips{display:flex;flex-wrap:wrap;gap:6px}
-.diet{display:flex;flex-wrap:wrap;align-items:center;gap:6px 8px;padding:8px 0 10px;border-top:1px solid var(--rule)}
-.diet-l{font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-right:4px}
-.diet button{font:600 13px/1 var(--body);padding:8px 13px;border-radius:999px;border:1.5px solid var(--rule-strong);background:var(--card);color:var(--ink);cursor:pointer}
-.diet button[aria-pressed="true"]{background:var(--good);border-color:var(--good);color:#fff}
-.diet button[aria-pressed="true"]::before{content:"\2713  "}
-.diet-ded{font-size:13px;display:inline-flex;gap:6px;align-items:center;margin-left:6px;color:var(--muted)}
-.diet-n{font-size:13px;color:var(--muted);margin-left:auto}
+.dd{position:relative}
+.dd summary{list-style:none;cursor:pointer;padding:8px 30px 8px 10px;border:1px solid var(--rule-strong);border-radius:6px;background:var(--card);color:var(--ink);font:inherit;font-size:14px;font-weight:400;letter-spacing:0;text-transform:none;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:150px;max-width:260px;position:relative}
+.dd summary::-webkit-details-marker{display:none}
+.dd summary::after{content:"";position:absolute;right:11px;top:50%;width:7px;height:7px;margin-top:-6px;border-right:1.6px solid currentColor;border-bottom:1.6px solid currentColor;transform:rotate(45deg)}
+.dd.on summary{border-color:var(--good);box-shadow:inset 0 0 0 1px var(--good);font-weight:600;color:var(--good)}
+.dd-panel{position:absolute;z-index:1200;top:calc(100% + 6px);left:0;min-width:260px;background:var(--card);border:1px solid var(--rule-strong);border-radius:10px;box-shadow:0 12px 32px rgba(0,0,0,.14);padding:10px 12px;display:grid;gap:2px;text-transform:none;letter-spacing:0;color:var(--ink);font-size:14px;font-weight:500}
+.dd-panel label{display:flex;gap:9px;align-items:flex-start;padding:7px 4px;border-radius:6px;cursor:pointer}
+.dd-panel label:hover{background:var(--panel)}
+.dd-panel input{width:17px;height:17px;margin:1px 0 0;accent-color:var(--good);flex:none}
+.dd-ded{border-top:1px solid var(--rule);margin-top:4px;padding-top:10px!important;flex-wrap:wrap}
+.dd-ded small{flex-basis:100%;padding-left:26px;color:var(--muted);font-size:12px;font-weight:400;line-height:1.35}
+.dd-n{margin:6px 4px 0;font-size:12.5px;color:var(--muted);font-weight:400}
+.dd-clear{justify-self:start;margin:4px 4px 0;border:0;background:none;color:var(--accent-ink,var(--ink));text-decoration:underline;font:inherit;font-size:13px;cursor:pointer;padding:0}
+@media (max-width:700px){.dd summary{max-width:none;min-width:0}.dd-panel{left:auto;right:0}}
 .dtags{display:flex;flex-wrap:wrap;gap:6px}
 .dtag{font-size:12.5px;font-weight:600;padding:5px 10px;border-radius:99px;background:rgba(31,107,58,.1);color:var(--good)}
 .dtag.ded{background:var(--good);color:#fff}
@@ -957,20 +964,24 @@ section.blk h3 small{font-weight:500;letter-spacing:.04em;text-transform:none}
     <label class="fl fl-dish" for="fDish"><span>Dish or drink</span><select id="fDish"><option value="">Any dish or drink</option></select></label>
     <label class="fl fl-course" for="fCourse"><span>Course</span><select id="fCourse"><option value="">All courses</option></select></label>
     <label class="fl fl-loc" for="jump"><span>Location</span><select id="jump"></select></label>
+    <div class="fl fl-diet"><span id="dLab">Dietary</span>
+      <details class="dd" id="diet"><summary aria-describedby="dLab"><span id="dSum">Any</span></summary>
+        <div class="dd-panel" role="group" aria-label="Dietary choices">
+          <label><input type="checkbox" data-d="1"> Vegetarian</label>
+          <label><input type="checkbox" data-d="0"> Vegan</label>
+          <label><input type="checkbox" data-d="2"> Gluten free</label>
+          <label><input type="checkbox" data-d="3"> Halal</label>
+          <label class="dd-ded"><input type="checkbox" id="dDed"> Dedicated only <small>fully vegan or vegetarian, 100% gluten free or Coeliac UK accredited, fully halal</small></label>
+          <p class="dd-n" id="dietN"></p>
+          <button type="button" class="dd-clear" id="dClear">Clear</button>
+        </div>
+      </details>
+    </div>
     <div class="search">
       <label for="q" class="eyebrow" style="position:absolute;left:-9999px">Search venues and places</label>
       <input id="q" type="search" placeholder="Search a venue, city or country" autocomplete="off">
       <div class="results" id="results" hidden></div>
     </div>
-  </div>
-  <div class="diet" id="diet" role="group" aria-label="Dietary choices">
-    <span class="diet-l">Dietary</span>
-    <button type="button" data-d="0" aria-pressed="false">Vegan</button>
-    <button type="button" data-d="1" aria-pressed="false">Vegetarian</button>
-    <button type="button" data-d="2" aria-pressed="false">Gluten free</button>
-    <button type="button" data-d="3" aria-pressed="false">Halal</button>
-    <label class="diet-ded"><input type="checkbox" id="dDed"> Dedicated only</label>
-    <span class="diet-n" id="dietN" aria-live="polite"></span>
   </div>
 </div></nav>
 
@@ -1192,14 +1203,22 @@ function refilter(){buildPins();buildAreas();renderCurrent();try{var q=new URLSe
 fCourse.addEventListener('change',function(){if(fCourse.value)fDish.value='';refilter()});
 (function(){
   var box=document.getElementById('diet'); if(!box)return;
-  if(!Object.keys(DIET).length){box.hidden=true;return}
-  function count(){var n=0;D.venues.forEach(function(v){if(dietOn()&&passDiet(v)&&v.la!=null)n++});document.getElementById('dietN').textContent=dietOn()?fmt(n)+' on the map':''}
-  function sync(){[].slice.call(box.querySelectorAll('button')).forEach(function(b){b.setAttribute('aria-pressed',dSel.indexOf(+b.dataset.d)>=0?'true':'false')});
-    try{var q=new URLSearchParams(location.search);dSel.length?q.set('diet',dSel.map(function(d){return ['vegan','vegetarian','gluten-free','halal'][d]}).join(',')):q.delete('diet');dDed.checked?q.set('dedicated','1'):q.delete('dedicated');var qs=q.toString();history.replaceState(history.state,'',location.pathname+(qs?'?'+qs:'')+location.hash)}catch(e){}
+  var NAMES=['vegan','vegetarian','gluten-free','halal'], boxes=[].slice.call(box.querySelectorAll('input[data-d]'));
+  if(!Object.keys(DIET).length){box.parentNode.hidden=true;return}
+  function count(){var n=0;D.venues.forEach(function(v){if(dietOn()&&passDiet(v)&&v.la!=null)n++});document.getElementById('dietN').textContent=dietOn()?fmt(n)+' venues on the map fit':'Tick one or more'}
+  function sync(){
+    boxes.forEach(function(b){b.checked=dSel.indexOf(+b.dataset.d)>=0});
+    var order=[1,0,2,3], picked=order.filter(function(d){return dSel.indexOf(d)>=0}).map(function(d){return DNAME[d]});
+    document.getElementById('dSum').textContent=picked.length?picked.join(', ')+(dDed.checked?' (dedicated)':''):'Any';
+    box.classList.toggle('on',picked.length>0);
+    try{var q=new URLSearchParams(location.search);dSel.length?q.set('diet',dSel.map(function(d){return NAMES[d]}).join(',')):q.delete('diet');dDed.checked?q.set('dedicated','1'):q.delete('dedicated');var qs=q.toString();history.replaceState(history.state,'',location.pathname+(qs?'?'+qs:'')+location.hash)}catch(e){}
     count()}
-  try{var p=new URLSearchParams(location.search);(p.get('diet')||'').split(',').forEach(function(x){var i=['vegan','vegetarian','gluten-free','halal'].indexOf(x);if(i>=0)dSel.push(i)});dDed.checked=p.get('dedicated')==='1'}catch(e){}
-  box.addEventListener('click',function(e){var b=e.target.closest('button[data-d]');if(!b)return;var d=+b.dataset.d,i=dSel.indexOf(d);if(i>=0)dSel.splice(i,1);else dSel.push(d);sync();refilter()});
+  try{var p=new URLSearchParams(location.search);(p.get('diet')||'').split(',').forEach(function(x){var i=NAMES.indexOf(x);if(i>=0)dSel.push(i)});dDed.checked=p.get('dedicated')==='1'}catch(e){}
+  boxes.forEach(function(b){b.addEventListener('change',function(){var d=+b.dataset.d,i=dSel.indexOf(d);if(b.checked&&i<0)dSel.push(d);if(!b.checked&&i>=0)dSel.splice(i,1);sync();refilter()})});
   dDed.addEventListener('change',function(){sync();refilter()});
+  document.getElementById('dClear').addEventListener('click',function(){dSel.length=0;dDed.checked=false;sync();refilter();box.open=false});
+  document.addEventListener('click',function(e){if(box.open&&!box.contains(e.target))box.open=false});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&box.open){box.open=false;box.querySelector('summary').focus()}});
   sync(); if(dSel.length)setTimeout(refilter,0);
 })();
 fDish.addEventListener('change',function(){if(fDish.value)fCourse.value='';refilter()});
