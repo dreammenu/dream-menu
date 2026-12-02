@@ -38,11 +38,6 @@
       "permanent": false
     },
     {
-      "source": "/explore",
-      "destination": "/#doors",
-      "permanent": false
-    },
-    {
       "source": "/awards",
       "destination": "/map",
       "permanent": false

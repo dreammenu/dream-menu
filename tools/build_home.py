@@ -128,7 +128,7 @@ if cc and pn:
     cards.append(card(5, 'The debates', f'Irn Bru beats Coke. Pineapple on pizza is {"a dead heat" if tie else ("a yes" if yes > 50 else "a no")}',
         f'Asked to choose, {pct(ib)} pick Irn Bru and {pct(co)} Coca-Cola. Pineapple on pizza splits the room: {pct(yes)} yes, {pct(100 - yes)} no, from {pn["n"]:,} answers.',
         'Stock Irn Bru beside Coke. On pineapple, let the guest decide.',
-        '/#debates', 'Every debate'))
+        '/eat#fun', 'Every debate'))
 
 # 6. Outside check: one place where foodies and the market disagree
 dif = [i for i in B['items'] if i['verdict'] == 'differs' and i.get('kind') == 'direction']
@@ -209,19 +209,54 @@ secs.pop('more', None)
 for _k in ('start', 'coverage', 'map', 'places'):   # trimmed 13 Nov 2026: the menu, the tools band, the city guides and the analysis already do these jobs
     secs.pop(_k, None)
 
-# Home (24 Nov 2026 audit): findings first, then one door per reader, then the dream menu itself.
-# The interest filter, the tools band, the crave/over lists and the risers left the home page: the header
-# menus, the three doors and the analysis already do those jobs.
-secs['doors'] = ('<section class="h-sec alt" id="doors"><div class="wrap">\n'
-    '  <div class="h-head"><div class="eyebrow">Where next</div><h2>Pick your <em>way in</em></h2></div>\n'
-    '  <div class="hf-grid hf-three">'
-    '<article class="hf-card"><div class="hf-tag">For suppliers and sponsors</div><h3>Work with us</h3><p>A quarterly partner briefing for your sales team, commissioned reports on your own question, or a sponsorship. Pick the route that fits.</p><a class="hf-more" href="/for-business">Ways to work with us &rarr;</a></article>'
-    '<article class="hf-card"><div class="hf-tag">For venues</div><h3>Check your menu</h3><p>Tick the dishes you serve and see how much of what guests want you cover, then the toolkit, tested ideas and the Restaurant MOT.</p><a class="hf-more" href="/menu-check">Check my menu &rarr;</a></article>'
-    '<article class="hf-card hf-map"><a class="hf-pic" href="/map" tabindex="-1" aria-hidden="true"><img src="/map-card.webp" alt="" width="640" height="431" loading="lazy"></a><div class="hf-tag">For foodies</div><h3>Where to eat</h3><p>The venues guests name, mapped and ranked, with city guides and your own dream menu to build.</p><a class="hf-more" href="/map">Open the map &rarr;</a></article>'
+# Home (2 Dec 2026 restructure): the page tells the story in order. Hero with two doors (the trade, foodies),
+# the numbers, how Dream Menu works (ask, map, read, act), the two pillars in full, this quarter's findings,
+# the dish of every course and the guests' own words. The debates, guilty pleasures and bin it live on /eat.
+_M = _DM['meta']
+_step = lambda n, t, b, links: (f'<li class="hw-step"><span class="hw-n">{n}</span><h3>{t}</h3><p>{b}</p><p class="hw-links">'
+                                + ' '.join(f'<a href="{u}">{l} &rarr;</a>' for u, l in links) + '</p></li>')
+secs['how'] = ('<section class="h-sec" id="how"><div class="wrap">\n'
+    '  <div class="h-head"><div class="eyebrow">How Dream Menu works</div><h2>One question, <em>asked {n} times</em></h2>\n'.format(n=f'{N_ALL:,}')
+    + '  <p class="lede">Dream Menu started in Glasgow with a simple idea: ask the people who know food best what they would order, and where. '
+    'Their answers become a map for foodies and an early-warning system for the trade.</p></div>\n'
+    '  <ol class="hw-steps">'
+    + _step(1, 'We ask', 'Chefs, food creators and foodies build their dream menu: one dish per course, from places they actually go. On Instagram, in person and on the Napkin Pitch podcast.',
+            [('/how-it-works', 'How it works'), ('/take-part', 'Add yours')])
+    + _step(2, 'We map', f'Every place they name goes on the map: {_M["venues"]:,} venues in {_M["cities"]} cities so far, with award winners and dietary picks alongside.',
+            [('/map', 'The map'), ('/cities', 'City guides')])
+    + _step(3, 'We read', 'Each quarter the answers are tested against chance and checked against outside research, so a change is a real change, not noise.',
+            [('/findings', 'Trends and insights'), ('/analysis/trust', 'Can we trust it?')])
+    + _step(4, 'You act', 'Foodies find their next table. Venues check their menu against demand. Suppliers and sponsors get a quarterly briefing.',
+            [('/menu-check', 'Check my menu'), ('/for-business', 'Work with us')])
+    + '</ol>\n</div></section>\n\n')
+_li = lambda u, t, d='': f'<li><a href="{u}"><b>{t}</b>' + (f'<span>{d}</span>' if d else '') + '</a></li>'
+secs['paths'] = ('<section class="h-sec alt" id="paths"><div class="wrap">\n'
+    '  <div class="h-head"><div class="eyebrow">Two ways in</div><h2>Hungry, or <em>in the business?</em></h2>\n'
+    '  <p class="lede">The same answers, read two ways. Pick the one that fits, or both.</p></div>\n'
+    '  <div class="hp-grid">'
+    '<article class="hp hp-trade"><div class="hp-tag">For the hospitality trade</div><h3>Trends and insights</h3>'
+    '<p>What guests want, what is moving, how cities differ and what to do about it. Free to read; partners also see the charts.</p><ul>'
+    + _li('/analysis/demand', 'What guests want', 'Every course ranked, and the gaps on menus')
+    + _li('/analysis/change', 'What is changing', 'Risers and fallers, tested against chance')
+    + _li('/analysis/cities', 'Where it differs', 'City by city, and guests against the critics')
+    + _li('/trends', 'Dish trends', 'A page for every dish and drink')
+    + _li('/analysis/trust', 'Can we trust it?', 'Checked against polls, menu trackers and sales')
+    + _li('/case-studies', 'Reports and the Insight Series', 'Dated editions to read and share')
+    + _li('/analysis/partner', 'Partner briefing', 'Buying calls, dish scores and venues to call')
+    + '</ul><a class="btn gold" href="/findings">Start here</a></article>'
+    '<article class="hp hp-food"><a class="hp-pic" href="/map" tabindex="-1" aria-hidden="true"><img src="/map-card.webp" alt="" width="640" height="431" loading="lazy"></a>'
+    '<div class="hp-tag">For foodies</div><h3>Where to eat</h3>'
+    '<p>The places people actually go back to, chosen by foodies, not critics or advertisers.</p><ul>'
+    + _li('/map', 'The venue map', 'Filter by dish, course or diet')
+    + _li('/cities', 'City and neighbourhood guides', 'Glasgow, Edinburgh, London and more')
+    + _li('/rankings', 'Rankings', 'Who does the best steak, tiramisu or negroni')
+    + _li('/eat#fun', 'Debates and guilty pleasures', 'Irn-Bru or Coke? Pineapple on pizza?')
+    + _li('/my-dream-menu', 'Build your dream menu', 'See who agrees and which city you eat like')
+    + '</ul><a class="btn dark" href="/eat">Start here</a></article>'
     '</div>\n</div></section>\n\n')
-for _k in ('pick', 'try', 'mood', 'rising'):
+for _k in ('pick', 'try', 'mood', 'rising', 'doors', 'debates'):
     secs.pop(_k, None)
-order = ['h-hero', 'h-stats', 'now', 'doors', 'courses', 'voices', 'debates']
+order = ['h-hero', 'h-stats', 'how', 'paths', 'now', 'courses', 'voices']
 missing = [k for k in secs if k not in order]
 if missing:
     raise SystemExit(f'home sections not in the order list: {missing}')
@@ -244,17 +279,16 @@ s = s.replace('\n  </div>\n  <aside class="h-menu"',
 if 'class="h-sponsor"' not in s:
     raise SystemExit('hero sponsor line: insertion point not found')
 
-# hero buttons
-s = re.sub(r'<div class="h-ctas"><a class="btn gold" href="#[^"]+">[^<]+</a><a class="btn ghost" href="/map">[^<]+</a></div>',
-           '<div class="h-ctas"><a class="btn gold" href="#now">This quarter&rsquo;s findings</a><a class="btn ghost" href="/map">Find a place to eat</a></div>', s)
-# a dish search in the hero (24 Nov 2026): typing opens the site search with dishes first (nav.js data-search-input)
+# hero: two doors, one per pillar, then a dish search (2 Dec 2026)
 s = re.sub(r'\s*<form class="h-search".*?</form>', '', s, flags=re.S)
-s = s.replace('<a class="btn ghost" href="/map">Find a place to eat</a></div>',
-              '<a class="btn ghost" href="/map">Find a place to eat</a></div>'
+s = re.sub(r'<div class="h-ctas">.*?</div>',
+           '<div class="h-ctas"><a class="btn gold" href="/findings">Trends &amp; insights</a><a class="btn ghost" href="/eat">Where to eat</a></div>', s, count=1, flags=re.S)
+s = s.replace('<a class="btn ghost" href="/eat">Where to eat</a></div>',
+              '<a class="btn ghost" href="/eat">Where to eat</a></div>'
               '<form class="h-search" role="search" action="/trends"><label for="hSearch">Look up any dish</label>'
               '<div><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="m15.5 15.5 5 5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>'
               '<input id="hSearch" type="search" data-search-input placeholder="Scallops, tiramisu, whisky&hellip;" autocomplete="off"></div></form>', 1)
-s = s.replace('href="#map"', 'href="/map"').replace('href="#start"', 'href="#doors"').replace('href="#try"', 'href="#doors"').replace('href="#pick"', 'href="#doors"').replace('href="#coverage"', 'href="/cities"')
+s = s.replace('href="#map"', 'href="/map"').replace('href="#start"', 'href="#paths"').replace('href="#try"', 'href="#paths"').replace('href="#pick"', 'href="#paths"').replace('href="#doors"', 'href="#paths"').replace('href="#coverage"', 'href="/cities"')
 # comfort lists are shares of all interviews
 s = s.replace('<p class="sub">The comfort food guests admit to</p>', f'<p class="sub">Comfort food guests admit to, as a share of all interviews</p>')
 s = s.replace('<p class="sub">Food trends guests would happily see disappear</p>', f'<p class="sub">Trends guests would happily see go, as a share of all interviews</p>')
@@ -280,6 +314,32 @@ block = """/* home-find */
 .hf-foot{margin-top:20px;display:flex;gap:18px;align-items:center;flex-wrap:wrap}
 @media (max-width:1000px){.hf-grid{grid-template-columns:repeat(2,1fr)}}
 @media (max-width:620px){.hf-grid{grid-template-columns:1fr}}
+/* home story and two pillars (2 Dec 2026) */
+.hw-steps{list-style:none;margin:8px 0 0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:16px;counter-reset:none}
+@media (max-width:1000px){.hw-steps{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:620px){.hw-steps{grid-template-columns:1fr}}
+.hw-step{border-top:3px solid var(--ink);padding-top:14px}
+.hw-n{display:inline-flex;width:34px;height:34px;border-radius:50%;background:var(--gold);color:#0b0b0b;font:800 17px/1 var(--display);align-items:center;justify-content:center}
+.hw-step h3{font-size:21px;margin:12px 0 6px}
+.hw-step p{font-size:15px;line-height:1.5;margin:0 0 8px}
+.hw-links{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:14px;font-weight:700}
+.hp-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+@media (max-width:900px){.hp-grid{grid-template-columns:1fr}}
+.hp{border-radius:14px;padding:26px;display:flex;flex-direction:column;align-items:flex-start}
+.hp-trade{background:var(--navy-band,#1c2152);color:#f4f3ee}
+.hp-trade a{color:#fff}
+.hp-food{background:var(--card);border:1px solid var(--rule)}
+.hp-tag{font-size:12px;letter-spacing:.08em;text-transform:uppercase;opacity:.75;margin-bottom:6px}
+.h-sec .hp h3,.hp h3{font:800 30px/1.05 var(--display);text-transform:uppercase;margin:0 0 10px;color:inherit}
+.hp p{margin:0 0 14px;font-size:16px;line-height:1.5}
+.hp ul{list-style:none;margin:0 0 20px;padding:0;width:100%}
+.hp li a{display:block;padding:10px 0;border-bottom:1px solid rgba(127,127,127,.3);text-decoration:none}
+.hp li b{display:block;font-size:16px}
+.hp li span{display:block;font-size:14px;opacity:.75}
+.hp li a:hover b{text-decoration:underline}
+.hp .btn{margin-top:auto}
+.hp-pic{display:block;width:100%;border-radius:10px;overflow:hidden;margin-bottom:16px}
+.hp-pic img{display:block;width:100%;height:150px;object-fit:cover}
 /* /home-find */
 """
 css = re.sub(r'/\* home-find \*/.*?/\* /home-find \*/\n', '', css, flags=re.S) + block

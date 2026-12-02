@@ -304,3 +304,15 @@ Counts for dishes the site tracks come from `partner-data.js`, so they match the
 - The map filter row has a Dietary dropdown with tickboxes (Vegetarian, Vegan, Gluten free, Halal, "Dedicated only") beside Dish, Course and Location, and each venue panel shows its dietary labels with sources. Search results carry small VG / V / GF / H tags.
 - Data: `tools/data/diet/*.json`, compiled by `tools/build_diet.py` into `diet.js`. Scores per diet: 2 dedicated (fully vegan or vegetarian, 100% gluten free or Coeliac UK accredited, fully halal), 1 good options, 0 no clear evidence. The method is in `tools/data/diet/RULES.md`; every score needs a source URL. `own.json` holds Dream Menu interview evidence and curated lists; `b###.json` are the venue-by-venue web checks.
 - Venues are checked most-named first; `tools/data/diet/todo.txt` lists those not yet checked (written by build_diet.py). Web checks are capped at about 200 searches per working session.
+
+## 2 December 2026: two pillars and a clearer story
+
+Gordon found the site hard to navigate, with some content hard to find. The structure now follows two pillars, the trade first, then foodies:
+
+* **Header:** Trends & insights, Where to eat, For venues, About, plus a gold **Take part** button and Partner sign-in. Each pillar's dropdown opens with an **Overview** hub. "Can we trust it?" moved from About to Trends & insights. Set in `GROUPS`, `SEC` and `SUB` in `tools/build_nav.py`.
+* **Hub pages** (`tools/build_hubs.py`, run after `build_home.py` and before `build_info.py` and `build_nav.py`):
+  * `/findings`, Trends and insights: this quarter in brief (read from the home page cards), the five questions in order, dish trends with a dish search, reports and briefings, the interest filter, tools and ways to work with us.
+  * `/eat`, Where to eat: the map, the dietary filter as one-tap links (`/map?diet=...`), the ten most-named venues, every city guide and the neighbourhood guides (which no menu used to reach), the great debates, guilty pleasures and bin it (back on the site after leaving the home page), and ways to join in.
+  * `/explore`, a site index of every page, grouped like the menus (the `/explore` redirect is gone; `build_partner.py` no longer writes a stub there).
+* **Home page** (`tools/build_home.py`): hero with two doors (Trends & insights, Where to eat), the numbers, **How Dream Menu works** (we ask, we map, we read, you act), **Two ways in** (the trade and foodies side by side), this quarter's findings, the dishes people choose, and the guests' own words. The debates moved to `/eat#fun`; the debate note in `build_info.py` follows them.
+* Run order after a data refresh: `... build_home.py && build_hubs.py && build_info.py && build_nav.py && build_gate.py`.
