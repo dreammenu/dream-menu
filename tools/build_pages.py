@@ -333,11 +333,11 @@ print('wrote analysis.html', len(an), '(intelligence.html is a redirect)')
 # venues on the operator toolkit, opening and investing on Where it differs, suppliers on the partner briefing,
 # press on the press kit. /analysis itself is a stub that forwards old /analysis#<id> links.
 PARTS = [  # slug, section key (for the hero kicker), page title, section ids, one line under the title
-    ('demand', 'Findings', 'What do guests want?', ['demand'], 'Each course ranked by food group, the dish life cycle, the staples, and demand against what menus list'),
-    ('change', 'Findings', 'What is changing?', ['changed'], 'How much each course has moved against chance, the steady staples, and drinks'),
-    ('cities', 'Findings', 'Where does it differ?', ['cities'], 'How each city eats, and where guests and the critics part ways'),
-    ('partner', 'Findings', 'The partner briefing', ['partner'], 'Clear movers, a call for every category, the venues to call and a score for every dish. Charts unlock at sign-in'),
-    ('trust', 'About', 'Can we trust it?', ['compare', 'method'], 'Dream Menu against national polls, eating-out data and menu trackers, and how the numbers are made'),
+    ('demand', 'Question 1 of 5 &middot; Demand by course', 'What do guests want?', ['demand'], 'Each course ranked by food group, the dish life cycle, the staples, and demand against what menus list'),
+    ('change', 'Question 2 of 5 &middot; Rising and falling dishes', 'What is changing?', ['changed'], 'How much each course has moved against chance, the steady staples, and drinks'),
+    ('cities', 'Question 3 of 5 &middot; City by city differences', 'Where does it differ?', ['cities'], 'How each city eats, and where guests and the critics part ways'),
+    ('partner', 'Partners &middot; Buying calls, dish scores and projections', 'The partner briefing', ['partner'], 'Clear movers, a call for every category, the venues to call and a score for every dish. Charts unlock at sign-in'),
+    ('trust', 'Question 4 of 5 &middot; Benchmarks against outside research', 'Can we trust it?', ['compare', 'method'], 'Dream Menu against national polls, eating-out data and menu trackers, and how the numbers are made'),
 ]
 
 def _block(s, sid):

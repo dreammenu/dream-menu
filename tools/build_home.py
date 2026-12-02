@@ -236,11 +236,12 @@ secs['paths'] = ('<section class="h-sec alt" id="paths"><div class="wrap">\n'
     '  <div class="hp-grid">'
     '<article class="hp hp-trade"><div class="hp-tag">For the hospitality trade</div><h3>Trends and insights</h3>'
     '<p>What guests want, what is moving, how cities differ and what to do about it. Free to read; partners also see the charts.</p><ul>'
-    + _li('/analysis/demand', 'What guests want', 'Every course ranked, and the gaps on menus')
-    + _li('/analysis/change', 'What is changing', 'Risers and fallers, tested against chance')
-    + _li('/analysis/cities', 'Where it differs', 'City by city, and guests against the critics')
-    + _li('/trends', 'Dish trends', 'A page for every dish and drink')
-    + _li('/analysis/trust', 'Can we trust it?', 'Checked against polls, menu trackers and sales')
+    + _li('/analysis/demand', 'Demand by course', 'What guests order on every course, and the gaps on menus')
+    + _li('/analysis/change', 'Rising and falling dishes', 'What is moving, tested against chance')
+    + _li('/analysis/cities', 'City by city differences', 'What each city orders more, and guests against the critics')
+    + _li('/trends', 'Dish-by-dish trends', 'A page for every dish and drink')
+    + _li('/forecasts', 'Forecasts to 2031', 'Dish projections, Glasgow and Edinburgh to 2030, the next wave')
+    + _li('/analysis/trust', 'Benchmarks: can we trust it?', 'Checked against polls, menu trackers and sales')
     + _li('/case-studies', 'Reports and the Insight Series', 'Dated editions to read and share')
     + _li('/analysis/partner', 'Partner briefing', 'Buying calls, dish scores and venues to call')
     + '</ul><a class="btn gold" href="/findings">Start here</a></article>'

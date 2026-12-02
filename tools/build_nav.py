@@ -44,6 +44,7 @@ INTERESTS = [  # key, label, one line, item ids best first. Drives the "I'm inte
 # Every page and section carries at least one interest, so the filter reaches the whole site.
 # build_nav.py stops with an error if an item has no interest, or if a page on disk is missing from ITEMS.
 ITAGS = {
+ 'h6': 'food drinks menu places sales',
  'h1': 'food drinks sales costs menu places', 'h2': 'places food drinks', 'h3': 'food drinks', 'h4': 'places', 'h5': 'places food', 'x1': 'about',
  'f1': 'food drinks', 'f16': 'food drinks sales costs menu places', 'f17': 'places food', 'f18': 'places', 'f21': 'food drinks menu',
  'f22': 'food drinks', 'f24': 'food menu sales', 'f25': 'drinks', 'f26': 'sales costs menu', 'f27': 'menu food costs',
@@ -94,7 +95,7 @@ AUD_ICON = {
 }
 
 GROUPS = [  # key, label, landing page, one-line summary. Two pillars first (2 Dec 2026 restructure): the trade, then foodies
- ('analysis', 'Trends & insights', '/findings', 'For the hospitality trade: what guests want, what is changing, and the reports and briefings'),
+ ('analysis', 'Trends & insights', '/findings', 'For the hospitality trade: demand, rising and falling dishes, city differences, forecasts, and the reports and briefings'),
  ('trends', 'Where to eat', '/eat', 'For foodies: the places guests name, city guides, rankings and the great debates'),
  ('venues', 'For venues', '/menu-check', 'Free tools and a diagnostic for people running a venue'),
  ('about', 'About', '/about', 'Our story, how the data works, and how to work with us'),
@@ -107,13 +108,13 @@ GROUPS = [  # key, label, landing page, one-line summary. Two pillars first (2 D
 # pages all list the same pages, with the same names, in the same order. Five sections.
 # Four sections (24 Nov 2026): no separate partner menu. The briefing sits with the findings, working with us and
 # the press kit with About; the rep sheet (venues to call) is reached from the briefing.
-SEC = {'analysis': ['h1', 'f24', 'f21', 'f17', 'f22', 'f19', 'f20', 'r1', 'b9', 'b2'],
+SEC = {'analysis': ['h1', 'f24', 'f21', 'f17', 'f22', 'f19', 'h6', 'f20', 'r1', 'b9', 'b2'],
        'trends': ['h2', 'f6', 'f30', 'f7', 'h3', 'f31', 'f9', 'f13', 'f15'],
        'venues': ['o30', 'o1', 'o8', 'o12', 'o13'],
        'about': ['a0', 'a1', 'a4', 'a2', 'x1', 'b1', 'a3']}
 # Each section is split into short labelled groups: the dropdown shows them as titled columns, a short page's tab bar
 # shows only its own group, and the footer uses the same titles. Each pillar opens with its overview hub (2 Dec 2026).
-SUB = {'analysis': [('The findings', ['h1', 'f24', 'f21', 'f17', 'f22', 'f19']), ('Reports and briefings', ['f20', 'r1', 'b9', 'b2'])],
+SUB = {'analysis': [('The findings', ['h1', 'f24', 'f21', 'f17', 'f22', 'f19', 'h6']), ('Reports and briefings', ['f20', 'r1', 'b9', 'b2'])],
        'trends': [('Find a place', ['h2', 'f6', 'f30', 'f7']), ('Play and join in', ['h3', 'f31', 'f9', 'f13', 'f15'])],
        'venues': [('Tools for your venue', ['o30', 'o1', 'o8']), ('Get a review or a badge', ['o12', 'o13'])],
        'about': [('About Dream Menu', ['a0', 'a1', 'a4', 'a2', 'x1']), ('Work with us', ['b1', 'a3'])]}
@@ -121,7 +122,7 @@ assert all(sum((ids for _, ids in SUB[g]), []) == SEC[g] for g in SUB), 'SUB mus
 # Header dropdowns = the section lists. The analysis page's own parts are in its "On this page" bar.
 HMENU = {g: SEC[g] for g in SEC}
 FOOT = [(lab, SEC[g]) for g, lab, *_ in GROUPS if g in SEC]
-NO_SECNAV = {'/', '/map', '/eat', '/findings', '/explore'}   # the home page and the full-screen map carry no tab bar
+NO_SECNAV = {'/', '/map', '/eat', '/findings', '/forecasts', '/explore'}   # the home page and the full-screen map carry no tab bar
 # Page labels (the small line above each headline) use the same name as the page's tab
 EYEBROW = {'/report': 'Reports · Report 2026, edition 6', '/cities': 'City guides',
            '/rankings': 'Rankings', '/my-dream-menu': 'Build your dream menu', '/menu-check': 'Check my menu · Free tool',
@@ -133,11 +134,15 @@ PLACE = {'f1': 'trends', 'f19': 'analysis', 'f9': 'trends', 'f31': 'trends', 'f1
          'f6': 'trends', 'f30': 'trends', 'f7': 'trends',
          'f16': 'analysis', 'r0': 'analysis', 'f20': 'analysis', 'r1': 'analysis', 'r4': 'analysis', 'r7': 'analysis', 'r12': 'analysis', 'r15': 'analysis', 'b9': 'analysis',
          'o1': 'venues', 'o30': 'venues', 'o8': 'venues', 'o13': 'venues', 'o12': 'venues',
-         'b1': 'about', 'b2': 'analysis', 'h1': 'analysis', 'h2': 'trends', 'h3': 'trends', 'x1': 'about', 'f22': 'analysis',
+         'b1': 'about', 'b2': 'analysis', 'h1': 'analysis', 'h2': 'trends', 'h3': 'trends', 'h6': 'analysis', 'x1': 'about', 'f22': 'analysis',
          'a0': 'about', 'a1': 'about', 'a3': 'about', 'a2': 'about', 'a4': 'about', 'f15': 'trends'}
 MENU = [i for g in SEC.values() for i in g]
-RETITLE = {'h1': 'Overview', 'h2': 'Overview', 'f22': 'Can we trust it?', 'b7': 'Venues to call', 'f24': 'What guests want', 'f21': 'What is changing', 'f17': 'Where it differs',
-           'o13': 'Venue badge', 'r0': 'All reports', 'f1': 'The dream menu', 'r1': 'Report 2026', 'b2': 'Partner briefing', 'b1': 'Ways to work with us', 'f16': 'The analysis', 'b9': 'Insight Series'}
+RETITLE = {'h1': 'Overview', 'h2': 'Overview', 'f22': 'Benchmarks: can we trust it?', 'b7': 'Venues to call', 'f24': 'Demand by course',
+           'f21': 'Rising and falling dishes', 'f17': 'City by city differences', 'h6': 'Forecasts to 2031',
+           'o13': 'Venue badge', 'r0': 'All reports', 'f1': 'The dream menu', 'r1': 'Report 2026 (annual)', 'b2': 'Partner briefing',
+           'b1': 'Ways to work with us', 'f16': 'The analysis', 'b9': 'Insight Series (15 reports)', 'f19': 'Dish-by-dish trends',
+           'f20': 'State of the Menu (quarterly)', 'f7': 'Rankings by dish and venue', 'f30': 'City and neighbourhood guides',
+           'f9': 'Specials: Fringe, Cocktail, Sandwich', 'o1': 'Operator toolkit and calculators', 'o12': 'Restaurant MOT (diagnostic)'}
 
 # id, title, url, description, group, audiences, star (featured), parent id
 ITEMS = [
@@ -146,6 +151,7 @@ ITEMS = [
  ('h3', 'Debates and guilty pleasures', '/eat#fun', 'Irn-Bru or Coke, pineapple on pizza, the comfort food guests admit to and the trends they want gone', 'food', 'food press chef', 1, None),
  ('h4', 'Neighbourhood guides', '/eat#areas', 'Glasgow and Edinburgh, district by district', 'food', 'food new investor', 0, 'h2'),
  ('h5', 'Vegan, vegetarian, gluten free and halal', '/eat#diet', 'Venues checked for dietary needs, as a filter on the map', 'food', 'food', 0, 'h2'),
+ ('h6', 'Forecasts', '/forecasts', 'Dish projections three quarters ahead, Glasgow and Edinburgh to 2030, ten forces to 2031 and 26 niche items to watch', 'food', 'supplier investor chef venue new press', 1, None),
  ('x1', 'Site index', '/explore', 'Every page on Dream Menu, grouped by section', 'about', 'food venue new chef supplier investor press', 0, None),
  ('f1', 'Food trends', '/', f'What {N_ALL} guests dream of eating, course by course and city by city', 'food', 'food chef supplier press', 1, None),
  ('f16', 'The findings', '/analysis/demand', 'What guests want, what is changing, how cities differ, how it compares, and what to do', 'food', 'food investor press supplier', 1, None),

@@ -316,3 +316,10 @@ Gordon found the site hard to navigate, with some content hard to find. The stru
   * `/explore`, a site index of every page, grouped like the menus (the `/explore` redirect is gone; `build_partner.py` no longer writes a stub there).
 * **Home page** (`tools/build_home.py`): hero with two doors (Trends & insights, Where to eat), the numbers, **How Dream Menu works** (we ask, we map, we read, you act), **Two ways in** (the trade and foodies side by side), this quarter's findings, the dishes people choose, and the guests' own words. The debates moved to `/eat#fun`; the debate note in `build_info.py` follows them.
 * Run order after a data refresh: `... build_home.py && build_hubs.py && build_info.py && build_nav.py && build_gate.py`.
+
+## 2 December 2026 (later): forecasts in one place, and names that say what you are looking at
+
+* **/forecasts** (`tools/build_hubs.py`): every forward look on one page. Dish projections (partner chart on /analysis/partner), the dish life cycle, dish pages, Glasgow and Edinburgh to 2030, Ten forces to 2031, The edge of the menu (each with its one-sentence answer and three headline numbers read live from the report), the Report 2026 forecast lists, and how the forecasts are made. In the Trends & insights menu as "Forecasts to 2031", and a Forecasts band on /findings.
+* **Menu names say what the page is** (`RETITLE` in build_nav.py): Demand by course, Rising and falling dishes, City by city differences, Benchmarks: can we trust it?, Dish-by-dish trends, Forecasts to 2031, State of the Menu (quarterly), Report 2026 (annual), Insight Series (15 reports), and so on.
+* **Findings page kickers** (`PARTS` in build_pages.py): "Question 1 of 5 · Demand by course" and so on above each question.
+* **Every chart is named** (`LABEL` in dmviz.js, style `.dmv-kind` in dmviz.css): a small label above the headline finding says what the chart is, for example "Menu gap: guest demand against what menus list" or "Forecast: dish projections three quarters ahead". A new chart id with no entry simply shows no label; pass `label:` on V.card to override.

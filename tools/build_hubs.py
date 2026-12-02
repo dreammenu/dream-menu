@@ -213,6 +213,14 @@ def findings():
                 'Read them in order for the full story, or jump to the one you need. The text is free to read; partners also see the charts.',
                 qhtml + '<div class="hb-band">' + ico('menu') + '<div><h3><a href="/trends">Dish trends</a></h3><p>A page for every dish and drink we track: its share, where guests go for it, which markets name it most and whether it is rising.</p></div>'
                 '<form class="hb-search" role="search" action="/trends"><input type="search" data-search-input placeholder="Look up a dish: scallops, tiramisu, negroni&hellip;" aria-label="Look up a dish" autocomplete="off"></form></div>', alt=True)
+    main += sec('forecast', 'Forecasts', 'What guests will order <em>next</em>',
+                'Dish projections, city forecasts to 2030, the ten forces to 2031 and the niche items most likely to cross over, all on one page.',
+                '<div class="hb-grid hb-4">'
+                + card('up', 'Dishes', 'Dish projections', 'Where each clear mover is heading over the next three quarters.', '/forecasts#dishes', 'Dish forecasts')
+                + card('city', 'Cities', 'Glasgow and Edinburgh to 2030', 'What each city orders next and where the scene is moving.', '/forecasts#cities', 'City forecasts')
+                + card('bulb', 'Long range', 'Ten forces to 2031', 'Weight-loss drugs, less drinking, levies and the turn to fish and vegetables.', '/case-studies/ten-forces', 'The ten forces')
+                + card('star', 'Next wave', 'The edge of the menu', '26 niche items on an adoption curve, with timing.', '/case-studies/edge-of-the-menu', 'Items to watch')
+                + '</div><p class="hb-foot"><a class="btn gold" href="/forecasts">All forecasts</a></p>')
     main += sec('reports', 'Reports and briefings', 'Dated publications, <em>to read and share</em>',
                 'The live findings above update as interviews come in. These are fixed editions you can cite.',
                 '<div class="hb-grid hb-4">'
@@ -220,19 +228,72 @@ def findings():
                 + card('doc', 'Annual', 'Report 2026', 'Seven key findings, the operator pulse, Glasgow&rsquo;s dining landscape and the opportunities, produced with Dunns Food &amp; Drinks.', '/report', 'Read the report')
                 + card('doc', f'{n_rep} reports', 'Insight Series', 'Deep dives on seafood, steak, dessert, drinks, neighbourhoods and the forecasts to 2031. Free to read; partners see the charts.', '/case-studies', 'Browse the series')
                 + card('lock', 'Partners', 'Partner briefing', 'Clear movers, a call for every category, the venues to call and a score for every dish. Charts unlock at sign-in.', '/analysis/partner', 'Open the briefing')
-                + '</div>')
+                + '</div>', alt=True)
     main += sec('need', 'By what you need', 'Start from <em>your question</em>',
-                'Pick a topic and we&rsquo;ll list the pages that answer it, best first.', '<div data-interest="home"></div>', alt=True)
+                'Pick a topic and we&rsquo;ll list the pages that answer it, best first.', '<div data-interest="home"></div>')
     main += sec('work', 'Put it to work', 'Tools and <em>ways to work with us</em>', '',
                 '<div class="hb-grid hb-4">'
                 + card('tool', 'For venues', 'Check my menu', 'Tick the dishes you serve and see how much of what guests want you cover.', '/menu-check', 'Check mine')
                 + card('tool', 'For venues', 'Operator toolkit and tested ideas', 'Calculators, a menu matrix, checklists and 20 ideas scored against the research.', '/operators', 'Open the toolkit')
                 + card('hand', 'For suppliers and sponsors', 'Ways to work with us', 'A quarterly partner briefing, commissioned reports on your own question, sponsorship or a Restaurant MOT.', '/for-business', 'See the options')
                 + card('quote', 'For press', 'Press kit', 'Figures to quote, how to credit them, the method and logos.', '/press', 'Open the press kit')
-                + '</div>')
+                + '</div>', alt=True)
     return shell('/findings', 'Trends and insights for hospitality',
                  f'UK hospitality trends from {N_ALL} Dream Menu interviews: what guests want, what is changing, where it differs, how it compares, and what to do.',
                  main, '\n<script src="/interest.js" defer></script>')
+
+
+# ------------------------------------------------------------------ /forecasts
+def _answer(fn):
+    """The one-sentence answer and the three headline numbers from an Insight Series report."""
+    h = open(fn, encoding='utf-8').read()
+    a = re.search(r'<div class="cs-answer"><small>[^<]*</small><p>(.*?)</p>', h, re.S)
+    msgs = re.findall(r'<li><span class="n">(.*?)<small>(.*?)</small></span><h3>(.*?)</h3><p>(.*?)</p></li>', h[h.find('cs-msgs'):h.find('</ul>', h.find('cs-msgs'))], re.S)
+    return (a.group(1) if a else ''), msgs
+
+
+def _fc_card(slug, tag, title, more):
+    ans, msgs = _answer(f'case-studies/{slug}.html')
+    nums = ''.join(f'<li><b>{n}</b><small>{u}</small><span>{t}</span></li>' for n, u, t, _ in msgs[:3])
+    return (f'<article class="fc-card"><p class="hb-tag">{tag}</p><h3><a href="/case-studies/{slug}">{title}</a></h3>'
+            f'<p class="fc-ans">{ans}</p><ul class="fc-nums">{nums}</ul><a class="hb-more" href="/case-studies/{slug}">{more} {ARR}</a></article>')
+
+
+def forecasts():
+    rep = open('report/opportunities.html', encoding='utf-8').read()
+    i = rep.find('id="forecasts"')
+    cols = re.findall(r'<div class="card"><div class="eyebrow">(.*?)</div><ul class="plain">(.*?)</ul>', rep[i:i + 6000], re.S)
+    rcols = ''.join(f'<article class="hb-list"><h3>{E(html.unescape(t))}</h3><ul class="fc-list">'
+                    + ''.join(f'<li>{li}</li>' for li in re.findall(r'<li>(.*?)</li>', body, re.S)[:6]) + '</ul></article>' for t, body in cols[:3])
+    main = hero('Trends &amp; insights &middot; Forecasts', 'Forecasts: <em>what guests will order next</em>',
+                'Every forward look on Dream Menu in one place: which dishes are heading up or down, what Glasgow and Edinburgh will order by 2030, '
+                'the ten forces reshaping eating out to 2031 and the niche items most likely to cross over. Each forecast says how it was made and what would change it.',
+                '<a class="btn gold" href="#dishes">Dish forecasts</a><a class="btn ghost" href="#cities">City forecasts to 2030</a>')
+    main += sec('dishes', 'Dish forecasts', 'Which dishes are <em>heading up or down</em>',
+        'Built from the quarterly interviews. A dish only counts as rising or falling when its move passes a test against chance; the projection then runs the recent trend forward three quarters, damped, with a planning range that widens the further out it looks.',
+        '<div class="hb-grid hb-3">'
+        + card('up', 'Partners &middot; projections', 'Dish projections, three quarters ahead', 'Where each clear mover is heading, with its planning range, and which moves are real (the 95% range for every dish). Text free to read; the charts unlock at sign-in.', '/analysis/partner#confidence-sec', 'Open the projections')
+        + card('chart', 'Free &middot; life cycle', 'Dish life cycle: emerging to fading', 'Every course&rsquo;s top dishes sorted into emerging, growing, established and fading, plus the staples that hold their share every quarter.', '/analysis/demand#life', 'See the life cycle')
+        + card('menu', 'Free &middot; one page per dish', 'Is it rising? Dish by dish', 'Every dish and drink has its own page: its share, where guests go for it and which markets name it most. Partners also see its quarterly trend and score.', '/trends', 'Look up a dish')
+        + '</div>')
+    main += sec('cities', 'City forecasts', 'Glasgow and Edinburgh <em>to 2030</em>',
+        'Two city forecasts from the Insight Series: what each city orders next, where the scene is moving, and three ways it could go.',
+        '<div class="hb-grid hb-2">' + _fc_card('glasgow-2030', 'Insight Series &middot; city forecast', 'Glasgow to 2030', 'Read the Glasgow forecast')
+        + _fc_card('edinburgh-2030', 'Insight Series &middot; city forecast', 'Edinburgh and Scotland to 2030', 'Read the Edinburgh forecast') + '</div>', alt=True)
+    main += sec('forces', 'Long-range forecasts', 'The forces and <em>the next wave</em>',
+        'The bigger picture: what will reshape eating out by 2031, and which niche items are most likely to reach mainstream menus, and when.',
+        '<div class="hb-grid hb-2">' + _fc_card('ten-forces', 'Insight Series &middot; to 2031', 'Ten forces to 2031', 'Read the ten forces')
+        + _fc_card('edge-of-the-menu', 'Insight Series &middot; adoption curve', 'The edge of the menu: 26 items to watch', 'See all 26 items') + '</div>')
+    if rcols:
+        main += sec('report', 'Report 2026', 'Trend forecasts: <em>now, next and later</em>',
+            'From the 2026 report: the trends already here, the ones expected between 2027 and 2030, and the longer shifts. The first six of each list are shown.',
+            f'<div class="hb-grid hb-3">{rcols}</div><p class="hb-foot"><a class="btn dark" href="/report/opportunities#forecasts">The full forecast lists</a></p>', alt=True)
+    main += sec('method', 'How we forecast', 'How the forecasts <em>are made</em>', '',
+        '<div class="fc-method"><p><b>Dish projections</b> use a recency-weighted trend on each dish&rsquo;s quarterly share, damped so it flattens over time, with a planning range that widens each quarter. They are for sizing orders and planning menus, not promises.</p>'
+        '<p><b>City and long-range forecasts</b> combine the interview trend with dated outside events (levies, licensing, costs, new openings) and set out three scenarios. Each report ends with &ldquo;What would change our view&rdquo;.</p>'
+        '<p><b>Every forecast is re-run each quarter</b> as new interviews come in. See <a href="/analysis/trust">Can we trust it?</a> for how Dream Menu compares with outside research.</p></div>')
+    return shell('/forecasts', 'Forecasts: what guests will order next',
+                 'Dish projections, city forecasts to 2030, ten forces to 2031 and the niche items to watch, from Dream Menu interviews.', main)
 
 
 # ------------------------------------------------------------------ /explore
@@ -327,18 +388,29 @@ CSS = """/* hubs */
 .hb-ig li span{display:block;font-size:14px;color:var(--muted)}
 .hb-ig li ul{display:flex;flex-wrap:wrap;gap:4px 14px;margin-top:4px;font-size:14px}
 .hb-flat{display:flex;flex-wrap:wrap;gap:6px 16px}
+.fc-card{background:var(--card);border:1px solid var(--rule);border-top:4px solid var(--gold);border-radius:10px;padding:20px;display:flex;flex-direction:column}
+.fc-card h3{font-size:21px;margin:6px 0 8px}.fc-card h3 a{color:inherit}
+.fc-ans{font-size:17px;line-height:1.45;margin:0 0 14px}
+.fc-nums{list-style:none;margin:0 0 16px;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+@media (max-width:620px){.fc-nums{grid-template-columns:1fr}}
+.fc-nums li{border-top:1px solid var(--rule);padding-top:10px}
+.fc-nums b{display:block;font:800 26px/1 var(--display);color:var(--navy)}
+.fc-nums small{display:block;font-size:12px;color:var(--muted);margin:2px 0 4px}
+.fc-nums span{display:block;font-size:14px;font-weight:600;line-height:1.3}
+.fc-list{margin:8px 0 0;padding-left:18px}.fc-list li{margin:0 0 6px;font-size:15px}
+.fc-method{max-width:760px}.fc-method p{font-size:16px;line-height:1.55}
 /* /hubs */
 """
 
 
 def main():
-    written = [eat(), findings(), explore()]
+    written = [eat(), findings(), forecasts(), explore()]
     css = open('pages.css', encoding='utf-8').read()
     css = re.sub(r'/\* hubs \*/.*?/\* /hubs \*/\n', '', css, flags=re.S) + CSS
     open('pages.css', 'w', encoding='utf-8').write(css)
     # sitemap
     sm = open('sitemap.xml', encoding='utf-8').read()
-    for p in ('/eat', '/findings', '/explore'):
+    for p in ('/eat', '/findings', '/forecasts', '/explore'):
         loc = f'<loc>https://www.dream-menu.com{p}</loc>'
         if loc not in sm:
             sm = sm.replace('</urlset>', f'<url>{loc}</url>\n</urlset>', 1)
