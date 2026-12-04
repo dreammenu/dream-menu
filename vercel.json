@@ -596,6 +596,26 @@
       "source": "/trends/haggis-neeps-and-tatties",
       "destination": "/trends",
       "permanent": true
+    },
+    {
+      "source": "/venue/noble-rot-london",
+      "destination": "/map#venue-noble-rot-london",
+      "permanent": false
+    },
+    {
+      "source": "/venue/the-blair-restaurant-kilwinning",
+      "destination": "/map#venue-the-blair-restaurant-kilwinning",
+      "permanent": false
+    },
+    {
+      "source": "/venue/the-gate",
+      "destination": "/map#venue-the-gate-x",
+      "permanent": false
+    },
+    {
+      "source": "/venue/wings-edinburgh",
+      "destination": "/map#venue-wings-edinburgh",
+      "permanent": false
     }
   ],
   "headers": [

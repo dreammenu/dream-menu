@@ -51,6 +51,8 @@ VIDX = {v['i']: n for n, v in enumerate(VENUES)}
 # "Coffee (non-cocktail)" in the venue box. They stay in the data so positions line up, but are never listed (4 Dec 2026).
 # Plus dish labels that landed in the venue box (the guest's own answer names no venue): checked by hand 4 Dec 2026.
 NOT_VENUE = {'eton-mess-glasgow', 'sweet-salty-snacks-crisps-x', 'matcha-edinburgh'}
+for _f in glob.glob('tools/data/venue-mention-fixes-*.json'):
+    NOT_VENUE.update(json.load(open(_f, encoding='utf-8')).get('not_venues', []))
 for _f in glob.glob('tools/data/diet/*.json'):
     _d = json.load(open(_f, encoding='utf-8'))
     for _x in (_d if isinstance(_d, list) else []):

@@ -1,0 +1,807 @@
+{
+ "note": "Venue mentions corrected on 4 Dec 2026. In sheet rows 1120-1188 (and a few earlier) the venue columns slipped one course to the right, so a venue was credited for the next course's dish (Cafe Canna for crispy potatoes instead of ramen, Nami for sponge cake instead of tater tots) and some drinks picked up words from the dish columns ('Eton mess', 'Coffee (non-cocktail)'). Each fix below was checked against the guest's own words in that row. move = same venue, right course and dish; remove = the guest did not name that venue for that dish; add = the guest named a venue the tagging missed. Course codes as in dm-data.js: s starter, m main, d side, p dessert, k drink column T, a drink column W.",
+ "ops": [
+  {
+   "row": 12,
+   "op": "remove",
+   "v": "the-gate-x",
+   "c": "k",
+   "cat": "French martini",
+   "why": "guest named Banco, Giffnock"
+  },
+  {
+   "row": 12,
+   "op": "add",
+   "v": "banco-bar-kitchen-x",
+   "c": "k",
+   "cat": "French martini",
+   "q": "Banco, in Giffnock do one of the best French Martinis"
+  },
+  {
+   "row": 12,
+   "op": "remove",
+   "v": "maison-de-vanille-glasgow",
+   "c": "p",
+   "cat": "Sticky toffee pudding",
+   "why": "guest named Bloc"
+  },
+  {
+   "row": 12,
+   "op": "add",
+   "v": "bloc-x",
+   "c": "p",
+   "cat": "Sticky toffee pudding",
+   "q": "Deep fried sticky toffee pudding with biscoff toppings from Bloc"
+  },
+  {
+   "row": 27,
+   "op": "remove",
+   "v": "costco-glasgow-x",
+   "c": "p",
+   "cat": "Knafeh / kunafa",
+   "why": "guest named Pure Sweet"
+  },
+  {
+   "row": 27,
+   "op": "add",
+   "v": "pure-sweet-x",
+   "c": "p",
+   "cat": "Knafeh / kunafa",
+   "q": "Knafeh covered strawbs from Pure Sweet"
+  },
+  {
+   "row": 750,
+   "op": "remove",
+   "v": "roya-x",
+   "c": "p",
+   "cat": "Ice cream (other)",
+   "why": "a 'Roy shake' named after the guest's uncle, not the venue"
+  },
+  {
+   "row": 928,
+   "op": "remove",
+   "v": "la-masa-x",
+   "c": "m",
+   "cat": null,
+   "why": "guest named La Marsa, a different restaurant"
+  },
+  {
+   "row": 928,
+   "op": "add",
+   "v": "la-marsa-mediterranean-cuisine-glasgow",
+   "c": "m",
+   "cat": "Rack of lamb / lamb chops",
+   "q": "The mixed platter from La Marsa. The lamb chops are to die for!"
+  },
+  {
+   "row": 1029,
+   "op": "remove",
+   "v": "the-blair-restaurant-kilwinning",
+   "c": "s",
+   "cat": null,
+   "why": "guest named The Corner House, Kilwinning"
+  },
+  {
+   "row": 1120,
+   "op": "move",
+   "v": "joia-italian-restaurant-and-bar-x",
+   "c": "d",
+   "cat": "Calamari / squid",
+   "to_c": "m",
+   "to_cat": "Cod / hake / white fish",
+   "q": "Bacalhau a Bras - JOIA, Battersea"
+  },
+  {
+   "row": 1120,
+   "op": "remove",
+   "v": "nestea-glasgow",
+   "c": "a",
+   "cat": "Cocktail (other / named house cocktail)",
+   "why": "Nestea is the guest's soft drink brand"
+  },
+  {
+   "row": 1122,
+   "op": "move",
+   "v": "mono-x",
+   "c": "d",
+   "cat": "Fried pickles (frickles)",
+   "to_c": "m",
+   "to_cat": "Vegetarian / vegan main",
+   "q": "Deep-fried vegan pizza - Mono, Glesga"
+  },
+  {
+   "row": 1122,
+   "op": "move",
+   "v": "bloc-x",
+   "c": "p",
+   "cat": "Meringue",
+   "to_c": "d",
+   "to_cat": "Fried pickles (frickles)",
+   "q": "Frickles - Bloc, Glesga (gie them a wee chance)"
+  },
+  {
+   "row": 1122,
+   "op": "remove",
+   "v": "eton-mess-glasgow",
+   "c": "a",
+   "cat": "Champagne",
+   "why": "dish word, not a venue"
+  },
+  {
+   "row": 1126,
+   "op": "move",
+   "v": "bar-italia-x",
+   "c": "d",
+   "cat": "Side / house salad",
+   "to_c": "m",
+   "to_cat": "Pasta (other)"
+  },
+  {
+   "row": 1126,
+   "op": "remove",
+   "v": "sweet-salty-snacks-crisps-x",
+   "c": "a",
+   "cat": "Champagne",
+   "why": "dish word, not a venue"
+  },
+  {
+   "row": 1127,
+   "op": "move",
+   "v": "cafe-canna-glasgow",
+   "c": "d",
+   "cat": "Crispy / smashed potatoes",
+   "to_c": "m",
+   "to_cat": "Ramen",
+   "q": "Miso Ramen with sea kelp - Cafe Canna on Isle of Canna"
+  },
+  {
+   "row": 1127,
+   "op": "move",
+   "v": "isle-of-eigg-b-b-glasgow",
+   "c": "p",
+   "cat": "Tiramisu",
+   "to_c": "d",
+   "to_cat": "Crispy / smashed potatoes",
+   "q": "Roasted, crispy potatoes with aioli or focaccia from a little b&b on the Isle of Eigg"
+  },
+  {
+   "row": 1127,
+   "op": "move",
+   "v": "nowita-ice-cream-x",
+   "c": "k",
+   "cat": null,
+   "to_c": "p",
+   "to_cat": "Ice cream (other)",
+   "q": "Sea salt & caramel ice cream - nowita"
+  },
+  {
+   "row": 1127,
+   "op": "move",
+   "v": "sugo-pasta-x",
+   "c": "k",
+   "cat": null,
+   "to_c": "p",
+   "to_cat": "Tiramisu",
+   "q": "tiramisu - sugo"
+  },
+  {
+   "row": 1127,
+   "op": "add",
+   "v": "the-clarence-glasgow-x",
+   "c": "a",
+   "cat": "Margarita (classic / frozen)",
+   "q": "Classic Margarita - The Clarence"
+  },
+  {
+   "row": 1130,
+   "op": "move",
+   "v": "le-comptoir-du-relais-x",
+   "c": "k",
+   "cat": "Irn Bru",
+   "to_c": "p",
+   "to_cat": "Meringue"
+  },
+  {
+   "row": 1138,
+   "op": "move",
+   "v": "sabzi-edinburgh",
+   "c": "d",
+   "cat": null,
+   "to_c": "m",
+   "to_cat": "Tasting menu",
+   "q": "Every single thing on Sabzi's menu (on Ferry Road) is gorgeous"
+  },
+  {
+   "row": 1138,
+   "op": "move",
+   "v": "nami-edinburgh",
+   "c": "p",
+   "cat": "Victoria sponge / sponge cake",
+   "to_c": "d",
+   "to_cat": "Tacos / Mexican bites",
+   "q": "I love the chilli tater tots from Nami"
+  },
+  {
+   "row": 1138,
+   "op": "move",
+   "v": "woodlands-cafe-edinburgh",
+   "c": "k",
+   "cat": "Lemonade / limonata",
+   "to_c": "p",
+   "to_cat": "Victoria sponge / sponge cake",
+   "q": "Every single cake on the menu at the Woodlands Cafe in Abbey St Bathans"
+  },
+  {
+   "row": 1138,
+   "op": "move",
+   "v": "jac-s-edinburgh",
+   "c": "a",
+   "cat": "Cocktail (other / named house cocktail)",
+   "to_c": "k",
+   "to_cat": "Lemonade / limonata",
+   "q": "A van in Victoria Park called Jacs does the most gorgeous homemade lemonade"
+  },
+  {
+   "row": 1138,
+   "op": "add",
+   "v": "juniper-edinburgh-x",
+   "c": "a",
+   "cat": "Cocktail (other / named house cocktail)",
+   "q": "The Strawberries & Steam cocktail at Juniper"
+  },
+  {
+   "row": 1142,
+   "op": "add",
+   "v": "miller-carter-glasgow-x",
+   "c": "m",
+   "cat": "Ribeye steak",
+   "q": "A cut of rib eye cooked rare. If it's from Miller and Carter in Glasgow even better."
+  },
+  {
+   "row": 1154,
+   "op": "remove",
+   "v": "wings-edinburgh",
+   "c": "p",
+   "cat": "Chocolate (other)",
+   "why": "guest named Jose Carlos Garcia, Malaga"
+  },
+  {
+   "row": 1158,
+   "op": "remove",
+   "v": "wings-edinburgh",
+   "c": "p",
+   "cat": "Chocolate cake / fudge cake",
+   "why": "guest named Maxies"
+  },
+  {
+   "row": 1161,
+   "op": "remove",
+   "v": "halloumi-glasgow-x",
+   "c": "m",
+   "cat": "Short rib / braised beef",
+   "why": "no venue named for the ox cheek"
+  },
+  {
+   "row": 1162,
+   "op": "remove",
+   "v": "old-pal-bar-and-kitchen-x",
+   "c": "a",
+   "cat": "Coffee (other)",
+   "why": "no venue named for the drink"
+  },
+  {
+   "row": 1163,
+   "op": "move",
+   "v": "bolifrit-x",
+   "c": "p",
+   "cat": "Chocolate mousse / pot",
+   "to_c": "d",
+   "to_cat": "Croquettes / croquetas",
+   "q": "Belgian garnaalkroketten from Bolifrit, Antwerp"
+  },
+  {
+   "row": 1163,
+   "op": "move",
+   "v": "figbar-x",
+   "c": "k",
+   "cat": "Cream soda / root beer",
+   "to_c": "p",
+   "to_cat": "Chocolate mousse / pot",
+   "q": "The Snickers pot from Figbar, absolutely world class"
+  },
+  {
+   "row": 1164,
+   "op": "remove",
+   "v": "noble-rot-london",
+   "c": "a",
+   "cat": "Whisky / dram",
+   "why": "guest named Satan's Whiskers"
+  },
+  {
+   "row": 1178,
+   "op": "move",
+   "v": "bento-glasgow",
+   "c": "d",
+   "cat": "Side / house salad",
+   "to_c": "m",
+   "to_cat": "Donburi / teriyaki / Japanese",
+   "q": "Red dragon roll from Bento"
+  },
+  {
+   "row": 1178,
+   "op": "move",
+   "v": "maki-ramen-x",
+   "c": "p",
+   "cat": "Victoria sponge / sponge cake",
+   "to_c": "d",
+   "to_cat": "Side / house salad",
+   "q": "Kaiso salad - Maki and Ramen"
+  },
+  {
+   "row": 1178,
+   "op": "move",
+   "v": "sugar-daddy-s-bakery-glasgow",
+   "c": "k",
+   "cat": "Tea / chai",
+   "to_c": "p",
+   "to_cat": null,
+   "q": "Any sweet treat from Sugar Daddy's Bakery - Marchmont"
+  },
+  {
+   "row": 1184,
+   "op": "move",
+   "v": "the-gate-x",
+   "c": "k",
+   "cat": "Iced tea",
+   "to_c": "p",
+   "to_cat": "Drink instead of dessert",
+   "q": "A negroni, the Gate"
+  },
+  {
+   "row": 1188,
+   "op": "move",
+   "v": "soul-vegan-edinburgh",
+   "c": "d",
+   "cat": "Sushi / sashimi / ceviche",
+   "to_c": "m",
+   "to_cat": "Laksa",
+   "q": "The Laksa from Soul Vegan"
+  },
+  {
+   "row": 1188,
+   "op": "move",
+   "v": "sushisamba-edinburgh-x",
+   "c": "p",
+   "cat": "Biscoff desserts",
+   "to_c": "d",
+   "to_cat": "Sushi / sashimi / ceviche",
+   "q": "Sushisamba's Black Truffle Rice"
+  },
+  {
+   "row": 1188,
+   "op": "move",
+   "v": "hendersons-edinburgh",
+   "c": "k",
+   "cat": "Italian / craft soda",
+   "to_c": "p",
+   "to_cat": "Biscoff desserts",
+   "q": "The vegan Biscoff Cheesecake from Hendersons"
+  },
+  {
+   "row": 1188,
+   "op": "add",
+   "v": "dishoom-x",
+   "c": "k",
+   "cat": "Italian / craft soda",
+   "q": "A Passion Fruit Sharbat from Dishoom"
+  },
+  {
+   "row": 1188,
+   "op": "add",
+   "v": "hey-palu-x",
+   "c": "a",
+   "cat": "Margarita (classic / frozen)",
+   "q": "A Yuzu Margarita from Hey Palu"
+  }
+ ],
+ "not_venues": [
+  "asian-noodles-x",
+  "authentic-cozy-sushi-bars-x",
+  "battipaglia-spots-x",
+  "black-truffle-looks-unreal-x",
+  "chocolate-fondant-x",
+  "chocolate-general-glasgow",
+  "coatbridge-mum-glasgow",
+  "coffee-non-cocktail-x",
+  "dublin-spot-glasgow",
+  "eton-mess-glasgow",
+  "highland-venues-x",
+  "hong-kong-spots-x",
+  "japan-spots-x",
+  "korea-spots-x",
+  "mac-cheese-glasgow",
+  "matcha-edinburgh",
+  "nestea-glasgow",
+  "northern-thailand-spots-x",
+  "northern-thailand-x",
+  "oaxaca-spots-x",
+  "parma-spots-edinburgh",
+  "peruvian-spots-glasgow",
+  "rome-spots-x",
+  "san-juan-spot-x",
+  "sorrento-spots-glasgow",
+  "spain-tapas-joints-x",
+  "sweet-salty-snacks-crisps-x",
+  "tiramisu-glasgow-x"
+ ],
+ "quote_fixes": {
+  "margo-x": [
+   [
+    "We go camping a lot and i love little lo",
+    "I really want to try Margo. I love Ka Pao and Crabshakk"
+   ]
+  ],
+  "dogstar-x": [
+   [
+    "Not sure it's so much a hidden gem as it",
+    "I'm keen to go to Dogstar in Leith, been hearing loads of good things"
+   ]
+  ],
+  "miller-carter-glasgow-x": [
+   [
+    "Kebab after a night out",
+    null
+   ]
+  ],
+  "sabzi-edinburgh": [
+   [
+    "Go grab a pint and pierogi at The Perciv",
+    "Sabzi and Norah. They’re my local spots and are run by the loveliest people making delicious food."
+   ]
+  ],
+  "eleanore-x": [
+   [
+    "The Oyster Shed, just behind Talisker di",
+    "Eleanore"
+   ]
+  ],
+  "ho-lee-fook-x": [
+   [
+    "The spicy macaroni cheese from dino’s on",
+    "I’ve been angling to try Ho Lee Fook for ages"
+   ]
+  ],
+  "little-hoi-an-x": [
+   [
+    "Pete's Pizza in the Barras",
+    "Little Hoi An in Glasgow Southside, tried it for the first time last month and blew us away"
+   ]
+  ],
+  "nippon-kitchen-glasgow": [
+   [
+    "Mosque Kitchen in Edinburgh. Incredible ",
+    "Nippon kitchen - love the bento box there."
+   ]
+  ],
+  "stockbridge-eating-house-x": [
+   [
+    "Sabzi in Leith",
+    null
+   ]
+  ],
+  "baba-edinburgh": [
+   [
+    "My absolute favorite Edinburgh restauran",
+    "My last trip to Edinburgh I tried Baba restaurant for the first time and loved it!"
+   ]
+  ],
+  "cardinal-edinburgh": [
+   [
+    "African Wraps, Edinburgh",
+    "Cardinal - Edinburgh"
+   ]
+  ],
+  "mara-gb": [
+   [
+    "I'm not sure if it's hidden, but when I ",
+    "Mara, Aberdeen 😍"
+   ]
+  ],
+  "the-keelson-edinburgh": [
+   [
+    "The Bami on Leith Walk is incredible, gr",
+    "I think the Keelson's rotisserie chicken is the best thing since sliced bread. Have a few pints and a few whiskies while you tackle one and you…"
+   ]
+  ],
+  "bar-dani-glasgow": [
+   [
+    "Grace & Favour in Bearsden for brunch! W",
+    "Bar Dani, Finnieston. San sebastien inspired eats that we are DESPERATE to try when we next have a client free weekend!"
+   ]
+  ],
+  "dusit-edinburgh": [
+   [
+    "5 Dumplings Leith Walk",
+    "Dusit Edinburgh - one of my favourites"
+   ]
+  ],
+  "kiln-london": [
+   [
+    "TEMPO on paradise row!",
+    null
+   ]
+  ],
+  "lake-road-kitchen-ambleside": [
+   [
+    "It sounds pretty simple but I used to li",
+    "Lake Road Kitchen in Ambleside, I’ve eaten in several 3 star restaurants at this point and lake road kitchen is the only sub 3 star that I’d say…"
+   ]
+  ],
+  "scarpetta-edinburgh-x": [
+   [
+    "If you love Thai food you need to try No",
+    "I havent tried it yet but have seen so many amazing things online about Scarpetta in Edinburgh 🤌🏼"
+   ]
+  ],
+  "sweet-october-edinburgh": [
+   [
+    "Rasoie Indian restuarant in Stenhousemui",
+    "There are many, but I was recently very impressed by a cherry based empire from Sweet October in Leith"
+   ]
+  ],
+  "trust-by-modou-x": [
+   [
+    "Chinaski’s. It’s not exactly unknown, bu",
+    null
+   ]
+  ],
+  "albers-edinburgh": [
+   [
+    "Tayyabs - Whitechapel. Not sure it’s ver",
+    "Albers - De Beauvoir"
+   ]
+  ],
+  "amisto-x": [
+   [
+    "Ama Kitchen",
+    "Amisto is opening soon in Madison as an elevated Mexican concept so I am interested in the upcoming opening"
+   ]
+  ],
+  "asian-noodles-x": [
+   [
+    "Rice with raw egg with shoyu",
+    null
+   ]
+  ],
+  "authentic-malaysian-flavours-edinburgh": [
+   [
+    "Jimmy's Express in Southbridge",
+    null
+   ]
+  ],
+  "authentic-cozy-sushi-bars-x": [
+   [
+    "Soy Sauce Ice Cream! You know how miso g",
+    "Please go to Ki-cchin Sushi Bar Bournemouth! One of my absolute favourites, fresh and delicious, tucked away on Old Christchurch Road :)"
+   ]
+  ],
+  "bensons-x": [
+   [
+    "Fencebay in Fairlie is a charming spot o",
+    "Everyone should go to Bensons at the Forge Market for their stew gravy and chips. Would make any poutine jealous."
+   ]
+  ],
+  "bistro-verde-aberdeen": [
+   [
+    "Pigs Wings! Loaded fries done right, suc",
+    "Bistro Verde, it’s quite an intimate space but everything that they do, they do it right. Great staff, great ambience and terrific scran. The sea…"
+   ]
+  ],
+  "castle-view-indian-x": [
+   [
+    "Tang chinese in Lincoln. It is owned and",
+    "Castle View indian in Lincoln is FANTASTIC. It's a classic curry house serving up some real proper curries. You won't regret it!"
+   ]
+  ],
+  "cavendish-x": [
+   [
+    "Hardly unknown now, but spice bags in Mo",
+    "I;ve been so lucky to be spoilt by amazing places, Cavendish in Marylebone is amazing cocktails and best roast, many london pubs smell of Fish &…"
+   ]
+  ],
+  "forrest-farm-dairy-aberdeen": [
+   [
+    "Trellis Coffee Shop, Aberdeenshire",
+    "Forrest Farm Diary, Aberdeenshire"
+   ]
+  ],
+  "green-gates-cafe-x": [
+   [
+    "Love Elderslie Coffee shop not sure it’s",
+    "I would love to try Green Gates cafe!"
+   ]
+  ],
+  "gulp-ramen-edinburgh": [
+   [
+    "Uwagboe’s Kitchen and Grill",
+    "Gulp Ramen"
+   ]
+  ],
+  "gurt-wings-x": [
+   [
+    "Flat iron for a steak!",
+    null
+   ]
+  ],
+  "jungli-edinburgh": [
+   [
+    "Would have to say El Gringo in Ouseburn.",
+    "Jungli- recently opened on Hood St in Newcastle. Veey unique and incredible fusions of foods you'll recognise with Indian flavours and just an…"
+   ]
+  ],
+  "kith-kin-x": [
+   [
+    "I’d probably shoot for Omni again here",
+    "Kith & Kin in Whitley Bay, or Omni in Monkseaton"
+   ]
+  ],
+  "la-mar-x": [
+   [
+    "Sucking on the head of the quisquilla, a",
+    "I'm really looking forward to trying Gastón Acurio's new restaurant in Madrid, La Mar"
+   ]
+  ],
+  "liverpool-food-scene-leeds": [
+   [
+    "GaGa Kitchen in Partick. Can't wait to h",
+    "Liverpool has so much to offer, I haven't spent enough time eating and drinking my way through but definitely on the agenda."
+   ]
+  ],
+  "local-independent-bistros-x": [
+   [
+    "Shack a Patates - Hanmer, Ontario",
+    null
+   ]
+  ],
+  "manao-x": [
+   [
+    "Kaipiras by Barraco, West Hampstead, Lon",
+    "Manao (Dubai) affordable and exceptional thai inspired food. (Dubai)"
+   ]
+  ],
+  "maria-sheffield-x": [
+   [
+    "Antler in Hillsborough, tucked away a li",
+    "Maria in Sheffield City Centre is on my list for rustic Italian sharing plates, pasta dishes & £5 negronis!"
+   ]
+  ],
+  "matcha-edinburgh": [
+   [
+    "The Leddie in Aberlady is absolutely gor",
+    null
+   ]
+  ],
+  "mesa-x": [
+   [
+    "Round the corner from me is a new coffee",
+    "Mesa in Dennistoun for a quick bite for lunch. Not local to me, but have to shout out Old Pal again. Amazing team, food, drinks, atmosphere. If I…"
+   ]
+  ],
+  "mi-amore-x": [
+   [
+    "Upperkrust! 🥪🤍 I feel like it’s so under",
+    "Mi Amore! 🍝🤍 It’s our go-to for special occasions, and the food never disappoints. I’d love to see more people discovering it!"
+   ]
+  ],
+  "neighbourhood-fine-bistro-dining-glasgow": [
+   [
+    "Little italy, in inverness. Tiny little ",
+    null
+   ]
+  ],
+  "no-guilty-pleasure-doesn-t-apply-glasgow": [
+   [
+    "It’s no really a hidden gem, but ah’ve l",
+    null
+   ]
+  ],
+  "norah-glasgow": [
+   [
+    "Go grab a pint and pierogi at The Perciv",
+    "Sabzi and Norah. They’re my local spots and are run by the loveliest people making delicious food."
+   ]
+  ],
+  "novelty-and-giant-versions-glasgow": [
+   [
+    "Golden Dragon - Chinatown (not necessari",
+    null
+   ]
+  ],
+  "odd-serving-vessels-edinburgh": [
+   [
+    "Heng Heng Kitchen at The Red Cow in Rich",
+    null
+   ]
+  ],
+  "peruvian-spots-glasgow": [
+   [
+    "The wishing- well tea room in Eaglsham, ",
+    "Peruvian food...have no idea where though"
+   ]
+  ],
+  "seasonal-balkan-cooking-x": [
+   [
+    "Peckham Bazaar",
+    "I love, love, love Peckham Bazaar. The chef/owner, John Gionleka, is the best. Full disclosure, he's Little Olive Oil's brand ambassador. He's been…"
+   ]
+  ],
+  "service-x": [
+   [
+    "noto in the New Town in Edinburgh is ast",
+    null
+   ]
+  ],
+  "sourdough-pizza-craftsmanship-glasgow": [
+   [
+    "It’s pub grub but Molly Malones in Glasg",
+    "I always swear paesano has the best pizza in Glasgow!"
+   ]
+  ],
+  "spuntini-glasgow": [
+   [
+    "Cajun chicken crepes, a favourite of Kil",
+    "Spuntini on Gordon Street in Glasgow, Italian tapas... what a concept"
+   ]
+  ],
+  "st-vincent-newcastle-x": [
+   [
+    "Boquerones Heaton",
+    "St Vincent - Newcastle had some cracking food there last month and can’t wait to go back!"
+   ]
+  ],
+  "story-driven-honest-kitchens-x": [
+   [
+    "A little hidden Indian spot in Dubai whe",
+    "Somewhere with great food, honest cooking and a story behind it."
+   ]
+  ],
+  "the-britannia-x": [
+   [
+    "Hardly unknown now, but spice bags in Mo",
+    "I;ve been so lucky to be spoilt by amazing places, Cavendish in Marylebone is amazing cocktails and best roast, many london pubs smell of Fish &…"
+   ]
+  ],
+  "the-lansdowne-glasgow": [
+   [
+    "Peko Panda QMU at Glasgow Uni",
+    "Weekend Indian Breakfast at  the Lansdowne near Kelvinbridge"
+   ]
+  ],
+  "traditional-fish-chips-x": [
+   [
+    "The Last Drop",
+    null
+   ]
+  ],
+  "vesper-restaurant-x": [
+   [
+    "Ida",
+    null
+   ]
+  ],
+  "victorian-market-x": [
+   [
+    "Pizzas in the Black Isle Bar. Sit in the",
+    "The Victorian Market food court is mad. So many things to eat. Great wee bar in the corner. Again, full of tourists but if you can get a seat you…"
+   ]
+  ],
+  "wilson-s-glasgow": [
+   [
+    "Authentic hotpot and handpulled noodles.",
+    "Wilson’s. I wish I could say it was overrated but we visited for my birthday and it was the best meal of my life. Worth all the hype and more."
+   ]
+  ]
+ },
+ "quote_note": "Hidden-gem quotes that named a different place: the sheet keeps one venue for the 'next stop' and 'hidden gem' answers, so the quote is swapped for the answer that names this venue, or dropped where neither does.",
+ "not_venues_note": "Records that are not venues (a dish word, a drink brand, a person, or a whole country or region such as 'Spain Tapas Joints'). Their mentions are cleared and their map pins removed, so they drop out of the map, rankings, dish venue lists and market totals; the records stay so positions in dm-cat.js line up."
+}
