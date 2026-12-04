@@ -156,7 +156,7 @@ open('partner.html', 'w', encoding='utf-8').write('<!doctype html><html lang="en
 ROUTES = [
     ('Suppliers, distributors and brands', 'A partnership', 'The partner briefing each quarter: the clear movers, a buying call for every category, the venues to call and a score for every dish, plus the map with trend lines and questions you put to the panel. All read on the site; the charts unlock when you sign in.',
      [('/analysis/partner', 'See the partner briefing'), ('#work', 'Talk about a partnership')]),
-    ('Investors, developers and consultants', 'Commissioned reports', 'Fifteen Insight Series reports on demand, sites, neighbourhoods and concepts, or a report built around your own question.',
+    ('Investors, developers and consultants', 'Commissioned reports', 'Sixteen Insight Series reports on demand, sites, neighbourhoods and concepts, or a report built around your own question.',
      [('/case-studies/guests-and-critics', 'Read the free sample'), ('/case-studies', 'See the reports')]),
     ('Restaurants, bars and cafés', 'Tools and a check-up', 'The free operator toolkit and badge, and the Restaurant MOT: a four-week independent check of one venue against what its guests say.',
      [('/operators', 'Open the toolkit'), ('/restaurant-mot', 'How the MOT works')]),
