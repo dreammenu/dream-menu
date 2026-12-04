@@ -1,0 +1,8 @@
+{
+ "note": "Quick polls Gordon runs on the Dream Menu Instagram story. Self-selected followers, one tap each, not weighted: use as a temperature check beside the interviews, never mixed into interview shares. Margin of error for a simple random sample of 400 is about 5 points either way; a story poll is not one, so treat it as a guide.",
+ "polls": [
+  {"id": "turkey-2026", "date": "2026-12", "channel": "Instagram story poll", "who": "Dream Menu followers",
+   "question": "Are you planning on having turkey for Christmas dinner?", "n": 400,
+   "answers": [["Turkey", 65], ["Not turkey", 35]]}
+ ]
+}

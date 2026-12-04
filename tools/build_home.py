@@ -130,6 +130,54 @@ if cc and pn:
         'Stock Irn Bru beside Coke. On pineapple, let the guest decide.',
         '/eat#fun', 'Every debate'))
 
+# 5 Dec 2026 (Gordon: update the insights after the category audit and add the Christmas story poll). Three new cards,
+# all computed at build time: soup as a riser once every soup counts as one dish, pasta as the second main once every
+# shape counts as one dish, and turkey (the follower poll beside the interview archive). The venues-and-guides,
+# who-orders-what and debates cards move off the home page; they stay on /analysis/cities, /analysis/demand and /eat#fun.
+def _it(k, l):
+    return next((x for x in (PD['trends'][k].get('all') or PD['trends'][k]['cats']) if (x.get('l') or x['c']) == l), None)
+_new = []
+_soup = _it('s', 'Soup')
+if _soup and _soup.get('sig') and _soup['move'] > 0:
+    _sp = sorted(PD['trends']['s']['parts'].get('Soup (other)', []), key=lambda x: -x['n'])
+    _named = [(x.get('l') or x['c']) for x in _sp if 'other' not in (x.get('l') or x['c']).lower()]
+    _rank = 1 + sum(1 for x in PD['trends']['s']['cats'] if x['n'] > _soup['n'])
+    _lead = PD['trends']['s']['cats'][0]
+    _sh = _soup.get('share') or []
+    _q = PD['trends']['s']['q']
+    _low = _q[_sh.index(min(v for v in _sh if v is not None))] if _sh else ''
+    _new.append(('Starters', f'Soup has more than doubled as a dream starter' if _soup['late'] >= 2 * _soup['early'] else 'Soup is the starter on the rise',
+        f'Counted as one dish, soup went from {pct(_soup["early"])} to {pct(_soup["late"])} of dream starters, a move far beyond chance, and is now number {_rank}'
+        + (f' behind {(_lead.get("l") or _lead["c"]).lower()}' if _rank > 1 else '') + '. '
+        f'It was hidden while every soup was counted on its own: {_named[0]} leads, then {_named[1].lower()} and {_named[2]}.'
+        + (' It is not just a winter dish: last October to December it was at its lowest.' if _low == '2025-Q4' else ''),
+        'Put a proper soup on the starter list all year, not only in winter, and make it a named soup (French onion, Cullen skink) rather than &ldquo;soup of the day&rdquo;.',
+        '/trends/soup', 'The soup page'))
+_pasta = _it('m', 'Pasta')
+if _pasta:
+    _pp = sorted(PD['trends']['m']['parts'].get('Pasta (other)', []), key=lambda x: -x['n'])
+    _named = [x for x in _pp if 'not named' not in (x.get('l') or x['c']).lower()]
+    _nood = _it('m', 'Noodles and ramen')
+    _rank = 1 + sum(1 for x in PD['trends']['m']['cats'] if x['n'] > _pasta['n'])
+    _new.append(('Mains', 'Pasta is the second most-wanted main, once you count it as one dish',
+        f'No single pasta dish passes {_named[0]["n"]} answers ({(_named[0].get("l") or _named[0]["c"]).lower()} leads), so pasta looked small. Counted together it is '
+        f'{pct(_pasta["pct"])} of dream mains, number {_rank} behind steak.' + (f' Noodles and ramen, counted the same way, come third at {pct(_nood["pct"])}, ahead of curry and pizza.' if _nood else ''),
+        f'Judge pasta and noodles as a category, not shape by shape. One well-made pasta and one noodle bowl cover about {one_in(_pasta["pct"] + (_nood["pct"] if _nood else 0))} dream mains.',
+        '/trends/pasta', 'The pasta page'))
+try:
+    _poll = next(x for x in json.load(open('tools/data/follower-polls.json', encoding='utf-8'))['polls'] if x['id'] == 'turkey-2026')
+except (OSError, StopIteration):
+    _poll = None
+if _poll:
+    _tk = dict(_poll['answers'])['Turkey']
+    _mains = PD['trends']['m']
+    _tn = sum(x['n'] for x in (_mains.get('all') or []) if 'turkey' in (x.get('l') or x['c']).lower())
+    _new.append(('Christmas', f'{_tk}% will eat turkey on Christmas Day. None dream of it',
+        f'In a story poll of {_poll["n"]:,} Dream Menu followers, {_tk}% plan turkey for Christmas dinner, more than the 52% of UK shoppers IGD found in 2025. '
+        + (f'Yet not one of {_mains["n"]:,} dream mains names turkey.' if not _tn else f'Yet only {_tn} of {_mains["n"]:,} dream mains name turkey.') + ' Turkey is the dinner at home, not the one people go out for.',
+        'On festive menus, offer turkey as one choice, not the whole menu: put steak, pasta and fish beside it and make the trimmings the star.',
+        '/case-studies/festive#turkey', 'The festive report'))
+
 # 6. Outside check: one place where foodies and the market disagree
 dif = [i for i in B['items'] if i['verdict'] == 'differs' and i.get('kind') == 'direction']
 if dif:
@@ -139,6 +187,14 @@ if dif:
         e(i['read'].split('. ', 1)[1] if '. ' in i['read'] else i['read']),
         '/analysis/trust', 'Every outside benchmark', ' hf-ext'))
 
+# order: the new insights first, then drinks and menus; the grey outside check stays last
+_keep = [c_ for c_ in cards if any(f'hf-tag">{t_}<' in c_ for t_ in ('Drinks', 'Menus')) or 'hf-ext' in c_]
+_built = [card(0, t_, h_, b_, d_, l_, lb_) for t_, h_, b_, d_, l_, lb_ in _new]
+_ext = [c_ for c_ in _keep if 'hf-ext' in c_]
+cards = _built + [c_ for c_ in _keep if 'hf-ext' not in c_] + _ext
+_n = iter(range(1, 20))
+cards = [re.sub(r'<div class="hf-n">[^<]*</div>', (lambda m_: f'<div class="hf-n">{next(_n)}</div>') if 'hf-ext' not in c_ else (lambda m_: m_.group(0)), c_, count=1) for c_ in cards]
+
 last = T['meta']['last']
 from datetime import date
 d = date.fromisoformat(last)
@@ -146,7 +202,7 @@ when = f'{d.day} {d.strftime("%B %Y")}'
 section = (
     '<section class="h-sec" id="now"><div class="wrap">\n'
     '  <div class="h-head"><div class="eyebrow">This quarter</div><h2>What <em>{:,} foodies</em> just told us</h2>\n'.format(N_ALL) +
-    f'  <p class="lede">Six things the data says right now, from {N_ALL:,} interviews to {when}. Changes are tested against chance, not just counted; '
+    f'  <p class="lede">{["", "One thing", "Two things", "Three things", "Four things", "Five things", "Six things", "Seven things"][min(7, len(cards))]} the data says right now, from {N_ALL:,} interviews to {when}, plus one quick poll of our followers. Changes are tested against chance, not just counted; '
     'the grey card is an outside source, kept apart as a challenge to our own data. Each ends with what to do about it.</p></div>\n'
     f'  <div class="hf-grid hf-three">{"".join(cards)}</div>\n'
     f'  <p class="hf-bench"><span aria-hidden="true">&#10003;</span> {benchlib.headline()}. <a href="/analysis/trust#compare">See every comparison</a></p>\n'

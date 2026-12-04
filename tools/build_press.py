@@ -73,9 +73,25 @@ FACTS = [
     (f'{P["extra"]["guilty"][0][1]}', f'name {P["extra"]["guilty"][0][0].lower()} as their guilty pleasure, the top answer'),
     (fmt(guest_award), 'venues guests name also hold a MICHELIN, 50 Best or guide award'),
 ]
-cards = ''.join(f'<div class="card stat"><b>{E(v)}</b><span>{E(t)}</span>'
-                f'<button type="button" class="pr-copy" data-q="{E(v + " " + t + ". Source: Dream Menu, " + str(fmt(P["n_all"])) + " interviews to " + LAST_H + ".")}">Copy with source</button></div>'
-                for v, t in FACTS)
+# 5 Dec 2026: the category audit and the Christmas story poll. Soup and pasta are read live; the poll has its own source line.
+def _pi(k, l):
+    return next((x for x in (P['trends'][k].get('all') or P['trends'][k]['cats']) if (x.get('l') or x['c']) == l), None)
+_soup, _pasta = _pi('s', 'Soup'), _pi('m', 'Pasta')
+if _soup and _soup.get('sig') and _soup['move'] > 0:
+    FACTS.insert(0, (f'{_soup["late"]:.1f}%', f'of dream starters are now soup, up from {_soup["early"]:.1f}%: more than double, and second only to scallops'))
+if _pasta:
+    FACTS.insert(1, (f'{_pasta["pct"]:.1f}%', 'of dream mains are pasta, second only to steak, once every shape is counted as one dish'))
+try:
+    _poll = next(x for x in json.load(open('tools/data/follower-polls.json', encoding='utf-8'))['polls'] if x['id'] == 'turkey-2026')
+    _tk = dict(_poll['answers'])['Turkey']
+    _tn = sum(x['n'] for x in (P['trends']['m'].get('all') or []) if 'turkey' in (x.get('l') or x['c']).lower())
+    FACTS.insert(2, (f'{_tk}%', f'of Dream Menu followers plan turkey for Christmas dinner, yet ' + (f'not one of {fmt(P["trends"]["m"]["n"])} dream mains is turkey' if not _tn else f'only {_tn} of {fmt(P["trends"]["m"]["n"])} dream mains are turkey'),
+                     f'Source: Dream Menu Instagram story poll of {_poll["n"]} followers, December 2026, and {fmt(P["n_all"])} Dream Menu interviews to {LAST_H}.'))
+except (OSError, StopIteration):
+    pass
+cards = ''.join(f'<div class="card stat"><b>{E(f[0])}</b><span>{E(f[1])}</span>'
+                f'<button type="button" class="pr-copy" data-q="{E(f[0] + " " + f[1] + ". " + (f[2] if len(f) > 2 else "Source: Dream Menu, " + str(fmt(P["n_all"])) + " interviews to " + LAST_H + "."))}">Copy with source</button></div>'
+                for f in FACTS)
 
 body = f'''<section class="navyband"><div class="wrap">
   <div class="eyebrow">Press and researchers</div>
@@ -119,4 +135,4 @@ for prop in ('name="description"', 'property="og:description"'):
 head = re.sub(r'(<meta property="og:title" content=")[^"]*', lambda m: m.group(1) + E(title), head)
 head = re.sub(r'(<link rel="canonical" href=")[^"]*', r'\g<1>https://www.dream-menu.com/press', head)
 open('press.html', 'w', encoding='utf-8').write(head + '<main>\n' + body + '\n</main>' + foot)
-print('wrote press.html:', [f for f, _ in FACTS])
+print('wrote press.html:', [f[0] for f in FACTS])

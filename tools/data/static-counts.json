@@ -53,7 +53,7 @@
   "c": [
    [
     "Margarita",
-    98
+    104
    ],
    [
     "Lager and beer",
@@ -92,6 +92,14 @@
     45
    ],
    [
+    "Champagne and fizz",
+    44
+   ],
+   [
+    "Spritz",
+    44
+   ],
+   [
     "Guinness and stout",
     40
    ],
@@ -100,19 +108,11 @@
     37
    ],
    [
-    "Champagne",
-    30
-   ],
-   [
     "Irn Bru",
     28
    ],
    [
     "Lemonade",
-    24
-   ],
-   [
-    "Aperol spritz",
     24
    ],
    [
@@ -156,7 +156,10 @@
    "Coca-Cola": "Coke and Diet Coke",
    "Coffee (other)": "Coffee",
    "Latte / flat white / cappuccino": "Coffee",
-   "Iced coffee / iced latte": "Coffee"
+   "Iced coffee / iced latte": "Coffee",
+   "Tommy's margarita": "Margarita",
+   "Hugo / limoncello / other spritz": "Spritz",
+   "Prosecco / cava / sparkling": "Champagne and fizz"
   },
   "note": "26 Nov 2026: counts are the published soft and alcoholic drink totals, with drink families folded together (margarita, cola, coffee, lager and beer)."
  }

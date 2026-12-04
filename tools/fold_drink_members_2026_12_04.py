@@ -55,3 +55,26 @@ for k in P['order']:
             if it['sig']: mv.append(dict(level=level, course=tt['label'], c=it['c'], l=it.get('l') or it['c'], move=it['move'], p=it['p']))
 P['movers'] = sorted(mv, key=lambda x: -x['move'])
 open('partner-data.js', 'w', encoding='utf-8').write(h + json.dumps(P, ensure_ascii=False, separators=(',', ':')) + t_)
+
+
+# ---- The home and quarterly "Drink" card (tools/data/static-counts.json) uses the same families (5 Dec 2026):
+# Tommy's margarita into Margarita, Hugo and other spritzes into Spritz with Aperol, prosecco, cava and sparkling into
+# Champagne and fizz. Same answers, so the base (n) does not change. Idempotent: skipped once Spritz is there.
+SCF = 'tools/data/static-counts.json'
+SC = json.load(open(SCF, encoding='utf-8'))
+dc = SC['drink_card']
+rows = {r[0]: r for r in dc['c']}
+if 'Spritz' not in rows:
+    M = json.load(open('tools/data/drink-members-2026-12-04.json', encoding='utf-8'))
+    rows['Margarita'][1] += M["Tommy's margarita"]['n']
+    if 'Aperol spritz' in rows:
+        rows['Aperol spritz'][0] = 'Spritz'; rows['Aperol spritz'][1] += M['Hugo / limoncello / other spritz']['n']
+    if 'Champagne' in rows:
+        rows['Champagne'][0] = 'Champagne and fizz'; rows['Champagne'][1] += M['Prosecco / cava / sparkling']['n']
+    for k, v in list(dc['map'].items()):
+        if v == 'Aperol spritz': dc['map'][k] = 'Spritz'
+        if v == 'Champagne': dc['map'][k] = 'Champagne and fizz'
+    dc['map'].update({"Tommy's margarita": 'Margarita', 'Hugo / limoncello / other spritz': 'Spritz', 'Prosecco / cava / sparkling': 'Champagne and fizz'})
+    dc['c'].sort(key=lambda x: -x[1])
+    json.dump(SC, open(SCF, 'w', encoding='utf-8'), indent=1, ensure_ascii=False)
+    print('static-counts drink card folded:', dc['c'][:12])

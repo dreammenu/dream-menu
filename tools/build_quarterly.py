@@ -82,6 +82,32 @@ for k, c in (('s', 'Starter'), ('m', 'Main'), ('d', 'Side'), ('p', 'Dessert')):
     menu.append((c, a.get('l') or lab(a['c']), 100 * a['n'] / SC['course_card_answers'][k], b.get('l') or lab(b['c']), 100 * b['n'] / SC['course_card_answers'][k]))
 dc = SC['drink_card']
 menu.append(('Drink', dc['c'][0][0], 100 * dc['c'][0][1] / dc['n'], dc['c'][1][0], 100 * dc['c'][1][1] / dc['n']))
+# 5 Dec 2026: two cards for the Q4 edition. "Counted as one dish" reports the category audit (every soup, pasta shape and
+# noodle counted once, spritzes and fizz folded), read live from partner-data; "Christmas" reports the follower story poll
+# (tools/data/follower-polls.json) beside the interview archive. Kept apart from interview shares.
+def _qi(k, l):
+    return next((x for x in (P['trends'][k].get('all') or P['trends'][k]['cats']) if (x.get('l') or x['c']) == l), None)
+_rows = []
+for k, l, what in (('s', 'Soup', 'starter'), ('m', 'Pasta', 'main'), ('m', 'Noodles and ramen', 'main'), ('a', 'Spritz', 'alcoholic drink'), ('a', 'Champagne and fizz', 'alcoholic drink')):
+    it = _qi(k, l)
+    if not it:
+        continue
+    rk = 1 + sum(1 for x in P['trends'][k]['cats'] if x['n'] > it['n'])
+    mv = f', up from {it["early"]:.1f}% to {it["late"]:.1f}%' if it.get('sig') and it['move'] > 0 else ''
+    tie = sum(1 for x in P['trends'][k]['cats'] if x['n'] == it['n']) > 1
+    _rows.append(f'<li>{E(l)}: {"joint " if tie else ""}number {rk} {what}, {it["pct"]:.1f}%{mv}</li>')
+extra_cards = ('  <div class="card"><h2>Counted as one dish</h2><p class="pg-mut">This quarter every soup, every pasta shape and every noodle dish counts once, as guests think of them, and spritzes and fizz are counted together.</p>'
+               f'<ul class="pg-list">{"".join(_rows)}</ul><p class="pg-mut"><a href="/trends">Every dish</a></p></div>')
+try:
+    _poll = next(x for x in json.load(open('tools/data/follower-polls.json', encoding='utf-8'))['polls'] if x['id'] == 'turkey-2026')
+    _tk = dict(_poll['answers'])['Turkey']
+    _tn = sum(x['n'] for x in (P['trends']['m'].get('all') or []) if 'turkey' in (x.get('l') or x['c']).lower())
+    extra_cards += ('\n  <div class="card"><h2>Christmas: turkey at home, not out</h2>'
+                    f'<ul class="pg-list"><li>{_tk}% of {_poll["n"]:,} followers plan turkey for Christmas dinner; {100 - _tk}% do not</li>'
+                    f'<li>{_tn} of {P["trends"]["m"]["n"]:,} dream mains name turkey</li></ul>'
+                    '<p class="pg-mut">Instagram story poll, December 2026: self-selected and not weighted, so kept apart from the interview figures. <a href="/case-studies/festive#turkey">The festive report</a></p></div>')
+except (OSError, StopIteration):
+    pass
 deb = SC['debates']
 tap = deb['water']['c']['Tap'] + deb['water']['c'].get('Scottish tap water', 0)
 pc = lambda a, b: f'{round(100 * a / b)}%'
@@ -99,6 +125,7 @@ body = f'''<section class="pg-hero"><div class="wrap"><p class="eyebrow">State o
 <div class="pg-facts"><div><b>{fmt(P["n_all"])}</b><span>interviews</span></div><div><b>{fmt(n_q)}</b><span>this quarter so far</span></div><div><b>{fmt(D["meta"]["venues"])}</b><span>venues named</span></div><div><b>{D["meta"]["countries"]}</b><span>countries</span></div></div></div></section>
 <section><div class="wrap pg-grid">
   <div class="card"><h2>The dream menu right now</h2><div class="tablewrap" style="border:0"><table><thead><tr><th>Course</th><th>Leads</th><th>Runner-up</th></tr></thead><tbody>{rows}</tbody></table></div><p class="pg-mut">Share of each course&rsquo;s answers, all interviews. <a href="/trends">Every dish</a></p></div>
+{extra_cards}
   <div class="card"><h2>The debates</h2><ul class="pg-list"><li>Irn-Bru beats Coca-Cola, {pc(deb["coke"]["c"]["Irn Bru"], deb["coke"]["n"])} to {pc(deb["coke"]["c"]["Coca Cola"], deb["coke"]["n"])}</li><li>Coffee over tea, {pc(deb["tea"]["c"]["Coffee"], deb["tea"]["n"])} to {pc(deb["tea"]["c"]["Tea"], deb["tea"]["n"])}</li><li>Pineapple on pizza: {pc(deb["pineapple"]["c"]["No"], deb["pineapple"]["n"])} say no</li><li>Water: still {pc(deb["water"]["c"]["Still"], deb["water"]["n"])}, tap {pc(tap, deb["water"]["n"])}</li></ul><p class="pg-mut"><a href="/eat#fun">All four debates</a></p></div>
   <div class="card"><h2>What guests want gone</h2><ol class="pg-list">{"".join(f"<li>{E(t)} <b>{n}</b></li>" for t, n in P["extra"]["bin"][:5])}</ol><p class="pg-mut">Answers to &ldquo;which trend would you bin?&rdquo;</p></div>
   <div class="card"><h2>Most-named venues in Glasgow</h2><p class="pg-mut">Share of all venue mentions in Glasgow</p><ol class="pg-list">{"".join(f"<li>{vlink(v)} <b>{100 * v['m'] / max(1, gla['mn']):.1f}%</b></li>" for v in top_v)}</ol><p class="pg-mut"><a href="/rankings">Rankings by market and course</a></p></div>
