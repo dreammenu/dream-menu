@@ -1448,6 +1448,55 @@ def r_festive():
     flat_down = spend['Flat'] + spend['Down']
     n_sp = sum(spend.values())
 
+    # ---- Dream Menu: the last festive quarter (Oct to Dec 2025) against every other quarter
+    def zp(p1, n1, p2, n2):
+        p = (p1 * n1 + p2 * n2) / (n1 + n2)
+        se = math.sqrt(p * (1 - p) * (1 / n1 + 1 / n2)) or 1
+        return 2 * (1 - 0.5 * (1 + math.erf(abs((p1 - p2) / se) / 2 ** .5)))
+    def winter(c, name):
+        T_ = P['trends'][c]; it = item(c, name); i = T_['q'].index('2025-Q4')
+        nq, sh = T_['n_q'], it['share']
+        n4 = nq[i]; no = sum(n for j, n in enumerate(nq) if j != i and sh[j] is not None)
+        p4 = sh[i] / 100; po = sum(sh[j] / 100 * nq[j] for j in range(len(nq)) if j != i and sh[j] is not None) / no
+        return dict(l=name, q4=100 * p4, rest=100 * po, p=zp(p4, n4, po, no), n4=n4, no=no, now=sh[-1])
+    W = [winter('d', 'Chips and fries'), winter('m', 'Haggis, neeps and tatties'), winter('m', 'Sunday roast'), winter('d', 'Mac and cheese'),
+         winter('p', 'Cheesecake'), winter('p', 'Crumble and cobbler'), winter('m', 'Steak'), winter('p', 'Ice cream, gelato and sorbet'), winter('p', 'Fruit and berries')]
+    Wd = {w['l']: w for w in W}
+    w_sig = {w['l'] for w in W if w['p'] < 0.05}
+    q4i = m_t['q'].index('2025-Q4')
+    q4_int = P['extra']['interviews_q'][q4i]
+    lab = {'Chips and fries': 'Chips and fries (side)', 'Haggis, neeps and tatties': 'Haggis, neeps and tatties (main)', 'Sunday roast': 'Sunday roast (main)',
+           'Mac and cheese': 'Mac and cheese (side)', 'Cheesecake': 'Cheesecake (dessert)', 'Crumble and cobbler': 'Crumble (dessert)', 'Steak': 'Steak (main)',
+           'Ice cream, gelato and sorbet': 'Ice cream and sorbet (dessert)', 'Fruit and berries': 'Fruit and berries (dessert)'}
+    chips_w, hag_w, fruit_w = Wd['Chips and fries'], Wd['Haggis, neeps and tatties'], Wd['Fruit and berries']
+
+    # ---- Dream Menu: a set menu built from the data
+    CONC = {c['course']: c for c in AN['conc']}
+    cover = [(CONC[k]['cl'], CONC[k]['top3']) for k in 'smdp']
+    # ---- Dream Menu: drinks series since 23 Aug 2026, and whisky
+    DRN = load('drinks-new.js', 'DM_DRINKS')
+    alc_g = {g['l']: g for g in DRN['alc']['groups']}
+    whisky = item('a', 'Whisky')
+    mock = item('k', 'Mocktails and alcohol-free')
+    # ---- Dream Menu: cities (index against the all-market average)
+    CI = AN['cities']; GI_, EI_ = CI['markets'].index('Glasgow'), CI['markets'].index('Edinburgh')
+    crow = {r['l']: r for r in CI['rows']}
+    city_pick = [x for x in ('Scallops', 'Steak', 'Chips and fries', 'Sticky toffee pudding') if x in crow]
+    # ---- Dream Menu: Glasgow venues named for food and for drink
+    gl_both = sorted([v for v in both if v['c'] == 'Glasgow'], key=lambda v: -v['m'])
+    # ---- Operator pulse
+    LK = P['look']; sig_ = dict(LK['signals']); sup_ = dict(LK['supplier']); vly = dict(LK['vs_last_year'])
+    sup_up = sup_.get('Rising fast ⬆️⬆️', 0) + sup_.get('Rising slowly ⬆️', 0); sup_n = sum(sup_.values())
+    sides_top = [(x.get('l') or x['c'], x['pct']) for x in d_t['cats'][:8]]
+
+    ch0 = (ex('Last winter, guests reached for comfort, Scottish classics and puddings', f'Share of answers in October to December 2025 ({f0(q4_int)} interviews) against every other quarter. Ring: rest of the year; dot: October to December 2025.',
+              dumbbell([(lab[w['l']], w['rest'], w['q4']) for w in W], sig={lab[x] for x in w_sig}, a_lab='Rest of the year', b_lab='Oct to Dec 2025'),
+              f'{DM_SRC}; clear move: p < 0.05, two-proportion test',
+              (['Dish', 'Rest of the year', 'Oct to Dec 2025', 'p'], [[lab[w['l']], f'{f1(w["rest"])}%', f'{f1(w["q4"])}%', f'{w["p"]:.3f}'] for w in W]))
+           + '<div class="prose"><p>Dream Menu has already lived through one festive season. In the ' + f0(q4_int) + ' interviews from October to December 2025, chips and fries jumped to ' + f1(chips_w['q4']) + '% of dream sides from ' + f1(chips_w['rest']) + '% the rest of the year, the biggest seasonal swing in the archive. Haggis, neeps and tatties rose to ' + f1(hag_w['q4']) + '% of mains (' + f1(hag_w['rest']) + '% otherwise; a small number of answers, but a clear move), and fruit vanished from dream desserts (' + f1(fruit_w['q4']) + '%, against ' + f1(fruit_w['rest']) + '%). Cheesecake, crumble and mac and cheese all rose; ice cream and steak eased.</p>'
+           + '<p>Turkey does not appear even in that festive quarter. When guests choose freely in winter they go for comfort and Scottish tradition, not the Christmas bird.</p></div>'
+           + sowhat('Dunns', 'Winter demand is predictable from the data: proper chips, a Scottish main, a hot pudding. Push those lines to accounts from October, not only the Christmas specials.'))
+
     # ---- 1 going out
     city = [('Manchester', 36), ('Worcester', 35), ('Glasgow', 26), ('Bolton', 22), ('UK', 4), ('London', -8)]
     ch1 = (ex('More people go out at Christmas, but each of them goes out less often', 'Share of British adults, Christmas 2025, against 2024.',
@@ -1458,6 +1507,11 @@ def r_festive():
                 diverge(city, unit='%', dec=0, left='Fewer bookings', right='More bookings', show=lambda v: f'{v:+d}%'),
                 f'{L(DOJO, "Dojo Bookings via the Morning Advertiser")}, December 2025', (['Place', 'Change'], [[a, f'{b:+d}%'] for a, b in city]))
            + '<div class="prose"><p>The festive pattern is fewer, bigger nights. Among those who cut back, cost of living was the main reason (41%), and one in ten who stayed home said they could now recreate festive meals and cocktails in their own kitchen, up from 4% a year earlier. Party bookings across the UK slipped 1% and big tables of ten or more were flat, while the week starting 8 December took a third of all festive bookings.</p></div>'
+           + ex('Operators going into December are seeing tighter spend and fewer bookings', f'Share of {LK["n"]} operators in the Dream Menu pulse reporting each signal.',
+                hbar([(k, 100 * sig_.get(k, 0) / LK['n']) for k in ('More closures nearby', 'Lower spend per head', 'Reduced footfall / fewer bookings', 'More discounting/promotions needed', 'Increased cancellations/no‑shows')],
+                     on={'Lower spend per head'}, unit='%'),
+                f'Dream Menu operator pulse 2026, {LK["n"]} operators', (['Signal', 'Operators', 'Share'], [[k, str(sig_.get(k, 0)), f'{pc(sig_.get(k, 0), LK["n"])}%'] for k in ('More closures nearby', 'Lower spend per head', 'Reduced footfall / fewer bookings', 'More discounting/promotions needed', 'Increased cancellations/no‑shows')]))
+           + f'<div class="prose"><p>{vly.get("Worse", 0)} of {LK["n"]} operators said trading was worse than a year earlier, and {sup_up} of {sup_n} saw supplier prices rising. Fewer, bigger nights suit them only if those nights are full: deposits on festive bookings protect against the no-shows {pc(sig_.get("Increased cancellations/no‑shows", 0), LK["n"])}% already report.</p></div>'
            + sowhat('venues and suppliers', 'December is not one long busy month. It is a handful of peak nights, Christmas Day and the second week of the month, and the venues that win them are the ones guests decide are worth the trip.'))
 
     # ---- 2 food and drink together
@@ -1469,8 +1523,18 @@ def r_festive():
                 stack([('Dream drinks named with a venue', f'{dr_all} answers', [('Venue also named for food', dr_both, 'k1'), ('Drink-only venue', dr_all - dr_both, 'k0')])],
                       [('Venue also named for food', 'k1'), ('Drink-only venue', 'k0')]),
                 f'{DM_SRC}; soft and alcoholic drinks where the guest named a venue', (['Where', 'Answers', 'Share'], [['Venue also named for food', dr_both, f'{pc(dr_both, dr_all)}%'], ['Drink-only venue', dr_all - dr_both, f'{pc(dr_all - dr_both, dr_all)}%']]))
-           + table(['Venue', 'Named for food', 'Named for drink'], [[esc(v['n']), str(sum(n for k, n in v['cs'].items() if k in food_k)), str(sum(n for k, n in v['cs'].items() if k in drink_k))] for v in both_top], num_cols=(1, 2))
-           + '<div class="prose"><p>The outside data says the festive spend is food-led: the highest spend per head of the year came from food-led occasions, group bookings and set menus, and food held up better than drink. Guests still split the night, though. Outside December, nearly three in five pre-drink before a big night out and 37% carry on somewhere else after (NIQ). In Dream Menu, ' + f'{f1(wine)}' + '% of dream alcoholic drinks are wine or champagne, the bottles that sit on a dinner table, while the margarita, whisky and lager lead overall.</p></div>'
+           + f'<div class="prose"><p>{len(gl_both)} Glasgow venues are named by guests for both a dish and a drink. These are the places that already keep the whole night under one roof:</p></div>'
+           + table(['Glasgow venue', 'Named for food', 'Named for drink'], [[esc(v['n']), str(sum(n for k, n in v['cs'].items() if k in food_k)), str(sum(n for k, n in v['cs'].items() if k in drink_k))] for v in gl_both[:8]], num_cols=(1, 2))
+           + ex('A festive drinks list needs a cocktail, a wine and an alcohol-free choice', f'Dream alcoholic drink, by type, {DRN["meta"]["start"][8:]} Aug to {LAST_H} ({DRN["alc"]["n"]} answers).',
+                hbar([(g['l'], g['pct']) for g in DRN['alc']['groups'] if g['l'] != 'Other'], on={'Alcohol-free instead'}, alt={'Wine and fizz'}, unit='%', dec=1),
+                f'Dream Menu drinks series since 23 August 2026; "alcohol-free instead" is guests who answer the alcoholic drink question with no alcohol',
+                (['Type', 'Answers', 'Share'], [[g['l'], g['n'], f'{f1(g["pct"])}%'] for g in DRN['alc']['groups']]))
+           + ex('Whisky has tripled as a dream drink, in time for Hogmanay', 'Whisky as a share of dream alcoholic drinks.',
+                dumbbell([('Whisky', whisky['early'], whisky['late'])], sig={'Whisky'} if whisky['sig'] else set()),
+                f'{DM_SRC}; {EARLY} against {RECENT}, p = {whisky["p"]:.3f}',
+                (['Period', 'Share'], [[EARLY, f'{f1(whisky["early"])}%'], [RECENT, f'{f1(whisky["late"])}%']]))
+           + '<div class="prose"><p>The outside data says the festive spend is food-led: the highest spend per head of the year came from food-led occasions, group bookings and set menus, and food held up better than drink. Guests still split the night, though. Outside December, nearly three in five pre-drink before a big night out and 37% carry on somewhere else after (NIQ). In Dream Menu, ' + f'{f1(wine)}' + '% of dream alcoholic drinks are wine or champagne, the bottles that sit on a dinner table.</p>'
+           + f'<p>Three conclusions follow from the Dream Menu drinks data. Cocktails lead ({f1(alc_g["Cocktails"]["pct"])}%), so the welcome drink should be a cocktail, not only fizz. Wine and fizz ({f1(alc_g["Wine and fizz"]["pct"])}%) is the drink of the dinner table and belongs in the set price. And {f1(alc_g["Alcohol-free instead"]["pct"])}% of guests asked for their dream alcoholic drink choose something alcohol-free; with mocktails at {f1(mock["pct"])}% of dream soft drinks, a festive package with no proper alcohol-free serve leaves out about one guest in thirteen. Whisky rose from {f1(whisky["early"])}% to {f1(whisky["late"])}%, a clear move: the Hogmanay round is a whisky round.</p></div>'
            + sowhat('Dunns', 'The best festive accounts sell the whole night under one roof: the welcome drink, the wine with dinner and a reason to stay for the next round, rather than losing guests to the bar next door after dessert.'))
 
     # ---- 3 friends or colleagues
@@ -1503,6 +1567,18 @@ def r_festive():
                 (['Main', 'Share', EARLY, RECENT], [['Steak', f'{f1(steak_m["pct"])}%', f'{f1(steak_m["early"])}%', f'{f1(steak_m["late"])}%'], ['Sunday roast', f'{f1(roast["pct"])}%', f'{f1(roast["early"])}%', f'{f1(roast["late"])}%'], ['Turkey', f'{turkey_n} answers', '', '']]))
            + '<div class="prose"><p>Turkey is the dish people expect at Christmas, not the dish they dream about. Across ' + f0(m_t['n']) + ' dream mains it never comes up, and the Sunday roast, the nearest thing to turkey and all the trimmings, fell from ' + f1(roast['early']) + '% to ' + f1(roast['late']) + '% of mains. The trimmings travel better than the bird: roast potatoes are the most-wanted part of a Christmas dinner (69%, instantprint), and green vegetables, sprouts among them, are ' + f1(greens['pct']) + '% of Dream Menu dream sides, second only to chips at ' + f1(chips['pct']) + '%.</p>'
            + '<p>The set menu is how the festive table gets sold. UK operators packaged two and three courses, sharing platters and drinks packages at one clear price for Christmas 2025 (IGD), and in Glasgow a three-course festive menu at a high-street Italian chain was £24.95 (DesignMyNight). ' + f'{flat_down} of {n_sp}' + ' operators in the Dream Menu 2026 pulse saw spend per head flat or falling, which is why the price on the poster matters as much as the food on it.</p></div>'
+           + ex('Three choices per course cover about half of what guests want; turkey covers none', 'Share of dream picks covered by the three most-named food groups in each course.',
+                cols([(a, v) for a, v in cover] + [('Turkey as the only main', 100 * turkey_n / max(m_t['n'], 1))], on={'Main'}, alt={'Turkey as the only main'}, unit='%'),
+                f'{DM_SRC}', (['Course', 'Three most-named groups', 'Share covered', 'Most-named single dish'], [[CONC[k]['cl'], ', '.join(g for g, _ in CONC[k]['groups']), f'{f1(CONC[k]["top3"])}%', f'{CONC[k]["dish"]} ({f1(CONC[k]["dishv"])}%)'] for k in 'smdp']))
+           + table(['Course', 'Choice 1', 'Choice 2', 'Choice 3', 'Covers'], [[CONC[k]['cl']] + [f'{g} ({f1(v)}%)' for g, v in CONC[k]['groups']] + [f'{f1(CONC[k]["top3"])}%'] for k in 'smdp'])
+           + f'<div class="prose"><p><b>The Dream Menu festive set menu.</b> Built only from what guests name, a three-choice festive menu would offer a seafood starter led by scallops ({f1(CONC["s"]["dishv"])}% of starters on their own), steak or beef, seafood or pasta for main, chips or roast potatoes with green vegetables on the side, and {esc(CONC["p"]["dish"]).lower()}, a cake or a hot pudding to finish. That covers about half of guests in every course. Turkey can sit on it as the traditional option, but a turkey-only main matches none of the {f0(m_t["n"])} dream mains.</p></div>'
+           + ex('The trimmings guests already want are chips, greens and mac and cheese', 'Most-named dream sides, share of answers.',
+                hbar(sides_top, on={'Green vegetables'}, unit='%', dec=1), f'{DM_SRC}; {f0(d_t["n"])} dream sides',
+                (['Side', 'Share'], [[a, f'{f1(v)}%'] for a, v in sides_top]))
+           + (ex('Glasgow wants scallops; Edinburgh wants steak and sticky toffee pudding', 'Index against the all-market average (100 = average share).',
+                 heat(['Dish', 'Glasgow', 'Edinburgh'], [(x, [crow[x]['cells'][GI_]['idx'], crow[x]['cells'][EI_]['idx']]) for x in city_pick], key=('Below average', 'Above average')),
+                 f'{DM_SRC}; venue-linked answers by city',
+                 (['Dish', 'Glasgow index', 'Edinburgh index'], [[x, crow[x]['cells'][GI_]['idx'], crow[x]['cells'][EI_]['idx']] for x in city_pick])) if city_pick else '')
            + sowhat('Dunns', 'Sell turkey as one choice on the festive set menu, not the whole menu. Put beef, fish and a vegetable main beside it, make the trimmings the star, and help accounts hit a clear price for two and three courses.'))
 
     # ---- 5 the question
@@ -1514,15 +1590,16 @@ def r_festive():
     ch5 = ('<div class="prose"><p>Every Dream Menu interview in December asks one extra question. This month it is:</p></div>'
            + pull('Are you likely to go out more during the festive period, and if so, would food and drink combine as part of your night out or would they be separate? Would your night out be with friends, or an office or colleagues\' night out? Would you order turkey and all the trimmings, and would this be a set menu offering?', 'Dream Menu question for December 2026')
            + table(['Part of the question', 'How answers are coded', 'What it will show'], qrows)
-           + '<div class="prose"><p>Answers are unprompted and coded by hand into the groups above. Findings are added to this report, and to the January edition of State of the Menu, once there are enough answers to report a share; until then the report rests on the published research and the archive shown in chapters 02 to 05.</p></div>')
+           + '<div class="prose"><p>Answers are unprompted and coded by hand into the groups above. Findings are added to this report, and to the January edition of State of the Menu, once there are enough answers to report a share; until then the report rests on the published research and the Dream Menu archive and published research shown in chapters 02 to 06.</p></div>')
 
     recs = [
-        ('Build a festive set-menu kit with turkey as one of three mains', 'Turkey beside a beef main and a fish or vegetable main, at two clear prices (around £25 for two courses and £35 for three). Tradition still leads (45%), but turkey is slipping and nobody dreams about it.', 'High', 'Medium', 'Now, and for 2027 sell-in by September'),
-        ('Make the trimmings the hero', f'Roast potatoes, sprouts done well and pigs in blankets as sides and starters that also sell outside the set menu. Green vegetables are {f1(greens["pct"])}% of dream sides.', 'High', 'Low', 'Now'),
-        ('Pair every festive menu with a drinks package', f'A welcome fizz, a red and a white by the bottle and one house cocktail, priced into the set menu. Festive spend is food-led and visits run to 145 minutes, so the drink has to sit at the table.', 'High', 'Low', 'Now'),
-        ('Pitch a friends-night menu, not only the office party', 'Smaller tables of four to eight, Thursday to Sunday, with a trade-up option. Work party attendance fell to 21%; 63% go out at Christmas for friends and family.', 'Medium', 'Low', 'Now'),
-        ('Give work-party bookers a per-head price under £150', 'Small firms budget about £108 a head and the tax-free limit is £150. A clear all-in price wins the booking.', 'Medium', 'Low', 'For 2027, from August'),
-        ('Back Glasgow accounts that open on Christmas Day', 'Glasgow Christmas Day bookings rose 26% in 2025, against 4% for the UK.', 'Medium', 'Medium', 'For 2027'),
+        ('Build the festive set-menu kit from what guests name', f'Three choices per course: a seafood starter led by scallops, steak or beef, seafood or pasta for main (with turkey as the traditional option), and {esc(CONC["p"]["dish"]).lower()}, cake or a hot pudding. That covers about half of dream picks in every course; turkey alone covers none of {f0(m_t["n"])} dream mains.', 'High', 'Medium', 'Now, and for 2027 sell-in by September'),
+        ('Sell the winter comfort range from October', f'Last October to December chips rose to {f1(chips_w["q4"])}% of dream sides ({f1(chips_w["rest"])}% otherwise), haggis, cheesecake, crumble and mac and cheese rose, and fruit fell to {f1(fruit_w["q4"])}%. Push premium chips, Scottish mains and hot puddings before the Christmas specials.', 'High', 'Low', 'From October each year'),
+        ('Price a drinks package into every festive menu', f'A cocktail welcome ({f1(alc_g["Cocktails"]["pct"])}% of dream drinks), wine and fizz for the table ({f1(alc_g["Wine and fizz"]["pct"])}%), and a proper alcohol-free serve for the {f1(alc_g["Alcohol-free instead"]["pct"])}% who choose no alcohol. Visits run to 145 minutes and the spend is food-led.', 'High', 'Low', 'Now'),
+        ('Back whisky for Hogmanay', f'Whisky rose from {f1(whisky["early"])}% to {f1(whisky["late"])}% of dream alcoholic drinks, a clear move. A Scottish whisky flight or dram with dessert suits the season.', 'Medium', 'Low', 'Before 31 December'),
+        ('Pitch a friends-night menu, not only the office party', 'Tables of four to eight, Thursday to Sunday, with a trade-up option. Work party attendance fell to 21%; 63% go out at Christmas for friends and family.', 'Medium', 'Low', 'Now'),
+        ('Help accounts take deposits and fix a per-head price', f'{pc(sig_.get("Lower spend per head", 0), LK["n"])}% of operators see lower spend per head and {pc(sig_.get("Increased cancellations/no‑shows", 0), LK["n"])}% more no-shows. A clear all-in price under the £150 work-party limit, with a deposit, protects the few big nights.', 'Medium', 'Low', 'Now'),
+        ('Tailor the range by city', 'Lead Glasgow festive menus with scallops and seafood starters; lead Edinburgh with steak and sticky toffee pudding, where both index well above average.', 'Medium', 'Low', 'For 2027'),
         ('Publish the December answers as a joint headline', 'The question results in the January State of the Menu, with Dunns, as the opening line for 2027 festive sell-in.', 'High', 'Medium', 'January 2027'),
     ]
     return render(dict(slug='festive', ex=ex, status='question', dated='4 December 2026', aud='supplier venue public', **META['festive'],
@@ -1531,23 +1608,25 @@ def r_festive():
         stand='This month\'s Dream Menu question asks whether people go out more over the festive period, whether food and drink share the night, who they go with, and whether turkey and all the trimmings on a set menu is still the order.',
         client='Dunns Food & Drinks and Scottish operators', question='Going out more this Christmas? Food and drink together? Friends or office? Turkey on a set menu?',
         evidence=f'Published festive research, {f0(N_ALL)} Dream Menu interviews, operator survey, December question',
-        kpis=[('78%', 'went to a pub, bar or restaurant over Christmas 2025'), ('21%', 'went to a work party, down from 24%'), ('52%', 'of shoppers planned turkey in 2025, from 60% in 2019'), (str(turkey_n), f'dream mains naming turkey, out of {f0(m_t["n"])}')],
-        answer='More people go out at Christmas but less often, so December is won on a few long, food-led nights, more with friends than the office, where turkey earns a place on the set menu as one choice rather than the whole offer.',
-        msgs=[('78%', 'went out', 'Fewer, bigger nights', 'More people visit a pub, bar or restaurant at Christmas, but weekly visits fell 4 points. Glasgow Christmas Day bookings rose 26%.'),
-              ('£31', 'food per head', 'Food holds the spend', 'Festive visits ran to 145 minutes and food spend per head held up better than drink; the night is sold best under one roof.'),
-              (str(turkey_n), 'dream mains', 'Turkey is expected, not wanted', f'Turkey is still on 57% of Christmas dinners at home, but none of {f0(m_t["n"])} Dream Menu guests names it as a dream main.')],
-        chapters=[('going-out', 'Going out', 'More people go out, but less often', 'Who goes out over Christmas, how often, and where bookings grew.', ch1),
-                  ('food-and-drink', 'Food and drink', 'The festive night is food-led and long', 'Whether food and drink share one venue, and where the spend goes.', ch2),
+        kpis=[('78%', 'went to a pub, bar or restaurant over Christmas 2025'), (f'{f1(chips_w["q4"])}%', f'of dream sides were chips in Oct to Dec 2025, against {f1(chips_w["rest"])}% the rest of the year'), (f'{f1(CONC["m"]["top3"])}%', 'of dream mains covered by three choices: steak, seafood, pasta'), (str(turkey_n), f'dream mains naming turkey, out of {f0(m_t["n"])}')],
+        answer=f'December is won on a few long, food-led nights with friends, and Dream Menu shows what wins them: comfort food, a cocktail, wine and an alcohol-free serve, and a three-choice set menu led by seafood, steak and a hot pudding, with turkey as one option rather than the offer.',
+        msgs=[(f'{f1(chips_w["q4"])}%', 'chips, last winter', 'Winter means comfort', f'In October to December 2025 chips rose to {f1(chips_w["q4"])}% of dream sides, haggis rose and fruit vanished from desserts. Dream Menu already shows what the season wants.'),
+              (f'{f1(CONC["m"]["top3"])}%', 'mains covered', 'A set menu built from the data', f'Steak, seafood and pasta cover {f1(CONC["m"]["top3"])}% of dream mains; three choices cover about half in every course. Turkey alone covers none.'),
+              (f'{f1(alc_g["Alcohol-free instead"]["pct"])}%', 'choose no alcohol', 'Drinks for the whole table', f'Cocktails lead dream drinks at {f1(alc_g["Cocktails"]["pct"])}%, wine and fizz follow, {f1(alc_g["Alcohol-free instead"]["pct"])}% pick alcohol-free and whisky has tripled.')],
+        chapters=[('last-winter', 'Last winter in the data', 'What Dream Menu guests chose last festive season', 'October to December 2025 against the rest of the year, course by course.', ch0),
+                  ('going-out', 'Going out', 'More people go out, but less often', 'Who goes out over Christmas, how often, and where bookings grew.', ch1),
+                  ('food-and-drink', 'Food and drink', 'The festive night is food-led and long', 'Whether food and drink share one venue, where the spend goes, and what guests want to drink.', ch2),
                   ('who', 'Friends or colleagues', 'The friends night is growing; the office party is shrinking', 'Who people go out with in December, and what work parties spend.', ch3),
-                  ('turkey', 'Turkey and the set menu', 'Turkey is expected, not wanted', 'What people eat at Christmas, what they dream of ordering, and how the set menu sells it.', ch4),
+                  ('turkey', 'Turkey and the set menu', 'Turkey is expected, not wanted', 'What people eat at Christmas, what they dream of ordering, and a set menu built from the data.', ch4),
                   ('question', 'The December question', 'What we are asking guests this month', 'The question, how answers are coded and when results are added.', ch5)],
-        recs=recs, recs_lede='Seven ideas for Dunns and its accounts, linking each part of the question to a product, a menu or a sales conversation. The first four can still help this December.',
+        recs=recs, recs_lede='Eight ideas for Dunns and its accounts. Each one rests on a Dream Menu finding, backed by the outside research. The first three, the fifth and the sixth can still help this December.',
         watch=[('Late bookings', 'Operators expected bookings to land late in 2025. If December 2026 follows, the second and third weeks decide the season, and drinks packages matter more than early-bird deals.'),
                ('The work party', 'If December answers show work nights holding up in Scotland, against the UK fall to 21%, the per-head party package moves up the list.'),
                ('Turkey in the answers', 'If guests answering the December question choose turkey more often than the archive suggests, the set-menu kit should lead with it.'),
+               ('This winter against last', f'October and November 2026 interviews so far put chips at {f1(chips_w["now"])}% of dream sides. If the December answers repeat last winter\'s jump, the comfort range is a reliable seasonal call.'),
                ('Spend per head', f'{flat_down} of {n_sp} operators saw spend per head flat or falling. A recovery would shift the focus from a clear price to trading up.')],
-        method_stats=[(f0(N_ALL), 'Dream Menu interviews'), (f0(m_t['n']), 'dream mains coded'), (str(len(LOOK)), 'operators surveyed'), ('15', 'published festive sources')],
-        method='<p>Chapters 02 to 05 combine published UK festive research (mostly Christmas 2025, the latest full season) with the Dream Menu archive. Dream Menu figures are read live from the interview data; "turkey" counts any dream main coded or described as turkey. Dream drinks tied to a venue were matched to venues guests also named for a starter, main, side or dessert. Published figures are national unless a city is named, and surveys differ in sample and wording, so compare them with care. The December question is asked in interviews from December 2026; its answers are not yet included.</p>',
+        method_stats=[(f0(N_ALL), 'Dream Menu interviews'), (f0(q4_int), 'interviews last festive quarter'), (str(LK['n']), 'operators surveyed'), ('18', 'published festive sources')],
+        method='<p>Chapter 02 compares the Dream Menu quarter October to December 2025 with every other quarter, using a two-proportion test (p below 0.05 is called a clear move); it covers the whole quarter, not December alone. Chapters 03 to 06 combine published UK festive research (mostly Christmas 2025, the latest full season) with the Dream Menu archive. Dream Menu figures are read live from the interview data; "turkey" counts any dream main coded or described as turkey. Dream drinks tied to a venue were matched to venues guests also named for a starter, main, side or dessert. Published figures are national unless a city is named, and surveys differ in sample and wording, so compare them with care. The December question is asked in interviews from December 2026; its answers are not yet included.</p>',
         sources='<p><b>Sources:</b> ' + ', '.join([L(NIQX, 'NIQ Christmas Report 2025'), L(DOJO, 'Dojo Bookings via Morning Advertiser'), L(OXF, 'The Oxford Partnership via The Drinks Business'), L(OXP, 'The Oxford Partnership via Caterer Licensee'), L(OXD, 'Morning Advertiser on key festive dates'),
                    L(PREM, 'Premier Foods via The Staff Canteen'), L(PREM2, 'Premier Foods via Restaurant Online'), L(YG, 'YouGov'), L(IGD, 'IGD'), L(IGD2, 'IGD away from home'), L(AHDB, 'AHDB'), L(GOU, 'Gousto'), L(INST, 'instantprint'),
                    L(NERD, 'NerdWallet'), L(ANNA, 'ANNA Money'), L(CAMM, 'Camm & Hooper via NationalWorld'), L(CART, 'Cartridge People'), L(DMN, 'DesignMyNight')]) + '.</p>',
