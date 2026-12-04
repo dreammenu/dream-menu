@@ -541,6 +541,61 @@
       "source": "/trends/sweet-potato-fries",
       "destination": "/trends/chips-and-fries",
       "permanent": true
+    },
+    {
+      "source": "/trends/aperol-spritz",
+      "destination": "/trends/spritz",
+      "permanent": true
+    },
+    {
+      "source": "/trends/carbonara",
+      "destination": "/trends/pasta",
+      "permanent": true
+    },
+    {
+      "source": "/trends/lasagne",
+      "destination": "/trends/pasta",
+      "permanent": true
+    },
+    {
+      "source": "/trends/ragu-and-bolognese",
+      "destination": "/trends/pasta",
+      "permanent": true
+    },
+    {
+      "source": "/trends/seafood-pasta",
+      "destination": "/trends/pasta",
+      "permanent": true
+    },
+    {
+      "source": "/trends/champagne",
+      "destination": "/trends/champagne-and-fizz",
+      "permanent": true
+    },
+    {
+      "source": "/trends/cullen-skink",
+      "destination": "/trends/soup",
+      "permanent": true
+    },
+    {
+      "source": "/trends/french-onion-soup",
+      "destination": "/trends/soup",
+      "permanent": true
+    },
+    {
+      "source": "/trends/lentil-pea-and-veg-soup",
+      "destination": "/trends/soup",
+      "permanent": true
+    },
+    {
+      "source": "/trends/ramen",
+      "destination": "/trends/noodles-and-ramen",
+      "permanent": true
+    },
+    {
+      "source": "/trends/haggis-neeps-and-tatties",
+      "destination": "/trends",
+      "permanent": true
     }
   ],
   "headers": [

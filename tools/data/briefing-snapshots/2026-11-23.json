@@ -40,18 +40,25 @@
    "p": 0.047
   },
   {
+   "course": "Starter",
+   "level": "Group",
+   "l": "Soup",
+   "move": 4.3,
+   "p": 0.012
+  },
+  {
+   "course": "Starter",
+   "level": "Dish",
+   "l": "Soup",
+   "move": 4.3,
+   "p": 0.012
+  },
+  {
    "course": "Dessert",
    "level": "Group",
    "l": "Fruit and meringue",
    "move": 3.5,
    "p": 0.018
-  },
-  {
-   "course": "Starter",
-   "level": "Group",
-   "l": "Soup",
-   "move": 3.1,
-   "p": 0.027
   },
   {
    "course": "Main",
@@ -110,11 +117,18 @@
    "p": 0.016
   },
   {
+   "course": "Dessert",
+   "level": "Dish",
+   "l": "Chocolate, any style",
+   "move": -2.9,
+   "p": 0.018
+  },
+  {
    "course": "Main",
    "level": "Group",
    "l": "Scottish and British classics",
-   "move": -3.2,
-   "p": 0.022
+   "move": -3.3,
+   "p": 0.015
   },
   {
    "course": "Starter",
@@ -134,8 +148,8 @@
    "course": "Side",
    "level": "Group",
    "l": "Potatoes and fries",
-   "move": -7.2,
-   "p": 0.032
+   "move": -7.3,
+   "p": 0.028
   },
   {
    "course": "Side",

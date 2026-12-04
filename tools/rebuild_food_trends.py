@@ -4,7 +4,7 @@ published top 14 dishes and top 10 groups keep their role, and 'all' holds every
 Needs a fresh export of the Responses sheet (answers, categories and timestamps for the four food columns) as rows.json, ts.json and catlist.json in /tmp/audit; see tools/data/category-audit-2026-11-26.json for the recodes it applies."""
 import json, math, re, sys, datetime, collections
 sys.path.insert(0, 'tools/data'); sys.path.insert(0, '/tmp/audit')
-from category_recodes_2026_11_26 import R, MERGE, NEW, LABEL, GROUP, STEAK_CUTS, FAMILY, LABEL2, EXCLUDE, GROUP2
+from category_recodes_2026_11_26 import R, MERGE, NEW, LABEL, GROUP, STEAK_CUTS, FAMILY, LABEL2, EXCLUDE, GROUP2, PARTL3
 ROOT = '/home/claude/dream-menu/'
 MIN_N = 10
 def load(fn, var):
@@ -34,7 +34,7 @@ PARTL = {'Steak (unspecified cut)': 'Cut not named', 'Chateaubriand / cote de bo
          'Truffle fries': 'Truffle fries', 'Sweet potato fries': 'Sweet potato fries', 'Sorbet': 'Sorbet', 'Baked / New York cheesecake': 'Baked cheesecake', 'Ice cream (other)': 'Ice cream',
          'Meringue': 'Other meringue', 'Pate / terrine / foie gras': 'Pâté and terrine', 'Curry (other)': 'Other curry',
          'Pizza (other)': 'Other pizza', 'Burger (other)': 'Other burger', 'Lamb (other)': 'Other lamb', 'Duck': 'Duck'}
-def partl(k, c): return PARTL.get(c) or CL.get((k, c), (None,))[0] or (L.get(c) or [c])[0]
+def partl(k, c): return PARTL3.get(c) or PARTL.get(c) or CL.get((k, c), (None,))[0] or (L.get(c) or [c])[0]
 def lab(k, c):
     if c in LABEL2: return LABEL2[c]
     if c == 'Creamed spinach / greens': return 'Green vegetables'
@@ -72,6 +72,8 @@ for k in 'smdp':
     t['n_q'], t['n'] = nq, N; t['low'] = [n < P['min_n'] for n in nq]
     t['cats'] = allc[:14]
     t['all'] = [x for x in allc if x['n'] >= MIN_N]
+    # dishes under MIN_N answers: no page and not listed, but kept so a report can still quote a small dish it names (4 Dec 2026)
+    t['few'] = [x for x in allc if x['n'] < MIN_N]
     # the split inside each family dish (steak cuts, chips and fries, curries...), shown on the dish page
     t['parts'] = {c: sorted((dict(item(c0, v, False), l=partl(k, c0)) for c0, v in pv.items()), key=lambda x: (-x['n'], x['l']))
                   for c, pv in parts.items() if len(pv) > 1}

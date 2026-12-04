@@ -43,6 +43,12 @@
 <url><loc>https://www.dream-menu.com/analysis/cities</loc></url>
 <url><loc>https://www.dream-menu.com/analysis/trust</loc></url>
 <url><loc>https://www.dream-menu.com/analysis/partner</loc></url>
+<url><loc>https://www.dream-menu.com/eat</loc></url>
+<url><loc>https://www.dream-menu.com/findings</loc></url>
+<url><loc>https://www.dream-menu.com/forecasts</loc></url>
+<url><loc>https://www.dream-menu.com/case-studies/festive</loc></url>
+  <url><loc>https://www.dream-menu.com/quarterly</loc><lastmod>2026-11-23</lastmod></url>
+  <url><loc>https://www.dream-menu.com/quarterly/2026-q4</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://www.dream-menu.com/area/edinburgh-leith-and-leith-walk</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://www.dream-menu.com/area/edinburgh-new-town</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://www.dream-menu.com/area/edinburgh-old-town</loc><lastmod>2026-11-23</lastmod></url>
@@ -77,7 +83,6 @@
   <url><loc>https://www.dream-menu.com/my-dream-menu</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://www.dream-menu.com/trends</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://www.dream-menu.com/trends/affogato</loc><lastmod>2026-11-23</lastmod></url>
-  <url><loc>https://www.dream-menu.com/trends/aperol-spritz</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://www.dream-menu.com/trends/arancini</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://www.dream-menu.com/trends/baked-camembert-and-brie</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://www.dream-menu.com/trends/banoffee-pie</loc><lastmod>2026-11-23</lastmod></url>
@@ -91,17 +96,17 @@
   <url><loc>https://www.dream-menu.com/trends/caesar-salad</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://www.dream-menu.com/trends/cannoli-and-italian-pastries</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://www.dream-menu.com/trends/caprese-and-tomato-salad</loc><lastmod>2026-11-23</lastmod></url>
-  <url><loc>https://www.dream-menu.com/trends/carbonara</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://www.dream-menu.com/trends/cauliflower-cheese</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://www.dream-menu.com/trends/ceviche-and-crudo</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://www.dream-menu.com/trends/chaat-and-indian-street-food</loc><lastmod>2026-11-23</lastmod></url>
-  <url><loc>https://www.dream-menu.com/trends/champagne</loc><lastmod>2026-11-23</lastmod></url>
+  <url><loc>https://www.dream-menu.com/trends/champagne-and-fizz</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://www.dream-menu.com/trends/charcuterie-board</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://www.dream-menu.com/trends/cheese-board</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://www.dream-menu.com/trends/cheesecake</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://www.dream-menu.com/trends/chicken-parmigiana-and-schnitzel</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://www.dream-menu.com/trends/chicken-wings</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://www.dream-menu.com/trends/chips-and-fries</loc><lastmod>2026-11-23</lastmod></url>
+  <url><loc>https://www.dream-menu.com/trends/chocolate-any-style</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://www.dream-menu.com/trends/chocolate-fondant-and-lava-cake</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://www.dream-menu.com/trends/chocolate-fudge-cake</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://www.dream-menu.com/trends/chocolate-mousse-and-pot</loc><lastmod>2026-11-23</lastmod></url>
@@ -118,7 +123,6 @@
   <url><loc>https://www.dream-menu.com/trends/croissants-pastries-and-cinnamon-buns</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://www.dream-menu.com/trends/croquettes-and-croquetas</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://www.dream-menu.com/trends/crumble-and-cobbler</loc><lastmod>2026-11-23</lastmod></url>
-  <url><loc>https://www.dream-menu.com/trends/cullen-skink</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://www.dream-menu.com/trends/curry</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://www.dream-menu.com/trends/dauphinoise</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://www.dream-menu.com/trends/donburi-teriyaki-and-japanese</loc><lastmod>2026-11-23</lastmod></url>
@@ -126,7 +130,6 @@
   <url><loc>https://www.dream-menu.com/trends/dumplings-and-dim-sum</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://www.dream-menu.com/trends/fish-and-chips</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://www.dream-menu.com/trends/focaccia</loc><lastmod>2026-11-23</lastmod></url>
-  <url><loc>https://www.dream-menu.com/trends/french-onion-soup</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://www.dream-menu.com/trends/fresh-juice</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://www.dream-menu.com/trends/fried-chicken-and-tenders</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://www.dream-menu.com/trends/fried-fish-and-other-seafood</loc><lastmod>2026-11-23</lastmod></url>
@@ -136,7 +139,6 @@
   <url><loc>https://www.dream-menu.com/trends/green-vegetables</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://www.dream-menu.com/trends/guinness-and-stout</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://www.dream-menu.com/trends/haggis-bon-bons</loc><lastmod>2026-11-23</lastmod></url>
-  <url><loc>https://www.dream-menu.com/trends/haggis-neeps-and-tatties</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://www.dream-menu.com/trends/house-and-other-cocktails</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://www.dream-menu.com/trends/house-salad</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://www.dream-menu.com/trends/hummus-and-dips</loc><lastmod>2026-11-23</lastmod></url>
@@ -149,10 +151,8 @@
   <url><loc>https://www.dream-menu.com/trends/korean-and-japanese-small-dishes</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://www.dream-menu.com/trends/lager-and-beer</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://www.dream-menu.com/trends/lamb</loc><lastmod>2026-11-23</lastmod></url>
-  <url><loc>https://www.dream-menu.com/trends/lasagne</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://www.dream-menu.com/trends/lemon-tart</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://www.dream-menu.com/trends/lemonade</loc><lastmod>2026-11-23</lastmod></url>
-  <url><loc>https://www.dream-menu.com/trends/lentil-pea-and-veg-soup</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://www.dream-menu.com/trends/lobster</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://www.dream-menu.com/trends/mac-and-cheese</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://www.dream-menu.com/trends/margarita</loc><lastmod>2026-11-23</lastmod></url>
@@ -167,6 +167,7 @@
   <url><loc>https://www.dream-menu.com/trends/naan-roti-and-paratha</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://www.dream-menu.com/trends/nachos</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://www.dream-menu.com/trends/negroni</loc><lastmod>2026-11-23</lastmod></url>
+  <url><loc>https://www.dream-menu.com/trends/noodles-and-ramen</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://www.dream-menu.com/trends/old-fashioned</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://www.dream-menu.com/trends/olives</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://www.dream-menu.com/trends/onion-rings</loc><lastmod>2026-11-23</lastmod></url>
@@ -176,15 +177,15 @@
   <url><loc>https://www.dream-menu.com/trends/pancakes-and-crepes</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://www.dream-menu.com/trends/panna-cotta</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://www.dream-menu.com/trends/pasta-starters</loc><lastmod>2026-11-23</lastmod></url>
+  <url><loc>https://www.dream-menu.com/trends/pasta</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://www.dream-menu.com/trends/pate-and-parfait</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://www.dream-menu.com/trends/pavlova-and-meringue</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://www.dream-menu.com/trends/pizza</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://www.dream-menu.com/trends/pork-belly</loc><lastmod>2026-11-23</lastmod></url>
+  <url><loc>https://www.dream-menu.com/trends/potatoes-any-style</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://www.dream-menu.com/trends/prawn-cocktail</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://www.dream-menu.com/trends/prawns-and-langoustines</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://www.dream-menu.com/trends/pulled-pork-and-bbq-ribs</loc><lastmod>2026-11-23</lastmod></url>
-  <url><loc>https://www.dream-menu.com/trends/ragu-and-bolognese</loc><lastmod>2026-11-23</lastmod></url>
-  <url><loc>https://www.dream-menu.com/trends/ramen</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://www.dream-menu.com/trends/red-wine</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://www.dream-menu.com/trends/ribs</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://www.dream-menu.com/trends/roast-chicken</loc><lastmod>2026-11-23</lastmod></url>
@@ -192,12 +193,13 @@
   <url><loc>https://www.dream-menu.com/trends/roasted-carrots-and-veg</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://www.dream-menu.com/trends/salt-and-chilli</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://www.dream-menu.com/trends/scallops</loc><lastmod>2026-11-23</lastmod></url>
-  <url><loc>https://www.dream-menu.com/trends/seafood-pasta</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://www.dream-menu.com/trends/seafood-platters-and-stews</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://www.dream-menu.com/trends/short-rib-and-braised-beef</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://www.dream-menu.com/trends/smoked-salmon</loc><lastmod>2026-11-23</lastmod></url>
+  <url><loc>https://www.dream-menu.com/trends/soup</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://www.dream-menu.com/trends/sourdough-and-butter</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://www.dream-menu.com/trends/sponge-and-other-cakes</loc><lastmod>2026-11-23</lastmod></url>
+  <url><loc>https://www.dream-menu.com/trends/spritz</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://www.dream-menu.com/trends/squid-and-octopus</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://www.dream-menu.com/trends/steak-pie</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://www.dream-menu.com/trends/steak-sauces</loc><lastmod>2026-11-23</lastmod></url>
@@ -690,10 +692,4 @@
   <url><loc>https://www.dream-menu.com/venue/yummy-roast-glasgow</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://www.dream-menu.com/venue/zhima</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://www.dream-menu.com/venue/zucca-east-kilbride</loc><lastmod>2026-11-23</lastmod></url>
-  <url><loc>https://www.dream-menu.com/quarterly</loc><lastmod>2026-11-23</lastmod></url>
-  <url><loc>https://www.dream-menu.com/quarterly/2026-q4</loc><lastmod>2026-11-23</lastmod></url>
-<url><loc>https://www.dream-menu.com/eat</loc></url>
-<url><loc>https://www.dream-menu.com/findings</loc></url>
-<url><loc>https://www.dream-menu.com/forecasts</loc></url>
-<url><loc>https://www.dream-menu.com/case-studies/festive</loc></url>
 </urlset>

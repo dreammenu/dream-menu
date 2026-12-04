@@ -1,3 +1,4 @@
+import sys
 #!/usr/bin/env python3
 """Builds the public venue and dish pages from the site's data files.
 
@@ -74,6 +75,14 @@ for n in range(len(VENUES)):
         W_CNT[ci] = W_CNT.get(ci, 0) + k
 W_TOT = sum(W_CNT.values())
 CI = {c: i for i, c in enumerate(C['c'])}
+sys.path.insert(0, 'tools/data')
+from category_recodes_2026_11_26 import FAMILY as _FAM, MERGE as _MRG, DRINK_FAMILY as _DFAM
+FAM_MEMBERS = {}
+for _fam in list(_FAM.values()) + list(_DFAM.values()):
+    for _src, _dst in _fam.items():
+        FAM_MEMBERS.setdefault(_dst, {_dst}).add(_src)
+for (_k, _src), _dst in _MRG.items():
+    FAM_MEMBERS.setdefault(_dst, {_dst}).add(_src)
 
 # ---------------------------------------------------------------- page shell (restaurant-mot.html header and footer)
 TPL = open('restaurant-mot.html', encoding='utf-8').read()
@@ -121,14 +130,16 @@ DISH_OF_CAT = {d['c']: s for s, d in DISHES.items()}
 
 
 def venues_for(cat, limit=8):
-    ci = CI.get(cat)
-    if ci is None:
+    # A family dish (steak, pasta, noodles, soup, margarita...) counts the venues named for every version of it (4 Dec 2026:
+    # the venue lists only read the family's own code before, so a steak page missed venues named for a fillet or a ribeye).
+    cis = {CI[c] for c in FAM_MEMBERS.get(cat, {cat}) if c in CI}
+    if not cis:
         return []
     out = []
     for n, v in enumerate(VENUES):
-        for c2, k in C['v'].get(str(n)) or []:
-            if c2 == ci:
-                out.append((k, v))
+        k = sum(k for c2, k in C['v'].get(str(n)) or [] if c2 in cis)
+        if k:
+            out.append((k, v))
     out.sort(key=lambda x: (-x[0], -(x[1].get('m') or 0), x[1]['n']))
     return out[:limit]
 

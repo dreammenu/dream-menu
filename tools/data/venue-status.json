@@ -1,21 +1,21 @@
 {
-"extract": "2026-11-26",
-"built": "2026-11-26",
+"extract": "2026-12-04",
+"built": "2026-12-04",
 "source": "Food Standards Agency, Food Hygiene Information Scheme open data (Open Government Licence v3.0)",
 "n_scot": 1408,
 "n_exact": 854,
-"n_listed": 801,
+"n_listed": 800,
 "n_new": 26,
-"n_check": 153,
-"ir_named": 10.8,
-"ir_all": 9.0,
+"n_check": 154,
+"ir_named": 11.3,
+"ir_all": 9.1,
 "lic": {
 "n": 1306,
 "matched": 172,
 "latest": "2026-05-27"
 },
 "n_rated": 743,
-"n_pool": 13121,
+"n_pool": 13117,
 "v": {
 "crabshakk-finnieston-x": {
 "s": "listed",
@@ -612,8 +612,8 @@
 },
 "the-caravan-shop-x": {
 "s": "listed",
-"r": "Awaiting Inspection",
-"d": "2025-07-25",
+"r": "Pass",
+"d": "2026-11-25",
 "t": "Restaurant/Cafe/Canteen",
 "f": "1856689",
 "q": "postcode",
@@ -841,8 +841,8 @@
 },
 "dumpling-monkey-x": {
 "s": "listed",
-"r": "Improvement Required",
-"d": "2026-10-06",
+"r": "Pass",
+"d": "2026-10-21",
 "t": "Restaurant/Cafe/Canteen",
 "f": "665996",
 "q": "postcode",
@@ -1057,13 +1057,13 @@
 },
 "heytea-byres-road-x": {
 "s": "listed",
-"r": "Awaiting Inspection",
-"d": "2025-05-19",
+"r": "Pass",
+"d": "2026-11-24",
 "t": "Restaurant/Cafe/Canteen",
 "f": "1833112",
 "q": "postcode",
 "c": 0.9,
-"rn": "HEYTEA"
+"rn": "Heytea"
 },
 "kyloe-x": {
 "s": "check"
@@ -1127,7 +1127,7 @@
 "malaga-tapas-bearsden-x": {
 "s": "listed",
 "r": "Pass",
-"d": "2025-11-12",
+"d": "2026-11-16",
 "t": "Restaurant/Cafe/Canteen",
 "f": "1670425",
 "q": "postcode",
@@ -1163,7 +1163,7 @@
 "noodles-and-dumplings-x": {
 "s": "listed",
 "r": "Pass",
-"d": "2026-09-24",
+"d": "2026-12-01",
 "t": "Restaurant/Cafe/Canteen",
 "f": "1671052",
 "q": "postcode",
@@ -1900,8 +1900,8 @@
 },
 "the-gilded-saloon-x": {
 "s": "listed",
-"r": "Pass",
-"d": "2026-01-20",
+"r": "Improvement Required",
+"d": "2026-10-29",
 "t": "Restaurant/Cafe/Canteen",
 "f": "1886255",
 "q": "postcode",
@@ -1942,8 +1942,8 @@
 },
 "the-merchant-steakhouse-glasgow": {
 "s": "listed",
-"r": "Pass",
-"d": "2026-09-15",
+"r": "Improvement Required",
+"d": "2026-11-25",
 "t": "Restaurant/Cafe/Canteen",
 "f": "1651542",
 "q": "postcode",
@@ -2180,13 +2180,6 @@
 },
 "halloumi-glasgow-x": {
 "s": "listed",
-"r": "Pass",
-"d": "2024-10-29",
-"t": "Restaurant/Cafe/Canteen",
-"f": "908986",
-"q": "postcode",
-"c": 1.0,
-"rn": "Halloumi",
 "lic": {
 "no": "GC1943",
 "cap": 95,
@@ -2220,7 +2213,7 @@
 "il-pavone-x": {
 "s": "listed",
 "r": "Pass",
-"d": "2022-10-13",
+"d": "2026-11-20",
 "t": "Restaurant/Cafe/Canteen",
 "f": "78065",
 "q": "postcode",
@@ -2819,14 +2812,7 @@
 "rn": "Zhima"
 },
 "313-detroit-pizza-x": {
-"s": "listed",
-"r": "Pass",
-"d": "2025-06-23",
-"t": "Restaurant/Cafe/Canteen",
-"f": "1758703",
-"q": "postcode",
-"c": 1.0,
-"rn": "313 Detroit Pizza"
+"s": "check"
 },
 "agacan-glasgow": {
 "s": "check"
@@ -3009,7 +2995,7 @@
 "chinatown-restaurant-glasgow-x": {
 "s": "listed",
 "r": "Improvement Required",
-"d": "2026-11-03",
+"d": "2026-11-17",
 "t": "Restaurant/Cafe/Canteen",
 "f": "1388533",
 "q": "postcode",
@@ -3321,9 +3307,9 @@
 "kava-glasgow": {
 "s": "listed",
 "r": "Pass",
-"d": "2025-09-18",
+"d": "2024-02-16",
 "t": "Mobile caterer",
-"f": "1860236",
+"f": "1697921",
 "q": "postcode",
 "c": 1.0,
 "rn": "KAVA Street Coffee"
@@ -3554,7 +3540,7 @@
 "raja-rani-restaurant-x": {
 "s": "listed",
 "r": "Pass",
-"d": "2025-11-11",
+"d": "2026-11-10",
 "t": "Restaurant/Cafe/Canteen",
 "f": "1518147",
 "q": "postcode",
@@ -4626,8 +4612,8 @@
 },
 "carrigan-s-blantyre-x": {
 "s": "listed",
-"r": "Pass",
-"d": "2025-10-08",
+"r": "Improvement Required",
+"d": "2026-11-04",
 "t": "Pub/bar/nightclub",
 "f": "678598",
 "q": "postcode",
@@ -5677,8 +5663,8 @@
 },
 "little-soho-jordanhill-x": {
 "s": "listed",
-"r": "Pass",
-"d": "2022-06-08",
+"r": "Improvement Required",
+"d": "2026-11-24",
 "t": "Restaurant/Cafe/Canteen",
 "f": "1277417",
 "q": "postcode",
@@ -5945,14 +5931,7 @@
 "rn": "Haa165 Ltd t/a mr chef UDDINGSTON"
 },
 "mr-macgregors-glasgow": {
-"s": "listed",
-"r": "Pass",
-"d": "2025-11-25",
-"t": "Restaurant/Cafe/Canteen",
-"f": "1255010",
-"q": "postcode",
-"c": 1.0,
-"rn": "Mr MacGregor's"
+"s": "check"
 },
 "mr-pretzels-glasgow": {
 "s": "new",
@@ -6385,7 +6364,7 @@
 "rumi-glasgow": {
 "s": "listed",
 "r": "Pass",
-"d": "2024-07-12",
+"d": "2026-11-18",
 "t": "Restaurant/Cafe/Canteen",
 "f": "1725193",
 "q": "near",
@@ -6492,8 +6471,8 @@
 },
 "shish-mahal-glasgow": {
 "s": "listed",
-"r": "Improvement Required",
-"d": "2026-11-13",
+"r": "Pass",
+"d": "2026-12-02",
 "t": "Restaurant/Cafe/Canteen",
 "f": "1941332",
 "q": "near",
@@ -7347,7 +7326,7 @@
 "weavers-x": {
 "s": "listed",
 "r": "Pass",
-"d": "2025-11-25",
+"d": "2026-11-26",
 "t": "Restaurant/Cafe/Canteen",
 "f": "1683366",
 "q": "postcode",
@@ -7989,8 +7968,8 @@
 },
 "equi-s-hamilton-x": {
 "s": "listed",
-"r": "Pass",
-"d": "2025-11-04",
+"r": "Improvement Required",
+"d": "2026-11-05",
 "t": "Takeaway/sandwich shop",
 "f": "1716353",
 "q": "postcode",
@@ -8509,7 +8488,14 @@
 "rn": "Pasteis Lisboa"
 },
 "peckhams-x": {
-"s": "check"
+"s": "listed",
+"r": "Improvement Required",
+"d": "2026-11-25",
+"t": "Restaurant/Cafe/Canteen",
+"f": "2019766",
+"q": "postcode",
+"c": 1.0,
+"rn": "Peckhams"
 },
 "perfect-scoop-east-wemyss": {
 "s": "listed",
@@ -8547,7 +8533,7 @@
 "rishi-s-indian-aroma-x": {
 "s": "listed",
 "r": "Pass",
-"d": "2025-09-04",
+"d": "2026-11-24",
 "t": "Restaurant/Cafe/Canteen",
 "f": "1082302",
 "q": "postcode",
@@ -9675,6 +9661,186 @@
 },
 "leads": [
 {
+"n": "Kumoe",
+"t": "Restaurant or café",
+"a": "176 Hope Street, Glasgow",
+"pc": "G2 2TU",
+"mk": "Glasgow",
+"d": "2026-12-03",
+"f": "2021594",
+"dm": false
+},
+{
+"n": "Dug N Duck",
+"t": "Pub or bar",
+"a": "3 Avenue End Road, Glasgow",
+"pc": "G33 6ND",
+"mk": "Glasgow",
+"d": "2026-12-02",
+"f": "2021597",
+"dm": false
+},
+{
+"n": "Harrods Beauty Endin",
+"t": "Restaurant or café",
+"a": "St James Crescent, Edinburgh",
+"pc": "EH1 3AD",
+"mk": "Edinburgh",
+"d": "2026-11-27",
+"f": "2020386",
+"dm": false
+},
+{
+"n": "Chai Green",
+"t": "Restaurant or café",
+"a": "1 Kilmarnock Road, Glasgow",
+"pc": "G41 3YN",
+"mk": "Glasgow",
+"d": "2026-11-27",
+"f": "2021590",
+"dm": false
+},
+{
+"n": "Frankie Coffee",
+"t": "Restaurant or café",
+"a": "22 Skirving Street, Glasgow",
+"pc": "G41 3AA",
+"mk": "Glasgow",
+"d": "2026-11-27",
+"f": "2021589",
+"dm": false
+},
+{
+"n": "Kilmurry and Co",
+"t": "Restaurant or café",
+"a": "212 Kilmarnock Road, Glasgow",
+"pc": "G43 1TY",
+"mk": "Glasgow",
+"d": "2026-11-27",
+"f": "2021587",
+"dm": false
+},
+{
+"n": "Flanagans",
+"t": "Pub or bar",
+"a": "47 Frederick Street, Edinburgh",
+"pc": "EH2 1EP",
+"mk": "Edinburgh",
+"d": "2026-11-26",
+"f": "2020384",
+"dm": false
+},
+{
+"n": "Barista's (Wellcroft - Barclays)",
+"t": "Restaurant or café",
+"a": "3 Clyde Place Lane, Glasgow",
+"pc": "G5 8DP",
+"mk": "Glasgow",
+"d": "2026-11-26",
+"f": "2019789",
+"dm": false
+},
+{
+"n": "Clyde and Grain (Tradescroft - Barclays)",
+"t": "Restaurant or café",
+"a": "1 Clyde Place Lane, Glasgow",
+"pc": "G5 8DP",
+"mk": "Glasgow",
+"d": "2026-11-26",
+"f": "2019785",
+"dm": false
+},
+{
+"n": "Coppersmiths (Tradescroft - Barclays)",
+"t": "Restaurant or café",
+"a": "1 Clyde Place Lane, Glasgow",
+"pc": "G5 8DP",
+"mk": "Glasgow",
+"d": "2026-11-26",
+"f": "2019786",
+"dm": false
+},
+{
+"n": "The Beacon (Wellcroft - Barclays)",
+"t": "Restaurant or café",
+"a": "3 Clyde Place Lane, Glasgow",
+"pc": "G5 8DP",
+"mk": "Glasgow",
+"d": "2026-11-26",
+"f": "2019790",
+"dm": false
+},
+{
+"n": "The Engine (Windmillcroft - Barclays)",
+"t": "Restaurant or café",
+"a": "2 Clyde Place Lane, Glasgow",
+"pc": "G5 8DP",
+"mk": "Glasgow",
+"d": "2026-11-26",
+"f": "2019788",
+"dm": false
+},
+{
+"n": "The Glasshouse (Windmillcroft - Barclays)",
+"t": "Restaurant or café",
+"a": "2 Clyde Place Lane, Glasgow",
+"pc": "G5 8DP",
+"mk": "Glasgow",
+"d": "2026-11-26",
+"f": "2019787",
+"dm": false
+},
+{
+"n": "Grazing Post",
+"t": "Restaurant or café",
+"a": "134 Corstorphine Road, Edinburgh",
+"pc": "",
+"mk": "Edinburgh",
+"d": "2026-11-24",
+"f": "2020375",
+"dm": false
+},
+{
+"n": "Jungle Stop",
+"t": "Restaurant or café",
+"a": "134 Corstorphine Road, Edinburgh",
+"pc": "",
+"mk": "Edinburgh",
+"d": "2026-11-24",
+"f": "2020377",
+"dm": false
+},
+{
+"n": "Pink Flamingo",
+"t": "Restaurant or café",
+"a": "134 Corstorphine Road, Edinburgh",
+"pc": "",
+"mk": "Edinburgh",
+"d": "2026-11-24",
+"f": "2020376",
+"dm": false
+},
+{
+"n": "Caffe Nero",
+"t": "Restaurant or café",
+"a": "50 Bothwell Street, Glasgow",
+"pc": "G2 6NU",
+"mk": "Glasgow",
+"d": "2026-11-24",
+"f": "2019784",
+"dm": false
+},
+{
+"n": "BAO UP DAILY",
+"t": "Restaurant or café",
+"a": "145 Kelvinhaugh Street, Glasgow",
+"pc": "",
+"mk": "Glasgow",
+"d": "2026-11-23",
+"f": "2019781",
+"dm": false
+},
+{
 "n": "Mumbai Times",
 "t": "Restaurant or café",
 "a": "8 Montagu Terrace, Edinburgh",
@@ -9695,6 +9861,26 @@
 "dm": false
 },
 {
+"n": "Rondaevoo",
+"t": "Restaurant or café",
+"a": "51 Cochrane Street, Glasgow",
+"pc": "G1 1HL",
+"mk": "Glasgow",
+"d": "2026-11-20",
+"f": "2019777",
+"dm": false
+},
+{
+"n": "Shawland Grill",
+"t": "Restaurant or café",
+"a": "1117 Pollokshaws Road, Glasgow",
+"pc": "G41 3YH",
+"mk": "Glasgow",
+"d": "2026-11-20",
+"f": "2019776",
+"dm": false
+},
+{
 "n": "Edinburgh Communities Climate Action Network (ECCAN)",
 "t": "Restaurant or café",
 "a": "7-13 Dublin Street Lane South, Edinburgh",
@@ -9705,16 +9891,6 @@
 "dm": false
 },
 {
-"n": "eteaket Limited",
-"t": "Restaurant or café",
-"a": "99 Giles Street, Edinburgh",
-"pc": "EH6 6BZ",
-"mk": "Edinburgh",
-"d": "2026-11-19",
-"f": "2000123",
-"dm": false
-},
-{
 "n": "Kalpna Vegetarian Restaurant",
 "t": "Restaurant or café",
 "a": "2-3 St Patrick Square, Edinburgh",
@@ -9722,6 +9898,16 @@
 "mk": "Edinburgh",
 "d": "2026-11-19",
 "f": "2017769",
+"dm": false
+},
+{
+"n": "Jeans Place",
+"t": "Restaurant or café",
+"a": "25 Kempsthorn Road, Glasgow",
+"pc": "G53 5SR",
+"mk": "Glasgow",
+"d": "2026-11-19",
+"f": "2019773",
 "dm": false
 },
 {
@@ -9742,6 +9928,16 @@
 "mk": "Edinburgh",
 "d": "2026-11-18",
 "f": "2017765",
+"dm": false
+},
+{
+"n": "Soiree Wine Bar",
+"t": "Restaurant or café",
+"a": "89 Glassford Street, Glasgow",
+"pc": "G1 1UH",
+"mk": "Glasgow",
+"d": "2026-11-18",
+"f": "2019771",
 "dm": false
 },
 {
@@ -10092,16 +10288,6 @@
 "mk": "Edinburgh",
 "d": "2026-10-15",
 "f": "2001948",
-"dm": false
-},
-{
-"n": "Maisonbrew",
-"t": "Restaurant or café",
-"a": "94a Fountainbridge, Edinburgh",
-"pc": "EH3 9QA",
-"mk": "Edinburgh",
-"d": "2026-10-15",
-"f": "2001950",
 "dm": false
 },
 {
@@ -10505,6 +10691,16 @@
 "dm": false
 },
 {
+"n": "eteaket Limited",
+"t": "Restaurant or café",
+"a": "99 Giles Street, Edinburgh",
+"pc": "EH6 6BZ",
+"mk": "Edinburgh",
+"d": "2026-09-28",
+"f": "2000123",
+"dm": false
+},
+{
 "n": "Papii",
 "t": "Restaurant or café",
 "a": "7 East Market Street, Edinburgh",
@@ -10572,16 +10768,6 @@
 "mk": "Edinburgh",
 "d": "2026-09-18",
 "f": "1991396",
-"dm": false
-},
-{
-"n": "Eat Coffee & Breakfast",
-"t": "Restaurant or café",
-"a": "22 Salamander Street, Edinburgh",
-"pc": "EH6 7HZ",
-"mk": "Edinburgh",
-"d": "2026-09-16",
-"f": "1989380",
 "dm": false
 },
 {
@@ -10662,16 +10848,6 @@
 "mk": "Edinburgh",
 "d": "2026-09-09",
 "f": "1987162",
-"dm": false
-},
-{
-"n": "Mint Refreshing Indian Takeaway",
-"t": "Restaurant or café",
-"a": "64 Portobello High Street, Edinburgh",
-"pc": "EH15 1AN",
-"mk": "Edinburgh",
-"d": "2026-09-09",
-"f": "1987169",
 "dm": false
 },
 {
@@ -10925,16 +11101,6 @@
 "dm": false
 },
 {
-"n": "Slurp Community Cafe",
-"t": "Restaurant or café",
-"a": "12 A Newkirkgate, Edinburgh",
-"pc": "EH6 6AD",
-"mk": "Edinburgh",
-"d": "2026-08-13",
-"f": "1978510",
-"dm": false
-},
-{
 "n": "Linthouse Community Shop",
 "t": "Restaurant or café",
 "a": "1121 Govan Road, Glasgow",
@@ -11042,16 +11208,6 @@
 "mk": "Glasgow",
 "d": "2026-08-07",
 "f": "1977453",
-"dm": false
-},
-{
-"n": "Gilded Stone Cafe",
-"t": "Restaurant or café",
-"a": "186 Causewayside, Edinburgh",
-"pc": "EH9 1PN",
-"mk": "Edinburgh",
-"d": "2026-08-04",
-"f": "1976475",
 "dm": false
 },
 {
@@ -11382,16 +11538,6 @@
 "mk": "Glasgow",
 "d": "2026-06-30",
 "f": "1963647",
-"dm": false
-},
-{
-"n": "Chowk 47",
-"t": "Restaurant or café",
-"a": "1 Grosvenor Street, Edinburgh",
-"pc": "EH12 5ED",
-"mk": "Edinburgh",
-"d": "2026-06-25",
-"f": "1962695",
 "dm": false
 },
 {
@@ -11763,16 +11909,6 @@
 "mk": "Edinburgh",
 "d": "2026-04-30",
 "f": "1940864",
-"dm": false
-},
-{
-"n": "Montys Cafe And Bakery",
-"t": "Restaurant or café",
-"a": "25 Kempsthorn Road, Glasgow",
-"pc": "G53 5SR",
-"mk": "Glasgow",
-"d": "2026-04-30",
-"f": "1941342",
 "dm": false
 },
 {
@@ -12481,26 +12617,6 @@
 "mk": "Edinburgh",
 "d": "2025-12-05",
 "f": "1897111",
-"dm": false
-},
-{
-"n": "Rooster Republic",
-"t": "Restaurant or café",
-"a": "36 Clerk Street, Edinburgh",
-"pc": "EH8 9HX",
-"mk": "Edinburgh",
-"d": "2025-12-02",
-"f": "1897102",
-"dm": false
-},
-{
-"n": "Zoya Sweets",
-"t": "Restaurant or café",
-"a": "8 Brent Avenue, Glasgow",
-"pc": "G46 8JU",
-"mk": "Glasgow",
-"d": "2025-12-01",
-"f": "1899244",
 "dm": false
 }
 ]

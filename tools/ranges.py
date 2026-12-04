@@ -12,6 +12,7 @@ RANGES = [
     ('Soft drinks and low/no', ['Soft drinks', 'No and low alcohol']),
     ('Coffee and tea', ['Coffee and tea']),
     ('Beer, wine and spirits', ['Cocktails', 'Wine and fizz', 'Beer and cider', 'Spirits']),
+    ('Soups and sauces', ['Soup']),
     ('Pub classics, burgers and sharing', ['Burgers and fried food', 'Scottish and British classics', 'Sharing and tasting']),
 ]
 RANGE_OF = {g: r for r, gs in RANGES for g in gs}

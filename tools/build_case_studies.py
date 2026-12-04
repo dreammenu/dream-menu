@@ -69,7 +69,7 @@ def trend(c):
 def item(c, name, level='cats'):
     # published top 14 first, then every tracked dish ('all'), then the steak cut split ('cuts', mains only)
     T_ = trend(c)
-    pools = [T_.get(level) or []] + ([T_.get('all') or [], [x for v in (T_.get('parts') or {}).values() for x in v]] if level == 'cats' else [])
+    pools = [T_.get(level) or []] + ([T_.get('all') or [], [x for v in (T_.get('parts') or {}).values() for x in v], T_.get('few') or []] if level == 'cats' else [])
     for pool in pools:
         for it in pool:
             if it.get('l') == name or it['c'] == name:

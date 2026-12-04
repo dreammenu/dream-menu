@@ -165,3 +165,39 @@ GROUP2 = {'Drink instead of dessert': 'Other answers', 'No dessert / not a desse
           'Tasting menu': 'Other answers', 'Tapas / small plates selection': 'Other answers', 'Tapas / small plates': 'Other answers',
           'Pate / terrine / foie gras': 'Pâté and charcuterie', 'Charcuterie / antipasti board': 'Pâté and charcuterie', 'Charcuterie (Parma ham, jamon)': 'Pâté and charcuterie',
           'Eggs (other)': 'Brunch, sandwiches and eggs', 'Breakfast / brunch': 'Brunch, sandwiches and eggs', 'Sandwich / toastie': 'Brunch, sandwiches and eggs'}
+
+# ---- 4 Dec 2026, third audit (Gordon: "check across all categories", after spotting that ramen and noodles had no place) ----
+# Rule 1: one dish in different versions (sauce, shape, broth, base) is one dish, like steak, pizza and curry already are.
+# Rule 2: guests who answer at the ingredient level ("any potatoes", "anything chocolate") get their own row instead of being dropped.
+# Other catch-alls (other pork, fish, chicken, beef, Chinese, cheese, tart) mix different dishes, so they stay unranked.
+R += [
+ # noodle dishes coded to the meat or to Japanese: the answer names one noodle dish
+ ('m',28,'Noodles (other)'),('m',85,'Noodles (other)'),('m',217,'Noodles (other)'),('m',289,'Noodles (other)'),('m',503,'Noodles (other)'),
+ ('m',850,'Noodles (other)'),('m',410,'Chow mein / fried noodles'),
+ ('m',148,'Ramen'),('m',785,'Ramen'),('m',867,'Ramen'),('m',1095,'Ramen'),
+ # pasta dishes coded to the meat, fish or veg: the answer names one pasta dish first
+ ('m',20,'Pasta (other)'),('m',656,'Pasta (other)'),('m',680,'Pasta (other)'),('m',894,'Pasta (other)'),
+ ('m',1094,'Amatriciana / arrabbiata / tomato pasta'),('m',67,'Ravioli / filled pasta'),
+ ('m',118,'Lasagne'),('m',686,'Lasagne'),('m',1200,'Lasagne'),('m',1159,'Ragu / bolognese'),
+ ('m',238,'Seafood pasta'),('m',353,'Seafood pasta'),('m',371,'Seafood pasta'),('m',611,'Seafood pasta'),
+ # named potato dishes left in "other potatoes"
+ ('d',317,'Dauphinoise / gratin'),('d',574,'Mash / pomme puree'),('d',1246,'Salt and chilli (chicken, squid)'),
+]
+_PASTA = ['Lasagne', 'Ragu / bolognese', 'Carbonara', 'Ravioli / filled pasta', 'Pesto pasta', 'Gnocchi', 'Truffle pasta', 'Cacio e pepe',
+          'Amatriciana / arrabbiata / tomato pasta', 'Seafood pasta']
+_NOODLES = ['Ramen', 'Pho / Vietnamese', 'Pad thai', 'Laksa', 'Dan dan / Sichuan noodles', 'Chow mein / fried noodles']
+_SOUP = ['French onion soup', 'Lentil / pea / veg soup', 'Tomato soup', 'Seafood soup / chowder / bisque', 'Cullen skink', 'Ramen / pho / noodle soup']
+FAMILY['m'].update({c: 'Pasta (other)' for c in _PASTA})
+FAMILY['m'].update({c: 'Noodles (other)' for c in _NOODLES})
+FAMILY['s'].update({c: 'Soup (other)' for c in _SOUP})
+LABEL2.update({'Pasta (other)': 'Pasta', 'Noodles (other)': 'Noodles and ramen', 'Soup (other)': 'Soup',
+               'Potatoes (other)': 'Potatoes, any style', 'Chocolate (other)': 'Chocolate, any style',
+               'Aperol spritz': 'Spritz', 'Champagne': 'Champagne and fizz'})
+PARTL3 = {'Pasta (other)': 'Pasta, kind not named', 'Noodles (other)': 'Other noodles', 'Soup (other)': 'Other soups', 'Pho / Vietnamese': 'Pho',
+          'Ramen / pho / noodle soup': 'Ramen and Asian noodle soups', 'Hugo / limoncello / other spritz': 'Hugo and other spritzes',
+          'Prosecco / cava / sparkling': 'Prosecco, cava and sparkling', "Tommy's margarita": "Tommy's margarita"}
+EXCLUDE -= {'Pasta (other)', 'Noodles (other)', 'Soup (other)', 'Potatoes (other)', 'Chocolate (other)'}
+GROUP.update({'Pasta (other)': 'Pasta and Italian', 'Noodles (other)': 'Asian', 'Soup (other)': 'Soup', 'Potatoes (other)': 'Potatoes and fries',
+              'Chocolate (other)': 'Chocolate desserts'})
+DRINK_FAMILY['a'].update({"Tommy's margarita": 'Margarita (classic / frozen)', 'Hugo / limoncello / other spritz': 'Aperol spritz',
+                          'Prosecco / cava / sparkling': 'Champagne'})
