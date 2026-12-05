@@ -1,6 +1,6 @@
 {
-"extract": "2026-12-04",
-"built": "2026-12-04",
+"extract": "2026-12-05",
+"built": "2026-12-05",
 "source": "Food Standards Agency, Food Hygiene Information Scheme open data (Open Government Licence v3.0)",
 "n_scot": 1408,
 "n_exact": 853,
@@ -15,7 +15,7 @@
 "latest": "2026-05-27"
 },
 "n_rated": 743,
-"n_pool": 13117,
+"n_pool": 13118,
 "v": {
 "crabshakk-finnieston-x": {
 "s": "listed",
@@ -11408,16 +11408,6 @@
 "mk": "Glasgow",
 "d": "2026-07-15",
 "f": "1971521",
-"dm": false
-},
-{
-"n": "La Querenicia",
-"t": "Restaurant or café",
-"a": "90 Dalry Road, Edinburgh",
-"pc": "EH11 2AX",
-"mk": "Edinburgh",
-"d": "2026-07-14",
-"f": "1969839",
 "dm": false
 },
 {

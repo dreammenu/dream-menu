@@ -157,6 +157,16 @@ def venues_for(cat, limit=8):
     return out[:limit]
 
 
+def fam_cis(cat):
+    """Every dm-cat index that belongs to a dish, family members included (5 Dec 2026: the market table only read the
+    family's own code, so soup, pasta and noodles showed a dash in every market)."""
+    return {CI[c] for c in FAM_MEMBERS.get(cat, {cat}) if c in CI}
+
+
+def cnt_of(counter, cis):
+    return sum(counter.get(i, 0) for i in cis)
+
+
 def vlink(v):
     return f'<a href="/venue/{vslug(v)}">{E(v["n"])}</a>' if v['i'] in HAS_PAGE else f'<a href="/map#venue-{v["i"]}">{E(v["n"])}</a>'
 
@@ -188,10 +198,11 @@ def public_insights(d):
         cs = ' and '.join(E(r['course'].lower()) for r in d['rows'])
         out.append(('courses', f'Guests put it on the menu as both a {cs}: {fmt(sum(r["n"] for r in d["rows"]))} picks in all.'))
     if ci is not None and W_TOT:
-        wsh = W_CNT.get(ci, 0) / W_TOT
+        _cis = fam_cis(d['c']) or {ci}
+        wsh = cnt_of(W_CNT, _cis) / W_TOT
         best_mk = None
         for name, _ in MARKETS:
-            n = MK_CNT[name].get(ci, 0)
+            n = cnt_of(MK_CNT[name], _cis)
             if wsh and MK_TOT[name] >= 50 and n >= 5:
                 x = (n / MK_TOT[name]) / wsh
                 if x >= 1.5 and (not best_mk or x > best_mk[1]):
@@ -246,9 +257,10 @@ for s, d in DISHES.items():
     best = max(d['rows'], key=lambda r: r['pct'])
     mk = []
     if ci is not None:
-        wsh = W_CNT.get(ci, 0) / W_TOT if W_TOT else 0
+        _cis = fam_cis(d['c']) or {ci}
+        wsh = cnt_of(W_CNT, _cis) / W_TOT if W_TOT else 0
         for name, _ in MARKETS:
-            c = MK_CNT[name].get(ci, 0)
+            c = cnt_of(MK_CNT[name], _cis)
             if wsh and MK_TOT[name] >= 50:
                 mk.append((name, c, 100 * c / MK_TOT[name], MK_TOT[name]))
     mk_rows = ''.join(
@@ -689,7 +701,7 @@ def city_page(c, co):
                 qs.append(f'<blockquote class="quote">{E(t)}<small>Guest answer, {E(COURSE.get(cc, cc).lower())}</small></blockquote>')
                 break
     others = ''.join(f'<a class="pg-chip" href="/city/{cslug(*k)}">{E(k[0])}</a>' for k in CITIES if k != (c, co))
-    early = '' if deep else f'<p class="pg-early"><b>Early signal.</b> {M["g"]} guests have named venues in {E(c)} so far. Read this as a list of pointers, not a ranking. <a href="/take-part">Add your dream menu</a>.</p>'
+    early = '' if deep else f'<p class="pg-early"><b>Early signal.</b> {M["g"]} guest{" has" if M["g"] == 1 else "s have"} named venues in {E(c)} so far. Read this as a list of pointers, not a ranking. <a href="/take-part">Add your dream menu</a>.</p>'
     lede = (f'{fmt(M["g"])} food-led guests have named {fmt(len(vs))} places in {E(c)} as part of their dream menu. These are the ones they name most, the hidden gems, and what sets the city’s taste apart.'
             if deep else f'The places in {E(c)} that Dream Menu guests name when asked for their dream menu.')
     body = f'''<section class="pg-hero"><div class="wrap">
@@ -784,7 +796,7 @@ for fn in glob.glob('city/*.html'):
         os.remove(fn)
 _cards = ''.join(
     f'<a class="ct-card" href="/city/{cslug(*k)}"><b>{E(k[0])}</b><span>{E(k[1] if k[1] != "United Kingdom" else (_cm[k].get("na") or ""))}</span>'
-    f'<em>{fmt(len([v for v in _bc[k] if v.get("y") != "area"]))} venues · {fmt(_cm[k]["g"])} guests</em>'
+    f'<em>{fmt(len([v for v in _bc[k] if v.get("y") != "area"]))} venues · {fmt(_cm[k]["g"])} guest{"" if _cm[k]["g"] == 1 else "s"}</em>'
     f'<small>{E(_bc[k][0]["n"])} leads</small>{"" if _cm[k]["g"] >= DEEP_G else "<i>Early signal</i>"}</a>' for k in CITIES)
 cwritten.append(page('/cities', 'City guides: where foodies eat, city by city | Dream Menu',
     f'{len(CITIES)} city guides built from Dream Menu interviews: the venues food-led guests name most, hidden gems and what sets each city apart.',

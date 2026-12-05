@@ -67,6 +67,16 @@ _gaps = sorted([r for r in (AU or {}).get('rows', []) if r['read'] == 'Gap'], ke
 def one_in(p):
     return f'1 in {round(100 / p)}' if p else ''
 
+# The two periods every early-to-late move compares (partner-data.js method), in words (5 Dec 2026)
+_QN = {'Q1': ('January', 'March'), 'Q2': ('April', 'June'), 'Q3': ('July', 'September'), 'Q4': ('October', 'December')}
+def _span(qs):
+    a, b = qs[0].split('-'), qs[-1].split('-')
+    if a[0] == b[0] and (a[1], b[1]) in (('Q1', 'Q2'), ('Q3', 'Q4')):
+        return f"the {'first' if a[1] == 'Q1' else 'second'} half of {a[0]}"
+    return f'{_QN[a[1]][0]} to {_QN[b[1]][1]} {b[0]}' if a[0] == b[0] else f'{_QN[a[1]][0]} {a[0]} to {_QN[b[1]][1]} {b[0]}'
+_EARLY = _span(PD['method']['early'])
+_LATE = f"since {_QN[PD['method']['late'][0].split('-')[1]][0]} {PD['method']['late'][0].split('-')[0]}"
+
 # 1. Drinks: the cocktail's grip is slipping, spirits and whisky rising (like-for-like trend test on the drink question)
 ag = {g['c']: g for g in PD['trends']['a']['groups']}
 ac = {g['c']: g for g in PD['trends']['a'].get('cats', [])}
@@ -80,7 +90,7 @@ if ck and ck.get('sig') and ck['move'] < 0:
     elif sp and sp.get('sig'):
         extra = f' Spirits went from {pct(sp["early"])} to {pct(sp["late"])}.'
     cards.append(card(1, 'Drinks', 'The cocktail&rsquo;s grip is slipping',
-        f'Cocktails fell from {pct(ck["early"])} to {pct(ck["late"])} of drink picks since late 2025, a move far beyond chance.{extra}'
+        f'Cocktails fell from {pct(ck["early"])} of drink picks in {_EARLY} to {pct(ck["late"])} from April to August 2026, when the question was split in two, a move far beyond chance.{extra}'
         + (f' And {one_in(af["pct"])} now answer &ldquo;your dream alcoholic drink&rdquo; with something alcohol-free.' if af else ''),
         'Keep a tight house cocktail list, give a proper whisky and beer offer room, and price alcohol-free as a section, not a footnote.',
         '/analysis/change#drinks', 'How drinks are moving'))
@@ -147,7 +157,7 @@ if _soup and _soup.get('sig') and _soup['move'] > 0:
     _q = PD['trends']['s']['q']
     _low = _q[_sh.index(min(v for v in _sh if v is not None))] if _sh else ''
     _new.append(('Starters', f'Soup has more than doubled as a dream starter' if _soup['late'] >= 2 * _soup['early'] else 'Soup is the starter on the rise',
-        f'Counted as one dish, soup went from {pct(_soup["early"])} to {pct(_soup["late"])} of dream starters, a move far beyond chance, and is now number {_rank}'
+        f'Counted as one dish, soup went from {pct(_soup["early"])} of dream starters in {_EARLY} to {pct(_soup["late"])} {_LATE}, a move far beyond chance, and is now number {_rank}'
         + (f' behind {(_lead.get("l") or _lead["c"]).lower()}' if _rank > 1 else '') + '. '
         f'It was hidden while every soup was counted on its own: {_named[0]} leads, then {_named[1].lower()} and {_named[2]}.'
         + (' It is not just a winter dish: last October to December it was at its lowest.' if _low == '2025-Q4' else ''),
@@ -172,18 +182,24 @@ if _poll:
     _tk = dict(_poll['answers'])['Turkey']
     _mains = PD['trends']['m']
     _tn = sum(x['n'] for x in (_mains.get('all') or []) if 'turkey' in (x.get('l') or x['c']).lower())
-    _new.append(('Christmas', f'{_tk}% will eat turkey on Christmas Day. None dream of it',
-        f'In a story poll of {_poll["n"]:,} Dream Menu followers, {_tk}% plan turkey for Christmas dinner, more than the 52% of UK shoppers IGD found in 2025. '
+    _new.append(('Christmas', f'{_tk}% of our followers plan turkey for Christmas. None dream of it',
+        f'In a quick, self-selected story poll of {_poll["n"]:,} Dream Menu followers, {_tk}% plan turkey for Christmas dinner, more than the 52% of UK shoppers IGD found in 2025. '
         + (f'Yet not one of {_mains["n"]:,} dream mains names turkey.' if not _tn else f'Yet only {_tn} of {_mains["n"]:,} dream mains name turkey.') + ' Turkey is the dinner at home, not the one people go out for.',
         'On festive menus, offer turkey as one choice, not the whole menu: put steak, pasta and fish beside it and make the trimmings the star.',
         '/case-studies/festive#turkey', 'The festive report'))
 
+def _lead_topic(i):
+    """Name the topic when the Dream Menu sentence does not (5 Dec 2026: the matcha card never said 'matcha')."""
+    t = i['dm']['text']
+    if i['topic'].split()[0].lower() in t.lower():
+        return t
+    return f"{i['topic']} is {t[0].lower()}{t[1:]}"
 # 6. Outside check: one place where foodies and the market disagree
 dif = [i for i in B['items'] if i['verdict'] == 'differs' and i.get('kind') == 'direction']
 if dif:
     i = dif[0]
     cards.append(card('', 'Outside check', 'The trend foodies most want gone is still growing' if i['id'] == 'matcha' else e(i['topic']),
-        f'{e(i["dm"]["text"])}. {e(i["ext"]["who"])} ({e(i["ext"]["date"])}) reports the opposite: {e(i["ext"]["text"][0].lower() + i["ext"]["text"][1:])}.',
+        f'{e(_lead_topic(i))}. {e(i["ext"]["who"])} ({e(i["ext"]["date"])}) reports the opposite: {e(i["ext"]["text"][0].lower() + i["ext"]["text"][1:])}.',
         e(i['read'].split('. ', 1)[1] if '. ' in i['read'] else i['read']),
         '/analysis/trust', 'Every outside benchmark', ' hf-ext'))
 

@@ -116,7 +116,7 @@ def eat():
     top = vs[:10]
     named_cities = sorted({v['c'] for v in D['venues'] if v.get('c')})
     rows = ''.join(f'<li><span class="r">{i}</span><span class="t"><a href="{venue_link(v)}">{E(v["n"])}</a>'
-                   f'<small>{E(v.get("c") or "")}</small></span><span class="v">{int(v["g"])} guests</span></li>'
+                   f'<small>{E(v.get("c") or "")}</small></span><span class="v">{int(v["g"])} guest{"" if int(v["g"]) == 1 else "s"}</span></li>'
                    for i, v in enumerate(top, 1))
     cities_src = open('cities.html', encoding='utf-8').read()
     m = re.search(r'<div class="ct-grid">(.*?)</div>', cities_src, re.S)   # the cards are <a> elements, so the first </div> closes the grid

@@ -376,7 +376,8 @@ CITY_TOP = 10
 
 def city_cover():
     """Venue mentions by city (where the venue is). Returns the top cities, the rest, and counts."""
-    cities = sorted((m for m in D['markets'] if m['k'] == 'city'), key=lambda m: (-m['mn'], m['n']))
+    # only cities where guests have named a venue (5 Dec 2026: list-only towns made this 166 against 130 everywhere else)
+    cities = sorted((m for m in D['markets'] if m['k'] == 'city' and m['mn'] > 0), key=lambda m: (-m['mn'], m['n']))
     deep = lambda m: m['g'] >= 30 and m['mn'] >= DEEP_MENTIONS
     top = cities[:CITY_TOP]
     rest = cities[CITY_TOP:]

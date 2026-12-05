@@ -25,8 +25,9 @@ import json, os, statistics as st
 SUPPLY = 25
 # A guest who says "steak" without a cut is served by any steak on the menu, so that label counts every steak label.
 ANY = {}   # one Steak dish covers every cut since 26 Nov 2026
-# On menus this label takes every pasta main, while on the guest side it is only the pasta left after the named ones: not like for like.
-BROAD = {('m', 'Other pasta')}
+# Guests who answer at the ingredient level ("anything chocolate", "any potatoes") have no like-for-like menu line:
+# on menus these labels would need every chocolate dessert or every potato side. Pasta is one whole dish on both sides since 26 Nov 2026.
+BROAD = {('p', 'Chocolate, any style'), ('d', 'Potatoes, any style')}
 
 FN = 'tools/data/menu-audit.json'
 OUT = 'menu-audit-public.js'
@@ -80,5 +81,5 @@ for c in PICK['courses']:
 cities = {}
 for v in V:
     cities[v.get('city', '')] = cities.get(v.get('city', ''), 0) + 1
-write(dict(collected=A.get('collected'), n=n, cn=cn, cities=cities, rows=rows, groups=groups, prices=prices))
+write(dict(collected=A.get('collected'), mapped=A.get('mapped'), n=n, cn=cn, cities=cities, rows=rows, groups=groups, prices=prices))
 print(f'menu audit: {n} venues, {len(rows)} dishes compared, {sum(1 for r in rows if r["read"] == "Gap")} gaps')

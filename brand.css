@@ -698,6 +698,8 @@ main table thead th{border-radius:0!important}
 .htake:hover{background:var(--ink);color:var(--paper)}
 @media (max-width:1180px){.htake{display:none}}
 /* /header Take part */
+/* audit 5 Dec 2026: the on-this-page and section bars fade at the right edge on every width, so a cut-off last link reads as "scroll for more" */
+.subnav .wrap,.jump.onpage .wrap{-webkit-mask-image:linear-gradient(90deg,#000 calc(100% - 36px),transparent);mask-image:linear-gradient(90deg,#000 calc(100% - 36px),transparent);padding-right:36px}
 /* home-find */
 .hf-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:22px}
 .hf-card{background:var(--card);border:1px solid var(--rule);border-top:4px solid var(--navy);border-radius:10px;padding:18px 18px 16px;display:flex;flex-direction:column}
