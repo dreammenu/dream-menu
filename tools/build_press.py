@@ -99,6 +99,16 @@ try:
                       f'Source: Dream Menu interviews to {LAST_H} and {_op["menus"]} published menus read in November 2026.'))
 except (OSError, ValueError, StopIteration, IndexError):
     pass
+# 6 Dec 2026: two figures from the hospitality playbooks report (tools/data/playbooks.json, written by build_case_studies.py)
+try:
+    _pb = json.load(open('tools/data/playbooks.json', encoding='utf-8'))
+    _a = _pb['anchors']
+    FACTS.append((f'{_a["top10_share"]:.1f}%', f'of all venue mentions go to the ten most-named venues, and {_a["once_share"]:.1f}% to venues named only once: guests remember many places and recommend few',
+                  f'Source: Dream Menu interviews to {LAST_H}; read against Fred Reichheld\'s ultimate question at dream-menu.com{_pb["url"]}'))
+    FACTS.append((f'{100 * _a["hygiene_pass"] / _a["hygiene_rated"]:.1f}%', f'of the rated venues guests name twice or more pass their food hygiene inspection ({_a["hygiene_pass"]} of {_a["hygiene_rated"]})',
+                  f'Source: Food Standards Agency food hygiene register, matched to Dream Menu venues; read against Ray Kroc\'s Quality, Service, Cleanliness and Value at dream-menu.com{_pb["url"]}'))
+except (OSError, ValueError, KeyError, ZeroDivisionError):
+    pass
 cards = ''.join(f'<div class="card stat"><b>{E(f[0])}</b><span>{E(f[1])}</span>'
                 f'<button type="button" class="pr-copy" data-q="{E(f[0] + " " + f[1] + ". " + (f[2] if len(f) > 2 else "Source: Dream Menu, " + str(fmt(P["n_all"])) + " interviews to " + LAST_H + "."))}">Copy with source</button></div>'
                 for f in FACTS)

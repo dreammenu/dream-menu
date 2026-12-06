@@ -737,6 +737,12 @@ main table thead th{border-radius:0!important}
 .rt-accs{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,250px),1fr));gap:10px;margin:6px 0 14px}
 .rt-acc{display:flex;flex-direction:column;gap:2px;border:1px solid var(--rule);border-top:4px solid var(--navy);border-radius:6px 6px 10px 10px;padding:12px 14px;text-decoration:none;color:var(--ink);background:var(--card)}
 .rt-acc:hover{box-shadow:0 6px 18px rgba(0,0,0,.08)}.rt-acc b{font:800 16px/1.2 var(--display)}.rt-acc small{color:var(--muted);font-size:12.5px}.rt-acc span{font-size:13.5px;margin-top:4px}
+
+/* playbook lens notes (tools/pb_lens.py) */
+.pb-lens{border-left:4px solid var(--navy,#14213d);background:var(--panel,#f4f2ec);padding:10px 14px;margin:10px 0 16px;max-width:72ch;font-size:15px}
+.pb-lens b{display:block;font-size:11px;letter-spacing:.08em;text-transform:uppercase;margin-bottom:4px;color:var(--navy,#14213d)}
+.pb-lens span{font-weight:600}
+.pb-lens a{white-space:nowrap}
 /* home-find */
 .hf-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:22px}
 .hf-card{background:var(--card);border:1px solid var(--rule);border-top:4px solid var(--navy);border-radius:10px;padding:18px 18px 16px;display:flex;flex-direction:column}

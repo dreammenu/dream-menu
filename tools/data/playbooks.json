@@ -1,0 +1,134 @@
+{
+ "url": "/case-studies/playbooks",
+ "books": 10,
+ "lessons": 8,
+ "lessons_by_id": {
+  "remembered": {
+   "name": "Be remembered",
+   "who": "Danny Meyer, Chip Conley",
+   "line": "Guests remember the place for the start of the meal, not the end. Heartshare is earned dish by dish.",
+   "verdict": "Mixed",
+   "href": "/case-studies/playbooks#remembered"
+  },
+  "last": {
+   "name": "Own the last impression",
+   "who": "Will Guidara, Disney Institute",
+   "line": "Dessert is the last thing a guest eats and the course nobody owns: the cheapest place to be remembered.",
+   "verdict": "Gap",
+   "href": "/case-studies/playbooks#last"
+  },
+  "essential": {
+   "name": "Scale the essential",
+   "who": "Danny Meyer, Horst Schulze",
+   "line": "Get the dishes guests ask for right every time before adding more to the list.",
+   "verdict": "Gap",
+   "href": "/case-studies/playbooks#essential"
+  },
+  "dots": {
+   "name": "Collect the dots",
+   "who": "Danny Meyer, Chip Conley",
+   "line": "Meet the need guests have not yet put into words, such as the move to soup and to alcohol-free.",
+   "verdict": "Emerging",
+   "href": "/case-studies/playbooks#dots"
+  },
+  "people": {
+   "name": "Read the guest, not the kitchen",
+   "who": "Danny Meyer, J.W. Marriott, Isadore Sharp",
+   "line": "Staff come first, but test the menu on guests: the trade dreams of different dishes.",
+   "verdict": "Mixed",
+   "href": "/case-studies/playbooks#people"
+  },
+  "discipline": {
+   "name": "Earn the 5%",
+   "who": "Will Guidara",
+   "line": "Under cost pressure, cut what guests do not notice and protect what they remember.",
+   "verdict": null,
+   "href": "/case-studies/playbooks#discipline"
+  },
+  "value": {
+   "name": "Hold the basics everywhere",
+   "who": "Ray Kroc",
+   "line": "Quality, Service, Cleanliness and Value are the floor: they keep guests, they do not make them name you.",
+   "verdict": "Strong",
+   "href": "/case-studies/playbooks#value"
+  },
+  "recommend": {
+   "name": "Earn the recommendation",
+   "who": "Fred Reichheld; Pine and Gilmore",
+   "line": "Would a guest send a friend here for one dish? The memory is the product.",
+   "verdict": "Mixed",
+   "href": "/case-studies/playbooks#recommend"
+  }
+ },
+ "score": [
+  {
+   "principle": "Be remembered (Meyer, Conley)",
+   "measure": "Share of dream answers naming a venue",
+   "reading": "Starters 49.8%, mains 50.9%, desserts 34.5%",
+   "verdict": "Mixed"
+  },
+  {
+   "principle": "Own a dish (Meyer: heartshare)",
+   "measure": "Favourites where one venue holds a fifth of mentions",
+   "reading": "1 of 12",
+   "verdict": "Gap"
+  },
+  {
+   "principle": "Invest in the last impression (Guidara, Disney)",
+   "measure": "Desserts on the average list; top desserts on dessert lists",
+   "reading": "5.4 listed; top three on 23.3% or fewer",
+   "verdict": "Gap"
+  },
+  {
+   "principle": "Scale the essential (Meyer 2026)",
+   "measure": "Mains listed against mains that cover half of demand",
+   "reading": "19.5 against 8",
+   "verdict": "Gap"
+  },
+  {
+   "principle": "Get the basics right (Schulze, Disney)",
+   "measure": "Table-stakes dishes on menus",
+   "reading": "Steak on 46.7%, chips on 68.3%",
+   "verdict": "Strong"
+  },
+  {
+   "principle": "Read the guest, not the kitchen (Meyer, Marriott, Sharp)",
+   "measure": "Dishes where trade and guests differ clearly",
+   "reading": "8 dishes",
+   "verdict": "Mixed"
+  },
+  {
+   "principle": "Meet the unrecognised need (Conley)",
+   "measure": "Clear moves menus have not yet caught up with",
+   "reading": "Soup 3.3% to 7.6%; alcohol-free 12.4% of soft drinks",
+   "verdict": "Emerging"
+  },
+  {
+   "principle": "Hold the basics everywhere (Kroc)",
+   "measure": "Rated venues guests name that pass their hygiene inspection",
+   "reading": "182 of 204 (89.2%)",
+   "verdict": "Strong"
+  },
+  {
+   "principle": "Earn the recommendation (Reichheld, Pine and Gilmore)",
+   "measure": "Share of venue mentions held by the ten most-named venues",
+   "reading": "9.5%; 33.4% go to venues named once",
+   "verdict": "Mixed"
+  }
+ ],
+ "anchors": {
+  "hygiene_pass": 182,
+  "hygiene_rated": 204,
+  "top10_share": 9.5,
+  "once_share": 33.4
+ },
+ "lens": {
+  "dessert": "last",
+  "owners": "recommend",
+  "comfort": "essential",
+  "price": "discipline",
+  "trade": "people",
+  "pairs": "dots",
+  "with-drinks": "dots"
+ }
+}

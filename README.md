@@ -333,3 +333,14 @@ Gordon found the site hard to navigate, with some content hard to find. The stru
 * `/analysis/openings` (Question 4 of 6) is built by `tools/openings.py`, imported by `build_pages.py`, which also writes `tools/data/openings.json` for the home, /findings, /eat and the press kit.
 * Pairings, the trade split by dish and the per-answer "names a venue" rates come from `tools/data/menu-pairs.json`, made by `python3 tools/build_menu_pairs.py` from a Responses sheet export in `/tmp/audit` (rows.json from J, M, P, S; groups.json from AU; venues.json from I, L, O, R; drinks.json from V and Y; catlist.json from the Category list tab). It holds aggregate counts only. Rerun it after a sheet export, then `build_venue_pages.py` (the "Goes with" card on dish pages) and `build_pages.py`. Without it the page falls back to the venue file and drops the two respondent-level findings.
 * `python3 tools/check_consistency.py` lists every repeated headline figure with the values found across all pages; run it after a rebuild. Pairing figures name their base ("of all guests who named both courses") because it differs slightly from a dish's headline share.
+
+## The hospitality playbooks lens (6 Dec 2026)
+
+`/case-studies/playbooks` (Insight Series No. 17) sets ten hospitality books (Meyer, Guidara, Schulze, Sharp, Conley,
+the Marriotts, the Disney Institute, Kroc, Reichheld, Pine and Gilmore) against Dream Menu data in eight lessons and a
+scorecard. `tools/build_case_studies.py` also writes `tools/data/playbooks.json` (lessons, verdicts, anchors, and the
+lesson each openings finding reads through). `tools/pb_lens.py` turns a lesson into a "Playbook lens" note used on
+`/analysis/openings` (each finding), `/quarterly` (the recommendations), `/operators` (a four-lesson card, via
+`build_evidence.py`), `/findings`, `/press` (two facts), the account playbook (each play) and the rep sheet drawer
+(`partner/play-data.js` carries a `lens` per range). Notes are text only, so they are safe on public pages.
+build_pages.py runs before build_case_studies.py, so the openings page reads the playbooks file from the previous build.

@@ -12,6 +12,7 @@ Rules kept here:
 """
 import math, re
 from cs_kit import Ex, hbar, stack, cols, heat, matrix, small_multiples, diverge, sowhat, esc, num
+import pb_lens
 
 
 def build(G):
@@ -429,6 +430,17 @@ def build(G):
     chap = ''.join(f'<section id="{cid}"><p class="cs-kicker">{k + 2:02d} · {esc(kick)}</p><h2>{h2}</h2><p class="cs-lede">{lede}</p>{body}</section>' for k, (cid, kick, h2, lede, body) in enumerate(chapters))
     n0 = len(chapters) + 2
     recs_s = f'<section id="recommendations"><p class="cs-kicker">{n0:02d} · Recommendations</p><h2>What to do</h2><p class="cs-lede">Ranked by impact, for operators and for suppliers. The matrix shows where to start; the list says why.</p>{e_mx}<ol class="recs">{recl}</ol></section>'
+    # the hospitality playbooks, read against this quarter (tools/data/playbooks.json, written by the Insight Series report)
+    PB = pb_lens.data()
+    if PB.get('lessons_by_id'):
+        vc = {'Strong': 'ok', 'Mixed': 'mid', 'Gap': 'gap', 'Emerging': 'mid'}
+        li = ''.join(f'<li><a href="{L["href"]}">{L["name"]}</a> <small>({L["who"]})</small>'
+                     + (f' <span class="pb-v {vc.get(L["verdict"], "mid")}">{L["verdict"]}</span>' if L.get('verdict') else '') + f'<br>{L["line"]}</li>'
+                     for L in PB['lessons_by_id'].values())
+        recs_s = recs_s.replace('</section>', f'<h3 style="margin:30px 0 6px;font-size:18px">Through the hospitality playbooks</h3>'
+                                f'<p class="pg-mut" style="max-width:72ch">The recommendations above follow the lessons of {PB["books"]} hospitality playbooks, from Danny Meyer&rsquo;s Setting the Table to Ray Kroc&rsquo;s Grinding It Out, '
+                                f'benchmarked against Dream Menu data in <a href="{PB["url"]}">a report of their own</a>. How the Scottish market reads against each:</p>'
+                                f'<ul class="qr-pb">{li}</ul></section>', 1)
     watch_s = (f'<section id="watch"><p class="cs-kicker">{n0 + 1:02d} · Risks and signals</p><h2>What we are watching next quarter</h2><p class="cs-lede">The signals that would change the recommendations, and what each would mean.</p>'
                f'<div class="watch">{"".join(f"<div><h4>{h}</h4><p>{t}</p></div>" for h, t in watch)}</div></section>')
     method_s = (f'<section id="method"><p class="cs-kicker">{n0 + 2:02d} · Appendix</p><h2>Method and sources</h2><div class="method-grid">{"".join(f"<div><b>{esc(v)}</b><span>{esc(l)}</span></div>" for v, l in ms)}</div>'

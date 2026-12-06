@@ -177,7 +177,7 @@ def render(r):
     strip_txt = {
         'draft': '<b>Draft briefing.</b> Written by Dream Menu for a named partner. Market figures are published benchmarks; venue prices are modelled. <a href="/case-studies">All reports</a>',
         'question': f'<b>Question of the month, December 2026.</b> This month\'s Dream Menu question, answered first from published festive research and the Dream Menu archive to {LAST_H}. Guest answers to the question itself are added as they come in. <a href="/case-studies">All reports</a>',
-        'benchmark': f'<b>Benchmark study, December 2026.</b> Seven published hospitality playbooks, distilled and set against live Dream Menu data to {LAST_H}. The lessons are the authors&rsquo;; the tests and verdicts are Dream Menu&rsquo;s. <a href="/case-studies">All reports</a>',
+        'benchmark': f'<b>Benchmark study, December 2026.</b> Ten published hospitality playbooks, distilled and set against live Dream Menu data to {LAST_H}. The lessons are the authors&rsquo;; the tests and verdicts are Dream Menu&rsquo;s. <a href="/case-studies">All reports</a>',
         'sample': f'<b>Provisional sample.</b> Real figures from live Dream Menu data to {LAST_H}, written to an illustrative brief to show the work Dream Menu does on request. Not yet reviewed with a client. Partner access only. <a href="/case-studies">All reports</a>',
     }[r['status']]
     if r['slug'] in FREE:
@@ -1673,6 +1673,9 @@ PB_SRC = {
     'conley': ('https://www.oreilly.com/library/view/peak-2nd-edition/9781119434924/part03.xhtml', 'Chip Conley, PEAK (2007, 2nd edition 2017), via O\'Reilly'),
     'marriott': ('https://marriott.com/culture-and-values/j-willard-marriott.mi', 'J.W. Marriott and Bill Marriott, The Spirit to Serve (1997), via Marriott'),
     'disney': ('https://books.disney.com/book/be-our-guest/', 'Disney Institute, Be Our Guest (2001, revised 2011)'),
+    'kroc': ('https://www.uh.edu/hilton-college/campus-and-facilities/hall-of-honor/inductees/raymond-albert-kroc-/', 'Ray Kroc, Grinding It Out (1977), via the Conrad N. Hilton College Hall of Honor'),
+    'reichheld': ('https://www.bain.com/insights/the-measure-of-success', 'Fred Reichheld, The Ultimate Question (2006), via Bain and Company'),
+    'pine': ('https://hbswk.hbs.edu/archive/the-experience-economy', 'B. Joseph Pine II and James H. Gilmore, The Experience Economy (1999), via Harvard Business School Working Knowledge'),
 }
 
 
@@ -1733,13 +1736,19 @@ def r_playbooks():
          'Take care of the people who serve, and they take care of the customer, who comes back.', 'marriott'),
         ('Disney Institute', 'Be Our Guest (2001; revised 2011)', 'Walt Disney parks',
          'Quality service is exceeding expectations through attention to detail. Know the guest, set standards, deliver, integrate. Everything speaks, and process is the engine.', 'disney'),
+        ('Ray Kroc', 'Grinding It Out (1977)', 'McDonald&rsquo;s',
+         'Quality, Service, Cleanliness and Value (QSC&amp;V), repeated until every operator meets the same standard every time, everywhere.', 'kroc'),
+        ('Fred Reichheld', 'The Ultimate Question (2006; 2.0 with Rob Markey, 2011)', 'Bain &amp; Company, the Net Promoter Score',
+         'One question predicts growth: would you recommend us to a friend? Promoters drive growth; satisfaction alone does not.', 'reichheld'),
+        ('Joseph Pine and James Gilmore', 'The Experience Economy (1999; updated 2011)', 'Strategic Horizons',
+         'As goods and services become commodities, the memorable experience is what customers pay for: the memory itself is the product.', 'pine'),
     ]
     t_books = table(['Author', 'Book', 'Built', 'The idea in brief'], [[esc(a), esc(b), esc(c), esc(d)] for a, b, c, d, _ in books])
-    ch1 = (f'<div class="prose"><p>Seven books have shaped how the trade talks about hospitality. They come from restaurants, luxury hotels, a boutique hotel group, a hotel giant and a theme-park operator, '
+    ch1 = (f'<div class="prose"><p>Ten books have shaped how the trade talks about hospitality. They come from restaurants, luxury hotels, a boutique hotel group, a hotel giant, a theme-park operator, the biggest restaurant chain in the world and the consultants who measure loyalty and experience, '
            'and they agree on more than they disagree: the guest remembers a feeling, the feeling is made by staff, and excellence is a few things done without compromise. '
            'None of them had a way to test those ideas against what guests actually choose. Dream Menu does: each of its guests names a whole dream meal and the place that does each course best.</p></div>'
            + t_books
-           + sowhat('everyone', 'Read the books as hypotheses. The chapters that follow set seven of their lessons against Scottish guests&rsquo; answers and the menus of the venues they name, and score how well the market lives up to each.'))
+           + sowhat('everyone', 'Read the books as hypotheses. The chapters that follow set eight of their lessons against Scottish guests&rsquo; answers, the menus of the venues they name and the food hygiene register, and score how well the market lives up to each.'))
 
     # ---------------------------------------------------------------- 03 remembered
     e_tie = ex('Guests can name a place for half their starters and mains, a third of their desserts',
@@ -1834,6 +1843,52 @@ def r_playbooks():
            + e_ac
            + sowhat('suppliers', 'Help accounts run the 95%: specs, yields and portions that hold the price on the essentials, so the money for the memorable 5% is still there.'))
 
+    # ---------------------------------------------------------------- 09 hold the basics everywhere (Kroc)
+    SL = load('partner/sell-data.js', 'DM_SELL')
+    hy = {}
+    for v in SL['v']:
+        r_ = (v.get('st') or {}).get('r')
+        if r_:
+            hy[r_] = hy.get(r_, 0) + 1
+    rated = hy.get('Pass', 0) + hy.get('Improvement Required', 0)
+    chip_o = next((o for o in owners if o['l'] == 'Chips and fries'), None)
+    price_f = next((x for x in OPJ['findings'] if x['id'] == 'price'), None)
+    dream_cost = re.search(r'£[\d.]+', price_f['t']).group(0) if price_f else ''
+    four = sum(cnt[c]['median'] for c in ('Starter', 'Main', 'Side', 'Dessert'))
+    e_hy = ex(f'{hy.get("Pass", 0)} of {rated} rated venues guests name pass their food hygiene inspection',
+              'Latest food hygiene result for the Scottish venues guests name twice or more (the rep sheet), where a result is published.',
+              stack([('Venues guests name', f'{sum(hy.values())} with a status', [('Pass', hy.get('Pass', 0), 'k1'), ('Improvement required', hy.get('Improvement Required', 0), 'k2'), ('Awaiting inspection', hy.get('Awaiting Inspection', 0), 'k0')])],
+                    [('Pass', 'k1'), ('Improvement required', 'k2'), ('Awaiting inspection', 'k0')], named=True),
+              'Food Standards Agency food hygiene register (Open Government Licence), matched to Dream Menu venues',
+              (['Result', 'Venues'], [['Pass', hy.get('Pass', 0)], ['Improvement required', hy.get('Improvement Required', 0)], ['Awaiting inspection', hy.get('Awaiting Inspection', 0)]]))
+    ch_v = (f'<div class="prose"><p><b>The playbook.</b> Ray Kroc built McDonald&rsquo;s on four words, Quality, Service, Cleanliness and Value, repeated until every operator delivered them the same way everywhere ({L_("kroc")}). '
+            'It is the least romantic book on the list and the one that scaled furthest.</p>'
+            f'<p><b>The test.</b> The basics hold. {hy.get("Pass", 0)} of the {rated} rated venues guests name twice or more pass their latest food hygiene inspection ({f1(100 * hy.get("Pass", 0) / max(1, rated))}%); {hy.get("Improvement Required", 0)} need improvement. '
+            + (f'Kroc&rsquo;s own legacy shows up where consistency matters most: the most-named venue for chips and fries is {esc(chip_o["lead"])}, though with only {chip_o["lead_s"]}% of chip mentions across {chip_o["nv"]} places. ' if chip_o else '')
+            + (f'Value is where guests and menus part: four median-priced courses on the menus we read come to £{four:.2f}; the dream menu at the places guests name costs {dream_cost}. Guests dream above the median and will pay for it when the dish is right.' if dream_cost else '')
+            + '</p><p><b>The reading.</b> Scottish dining passes Kroc&rsquo;s test on cleanliness and the basics. The value question is not price but whether the dish guests dream of is on the menu at all.</p></div>'
+            + e_hy
+            + sowhat('operators', 'Treat the hygiene result and the table stakes as the floor, not the pitch: they keep guests, they do not make them name you. Check yours before a menu launch; one in ten named venues needs to.'))
+
+    # ---------------------------------------------------------------- 10 earn the recommendation (Reichheld, Pine and Gilmore)
+    DM_ = load('dm-data.js', 'DM')
+    ms = sorted((v['m'] for v in DM_['venues']), reverse=True)
+    TM = sum(ms) or 1
+    sh = lambda n: 100 * sum(ms[:n]) / TM
+    once = 100 * sum(m for m in ms if m == 1) / TM
+    e_rec = ex('Recommendations are spread wide: no venue holds the market',
+               'Share of all venue mentions held by the most-named venues, and by venues named only once.',
+               hbar([('The 10 most-named venues', sh(10)), ('The 50 most-named', sh(50)), ('The 100 most-named', sh(100)), ('Venues named only once', once)], on={'Venues named only once'}, unit='%', dec=1),
+               DM_SRC, (['Group', 'Share of venue mentions'], [['Top 10', f'{sh(10):.1f}%'], ['Top 50', f'{sh(50):.1f}%'], ['Top 100', f'{sh(100):.1f}%'], ['Named once', f'{once:.1f}%']]))
+    ch_r = (f'<div class="prose"><p><b>The playbooks.</b> Reichheld showed that one question, whether a customer would recommend you to a friend, predicts growth better than satisfaction ({L_("reichheld")}). '
+            f'Pine and Gilmore argued that the memorable experience, not the service, is what customers now pay for ({L_("pine")}).</p>'
+            f'<p><b>The test.</b> A Dream Menu answer is the purest form of Reichheld&rsquo;s question: unprompted, a guest names the place that does the dish best. Those recommendations are spread wide. '
+            f'The ten most-named venues hold {f1(sh(10))}% of all venue mentions and the hundred most-named {f1(sh(100))}%; {f1(once)}% go to venues named only once. '
+            'In Reichheld&rsquo;s terms the market is full of satisfied guests and short of promoters: plenty of places are remembered once, few are recommended again and again.</p>'
+            '<p><b>The reading.</b> The playbooks say the memory is the product. The data says most venues are one good memory away from a recommendation, and that owning one dish, as Crabshakk owns scallops, is still the exception.</p></div>'
+            + e_rec
+            + sowhat('operators', 'Ask Reichheld&rsquo;s question about one dish, not the venue: would a guest send a friend here for it? If not, that dish is not yet your signature.'))
+
     # ---------------------------------------------------------------- 09 the scorecard
     score = [
         ('Be remembered (Meyer, Conley)', 'Share of dream answers naming a venue', f'Starters {f1(tie["s"]["p"])}%, mains {f1(tie["m"]["p"])}%, desserts {f1(tie["p"]["p"])}%', 'Mixed'),
@@ -1843,10 +1898,33 @@ def r_playbooks():
         ('Get the basics right (Schulze, Disney)', 'Table-stakes dishes on menus', f'Steak on {f1(menus("Main", "Steak"))}%, chips on {f1(menus("Side", "Chips and fries"))}%', 'Strong'),
         ('Read the guest, not the kitchen (Meyer, Marriott, Sharp)', 'Dishes where trade and guests differ clearly', f'{sum(1 for r in MP["trade"] if r["p"] < 0.05)} dishes', 'Mixed'),
         ('Meet the unrecognised need (Conley)', 'Clear moves menus have not yet caught up with', f'Soup {f1(soup["early"])}% to {f1(soup["late"])}%; alcohol-free {nolo["pct"]:.1f}% of soft drinks', 'Emerging'),
+        ('Hold the basics everywhere (Kroc)', 'Rated venues guests name that pass their hygiene inspection', f'{hy.get("Pass", 0)} of {rated} ({f1(100 * hy.get("Pass", 0) / max(1, rated))}%)', 'Strong'),
+        ('Earn the recommendation (Reichheld, Pine and Gilmore)', 'Share of venue mentions held by the ten most-named venues', f'{f1(sh(10))}%; {f1(once)}% go to venues named once', 'Mixed'),
     ]
     vcls = {'Strong': 'ok', 'Mixed': 'mid', 'Gap': 'gap', 'Emerging': 'mid'}
+    # one shared file so the openings findings, State of the Menu, the account playbook, the rep sheet, the operator toolkit
+    # and the press kit quote the same lessons and verdicts as this report (tools/data/playbooks.json)
+    U = '/case-studies/playbooks'
+    LES = {
+        'remembered': ('Be remembered', 'Danny Meyer, Chip Conley', 'Guests remember the place for the start of the meal, not the end. Heartshare is earned dish by dish.'),
+        'last': ('Own the last impression', 'Will Guidara, Disney Institute', 'Dessert is the last thing a guest eats and the course nobody owns: the cheapest place to be remembered.'),
+        'essential': ('Scale the essential', 'Danny Meyer, Horst Schulze', 'Get the dishes guests ask for right every time before adding more to the list.'),
+        'dots': ('Collect the dots', 'Danny Meyer, Chip Conley', 'Meet the need guests have not yet put into words, such as the move to soup and to alcohol-free.'),
+        'people': ('Read the guest, not the kitchen', 'Danny Meyer, J.W. Marriott, Isadore Sharp', 'Staff come first, but test the menu on guests: the trade dreams of different dishes.'),
+        'discipline': ('Earn the 5%', 'Will Guidara', 'Under cost pressure, cut what guests do not notice and protect what they remember.'),
+        'value': ('Hold the basics everywhere', 'Ray Kroc', 'Quality, Service, Cleanliness and Value are the floor: they keep guests, they do not make them name you.'),
+        'recommend': ('Earn the recommendation', 'Fred Reichheld; Pine and Gilmore', 'Would a guest send a friend here for one dish? The memory is the product.'),
+    }
+    VERD = {'remembered': score[0][3], 'last': score[2][3], 'essential': score[3][3], 'people': score[5][3], 'dots': score[6][3], 'value': score[7][3], 'recommend': score[8][3]}
+    PBJ = {'url': U, 'books': len(books), 'lessons': len(LES),
+           'lessons_by_id': {k: {'name': n, 'who': w, 'line': l, 'verdict': VERD.get(k), 'href': f'{U}#{k}'} for k, (n, w, l) in LES.items()},
+           'score': [{'principle': a, 'measure': b, 'reading': c, 'verdict': d} for a, b, c, d in score],
+           'anchors': {'hygiene_pass': hy.get('Pass', 0), 'hygiene_rated': rated, 'top10_share': round(sh(10), 1), 'once_share': round(once, 1)},
+           # the lesson each openings finding, account-playbook range and stakeholder reads through
+           'lens': {'dessert': 'last', 'owners': 'recommend', 'comfort': 'essential', 'price': 'discipline', 'trade': 'people', 'pairs': 'dots', 'with-drinks': 'dots'}}
+    json.dump(PBJ, open('tools/data/playbooks.json', 'w', encoding='utf-8'), indent=1, ensure_ascii=False)
     t_score = table(['Principle', 'Dream Menu measure', 'Reading', 'Verdict'], [[esc(a), esc(b), esc(c), f'<span class="pb-v {vcls[d]}">{d}</span>'] for a, b, c, d in score])
-    ch8 = ('<div class="prose"><p>Seven principles, one measure each, read from the same data as every other page on this site. The verdict compares the reading with what the playbook would ask for.</p></div>'
+    ch8 = ('<div class="prose"><p>Nine principles, one measure each, read from the same data as every other page on this site. The verdict compares the reading with what the playbook would ask for.</p></div>'
            + t_score
            + sowhat('Dunns', 'The two clear gaps, the dessert and the over-long main list, are also the two clearest supplier conversations: a dessert range for short lists, and specs that make a shorter main list pay.'))
 
@@ -1856,40 +1934,43 @@ def r_playbooks():
             ('Test the menu on guests', f'The trade and guests differ clearly on {sum(1 for r in MP["trade"] if r["p"] < 0.05)} dishes. A guest panel before print catches it.', 'Medium', 'Low', 'Next menu change'),
             ('Act on the moving needs', f'A named soup, an alcohol-free list and a dram or a lager worth naming: the top of Conley&rsquo;s pyramid.', 'Medium', 'Low', 'This quarter'),
             ('Protect the 5% when cutting costs', f'{rising} of {sup_n} operators see supplier prices rising. Cut the 95% with specs and portions, not the dish guests remember.', 'High', 'Medium', 'Ongoing'),
-            ('Collect the dots, venue by venue', 'Use the pairings and guest quotes Dream Menu holds for each named venue to personalise the menu and the service.', 'Medium', 'Medium', 'Two quarters')]
+            ('Collect the dots, venue by venue', 'Use the pairings and guest quotes Dream Menu holds for each named venue to personalise the menu and the service.', 'Medium', 'Medium', 'Two quarters'),
+            ('Ask the ultimate question about one dish', f'Recommendations are spread wide: the ten most-named venues hold only {f1(sh(10))}% of mentions. Ask whether a guest would send a friend for your signature dish.', 'Medium', 'Low', 'This quarter')]
     return render(dict(slug='playbooks', ex=ex, status='benchmark', aud='venue supplier public', **META['playbooks'],
         title='The hospitality playbooks, <em>tested</em>',
-        desc='Seven hospitality playbooks, from Danny Meyer to the Ritz-Carlton and Disney, distilled into seven lessons and benchmarked against Dream Menu guest answers and menus.',
-        stand='Danny Meyer, Will Guidara, Horst Schulze, Isadore Sharp, Chip Conley, the Marriotts and the Disney Institute wrote the rules the trade lives by. We set seven of their lessons against what Scottish guests actually choose, and score how well the market lives up to each.',
+        desc='Ten hospitality playbooks, from Danny Meyer and Will Guidara to the Ritz-Carlton, Ray Kroc and the Net Promoter Score, distilled into eight lessons and benchmarked against Dream Menu guest answers, menus and the hygiene register.',
+        stand='Danny Meyer, Will Guidara, Horst Schulze, Isadore Sharp, Chip Conley, the Marriotts, the Disney Institute, Ray Kroc, Fred Reichheld and Pine and Gilmore wrote the rules the trade lives by. We set eight of their lessons against what Scottish guests actually choose, and score how well the market lives up to each.',
         client='Operators, suppliers and anyone who reads the playbooks', question='Do the great hospitality playbooks hold up against what guests choose, and where does Scottish dining fall short of them?',
-        evidence=f'Seven books; {f0(N_ALL)} Dream Menu interviews; {AU["n"]} menus; {LK["n"]} operators',
+        evidence=f'Ten books; {f0(N_ALL)} Dream Menu interviews; {AU["n"]} menus; {LK["n"]} operators; the food hygiene register',
         kpis=[(f'{f1(tie["p"]["p"])}%', 'of dream desserts come with a venue named'), (f'{len(owned)} of {len(owners)}', 'favourite dishes have a clear owner'),
-              (f'{cnt["Main"]["count"]:.1f}', f'mains on the average menu; {NEED["m"]} cover half of demand'), ('7', 'playbooks, one scorecard')],
+              (f'{cnt["Main"]["count"]:.1f}', f'mains on the average menu; {NEED["m"]} cover half of demand'), ('10', 'playbooks, one scorecard')],
         answer=f'The playbooks hold up: guests remember places, not just plates. But Scottish dining lives up to them only in the middle of the meal: it gets the basics right, keeps too many mains, and neglects the last impression, the dessert, which only {f1(tie["p"]["p"])}% of guests can tie to a place.',
         msgs=[(f'{f1(tie["p"]["p"])}%', 'of desserts', 'The last impression is the least managed', f'Guidara&rsquo;s 5% belongs here: {cnt["Dessert"]["count"]:.1f} desserts on the average list, and the most-wanted are missing from most.'),
               (f'{cnt["Main"]["count"]:.1f}', 'mains listed', 'The footprint is too big', f'Meyer&rsquo;s essential test fails at the main: {NEED["m"]} dishes cover half of what guests want.'),
               (f'{len(owned)} of {len(owners)}', 'favourites owned', 'Heartshare is still unclaimed', f'Only {esc(sc_o["lead"])} owns a favourite, with {sc_o["lead_s"]}% of scallop mentions.')],
-        chapters=[('playbooks', 'The playbooks', 'Seven books, one idea: the guest remembers a feeling', 'Who wrote the rules the trade lives by, and what each says in brief.', ch1),
+        chapters=[('playbooks', 'The playbooks', 'Ten books, one idea: the guest remembers a feeling', 'Who wrote the rules the trade lives by, and what each says in brief.', ch1),
                   ('remembered', 'Lesson 1: be remembered', 'Guests name places for the start of the meal, not the end', 'Meyer&rsquo;s heartshare and Conley&rsquo;s evangelists, measured as the venues guests name.', ch2),
                   ('last', 'Lesson 2: the last impression', 'The overlooked moment is the dessert', 'Guidara&rsquo;s 5% and Disney&rsquo;s attention to detail, set against the dessert list.', ch3),
                   ('essential', 'Lesson 3: scale the essential', 'Menus get the basics right, then keep adding', 'Meyer&rsquo;s essential test and Schulze&rsquo;s standards, set against the main list.', ch4),
                   ('dots', 'Lesson 4: collect the dots', 'Meet the need guests have not put into words', 'Meyer&rsquo;s dots and Conley&rsquo;s pyramid, filled in from the interviews.', ch5),
                   ('people', 'Lesson 5: your people are not your guests', 'Staff first, but test the menu on guests', 'Meyer, the Marriotts and Sharp on staff, set against where the trade and guests disagree.', ch6),
                   ('discipline', 'Lesson 6: earn the 5%', 'Under cost pressure, protect what guests remember', 'Guidara&rsquo;s discipline and Meyer&rsquo;s refusal to settle, set against the operator survey.', ch7),
-                  ('scorecard', 'The scorecard', 'Scottish dining against the playbooks', 'Seven principles, one measure each, and a verdict.', ch8)],
-        recs=recs, recs_lede='Seven actions drawn from the books and the data, ranked by impact.',
+                  ('value', 'Lesson 7: hold the basics everywhere', 'The floor is solid: clean, consistent, the table stakes in place', 'Kroc&rsquo;s Quality, Service, Cleanliness and Value, set against the hygiene register and the price of a dream.', ch_v),
+                  ('recommend', 'Lesson 8: earn the recommendation', 'Guests remember many places and recommend few', 'Reichheld&rsquo;s ultimate question and Pine and Gilmore&rsquo;s experience economy, set against how venue mentions are spread.', ch_r),
+                  ('scorecard', 'The scorecard', 'Scottish dining against the playbooks', 'Nine principles, one measure each, and a verdict.', ch8)],
+        recs=recs, recs_lede='Eight actions drawn from the books and the data, ranked by impact.',
         watch=[('Dessert recall', f'If the share of dream desserts with a venue named rises from {f1(tie["p"]["p"])}%, venues are acting on the last impression.'),
                ('Menu length', 'A second menu audit in 2027 will show whether main lists are shrinking under cost pressure, and whether the cuts fall on the right lines.'),
                ('Ownership', f'Watch whether any favourite besides scallops gets a clear owner: a venue taking a fifth of mentions for steak, tiramisu or sticky toffee pudding.'),
                ('Staffing', f'{staff.get("Issue", 0) + staff.get("Major issue", 0)} of {st_n} operators report a staffing issue. The playbooks say service follows the team; a worsening pulse would show first in the guest answers.')],
-        method_stats=[('7', 'books distilled'), (f0(N_ALL), 'Dream Menu interviews'), (str(AU['n']), 'menus read'), (str(LK['n']), 'operators surveyed')],
+        method_stats=[('10', 'books distilled'), (f0(N_ALL), 'Dream Menu interviews'), (str(AU['n']), 'menus read'), (str(LK['n']), 'operators surveyed')],
         method=('<p>Each book was distilled from the author&rsquo;s own statements and published interviews, summaries and excerpts, listed below; short phrases in quotation marks are the authors&rsquo;. '
                 'Each lesson was then set against one Dream Menu measure: venue naming (the share of dream answers that name a place), ownership (the share of a dish&rsquo;s venue mentions held by the leading venue, with a fifth as a clear owner), '
                 'menu breadth (the dishes that cover half of each course&rsquo;s answers against the average list on the menus we read in November 2026), the trade against other guests (two-proportion test, p &lt; 0.05), and the 2026 Look Ahead operator survey. '
                 'The verdicts are Dream Menu&rsquo;s judgement of the reading against what each playbook asks for.</p>'),
         sources='<p><b>Sources:</b> ' + ', '.join(L_(k) for k in PB_SRC) + '; Dream Menu interviews, menu audit and the 2026 Look Ahead survey.</p>',
         card=(f'{f1(tie["p"]["p"])}%', 'of dream desserts come with a venue named: the last impression is the least managed'),
-        blurb='Danny Meyer, Will Guidara, the Ritz-Carlton, Four Seasons, Chip Conley, Marriott and Disney, distilled into seven lessons and benchmarked against Scottish guests.'))
+        blurb='Danny Meyer, Will Guidara, the Ritz-Carlton, Four Seasons, Chip Conley, Marriott, Disney, Ray Kroc, the Net Promoter Score and the experience economy, distilled into eight lessons and benchmarked against Scottish guests.'))
 
 
 written = [fn() for fn in (r_night_out, r_two_cities, r_seafood, r_dessert, r_drinks, r_fatigue, r_neighbourhoods, r_critics, r_steak, r_italian, r_confidence,

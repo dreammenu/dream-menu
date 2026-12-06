@@ -190,7 +190,7 @@
           '<span class="d">' + b.s.map(function (s) { return (s.s ? '<a href="/trends/' + s.s + '">' + esc(s.d) + '</a>' : esc(s.d)) + ' <small>' + times(s.k) + ', ' + (s.t === 'Grow' ? 'grow' : s.t.toLowerCase()) + '</small>'; }).join(' · ') + '</span></li>';
       }).join('') + '</ul>' +
       (v.w.length ? '<h3>Watch out</h3><ul class="rp-wl">' + v.w.map(function (w) { return '<li>' + esc(w.d) + (w.mv != null ? ' ' + pts(w.mv) : '') + ' <small>' + esc(w.g) + ' is falling: bring the replacement</small></li>'; }).join('') + '</ul>' : '') +
-      (p ? '<h3>The play: ' + esc(p.name) + '</h3><blockquote class="rp-talk">' + p.talk + '</blockquote><p class="rp-sell"><b>What to sell</b> ' + esc(p.sell) + '</p>' + (p.cost ? '<p class="rp-sell"><b>Cost watch</b> ' + esc(p.cost) + '</p>' : '') : '') +
+      (p ? '<h3>The play: ' + esc(p.name) + '</h3><blockquote class="rp-talk">' + p.talk + '</blockquote><p class="rp-sell"><b>What to sell</b> ' + esc(p.sell) + '</p>' + (p.cost ? '<p class="rp-sell"><b>Cost watch</b> ' + esc(p.cost) + '</p>' : '') + (p.lens ? '<p class="pb-lens"><b>Playbook lens</b> <span>' + esc(p.lens.name) + '</span> (' + esc(p.lens.who) + '). ' + esc(p.lens.line) + ' <a href="' + p.lens.href + '">Read the lesson</a></p>' : '') : '') +
       (v.q && v.q.length ? '<h3>In guests&rsquo; words</h3>' + v.q.map(function (q) { return '<blockquote class="rp-q">' + esc(q) + '</blockquote>'; }).join('') : '') +
       '<p class="rp-dr-f"><a href="/partner/playbook">The account playbook</a> · Proven demand at the venue, not who supplies it today.</p>';
     P.querySelector('.rp-x').onclick = close;

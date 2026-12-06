@@ -13,6 +13,7 @@ build_hubs.py read for their cards. Charts sit in .dmv-card, so nav.js greys the
 stay open, as on every analysis page).
 """
 import collections, html, json, math, os, re, statistics as st
+import pb_lens
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 E = html.escape
@@ -333,9 +334,14 @@ def section(O, chap):
     src_v = f'Source: Dream Menu interviews to {day(O["built"])}, venue answers matched to {H["venues"]:,} venues.'
     body = []
 
+    LENS_X = {'owners': 'Only one favourite here is owned: most venues are one signature dish away from being recommended.',
+              'trade': 'The trade&rsquo;s dream menu is not the guest&rsquo;s.'}
+
     def finding(i, fid, kick, title, text, do, chart=''):
+        lk = (pb_lens.data().get('lens') or {}).get(fid)
+        lens = pb_lens.note(lk, LENS_X.get(fid, '')) if lk else ''
         body.append(f'<div class="op-f" id="{fid}"><p class="op-k"><span>{i}</span>{kick}</p><h3 class="iv-h3">{title}</h3>'
-                    f'<div class="op-txt">{text}</div><div class="op-do"><b>What to do</b><ul>{do}</ul></div>{chart}</div>')
+                    f'<div class="op-txt">{text}</div><div class="op-do"><b>What to do</b><ul>{do}</ul></div>{lens}{chart}</div>')
 
     # 1. dessert
     t1 = (f'<p>Half of all dream starters and mains come with a place attached: {pct(tc["s"]["p"], 1)} of starter answers and {pct(tc["m"]["p"], 1)} of main answers name a venue. '
