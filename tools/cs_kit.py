@@ -180,13 +180,16 @@ def matrix(items, xl=('Lower effort', 'Higher effort'), yl=('Lower impact', 'Hig
         pref = ' r' if x > 66 else ''
         other = '' if pref else ' r'
         # try the preferred side, then the other side, then small nudges up and down, so labels never collide
-        for dy, side in [(0, pref), (0, other), (-7, pref), (-7, other), (7, pref), (7, other), (-14, pref), (-14, other)]:
+        for dy, side in [(0, pref), (0, other), (-7, pref), (-7, other), (7, pref), (7, other), (-14, pref), (-14, other), (14, pref), (14, other), (-21, pref), (21, pref), (-28, pref), (28, pref)]:
             y = min(86, max(5, y0 + dy))
             if side == ' r' and x < 34 or side == '' and x > 70:
                 continue
             x0, x1 = (x - 31, x + 2) if side else (x - 2, x + 31)
             if not any(abs(y - by) < 8 and x0 < bx1 and bx0 < x1 for bx0, bx1, by in boxes):
                 break
+        else:   # no free spot: keep the preferred side at its own height rather than a side that runs off the chart (6 Dec 2026)
+            side, y = (pref if not (pref == ' r' and x < 34) else ''), min(86, max(5, y0))
+            x0, x1 = (x - 31, x + 2) if side else (x - 2, x + 31)
         boxes.append((x0, x1, y))
         out.append(f'<div class="pt{side}" style="left:{x:.1f}%;bottom:{y:.1f}%" tabindex="0" data-tip="{esc("<b>" + str(n) + ". " + esc(lab) + "</b>")}"><b>{n}</b><span>{esc(lab)}</span></div>')
     return (f'<div class="mx" role="img" aria-label="Recommendations by impact and effort">'
