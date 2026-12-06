@@ -157,7 +157,7 @@ ITEMS = [
  ('f16', 'The findings', '/analysis/demand', 'What guests want, what is changing, how cities differ, where the openings are, how it compares, and what to do', 'food', 'food investor press supplier', 1, None),
  ('f32', 'The short version', '/#now', 'What the data says this quarter, in a few lines', 'food', 'food venue new chef supplier investor press', 0, 'f16'),
  ('f17', "Every city's appetite", '/analysis/cities', 'Which dishes take a bigger share in each market than everywhere else', 'food', 'investor new supplier', 0, 'f16'),
- ('f33', 'Where the openings are', '/analysis/openings', 'The dessert gap, favourite dishes nobody owns, comfort against dream, the price of a dream and who is asking', 'food', 'venue new chef supplier investor', 1, 'f16'),
+ ('f33', 'Where the openings are', '/analysis/openings', 'The dessert gap, dishes nobody owns, comfort against dream, the price of a dream, trade against public, course pairings and drinks with the meal', 'food', 'venue new chef supplier investor', 1, 'f16'),
  ('f18', 'Guests and critics', '/analysis/cities#critics', 'How far guest favourites and guide award winners overlap', 'food', 'food press', 0, 'f16'),
  ('f21', 'What changed', '/analysis/change', 'How much each course moved, against chance, and the steady staples', 'food', 'food chef supplier press', 0, 'f16'),
  ('f22', 'How we compare', '/analysis/trust', 'Dream Menu against national polls, eating-out data, menu trackers and sales', 'food', 'food press investor supplier', 1, 'f16'),

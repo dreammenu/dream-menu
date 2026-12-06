@@ -377,7 +377,7 @@ PARTS = [  # slug, section key (for the hero kicker), page title, section ids, o
     ('demand', 'Question 1 of 6 &middot; Demand by course', 'What do guests want?', ['demand'], 'Each course ranked by food group, the dish life cycle, the staples, and demand against what menus list'),
     ('change', 'Question 2 of 6 &middot; Rising and falling dishes', 'What is changing?', ['changed'], 'How much each course has moved against chance, the steady staples, and drinks'),
     ('cities', 'Question 3 of 6 &middot; City by city differences', 'Where does it differ?', ['cities'], 'How each city eats, and where guests and the critics part ways'),
-    ('openings', 'Question 4 of 6 &middot; Gaps a venue or supplier can act on', 'Where are the openings?', ['openings'], 'Where demand is not yet met: the dessert gap, dishes nobody owns, comfort against dream, the price of a dream and who is asking'),
+    ('openings', 'Question 4 of 6 &middot; Gaps a venue or supplier can act on', 'Where are the openings?', ['openings'], 'Where demand is not yet met: the dessert gap, dishes nobody owns, comfort against dream, the price of a dream, who is asking, how guests build the meal and what they drink with it'),
     ('partner', 'Partners &middot; Buying calls, dish scores and projections', 'The partner briefing', ['partner'], 'Clear movers, a call for every category, the venues to call and a score for every dish. Charts unlock at sign-in'),
     ('trust', 'Question 5 of 6 &middot; Benchmarks against outside research', 'Can we trust it?', ['compare', 'method'], 'Dream Menu against national polls, eating-out data and menu trackers, and how the numbers are made'),
 ]

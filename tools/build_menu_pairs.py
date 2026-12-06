@@ -8,6 +8,8 @@ tab (rows 2 to the last coded row), made through the Google Sheets connector:
   /tmp/audit/groups.json   {row: respondent group} from column AU
   /tmp/audit/catlist.json  the "Category list" tab (A:E), read by the recode helpers
   /tmp/audit/venues.json  {row: {s, m, d, p}} venue named for each course, from columns I, L, O, R (optional)
+  /tmp/audit/drinks.json  {row: {v, y}} drink categories from columns V (original drink question, then soft drinks)
+                           and Y (alcoholic drink, from 23 Aug 2026) (optional)
   /tmp/audit/ts.json       may be {} (not used here)
 Answers are recoded exactly as in tools/rebuild_food_trends.py (the 26 Nov 2026 category audit), so every label matches
 partner-data.js; the script checks that each course total agrees with partner-data.js within 3 answers.
@@ -115,6 +117,39 @@ def main():
                     dt[l][0] += 1
                     dt[l][1] += (V.get(r, {}).get(k) or '').strip().lower() not in none
         out['dish_tie'] = {l: dict(n=a, named=b, p=round(100 * b / a, 1)) for l, (a, b) in dt.items() if a >= 25}
+    except OSError:
+        pass
+    # what guests drink with each main: the alcoholic answer (column Y), or the original single drink answer (column V)
+    # when that was an alcoholic or alcohol-free drink. Families come from the Category list tab.
+    try:
+        DR = {int(k): v for k, v in json.load(open('/tmp/audit/drinks.json')).items()}
+        F = {r[2]: r[4] for r in json.load(open('/tmp/audit/catlist.json'))[1:] if len(r) > 4 and r[0] == 'V and Y'}
+        ALC = {'Cocktails', 'Wine and fizz', 'Beer and cider', 'Spirits', 'No and low alcohol'}
+        fam = {}
+        for r, x in DR.items():
+            f_ = F.get(x['y']) if x['y'] else None
+            if f_ not in ALC:
+                f_ = F.get(x['v']) if not x['y'] else None
+            if f_ in ALC and r in per and 'm' in per[r]:
+                fam[r] = f_
+        base = collections.Counter(fam.values()); NB = len(fam)
+        rows = []
+        for level, i in (('group', 1), ('dish', 0)):
+            by = collections.defaultdict(collections.Counter)
+            for r, f_ in fam.items():
+                key = per[r]['m'][i]
+                if key:
+                    by[key][f_] += 1
+            for key, c in by.items():
+                n = sum(c.values())
+                if n < 30:
+                    continue
+                for f_ in ALC:
+                    a = c[f_]
+                    p = ztest(a, n, base[f_] - a, NB - n)
+                    rows.append(dict(level=level, main=key, fam=f_, n=n, k=a, share=round(100 * a / n, 1),
+                                     rest=round(100 * (base[f_] - a) / (NB - n), 1), p=round(p, 4)))
+        out['drinks'] = dict(n=NB, base={f_: round(100 * base[f_] / NB, 1) for f_ in ALC}, rows=rows)
     except OSError:
         pass
     json.dump(out, open(OUT, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)

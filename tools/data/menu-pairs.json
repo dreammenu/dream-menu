@@ -536,7 +536,7 @@
   },
   {
    "k": "d",
-   "l": "Sourdough and butter",
+   "l": "Potatoes, any style",
    "trade": 3.0,
    "others": 2.5,
    "n_trade": 463,
@@ -545,7 +545,7 @@
   },
   {
    "k": "d",
-   "l": "Potatoes, any style",
+   "l": "Sourdough and butter",
    "trade": 3.0,
    "others": 2.5,
    "n_trade": 463,
@@ -942,5 +942,917 @@
    "named": 10,
    "p": 27.8
   }
+ },
+ "drinks": {
+  "n": 991,
+  "base": {
+   "Wine and fizz": 18.3,
+   "Spirits": 9.6,
+   "Cocktails": 54.2,
+   "No and low alcohol": 5.5,
+   "Beer and cider": 12.4
+  },
+  "rows": [
+   {
+    "level": "group",
+    "main": "Mediterranean and Middle Eastern",
+    "fam": "Wine and fizz",
+    "n": 37,
+    "k": 7,
+    "share": 18.9,
+    "rest": 18.2,
+    "p": 0.9164
+   },
+   {
+    "level": "group",
+    "main": "Mediterranean and Middle Eastern",
+    "fam": "Spirits",
+    "n": 37,
+    "k": 3,
+    "share": 8.1,
+    "rest": 9.6,
+    "p": 0.7556
+   },
+   {
+    "level": "group",
+    "main": "Mediterranean and Middle Eastern",
+    "fam": "Cocktails",
+    "n": 37,
+    "k": 22,
+    "share": 59.5,
+    "rest": 54.0,
+    "p": 0.5118
+   },
+   {
+    "level": "group",
+    "main": "Mediterranean and Middle Eastern",
+    "fam": "No and low alcohol",
+    "n": 37,
+    "k": 1,
+    "share": 2.7,
+    "rest": 5.7,
+    "p": 0.4407
+   },
+   {
+    "level": "group",
+    "main": "Mediterranean and Middle Eastern",
+    "fam": "Beer and cider",
+    "n": 37,
+    "k": 4,
+    "share": 10.8,
+    "rest": 12.5,
+    "p": 0.7634
+   },
+   {
+    "level": "group",
+    "main": "Pizza",
+    "fam": "Wine and fizz",
+    "n": 32,
+    "k": 4,
+    "share": 12.5,
+    "rest": 18.5,
+    "p": 0.3909
+   },
+   {
+    "level": "group",
+    "main": "Pizza",
+    "fam": "Spirits",
+    "n": 32,
+    "k": 4,
+    "share": 12.5,
+    "rest": 9.5,
+    "p": 0.5693
+   },
+   {
+    "level": "group",
+    "main": "Pizza",
+    "fam": "Cocktails",
+    "n": 32,
+    "k": 18,
+    "share": 56.2,
+    "rest": 54.1,
+    "p": 0.8119
+   },
+   {
+    "level": "group",
+    "main": "Pizza",
+    "fam": "No and low alcohol",
+    "n": 32,
+    "k": 2,
+    "share": 6.2,
+    "rest": 5.5,
+    "p": 0.8604
+   },
+   {
+    "level": "group",
+    "main": "Pizza",
+    "fam": "Beer and cider",
+    "n": 32,
+    "k": 4,
+    "share": 12.5,
+    "rest": 12.4,
+    "p": 0.9877
+   },
+   {
+    "level": "group",
+    "main": "Steak and beef",
+    "fam": "Wine and fizz",
+    "n": 245,
+    "k": 48,
+    "share": 19.6,
+    "rest": 17.8,
+    "p": 0.5354
+   },
+   {
+    "level": "group",
+    "main": "Steak and beef",
+    "fam": "Spirits",
+    "n": 245,
+    "k": 27,
+    "share": 11.0,
+    "rest": 9.1,
+    "p": 0.3795
+   },
+   {
+    "level": "group",
+    "main": "Steak and beef",
+    "fam": "Cocktails",
+    "n": 245,
+    "k": 128,
+    "share": 52.2,
+    "rest": 54.8,
+    "p": 0.4818
+   },
+   {
+    "level": "group",
+    "main": "Steak and beef",
+    "fam": "No and low alcohol",
+    "n": 245,
+    "k": 14,
+    "share": 5.7,
+    "rest": 5.5,
+    "p": 0.897
+   },
+   {
+    "level": "group",
+    "main": "Steak and beef",
+    "fam": "Beer and cider",
+    "n": 245,
+    "k": 28,
+    "share": 11.4,
+    "rest": 12.7,
+    "p": 0.5906
+   },
+   {
+    "level": "group",
+    "main": "Chicken",
+    "fam": "Wine and fizz",
+    "n": 39,
+    "k": 7,
+    "share": 17.9,
+    "rest": 18.3,
+    "p": 0.9585
+   },
+   {
+    "level": "group",
+    "main": "Chicken",
+    "fam": "Spirits",
+    "n": 39,
+    "k": 1,
+    "share": 2.6,
+    "rest": 9.9,
+    "p": 0.1286
+   },
+   {
+    "level": "group",
+    "main": "Chicken",
+    "fam": "Cocktails",
+    "n": 39,
+    "k": 25,
+    "share": 64.1,
+    "rest": 53.8,
+    "p": 0.2048
+   },
+   {
+    "level": "group",
+    "main": "Chicken",
+    "fam": "No and low alcohol",
+    "n": 39,
+    "k": 2,
+    "share": 5.1,
+    "rest": 5.6,
+    "p": 0.9066
+   },
+   {
+    "level": "group",
+    "main": "Chicken",
+    "fam": "Beer and cider",
+    "n": 39,
+    "k": 4,
+    "share": 10.3,
+    "rest": 12.5,
+    "p": 0.677
+   },
+   {
+    "level": "group",
+    "main": "Pasta and Italian",
+    "fam": "Wine and fizz",
+    "n": 119,
+    "k": 24,
+    "share": 20.2,
+    "rest": 18.0,
+    "p": 0.5667
+   },
+   {
+    "level": "group",
+    "main": "Pasta and Italian",
+    "fam": "Spirits",
+    "n": 119,
+    "k": 11,
+    "share": 9.2,
+    "rest": 9.6,
+    "p": 0.8924
+   },
+   {
+    "level": "group",
+    "main": "Pasta and Italian",
+    "fam": "Cocktails",
+    "n": 119,
+    "k": 65,
+    "share": 54.6,
+    "rest": 54.1,
+    "p": 0.9193
+   },
+   {
+    "level": "group",
+    "main": "Pasta and Italian",
+    "fam": "No and low alcohol",
+    "n": 119,
+    "k": 8,
+    "share": 6.7,
+    "rest": 5.4,
+    "p": 0.5514
+   },
+   {
+    "level": "group",
+    "main": "Pasta and Italian",
+    "fam": "Beer and cider",
+    "n": 119,
+    "k": 11,
+    "share": 9.2,
+    "rest": 12.8,
+    "p": 0.2638
+   },
+   {
+    "level": "group",
+    "main": "Scottish and British classics",
+    "fam": "Wine and fizz",
+    "n": 36,
+    "k": 9,
+    "share": 25.0,
+    "rest": 18.0,
+    "p": 0.2866
+   },
+   {
+    "level": "group",
+    "main": "Scottish and British classics",
+    "fam": "Spirits",
+    "n": 36,
+    "k": 2,
+    "share": 5.6,
+    "rest": 9.7,
+    "p": 0.4027
+   },
+   {
+    "level": "group",
+    "main": "Scottish and British classics",
+    "fam": "Cocktails",
+    "n": 36,
+    "k": 19,
+    "share": 52.8,
+    "rest": 54.2,
+    "p": 0.8627
+   },
+   {
+    "level": "group",
+    "main": "Scottish and British classics",
+    "fam": "No and low alcohol",
+    "n": 36,
+    "k": 0,
+    "share": 0.0,
+    "rest": 5.8,
+    "p": 0.1384
+   },
+   {
+    "level": "group",
+    "main": "Scottish and British classics",
+    "fam": "Beer and cider",
+    "n": 36,
+    "k": 6,
+    "share": 16.7,
+    "rest": 12.3,
+    "p": 0.4303
+   },
+   {
+    "level": "group",
+    "main": "Seafood",
+    "fam": "Wine and fizz",
+    "n": 120,
+    "k": 27,
+    "share": 22.5,
+    "rest": 17.7,
+    "p": 0.2002
+   },
+   {
+    "level": "group",
+    "main": "Seafood",
+    "fam": "Spirits",
+    "n": 120,
+    "k": 12,
+    "share": 10.0,
+    "rest": 9.5,
+    "p": 0.8696
+   },
+   {
+    "level": "group",
+    "main": "Seafood",
+    "fam": "Cocktails",
+    "n": 120,
+    "k": 64,
+    "share": 53.3,
+    "rest": 54.3,
+    "p": 0.8412
+   },
+   {
+    "level": "group",
+    "main": "Seafood",
+    "fam": "No and low alcohol",
+    "n": 120,
+    "k": 4,
+    "share": 3.3,
+    "rest": 5.9,
+    "p": 0.2579
+   },
+   {
+    "level": "group",
+    "main": "Seafood",
+    "fam": "Beer and cider",
+    "n": 120,
+    "k": 13,
+    "share": 10.8,
+    "rest": 12.6,
+    "p": 0.5759
+   },
+   {
+    "level": "group",
+    "main": "Asian",
+    "fam": "Wine and fizz",
+    "n": 93,
+    "k": 12,
+    "share": 12.9,
+    "rest": 18.8,
+    "p": 0.1598
+   },
+   {
+    "level": "group",
+    "main": "Asian",
+    "fam": "Spirits",
+    "n": 93,
+    "k": 8,
+    "share": 8.6,
+    "rest": 9.7,
+    "p": 0.7349
+   },
+   {
+    "level": "group",
+    "main": "Asian",
+    "fam": "Cocktails",
+    "n": 93,
+    "k": 53,
+    "share": 57.0,
+    "rest": 53.9,
+    "p": 0.5689
+   },
+   {
+    "level": "group",
+    "main": "Asian",
+    "fam": "No and low alcohol",
+    "n": 93,
+    "k": 5,
+    "share": 5.4,
+    "rest": 5.6,
+    "p": 0.9388
+   },
+   {
+    "level": "group",
+    "main": "Asian",
+    "fam": "Beer and cider",
+    "n": 93,
+    "k": 15,
+    "share": 16.1,
+    "rest": 12.0,
+    "p": 0.2534
+   },
+   {
+    "level": "group",
+    "main": "Pork",
+    "fam": "Wine and fizz",
+    "n": 31,
+    "k": 5,
+    "share": 16.1,
+    "rest": 18.3,
+    "p": 0.7546
+   },
+   {
+    "level": "group",
+    "main": "Pork",
+    "fam": "Spirits",
+    "n": 31,
+    "k": 5,
+    "share": 16.1,
+    "rest": 9.4,
+    "p": 0.2087
+   },
+   {
+    "level": "group",
+    "main": "Pork",
+    "fam": "Cocktails",
+    "n": 31,
+    "k": 13,
+    "share": 41.9,
+    "rest": 54.6,
+    "p": 0.1642
+   },
+   {
+    "level": "group",
+    "main": "Pork",
+    "fam": "No and low alcohol",
+    "n": 31,
+    "k": 3,
+    "share": 9.7,
+    "rest": 5.4,
+    "p": 0.3078
+   },
+   {
+    "level": "group",
+    "main": "Pork",
+    "fam": "Beer and cider",
+    "n": 31,
+    "k": 5,
+    "share": 16.1,
+    "rest": 12.3,
+    "p": 0.5236
+   },
+   {
+    "level": "group",
+    "main": "Mexican and Latin",
+    "fam": "Wine and fizz",
+    "n": 32,
+    "k": 1,
+    "share": 3.1,
+    "rest": 18.8,
+    "p": 0.0242
+   },
+   {
+    "level": "group",
+    "main": "Mexican and Latin",
+    "fam": "Spirits",
+    "n": 32,
+    "k": 0,
+    "share": 0.0,
+    "rest": 9.9,
+    "p": 0.0611
+   },
+   {
+    "level": "group",
+    "main": "Mexican and Latin",
+    "fam": "Cocktails",
+    "n": 32,
+    "k": 24,
+    "share": 75.0,
+    "rest": 53.5,
+    "p": 0.0163
+   },
+   {
+    "level": "group",
+    "main": "Mexican and Latin",
+    "fam": "No and low alcohol",
+    "n": 32,
+    "k": 2,
+    "share": 6.2,
+    "rest": 5.5,
+    "p": 0.8604
+   },
+   {
+    "level": "group",
+    "main": "Mexican and Latin",
+    "fam": "Beer and cider",
+    "n": 32,
+    "k": 5,
+    "share": 15.6,
+    "rest": 12.3,
+    "p": 0.5752
+   },
+   {
+    "level": "group",
+    "main": "Indian",
+    "fam": "Wine and fizz",
+    "n": 38,
+    "k": 5,
+    "share": 13.2,
+    "rest": 18.5,
+    "p": 0.4061
+   },
+   {
+    "level": "group",
+    "main": "Indian",
+    "fam": "Spirits",
+    "n": 38,
+    "k": 3,
+    "share": 7.9,
+    "rest": 9.7,
+    "p": 0.718
+   },
+   {
+    "level": "group",
+    "main": "Indian",
+    "fam": "Cocktails",
+    "n": 38,
+    "k": 17,
+    "share": 44.7,
+    "rest": 54.6,
+    "p": 0.2331
+   },
+   {
+    "level": "group",
+    "main": "Indian",
+    "fam": "No and low alcohol",
+    "n": 38,
+    "k": 4,
+    "share": 10.5,
+    "rest": 5.4,
+    "p": 0.1718
+   },
+   {
+    "level": "group",
+    "main": "Indian",
+    "fam": "Beer and cider",
+    "n": 38,
+    "k": 9,
+    "share": 23.7,
+    "rest": 12.0,
+    "p": 0.0316
+   },
+   {
+    "level": "group",
+    "main": "Game and duck",
+    "fam": "Wine and fizz",
+    "n": 34,
+    "k": 4,
+    "share": 11.8,
+    "rest": 18.5,
+    "p": 0.3182
+   },
+   {
+    "level": "group",
+    "main": "Game and duck",
+    "fam": "Spirits",
+    "n": 34,
+    "k": 5,
+    "share": 14.7,
+    "rest": 9.4,
+    "p": 0.3021
+   },
+   {
+    "level": "group",
+    "main": "Game and duck",
+    "fam": "Cocktails",
+    "n": 34,
+    "k": 19,
+    "share": 55.9,
+    "rest": 54.1,
+    "p": 0.8401
+   },
+   {
+    "level": "group",
+    "main": "Game and duck",
+    "fam": "No and low alcohol",
+    "n": 34,
+    "k": 0,
+    "share": 0.0,
+    "rest": 5.7,
+    "p": 0.1503
+   },
+   {
+    "level": "group",
+    "main": "Game and duck",
+    "fam": "Beer and cider",
+    "n": 34,
+    "k": 6,
+    "share": 17.6,
+    "rest": 12.2,
+    "p": 0.3461
+   },
+   {
+    "level": "dish",
+    "main": "Pizza",
+    "fam": "Wine and fizz",
+    "n": 32,
+    "k": 4,
+    "share": 12.5,
+    "rest": 18.5,
+    "p": 0.3909
+   },
+   {
+    "level": "dish",
+    "main": "Pizza",
+    "fam": "Spirits",
+    "n": 32,
+    "k": 4,
+    "share": 12.5,
+    "rest": 9.5,
+    "p": 0.5693
+   },
+   {
+    "level": "dish",
+    "main": "Pizza",
+    "fam": "Cocktails",
+    "n": 32,
+    "k": 18,
+    "share": 56.2,
+    "rest": 54.1,
+    "p": 0.8119
+   },
+   {
+    "level": "dish",
+    "main": "Pizza",
+    "fam": "No and low alcohol",
+    "n": 32,
+    "k": 2,
+    "share": 6.2,
+    "rest": 5.5,
+    "p": 0.8604
+   },
+   {
+    "level": "dish",
+    "main": "Pizza",
+    "fam": "Beer and cider",
+    "n": 32,
+    "k": 4,
+    "share": 12.5,
+    "rest": 12.4,
+    "p": 0.9877
+   },
+   {
+    "level": "dish",
+    "main": "Steak",
+    "fam": "Wine and fizz",
+    "n": 194,
+    "k": 42,
+    "share": 21.6,
+    "rest": 17.4,
+    "p": 0.1736
+   },
+   {
+    "level": "dish",
+    "main": "Steak",
+    "fam": "Spirits",
+    "n": 194,
+    "k": 16,
+    "share": 8.2,
+    "rest": 9.9,
+    "p": 0.48
+   },
+   {
+    "level": "dish",
+    "main": "Steak",
+    "fam": "Cocktails",
+    "n": 194,
+    "k": 103,
+    "share": 53.1,
+    "rest": 54.5,
+    "p": 0.7329
+   },
+   {
+    "level": "dish",
+    "main": "Steak",
+    "fam": "No and low alcohol",
+    "n": 194,
+    "k": 10,
+    "share": 5.2,
+    "rest": 5.6,
+    "p": 0.7886
+   },
+   {
+    "level": "dish",
+    "main": "Steak",
+    "fam": "Beer and cider",
+    "n": 194,
+    "k": 23,
+    "share": 11.9,
+    "rest": 12.5,
+    "p": 0.7934
+   },
+   {
+    "level": "dish",
+    "main": "Pasta",
+    "fam": "Wine and fizz",
+    "n": 109,
+    "k": 20,
+    "share": 18.3,
+    "rest": 18.3,
+    "p": 0.9807
+   },
+   {
+    "level": "dish",
+    "main": "Pasta",
+    "fam": "Spirits",
+    "n": 109,
+    "k": 10,
+    "share": 9.2,
+    "rest": 9.6,
+    "p": 0.8769
+   },
+   {
+    "level": "dish",
+    "main": "Pasta",
+    "fam": "Cocktails",
+    "n": 109,
+    "k": 63,
+    "share": 57.8,
+    "rest": 53.7,
+    "p": 0.4226
+   },
+   {
+    "level": "dish",
+    "main": "Pasta",
+    "fam": "No and low alcohol",
+    "n": 109,
+    "k": 7,
+    "share": 6.4,
+    "rest": 5.4,
+    "p": 0.6734
+   },
+   {
+    "level": "dish",
+    "main": "Pasta",
+    "fam": "Beer and cider",
+    "n": 109,
+    "k": 9,
+    "share": 8.3,
+    "rest": 12.9,
+    "p": 0.1632
+   },
+   {
+    "level": "dish",
+    "main": "Noodles and ramen",
+    "fam": "Wine and fizz",
+    "n": 54,
+    "k": 7,
+    "share": 13.0,
+    "rest": 18.6,
+    "p": 0.2998
+   },
+   {
+    "level": "dish",
+    "main": "Noodles and ramen",
+    "fam": "Spirits",
+    "n": 54,
+    "k": 4,
+    "share": 7.4,
+    "rest": 9.7,
+    "p": 0.5759
+   },
+   {
+    "level": "dish",
+    "main": "Noodles and ramen",
+    "fam": "Cocktails",
+    "n": 54,
+    "k": 31,
+    "share": 57.4,
+    "rest": 54.0,
+    "p": 0.6253
+   },
+   {
+    "level": "dish",
+    "main": "Noodles and ramen",
+    "fam": "No and low alcohol",
+    "n": 54,
+    "k": 1,
+    "share": 1.9,
+    "rest": 5.8,
+    "p": 0.2222
+   },
+   {
+    "level": "dish",
+    "main": "Noodles and ramen",
+    "fam": "Beer and cider",
+    "n": 54,
+    "k": 11,
+    "share": 20.4,
+    "rest": 12.0,
+    "p": 0.0681
+   },
+   {
+    "level": "dish",
+    "main": "Cod, hake and white fish",
+    "fam": "Wine and fizz",
+    "n": 41,
+    "k": 12,
+    "share": 29.3,
+    "rest": 17.8,
+    "p": 0.0625
+   },
+   {
+    "level": "dish",
+    "main": "Cod, hake and white fish",
+    "fam": "Spirits",
+    "n": 41,
+    "k": 5,
+    "share": 12.2,
+    "rest": 9.5,
+    "p": 0.5622
+   },
+   {
+    "level": "dish",
+    "main": "Cod, hake and white fish",
+    "fam": "Cocktails",
+    "n": 41,
+    "k": 19,
+    "share": 46.3,
+    "rest": 54.5,
+    "p": 0.3031
+   },
+   {
+    "level": "dish",
+    "main": "Cod, hake and white fish",
+    "fam": "No and low alcohol",
+    "n": 41,
+    "k": 1,
+    "share": 2.4,
+    "rest": 5.7,
+    "p": 0.3742
+   },
+   {
+    "level": "dish",
+    "main": "Cod, hake and white fish",
+    "fam": "Beer and cider",
+    "n": 41,
+    "k": 4,
+    "share": 9.8,
+    "rest": 12.5,
+    "p": 0.5984
+   },
+   {
+    "level": "dish",
+    "main": "Curry",
+    "fam": "Wine and fizz",
+    "n": 32,
+    "k": 4,
+    "share": 12.5,
+    "rest": 18.5,
+    "p": 0.3909
+   },
+   {
+    "level": "dish",
+    "main": "Curry",
+    "fam": "Spirits",
+    "n": 32,
+    "k": 3,
+    "share": 9.4,
+    "rest": 9.6,
+    "p": 0.9671
+   },
+   {
+    "level": "dish",
+    "main": "Curry",
+    "fam": "Cocktails",
+    "n": 32,
+    "k": 14,
+    "share": 43.8,
+    "rest": 54.5,
+    "p": 0.2283
+   },
+   {
+    "level": "dish",
+    "main": "Curry",
+    "fam": "No and low alcohol",
+    "n": 32,
+    "k": 3,
+    "share": 9.4,
+    "rest": 5.4,
+    "p": 0.3367
+   },
+   {
+    "level": "dish",
+    "main": "Curry",
+    "fam": "Beer and cider",
+    "n": 32,
+    "k": 8,
+    "share": 25.0,
+    "rest": 12.0,
+    "p": 0.0281
+   }
+  ]
  }
 }

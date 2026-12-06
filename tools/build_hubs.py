@@ -223,7 +223,7 @@ def findings():
     q = [('chart', '1', 'What do guests want?', 'Every course ranked, the dish life cycle, the staples, and demand against what menus actually list.', '/analysis/demand', _ans('demand')),
          ('up', '2', 'What is changing?', 'How far each course has moved against chance, the risers and fallers, and the drinks baseline.', '/analysis/change', _ans('change')),
          ('pin', '3', 'Where does it differ?', 'What each city names more than everywhere else, and where guests and the critics part ways.', '/analysis/cities', _ans('cities')),
-         ('bulb', '4', 'Where are the openings?', 'The dessert gap, favourite dishes nobody owns, comfort against dream, the price of a dream and who is asking.', '/analysis/openings', _ans('openings')),
+         ('bulb', '4', 'Where are the openings?', 'The dessert gap, dishes nobody owns, comfort against dream, the price of a dream, trade against public, how guests build the meal and what they drink with it.', '/analysis/openings', _ans('openings')),
          ('check', '5', 'Can we trust it?', 'Dream Menu against national polls, menu trackers and sales data, with every source named.', '/analysis/trust', _ans('trust')),
          ('hand', '6', 'What should I do?', 'The evidence read for venues, suppliers, investors and press, one action at a time.', '/operators#evidence', '')]
     qhtml = '<div class="hb-grid hb-3">' + ''.join(

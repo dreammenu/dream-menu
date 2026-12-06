@@ -216,7 +216,35 @@ def findings(O):
     pr = _pairs(O)
     if pr:
         f.append(dict(id='pairs', t=pr['title'], s=pr['line']))
+    dk = _drinks(O)
+    if dk:
+        f.append(dict(id='with-drinks', t=dk['title'], s=dk['line']))
     return f
+
+
+FAMS = ['Cocktails', 'Wine and fizz', 'Beer and cider', 'Spirits', 'No and low alcohol']
+
+
+def _drinks(O):
+    """What guests drink with each main (menu-pairs.json drinks block)."""
+    MP = O.get('mp') or {}
+    dr = MP.get('drinks')
+    if not dr:
+        return None
+    grp = collections.defaultdict(dict)
+    for r in dr['rows']:
+        if r['level'] == 'group':
+            grp[r['main']][r['fam']] = r
+    grp = {g: v for g, v in grp.items() if len(v) == len(FAMS)}
+    lead = all(max(v.values(), key=lambda r: r['share'])['fam'] == 'Cocktails' for v in grp.values())
+    st_ = {r['fam']: r for r in dr['rows'] if r['level'] == 'dish' and r['main'] == 'Steak'}
+    if not st_:
+        return None
+    lean = sorted((r for r in dr['rows'] if r['level'] == 'group' and r['p'] < 0.05 and r['share'] > r['rest']), key=lambda r: r['p'])
+    t = 'The drink ignores the dish'
+    line = (f"Steak guests choose a cocktail as their dream drink as often as anyone ({pct(st_['Cocktails']['share'])} against {pct(st_['Cocktails']['rest'])}); "
+            f"{pct(st_['Wine and fizz']['share'])} choose wine.")
+    return dict(title=t, line=line, grp=grp, lead=lead, steak=st_, lean=lean, n=dr['n'], base=dr['base'])
 
 
 def _trade_dish(O):
@@ -431,6 +459,32 @@ def section(O, chap):
                    'so only those at p &lt; 0.01 are shown; pairs with fewer than 20 guests are a lead, not a rule.')
         finding(6, 'pairs', 'The whole meal', pr['title'], t6, d6, c6)
 
+    # 7. what guests drink with it (drinks block of menu-pairs.json)
+    dk = _drinks(O)
+    if dk:
+        st_ = dk['steak']
+        lean = dk['lean']
+        t7 = (f'<p>We also asked {dk["n"]:,} of these guests for their dream alcoholic drink, or an alcohol-free one. You might expect the drink to follow the food: wine with steak, '
+              f'beer with curry. Mostly it does not. Cocktails are the first choice with {"every" if dk["lead"] else "almost every"} kind of main, and steak guests choose one '
+              f'as often as anyone ({pct(st_["Cocktails"]["share"])} against {pct(st_["Cocktails"]["rest"])}). Only {pct(st_["Wine and fizz"]["share"])} of steak guests choose wine, '
+              f'close to the {pct(st_["Wine and fizz"]["rest"])} of everyone else.</p>')
+        if lean:
+            t7 += ('<p>A few leanings stand out, on smaller numbers: '
+                   + _and(f'{r["fam"].lower()} with {r["main"]} mains ({pct(r["share"])} against {pct(r["rest"])})' for r in lean[:3]) + '.</p>')
+        t7 += '<p>The dream drink is chosen for itself, not to go with the meal.</p>'
+        d7 = ('<li><b>Venues:</b> sell the drinks list on its own merits; a wine pairing will not carry it. Put a signature cocktail next to the steak, not just a red.</li>'
+              '<li><b>Suppliers:</b> cocktail ingredients sell across every kind of menu, steakhouse included; wine and beer ride on the occasion more than the dish.</li>'
+              '<li><b>Venues:</b> where there is a leaning (cocktails with Mexican food, beer with curry), make that pairing the default offer.</li>')
+        order = sorted(dk['grp'].items(), key=lambda kv: -next(iter(kv[1].values()))['n'])
+        rows7 = ''.join('<tr><td>' + g + f'</td><td>{next(iter(v.values()))["n"]}</td>' + ''.join(f'<td>{pct(v[f]["share"])}</td>' for f in FAMS) + '</tr>' for g, v in order)
+        rows7 += '<tr class="op-all"><td>All guests</td><td>' + f'{dk["n"]:,}</td>' + ''.join(f'<td>{pct(dk["base"][f])}</td>' for f in FAMS) + '</tr>'
+        c7 = _card('Dream drink by dream main', 'Share of guests choosing each kind of alcoholic or alcohol-free drink, by the food group of their main.',
+                   '<div class="op-tab"><table><thead><tr><th>Main</th><th>Guests</th><th>Cocktails</th><th>Wine and fizz</th><th>Beer and cider</th><th>Spirits</th><th>Alcohol-free</th></tr></thead><tbody>'
+                   + rows7 + '</tbody></table></div>',
+                   'Source: the Responses sheet. The alcoholic drink question since 23 August 2026, and before that the single drink question where the answer was an alcoholic or alcohol-free drink; '
+                   'guests who chose a soft drink on the single question are left out. Mains with 30 or more such guests.')
+        finding(7, 'with-drinks', 'With the meal', dk['title'], t7, d7, c7)
+
     # how solid
     hq = H['quarters']
     hb = ('<div class="op-health" id="solid"><h3 class="iv-h3">How solid is this?</h3><ul>'
@@ -442,12 +496,21 @@ def section(O, chap):
           + ('<li>Pairings and the trade split read each guest&rsquo;s whole answer from the Responses sheet. Many pairs are tested at once, so a pairing is only reported at p &lt; 0.01.</li>' if O.get('mp') else '')
           + '</ul>'
           + '<p>More on the method and outside checks: <a href="/analysis/trust">Can we trust it?</a></p></div>')
-    sub = ('A consultant&rsquo;s read of the same answers: not what is popular, but where demand is not yet met. Six findings, each with what a venue, a supplier '
+    sub = ('A consultant&rsquo;s read of the same answers: not what is popular, but where demand is not yet met. Seven findings, each with what a venue, a supplier '
            'or a foodie can do about it, then how solid the evidence is.')
-    return chap(4, 'Where are the openings?', headline(O), sub, ''.join(body) + hb, 'openings', part='Question four')
+    fl = findings(O)
+    glance = ('<ol class="op-glance">' + ''.join(
+        f'<li><a href="#{x["id"]}"><span>{i}</span><b>{x["t"]}</b><em>{re.sub(r"<[^>]+>", "", x["s"])}</em></a></li>' for i, x in enumerate(fl, 1))
+        + '</ol>')
+    return chap(4, 'Where are the openings?', headline(O), sub, glance + ''.join(body) + hb, 'openings', part='Question four')
 
 
-CSS = ('.op-f{border-top:1px solid var(--line,#ddd);padding:28px 0 8px;margin-top:8px}'
+CSS = ('.op-glance{list-style:none;margin:18px 0 8px;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px}'
+       '.op-glance a{display:block;height:100%;padding:14px 16px;background:#fff;border:1px solid var(--line,#ddd);border-top:3px solid var(--gold,#e5b80b);border-radius:4px;text-decoration:none;color:inherit}'
+       '.op-glance a:hover{border-color:var(--navy,#1d2b53)}.op-glance span{font:700 12px/1 var(--sans,inherit);color:var(--muted,#666)}'
+       '.op-glance b{display:block;margin:6px 0 4px;font-size:16px;line-height:1.3}.op-glance em{display:block;font-style:normal;font-size:13px;line-height:1.45;color:var(--muted,#555)}'
+       '.op-f{scroll-margin-top:120px}'
+       '.op-f{border-top:1px solid var(--line,#ddd);padding:28px 0 8px;margin-top:8px}'
        '.op-k{font:700 12px/1 var(--sans,inherit);letter-spacing:.08em;text-transform:uppercase;color:var(--muted,#666);display:flex;align-items:center;gap:10px;margin:0 0 6px}'
        '.op-k span{display:inline-grid;place-items:center;width:24px;height:24px;border-radius:50%;background:var(--gold,#e5b80b);color:var(--ink,#111);font-size:12px;letter-spacing:0}'
        '.op-f h3.iv-h3{margin:0 0 10px;font-size:clamp(20px,2.4vw,26px)}'
@@ -456,7 +519,7 @@ CSS = ('.op-f{border-top:1px solid var(--line,#ddd);padding:28px 0 8px;margin-to
        '.op-do>b{display:block;font-size:12px;letter-spacing:.08em;text-transform:uppercase;margin-bottom:6px}.op-do ul{margin:0;padding-left:18px}.op-do li{margin:4px 0}'
        '.op-card{max-width:900px}.op-src{font-size:12px;color:var(--muted,#666);margin:10px 0 0}'
        '.op-tab{overflow-x:auto}.op-tab table{border-collapse:collapse;width:100%;font-size:14px}.op-tab th,.op-tab td{text-align:left;padding:7px 10px;border-bottom:1px solid var(--line,#e5e5e5);white-space:nowrap}'
-       '.op-tab th{font-size:12px;text-transform:uppercase;letter-spacing:.04em;color:var(--muted,#666)}.op-tab td:nth-child(n+2){font-variant-numeric:tabular-nums}'
+       '.op-all td{font-weight:700;border-top:2px solid var(--ink,#111)}.op-tab th{font-size:12px;text-transform:uppercase;letter-spacing:.04em;color:var(--muted,#666)}.op-tab td:nth-child(n+2){font-variant-numeric:tabular-nums}'
        '.op-pairs>div{display:grid;grid-template-columns:150px 1fr;gap:4px 12px;align-items:center;padding:6px 0;border-bottom:1px solid var(--line,#eee)}'
        '.op-pairs>div>span{grid-row:span 2;font-weight:600}.op-pairs p{margin:0;display:flex;align-items:center;gap:8px;font-size:13px}'
        '.op-pairs i{display:block;height:10px;border-radius:2px;flex:none;max-width:calc(100% - 96px)}.op-pairs p b{white-space:nowrap;flex:none}'
