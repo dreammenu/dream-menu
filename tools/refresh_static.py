@@ -469,20 +469,31 @@ edit('onepager.html', [
 ])
 # briefing.html retired 13 Nov 2026: the partner briefing is the signed-in view of /analysis
 # partner.html is written by tools/build_partner.py
-edit('operators.html', [(r'(figures are from the live interviews to )[^,]+(, as shown)', rf'\g<1>{LAST_H}\g<2>')])
+edit('operators.html', [(r'(figures are from the live interviews to )[^,]+(, as shown)', rf'\g<1>{LAST_H}\g<2>'),
+                         # 6 Dec 2026: the bin-list counts, read live (said 111 for matcha against 118 everywhere else)
+                         (r'Matcha \(\d+ mentions\) and Dubai chocolate \(\d+\)', f"Matcha ({dict(P['extra']['bin']).get('Matcha', 0)} mentions) and Dubai chocolate ({dict(P['extra']['bin']).get('Dubai chocolate', 0)})")])
 edit('map.html', [(r"(dream-menu interviews to )[^.]+\. Venues mapped from (?:every )?interviews? to [^,]+,",
-                   rf"\g<1>{LAST_H}. Venues mapped from every interview to {LAST_H},")])
+                   rf"\g<1>{LAST_H}. Venues mapped from every interview to {LAST_H},"),
+                  # 6 Dec 2026: the headline's text before the script runs (and what search engines read) said 32
+                  (r'(<em id="hCountries">)\d+(</em>)', rf'\g<1>{M["countries"]}\g<2>')])
 for fn in glob.glob('*.html') + glob.glob('report/*.html'):
     edit(fn, [(r'(<span>Dream Menu, Glasgow\. Data to )[^.]+(\.</span>)', rf'\g<1>{LAST_H}\g<2>')], required=False)
 
 # ---------------------------------------------------------------- dm-fresh.js
+# 6 Dec 2026: the interview and venue "added" dates move only when the counts change; a rebuild without new
+# interviews used to stamp today's date ("Interviews to 23 Nov added 6 Dec") on data added on 4 Dec
+_fr = open('dm-fresh.js', encoding='utf-8').read()
+_m = re.search(r"interviews: \{ label: 'Dream Menu interviews', size: '([^']*)'.*?updated: '([^']*)'", _fr, re.S)
+_mv = re.search(r"venues: \{ label: 'Venues named by guests', size: '([^']*)'.*?updated: '([^']*)'", _fr, re.S)
+I_DAY = _m.group(2) if _m and _m.group(1) == f'{N_ALL} interviews' else TODAY
+V_DAY = _mv.group(2) if _mv and _mv.group(1) == f"{fmt(M['venues'])} venues, {fmt(M['pinned'])} pinned" else TODAY
 edit('dm-fresh.js', [
     (r"interviews: \{ label: 'Dream Menu interviews', size: '[^']*', from: '2025-09-01', to: '[^']*', updated: '[^']*',\s*note: '[^']*' \}",
-     f"interviews: {{ label: 'Dream Menu interviews', size: '{N_ALL} interviews', from: '2025-09-01', to: '{P['last']}', updated: '{TODAY}',\n"
-     f"      note: 'Dish categories refined 24 Oct 2026. Interviews to {LAST_S} added {dt.date.fromisoformat(TODAY).strftime('%-d %b')}.' }}"),
+     f"interviews: {{ label: 'Dream Menu interviews', size: '{N_ALL} interviews', from: '2025-09-01', to: '{P['last']}', updated: '{I_DAY}',\n"
+     f"      note: 'Dish categories refined 24 Oct 2026. Interviews to {LAST_S} added {dt.date.fromisoformat(I_DAY).strftime('%-d %b')}.' }}"),
     (r"venues: \{ label: 'Venues named by guests', size: '[^']*', from: '2025-09-01', to: '[^']*', updated: '[^']*',\s*note: '[^']*' \}",
-     f"venues: {{ label: 'Venues named by guests', size: '{fmt(M['venues'])} venues, {fmt(M['pinned'])} pinned', from: '2025-09-01', to: '{M['interviews_to']}', updated: '{TODAY}',\n"
-     f"      note: 'Addresses researched 22 Oct 2026; new venues added {dt.date.fromisoformat(TODAY).strftime('%-d %b')}.' }}"),
+     f"venues: {{ label: 'Venues named by guests', size: '{fmt(M['venues'])} venues, {fmt(M['pinned'])} pinned', from: '2025-09-01', to: '{M['interviews_to']}', updated: '{V_DAY}',\n"
+     f"      note: 'Addresses researched 22 Oct 2026; new venues added {dt.date.fromisoformat(V_DAY).strftime('%-d %b')}.' }}"),
     (r"analysis: \{ label: 'Dream Menu analysis', size: '([^']*)', to: '[^']*', updated: '[^']*' \}",
      rf"analysis: {{ label: 'Dream Menu analysis', size: '\1', to: '{P['last']}', updated: '{TODAY}' }}"),
 ])

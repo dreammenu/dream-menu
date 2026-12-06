@@ -92,7 +92,7 @@ except (OSError, StopIteration):
 # 6 Dec 2026: two figures from Question four (tools/data/openings.json, written by build_pages.py)
 try:
     _op = json.load(open('tools/data/openings.json', encoding='utf-8'))
-    FACTS.append((f'{_op["dessert_tie"]:.0f}%', f'of dream desserts come with a named venue, against {_op["starter_tie"]:.0f}% of starters: dessert is the course nobody owns'))
+    FACTS.append((f'{_op["dessert_tie"]:.1f}%', f'of dream desserts come with a named venue, against {_op["starter_tie"]:.1f}% of starters: dessert is the course nobody owns'))
     _pr = next((x for x in _op['findings'] if x['id'] == 'price'), None)
     if _pr:
         FACTS.append((_pr['t'].split(' costs ')[1].split(' ')[0], 'is what the dream menu (the top dish on each of four courses) costs at the venues guests name; ' + _pr['s'].replace('Against', 'against', 1).rstrip('.'),

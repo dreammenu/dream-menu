@@ -52,6 +52,7 @@ def cshare(m, city, co=None):
     return 100 * m / tot if tot else 0
 LAST = dt.date.fromisoformat(P['last'])
 LAST_H = f'{LAST.day} {LAST:%B %Y}'
+fmt = lambda n: f'{n:,}'
 TODAY = dt.date.today()
 TODAY_H = f'{TODAY.day} {TODAY:%B %Y}'
 N_ALL = P['n_all']
@@ -285,19 +286,32 @@ def r_night_out():
         ['Uber or private hire', 'Modelled £12 to £35', 'Surge pricing at closing time can add 50% to 100%'],
         ['ScotRail late train', 'About £16.80 Glasgow to Edinburgh return', f'Peak fares scrapped from 1 Sept 2025 ({L("https://www.timeout.com/uk/news/the-major-british-rail-operator-that-has-axed-all-peak-time-fares-090225", "Time Out")}); last departures around midnight'],
     ]) + sowhat('venues', 'The cheapest way home is now cheaper than one soft drink. The constraint is timing: the Subway closes early and the last trains leave around midnight, so late spend from suburban and Edinburgh visitors competes with the timetable.'))
-    ch5 = ('<div class="prose"><p>Two datasets sit behind this section: 962 community interviews and the operator survey from April 2026, as published in the Dream Menu Hospitality Intelligence Report 2026. All mentions are unprompted.</p></div>'
-           + '<div class="ex-pair"><div>' + ex('Soft drinks are the most-named dream drink, and classic cocktails rival beer', 'Dream-drink mentions in 962 interviews.',
-                hbar([('Soft and diet drinks', 143), ('Beer', 116), ('Margarita', 66), ('Martini', 64)], on={'Soft and diet drinks'}),
-                'Dream Menu Hospitality Intelligence Report 2026', (['Drink', 'Mentions'], [['Soft and diet drinks', 143], ['Beer', 116], ['Margarita', 66], ['Martini', 64]])) + '</div><div>'
+    # 6 Dec 2026: read live, so these figures match every other page (they were the 962-interview counts of an early
+    # edition, and had Dubai chocolate ahead of matcha, the reverse of the current bin list)
+    _dc = dict(SC['drink_card']['c']); _dn = SC['drink_card']['n']
+    _beer = _dc.get('Lager and beer', 0) + _dc.get('Guinness and stout', 0)
+    _cls = _dc.get('Margarita', 0) + _dc.get('Martini', 0)
+    _drk = [('Margarita', _dc.get('Margarita', 0)), ('Lager, beer and stout', _beer), ('House and other cocktails', _dc.get('House and other cocktails', 0)),
+            ('Whisky', _dc.get('Whisky', 0)), ('Coke and Diet Coke', _dc.get('Coke and Diet Coke', 0)), ('Martini', _dc.get('Martini', 0))]
+    _drk.sort(key=lambda x: -x[1])
+    _cb = SC['debates']['coke']['c']
+    _pi = lambda k, l: next((x for x in P['trends'][k]['all'] if (x.get('l') or x['c']) == l), {'n': 0})
+    _sea = next((g for g in P['trends']['s']['groups'] if g['c'] == 'Seafood'), {'n': 0})
+    _bin, _gp = P['extra']['bin'], dict(P['extra']['guilty'])
+    _pizza = _gp.get('Takeaway pizza', 0) + _gp.get("Domino's", 0)
+    ch5 = (f'<div class="prose"><p>Two datasets sit behind this section: all {fmt(P["n_all"])} community interviews to {LAST_H} and the operator survey from April 2026, as published in the Dream Menu Hospitality Intelligence Report 2026. All mentions are unprompted.</p></div>'
+           + '<div class="ex-pair"><div>' + ex(f'{_drk[0][0]} is the most-named dream drink, and classic cocktails outrank beer', f'Dream-drink mentions, {fmt(_dn)} answers.',
+                hbar(_drk, on={_drk[0][0]}),
+                'Dream Menu interviews', (['Drink', 'Mentions'], [[a, b] for a, b in _drk])) + '</div><div>'
            + ex('Food costs top the pressures; drink costs trail', 'Share of operators naming each pressure, April 2026.',
                 hbar(pressures, on={'Food input costs'}, alt={'Drink input costs'}, unit='%'),
                 'Dream Menu 2026 operator survey, as published in the 2026 report', (['Pressure', 'Share'], [[a, f'{b}%'] for a, b in pressures])) + '</div></div>'
            + '<ul class="prose">' + ''.join(f'<li style="margin-bottom:8px">{x}</li>' for x in [
-               '<b>Classic cocktails carry the premium end of the bill.</b> Margaritas (66) and martinis (64) together outrank beer (116), and these are the £10 to £13.50 drinks in the price grid.',
-               '<b>No and low is no longer the cheap option.</b> Irn Bru beats Coca-Cola 435 to 307, and at £3.80 a time in town a soft round costs real money.',
-               '<b>Diners spend on classics, not gimmicks.</b> Steak (251), seafood starters (303, scallops alone 99) and chips (240) lead; Dubai chocolate (124) and matcha (90) top the trends people want gone.',
+               f'<b>Classic cocktails carry the premium end of the bill.</b> Margaritas ({_dc.get("Margarita", 0)}) and martinis ({_dc.get("Martini", 0)}) together ({_cls}) outrank lager, beer and stout ({_beer}), and these are the £10 to £13.50 drinks in the price grid.',
+               f'<b>No and low is no longer the cheap option.</b> Irn-Bru beats Coca-Cola {_cb["Irn Bru"]} to {_cb["Coca Cola"]}, and at £3.80 a time in town a soft round costs real money.',
+               f'<b>Diners spend on classics, not gimmicks.</b> Steak ({_pi("m", "Steak")["n"]}), seafood starters ({_sea["n"]}, scallops alone {_pi("s", "Scallops")["n"]}) and chips ({_pi("d", "Chips and fries")["n"]}) lead; {_bin[0][0]} ({_bin[0][1]}) and {_bin[1][0]} ({_bin[1][1]}) top the trends people want gone.',
                '<b>The extras are what get cut.</b> 72% of operators report spend per head flat or falling; guests skip the starter, the second cocktail or the dessert.',
-               '<b>The late-night end is comfort food.</b> Pizza (141), kebab (36) and the chippy (23) dominate guilty pleasures; late-night dessert is a documented concept gap.',
+               f'<b>The late-night end is comfort food.</b> Pizza ({_pizza}, takeaway and Domino&rsquo;s), Super Noodles ({_gp.get("Super Noodles and Pot Noodles", 0)}) and the chippy ({_gp.get("Chippy chips with cheese and curry sauce", 0)}) lead the guilty pleasures; late-night dessert is a documented concept gap.',
            ]) + '</ul>')
     recs = [
         ('Lead sales calls with a "save the last spend" range', 'Ready-to-plate desserts in the most-named formats (ice cream 221, sticky toffee pudding 122, tiramisu 120) and batch-friendly cocktail serves: the two lines guests cut first.', 'High', 'Low', 'Quarter 1'),
@@ -322,13 +336,13 @@ def r_night_out():
                   ('market', 'Market context', 'A night out costs a third more than in 2022', 'Prices, rates and consumer worry are rising together; transport is the one line that has got cheaper.', ch2),
                   ('drink', 'Food and drink', 'Drink is the biggest and most elastic line', 'Where the money goes behind the bar and on the plate.', ch3),
                   ('transport', 'Transport', 'Getting home is cheap; getting home late is hard', 'A £2 night bus and a £20 solo taxi can sit either side of the same evening.', ch4),
-                  ('dream-menu', 'What Dream Menu adds', 'Guests are trading down inside the bill, not staying in', 'What 962 interviews and the operator survey say about where the money still goes.', ch5)],
+                  ('dream-menu', 'What Dream Menu adds', 'Guests are trading down inside the bill, not staying in', f'What {fmt(P["n_all"])} interviews and the operator survey say about where the money still goes.', ch5)],
         recs=recs, recs_lede='Seven ideas for Dunns, each linking a cost-of-night-out finding to a product, a sales conversation or joint content. Start with the four quick wins in the first quarter.',
         watch=[('Rates and wage costs', 'If the 2026/27 rates rise reaches bar prices faster than expected, the night-out total moves above £80 and the set-menu kits become more urgent.'),
                ('The £2 bus cap', 'The cap is why transport got cheaper. If it ends or narrows, the taxi line grows again and late spend suffers.'),
                ('Spend per head', 'A second operator survey showing spend per head recovering would shift the focus from protecting spend to growing it.'),
                ('Cocktail share', 'Cocktails are losing share of dream drinks (see No. 05). If that continues, weight the bar pack towards whisky and lager.')],
-        method_stats=[('962', 'interviews in the 2026 report'), ('54', 'operators in the 2026 report'), ('20+', 'published price sources'), ('3', 'modelled nights out')],
+        method_stats=[(fmt(P['n_all']), 'Dream Menu interviews'), ('54', 'operators in the 2026 report'), ('20+', 'published price sources'), ('3', 'modelled nights out')],
         method='<p>Glasgow price grids and personas are modelled, indicative figures, not a venue price survey. They start from published national and city benchmarks and apply typical Scottish venue-tier mark-ups. Dream Menu figures are exact counts from the 2026 report; the live archive now holds ' + f0(N_ALL) + ' interviews, which the other reports in the series use.</p>',
         sources='<p><b>Sources:</b> ' + ', '.join([L(NIQ, 'NielsenIQ'), L('https://www.morningadvertiser.co.uk/Article/2026/05/21/average-pint-price-rises-33-to-534-the-morning-advertiser-finds/', 'Morning Advertiser'), L('https://www.thedrinksbusiness.com/2026/03/guinness-prices-rise-across-the-uk/', 'The Drinks Business'), L('https://www.finder.com/uk/drinking-statistics', 'Finder'), L('https://www.thinkmoney.co.uk/blog/pints-up-33percent-to-pound534-as-pound10-pints-arrive-in-london-what-it-means-fo/', 'thinkmoney'), L('https://www.expatica.com/uk/cost-of-living/glasgow/', 'Expatica (Numbeo)'), L('https://expatistan.com/cost-of-living/comparison/sofia/glasgow', 'Expatistan'), L('https://cater.affino.com/news/scottish-pubs-to-be-hit-with-staggering-increases-to-business-rates', 'UKHospitality Scotland via Cater'), L('https://www.thespiritsbusiness.com/2023/12/young-adults-avoid-booze-on-nights-out/', 'The Spirits Business'), L('https://thinkmoney.co.uk/blog/a-night-in-numbers-how-to-budget-on-nights-out', 'thinkmoney budgeting'), L('https://confidentials.com/body/boozy-brits-spend-6500-a-year-on-nights-out', 'Confidentials'), L('https://www.firstbus.co.uk/greater-glasgow/tickets/ps2-fare-cap', 'First Bus'), L('https://prod.news.stv.tv/west-central/glasgow-taxi-fares-increase-proposed-as-drivers-call-for-higher-night-charges', 'STV'), L('https://www.timeout.com/uk/news/the-major-british-rail-operator-that-has-axed-all-peak-time-fares-090225', 'Time Out')]) + '.</p>',
         card=('£74', 'a typical Glasgow night out, per head'),
@@ -535,10 +549,13 @@ def r_drinks():
                 small_multiples([('Cocktails', ck['share'][:5], 'k2'), ('Spirits', sp['share'][:5], 'k1'), ('Beer and cider', bc['share'][:5], 'k1'), ('Whisky', wh['share'][:5], 'k1')], q5, faded={i for i in faded('a') if i < 5}),
                 DM_SRC, (['Quarter'] + q5, [[n] + [f'{v}%' for v in it['share'][:5]] for n, it in (('Cocktails', ck), ('Spirits', sp), ('Beer and cider', bc), ('Whisky', wh))]))
            + sowhat('a drinks range', f'Cocktails are still the biggest group ({f1(ck["late"])}% recently) but the long house list is the casualty. Whisky ({f1(wh["early"])}% to {f1(wh["late"])}%) and lager ({f1(lg_["early"])}% to {f1(lg_["late"])}%) are the clear gainers.'))
+    # 6 Dec 2026: "Scottish tap water" counts as tap, as on /eat and State of the Menu (tap read 30% here, 35% there)
+    water = dict(water, c=dict(water['c']))
+    water['c']['Tap'] = water['c'].get('Tap', 0) + water['c'].pop('Scottish tap water', 0)
     ch2 = (ex('Irn Bru wins the round; coffee beats tea more than two to one', 'The debates every interview ends with. Hover a segment for the count.',
               stack([('Irn Bru or Coca-Cola?', f'{f0(coke["n"])} answering', deb(coke, [('Irn Bru', 'k1'), ('Coca Cola', 'k2'), ('Neither', 'k0')])),
                      ('Coffee or tea?', f'{f0(tea["n"])} answering', deb(tea, [('Coffee', 'k1'), ('Tea', 'k2'), ('Neither', 'k0')])),
-                     ('Still, sparkling or tap?', f'{f0(water["n"])} answering', deb(water, [('Still', 'k1'), ('Sparkling', 'k2'), ('Tap', 'k3'), ('Scottish tap water', 'k0')])),
+                     ('Still, sparkling or tap?', f'{f0(water["n"])} answering', deb(water, [('Still', 'k1'), ('Sparkling', 'k2'), ('Tap', 'k3')])),
                      ('Pineapple on pizza?', f'{f0(pine["n"])} answering', deb(pine, [('Yes', 'k1'), ('No', 'k2')]))],
                     [], named=True),
               DM_SRC, (['Question', 'Answer', 'Count'], [[q, k, v] for q, d in (('Irn Bru or Coke', coke), ('Coffee or tea', tea), ('Water', water), ('Pineapple', pine)) for k, v in d['c'].items()]))

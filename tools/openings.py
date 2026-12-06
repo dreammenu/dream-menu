@@ -105,6 +105,18 @@ def compute():
             dishes.append(dict(k=k, l=l, slug=None, share=c['pct'], ans=c['n'], vm=vm, nv=len(vs),
                                tie=DT[l]['p'] if l in DT else min(100.0, 100 * vm / c['n']), lead=vs[0][1]['n'], lead_c=vs[0][1]['c'] or vs[0][1].get('co') or '',
                                lead_s=100 * vs[0][0] / vm, glt=glt, gl_lead=gl[0][1]['n'] if gl else '', gl_s=100 * gl[0][0] / glt if glt else 0))
+    # by city (6 Dec 2026): who owns each favourite in Glasgow and in Edinburgh, from 8 venue mentions in that city
+    city = {}
+    for cname in ('Glasgow', 'Edinburgh'):
+        rows = []
+        for d in sorted(dishes, key=lambda x: -x['ans'])[:16]:
+            k_ = next(c for c in PD['trends'][d['k']]['all'] if (c.get('l') or c['c']) == d['l'])['c']
+            vs = [(n, v) for n, v in venues_for(k_, limit=999) if v['c'] == cname]
+            T = sum(n for n, _ in vs)
+            if T >= 8:
+                rows.append(dict(l=d['l'], T=T, nv=len(vs), lead=vs[0][1]['n'], s=100 * vs[0][0] / T))
+        city[cname] = rows
+    out['city'] = city
     for d in dishes:
         # an open field: lots of dreamers, few of them naming a place, and no venue holding the ones who do
         d['open'] = d['ans'] * (1 - d['tie'] / 100) * (1 - d['lead_s'] / 100)
@@ -193,8 +205,8 @@ def findings(O):
     stp = next((d for d in O['dishes'] if d['l'] == 'Sticky toffee pudding'), None)
     f = []
     f.append(dict(id='dessert', t='Dessert is the course nobody owns',
-                  s=f"{pct(tc['s']['p'])} of dream starters name a venue, only {pct(tc['p']['p'])} of desserts. "
-                    + (f"{stp['ans']} guests dream of sticky toffee pudding; {pct(stp['tie'])} say where." if stp else '')))
+                  s=f"{pct(tc['s']['p'], 1)} of dream starters name a venue, only {pct(tc['p']['p'], 1)} of desserts. "
+                    + (f"{stp['ans']} guests dream of sticky toffee pudding; {pct(stp['tie'], 1)} say where." if stp else '')))
     sc = O['owned'][0] if O['owned'] else None
     st_ = next((d for d in O['dishes'] if d['l'] == 'Steak'), None)
     f.append(dict(id='owners', t='Only one favourite has a clear owner' if len(O['owned']) == 1 else f"{len(O['owned'])} favourites have a clear owner",
@@ -242,8 +254,8 @@ def _drinks(O):
         return None
     lean = sorted((r for r in dr['rows'] if r['level'] == 'group' and r['p'] < 0.05 and r['share'] > r['rest']), key=lambda r: r['p'])
     t = 'The drink ignores the dish'
-    line = (f"Steak guests choose a cocktail as their dream drink as often as anyone ({pct(st_['Cocktails']['share'])} against {pct(st_['Cocktails']['rest'])}); "
-            f"{pct(st_['Wine and fizz']['share'])} choose wine.")
+    line = (f"Steak guests choose a cocktail as their dream drink as often as anyone ({pct(st_['Cocktails']['share'], 1)} against {pct(st_['Cocktails']['rest'], 1)}); "
+            f"{pct(st_['Wine and fizz']['share'], 1)} choose wine.")
     return dict(title=t, line=line, grp=grp, lead=lead, steak=st_, lean=lean, n=dr['n'], base=dr['base'])
 
 
@@ -267,7 +279,7 @@ def _sea_line(MP, sea_pasta):
     best = max(ups, key=lambda p: p['n'])
     seq = sorted(ups, key=lambda p: -p['lift'])
     t = (f'<p>Seafood is the most-chosen starter group, and it shapes what follows. Guests who start with seafood pick a seafood main {best["lift"]:.1f} times as often as chance '
-         f'({pct(best["within"], 1)} against {pct(best["base"], 1)})' if best['b'] == 'Seafood' else f'<p>Guests who start with seafood pick {best["b"].lower()} {best["lift"]:.1f} times as often as chance')
+         f'({pct(best["within"], 1)} against {pct(best["base"], 1)} of all guests who named both courses)' if best['b'] == 'Seafood' else f'<p>Guests who start with seafood pick {best["b"].lower()} {best["lift"]:.1f} times as often as chance')
     other = [p for p in seq if p is not best]
     if other:
         t += f', and {other[0]["b"].lower()} {other[0]["lift"]:.1f} times'
@@ -287,7 +299,7 @@ def _pairs(O):
         return None
     a = max(mp, key=lambda p: p['n'])
     t = f"{a['a']} guests finish on {a['b'].lower()}"
-    line = f"{pct(a['within'], 1)} of guests who choose {a['a'].lower()} pick {a['b'].lower()} for dessert, against {pct(a['base'], 1)} of everyone"
+    line = f"{pct(a['within'], 1)} of guests who choose {a['a'].lower()} pick {a['b'].lower()} for dessert, against {pct(a['base'], 1)} of all guests who named both courses"
     if md:
         b = max(md, key=lambda p: p['n'])
         line += f"; {b['b'].lower()} is their side {b['lift']:.1f} times as often as chance."
@@ -326,11 +338,11 @@ def section(O, chap):
                     f'<div class="op-txt">{text}</div><div class="op-do"><b>What to do</b><ul>{do}</ul></div>{chart}</div>')
 
     # 1. dessert
-    t1 = (f'<p>Half of all dream starters and mains come with a place attached: {pct(tc["s"]["p"])} of starter answers and {pct(tc["m"]["p"])} of main answers name a venue. '
-          f'Sides drop to {pct(tc["d"]["p"])} and desserts to {pct(tc["p"]["p"])}. Guests love dessert in general, but few can say where theirs comes from.</p>'
-          + (f'<p>Sticky toffee pudding is the clearest case. {stp["ans"]} guests named it as their dream dessert, the second most of any, yet only {pct(stp["tie"])} said where, '
+    t1 = (f'<p>Half of all dream starters and mains come with a place attached: {pct(tc["s"]["p"], 1)} of starter answers and {pct(tc["m"]["p"], 1)} of main answers name a venue. '
+          f'Sides drop to {pct(tc["d"]["p"], 1)} and desserts to {pct(tc["p"]["p"], 1)}. Guests love dessert in general, but few can say where theirs comes from.</p>'
+          + (f'<p>Sticky toffee pudding is the clearest case. {stp["ans"]} guests named it as their dream dessert, the second most of any, yet only {pct(stp["tie"], 1)} said where, '
              f'and the most-named venue holds {pct(stp["lead_s"])} of those few. ' if stp else '')
-          + (f'Tiramisu, the top dessert, is tied to a venue {pct(tir["tie"])} of the time.</p>' if tir else '</p>')
+          + (f'Tiramisu, the top dessert, is tied to a venue {pct(tir["tie"], 1)} of the time.</p>' if tir else '</p>')
           + f'<p>The menus explain part of it. For {M["no_dessert"]} of the {M["n"]} menus we read, there was no dessert list we could find or read online: '
             f'some keep desserts on a separate card or as a picture, which a guest searching on a phone cannot read either. '
             f'Those that do list desserts print a median of {M["lines"]["p"]:.0f}, against {M["lines"]["m"]:.0f} mains.</p>')
@@ -338,7 +350,7 @@ def section(O, chap):
           '<li><b>Suppliers:</b> sell dessert as a range with a story (one signature, one classic, one light), not as a freezer line.</li>'
           '<li><b>Foodies:</b> the <a href="/trends/sticky-toffee-pudding">sticky toffee pudding</a> and <a href="/trends/tiramisu">tiramisu</a> pages list where guests do go.</li>')
     c1 = _card('Dream answers that name a venue, by course', f'Share of each course&rsquo;s answers that came with a named venue.',
-               _bars([(COURSE[k].capitalize() + 's', tc[k]['p']) for k in 'smdp'], 100),
+               _bars([(COURSE[k].capitalize() + 's', tc[k]['p']) for k in 'smdp'], 100, fmt=lambda v: pct(v, 1)),
                f'{src_v} Answers per course: ' + ', '.join(f'{COURSE[k]}s {tc[k]["n"]:,}' for k in 'smdp') + '.')
     finding(1, 'dessert', 'The unclaimed course', 'Dessert is the course nobody owns', t1, d1, c1)
 
@@ -360,6 +372,21 @@ def section(O, chap):
                '<div class="op-tab"><table><thead><tr><th>Dish</th><th>Guests</th><th>Name a venue</th><th>Venues named</th><th>Leading venue</th><th>Its share</th></tr></thead>'
                f'<tbody>{rows}</tbody></table></div>',
                f'{src_v} A dish answered on more than one course counts its venues once. Leading share = the venue&rsquo;s share of all venue mentions for the dish.')
+    cty = O.get('city') or {}
+    if cty.get('Glasgow') and cty.get('Edinburgh'):
+        def _cl(c):
+            own = sorted([r for r in cty[c] if r['s'] >= 20 and r['T'] >= 12], key=lambda r: -r['T'])
+            opn = [r for r in cty[c] if r['s'] < 20]
+            t = f'In {c}, ' + (_and(f'{E(r["lead"])} holds {r["l"].lower()} ({pct(r["s"])})' for r in own[:3]) if own else 'no venue holds a fifth of the mentions for any favourite')
+            if opn:
+                t += f'; {_and(r["l"].lower() for r in sorted(opn, key=lambda r: -r["T"])[:3])} are still open'
+            return t + '.'
+        t2 += '<p>' + ' '.join(_cl(c) for c in ('Glasgow', 'Edinburgh')) + '</p>'
+        crow = lambda c: ''.join(f'<tr><td>{r["l"]}</td><td>{r["T"]}</td><td>{r["nv"]}</td><td>{E(r["lead"])}</td><td>{pct(r["s"])}</td><td>{("Owned" if r["s"] >= 20 else "Open") + (" (few mentions)" if r["T"] < 12 else "")}</td></tr>' for r in cty[c])
+        c2 += _card('Who owns each favourite, city by city', 'The most-wanted dishes with at least 8 venue mentions in the city: how many places are named, the leader and its share.',
+                    ''.join(f'<h4 class="op-city">{c}</h4><div class="op-tab"><table><thead><tr><th>Dish</th><th>Mentions</th><th>Venues</th><th>Leader</th><th>Its share</th><th>Field</th></tr></thead><tbody>{crow(c)}</tbody></table></div>'
+                            for c in ('Glasgow', 'Edinburgh')),
+                    f'{src_v} Owned: one venue holds a fifth or more of the dish&rsquo;s mentions in that city.')
     finding(2, 'owners', 'Signature dishes', 'Only one favourite has a clear owner' if len(O['owned']) == 1 else f'{len(O["owned"])} favourites have a clear owner', t2, d2, c2)
 
     # 3. comfort against dream
@@ -440,7 +467,7 @@ def section(O, chap):
         sm_g = MP['pairs']['sm']['group']['pairs']
         sea_pasta = next((p for p in sm_g if p['a'] == 'Seafood' and p['b'] == 'Pasta and Italian'), None)
         t6 = (f'<p>Every guest names a whole menu, so we can see which dishes travel together. Steak is the clearest case. {pct(stp["within"], 1)} of the {stp["na"]} guests whose dream main is '
-              f'{stp["a"].lower()} finish with {stp["b"].lower()}, against {pct(stp["base"], 1)} of everyone'
+              f'{stp["a"].lower()} finish with {stp["b"].lower()}, against {pct(stp["base"], 1)} of all guests who named both courses'
               + (f', and they pick {" and ".join(side_bits)} as their side far more than chance would give.' if side_bits else '.') + ' The steakhouse menu writes itself.</p>'
               + _sea_line(MP, sea_pasta)
               + (f' On smaller numbers, {piz["a"].lower()} guests pick {piz["b"].lower()} for dessert {piz["lift"]:.1f} times as often as everyone else ({piz["n"]} guests).' if piz else '')
@@ -453,7 +480,7 @@ def section(O, chap):
         rows6 = ''.join(f'<tr><td>{p["a"]}</td><td>{p["b"]}</td><td>{p["c"]}</td><td>{p["n"]}</td><td>{pct(p["within"], 1)}</td><td>{pct(p["base"], 1)}</td><td>{p["lift"]:.1f}&times;</td></tr>'
                         for p in sorted(prs, key=lambda p: -p['n']))
         c6 = _card('Dishes guests put together', 'Pairings that turn up far more often than chance (p &lt; 0.01), from guests who answered both courses.',
-                   '<div class="op-tab"><table><thead><tr><th>If they choose</th><th>They also choose</th><th>Courses</th><th>Guests</th><th>Of them</th><th>Of everyone</th><th>Lift</th></tr></thead><tbody>'
+                   '<div class="op-tab"><table><thead><tr><th>If they choose</th><th>They also choose</th><th>Courses</th><th>Guests</th><th>Of them</th><th>Of all who named both</th><th>Lift</th></tr></thead><tbody>'
                    + rows6 + '</tbody></table></div>',
                    f'Source: the Responses sheet, {MP["pairs"]["mp"]["dish"]["n"]:,} guests with a main and a dessert, recoded as the published shares. Many pairs are tested at once, '
                    'so only those at p &lt; 0.01 are shown; pairs with fewer than 20 guests are a lead, not a rule.')
@@ -466,18 +493,18 @@ def section(O, chap):
         lean = dk['lean']
         t7 = (f'<p>We also asked {dk["n"]:,} of these guests for their dream alcoholic drink, or an alcohol-free one. You might expect the drink to follow the food: wine with steak, '
               f'beer with curry. Mostly it does not. Cocktails are the first choice with {"every" if dk["lead"] else "almost every"} kind of main, and steak guests choose one '
-              f'as often as anyone ({pct(st_["Cocktails"]["share"])} against {pct(st_["Cocktails"]["rest"])}). Only {pct(st_["Wine and fizz"]["share"])} of steak guests choose wine, '
-              f'close to the {pct(st_["Wine and fizz"]["rest"])} of everyone else.</p>')
+              f'as often as anyone ({pct(st_["Cocktails"]["share"], 1)} against {pct(st_["Cocktails"]["rest"], 1)}). Only {pct(st_["Wine and fizz"]["share"], 1)} of steak guests choose wine, '
+              f'close to the {pct(st_["Wine and fizz"]["rest"], 1)} of everyone else.</p>')
         if lean:
             t7 += ('<p>A few leanings stand out, on smaller numbers: '
-                   + _and(f'{r["fam"].lower()} with {r["main"]} mains ({pct(r["share"])} against {pct(r["rest"])})' for r in lean[:3]) + '.</p>')
+                   + _and(f'{r["fam"].lower()} with {r["main"]} mains ({pct(r["share"], 1)} against {pct(r["rest"], 1)})' for r in lean[:3]) + '.</p>')
         t7 += '<p>The dream drink is chosen for itself, not to go with the meal.</p>'
         d7 = ('<li><b>Venues:</b> sell the drinks list on its own merits; a wine pairing will not carry it. Put a signature cocktail next to the steak, not just a red.</li>'
               '<li><b>Suppliers:</b> cocktail ingredients sell across every kind of menu, steakhouse included; wine and beer ride on the occasion more than the dish.</li>'
               '<li><b>Venues:</b> where there is a leaning (cocktails with Mexican food, beer with curry), make that pairing the default offer.</li>')
         order = sorted(dk['grp'].items(), key=lambda kv: -next(iter(kv[1].values()))['n'])
-        rows7 = ''.join('<tr><td>' + g + f'</td><td>{next(iter(v.values()))["n"]}</td>' + ''.join(f'<td>{pct(v[f]["share"])}</td>' for f in FAMS) + '</tr>' for g, v in order)
-        rows7 += '<tr class="op-all"><td>All guests</td><td>' + f'{dk["n"]:,}</td>' + ''.join(f'<td>{pct(dk["base"][f])}</td>' for f in FAMS) + '</tr>'
+        rows7 = ''.join('<tr><td>' + g + f'</td><td>{next(iter(v.values()))["n"]}</td>' + ''.join(f'<td>{pct(v[f]["share"], 1)}</td>' for f in FAMS) + '</tr>' for g, v in order)
+        rows7 += '<tr class="op-all"><td>All guests</td><td>' + f'{dk["n"]:,}</td>' + ''.join(f'<td>{pct(dk["base"][f], 1)}</td>' for f in FAMS) + '</tr>'
         c7 = _card('Dream drink by dream main', 'Share of guests choosing each kind of alcoholic or alcohol-free drink, by the food group of their main.',
                    '<div class="op-tab"><table><thead><tr><th>Main</th><th>Guests</th><th>Cocktails</th><th>Wine and fizz</th><th>Beer and cider</th><th>Spirits</th><th>Alcohol-free</th></tr></thead><tbody>'
                    + rows7 + '</tbody></table></div>',
@@ -519,7 +546,7 @@ CSS = ('.op-glance{list-style:none;margin:18px 0 8px;padding:0;display:grid;grid
        '.op-do>b{display:block;font-size:12px;letter-spacing:.08em;text-transform:uppercase;margin-bottom:6px}.op-do ul{margin:0;padding-left:18px}.op-do li{margin:4px 0}'
        '.op-card{max-width:900px}.op-src{font-size:12px;color:var(--muted,#666);margin:10px 0 0}'
        '.op-tab{overflow-x:auto}.op-tab table{border-collapse:collapse;width:100%;font-size:14px}.op-tab th,.op-tab td{text-align:left;padding:7px 10px;border-bottom:1px solid var(--line,#e5e5e5);white-space:nowrap}'
-       '.op-all td{font-weight:700;border-top:2px solid var(--ink,#111)}.op-tab th{font-size:12px;text-transform:uppercase;letter-spacing:.04em;color:var(--muted,#666)}.op-tab td:nth-child(n+2){font-variant-numeric:tabular-nums}'
+       '.op-city{margin:14px 0 4px;font-size:15px}.op-all td{font-weight:700;border-top:2px solid var(--ink,#111)}.op-tab th{font-size:12px;text-transform:uppercase;letter-spacing:.04em;color:var(--muted,#666)}.op-tab td:nth-child(n+2){font-variant-numeric:tabular-nums}'
        '.op-pairs>div{display:grid;grid-template-columns:150px 1fr;gap:4px 12px;align-items:center;padding:6px 0;border-bottom:1px solid var(--line,#eee)}'
        '.op-pairs>div>span{grid-row:span 2;font-weight:600}.op-pairs p{margin:0;display:flex;align-items:center;gap:8px;font-size:13px}'
        '.op-pairs i{display:block;height:10px;border-radius:2px;flex:none;max-width:calc(100% - 96px)}.op-pairs p b{white-space:nowrap;flex:none}'

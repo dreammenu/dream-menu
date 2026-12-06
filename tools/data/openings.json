@@ -5,7 +5,7 @@
   {
    "id": "dessert",
    "t": "Dessert is the course nobody owns",
-   "s": "50% of dream starters name a venue, only 34% of desserts. 137 guests dream of sticky toffee pudding; 24% say where."
+   "s": "49.8% of dream starters name a venue, only 34.5% of desserts. 137 guests dream of sticky toffee pudding; 24.1% say where."
   },
   {
    "id": "owners",
@@ -30,12 +30,12 @@
   {
    "id": "pairs",
    "t": "Steak guests finish on sticky toffee pudding",
-   "s": "16.8% of guests who choose steak pick sticky toffee pudding for dessert, against 11.3% of everyone; mac and cheese is their side 1.9 times as often as chance."
+   "s": "16.8% of guests who choose steak pick sticky toffee pudding for dessert, against 11.3% of all guests who named both courses; mac and cheese is their side 1.9 times as often as chance."
   },
   {
    "id": "with-drinks",
    "t": "The drink ignores the dish",
-   "s": "Steak guests choose a cocktail as their dream drink as often as anyone (53% against 54%); 22% choose wine."
+   "s": "Steak guests choose a cocktail as their dream drink as often as anyone (53.1% against 54.5%); 21.6% choose wine."
   }
  ],
  "dessert_tie": 34.5,

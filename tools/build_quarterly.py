@@ -10,10 +10,12 @@
 Public headlines only: no quarterly risers or fallers (Heads of Terms 3.3 and 3.4).
 Run after refresh_static.py:  python3 tools/build_quarterly.py && python3 tools/build_nav.py
 """
-import datetime as dt, glob, html, json, os, re
+import datetime as dt, glob, html, json, os, re, sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 os.chdir(ROOT)
+sys.path.insert(0, os.path.join(ROOT, 'tools'))
+from build_hubs import ico   # the site's line icons (6 Dec 2026)
 
 
 def load(fn, var):
@@ -100,7 +102,7 @@ for k, l, what in (('s', 'Soup', 'starter'), ('m', 'Pasta', 'main'), ('m', 'Nood
     if not it:
         continue
     rk = 1 + sum(1 for x in P['trends'][k]['cats'] if x['n'] > it['n'])
-    mv = f', up from {it["early"]:.1f}% to {it["late"]:.1f}%' if it.get('sig') and it['move'] > 0 else ''
+    mv = f' overall; {it["early"]:.1f}% in late 2025, {it["late"]:.1f}% since April 2026' if it.get('sig') and it['move'] > 0 else ''
     tie = sum(1 for x in P['trends'][k]['cats'] if x['n'] == it['n']) > 1
     _rows.append(f'<li>{E(l)}: {"joint " if tie else ""}number {rk} {what}, {it["pct"]:.1f}%{mv}</li>')
 extra_cards = ('  <div class="card"><h2>Counted as one dish</h2><p class="pg-mut">This quarter every soup, every pasta shape and every noodle dish counts once, as guests think of them, and spritzes and fizz are counted together.</p>'
@@ -117,7 +119,7 @@ except (OSError, StopIteration):
     pass
 deb = SC['debates']
 tap = deb['water']['c']['Tap'] + deb['water']['c'].get('Scottish tap water', 0)
-pc = lambda a, b: f'{round(100 * a / b)}%'
+pc = lambda a, b: f'{100 * a / b:.1f}%'   # one decimal, as on /eat (6 Dec 2026)
 MK = {m['id']: m for m in D['markets']}
 # 6 Dec 2026: only cities where guests have named a venue (list-only towns made this "161 more cities and towns")
 _cities = sorted((m for m in D['markets'] if m['k'] == 'city' and m['mn'] > 0), key=lambda m: (-m['mn'], m['n']))
@@ -157,7 +159,9 @@ for c, a, pa, b, pb in menu:
     where = ''
     if o and c != 'Drink':
         where = (f'<b class="q-own y">{E(o["lead"])}</b>' if o['lead_s'] >= 20 else f'<span class="q-own n">Up for grabs</span> <small>{o["nv"]} places named</small>')
-    mrows += (f'<tr><td>{c}</td><td><b>{dish_link(a)}</b> {pa:.1f}%</td><td>{dish_link(b)} {pb:.1f}%</td>'
+    mx = max(m[2] for m in menu) or 1
+    gapbar = f'<span class="q-gap" aria-hidden="true"><i style="width:{100 * pa / mx:.1f}%"></i><i class="b" style="width:{100 * pb / mx:.1f}%"></i></span>'
+    mrows += (f'<tr><td>{c}</td><td><b>{dish_link(a)}</b> {pa:.1f}%{gapbar}</td><td>{dish_link(b)} {pb:.1f}%</td>'
               f'<td><span class="q-race {race[:5].lower()}">{race}</span> <small>{gap:.1f} pts</small></td><td>{where}</td></tr>')
 close = [c.lower() + 's' for c, a, pa, b, pb in menu if c != 'Drink' and pa - pb < 2]
 # the table in words, for readers who are not signed in (tables are partner data on the open copy, 28 Nov 2026)
@@ -198,8 +202,9 @@ if pasta:
 if FIND.get('trade'):
     pts.append(('Who is asking', FIND['trade']['t'], re.sub('<[^>]+>', '', FIND['trade']['s']),
                 'Test a new menu on guests, not just the kitchen team.', '/analysis/openings#trade'))
+_QI = {'Starters': 'menu', 'Desserts': 'star', 'The meal': 'chef', 'Drinks': 'glass', 'Mains': 'chart', 'Who is asking': 'hand'}
 pts_html = '<ol class="q-points">' + ''.join(
-    f'<li><span class="q-tag">{E(t)}</span><h3>{h}</h3><p>{b}</p><p class="q-do"><b>What to do</b> {d}</p><a class="q-more" href="{u}">The evidence &rarr;</a></li>'
+    f'<li>{ico(_QI.get(t, "bulb"))}<span class="q-tag">{E(t)}</span><h3>{h}</h3><p>{b}</p><p class="q-do"><b>What to do</b> {d}</p><a class="q-more" href="{u}">The evidence &rarr;</a></li>'
     for t, h, b, d, u in pts) + '</ol>'
 
 # 3. the meal guests build, and what it costs
@@ -212,7 +217,7 @@ if price or stp:
             + ''.join(f'<li><span>{c}</span><b>{dish_link(a)}</b></li>' for c, a, *_ in menu)
             + '</ol>'
             + (f'<p>Price the top dish on each food course at the venues guests name and the dream comes to <b>{E(price["t"].split(" costs ")[1].split(" ")[0])}</b>. {E(price["s"])}</p>' if price else '')
-            + (f'<p>The courses travel together: {pct1(stp["within"])} of guests whose main is {stp["a"].lower()} finish with {stp["b"].lower()}, against {pct1(stp["base"])} of everyone. '
+            + (f'<p>The courses travel together: {pct1(stp["within"])} of guests whose main is {stp["a"].lower()} finish with {stp["b"].lower()}, against {pct1(stp["base"])} of all guests who named both courses. '
                'And the drink is chosen for itself: cocktails lead with every kind of main.</p>' if stp else '')
             + '<p class="pg-mut"><a href="/analysis/openings">Where the openings are</a> · <a href="/my-dream-menu">Build your own</a></p></div>')
 

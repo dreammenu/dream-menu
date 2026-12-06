@@ -270,11 +270,11 @@ def pairs_card(d):
             small = ' <span class="pg-mut">(small numbers)</span>' if p['n'] < 12 else ''
             if p['a'] == d['l']:
                 out.append((p['n'], f'<li><a href="/trends/{slugify(p["b"])}">{E(p["b"])}</a> as the {cb}: {p["within"]:.1f}% of guests who choose {E(d["l"].lower())} as their {ca}, '
-                                    f'against {p["base"]:.1f}% of everyone ({p["lift"]:.1f}&times;){small}</li>'))
+                                    f'against {p["base"]:.1f}% of all guests who named both courses ({p["lift"]:.1f}&times;){small}</li>'))
             elif p['b'] == d['l']:
                 nb = p['base'] * N / 100
                 out.append((p['n'], f'<li><a href="/trends/{slugify(p["a"])}">{E(p["a"])}</a> as the {ca}: {p["within"]:.1f}% of guests who choose {E(p["a"].lower())} pick {E(d["l"].lower())} as their {cb}, '
-                                    f'against {p["base"]:.1f}% of everyone ({p["lift"]:.1f}&times;){small}</li>'))
+                                    f'against {p["base"]:.1f}% of all guests who named both courses ({p["lift"]:.1f}&times;){small}</li>'))
     if not out:
         return ''
     lis = ''.join(x for _, x in sorted(out, key=lambda x: -x[0]))

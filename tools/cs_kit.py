@@ -138,8 +138,9 @@ def stack(rows, legend, named=False):
         sp = []
         for name, v, k in segs:
             p = 100 * v / tot
-            txt = (f'{esc(name)} {p:.0f}%' if named and p >= 20 else f'{p:.0f}%') if p >= 9 else ''
-            sp.append(f'<span class="{k}" style="flex:{v} 1 0" tabindex="0" data-tip="{esc("<b>" + esc(name) + "</b><br>" + f"{p:.0f}% ({v:,})")}">{txt}</span>')
+            # one decimal, as every other page quotes these shares (6 Dec 2026)
+            txt = (f'{esc(name)} {p:.1f}%' if named and p >= 20 else f'{p:.1f}%') if p >= 9 else ''
+            sp.append(f'<span class="{k}" style="flex:{v} 1 0" tabindex="0" data-tip="{esc("<b>" + esc(name) + "</b><br>" + f"{p:.1f}% ({v:,})")}">{txt}</span>')
         out.append(f'<li><div class="l"><span>{esc(lab)}</span><small>{esc(note)}</small></div><div class="bar">{"".join(sp)}</div></li>')
     lg = '' if not legend else '<div class="ex-legend">' + ''.join(f'<span><i style="background:var(--{k.replace("k", "c") if k != "k0" else "cm"})"></i>{esc(t)}</span>' for t, k in legend) + '</div>'
     return lg + '<ul class="sb">' + ''.join(out) + '</ul>'
