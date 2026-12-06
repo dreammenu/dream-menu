@@ -1,0 +1,145 @@
+{
+ "built": "2026-11-23",
+ "headline": "Dessert is the course nobody owns, and most favourite dishes are still up for grabs",
+ "findings": [
+  {
+   "id": "dessert",
+   "t": "Dessert is the course nobody owns",
+   "s": "52% of dream starters name a venue, only 35% of desserts. 137 guests dream of sticky toffee pudding; 23% say where."
+  },
+  {
+   "id": "owners",
+   "t": "Only one favourite has a clear owner",
+   "s": "Crabshakk Finnieston takes 36% of venue mentions for scallops. Steak is spread over 63 venues; the leader has 10%."
+  },
+  {
+   "id": "comfort",
+   "t": "Comfort food and dream food are different dishes",
+   "s": "Pizza is a guilty pleasure for 8.5% but a dream main for 3.3%. Pasta crosses over: 11.0% dream of it."
+  },
+  {
+   "id": "price",
+   "t": "The dream menu costs £66.88 where guests eat",
+   "s": "Against £41.20 for four median-priced courses on the same menus. Steak is most of the gap."
+  },
+  {
+   "id": "trade",
+   "t": "Chefs dream of seafood; creators dream of chips",
+   "s": "Seafood is 12.4% of trade answers against 9.3% for creators; potatoes and fries 9.3% against 6.8%."
+  }
+ ],
+ "dessert_tie": 35.2,
+ "starter_tie": 51.7,
+ "no_dessert": 15,
+ "menus": 45,
+ "owners": [
+  {
+   "l": "Chips and fries",
+   "ans": 259,
+   "tie": 26,
+   "nv": 61,
+   "lead": "McDonald's",
+   "lead_c": "",
+   "lead_s": 4
+  },
+  {
+   "l": "Steak",
+   "ans": 228,
+   "tie": 47,
+   "nv": 63,
+   "lead": "Porter & Rye",
+   "lead_c": "Glasgow",
+   "lead_s": 10
+  },
+  {
+   "l": "Tiramisu",
+   "ans": 151,
+   "tie": 39,
+   "nv": 40,
+   "lead": "Sugo Pasta",
+   "lead_c": "Glasgow",
+   "lead_s": 12
+  },
+  {
+   "l": "Pasta",
+   "ans": 138,
+   "tie": 39,
+   "nv": 38,
+   "lead": "Sugo Pasta",
+   "lead_c": "Glasgow",
+   "lead_s": 15
+  },
+  {
+   "l": "Sticky toffee pudding",
+   "ans": 137,
+   "tie": 23,
+   "nv": 26,
+   "lead": "Hawksmoor Edinburgh",
+   "lead_c": "Edinburgh",
+   "lead_s": 13
+  },
+  {
+   "l": "Ice cream, gelato and sorbet",
+   "ans": 121,
+   "tie": 44,
+   "nv": 44,
+   "lead": "La Gelatessa",
+   "lead_c": "Glasgow",
+   "lead_s": 9
+  },
+  {
+   "l": "Green vegetables",
+   "ans": 98,
+   "tie": 28,
+   "nv": 25,
+   "lead": "Ka Pao",
+   "lead_c": "Glasgow",
+   "lead_s": 7
+  },
+  {
+   "l": "Scallops",
+   "ans": 96,
+   "tie": 61,
+   "nv": 34,
+   "lead": "Crabshakk Finnieston",
+   "lead_c": "Glasgow",
+   "lead_s": 36
+  },
+  {
+   "l": "Soup",
+   "ans": 82,
+   "tie": 33,
+   "nv": 26,
+   "lead": "Maison by Glaschu",
+   "lead_c": "Glasgow",
+   "lead_s": 7
+  },
+  {
+   "l": "Prawns and langoustines",
+   "ans": 80,
+   "tie": 49,
+   "nv": 35,
+   "lead": "Ka Pao",
+   "lead_c": "Glasgow",
+   "lead_s": 5
+  },
+  {
+   "l": "Cheesecake",
+   "ans": 79,
+   "tie": 25,
+   "nv": 20,
+   "lead": "Hawksmoor Edinburgh",
+   "lead_c": "Edinburgh",
+   "lead_s": 5
+  },
+  {
+   "l": "Noodles and ramen",
+   "ans": 71,
+   "tie": 48,
+   "nv": 23,
+   "lead": "Ramen Dayo",
+   "lead_c": "Glasgow",
+   "lead_s": 15
+  }
+ ]
+}

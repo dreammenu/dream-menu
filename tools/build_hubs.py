@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Writes the three hub pages (2 Dec 2026 restructure):
 
-  /findings  Trends and insights: the start page for the trade (this quarter, the five questions,
+  /findings  Trends and insights: the start page for the trade (this quarter, the six questions,
              dish trends, reports and briefings, the interest filter, tools and ways to work with us)
   /eat       Where to eat: the start page for foodies (map, dietary picks, most-named places, city and
              neighbourhood guides, the great debates, guilty pleasures and bin it, ways to join in)
@@ -154,6 +154,25 @@ def eat():
     main += sec('top', 'Most named', 'The places foodies <em>name most</em>',
         'Ranked by how many guests chose a dish there for their dream menu. Every venue has its own page with the dishes and the words guests used.',
         f'<ol class="rk hb-rk">{rows}</ol><p class="hb-foot"><a class="btn dark" href="/rankings">Full rankings</a> <a href="/rankings">By dish, course or city {ARR}</a></p>', alt=True)
+    # Who does each favourite best? (6 Dec 2026): the foodie side of Question four. A dish has a clear favourite when one
+    # venue holds a fifth or more of the venue mentions for it; otherwise it is still up for grabs.
+    try:
+        _ow = json.load(open('tools/data/openings.json', encoding='utf-8')).get('owners') or []
+    except (OSError, ValueError):
+        _ow = []
+    if _ow:
+        def _slug(l):
+            return re.sub(r'[^a-z0-9]+', '-', l.lower()).strip('-')
+        def _row(d):
+            clear = d['lead_s'] >= 20
+            where = f' <small>{E(d["lead_c"])}</small>' if d['lead_c'] and d['lead_c'] not in d['lead'] else ''
+            verdict = (f'<b class="ow-y">Clear favourite</b> {E(d["lead"])}{where} takes {d["lead_s"]}% of the mentions' if clear
+                       else f'<b class="ow-n">Up for grabs</b> {d["nv"]} places named; {E(d["lead"])}{where} leads with {d["lead_s"]}%')
+            return (f'<li><a href="/trends/{_slug(d["l"])}">{E(d["l"])}</a><span>{verdict}</span></li>')
+        main += sec('best', 'Who does it best', 'The favourite dishes, <em>and who owns them</em>',
+            'For each of the dishes guests want most: is there one place everyone names, or is it still up for grabs? Open a dish for every venue guests named.',
+            '<ul class="hb-own">' + ''.join(_row(d) for d in _ow[:10]) + '</ul>'
+            '<p class="hb-foot"><a href="/analysis/openings#owners">Why it matters to the people who run them ' + ARR + '</a></p>')
     main += sec('cities', 'City guides', 'Where foodies eat, <em>city by city</em>',
         'A guide opens once guests have named five places in a city. Glasgow and Edinburgh also have neighbourhood guides.',
         cgrid + f'<h3 class="hb-h3" id="areas">Neighbourhood guides</h3>{area_html}')
@@ -192,14 +211,25 @@ def findings():
             now.append(f'<li class="{"ext" if m.group(1) else ""}"><a href="{lk.group(1)}"><small>{tag.group(1) if tag else ""}</small><b>{h3.group(1)}</b>'
                        + (f'<span>{re.sub(r"<[^>]+>", "", do.group(1)).strip()}</span>' if do else '') + '</a></li>')
     n_rep = len(N.children('b9'))
-    q = [('chart', '1', 'What do guests want?', 'Every course ranked, the dish life cycle, the staples, and demand against what menus actually list.', '/analysis/demand'),
-         ('up', '2', 'What is changing?', 'How far each course has moved against chance, the risers and fallers, and the drinks baseline.', '/analysis/change'),
-         ('pin', '3', 'Where does it differ?', 'What each city names more than everywhere else, and where guests and the critics part ways.', '/analysis/cities'),
-         ('check', '4', 'Can we trust it?', 'Dream Menu against national polls, menu trackers and sales data, with every source named.', '/analysis/trust'),
-         ('bulb', '5', 'What should I do?', 'The evidence read for venues, suppliers, investors and press, one action at a time.', '/operators#evidence')]
-    qhtml = '<div class="hb-grid hb-5">' + ''.join(
-        f'<article class="hb-card hb-q">{ico(i)}<p class="hb-tag">Question {n}</p><h3><a href="{u}">{t}</a></h3><p>{d}</p><a class="hb-more" href="{u}" tabindex="-1" aria-hidden="true">Read it {ARR}</a></article>'
-        for i, n, t, d, u in q) + '</div>'
+    def _ans(slug):
+        """The answer each question page gives right now (its section headline), so the hub reads as the story."""
+        try:
+            h = open(f'analysis/{slug}.html', encoding='utf-8').read()
+            m = re.search(r'<h2 class="iv-title"[^>]*>(.*?)</h2>', h, re.S)
+            a = re.sub(r'<[^>]+>', '', m.group(1)).replace('&nbsp;', '').strip() if m else ''
+            return a if len(a) > 3 else ''
+        except OSError:
+            return ''
+    q = [('chart', '1', 'What do guests want?', 'Every course ranked, the dish life cycle, the staples, and demand against what menus actually list.', '/analysis/demand', _ans('demand')),
+         ('up', '2', 'What is changing?', 'How far each course has moved against chance, the risers and fallers, and the drinks baseline.', '/analysis/change', _ans('change')),
+         ('pin', '3', 'Where does it differ?', 'What each city names more than everywhere else, and where guests and the critics part ways.', '/analysis/cities', _ans('cities')),
+         ('bulb', '4', 'Where are the openings?', 'The dessert gap, favourite dishes nobody owns, comfort against dream, the price of a dream and who is asking.', '/analysis/openings', _ans('openings')),
+         ('check', '5', 'Can we trust it?', 'Dream Menu against national polls, menu trackers and sales data, with every source named.', '/analysis/trust', _ans('trust')),
+         ('hand', '6', 'What should I do?', 'The evidence read for venues, suppliers, investors and press, one action at a time.', '/operators#evidence', '')]
+    qhtml = '<div class="hb-grid hb-3">' + ''.join(
+        f'<article class="hb-card hb-q">{ico(i)}<p class="hb-tag">Question {n}</p><h3><a href="{u}">{t}</a></h3>'
+        + (f'<p class="hb-ans"><b>The answer:</b> {a}</p>' if a else '') + f'<p>{d}</p><a class="hb-more" href="{u}" tabindex="-1" aria-hidden="true">Read it {ARR}</a></article>'
+        for i, n, t, d, u, a in q) + '</div>'
     latest = sorted(glob.glob('quarterly/*.html'))[-1][:-5] if glob.glob('quarterly/*.html') else 'quarterly'
     main = hero('For the hospitality trade', 'Trends and insights, <em>straight from the table</em>',
                 f'What {N_ALL} chefs, creators and foodies want to eat and drink, where they go for it, and how it moves quarter by quarter. '
@@ -209,8 +239,8 @@ def findings():
         main += sec('brief', 'This quarter', 'This quarter <em>in brief</em>',
                     'The headline findings right now. Grey is an outside source, kept apart as a challenge to our own data.',
                     f'<ol class="hb-brief">{"".join(now)}</ol>')
-    main += sec('questions', 'The findings', 'Five questions, <em>answered in order</em>',
-                'Read them in order for the full story, or jump to the one you need. The text is free to read; partners also see the charts.',
+    main += sec('questions', 'The findings', 'Six questions, <em>answered in order</em>',
+                'Read them in order and they tell one story: what guests want, how it is moving, where it differs, where the gaps are, why you can trust it, and what to do. The text is free to read; partners also see the charts.',
                 qhtml + '<div class="hb-band">' + ico('menu') + '<div><h3><a href="/trends">Dish trends</a></h3><p>A page for every dish and drink we track: its share, where guests go for it, which markets name it most and whether it is rising.</p></div>'
                 '<form class="hb-search" role="search" action="/trends"><input type="search" data-search-input placeholder="Look up a dish: scallops, tiramisu, negroni&hellip;" aria-label="Look up a dish" autocomplete="off"></form></div>', alt=True)
     main += sec('forecast', 'Forecasts', 'What guests will order <em>next</em>',
@@ -332,6 +362,8 @@ CSS = """/* hubs */
 .hb-jump a{color:var(--muted);text-decoration:none;border-bottom:2px solid var(--gold)}
 .hb-jump a:hover{color:var(--ink)}
 .hb-grid{display:grid;gap:16px;margin-top:8px}
+.hb-own{list-style:none;margin:8px 0 0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:0 32px}.hb-own li{display:grid;grid-template-columns:170px 1fr;gap:12px;padding:10px 0;border-bottom:1px solid var(--line,#e5e5e5);font-size:15px}.hb-own li>a{font-weight:700}.hb-own small{color:var(--muted,#666)}.hb-own b{display:inline-block;font-size:11px;letter-spacing:.05em;text-transform:uppercase;padding:2px 7px;border-radius:3px;margin-right:6px}.ow-y{background:var(--navy,#1d2b53);color:#fff}.ow-n{background:var(--gold,#e5b80b);color:var(--ink,#111)}@media(max-width:860px){.hb-own{grid-template-columns:1fr}.hb-own li{grid-template-columns:1fr;gap:2px}}
+.hb-ans{font-size:15px;color:var(--ink,#111);border-left:3px solid var(--gold,#e5b80b);padding-left:10px;margin:6px 0 8px}.hb-ans b{font-size:12px;letter-spacing:.05em;text-transform:uppercase;display:block;color:var(--muted,#666)}
 .hb-2{grid-template-columns:repeat(2,1fr)}.hb-3{grid-template-columns:repeat(3,1fr)}.hb-4{grid-template-columns:repeat(4,1fr)}.hb-5{grid-template-columns:repeat(5,1fr)}
 @media (max-width:1100px){.hb-4,.hb-5{grid-template-columns:repeat(2,1fr)}}
 @media (max-width:760px){.hb-2,.hb-3,.hb-4,.hb-5{grid-template-columns:1fr}}

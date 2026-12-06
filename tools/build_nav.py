@@ -46,7 +46,7 @@ INTERESTS = [  # key, label, one line, item ids best first. Drives the "I'm inte
 ITAGS = {
  'h6': 'food drinks menu places sales',
  'h1': 'food drinks sales costs menu places', 'h2': 'places food drinks', 'h3': 'food drinks', 'h4': 'places', 'h5': 'places food', 'x1': 'about',
- 'f1': 'food drinks', 'f16': 'food drinks sales costs menu places', 'f17': 'places food', 'f18': 'places', 'f21': 'food drinks menu',
+ 'f1': 'food drinks', 'f16': 'food drinks sales costs menu places', 'f17': 'places food', 'f33': 'food menu sales costs places', 'f18': 'places', 'f21': 'food drinks menu',
  'f22': 'food drinks', 'f24': 'food menu sales', 'f25': 'drinks', 'f26': 'sales costs menu', 'f27': 'menu food costs',
  'f28': 'sales menu drinks food', 'f29': 'costs sales', 'f2': 'food menu', 'f4': 'drinks food', 'f5': 'food menu',
  'f6': 'places', 'f20': 'food drinks', 'f19': 'food drinks menu', 'f30': 'places', 'f7': 'places sales',
@@ -108,13 +108,13 @@ GROUPS = [  # key, label, landing page, one-line summary. Two pillars first (2 D
 # pages all list the same pages, with the same names, in the same order. Five sections.
 # Four sections (24 Nov 2026): no separate partner menu. The briefing sits with the findings, working with us and
 # the press kit with About; the rep sheet (venues to call) is reached from the briefing.
-SEC = {'analysis': ['h1', 'f24', 'f21', 'f17', 'f22', 'f19', 'h6', 'f20', 'r1', 'b9', 'b2'],
+SEC = {'analysis': ['h1', 'f24', 'f21', 'f17', 'f33', 'f22', 'f19', 'h6', 'f20', 'r1', 'b9', 'b2'],
        'trends': ['h2', 'f6', 'f30', 'f7', 'h3', 'f31', 'f9', 'f13', 'f15'],
        'venues': ['o30', 'o1', 'o8', 'o12', 'o13'],
        'about': ['a0', 'a1', 'a4', 'a2', 'x1', 'b1', 'a3']}
 # Each section is split into short labelled groups: the dropdown shows them as titled columns, a short page's tab bar
 # shows only its own group, and the footer uses the same titles. Each pillar opens with its overview hub (2 Dec 2026).
-SUB = {'analysis': [('The findings', ['h1', 'f24', 'f21', 'f17', 'f22', 'f19', 'h6']), ('Reports and briefings', ['f20', 'r1', 'b9', 'b2'])],
+SUB = {'analysis': [('The findings', ['h1', 'f24', 'f21', 'f17', 'f33', 'f22', 'f19', 'h6']), ('Reports and briefings', ['f20', 'r1', 'b9', 'b2'])],
        'trends': [('Find a place', ['h2', 'f6', 'f30', 'f7']), ('Play and join in', ['h3', 'f31', 'f9', 'f13', 'f15'])],
        'venues': [('Tools for your venue', ['o30', 'o1', 'o8']), ('Get a review or a badge', ['o12', 'o13'])],
        'about': [('About Dream Menu', ['a0', 'a1', 'a4', 'a2', 'x1']), ('Work with us', ['b1', 'a3'])]}
@@ -138,7 +138,7 @@ PLACE = {'f1': 'trends', 'f19': 'analysis', 'f9': 'trends', 'f31': 'trends', 'f1
          'a0': 'about', 'a1': 'about', 'a3': 'about', 'a2': 'about', 'a4': 'about', 'f15': 'trends'}
 MENU = [i for g in SEC.values() for i in g]
 RETITLE = {'h1': 'Overview', 'h2': 'Overview', 'f22': 'Benchmarks: can we trust it?', 'b7': 'Venues to call', 'f24': 'Demand by course',
-           'f21': 'Rising and falling dishes', 'f17': 'City by city differences', 'h6': 'Forecasts to 2031',
+           'f21': 'Rising and falling dishes', 'f17': 'City by city differences', 'f33': 'Openings for venues and suppliers', 'h6': 'Forecasts to 2031',
            'o13': 'Venue badge', 'r0': 'All reports', 'f1': 'The dream menu', 'r1': 'Report 2026 (annual)', 'b2': 'Partner briefing',
            'b1': 'Ways to work with us', 'f16': 'The analysis', 'b9': 'Insight Series (16 reports)', 'f19': 'Dish-by-dish trends',
            'f20': 'State of the Menu (quarterly)', 'f7': 'Rankings by dish and venue', 'f30': 'City and neighbourhood guides',
@@ -146,7 +146,7 @@ RETITLE = {'h1': 'Overview', 'h2': 'Overview', 'f22': 'Benchmarks: can we trust 
 
 # id, title, url, description, group, audiences, star (featured), parent id
 ITEMS = [
- ('h1', 'Trends and insights', '/findings', 'Start here for the trade: this quarter in brief, the five questions, dish trends, reports and tools', 'food', 'venue new chef supplier investor press', 1, None),
+ ('h1', 'Trends and insights', '/findings', 'Start here for the trade: this quarter in brief, the six questions, dish trends, reports and tools', 'food', 'venue new chef supplier investor press', 1, None),
  ('h2', 'Where to eat', '/eat', 'Start here for foodies: the map, dietary picks, the most-named places, city and neighbourhood guides', 'food', 'food new', 1, None),
  ('h3', 'Debates and guilty pleasures', '/eat#fun', 'Irn-Bru or Coke, pineapple on pizza, the comfort food guests admit to and the trends they want gone', 'food', 'food press chef', 1, None),
  ('h4', 'Neighbourhood guides', '/eat#areas', 'Glasgow and Edinburgh, district by district', 'food', 'food new investor', 0, 'h2'),
@@ -154,9 +154,10 @@ ITEMS = [
  ('h6', 'Forecasts', '/forecasts', 'Dish projections three quarters ahead, Glasgow and Edinburgh to 2030, ten forces to 2031 and 26 niche items to watch', 'food', 'supplier investor chef venue new press', 1, None),
  ('x1', 'Site index', '/explore', 'Every page on Dream Menu, grouped by section', 'about', 'food venue new chef supplier investor press', 0, None),
  ('f1', 'Food trends', '/', f'What {N_ALL} guests dream of eating, course by course and city by city', 'food', 'food chef supplier press', 1, None),
- ('f16', 'The findings', '/analysis/demand', 'What guests want, what is changing, how cities differ, how it compares, and what to do', 'food', 'food investor press supplier', 1, None),
+ ('f16', 'The findings', '/analysis/demand', 'What guests want, what is changing, how cities differ, where the openings are, how it compares, and what to do', 'food', 'food investor press supplier', 1, None),
  ('f32', 'The short version', '/#now', 'What the data says this quarter, in a few lines', 'food', 'food venue new chef supplier investor press', 0, 'f16'),
  ('f17', "Every city's appetite", '/analysis/cities', 'Which dishes take a bigger share in each market than everywhere else', 'food', 'investor new supplier', 0, 'f16'),
+ ('f33', 'Where the openings are', '/analysis/openings', 'The dessert gap, favourite dishes nobody owns, comfort against dream, the price of a dream and who is asking', 'food', 'venue new chef supplier investor', 1, 'f16'),
  ('f18', 'Guests and critics', '/analysis/cities#critics', 'How far guest favourites and guide award winners overlap', 'food', 'food press', 0, 'f16'),
  ('f21', 'What changed', '/analysis/change', 'How much each course moved, against chance, and the steady staples', 'food', 'food chef supplier press', 0, 'f16'),
  ('f22', 'How we compare', '/analysis/trust', 'Dream Menu against national polls, eating-out data, menu trackers and sales', 'food', 'food press investor supplier', 1, 'f16'),

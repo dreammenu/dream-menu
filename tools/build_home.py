@@ -95,17 +95,30 @@ if ck and ck.get('sig') and ck['move'] < 0:
         'Keep a tight house cocktail list, give a proper whisky and beer offer room, and price alcohol-free as a section, not a footnote.',
         '/analysis/change#drinks', 'How drinks are moving'))
 
-# 2. Menus: the favourite dessert that most menus leave off (menu audit)
+# 2. Menus: dessert, the course nobody owns (6 Dec 2026: Question four, tools/data/openings.json), with the menu audit's
+#    favourite-dessert gap as its evidence. Tag stays "Menus" so the card keeps its place among the kept cards.
+try:
+    _OPJ = json.load(open('tools/data/openings.json', encoding='utf-8'))
+except (OSError, ValueError):
+    _OPJ = None
 if _gaps:
     g = _gaps[0]
     gc = g['course'].lower()
     cn = AU.get('cn', {}).get(g['course'], AU['n'])
     off = 100 - g['menus']
-    lead = 'Foodies&rsquo; favourite'
-    cards.append(card(2, 'Menus', f'{lead} {gc} is missing from {round(off / 25) and ["", "1 in 4", "half of", "3 in 4", "almost all"][min(4, round(off / 25))] or pct(off)} menus',
-        f'{g["l"]} is the {gc} guests name most ({pct(g["demand"])} of answers). We read {cn} {gc} menus from the venues guests rate highest: {pct(off)} leave it off.',
-        f'If {g["l"].lower()} is not on your list, trial it as a special this month.',
-        '/analysis/demand#th-audit', 'What guests want against what menus list'))
+    if _OPJ and gc == 'dessert':
+        cards.append(card(2, 'Menus', 'Dessert is the course nobody owns',
+            f'Guests name a venue for {pct(_OPJ["starter_tie"])} of dream starters but only {pct(_OPJ["dessert_tie"])} of desserts. '
+            f'{_OPJ["no_dessert"]} of the {_OPJ["menus"]} menus we read had no dessert list we could find online, and {g["l"].lower()}, the dessert guests name most ({pct(g["demand"])}), '
+            f'is missing from {pct(off)} of the {cn} that do.',
+            f'Make one dessert famous: name it, photograph it and put it on the online menu. Start with {g["l"].lower()} if it is not there.',
+            '/analysis/openings#dessert', 'Where the openings are'))
+    else:
+        lead = 'Foodies&rsquo; favourite'
+        cards.append(card(2, 'Menus', f'{lead} {gc} is missing from {round(off / 25) and ["", "1 in 4", "half of", "3 in 4", "almost all"][min(4, round(off / 25))] or pct(off)} menus',
+            f'{g["l"]} is the {gc} guests name most ({pct(g["demand"])} of answers). We read {cn} {gc} menus from the venues guests rate highest: {pct(off)} leave it off.',
+            f'If {g["l"].lower()} is not on your list, trial it as a special this month.',
+            '/analysis/demand#th-audit', 'What guests want against what menus list'))
 
 # 3. Guests and the guides: agree at the top, then part ways
 cr = AD.get('critics', {})

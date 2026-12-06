@@ -43,7 +43,7 @@
     });
     c.setTable([{ l: 'Dish', k: 'l' }, { l: 'Group', k: 'g' }, { l: 'Mentions', k: 'n', n: 1 }, { l: 'Share of all %', k: 'share', n: 1 }].concat(C.markets.map(function (m, i) { return { l: m + ' index', f: function (r) { return r.cells[i].n ? r.cells[i].idx : ''; }, n: 1 }; })).concat(C.markets.map(function (m, i) { return { l: m + ' mentions', f: function (r) { return r.cells[i].n; }, n: 1 }; })), C.rows);
     var g = sigs[0], e = sigs[1];
-    setT('ta', g && e ? 'Glasgow orders the ' + esc(g.c.toLowerCase()) + ', Edinburgh the ' + esc(e.c.toLowerCase()) + ': each city has a drink that takes a far bigger share of its answers than anywhere else' : 'Every market has its own appetite');
+    setT('ta', g && e ? 'Glasgow orders the ' + esc(g.c.toLowerCase()) + ', Edinburgh the ' + esc(e.c.toLowerCase()) + ': each city has a signature order that takes a far bigger share of its answers than anywhere else' : 'Every market has its own appetite');
   })();
 
   // =================================================================== B. guests vs critics

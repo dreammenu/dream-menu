@@ -89,6 +89,16 @@ try:
                      f'Source: Dream Menu Instagram story poll of {_poll["n"]} followers, December 2026, and {fmt(P["n_all"])} Dream Menu interviews to {LAST_H}.'))
 except (OSError, StopIteration):
     pass
+# 6 Dec 2026: two figures from Question four (tools/data/openings.json, written by build_pages.py)
+try:
+    _op = json.load(open('tools/data/openings.json', encoding='utf-8'))
+    FACTS.append((f'{_op["dessert_tie"]:.0f}%', f'of dream desserts come with a named venue, against {_op["starter_tie"]:.0f}% of starters: dessert is the course nobody owns'))
+    _pr = next((x for x in _op['findings'] if x['id'] == 'price'), None)
+    if _pr:
+        FACTS.append((_pr['t'].split(' costs ')[1].split(' ')[0], 'is what the dream menu (the top dish on each of four courses) costs at the venues guests name; ' + _pr['s'].replace('Against', 'against', 1).rstrip('.'),
+                      f'Source: Dream Menu interviews to {LAST_H} and {_op["menus"]} published menus read in November 2026.'))
+except (OSError, ValueError, StopIteration, IndexError):
+    pass
 cards = ''.join(f'<div class="card stat"><b>{E(f[0])}</b><span>{E(f[1])}</span>'
                 f'<button type="button" class="pr-copy" data-q="{E(f[0] + " " + f[1] + ". " + (f[2] if len(f) > 2 else "Source: Dream Menu, " + str(fmt(P["n_all"])) + " interviews to " + LAST_H + "."))}">Copy with source</button></div>'
                 for f in FACTS)

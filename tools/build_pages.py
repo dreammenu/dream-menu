@@ -219,9 +219,28 @@ _GAIN = [g for g in P['trends']['a']['groups'] if g.get('sig') and g['move'] > 0
 _DRX = (f'On the original single drink question, asked from July 2025 to August 2026, cocktails fell from {_CK["early"]:.1f}% of picks to {_CK["late"]:.1f}%, '
         + (f'a move beyond chance, while {" as well as ".join(g["c"].lower() for g in _GAIN)} gained. ' if _GAIN else 'a move beyond chance. ') if _CK and _CK.get('sig') else '')
 
+# Where does it differ? (6 Dec 2026): the headline analysis.js writes, also written into the page so the question hub,
+# the chapter links and readers without script see it
+_ad = open('analysis-data.js', encoding='utf-8').read()
+_AD = json.JSONDecoder().raw_decode(_ad[_ad.index('{'):])[0]
+_sig = [x for x in _AD.get('cities', {}).get('signature', []) if x.get('c')]
+_CITY_HEAD = (f"Glasgow orders the {_sig[0]['c'].lower()}, Edinburgh the {_sig[1]['c'].lower()}: each city has a signature order that takes a far bigger share of its answers than anywhere else"
+              if len(_sig) > 1 else 'Every market has its own appetite')
+
+# Question four (6 Dec 2026): where are the openings? A consultant's read of the same data (tools/openings.py)
+import openings as _OP
+_OPD = _OP.compute()
+OPEN_SEC = _OP.section(_OPD, chap)
+json.dump({'built': _OPD['built'], 'headline': _OP.headline(_OPD), 'findings': _OP.findings(_OPD),
+           'dessert_tie': round(_OPD['tie_course']['p']['p'], 1), 'starter_tie': round(_OPD['tie_course']['s']['p'], 1),
+           'no_dessert': _OPD['menus']['no_dessert'], 'menus': _OPD['menus']['n'],
+           'owners': [dict(l=d['l'], ans=d['ans'], tie=round(d['tie']), nv=d['nv'], lead=d['lead'], lead_c=d['lead_c'], lead_s=round(d['lead_s']))
+                      for d in _OPD['dishes'][:12]]},
+          open('tools/data/openings.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+
 PARTS = [  # the questions the page answers, in order: label, anchor, lock
     ('The short version', 'read', False), ('What do guests want?', 'demand', False), ('What is changing?', 'changed', False),
-    ('Where does it differ?', 'cities', False), ('Can we trust it?', 'compare', False), ('What should I do?', 'actions', False),
+    ('Where does it differ?', 'cities', False), ('Where are the openings?', 'openings', False), ('Can we trust it?', 'compare', False), ('What should I do?', 'actions', False),
     ('Partner briefing', 'partner', True)]
 toc = '<ol class="iv-story">' + ''.join(f'<li{" class=" + chr(34) + "iv-story-p" + chr(34) if lock else ""}><a href="#{a}"><b>{i}</b><span>{t}{" " + LK if lock else ""}</span></a></li>' for i, (t, a, lock) in enumerate(PARTS, 1)) + '</ol>'
 
@@ -272,7 +291,7 @@ main = f"""<main class="iv-page">
 <section class="iv-hero navy"><div class="iv-wrap">
 <span class="iv-kick">The analysis</span>
 <h1>What the UK’s foodies want, and where it’s heading</h1>
-<p class="lede">{N_ALL} interviews, read the way a trade analyst would: demand, change, place, a check against outside data, then what to do. Five questions, one answer each, refreshed every week. Each question has its own page; partners who sign in see every chart.</p>
+<p class="lede">{N_ALL} interviews, read the way a trade analyst would: demand, change, place, a check against outside data, then what to do. Six questions, one answer each, refreshed every week. Each question has its own page; partners who sign in see every chart.</p>
 <p class="iv-also">Looking up one dish? <a href="/trends">Dish trends</a>. Need a dated publication? <a href="/report#library">Reports</a>.</p>
 <!-- the numbered story list was dropped (24 Nov 2026): the "On this page" bar below the hero does that job -->
 <div data-interest="analysis"></div>
@@ -280,9 +299,10 @@ main = f"""<main class="iv-page">
 {chap(1, 'The short version', 'What the data says this quarter', 'Each line is written from the numbers and rechecked at every refresh. The pages below show the evidence.', '<div id="th-find"></div><div class="pv-body"><div class="kpis" id="x-kpis"></div><div class="sowhat" id="x-sowhat"></div><h3 class="iv-h3" id="t1"></h3></div><div data-fresh="interviews look"></div>', 'read')}
 {chap(2, 'What do guests want?', _HEAD2, f'Demand first. The chart ranks what guests name on each course: food groups, with seafood broken out into its dishes so scallops, prawns and white fish each take their own place. Below it is the life cycle that menu analysts use: a dish emerges, grows, becomes established and fades. {_n_stap} dishes are established staples that hold their share every quarter.{AU_SUB}', '<div id="th-demand"></div><div id="th-audit"></div><span id="life"></span><span id="settled-sec"></span><div id="th-life"></div>', 'demand', part='Question one')}
 {chap(3, 'What is changing?', ('Sides are being rewritten; elsewhere, single dishes move' if _most['course'] == 'd' else f"{_most['cl']}s changed most") if _moved else 'No course has changed beyond chance', f'{_most["obs"]}% of {_most["cl"].lower()} answers have moved to a different food group since late 2025, against about {_most["chance"]}% you would expect from the luck of who was asked. No other course has changed its overall shape more than chance would explain, but single dishes inside them still move: {_RISE} of the tracked dishes are clearly rising and {_FADE} clearly fading.{_SOUPX}', f'<div id="th-churn"></div><h3 class="iv-h3 iv-h3b" id="drinks">Drinks: a long trend, and a new baseline since August 2026</h3><p class="iv-sub">{_DRX}The drinks question was split into soft and alcoholic on 23 August 2026, so the baseline below starts there. Levels only for now; movement on the new questions will be tested once two quarters each hold 100 answers.</p><div id="th-drinks"></div>', 'changed', part='Question two')}
-{chap(4, 'Where does it differ?', '&nbsp;', 'The national picture hides real differences between cities, and between what guests name and what guides reward. Shares, not counts, are used throughout, so a smaller city is compared fairly with Glasgow.', '<div id="c-cities"></div><span id="critics"></span><h3 class="iv-h3 iv-h3b" id="tb"></h3><p class="iv-sub" id="sb"></p><div id="c-critics"></div>', 'cities', tid='ta', part='Question three')}
-{chap(5, 'Can we trust it?', f'Published research backs Dream Menu on {BN("agree", _bagree)} of {BN("all", _ball)} topics; {BN("local", _bdiff)} more are local insights', f'Every finding is checked against wider hospitality research: YouGov and Drinkaware polling, trade bodies such as the SLTA and the British Soft Drinks Association, wholesaler studies from Bidfood and CGA by NIQ, Seafish and Seafood Scotland, and sales data. On {BN("agree", _bagree)} of {BN("all", _ball)} topics they point the same way. Where they differ, the reason is local: Scottish foodies and the trade see a shift before the national average does. Outside figures sit beside Dream Menu data with their source and date, never inside it. <span class="bn-pnote">{_bl.partner_note()}</span>', '<div id="th-bench"></div>', 'compare', part='Question four')}
-<div class="iv-part"><div class="iv-wrap"><span>Question five</span></div></div>
+{chap(4, 'Where does it differ?', _CITY_HEAD, 'The national picture hides real differences between cities, and between what guests name and what guides reward. Shares, not counts, are used throughout, so a smaller city is compared fairly with Glasgow.', '<div id="c-cities"></div><span id="critics"></span><h3 class="iv-h3 iv-h3b" id="tb"></h3><p class="iv-sub" id="sb"></p><div id="c-critics"></div>', 'cities', tid='ta', part='Question three')}
+{OPEN_SEC}
+{chap(5, 'Can we trust it?', f'Published research backs Dream Menu on {BN("agree", _bagree)} of {BN("all", _ball)} topics; {BN("local", _bdiff)} more are local insights', f'Every finding is checked against wider hospitality research: YouGov and Drinkaware polling, trade bodies such as the SLTA and the British Soft Drinks Association, wholesaler studies from Bidfood and CGA by NIQ, Seafish and Seafood Scotland, and sales data. On {BN("agree", _bagree)} of {BN("all", _ball)} topics they point the same way. Where they differ, the reason is local: Scottish foodies and the trade see a shift before the national average does. Outside figures sit beside Dream Menu data with their source and date, never inside it. <span class="bn-pnote">{_bl.partner_note()}</span>', '<div id="th-bench"></div>', 'compare', part='Question five')}
+<div class="iv-part"><div class="iv-wrap"><span>Question six</span></div></div>
 <section class="iv-sec" id="actions"><div class="iv-wrap"><p class="iv-eyebrow">What should I do?</p>
 <h2 class="iv-title" data-short="What should I do?">The same evidence, read for four kinds of reader</h2>
 <p class="iv-sub">Each recommendation follows from the sections above and is rewritten when the numbers change.</p>
@@ -332,7 +352,7 @@ an = (head('The analysis | Dream Menu', 'How each city eats, how guests compare 
       '<script src="/interest.js" defer></script>\n<script src="/fold.js" defer></script>\n'
       '<script>(function(){function o(){var t=location.hash&&document.getElementById(location.hash.slice(1));for(var e=t;e;e=e.parentElement)if(e.tagName==="DETAILS")e.open=true;if(t&&t.closest&&t.closest("details"))t.scrollIntoView();}addEventListener("hashchange",o);setTimeout(o,600);})();</script>\n</body>\n</html>\n')
 # interest tags (interest.js): which sections show when a reader picks an interest. "all" always shows.
-SECI = {'read': 'all', 'demand': 'food menu sales', 'changed': 'food drinks menu', 'cities': 'places food sales', 'compare': 'food drinks places sales costs',
+SECI = {'read': 'all', 'demand': 'food menu sales', 'changed': 'food drinks menu', 'cities': 'places food sales', 'openings': 'food menu sales costs places', 'compare': 'food drinks places sales costs',
         'actions': 'all', 'category-sec': 'menu food costs', 'sell-sec': 'sales places', 'opportunity-sec': 'sales menu food drinks', 'confidence-sec': 'menu food drinks',
         'segments-sec': 'costs sales', 'reference': 'food drinks menu', 'method': 'all'}
 for _sid, _tags in SECI.items():
@@ -354,11 +374,12 @@ print('wrote analysis.html', len(an), '(intelligence.html is a redirect)')
 # venues on the operator toolkit, opening and investing on Where it differs, suppliers on the partner briefing,
 # press on the press kit. /analysis itself is a stub that forwards old /analysis#<id> links.
 PARTS = [  # slug, section key (for the hero kicker), page title, section ids, one line under the title
-    ('demand', 'Question 1 of 5 &middot; Demand by course', 'What do guests want?', ['demand'], 'Each course ranked by food group, the dish life cycle, the staples, and demand against what menus list'),
-    ('change', 'Question 2 of 5 &middot; Rising and falling dishes', 'What is changing?', ['changed'], 'How much each course has moved against chance, the steady staples, and drinks'),
-    ('cities', 'Question 3 of 5 &middot; City by city differences', 'Where does it differ?', ['cities'], 'How each city eats, and where guests and the critics part ways'),
+    ('demand', 'Question 1 of 6 &middot; Demand by course', 'What do guests want?', ['demand'], 'Each course ranked by food group, the dish life cycle, the staples, and demand against what menus list'),
+    ('change', 'Question 2 of 6 &middot; Rising and falling dishes', 'What is changing?', ['changed'], 'How much each course has moved against chance, the steady staples, and drinks'),
+    ('cities', 'Question 3 of 6 &middot; City by city differences', 'Where does it differ?', ['cities'], 'How each city eats, and where guests and the critics part ways'),
+    ('openings', 'Question 4 of 6 &middot; Gaps a venue or supplier can act on', 'Where are the openings?', ['openings'], 'Where demand is not yet met: the dessert gap, dishes nobody owns, comfort against dream, the price of a dream and who is asking'),
     ('partner', 'Partners &middot; Buying calls, dish scores and projections', 'The partner briefing', ['partner'], 'Clear movers, a call for every category, the venues to call and a score for every dish. Charts unlock at sign-in'),
-    ('trust', 'Question 4 of 5 &middot; Benchmarks against outside research', 'Can we trust it?', ['compare', 'method'], 'Dream Menu against national polls, eating-out data and menu trackers, and how the numbers are made'),
+    ('trust', 'Question 5 of 6 &middot; Benchmarks against outside research', 'Can we trust it?', ['compare', 'method'], 'Dream Menu against national polls, eating-out data and menu trackers, and how the numbers are made'),
 ]
 
 def _block(s, sid):
@@ -399,6 +420,23 @@ _where.update({'matrix-sec': '/analysis/partner', 'data': '/analysis/partner', '
 
 _CSS = ('<style id="an-split">.iv-hero.an-sub{padding-top:28px;padding-bottom:26px}.iv-hero.an-sub h1{font-size:clamp(28px,4vw,44px)}'
         '.ev-box .iv-wrap{border-left:4px solid var(--gold);padding-left:18px}.ev-box .iv-sub{max-width:80ch;color:var(--ink)}</style>\n')
+# the story in order (6 Dec 2026): every question page ends by handing the reader to the next one, with its answer
+_QSEQ = [(sl, t, re.sub(r'<[^>]+>', '', re.search(r'<h2 class="iv-title"[^>]*>(.*?)</h2>', _block(_body, ids[0]), re.S).group(1)).replace('&nbsp;', '').strip())
+         for sl, k, t, ids, _ in PARTS if 'Question' in k]
+_QSEQ.append(('../operators#evidence', 'What should I do?', 'The evidence, read for venues, suppliers, investors and press'))
+def _chapter_nav(sl):
+    i = next((j for j, q in enumerate(_QSEQ) if q[0] == sl), None)
+    if i is None:
+        return ''
+    def lk(j, cls, lab):
+        q = _QSEQ[j]
+        u = '/operators#evidence' if q[0].startswith('..') else _url(q[0])
+        ans = f'<em>{q[2]}</em>' if q[2] else ''
+        return f'<a class="{cls}" href="{u}"><small>{lab} &middot; Question {j + 1} of {len(_QSEQ)}</small><b>{q[1]}</b>{ans}</a>'
+    return ('<section class="iv-sec an-chap"><div class="iv-wrap"><nav class="an-next" aria-label="The questions in order">'
+            + (lk(i - 1, 'an-prev', 'Back') if i > 0 else '<span></span>') + (lk(i + 1, 'an-fwd', 'Next') if i + 1 < len(_QSEQ) else '')
+            + '</nav></div></section>\n')
+
 os.makedirs('analysis', exist_ok=True)
 written = []
 for sl, kick, title, ids, line in PARTS:
@@ -411,6 +449,7 @@ for sl, kick, title, ids, line in PARTS:
         content += _role_box(1)                                   # opening a venue or investing
     if sl == 'partner' and len(_roles) > 2:
         content = content.replace('<div class="iv-pzone">', _role_box(2) + '<div class="iv-pzone">', 1)   # suppliers
+    content += _chapter_nav(sl)
     hero = (f'<section class="iv-hero navy an-sub"><div class="iv-wrap"><span class="iv-kick">{kick}</span><h1>{title}</h1>'
             f'<p class="lede">{line}. From {N_ALL} Dream Menu interviews, refreshed every week.</p></div></section>')
     pre = _pre.replace('</head>', _CSS + '</head>', 1)
