@@ -243,6 +243,14 @@ def findings():
                 'Read them in order and they tell one story: what guests want, how it is moving, where it differs, where the gaps are, why you can trust it, and what to do. The text is free to read; partners also see the charts.',
                 qhtml + '<div class="hb-band">' + ico('menu') + '<div><h3><a href="/trends">Dish trends</a></h3><p>A page for every dish and drink we track: its share, where guests go for it, which markets name it most and whether it is rising.</p></div>'
                 '<form class="hb-search" role="search" action="/trends"><input type="search" data-search-input placeholder="Look up a dish: scallops, tiramisu, negroni&hellip;" aria-label="Look up a dish" autocomplete="off"></form></div>', alt=True)
+    # 6 Dec 2026: the hospitality playbooks (Insight Series No. 17), benchmarked against the findings above
+    main += sec('playbooks', 'Benchmark', 'The hospitality playbooks, <em>tested</em>',
+                'Danny Meyer, Will Guidara, the Ritz-Carlton, Four Seasons, Chip Conley, Marriott and Disney wrote the rules the trade lives by. We set seven of their lessons against what Scottish guests choose.',
+                '<div class="hb-grid hb-3">'
+                + card('star', 'Lesson 1', 'Be remembered', 'Guests name a place for half their starters and mains but only a third of desserts: memory fades at the end of the meal.', '/case-studies/playbooks#remembered', 'The evidence')
+                + card('bulb', 'Lesson 2', 'Invest in the last impression', 'Guidara&rsquo;s 5% belongs on the dessert, the course menus give the least room.', '/case-studies/playbooks#last', 'The evidence')
+                + card('chart', 'Lesson 3', 'Scale the essential', 'Meyer&rsquo;s test fails at the main: menus list far more mains than guests need.', '/case-studies/playbooks#essential', 'The evidence')
+                + '</div><p class="hb-foot"><a class="btn gold" href="/case-studies/playbooks">Seven lessons and the scorecard</a></p>', alt=True)
     main += sec('forecast', 'Forecasts', 'What guests will order <em>next</em>',
                 'Dish projections, city forecasts to 2030, the ten forces to 2031 and the niche items most likely to cross over, all on one page.',
                 '<div class="hb-grid hb-4">'

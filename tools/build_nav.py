@@ -62,7 +62,7 @@ ITAGS = {
  'b1': 'about', 'b9': 'about sales', 'b10': 'costs drinks', 'b11': 'places', 'b12': 'food menu', 'b13': 'food menu',
  'b14': 'drinks', 'b15': 'menu food', 'b16': 'places', 'b17': 'places', 'b18': 'food menu', 'b19': 'food places',
  'b20': 'costs', 'b21': 'places sales', 'b22': 'places', 'b23': 'menu costs sales', 'b24': 'menu food drinks', 'b25': 'sales menu food drinks',
- 'b2': 'about menu sales', 'b6': 'about sales', 'b7': 'sales places about', 'b8': 'sales about', 'a0': 'about', 'a1': 'about', 'a3': 'about', 'a2': 'about', 'a4': 'about',
+ 'b2': 'about menu sales', 'b6': 'about sales', 'b7': 'sales places about', 'b8': 'sales about', 'b26': 'menu sales about', 'a0': 'about', 'a1': 'about', 'a3': 'about', 'a2': 'about', 'a4': 'about',
 }
 # Pages that are not destinations (sign-in, errors, internal tools, redirects); everything else on disk must be in ITEMS.
 NOT_PAGES = {'/analysis', '/index', '/404', '/login', '/geocoder', '/review', '/insights', '/intelligence', '/partner', '/briefing', '/awards', '/', '/offline'}
@@ -140,7 +140,7 @@ MENU = [i for g in SEC.values() for i in g]
 RETITLE = {'h1': 'Overview', 'h2': 'Overview', 'f22': 'Benchmarks: can we trust it?', 'b7': 'Rep sheet: venues to call', 'f24': 'Demand by course',
            'f21': 'Rising and falling dishes', 'f17': 'City by city differences', 'f33': 'Openings for venues and suppliers', 'h6': 'Forecasts to 2031',
            'o13': 'Venue badge', 'r0': 'All reports', 'f1': 'The dream menu', 'r1': 'Report 2026 (annual)', 'b2': 'Partner briefing',
-           'b1': 'Ways to work with us', 'f16': 'The analysis', 'b9': 'Insight Series (16 reports)', 'f19': 'Dish-by-dish trends',
+           'b1': 'Ways to work with us', 'f16': 'The analysis', 'b9': 'Insight Series (17 reports)', 'f19': 'Dish-by-dish trends',
            'f20': 'State of the Menu (quarterly)', 'f7': 'Rankings by dish and venue', 'f30': 'City and neighbourhood guides',
            'f9': 'Specials: Fringe, Cocktail, Sandwich', 'o1': 'Operator toolkit and calculators', 'o12': 'Restaurant MOT (diagnostic)'}
 
@@ -184,7 +184,7 @@ ITEMS = [
  ('f14', 'Advice for anyone who cooks', '/from-the-kitchen#advice', 'Tips from the people who cook for a living', 'food', 'food chef', 0, 'f13'),
  ('f15', 'Take part', '/take-part', 'Share your own dream menu: five courses and the venue that does it best', 'food', 'food', 0, None),
 
- ('r0', 'All reports', '/report#library', 'Every dated publication in one place: the 2026 report, sixteen Insight Series reports and State of the Menu', 'report', 'venue new investor supplier press chef', 1, 'r1'),
+ ('r0', 'All reports', '/report#library', 'Every dated publication in one place: the 2026 report, seventeen Insight Series reports and State of the Menu', 'report', 'venue new investor supplier press chef', 1, 'r1'),
  ('r1', 'Report overview', '/report', 'Report 2026 and every other publication: findings, operators, Glasgow, opportunities', 'report', 'venue new investor supplier press chef', 0, None),
  ('r2', 'Seven key findings', '/report#findings', 'The headline findings, with the top five opportunities and risks', 'report', 'investor press supplier venue', 1, 'r1'),
  ('r3', 'Five questions before you invest', '/report#questions', 'A quick test for any concept, site or menu', 'report', 'new investor', 0, 'r1'),
@@ -221,7 +221,7 @@ ITEMS = [
  ('o12', 'Restaurant MOT', '/restaurant-mot', 'An independent four-week diagnostic of one venue', 'ops', 'venue new', 0, None),
 
  ('b1', 'For business', '/for-business', 'Partnerships, commissioned reports, the Restaurant MOT and data licences', 'biz', 'supplier investor venue', 0, None),
- ('b9', 'Insight Series', '/case-studies', 'Sixteen deep-dive reports, free to read; partners see the charts', 'biz', 'supplier investor venue new press chef', 1, None),
+ ('b9', 'Insight Series', '/case-studies', 'Seventeen deep-dive reports, free to read; partners see the charts', 'biz', 'supplier investor venue new press chef', 1, None),
  ('b10', 'The cost of a night out', '/case-studies/night-out', 'Food, drink and transport on a Glasgow night out, and what it means for a supplier', 'biz', 'supplier venue press food', 0, 'b9'),
  ('b11', 'Two cities, two appetites', '/case-studies/glasgow-edinburgh', 'How Glasgow and Edinburgh guests differ, for a group opening a second site', 'biz', 'new investor venue', 0, 'b9'),
  ('b12', "Scotland's seafood appetite", '/case-studies/seafood', 'Where seafood sits on the dream menu and what is rising', 'biz', 'supplier chef', 0, 'b9'),
@@ -238,6 +238,7 @@ ITEMS = [
  ('b23', 'Ten forces to 2031', '/case-studies/ten-forces', 'Weight-loss drugs, less drinking, levies and the turn to fish and vegetables', 'biz', 'venue supplier investor press new', 0, 'b9'),
  ('b24', 'The edge of the menu', '/case-studies/edge-of-the-menu', '26 niche items on an adoption curve, with timing and confidence', 'biz', 'venue supplier press new', 0, 'b9'),
  ('b25', 'The festive night out', '/case-studies/festive', 'December question: going out more, food and drink together, friends or office, turkey on a set menu', 'biz', 'supplier venue press food', 0, 'b9'),
+ ('b26', 'The hospitality playbooks, tested', '/case-studies/playbooks', 'Danny Meyer, Will Guidara, the Ritz-Carlton, Four Seasons, Chip Conley, Marriott and Disney, benchmarked against Scottish guests', 'biz', 'venue supplier press chef', 0, 'b9'),
  ('b2', 'Partner briefing', '/analysis/partner', 'Clear movers, buying calls, dish scores and partnership dates, read on the site. Charts unlock at sign-in', 'biz', 'supplier', 0, None),
  ('b6', 'Partner one-pager', '/onepager', 'One page to share with your team', 'biz', 'supplier', 0, 'b2'),
  ('b7', 'Rep sheet: venues to call', '/partner/accounts', 'Every Scottish venue to call for Dunns ranges: tiers, a map, the dish to open with and the play for each account', 'biz', 'supplier', 0, None),

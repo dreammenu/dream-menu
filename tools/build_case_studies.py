@@ -149,7 +149,7 @@ def write(path, title, desc, body):
 AUD = {'supplier': 'Suppliers and brands', 'venue': 'Operators', 'investor': 'Investors and property', 'public': 'Public sector, tourism and press', 'forecast': 'Trends and forecasts'}
 ORDER = ['night-out', 'glasgow-edinburgh', 'seafood', 'dessert', 'drinks', 'trend-fatigue',
          'neighbourhoods', 'guests-and-critics', 'steak', 'italian', 'operator-confidence',
-         'glasgow-2030', 'edinburgh-2030', 'ten-forces', 'edge-of-the-menu', 'festive']
+         'glasgow-2030', 'edinburgh-2030', 'ten-forces', 'edge-of-the-menu', 'festive', 'playbooks']
 META = {
     'night-out': dict(no=1, kind='Price and cost briefing', plain='The cost of a night out in Glasgow'),
     'glasgow-edinburgh': dict(no=2, kind='Market-entry read', plain='Two cities, two appetites'),
@@ -167,6 +167,7 @@ META = {
     'ten-forces': dict(no=14, kind='Long-term forces', plain='Ten forces to 2031'),
     'edge-of-the-menu': dict(no=15, kind='Niche watchlist', plain='The edge of the menu'),
     'festive': dict(no=16, kind='Question of the month', plain='The festive night out'),
+    'playbooks': dict(no=17, kind='Benchmark study', plain='The hospitality playbooks, tested'),
 }
 REPORTS = []
 FREE = {'guests-and-critics'}   # fully open, charts included (middleware.js PUBLIC); the others are open text with partner-only charts (tools/build_gate.py)
@@ -176,12 +177,13 @@ def render(r):
     strip_txt = {
         'draft': '<b>Draft briefing.</b> Written by Dream Menu for a named partner. Market figures are published benchmarks; venue prices are modelled. <a href="/case-studies">All reports</a>',
         'question': f'<b>Question of the month, December 2026.</b> This month\'s Dream Menu question, answered first from published festive research and the Dream Menu archive to {LAST_H}. Guest answers to the question itself are added as they come in. <a href="/case-studies">All reports</a>',
+        'benchmark': f'<b>Benchmark study, December 2026.</b> Seven published hospitality playbooks, distilled and set against live Dream Menu data to {LAST_H}. The lessons are the authors&rsquo;; the tests and verdicts are Dream Menu&rsquo;s. <a href="/case-studies">All reports</a>',
         'sample': f'<b>Provisional sample.</b> Real figures from live Dream Menu data to {LAST_H}, written to an illustrative brief to show the work Dream Menu does on request. Not yet reviewed with a client. Partner access only. <a href="/case-studies">All reports</a>',
     }[r['status']]
     if r['slug'] in FREE:
         strip_txt = (f'<b>Free sample report.</b> Real figures from live Dream Menu data to {LAST_H}, open to everyone to show the work Dream Menu does on request. '
-                     'The other fifteen reports are free to read too; their charts and data tables are for partners. <a href="/for-business#work">Ask about the series</a>')
-    status_lbl = {'draft': 'Draft briefing', 'question': 'Question of the month'}.get(r['status'], 'Provisional sample')
+                     'The other sixteen reports are free to read too; their charts and data tables are for partners. <a href="/for-business#work">Ask about the series</a>')
+    status_lbl = {'draft': 'Draft briefing', 'question': 'Question of the month', 'benchmark': 'Benchmark study'}.get(r['status'], 'Provisional sample')
     kp = ''.join(f'<div class="cs-kpi"><b>{esc(v)}</b><span>{esc(l)}</span></div>' for v, l in r['kpis'])
     subj = ('Commission%20a%20report%20like%20' + esc(r['plain']).replace(' ', '%20'))
     cover = f'''<div class="cs-strip"><div class="wrap">{strip_txt}</div></div>
@@ -1658,21 +1660,253 @@ def r_festive():
         blurb='December question of the month: going out more, food and drink together or apart, friends or the office, and turkey on a set menu.'))
 
 
+# ================================================================== 17 the hospitality playbooks, tested (benchmark study, December 2026)
+PB_SRC = {
+    'meyer': ('https://www.npr.org/2006/10/17/6162737/restaurateur-shares-the-secret-of-his-success', 'Danny Meyer, Setting the Table (2006), via NPR'),
+    'meyer_d': ('https://www.nrn.com/restaurant-labor/meyer-51-percenters-have-five-key-emotional-skills-necessary-to-provide-excellent-hospitality', 'Nation\'s Restaurant News, the 51 Percent Solution'),
+    'meyer_abcd': ('https://www.entrepreneur.com/building-a-business/danny-meyer-shake-shack-founder-leadership-philosophy-grandmother-lesson-employees', 'Entrepreneur, collecting the dots'),
+    'meyer_26': ('https://www.axios.com/2026/10/05/danny-meyer-leadership-advice-book', 'Axios, October 2026, What Could Possibly Go Right?'),
+    'meyer_26b': ('https://www.fastcompany.com/91645190/shake-shack-founder-danny-meyer-business-advice', 'Fast Company, November 2026'),
+    'guidara': ('https://www.mckinsey.com/featured-insights/mckinsey-on-books/author-talks-hospitality-lessons-from-a-michelin-star-restaurateur', 'Will Guidara, Unreasonable Hospitality (2022), via McKinsey Author Talks'),
+    'schulze': ('https://knowledge.wharton.upenn.edu/podcast/knowledge-at-wharton-podcast/horst-schulze-ritz-carlton-book/', 'Horst Schulze, Excellence Wins (2019), via Knowledge at Wharton'),
+    'sharp': ('https://www.fourseasons.com/about_four_seasons/corporate_bios/isadore_sharp/', 'Isadore Sharp, Four Seasons: The Story of a Business Philosophy (2009), via Four Seasons'),
+    'conley': ('https://www.oreilly.com/library/view/peak-2nd-edition/9781119434924/part03.xhtml', 'Chip Conley, PEAK (2007, 2nd edition 2017), via O\'Reilly'),
+    'marriott': ('https://marriott.com/culture-and-values/j-willard-marriott.mi', 'J.W. Marriott and Bill Marriott, The Spirit to Serve (1997), via Marriott'),
+    'disney': ('https://books.disney.com/book/be-our-guest/', 'Disney Institute, Be Our Guest (2001, revised 2011)'),
+}
+
+
+def r_playbooks():
+    ex = Ex()
+    L_ = lambda k: link(*PB_SRC[k])
+    MP = json.load(open('tools/data/menu-pairs.json', encoding='utf-8'))
+    OPJ = json.load(open('tools/data/openings.json', encoding='utf-8'))
+    AU = load('menu-audit-public.js', 'DM_AUDIT')
+    tie = MP['venue_tie']
+    cnt = {r['course']: r for r in AU['prices']}
+    aur = {(r['course'], r['l']): r for r in AU['rows']}
+    menus = lambda c, l: aur[(c, l)]['menus']
+    owners = OPJ['owners']
+    owned = [o for o in owners if o['lead_s'] >= 20]
+    sc_o = next(o for o in owners if o['l'] == 'Scallops')
+    stk_o = next(o for o in owners if o['l'] == 'Steak')
+    trade = {r['l']: r for r in MP['trade']}
+    oy, ch = trade['Oysters'], trade['Chips and fries']
+    pairs = MP['pairs']['mp']['dish']['pairs']
+    stp = next(p for p in pairs if p['a'] == 'Steak' and p['b'] == 'Sticky toffee pudding')
+    def need50(k):
+        cum = 0
+        for i, x in enumerate(sorted(trend(k).get('all') or trend(k)['cats'], key=lambda x: -x['pct'])):
+            cum += x['pct']
+            if cum >= 50:
+                return i + 1
+    NEED = {k: need50(k) for k in 'smdp'}
+    soup = item('s', 'Soup')
+    ck = next(g for g in trend('a')['groups'] if g['c'] == 'Cocktails')
+    gain = [g['c'].lower() for g in trend('a')['groups'] if g.get('sig') and g['move'] > 0]
+    nolo = next(g for g in trend('k')['groups'] if g['c'] == 'No and low alcohol')
+    LK = P['look']
+    sup = dict(LK['supplier']); sup_n = sum(sup.values()); rising = sum(v for k, v in sup.items() if k.startswith('Rising'))
+    staff = dict(LK['staffing']); st_n = sum(staff.values())
+    acts = dict(LK['actions'])
+    over = [r['l'].lower() for r in AU['rows'] if r['read'] == 'Over-supplied']
+    gaps_p = sorted([r for r in AU['rows'] if r['read'] == 'Gap' and r['course'] == 'Dessert'], key=lambda r: -r['demand'])[:3]
+    stake = [r for r in AU['rows'] if r['read'] == 'Table stakes']
+    BIN = P['extra']['bin']
+    guilty = dict(P['extra']['guilty'])
+    pizza_d = item('m', 'Pizza')['pct']
+    COURSE = [('s', 'Starters'), ('m', 'Mains'), ('d', 'Sides'), ('p', 'Desserts')]
+
+    # ---------------------------------------------------------------- 02 the playbooks
+    books = [
+        ('Danny Meyer', 'Setting the Table (2006); What Could Possibly Go Right? (2026)', 'Union Square Hospitality Group, Shake Shack',
+         'Hospitality is how a guest is made to feel; service is the technical delivery. Put staff first, then guests, community, suppliers and investors. Collect the dots about each guest. Scale the essential, not the footprint.', 'meyer'),
+        ('Will Guidara', 'Unreasonable Hospitality (2022)', 'Eleven Madison Park',
+         'Manage 95% of the business to the penny and spend the last 5% on moments guests remember, above all the overlooked ones.', 'guidara'),
+        ('Horst Schulze', 'Excellence Wins (2019)', 'The Ritz-Carlton, Capella',
+         'Ladies and gentlemen serving ladies and gentlemen: excellence defines the staff, and caring is the core of service. Standards are not compromised.', 'schulze'),
+        ('Isadore Sharp', 'Four Seasons: The Story of a Business Philosophy (2009)', 'Four Seasons',
+         'The Golden Rule: treat staff, guests and partners as you would wish to be treated, and trust staff to do the right thing.', 'sharp'),
+        ('Chip Conley', 'PEAK (2007; 2nd edition 2017)', 'Joie de Vivre, Airbnb',
+         'A pyramid of customer needs: meet expectations, then desires, then needs guests have not yet put into words. The top level creates evangelists.', 'conley'),
+        ('J.W. and Bill Marriott', 'The Spirit to Serve (1997)', 'Marriott',
+         'Take care of the people who serve, and they take care of the customer, who comes back.', 'marriott'),
+        ('Disney Institute', 'Be Our Guest (2001; revised 2011)', 'Walt Disney parks',
+         'Quality service is exceeding expectations through attention to detail. Know the guest, set standards, deliver, integrate. Everything speaks, and process is the engine.', 'disney'),
+    ]
+    t_books = table(['Author', 'Book', 'Built', 'The idea in brief'], [[esc(a), esc(b), esc(c), esc(d)] for a, b, c, d, _ in books])
+    ch1 = (f'<div class="prose"><p>Seven books have shaped how the trade talks about hospitality. They come from restaurants, luxury hotels, a boutique hotel group, a hotel giant and a theme-park operator, '
+           'and they agree on more than they disagree: the guest remembers a feeling, the feeling is made by staff, and excellence is a few things done without compromise. '
+           'None of them had a way to test those ideas against what guests actually choose. Dream Menu does: each of its guests names a whole dream meal and the place that does each course best.</p></div>'
+           + t_books
+           + sowhat('everyone', 'Read the books as hypotheses. The chapters that follow set seven of their lessons against Scottish guests&rsquo; answers and the menus of the venues they name, and score how well the market lives up to each.'))
+
+    # ---------------------------------------------------------------- 03 remembered
+    e_tie = ex('Guests can name a place for half their starters and mains, a third of their desserts',
+               'Share of dream answers on each course that come with a venue named.',
+               hbar([(l, tie[k]['p'], f'{f0(tie[k]["named"])} of {f0(tie[k]["n"])}') for k, l in COURSE], on={'Desserts'}, unit='%', dec=1), DM_SRC,
+               (['Course', 'Venue named', 'Answers', 'Share'], [[l, f0(tie[k]['named']), f0(tie[k]['n']), f'{tie[k]["p"]:.1f}%'] for k, l in COURSE]))
+    e_own = ex('Heartshare is spread thin: only one favourite has a clear owner',
+               'For each favourite dish, the share of its venue mentions taken by the single most-named venue.',
+               hbar([(o['l'], o['lead_s'], f'{o["lead"]}, {o["nv"]} places named') for o in sorted(owners, key=lambda o: -o['lead_s'])], on={o['l'] for o in owned}, unit='%'), DM_SRC,
+               (['Dish', 'Leading venue', 'Its share', 'Places named'], [[o['l'], o['lead'], f'{o["lead_s"]}%', o['nv']] for o in owners]))
+    ch2 = (f'<div class="prose"><p><b>The playbooks.</b> Meyer builds his whole philosophy on how a guest is made to feel, and his newest book asks businesses to earn &ldquo;heartshare&rdquo;, to be so useful that people would miss them ({L_("meyer_26b")}). '
+           f'Conley&rsquo;s top level is the guest who becomes an evangelist ({L_("conley")}).</p>'
+           f'<p><b>The test.</b> A Dream Menu answer is a measure of heartshare: the guest names the dish and, unprompted, the place. Guests name a venue for {f1(tie["s"]["p"])}% of their dream starters and {f1(tie["m"]["p"])}% of mains, '
+           f'but only {f1(tie["p"]["p"])}% of desserts. And heartshare is spread thin: of the {len(owners)} favourite dishes, only {len(owned)} has a clear owner, {esc(sc_o["lead"])} with {sc_o["lead_s"]}% of scallop mentions. '
+           f'Steak, the biggest main, is named at {stk_o["nv"]} places and the leader has {stk_o["lead_s"]}%.</p>'
+           '<p><b>The reading.</b> Scottish dining earns memory at the start and middle of the meal, and almost none at the end. The playbooks&rsquo; ideal, a venue guests would miss, exists for one dish in one city.</p></div>'
+           + e_tie + e_own
+           + sowhat('operators', 'Pick the dish you already do well and make it the one guests name: on the menu by name, online, photographed. Heartshare follows names, and on most favourites it is still unclaimed.'))
+
+    # ---------------------------------------------------------------- 04 the last impression
+    e_br = ex('The last course gets the least room on the menu',
+              'Dishes it takes to cover half of each course&rsquo;s dream answers, against dishes on the average menu.',
+              hbar([(f'{l}: dishes covering half of answers', NEED[k]) for k, l in COURSE] + [(f'{l}: dishes on the average list', cnt[{"s": "Starter", "m": "Main", "d": "Side", "p": "Dessert"}[k]]['count']) for k, l in COURSE],
+                   on={f'{l}: dishes covering half of answers' for _, l in COURSE}, dec=1),
+              f'{DM_SRC}; Dream Menu menu audit, {AU["n"]} menus, November 2026',
+              (['Course', 'Dishes covering half', 'Dishes on the average list'], [[l, NEED[k], f'{cnt[{"s": "Starter", "m": "Main", "d": "Side", "p": "Dessert"}[k]]["count"]:.1f}'] for k, l in COURSE]))
+    ch3 = (f'<div class="prose"><p><b>The playbooks.</b> Guidara&rsquo;s rule of 95/5 spends the last 5% where guests will remember it ({L_("guidara")}). '
+           f'Disney&rsquo;s book insists that everything speaks and that quality is attention to detail ({L_("disney")}).</p>'
+           f'<p><b>The test.</b> The dessert is the last thing a guest eats and the course they least tie to a place. Menus give it the least room: {cnt["Dessert"]["count"]:.1f} desserts on the average list against {cnt["Main"]["count"]:.1f} mains, '
+           f'though guests need {NEED["p"]} desserts to cover half of their answers. The three most-wanted desserts, {", ".join(g["l"].lower() for g in gaps_p)}, are each on only {f1(max(g["menus"] for g in gaps_p))}% or fewer of the dessert lists we read. '
+           f'And {OPJ["no_dessert"]} of the {OPJ["menus"]} menus we read had no dessert list we could find online: the menu speaks, and here it says nothing.</p>'
+           f'<p><b>The reading.</b> The overlooked moment Guidara tells operators to invest in is the one Scottish menus most neglect. Steak guests finish on sticky toffee pudding {f1(stp["within"])}% of the time against {f1(stp["base"])}% of all guests who named both courses: the ending is predictable, which makes it cheap to get right.</p></div>'
+           + e_br
+           + sowhat('operators', 'Make the dessert your 5%: one named, photographed, unmissable pudding, online as well as on the table. It costs less than a new main and is the course guests most want to remember and least can.'))
+
+    # ---------------------------------------------------------------- 05 essential, not the footprint
+    e_ess = ex('Mains are the widest list, though eight dishes cover half of what guests want',
+               'Share of dream mains covered by the most-named dishes, one by one.',
+               cols([(str(i + 1), round(sum(x['pct'] for x in sorted(trend('m')['all'], key=lambda x: -x['pct'])[:i + 1]), 1)) for i in range(10)], on={str(NEED["m"])}, unit="%",
+                    note=f'The {NEED["m"]} most-named mains cover half of dream mains; the average menu lists {cnt["Main"]["count"]:.1f}.'),
+               DM_SRC, (['Top dishes', 'Share of dream mains covered'], [[str(i + 1), f'{sum(x["pct"] for x in sorted(trend("m")["all"], key=lambda x: -x["pct"])[:i + 1]):.1f}%'] for i in range(10)]))
+    ch4 = (f'<div class="prose"><p><b>The playbooks.</b> Meyer&rsquo;s 2026 book warns that growth pressure adds locations and menu items, and asks leaders to keep only what is essential: &ldquo;Scale the essential, not the footprint&rdquo; ({L_("meyer_26")}). '
+           f'Schulze builds excellence on standards that are never compromised ({L_("schulze")}); Disney calls process the engine of service.</p>'
+           f'<p><b>The test.</b> The essentials are clear in the data. Steak is {f1(item("m", "Steak")["pct"])}% of dream mains and on {f1(menus("Main", "Steak"))}% of menus; chips and fries {f1(item("d", "Chips and fries")["pct"])}% of sides and on {f1(menus("Side", "Chips and fries"))}%. '
+           f'Those are the table stakes, done widely. The footprint is the main list: {cnt["Main"]["count"]:.1f} dishes where {NEED["m"]} cover half of what guests want. '
+           f'A few lines are listed widely but dreamed of rarely ({", ".join(over)}), and guests are clear about the trends they want gone: {", ".join(f"{esc(t[0].lower() + t[1:] if t.split()[0] not in ('Dubai',) else t)} ({n})" for t, n in BIN[:3])} lead the bin list.</p>'
+           '<p><b>The reading.</b> Scottish menus do the essentials and then keep adding. The playbooks would cut the main list and put the effort into getting the table stakes right every time.</p></div>'
+           + e_ess
+           + sowhat('operators', 'Run the essential test on the main list: keep the dishes guests dream of and the table stakes, cut what is listed widely and dreamed of rarely, and spend the saving on consistency.'))
+
+    # ---------------------------------------------------------------- 06 collect the dots, meet the unrecognised need
+    pyr = [('Expectations: the table stakes', f'{len(stake)} dishes guests want and most menus list', 'Steak, chips and fries, scallops, ice cream, green vegetables, soup', 'k1'),
+           ('Desires: named but not listed', f'{sum(1 for r in AU["rows"] if r["read"] == "Gap")} gap dishes in the top quarter of demand on fewer than a quarter of menus', 'Tiramisu, sticky toffee pudding, noodles and ramen, mac and cheese, oysters', 'k2'),
+           ('Unrecognised needs: moving before menus', 'Clear moves the market has not caught up with', f'Soup up from {f1(soup["early"])}% to {f1(soup["late"])}% of starters; {nolo["pct"]:.1f}% of soft drinks are alcohol-free; {" and ".join(gain)} gaining on the cocktail', 'k3')]
+    pyr_html = '<div class="pb-pyr">' + ''.join(f'<div class="pb-lv {k}" style="width:{w}%"><b>{esc(h)}</b><span>{esc(s)}</span><small>{esc(e)}</small></div>' for (h, s, e, k), w in zip(reversed(pyr), (62, 81, 100))) + '</div>'
+    e_pyr = ex('Conley&rsquo;s pyramid, filled in with Scottish guests&rsquo; answers', 'Three levels of guest need, read from the menu audit and the clear moves in the interviews.',
+               pyr_html, f'{DM_SRC}; Dream Menu menu audit, {AU["n"]} menus; levels after Chip Conley, PEAK',
+               (['Level', 'Measure', 'Examples'], [[h, s, e] for h, s, e, _ in pyr]),
+               info='The base is what guests expect and most menus already give. The middle is what guests name that few menus list. The top is what is moving in guests&rsquo; answers before menus have caught up.\nConley argues that the top level is where evangelists are made.')
+    ch5 = (f'<div class="prose"><p><b>The playbooks.</b> Meyer&rsquo;s staff are taught to always be collecting the dots about each guest, so they can connect them ({L_("meyer_abcd")}). '
+           'Conley&rsquo;s pyramid runs from meeting expectations to meeting desires to meeting needs the guest has not yet put into words.</p>'
+           f'<p><b>The test.</b> Dream Menu collects the dots at market scale. It shows the expectations (the table stakes), the desires guests name that menus miss, and the needs that are moving before menus react: '
+           f'soup has more than doubled as a starter, from {f1(soup["early"])}% to {f1(soup["late"])}%, and on the original drink question cocktails fell from {f1(ck["early"])}% to {f1(ck["late"])}% while {" and ".join(gain)} gained. '
+           f'The dots connect across the meal, too: a steak guest is predictable from starter to pudding. And guests separate comfort from dream: {re.sub("<[^>]+>", "", next(x["s"] for x in OPJ["findings"] if x["id"] == "comfort"))}</p>'
+           '<p><b>The reading.</b> Most menus meet expectations. Fewer meet the desires. Almost none are yet acting on the needs at the top of the pyramid, which is where Conley says loyalty is made.</p></div>'
+           + e_pyr
+           + sowhat('suppliers', 'Sell up the pyramid: the table stakes keep the account, the gap dishes grow it, and the moving needs (soup, alcohol-free, a dram or a lager) make the supplier the one who saw it first.'))
+
+    # ---------------------------------------------------------------- 07 your people are not your guests
+    dv = sorted([r for r in MP['trade'] if r['p'] < 0.05], key=lambda r: r['trade'] - r['others'])
+    CL = {'s': 'starter', 'm': 'main', 'd': 'side', 'p': 'dessert'}
+    e_tr = ex('The trade and other guests want different dishes',
+              'Share of each course&rsquo;s answers from the trade minus the share from other guests, in percentage points; differences that pass the test at p &lt; 0.05.',
+              diverge([(f'{r["l"]} ({CL[r["k"]]})', r['trade'] - r['others']) for r in dv], left='Other guests choose it more', right='The trade chooses it more'), DM_SRC,
+              (['Dish', 'Course', 'Trade', 'Other guests'], [[r['l'], CL[r['k']], f'{r["trade"]:.1f}%', f'{r["others"]:.1f}%'] for r in dv]))
+    ch6 = (f'<div class="prose"><p><b>The playbooks.</b> Meyer puts staff first, ahead of guests, and hires for emotional skill over technique ({L_("meyer_d")}). '
+           f'The Marriotts built a company on taking care of associates so they take care of customers ({L_("marriott")}), and Sharp on the Golden Rule, applied to staff as much as guests ({L_("sharp")}).</p>'
+           f'<p><b>The test.</b> Staff first does not mean staff taste first. The trade picks oysters for {f1(oy["trade"])}% of dream starters against {f1(oy["others"])}% for other guests; other guests pick chips and fries for {f1(ch["others"])}% of sides against {f1(ch["trade"])}% for the trade. '
+           f'Pasta, curry and mac and cheese lean to guests too. The people the playbooks put first are under strain: {staff.get("Issue", 0) + staff.get("Major issue", 0)} of {st_n} operators in the 2026 Look Ahead survey report a staffing issue, {staff.get("Major issue", 0)} of them major.</p>'
+           '<p><b>The reading.</b> The playbooks are right to put staff first, and Scottish operators are right to worry about them. But empathy means reading the guest, and on a handful of dishes the people who write menus would lead the guest the wrong way.</p></div>'
+           + e_tr
+           + sowhat('operators', 'Hire and train for the 51%, then test the menu on guests, not the kitchen: the trade under-picks chips, pasta and curry and over-picks oysters and house salad.'))
+
+    # ---------------------------------------------------------------- 08 the 95% under cost pressure
+    a_rows = [('Staffing model changes' if a.startswith('Staffing model') else nice(a), v) for a, v in LK['actions'] if a != 'rota changes)'][:7]
+    e_ac = ex(f'{rising} of {sup_n} operators see supplier prices rising, and they are acting', 'Actions taken in the last three to six months, number of operators.',
+              hbar(a_rows, on={a_rows[0][0]}), f'2026 Look Ahead survey, {LK["n"]} operators', (['Action', 'Operators'], a_rows))
+    ch7 = (f'<div class="prose"><p><b>The playbooks.</b> Guidara&rsquo;s 95/5 is first a rule of discipline: the 5% is earned by managing the other 95% to the penny. Meyer&rsquo;s latest book warns that standards slip through small compromises, and asks leaders not to settle.</p>'
+           f'<p><b>The test.</b> Scottish operators are in the 95% now. {rising} of {sup_n} see supplier prices rising, {sup.get("Rising fast ⬆️⬆️", 0)} of them fast; {acts.get("Price changes", 0)} have changed prices, '
+           f'{acts.get("Supplier changes / renegotiation", 0)} have changed or renegotiated suppliers and {acts.get("Menu engineering / reduced SKUs", 0)} have cut or re-engineered menus.</p>'
+           '<p><b>The reading.</b> The danger is cutting the 5%. The demand evidence says where the discipline belongs (the wide main list, the over-supplied lines) and where it does not (the named dessert, the dish the venue is known for).</p></div>'
+           + e_ac
+           + sowhat('suppliers', 'Help accounts run the 95%: specs, yields and portions that hold the price on the essentials, so the money for the memorable 5% is still there.'))
+
+    # ---------------------------------------------------------------- 09 the scorecard
+    score = [
+        ('Be remembered (Meyer, Conley)', 'Share of dream answers naming a venue', f'Starters {f1(tie["s"]["p"])}%, mains {f1(tie["m"]["p"])}%, desserts {f1(tie["p"]["p"])}%', 'Mixed'),
+        ('Own a dish (Meyer: heartshare)', 'Favourites where one venue holds a fifth of mentions', f'{len(owned)} of {len(owners)}', 'Gap'),
+        ('Invest in the last impression (Guidara, Disney)', 'Desserts on the average list; top desserts on dessert lists', f'{cnt["Dessert"]["count"]:.1f} listed; top three on {f1(max(g["menus"] for g in gaps_p))}% or fewer', 'Gap'),
+        ('Scale the essential (Meyer 2026)', 'Mains listed against mains that cover half of demand', f'{cnt["Main"]["count"]:.1f} against {NEED["m"]}', 'Gap'),
+        ('Get the basics right (Schulze, Disney)', 'Table-stakes dishes on menus', f'Steak on {f1(menus("Main", "Steak"))}%, chips on {f1(menus("Side", "Chips and fries"))}%', 'Strong'),
+        ('Read the guest, not the kitchen (Meyer, Marriott, Sharp)', 'Dishes where trade and guests differ clearly', f'{sum(1 for r in MP["trade"] if r["p"] < 0.05)} dishes', 'Mixed'),
+        ('Meet the unrecognised need (Conley)', 'Clear moves menus have not yet caught up with', f'Soup {f1(soup["early"])}% to {f1(soup["late"])}%; alcohol-free {nolo["pct"]:.1f}% of soft drinks', 'Emerging'),
+    ]
+    vcls = {'Strong': 'ok', 'Mixed': 'mid', 'Gap': 'gap', 'Emerging': 'mid'}
+    t_score = table(['Principle', 'Dream Menu measure', 'Reading', 'Verdict'], [[esc(a), esc(b), esc(c), f'<span class="pb-v {vcls[d]}">{d}</span>'] for a, b, c, d in score])
+    ch8 = ('<div class="prose"><p>Seven principles, one measure each, read from the same data as every other page on this site. The verdict compares the reading with what the playbook would ask for.</p></div>'
+           + t_score
+           + sowhat('Dunns', 'The two clear gaps, the dessert and the over-long main list, are also the two clearest supplier conversations: a dessert range for short lists, and specs that make a shorter main list pay.'))
+
+    recs = [('Make one dessert the 5%', f'The course guests least tie to a place ({f1(tie["p"]["p"])}%) gets the shortest list. Name it, photograph it, put it online.', 'High', 'Low', 'This quarter'),
+            ('Cut the main list to the essential', f'{cnt["Main"]["count"]:.1f} mains listed where {NEED["m"]} cover half of demand. Cut the over-supplied, keep the table stakes.', 'High', 'Medium', 'Next menu change'),
+            ('Claim a favourite', f'Only {len(owned)} of {len(owners)} favourites has a clear owner. Pick the one you do well and make it the one guests name.', 'High', 'Medium', 'Two quarters'),
+            ('Test the menu on guests', f'The trade and guests differ clearly on {sum(1 for r in MP["trade"] if r["p"] < 0.05)} dishes. A guest panel before print catches it.', 'Medium', 'Low', 'Next menu change'),
+            ('Act on the moving needs', f'A named soup, an alcohol-free list and a dram or a lager worth naming: the top of Conley&rsquo;s pyramid.', 'Medium', 'Low', 'This quarter'),
+            ('Protect the 5% when cutting costs', f'{rising} of {sup_n} operators see supplier prices rising. Cut the 95% with specs and portions, not the dish guests remember.', 'High', 'Medium', 'Ongoing'),
+            ('Collect the dots, venue by venue', 'Use the pairings and guest quotes Dream Menu holds for each named venue to personalise the menu and the service.', 'Medium', 'Medium', 'Two quarters')]
+    return render(dict(slug='playbooks', ex=ex, status='benchmark', aud='venue supplier public', **META['playbooks'],
+        title='The hospitality playbooks, <em>tested</em>',
+        desc='Seven hospitality playbooks, from Danny Meyer to the Ritz-Carlton and Disney, distilled into seven lessons and benchmarked against Dream Menu guest answers and menus.',
+        stand='Danny Meyer, Will Guidara, Horst Schulze, Isadore Sharp, Chip Conley, the Marriotts and the Disney Institute wrote the rules the trade lives by. We set seven of their lessons against what Scottish guests actually choose, and score how well the market lives up to each.',
+        client='Operators, suppliers and anyone who reads the playbooks', question='Do the great hospitality playbooks hold up against what guests choose, and where does Scottish dining fall short of them?',
+        evidence=f'Seven books; {f0(N_ALL)} Dream Menu interviews; {AU["n"]} menus; {LK["n"]} operators',
+        kpis=[(f'{f1(tie["p"]["p"])}%', 'of dream desserts come with a venue named'), (f'{len(owned)} of {len(owners)}', 'favourite dishes have a clear owner'),
+              (f'{cnt["Main"]["count"]:.1f}', f'mains on the average menu; {NEED["m"]} cover half of demand'), ('7', 'playbooks, one scorecard')],
+        answer=f'The playbooks hold up: guests remember places, not just plates. But Scottish dining lives up to them only in the middle of the meal: it gets the basics right, keeps too many mains, and neglects the last impression, the dessert, which only {f1(tie["p"]["p"])}% of guests can tie to a place.',
+        msgs=[(f'{f1(tie["p"]["p"])}%', 'of desserts', 'The last impression is the least managed', f'Guidara&rsquo;s 5% belongs here: {cnt["Dessert"]["count"]:.1f} desserts on the average list, and the most-wanted are missing from most.'),
+              (f'{cnt["Main"]["count"]:.1f}', 'mains listed', 'The footprint is too big', f'Meyer&rsquo;s essential test fails at the main: {NEED["m"]} dishes cover half of what guests want.'),
+              (f'{len(owned)} of {len(owners)}', 'favourites owned', 'Heartshare is still unclaimed', f'Only {esc(sc_o["lead"])} owns a favourite, with {sc_o["lead_s"]}% of scallop mentions.')],
+        chapters=[('playbooks', 'The playbooks', 'Seven books, one idea: the guest remembers a feeling', 'Who wrote the rules the trade lives by, and what each says in brief.', ch1),
+                  ('remembered', 'Lesson 1: be remembered', 'Guests name places for the start of the meal, not the end', 'Meyer&rsquo;s heartshare and Conley&rsquo;s evangelists, measured as the venues guests name.', ch2),
+                  ('last', 'Lesson 2: the last impression', 'The overlooked moment is the dessert', 'Guidara&rsquo;s 5% and Disney&rsquo;s attention to detail, set against the dessert list.', ch3),
+                  ('essential', 'Lesson 3: scale the essential', 'Menus get the basics right, then keep adding', 'Meyer&rsquo;s essential test and Schulze&rsquo;s standards, set against the main list.', ch4),
+                  ('dots', 'Lesson 4: collect the dots', 'Meet the need guests have not put into words', 'Meyer&rsquo;s dots and Conley&rsquo;s pyramid, filled in from the interviews.', ch5),
+                  ('people', 'Lesson 5: your people are not your guests', 'Staff first, but test the menu on guests', 'Meyer, the Marriotts and Sharp on staff, set against where the trade and guests disagree.', ch6),
+                  ('discipline', 'Lesson 6: earn the 5%', 'Under cost pressure, protect what guests remember', 'Guidara&rsquo;s discipline and Meyer&rsquo;s refusal to settle, set against the operator survey.', ch7),
+                  ('scorecard', 'The scorecard', 'Scottish dining against the playbooks', 'Seven principles, one measure each, and a verdict.', ch8)],
+        recs=recs, recs_lede='Seven actions drawn from the books and the data, ranked by impact.',
+        watch=[('Dessert recall', f'If the share of dream desserts with a venue named rises from {f1(tie["p"]["p"])}%, venues are acting on the last impression.'),
+               ('Menu length', 'A second menu audit in 2027 will show whether main lists are shrinking under cost pressure, and whether the cuts fall on the right lines.'),
+               ('Ownership', f'Watch whether any favourite besides scallops gets a clear owner: a venue taking a fifth of mentions for steak, tiramisu or sticky toffee pudding.'),
+               ('Staffing', f'{staff.get("Issue", 0) + staff.get("Major issue", 0)} of {st_n} operators report a staffing issue. The playbooks say service follows the team; a worsening pulse would show first in the guest answers.')],
+        method_stats=[('7', 'books distilled'), (f0(N_ALL), 'Dream Menu interviews'), (str(AU['n']), 'menus read'), (str(LK['n']), 'operators surveyed')],
+        method=('<p>Each book was distilled from the author&rsquo;s own statements and published interviews, summaries and excerpts, listed below; short phrases in quotation marks are the authors&rsquo;. '
+                'Each lesson was then set against one Dream Menu measure: venue naming (the share of dream answers that name a place), ownership (the share of a dish&rsquo;s venue mentions held by the leading venue, with a fifth as a clear owner), '
+                'menu breadth (the dishes that cover half of each course&rsquo;s answers against the average list on the menus we read in November 2026), the trade against other guests (two-proportion test, p &lt; 0.05), and the 2026 Look Ahead operator survey. '
+                'The verdicts are Dream Menu&rsquo;s judgement of the reading against what each playbook asks for.</p>'),
+        sources='<p><b>Sources:</b> ' + ', '.join(L_(k) for k in PB_SRC) + '; Dream Menu interviews, menu audit and the 2026 Look Ahead survey.</p>',
+        card=(f'{f1(tie["p"]["p"])}%', 'of dream desserts come with a venue named: the last impression is the least managed'),
+        blurb='Danny Meyer, Will Guidara, the Ritz-Carlton, Four Seasons, Chip Conley, Marriott and Disney, distilled into seven lessons and benchmarked against Scottish guests.'))
+
+
 written = [fn() for fn in (r_night_out, r_two_cities, r_seafood, r_dessert, r_drinks, r_fatigue, r_neighbourhoods, r_critics, r_steak, r_italian, r_confidence,
-                            r_glasgow_2030, r_edinburgh_2030, r_forces, r_niche, r_festive)]
+                            r_glasgow_2030, r_edinburgh_2030, r_forces, r_niche, r_festive, r_playbooks)]
 
 # ================================================================== library index
 by = {r['slug']: r for r in REPORTS}
 cards = ''
 for s in ORDER:
     r = by[s]
-    st = {'draft': 'Draft briefing', 'question': 'Question of the month'}.get(r['status'], 'Provisional sample')
+    st = {'draft': 'Draft briefing', 'question': 'Question of the month', 'benchmark': 'Benchmark study'}.get(r['status'], 'Provisional sample')
     who = r['client'] if r['client'].startswith('Dunns') else r['client'][0].lower() + r['client'][1:]
     cards += (f'<a href="/case-studies/{s}" data-for="{r["aud"]}"><div class="lc"><small>No. {r["no"]:02d} · {esc(r["kind"])}</small><h3>{esc(r["plain"])}</h3></div>'
               f'<div class="lb"><p>{esc(r["blurb"])}</p><span class="who">For {esc(who)} · {st}</span>'
               f'<div class="big"><b>{esc(r["card"][0])}</b><span>{esc(r["card"][1])}</span></div></div></a>')
 filt = '<div class="lib-filter" role="group" aria-label="Filter reports"><button type="button" data-f="all" aria-pressed="true">All reports</button>' + ''.join(f'<button type="button" data-f="{k}" aria-pressed="false">{esc(v)}</button>' for k, v in AUD.items()) + '</div>'
-idx = f'''<div class="cs-strip"><div class="wrap"><b>Dream Menu Insight Series.</b> {len(ORDER)} example reports: one draft briefing for a partner, ten provisional samples, four trend and forecast reports and the question of the month, built from live data to {LAST_H}.</div></div>
+idx = f'''<div class="cs-strip"><div class="wrap"><b>Dream Menu Insight Series.</b> {len(ORDER)} example reports: one draft briefing for a partner, ten provisional samples, four trend and forecast reports, the question of the month and a benchmark study of the hospitality playbooks, built from live data to {LAST_H}.</div></div>
 <section class="cs-cover"><div class="wrap">
   <div class="cs-series"><span class="no">{len(ORDER)} reports</span><span>Dream Menu Insight Series</span></div>
   <h1>Reports on <em>request</em></h1>
@@ -1695,7 +1929,7 @@ idx = f'''<div class="cs-strip"><div class="wrap"><b>Dream Menu Insight Series.<
   <div class="cs-next" style="margin-top:26px"><h2>Commission a report</h2><p>Category deep-dives, market-entry reads, price briefings, location reads and sector pulses, with fresh fieldwork on top of the archive where needed.</p><a class="cs-btn" href="mailto:{CONTACT}?subject=Commissioned%20report">Talk to Dream Menu</a></div>
 </div>'''
 written.insert(0, write('/case-studies', 'Insight Series: reports on request',
-                        'Sixteen Dream Menu reports on request: night-out costs, the festive night out, Glasgow against Edinburgh, seafood, dessert, drinks, trend fatigue, neighbourhoods, guests and critics, steak, Italian food, operator confidence, city forecasts for Glasgow and Edinburgh to 2030, ten forces to 2031 and a niche trend watchlist.', idx))
+                        'Seventeen Dream Menu reports on request: the hospitality playbooks tested, night-out costs, the festive night out, Glasgow against Edinburgh, seafood, dessert, drinks, trend fatigue, neighbourhoods, guests and critics, steak, Italian food, operator confidence, city forecasts for Glasgow and Edinburgh to 2030, ten forces to 2031 and a niche trend watchlist.', idx))
 # public teaser for the sign-in page: titles, the question and chapter names only, no figures
 prev = {r['slug']: dict(no=r['no'], kind=r['kind'], t=r['plain'], q=r['question'], who=r['client'],
                         ch=[c[1] for c in r['chapters']] + ['What to do', 'What to watch', 'Method and sources']) for r in REPORTS}
