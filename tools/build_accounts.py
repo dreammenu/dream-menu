@@ -166,7 +166,7 @@ BODY = f'''<main class="pg">
 <p class="eyebrow">Partners · Where to sell it</p>
 <h1>Venues to call, range by range</h1>
 <p class="lede">Every Scottish venue guests have named at least twice, scored for each supplier range by the dishes guests name there and whether those dishes are worth backing. Lead with the first dish; check the &ldquo;watch out&rdquo; column before you go.</p>
-<p class="acct-noprint"><button class="cta" type="button" onclick="window.print()">Print this list</button> <a class="go" href="/analysis/partner#sell-sec">Back to the briefing</a></p>
+<p class="acct-noprint"><button class="cta" type="button" onclick="window.print()">Print this list</button> <a class="go" href="/partner/playbook">The account playbook</a> <a class="go" href="/analysis/partner#sell-sec">Back to the briefing</a></p>
 </div></section>
 <section><div class="wrap">
 <p class="pg-src" id="acct-print-h"></p>
@@ -188,3 +188,7 @@ BODY = f'''<main class="pg">
 </main>'''
 open('partner/accounts.html', 'w', encoding='utf-8').write(h + BODY + FOOT.replace('</body>', '<script src="/dmviz.js"></script><script src="/partner/sell-data.js"></script><script src="/partner/sell.js"></script>\n</body>', 1))
 print('partner/accounts.html written')
+
+# the account playbook reads partner/sell-data.js, so it is rebuilt with it (6 Dec 2026)
+import subprocess, sys as _sys
+subprocess.run([_sys.executable, os.path.join('tools', 'build_playbook.py')], check=False)

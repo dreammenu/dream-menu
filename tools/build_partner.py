@@ -74,7 +74,7 @@ QUARTER = f'''<section class="ph-sec"><div class="wrap">
       <li><b>See supplier prices rising</b><em>{ops["rising"]}%</em></li>
       <li><b>Biggest pressure</b><em>{E(ops["pressures"][0][0].split("/")[0].lower())}</em></li></ul></div>
   </div>
-  <p class="ph-actions"><a class="cta" href="/partner/accounts">Open the rep sheet: venues to call</a> <a class="ph-ghost" href="/onepager">Print the one-pager</a> <a class="ph-ghost" href="#data">Download the data</a></p>
+  <p class="ph-actions"><a class="cta" href="/partner/accounts">Open the rep sheet: venues to call</a> <a class="cta" href="/partner/playbook">Account playbook: who to call and what to say</a> <a class="ph-ghost" href="/onepager">Print the one-pager</a> <a class="ph-ghost" href="#data">Download the data</a></p>
 </div></section>
 '''
 
