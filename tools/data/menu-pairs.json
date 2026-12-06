@@ -1,0 +1,946 @@
+{
+ "built": "2026-11-23",
+ "source": "Responses sheet rows to 1280, recoded as partner-data.js",
+ "p_pair": 0.01,
+ "pairs": {
+  "sm": {
+   "group": {
+    "n": 1066,
+    "pairs": [
+     {
+      "a": "Seafood",
+      "b": "Game and duck",
+      "n": 25,
+      "na": 379,
+      "within": 6.6,
+      "base": 3.8,
+      "lift": 1.76,
+      "p": 0.0003
+     },
+     {
+      "a": "Pasta and Italian",
+      "b": "Pasta and Italian",
+      "n": 20,
+      "na": 85,
+      "within": 23.5,
+      "base": 13.9,
+      "lift": 1.69,
+      "p": 0.0073
+     },
+     {
+      "a": "Seafood",
+      "b": "Seafood",
+      "n": 61,
+      "na": 379,
+      "within": 16.1,
+      "base": 12.3,
+      "lift": 1.31,
+      "p": 0.0049
+     },
+     {
+      "a": "Seafood",
+      "b": "Pasta and Italian",
+      "n": 37,
+      "na": 379,
+      "within": 9.8,
+      "base": 13.9,
+      "lift": 0.7,
+      "p": 0.0038
+     }
+    ]
+   },
+   "dish": {
+    "n": 1066,
+    "pairs": []
+   }
+  },
+  "md": {
+   "group": {
+    "n": 1106,
+    "pairs": [
+     {
+      "a": "Asian",
+      "b": "Asian",
+      "n": 16,
+      "na": 108,
+      "within": 14.8,
+      "base": 4.9,
+      "lift": 3.03,
+      "p": 0.0
+     },
+     {
+      "a": "Pasta and Italian",
+      "b": "Bread",
+      "n": 15,
+      "na": 142,
+      "within": 10.6,
+      "base": 5.4,
+      "lift": 1.95,
+      "p": 0.0038
+     },
+     {
+      "a": "Steak and beef",
+      "b": "Pasta and Italian",
+      "n": 30,
+      "na": 278,
+      "within": 10.8,
+      "base": 6.5,
+      "lift": 1.66,
+      "p": 0.0008
+     }
+    ]
+   },
+   "dish": {
+    "n": 1106,
+    "pairs": [
+     {
+      "a": "Steak",
+      "b": "Dauphinoise",
+      "n": 12,
+      "na": 220,
+      "within": 5.5,
+      "base": 2.1,
+      "lift": 2.62,
+      "p": 0.0001
+     },
+     {
+      "a": "Burger",
+      "b": "Chips and fries",
+      "n": 10,
+      "na": 21,
+      "within": 47.6,
+      "base": 21.6,
+      "lift": 2.2,
+      "p": 0.0035
+     },
+     {
+      "a": "Steak",
+      "b": "Mac and cheese",
+      "n": 23,
+      "na": 220,
+      "within": 10.5,
+      "base": 5.6,
+      "lift": 1.86,
+      "p": 0.0005
+     }
+    ]
+   }
+  },
+  "mp": {
+   "group": {
+    "n": 1113,
+    "pairs": [
+     {
+      "a": "Pizza",
+      "b": "Ice cream and frozen",
+      "n": 12,
+      "na": 37,
+      "within": 32.4,
+      "base": 11.9,
+      "lift": 2.71,
+      "p": 0.0001
+     },
+     {
+      "a": "Steak and beef",
+      "b": "Puddings",
+      "n": 62,
+      "na": 282,
+      "within": 22.0,
+      "base": 16.3,
+      "lift": 1.35,
+      "p": 0.0026
+     },
+     {
+      "a": "Steak and beef",
+      "b": "Cakes and bakes",
+      "n": 37,
+      "na": 282,
+      "within": 13.1,
+      "base": 18.2,
+      "lift": 0.72,
+      "p": 0.01
+     }
+    ]
+   },
+   "dish": {
+    "n": 1113,
+    "pairs": [
+     {
+      "a": "Curry",
+      "b": "Cheesecake",
+      "n": 9,
+      "na": 52,
+      "within": 17.3,
+      "base": 6.3,
+      "lift": 2.75,
+      "p": 0.0008
+     },
+     {
+      "a": "Steak",
+      "b": "Chocolate fondant and lava cake",
+      "n": 9,
+      "na": 220,
+      "within": 4.1,
+      "base": 1.5,
+      "lift": 2.68,
+      "p": 0.0005
+     },
+     {
+      "a": "Pizza",
+      "b": "Ice cream, gelato and sorbet",
+      "n": 9,
+      "na": 37,
+      "within": 24.3,
+      "base": 10.1,
+      "lift": 2.42,
+      "p": 0.0034
+     },
+     {
+      "a": "Steak",
+      "b": "Sticky toffee pudding",
+      "n": 37,
+      "na": 220,
+      "within": 16.8,
+      "base": 11.3,
+      "lift": 1.49,
+      "p": 0.0041
+     }
+    ]
+   }
+  }
+ },
+ "trade": [
+  {
+   "k": "d",
+   "l": "Chips and fries",
+   "trade": 16.4,
+   "others": 23.9,
+   "n_trade": 463,
+   "n_others": 765,
+   "p": 0.0018
+  },
+  {
+   "k": "s",
+   "l": "Oysters",
+   "trade": 7.1,
+   "others": 3.3,
+   "n_trade": 467,
+   "n_others": 777,
+   "p": 0.0028
+  },
+  {
+   "k": "s",
+   "l": "Squid and octopus",
+   "trade": 0.6,
+   "others": 3.0,
+   "n_trade": 467,
+   "n_others": 777,
+   "p": 0.0057
+  },
+  {
+   "k": "d",
+   "l": "House salad",
+   "trade": 6.3,
+   "others": 3.5,
+   "n_trade": 463,
+   "n_others": 765,
+   "p": 0.026
+  },
+  {
+   "k": "m",
+   "l": "Pasta",
+   "trade": 8.5,
+   "others": 12.3,
+   "n_trade": 470,
+   "n_others": 788,
+   "p": 0.0364
+  },
+  {
+   "k": "p",
+   "l": "Chocolate, any style",
+   "trade": 1.3,
+   "others": 3.2,
+   "n_trade": 464,
+   "n_others": 781,
+   "p": 0.0367
+  },
+  {
+   "k": "m",
+   "l": "Curry",
+   "trade": 2.8,
+   "others": 5.2,
+   "n_trade": 470,
+   "n_others": 788,
+   "p": 0.0391
+  },
+  {
+   "k": "d",
+   "l": "Mac and cheese",
+   "trade": 3.7,
+   "others": 6.3,
+   "n_trade": 463,
+   "n_others": 765,
+   "p": 0.0483
+  },
+  {
+   "k": "m",
+   "l": "Sushi and sashimi",
+   "trade": 3.0,
+   "others": 1.4,
+   "n_trade": 470,
+   "n_others": 788,
+   "p": 0.0517
+  },
+  {
+   "k": "s",
+   "l": "Ceviche and crudo",
+   "trade": 3.0,
+   "others": 1.4,
+   "n_trade": 467,
+   "n_others": 777,
+   "p": 0.0542
+  },
+  {
+   "k": "p",
+   "l": "Cheesecake",
+   "trade": 4.7,
+   "others": 7.3,
+   "n_trade": 464,
+   "n_others": 781,
+   "p": 0.0735
+  },
+  {
+   "k": "p",
+   "l": "Sticky toffee pudding",
+   "trade": 9.3,
+   "others": 12.0,
+   "n_trade": 464,
+   "n_others": 781,
+   "p": 0.1312
+  },
+  {
+   "k": "s",
+   "l": "Haggis bon bons",
+   "trade": 1.9,
+   "others": 3.3,
+   "n_trade": 467,
+   "n_others": 777,
+   "p": 0.1428
+  },
+  {
+   "k": "m",
+   "l": "Lamb",
+   "trade": 3.0,
+   "others": 1.8,
+   "n_trade": 470,
+   "n_others": 788,
+   "p": 0.1621
+  },
+  {
+   "k": "p",
+   "l": "Chocolate fudge cake",
+   "trade": 3.0,
+   "others": 4.6,
+   "n_trade": 464,
+   "n_others": 781,
+   "p": 0.1665
+  },
+  {
+   "k": "s",
+   "l": "Sourdough and butter",
+   "trade": 3.0,
+   "others": 1.8,
+   "n_trade": 467,
+   "n_others": 777,
+   "p": 0.1685
+  },
+  {
+   "k": "s",
+   "l": "Soup",
+   "trade": 5.4,
+   "others": 7.3,
+   "n_trade": 467,
+   "n_others": 777,
+   "p": 0.1724
+  },
+  {
+   "k": "m",
+   "l": "Cod, hake and white fish",
+   "trade": 4.5,
+   "others": 3.2,
+   "n_trade": 470,
+   "n_others": 788,
+   "p": 0.2363
+  },
+  {
+   "k": "s",
+   "l": "Hummus and dips",
+   "trade": 1.5,
+   "others": 2.4,
+   "n_trade": 467,
+   "n_others": 777,
+   "p": 0.2585
+  },
+  {
+   "k": "m",
+   "l": "Steak pie",
+   "trade": 2.6,
+   "others": 1.6,
+   "n_trade": 470,
+   "n_others": 788,
+   "p": 0.2667
+  },
+  {
+   "k": "d",
+   "l": "Green vegetables",
+   "trade": 9.1,
+   "others": 7.3,
+   "n_trade": 463,
+   "n_others": 765,
+   "p": 0.2725
+  },
+  {
+   "k": "p",
+   "l": "Ice cream, gelato and sorbet",
+   "trade": 10.8,
+   "others": 9.1,
+   "n_trade": 464,
+   "n_others": 781,
+   "p": 0.3318
+  },
+  {
+   "k": "p",
+   "l": "Pavlova and meringue",
+   "trade": 3.4,
+   "others": 2.6,
+   "n_trade": 464,
+   "n_others": 781,
+   "p": 0.3662
+  },
+  {
+   "k": "m",
+   "l": "Noodles and ramen",
+   "trade": 4.9,
+   "others": 6.1,
+   "n_trade": 470,
+   "n_others": 788,
+   "p": 0.3732
+  },
+  {
+   "k": "p",
+   "l": "Tiramisu",
+   "trade": 11.0,
+   "others": 12.7,
+   "n_trade": 464,
+   "n_others": 781,
+   "p": 0.3773
+  },
+  {
+   "k": "s",
+   "l": "Scallops",
+   "trade": 8.6,
+   "others": 7.2,
+   "n_trade": 467,
+   "n_others": 777,
+   "p": 0.3848
+  },
+  {
+   "k": "s",
+   "l": "Bruschetta",
+   "trade": 3.2,
+   "others": 2.4,
+   "n_trade": 467,
+   "n_others": 777,
+   "p": 0.4219
+  },
+  {
+   "k": "s",
+   "l": "Steak tartare and carpaccio",
+   "trade": 3.6,
+   "others": 2.8,
+   "n_trade": 467,
+   "n_others": 777,
+   "p": 0.4279
+  },
+  {
+   "k": "p",
+   "l": "Cheese board",
+   "trade": 4.7,
+   "others": 3.8,
+   "n_trade": 464,
+   "n_others": 781,
+   "p": 0.4427
+  },
+  {
+   "k": "m",
+   "l": "Pizza",
+   "trade": 2.8,
+   "others": 3.6,
+   "n_trade": 470,
+   "n_others": 788,
+   "p": 0.4468
+  },
+  {
+   "k": "m",
+   "l": "Sunday roast",
+   "trade": 2.6,
+   "others": 3.3,
+   "n_trade": 470,
+   "n_others": 788,
+   "p": 0.4544
+  },
+  {
+   "k": "s",
+   "l": "Dumplings and dim sum",
+   "trade": 3.0,
+   "others": 2.3,
+   "n_trade": 467,
+   "n_others": 777,
+   "p": 0.4624
+  },
+  {
+   "k": "p",
+   "l": "Cookies and cookie dough",
+   "trade": 1.9,
+   "others": 2.6,
+   "n_trade": 464,
+   "n_others": 781,
+   "p": 0.4823
+  },
+  {
+   "k": "d",
+   "l": "Crispy potatoes",
+   "trade": 2.6,
+   "others": 3.3,
+   "n_trade": 463,
+   "n_others": 765,
+   "p": 0.5017
+  },
+  {
+   "k": "s",
+   "l": "Crab",
+   "trade": 2.8,
+   "others": 2.2,
+   "n_trade": 467,
+   "n_others": 777,
+   "p": 0.5071
+  },
+  {
+   "k": "s",
+   "l": "Mussels and clams",
+   "trade": 2.8,
+   "others": 2.2,
+   "n_trade": 467,
+   "n_others": 777,
+   "p": 0.5071
+  },
+  {
+   "k": "d",
+   "l": "Sourdough and butter",
+   "trade": 3.0,
+   "others": 2.5,
+   "n_trade": 463,
+   "n_others": 765,
+   "p": 0.5706
+  },
+  {
+   "k": "d",
+   "l": "Potatoes, any style",
+   "trade": 3.0,
+   "others": 2.5,
+   "n_trade": 463,
+   "n_others": 765,
+   "p": 0.5706
+  },
+  {
+   "k": "p",
+   "l": "Affogato",
+   "trade": 1.7,
+   "others": 2.2,
+   "n_trade": 464,
+   "n_others": 781,
+   "p": 0.582
+  },
+  {
+   "k": "d",
+   "l": "Dauphinoise",
+   "trade": 2.4,
+   "others": 2.0,
+   "n_trade": 463,
+   "n_others": 765,
+   "p": 0.6244
+  },
+  {
+   "k": "m",
+   "l": "Steak",
+   "trade": 18.7,
+   "others": 17.8,
+   "n_trade": 470,
+   "n_others": 788,
+   "p": 0.6699
+  },
+  {
+   "k": "m",
+   "l": "Pulled pork and BBQ ribs",
+   "trade": 2.1,
+   "others": 1.9,
+   "n_trade": 470,
+   "n_others": 788,
+   "p": 0.7829
+  },
+  {
+   "k": "s",
+   "l": "Prawns and langoustines",
+   "trade": 6.2,
+   "others": 6.6,
+   "n_trade": 467,
+   "n_others": 777,
+   "p": 0.8054
+  },
+  {
+   "k": "d",
+   "l": "Fried chicken and tenders",
+   "trade": 2.2,
+   "others": 2.4,
+   "n_trade": 463,
+   "n_others": 765,
+   "p": 0.8261
+  },
+  {
+   "k": "d",
+   "l": "Mash and pomme puree",
+   "trade": 2.4,
+   "others": 2.2,
+   "n_trade": 463,
+   "n_others": 765,
+   "p": 0.8613
+  },
+  {
+   "k": "p",
+   "l": "Sponge and other cakes",
+   "trade": 4.5,
+   "others": 4.4,
+   "n_trade": 464,
+   "n_others": 781,
+   "p": 0.8861
+  },
+  {
+   "k": "p",
+   "l": "Crème brûlée",
+   "trade": 3.4,
+   "others": 3.3,
+   "n_trade": 464,
+   "n_others": 781,
+   "p": 0.9103
+  }
+ ],
+ "seafood_starter": {
+  "n": 379,
+  "mains": [
+   [
+    "Steak and beef",
+    102
+   ],
+   [
+    "Seafood",
+    61
+   ],
+   [
+    "Pasta and Italian",
+    37
+   ],
+   [
+    "Asian",
+    35
+   ],
+   [
+    "Game and duck",
+    25
+   ]
+  ]
+ },
+ "same_group": {
+  "n": 1066,
+  "same": 123,
+  "expected": 84.8
+ },
+ "groups": {
+  "Industry": 481,
+  "Creators": 418,
+  "Enthusiasts": 381
+ },
+ "venue_tie": {
+  "s": {
+   "n": 1244,
+   "named": 619,
+   "p": 49.8
+  },
+  "m": {
+   "n": 1258,
+   "named": 640,
+   "p": 50.9
+  },
+  "d": {
+   "n": 1228,
+   "named": 451,
+   "p": 36.7
+  },
+  "p": {
+   "n": 1245,
+   "named": 429,
+   "p": 34.5
+  }
+ },
+ "dish_tie": {
+  "Prawns and langoustines": {
+   "n": 98,
+   "named": 46,
+   "p": 46.9
+  },
+  "Green vegetables": {
+   "n": 98,
+   "named": 31,
+   "p": 31.6
+  },
+  "Cookies and cookie dough": {
+   "n": 29,
+   "named": 9,
+   "p": 31.0
+  },
+  "Ceviche and crudo": {
+   "n": 25,
+   "named": 12,
+   "p": 48.0
+  },
+  "Pizza": {
+   "n": 41,
+   "named": 26,
+   "p": 63.4
+  },
+  "Sticky toffee pudding": {
+   "n": 137,
+   "named": 33,
+   "p": 24.1
+  },
+  "Steak tartare and carpaccio": {
+   "n": 39,
+   "named": 20,
+   "p": 51.3
+  },
+  "Steak": {
+   "n": 228,
+   "named": 110,
+   "p": 48.2
+  },
+  "Haggis bon bons": {
+   "n": 35,
+   "named": 17,
+   "p": 48.6
+  },
+  "Fried chicken and tenders": {
+   "n": 53,
+   "named": 25,
+   "p": 47.2
+  },
+  "Chips and fries": {
+   "n": 279,
+   "named": 85,
+   "p": 30.5
+  },
+  "Tiramisu": {
+   "n": 150,
+   "named": 65,
+   "p": 43.3
+  },
+  "Scallops": {
+   "n": 107,
+   "named": 58,
+   "p": 54.2
+  },
+  "Pasta": {
+   "n": 145,
+   "named": 69,
+   "p": 47.6
+  },
+  "Curry": {
+   "n": 54,
+   "named": 28,
+   "p": 51.9
+  },
+  "Potatoes, any style": {
+   "n": 33,
+   "named": 10,
+   "p": 30.3
+  },
+  "Cheesecake": {
+   "n": 79,
+   "named": 23,
+   "p": 29.1
+  },
+  "Hummus and dips": {
+   "n": 44,
+   "named": 21,
+   "p": 47.7
+  },
+  "Sunday roast": {
+   "n": 38,
+   "named": 11,
+   "p": 28.9
+  },
+  "Ice cream, gelato and sorbet": {
+   "n": 121,
+   "named": 56,
+   "p": 46.3
+  },
+  "Dumplings and dim sum": {
+   "n": 51,
+   "named": 27,
+   "p": 52.9
+  },
+  "Tacos": {
+   "n": 27,
+   "named": 16,
+   "p": 59.3
+  },
+  "Soup": {
+   "n": 82,
+   "named": 30,
+   "p": 36.6
+  },
+  "Crispy potatoes": {
+   "n": 37,
+   "named": 19,
+   "p": 51.4
+  },
+  "Noodles and ramen": {
+   "n": 71,
+   "named": 41,
+   "p": 57.7
+  },
+  "Mac and cheese": {
+   "n": 73,
+   "named": 20,
+   "p": 27.4
+  },
+  "Chocolate, any style": {
+   "n": 31,
+   "named": 17,
+   "p": 54.8
+  },
+  "Mozzarella sticks": {
+   "n": 33,
+   "named": 17,
+   "p": 51.5
+  },
+  "Sponge and other cakes": {
+   "n": 55,
+   "named": 23,
+   "p": 41.8
+  },
+  "Dauphinoise": {
+   "n": 26,
+   "named": 1,
+   "p": 3.8
+  },
+  "Bruschetta": {
+   "n": 34,
+   "named": 15,
+   "p": 44.1
+  },
+  "Mash and pomme puree": {
+   "n": 28,
+   "named": 3,
+   "p": 10.7
+  },
+  "Pulled pork and BBQ ribs": {
+   "n": 25,
+   "named": 13,
+   "p": 52.0
+  },
+  "Sushi and sashimi": {
+   "n": 42,
+   "named": 23,
+   "p": 54.8
+  },
+  "Cod, hake and white fish": {
+   "n": 46,
+   "named": 24,
+   "p": 52.2
+  },
+  "Oysters": {
+   "n": 66,
+   "named": 39,
+   "p": 59.1
+  },
+  "Cheese board": {
+   "n": 52,
+   "named": 12,
+   "p": 23.1
+  },
+  "House salad": {
+   "n": 56,
+   "named": 27,
+   "p": 48.2
+  },
+  "Affogato": {
+   "n": 25,
+   "named": 10,
+   "p": 40.0
+  },
+  "Sourdough and butter": {
+   "n": 61,
+   "named": 29,
+   "p": 47.5
+  },
+  "Squid and octopus": {
+   "n": 26,
+   "named": 13,
+   "p": 50.0
+  },
+  "Focaccia": {
+   "n": 27,
+   "named": 8,
+   "p": 29.6
+  },
+  "Crème brûlée": {
+   "n": 42,
+   "named": 10,
+   "p": 23.8
+  },
+  "Chocolate fudge cake": {
+   "n": 50,
+   "named": 15,
+   "p": 30.0
+  },
+  "Crab": {
+   "n": 36,
+   "named": 14,
+   "p": 38.9
+  },
+  "Lamb": {
+   "n": 34,
+   "named": 11,
+   "p": 32.4
+  },
+  "Mussels and clams": {
+   "n": 30,
+   "named": 12,
+   "p": 40.0
+  },
+  "Chicken wings": {
+   "n": 38,
+   "named": 14,
+   "p": 36.8
+  },
+  "Steak pie": {
+   "n": 25,
+   "named": 12,
+   "p": 48.0
+  },
+  "Pavlova and meringue": {
+   "n": 36,
+   "named": 10,
+   "p": 27.8
+  }
+ }
+}

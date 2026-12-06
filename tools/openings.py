@@ -77,7 +77,16 @@ def compute():
         for k, n in (v.get('cs') or {}).items():
             cs[k] += n
     tie_course = {k: dict(n=PD['trends'][k]['n'], v=cs.get(k, 0), p=100 * cs.get(k, 0) / PD['trends'][k]['n']) for k in 'smdp'}
+    # one count per answer from the Responses sheet when it has been exported (tools/build_menu_pairs.py): the venue file
+    # can hold two venues for one answer, which put these rates one or two points high
+    try:
+        _mp = json.load(open(os.path.join(ROOT, 'tools', 'data', 'menu-pairs.json'), encoding='utf-8'))
+    except (OSError, ValueError):
+        _mp = {}
+    if _mp.get('venue_tie'):
+        tie_course = {k: dict(n=v['n'], v=v['named'], p=v['p']) for k, v in _mp['venue_tie'].items()}
     out['tie_course'] = tie_course
+    DT = _mp.get('dish_tie') or {}
 
     # ---- 2. dish ownership: for every dish with 40+ answers, how many name a venue, how many venues, and the leader's share
     dishes, seen = [], set()
@@ -94,7 +103,7 @@ def compute():
             gl = [(n, v) for n, v in vs if v['c'] == 'Glasgow']
             glt = sum(n for n, _ in gl)
             dishes.append(dict(k=k, l=l, slug=None, share=c['pct'], ans=c['n'], vm=vm, nv=len(vs),
-                               tie=min(100.0, 100 * vm / c['n']), lead=vs[0][1]['n'], lead_c=vs[0][1]['c'] or vs[0][1].get('co') or '',
+                               tie=DT[l]['p'] if l in DT else min(100.0, 100 * vm / c['n']), lead=vs[0][1]['n'], lead_c=vs[0][1]['c'] or vs[0][1].get('co') or '',
                                lead_s=100 * vs[0][0] / vm, glt=glt, gl_lead=gl[0][1]['n'] if gl else '', gl_s=100 * gl[0][0] / glt if glt else 0))
     for d in dishes:
         # an open field: lots of dreamers, few of them naming a place, and no venue holding the ones who do
@@ -153,6 +162,13 @@ def compute():
     out['trade'] = trade
     out['groups_n'] = gn
 
+    # ---- 5b and 7. respondent-level results (tools/build_menu_pairs.py, from the Responses sheet)
+    try:
+        MP = json.load(open(os.path.join(ROOT, 'tools', 'data', 'menu-pairs.json'), encoding='utf-8'))
+    except (OSError, ValueError):
+        MP = None
+    out['mp'] = MP
+
     # ---- 6. how solid it is
     hl = []
     for k in 'smdp':
@@ -192,13 +208,69 @@ def findings(O):
     if O.get('dream_total'):
         f.append(dict(id='price', t=f"The dream menu costs {money(O['dream_total'])} where guests eat",
                       s=f"Against {money(O['median_total'])} for four median-priced courses on the same menus. Steak is most of the gap."))
-    if O['trade']:
-        sea = next((t for t in O['trade'] if t['l'] == 'Seafood'), None)
-        pot = next((t for t in O['trade'] if t['l'] == 'Potatoes and fries'), None)
-        if sea and pot:
-            f.append(dict(id='trade', t='Chefs dream of seafood; creators dream of chips',
-                          s=f"Seafood is {pct(sea['Industry'], 1)} of trade answers against {pct(sea['Creators'], 1)} for creators; potatoes and fries {pct(pot['Creators'], 1)} against {pct(pot['Industry'], 1)}."))
+    td = _trade_dish(O)
+    if td:
+        up, dn = td
+        f.append(dict(id='trade', t=f"The trade dreams of {up[0]['l'].lower()}; everyone else of {dn[0]['l'].lower()}",
+                      s=f"{up[0]['l']} take {pct(up[0]['trade'], 1)} of the trade's {COURSE[up[0]['k']]} answers against {pct(up[0]['others'], 1)} for other guests; {dn[0]['l'].lower()} {pct(dn[0]['others'], 1)} of other guests' {COURSE[dn[0]['k']]}s against {pct(dn[0]['trade'], 1)}."))
+    pr = _pairs(O)
+    if pr:
+        f.append(dict(id='pairs', t=pr['title'], s=pr['line']))
     return f
+
+
+def _trade_dish(O):
+    """Dishes the trade names clearly more (or less) than creators and enthusiasts, p < 0.05."""
+    MP = O.get('mp')
+    if not MP:
+        return None
+    clear = [t for t in MP['trade'] if t['p'] < 0.05 and t['l'] not in ('Chocolate, any style', 'Potatoes, any style')]
+    up = sorted([t for t in clear if t['trade'] > t['others']], key=lambda t: -t['trade'] / max(t['others'], 0.1))
+    dn = sorted([t for t in clear if t['trade'] < t['others']], key=lambda t: -(t['others'] - t['trade']))
+    return (up, dn) if up and dn else None
+
+
+def _sea_line(MP, sea_pasta):
+    """Seafood starters: what they lead to beyond chance (lift), not just the most popular main, which is steak for everyone."""
+    g = MP['pairs']['sm']['group']['pairs']
+    ups = [p for p in g if p['a'] == 'Seafood' and p['lift'] > 1]
+    if not ups:
+        return ''
+    best = max(ups, key=lambda p: p['n'])
+    seq = sorted(ups, key=lambda p: -p['lift'])
+    t = (f'<p>Seafood is the most-chosen starter group, and it shapes what follows. Guests who start with seafood pick a seafood main {best["lift"]:.1f} times as often as chance '
+         f'({pct(best["within"], 1)} against {pct(best["base"], 1)})' if best['b'] == 'Seafood' else f'<p>Guests who start with seafood pick {best["b"].lower()} {best["lift"]:.1f} times as often as chance')
+    other = [p for p in seq if p is not best]
+    if other:
+        t += f', and {other[0]["b"].lower()} {other[0]["lift"]:.1f} times'
+    if sea_pasta:
+        t += f'; they are less likely to follow with pasta ({pct(sea_pasta["within"], 1)} against {pct(sea_pasta["base"], 1)})'
+    return t + '.'
+
+
+def _pairs(O):
+    """The strongest, best-supported course pairings (p < 0.01 and the most answers)."""
+    MP = O.get('mp')
+    if not MP:
+        return None
+    mp = [p for p in MP['pairs']['mp']['dish']['pairs'] if p['n'] >= 20]
+    md = [p for p in MP['pairs']['md']['dish']['pairs'] if p['n'] >= 12]
+    if not mp:
+        return None
+    a = max(mp, key=lambda p: p['n'])
+    t = f"{a['a']} guests finish on {a['b'].lower()}"
+    line = f"{pct(a['within'], 1)} of guests who choose {a['a'].lower()} pick {a['b'].lower()} for dessert, against {pct(a['base'], 1)} of everyone"
+    if md:
+        b = max(md, key=lambda p: p['n'])
+        line += f"; {b['b'].lower()} is their side {b['lift']:.1f} times as often as chance."
+    else:
+        line += '.'
+    return dict(title=t, line=line, top=a)
+
+
+def _and(xs):
+    xs = list(xs)
+    return xs[0] if len(xs) == 1 else ', '.join(xs[:-1]) + ' and ' + xs[-1]
 
 
 def _bars(rows, mx=None, fmt=lambda v: pct(v)):
@@ -298,22 +370,66 @@ def section(O, chap):
                    f'Source: {M["n"]} published menus of venues guests name most, read on {day(M["collected"])}. Medians of {", ".join(str(d["n"]) for d in dr)} prices for the four dishes; sharing cuts and platters are left out. Small samples: read as a guide.')
         finding(4, 'price', 'The cost of a dream', f'The dream menu costs {money(O["dream_total"])} where guests eat', t4, d4, c4)
 
-    # 5. trade against creators and enthusiasts
-    if O['trade']:
+    # 5. trade against creators and enthusiasts: food groups (partner-data.js) and single dishes (menu-pairs.json)
+    td = _trade_dish(O)
+    gn = O['groups_n']
+    if td or O['trade']:
         tr = {t['l']: t for t in O['trade']}
         sea, pot = tr.get('Seafood'), tr.get('Potatoes and fries')
-        gn = O['groups_n']
         t5 = (f'<p>The panel has three kinds of guest: {gn.get("Industry", 0)} in the trade, {gn.get("Creators", 0)} food creators and {gn.get("Enthusiasts", 0)} enthusiasts. '
-              + (f'Their dreams differ where it matters for a menu. Seafood is {pct(sea["Industry"], 1)} of trade answers but {pct(sea["Creators"], 1)} of creators&rsquo;; '
-                 f'potatoes and fries are {pct(pot["Creators"], 1)} of creators&rsquo; answers against {pct(pot["Industry"], 1)} for the trade.</p>' if sea and pot else '</p>')
-              + '<p>Enthusiasts sit in between. A menu written by a kitchen to please other cooks will lean further into seafood than the guests who post about it.</p>')
-        d5 = ('<li><b>Venues:</b> test a new menu on guests, not just the team: the trade&rsquo;s favourites are not the public&rsquo;s.</li>'
+              + (f'At the level of food groups, seafood is {pct(sea["Industry"], 1)} of trade answers but {pct(sea["Creators"], 1)} of creators&rsquo;, and potatoes and fries '
+                 f'{pct(pot["Creators"], 1)} of creators&rsquo; answers against {pct(pot["Industry"], 1)} for the trade.</p>' if sea and pot else '</p>'))
+        if td:
+            up, dn = td
+            t5 += (f'<p>Dish by dish the gap is sharper. The trade names {_and(f"{t["l"].lower()} ({pct(t["trade"], 1)} against {pct(t["others"], 1)})" for t in up[:3])} '
+                   f'far more than other guests. Everyone else names {_and(f"{t["l"].lower()} ({pct(t["others"], 1)} against {pct(t["trade"], 1)})" for t in dn[:4])} more. '
+                   f'{_and(t["l"] for t in up[:2]).capitalize()}: the cook&rsquo;s order. {_and(t["l"].lower() for t in dn[:3]).capitalize()}: the guest&rsquo;s.</p>')
+        d5 = ('<li><b>Venues:</b> test a new menu on guests, not just the team: the trade&rsquo;s favourites are not the public&rsquo;s. Keep the oysters, but never at the expense of the chips.</li>'
+              '<li><b>Suppliers:</b> a chef buying for the kitchen and a guest ordering from the menu want different things; sell to both.</li>'
               '<li><b>Marketing:</b> creators drive reach, and they post the comfort sides. Make the chips worth a photo.</li>')
-        c5 = _card('What each group dreams of', 'Share of each group&rsquo;s food and drink answers, by food group.',
-                   '<div class="op-tab"><table><thead><tr><th>Food group</th><th>Trade</th><th>Creators</th><th>Enthusiasts</th></tr></thead><tbody>'
-                   + ''.join(f'<tr><td>{t["l"]}</td><td>{pct(t["Industry"], 1)}</td><td>{pct(t["Creators"], 1)}</td><td>{pct(t["Enthusiasts"], 1)}</td></tr>' for t in O['trade'])
-                   + '</tbody></table></div>', f'Source: Dream Menu interviews to {day(O["built"])}, guests who answered the dish questions, by how they describe themselves.')
-        finding(5, 'trade', 'Who is asking', 'Chefs dream of seafood; creators dream of chips', t5, d5, c5)
+        rows5 = ''
+        if td:
+            rows5 = ''.join(f'<tr><td>{t["l"]}</td><td>{COURSE[t["k"]]}</td><td>{pct(t["trade"], 1)}</td><td>{pct(t["others"], 1)}</td><td>{"Trade" if t["trade"] > t["others"] else "Other guests"}</td><td>{"Strong" if t["p"] < 0.01 else "Indicative"}</td></tr>'
+                            for t in sorted(td[0] + td[1], key=lambda t: -abs(t['trade'] - t['others'])))
+        c5 = _card('What the trade names more, and less, than other guests', 'Dishes where the trade&rsquo;s share differs from creators&rsquo; and enthusiasts&rsquo; beyond chance (p &lt; 0.05), on each course.',
+                   '<div class="op-tab"><table><thead><tr><th>Dish</th><th>Course</th><th>Trade</th><th>Other guests</th><th>Named more by</th><th>Evidence</th></tr></thead><tbody>'
+                   + rows5 + '</tbody></table></div>',
+                   f'Source: the Responses sheet, the {gn.get("Industry", 0)} trade guests against the {gn.get("Creators", 0) + gn.get("Enthusiasts", 0)} creators and enthusiasts who answered the dish questions, '
+                   f'recoded as the published shares. Shares are of each group&rsquo;s answers to that course. '
+                   f'{len(O["mp"]["trade"]) if O.get("mp") else ""} dishes were compared, so one or two &ldquo;indicative&rdquo; rows (p &lt; 0.05) could be chance; &ldquo;strong&rdquo; rows pass p &lt; 0.01.')
+        title5 = f'The trade dreams of {td[0][0]["l"].lower()}; everyone else of {td[1][0]["l"].lower()}' if td else 'Chefs dream of seafood; creators dream of chips'
+        finding(5, 'trade', 'Who is asking', title5, t5, d5, c5)
+
+    # 6. how guests build the meal: course pairings from the Responses sheet
+    pr = _pairs(O)
+    if pr:
+        MP = O['mp']
+        ss, sg = MP['seafood_starter'], MP['same_group']
+        stp = pr['top']
+        md = MP['pairs']['md']['dish']['pairs']; mpg = MP['pairs']['mp']['dish']['pairs']
+        side_bits = [f'{p["b"].lower()} ({p["lift"]:.1f}&times;)' for p in md if p['a'] == stp['a']]
+        piz = next((p for p in mpg if p['a'] == 'Pizza'), None)
+        sm_g = MP['pairs']['sm']['group']['pairs']
+        sea_pasta = next((p for p in sm_g if p['a'] == 'Seafood' and p['b'] == 'Pasta and Italian'), None)
+        t6 = (f'<p>Every guest names a whole menu, so we can see which dishes travel together. Steak is the clearest case. {pct(stp["within"], 1)} of the {stp["na"]} guests whose dream main is '
+              f'{stp["a"].lower()} finish with {stp["b"].lower()}, against {pct(stp["base"], 1)} of everyone'
+              + (f', and they pick {" and ".join(side_bits)} as their side far more than chance would give.' if side_bits else '.') + ' The steakhouse menu writes itself.</p>'
+              + _sea_line(MP, sea_pasta)
+              + (f' On smaller numbers, {piz["a"].lower()} guests pick {piz["b"].lower()} for dessert {piz["lift"]:.1f} times as often as everyone else ({piz["n"]} guests).' if piz else '')
+              + f'</p><p>Most guests mix, helped by naming dishes from different venues: only {pct(100 * sg["same"] / sg["n"])} keep their starter and main in the same food group, '
+              f'though that is more than the {pct(100 * sg["expected"] / sg["n"])} chance would give.</p>')
+        d6 = ('<li><b>Venues:</b> build set menus and bundles from pairings guests already make: steak, a gratin or mac and cheese, sticky toffee pudding. Put the dessert on the table before the bill.</li>'
+              '<li><b>Venues:</b> a seafood starter is the natural opener for a steak menu; pair the two on a tasting or Sunday menu.</li>'
+              '<li><b>Suppliers:</b> sell the meal, not the line: range the side and the pudding with the steak.</li>')
+        prs = ([dict(p, c='Main and side') for p in md] + [dict(p, c='Main and dessert') for p in mpg])
+        rows6 = ''.join(f'<tr><td>{p["a"]}</td><td>{p["b"]}</td><td>{p["c"]}</td><td>{p["n"]}</td><td>{pct(p["within"], 1)}</td><td>{pct(p["base"], 1)}</td><td>{p["lift"]:.1f}&times;</td></tr>'
+                        for p in sorted(prs, key=lambda p: -p['n']))
+        c6 = _card('Dishes guests put together', 'Pairings that turn up far more often than chance (p &lt; 0.01), from guests who answered both courses.',
+                   '<div class="op-tab"><table><thead><tr><th>If they choose</th><th>They also choose</th><th>Courses</th><th>Guests</th><th>Of them</th><th>Of everyone</th><th>Lift</th></tr></thead><tbody>'
+                   + rows6 + '</tbody></table></div>',
+                   f'Source: the Responses sheet, {MP["pairs"]["mp"]["dish"]["n"]:,} guests with a main and a dessert, recoded as the published shares. Many pairs are tested at once, '
+                   'so only those at p &lt; 0.01 are shown; pairs with fewer than 20 guests are a lead, not a rule.')
+        finding(6, 'pairs', 'The whole meal', pr['title'], t6, d6, c6)
 
     # how solid
     hq = H['quarters']
@@ -322,9 +438,11 @@ def section(O, chap):
           + f'<li>{pct(H["trade"])} of the panel work in the trade and {pct(H["glasgow"])} of venue mentions are in Glasgow. Shares, not counts, are used so smaller cities compare fairly, and the trade split above shows where it matters.</li>'
           + f'<li>{pct(H["once"])} of the {H["venues"]:,} venues are named by one guest only, so a single mention is normal. The top 20 venues hold {pct(H["top20"])} of all mentions; no venue dominates.</li>'
           + f'<li>The current quarter has {hq[-1]} interviews so far against {max(hq)} in the busiest; quarter-on-quarter moves are only called when they pass a significance test.</li>'
-          + f'<li>Menu prices come from {M["n"]} menus, enough for a guide, not a price index.</li></ul>'
+          + f'<li>Menu prices come from {M["n"]} menus, enough for a guide, not a price index.</li>'
+          + ('<li>Pairings and the trade split read each guest&rsquo;s whole answer from the Responses sheet. Many pairs are tested at once, so a pairing is only reported at p &lt; 0.01.</li>' if O.get('mp') else '')
+          + '</ul>'
           + '<p>More on the method and outside checks: <a href="/analysis/trust">Can we trust it?</a></p></div>')
-    sub = ('A consultant&rsquo;s read of the same answers: not what is popular, but where demand is not yet met. Five findings, each with what a venue, a supplier '
+    sub = ('A consultant&rsquo;s read of the same answers: not what is popular, but where demand is not yet met. Six findings, each with what a venue, a supplier '
            'or a foodie can do about it, then how solid the evidence is.')
     return chap(4, 'Where are the openings?', headline(O), sub, ''.join(body) + hb, 'openings', part='Question four')
 
@@ -336,7 +454,7 @@ CSS = ('.op-f{border-top:1px solid var(--line,#ddd);padding:28px 0 8px;margin-to
        '.op-txt{max-width:72ch}.op-txt p{margin:0 0 10px}'
        '.op-do{border-left:4px solid var(--gold,#e5b80b);background:var(--paper,#f7f5ef);padding:12px 16px;margin:12px 0 18px;max-width:72ch}'
        '.op-do>b{display:block;font-size:12px;letter-spacing:.08em;text-transform:uppercase;margin-bottom:6px}.op-do ul{margin:0;padding-left:18px}.op-do li{margin:4px 0}'
-       '.op-card{max-width:760px}.op-src{font-size:12px;color:var(--muted,#666);margin:10px 0 0}'
+       '.op-card{max-width:900px}.op-src{font-size:12px;color:var(--muted,#666);margin:10px 0 0}'
        '.op-tab{overflow-x:auto}.op-tab table{border-collapse:collapse;width:100%;font-size:14px}.op-tab th,.op-tab td{text-align:left;padding:7px 10px;border-bottom:1px solid var(--line,#e5e5e5);white-space:nowrap}'
        '.op-tab th{font-size:12px;text-transform:uppercase;letter-spacing:.04em;color:var(--muted,#666)}.op-tab td:nth-child(n+2){font-variant-numeric:tabular-nums}'
        '.op-pairs>div{display:grid;grid-template-columns:150px 1fr;gap:4px 12px;align-items:center;padding:6px 0;border-bottom:1px solid var(--line,#eee)}'

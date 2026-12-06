@@ -250,6 +250,39 @@ def cut_card(d):
     return ''.join(cards)
 
 
+# "Goes with" (6 Dec 2026): course pairings guests make more often than chance, from the Responses sheet
+# (tools/build_menu_pairs.py, p < 0.01). Words only, so the card is open to everyone.
+try:
+    _MPAIR = json.load(open('tools/data/menu-pairs.json', encoding='utf-8'))
+except (OSError, ValueError):
+    _MPAIR = None
+_CW = {'sm': ('starter', 'main'), 'md': ('main', 'side'), 'mp': ('main', 'dessert')}
+
+
+def pairs_card(d):
+    if not _MPAIR:
+        return ''
+    out = []
+    for key, (ca, cb) in _CW.items():
+        blk = _MPAIR['pairs'][key]['dish']
+        N = blk['n']
+        for p in blk['pairs']:
+            small = ' <span class="pg-mut">(small numbers)</span>' if p['n'] < 12 else ''
+            if p['a'] == d['l']:
+                out.append((p['n'], f'<li><a href="/trends/{slugify(p["b"])}">{E(p["b"])}</a> as the {cb}: {p["within"]:.1f}% of guests who choose {E(d["l"].lower())} as their {ca}, '
+                                    f'against {p["base"]:.1f}% of everyone ({p["lift"]:.1f}&times;){small}</li>'))
+            elif p['b'] == d['l']:
+                nb = p['base'] * N / 100
+                out.append((p['n'], f'<li><a href="/trends/{slugify(p["a"])}">{E(p["a"])}</a> as the {ca}: {p["within"]:.1f}% of guests who choose {E(p["a"].lower())} pick {E(d["l"].lower())} as their {cb}, '
+                                    f'against {p["base"]:.1f}% of everyone ({p["lift"]:.1f}&times;){small}</li>'))
+    if not out:
+        return ''
+    lis = ''.join(x for _, x in sorted(out, key=lambda x: -x[0]))
+    return (f'<div class="card"><h2>Goes with</h2><ul class="pg-goes">{lis}</ul>'
+            f'<p class="pg-mut">Dishes guests put on the same dream menu far more often than chance would give (p &lt; 0.01). '
+            f'<a href="/analysis/openings#pairs">How guests build the meal</a></p></div>')
+
+
 written = []
 for s, d in DISHES.items():
     ci = CI.get(d['c'])
@@ -292,6 +325,7 @@ for s, d in DISHES.items():
   <div class="card"><h2>By market</h2>{('<div class="tablewrap" style="border:0"><table><thead><tr><th>Market</th><th class="num">Share here</th><th class="num">All markets</th></tr></thead><tbody>' + mk_rows + '</tbody></table></div><p class="pg-mut">Share of each market&#39;s venue-linked dish mentions, so markets with fewer answers compare fairly; shown from three mentions. Markets outside Scotland are early signals.</p>') if mk_rows else '<p class="pg-mut">Not enough venue mentions to compare markets yet.</p>'}</div>
   <div class="card"><h2>Where guests go for it</h2>{('<ol class="pg-list">' + vl + '</ol>' + vnote) if vl else '<p class="pg-mut">No venue named for this dish more than once yet.</p>'}</div>
   {cut_card(d)}
+  {pairs_card(d)}
   {benchlib.dish_card(s)}
   <div class="card pg-lock" id="dm-move" data-slug="{s}"><h2>Is it rising?</h2><p>Quarter-by-quarter movement, a clear-move test and a trend score out of 10 for {E(d["l"])} are for Dream Menu partners.</p><p><a class="go" href="/login?next=/trends/{s}">Partner sign-in</a> · <a class="go" href="/for-business#work">Become a partner</a></p></div>
 </div></section>
