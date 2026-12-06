@@ -121,6 +121,9 @@ FOLD = ('<section class="ph-sec"><div class="wrap"><details class="ph-fold"><sum
 
 conf = blk('conf')
 TOP = conf + '\n' + QUARTER.replace('<section class="ph-sec">', '<section class="ph-sec" id="p-quarter">', 1).replace('<h2>This quarter</h2>', '<h2 data-short="This quarter">This quarter, for partners</h2>', 1)
+# the rep sheet this week (6 Dec 2026): counts and the top Tier A accounts, linking into /partner/accounts
+from rep_teaser import hub_panel as _rep_panel, teaser as _rep_teaser
+TOP += _rep_panel()
 # market watch (outside findings beside live Dream Menu figures): drawn by partner/sell.js from partner/sell-data.js
 TOP += ('<section class="ph-sec ph-alt" id="market-watch"><div class="wrap"><div class="ph-head"><h2 data-short="Market watch">The market around you</h2>'
         '<p>Six findings from this year&rsquo;s trade research, each set beside what Dream Menu shows and what to do about it.</p></div>'
@@ -180,5 +183,7 @@ if '<!--fb-bench-->' in fb:
     fb = re.sub(r'<!--fb-bench-->.*?<!--/fb-bench-->', lambda m: BENCH, fb, count=1, flags=re.S)
 else:
     fb = fb.replace('<!--/fb-routes-->', '<!--/fb-routes-->\n' + BENCH, 1)
+fb = re.sub(r'<!--rep-teaser-->.*?<!--/rep-teaser-->', '', fb, flags=re.S)
+fb = fb.replace('<!--/fb-routes-->', '<!--/fb-routes--><!--rep-teaser-->' + _rep_teaser() + '<!--/rep-teaser-->', 1)
 open('for-business.html', 'w', encoding='utf-8').write(fb)
 print('partner/hub.js, partner.html (redirect) and for-business.html written;', len(up), 'up,', len(dn), 'down; next review after', q_end)

@@ -327,11 +327,12 @@ for s, d in DISHES.items():
   {cut_card(d)}
   {pairs_card(d)}
   {benchlib.dish_card(s)}
+  <div class="card rc-card" id="dm-rep" data-dish="{s}" hidden></div>
   <div class="card pg-lock" id="dm-move" data-slug="{s}"><h2>Is it rising?</h2><p>Quarter-by-quarter movement, a clear-move test and a trend score out of 10 for {E(d["l"])} are for Dream Menu partners.</p><p><a class="go" href="/login?next=/trends/{s}">Partner sign-in</a> · <a class="go" href="/for-business#work">Become a partner</a></p></div>
 </div></section>
 {('<section><div class="wrap"><h2 class="pg-h2">Also in ' + E(d["g"].lower()) + '</h2><div class="pg-chips">' + rel + '</div></div></section>') if rel else ''}
 <section><div class="wrap">{SRC}</div></section>
-<script src="/partner/dish-moves.js" defer></script><script src="/dish-move.js" defer></script>'''
+<script src="/partner/dish-moves.js" defer></script><script src="/dish-move.js" defer></script><script src="/partner/sell-data.js" defer></script><script src="/rep-card.js" defer></script>'''
     ld = {'@context': 'https://schema.org', '@type': 'Article', 'headline': f'{d["l"]}: how often guests choose it', 'dateModified': P['last'],
           'publisher': {'@type': 'Organization', 'name': 'Dream Menu', 'url': SITE}, 'about': d['l'], 'url': f'{SITE}/trends/{s}'}
     written.append(page(f'/trends/{s}', f'{d["l"]}: dish trend | Dream Menu',
@@ -534,10 +535,12 @@ for v in PUBLIC_V:
   {aw_html}
   <div class="card"><h2>Also named in {E(v["c"])}</h2><ol class="pg-list">{near_html}</ol><p class="pg-mut">{('<a href="' + city_url(v) + '">The ' + E(v["c"]) + ' guide</a> · ') if city_url(v) else ''}<a href="/rankings">Full rankings</a></p></div>
 </div></section>
+<section class="rc-sec"><div class="wrap"><div class="card rc-card rc-wide" id="dm-rep" data-venue="{s}" hidden></div></div></section>
 {('<section><div class="wrap"><h2 class="pg-h2">In guests&rsquo; words</h2><div class="pg-quotes">' + quotes + '</div></div></section>') if quotes else ''}
 <section><div class="wrap"><div class="card pg-badge"><div><h2>Run {E(v["n"])}?</h2><p>Show guests you made the list. Add the free &ldquo;Named on Dream Menu&rdquo; badge to your website; it links back to this page.</p>
 <p><a class="go" href="/badge?v={s}">Get the badge</a> · <a class="go" href="/restaurant-mot">Restaurant MOT</a></p></div>
-<a href="/badge?v={s}"><img src="/badge.svg" alt="Named on Dream Menu" width="180" height="60"></a></div>{SRC}</div></section>'''
+<a href="/badge?v={s}"><img src="/badge.svg" alt="Named on Dream Menu" width="180" height="60"></a></div>{SRC}</div></section>
+<script src="/partner/sell-data.js" defer></script><script src="/rep-card.js" defer></script>'''
     ld = {'@context': 'https://schema.org', '@type': 'Restaurant', 'name': v['n'], 'url': f'{SITE}/venue/{s}'}
     if v.get('ad') and v.get('p') == 'exact':
         ld['address'] = v['ad']

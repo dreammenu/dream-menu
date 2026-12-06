@@ -207,7 +207,8 @@ G = dict(P=P, D=D, SC=SC, AU=AU, OPJ=OPJ, MP=MP, AN=AN, fmt=fmt, pct1=pct1, dish
          n_q=n_q, q_prev=q_prev, soup=soup, ck=ck, stp=stp, FIND=FIND, cov=cov, menu_words=menu_words, mrows=mrows,
          one_dish=[re.sub(r'^<li>|</li>$', '', r) for r in _rows], season=_season, deb=deb, pc=pc, tap=tap,
          gl_rows=_toprows('city:Glasgow|United Kingdom'), ed_rows=_toprows('city:Edinburgh|United Kingdom'), summary=summary, editions=_eds)
-body = quarterly_report.build(G) + '\n<!--signup--><!--/signup-->'
+from rep_teaser import teaser as _rep_teaser   # the rep sheet, locked: counts only (6 Dec 2026)
+body = quarterly_report.build(G) + _rep_teaser() + '\n<!--signup--><!--/signup-->'
 RHEAD = HEAD.replace('<link rel="stylesheet" href="/pages.css">', '<link rel="stylesheet" href="/pages.css">\n<link rel="stylesheet" href="/case.css"><script src="/case.js" defer></script>', 1)
 
 

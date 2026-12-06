@@ -449,6 +449,9 @@ for sl, kick, title, ids, line in PARTS:
         content += _role_box(1)                                   # opening a venue or investing
     if sl == 'partner' and len(_roles) > 2:
         content = content.replace('<div class="iv-pzone">', _role_box(2) + '<div class="iv-pzone">', 1)   # suppliers
+    if sl == 'openings':   # the rep sheet, surfaced where suppliers read about gaps (6 Dec 2026): counts only, locked
+        from rep_teaser import teaser as _rep_teaser
+        content += _rep_teaser()
     content += _chapter_nav(sl)
     hero = (f'<section class="iv-hero navy an-sub"><div class="iv-wrap"><span class="iv-kick">{kick}</span><h1>{title}</h1>'
             f'<p class="lede">{line}. From {N_ALL} Dream Menu interviews, refreshed every week.</p></div></section>')

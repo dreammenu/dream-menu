@@ -39,6 +39,7 @@ P = load('partner-data.js', 'DM_PARTNER')
 W = json.load(open('tools/data/market-watch.json', encoding='utf-8'))
 ST = json.load(open('tools/data/venue-status.json', encoding='utf-8')) if os.path.exists('tools/data/venue-status.json') else None
 OA = load('other-awards.js', 'DM_OA')['v']
+STOP = {'the', 'restaurant', 'kitchen', 'house', 'cafe', 'glasgow', 'edinburgh', 'london', 'grill', 'and', 'with', 'street', 'road'}
 MIN_M = D['meta']['thresholds'].get('min_public_mentions', 2)
 
 # weights: a Back dish counts in full, a Watch dish half, a dish in a Grow food group (not itself scored) a third,
@@ -98,10 +99,18 @@ for n, v in enumerate(D['venues']):
     o = (ST or {}).get('v', {}).get(v['i']) or {}
     lic = o.get('lic') or {}
     st = {k: x for k, x in dict(s=o.get('s'), r=o.get('r'), d=o.get('d'), cap=lic.get('cap'), lg=lic.get('g'), ch=lic.get('ch')).items() if x}
-    rows.append(dict(n=v['n'], p=re.sub(r'-x$', '', v['i']), mk=market(v), c=v.get('tw') or v['c'], ad=v.get('ad') or '',
+    # guest quotes that name the venue, the same rule as the public venue page (build_venue_pages.py)
+    _keys = [w for w in re.findall(r"[a-z0-9']+", slugify(v['n']).replace('-', ' ')) if len(w) >= 4 and w not in STOP]
+    qs = [t for c_, t in (v.get('q') or []) if _keys and any(k in slugify(t).replace('-', ' ') for k in _keys)][:2]
+    rows.append(dict(la=v.get('la'), lo=v.get('lo'), cu=((v.get('k') or [[None]])[0][0] or ''), q=qs,
+                     n=v['n'], p=re.sub(r'-x$', '', v['i']), mk=market(v), c=v.get('tw') or v['c'], ad=v.get('ad') or '',
                      m=v['m'], g=v.get('g') or v['m'], aw=(aw['a'][0] if aw and aw.get('a') else (OA[v['i']][0][0] if OA.get(v['i']) else '')), st=st, ch=v.get('y') == 'chain',
                      r=sell, w=sorted(risk, key=lambda r: -r['k'])[:2]))
 rows.sort(key=lambda r: -sum(b['x'] for b in r['r'].values()))
+# 6 Dec 2026: account score and tier on every row (Tier A the top 25, B the next 50), shared by the rep sheet and the playbook
+for _i, _r in enumerate(rows):
+    _r['sc'] = round(sum(b['x'] for b in _r['r'].values()), 2)
+    _r['tier'] = 'A' if _i < 25 else 'B' if _i < 75 else 'C'
 
 # ---------------------------------------------------------------- market watch: outside finding, Dream Menu reading, what to do
 TR = P['trends']
@@ -158,35 +167,41 @@ for prop in ('name="description"', 'property="og:description"'):
     h = re.sub(r'(<meta ' + prop + r' content=")[^"]*', lambda m: m.group(1) + E_(DESC), h)
 h = re.sub(r'(<meta property="og:title" content=")[^"]*', lambda m: m.group(1) + E_(T), h)
 h = re.sub(r'(<link rel="canonical" href=")[^"]*', lambda m: m.group(1) + 'https://www.dream-menu.com/partner/accounts', h)
-h = h.replace('<link rel="stylesheet" href="/brand.css">', '<link rel="stylesheet" href="/brand.css">\n<link rel="stylesheet" href="/pages.css">\n<link rel="stylesheet" href="/dmviz.css">', 1)
+h = h.replace('<link rel="stylesheet" href="/brand.css">', '<link rel="stylesheet" href="/brand.css">\n<link rel="stylesheet" href="/pages.css">\n<link rel="stylesheet" href="/dmviz.css">\n<link rel="stylesheet" href="/partner/rep.css">', 1)
 h = h.replace('</head>', '<meta name="robots" content="noindex, nofollow">\n</head>', 1)
 LAST_H = dt.date.fromisoformat(P['last']).strftime('%-d %B %Y')
+_tA = sum(1 for r in rows if r['tier'] == 'A')
+_kp = [(len(rows), 'venues scored'), (_tA, 'Tier A accounts'), (by_mk['Glasgow'], 'in Glasgow'), (by_mk['Edinburgh'], 'in Edinburgh'),
+       (len(ST['leads']) if ST else 0, 'new openings'), (sum(1 for r in rows if r['w']), 'to protect'), (sum(1 for r in rows if r['aw']), 'with an award or listing')]
 BODY = f'''<main class="pg">
-<section class="pg-hero"><div class="wrap">
-<p class="eyebrow">Partners · Where to sell it</p>
-<h1>Venues to call, range by range</h1>
-<p class="lede">Every Scottish venue guests have named at least twice, scored for each supplier range by the dishes guests name there and whether those dishes are worth backing. Lead with the first dish; check the &ldquo;watch out&rdquo; column before you go.</p>
-<p class="acct-noprint"><button class="cta" type="button" onclick="window.print()">Print this list</button> <a class="go" href="/partner/playbook">The account playbook</a> <a class="go" href="/analysis/partner#sell-sec">Back to the briefing</a></p>
+<section class="rp-hero"><div class="wrap">
+<p class="eyebrow">Partners · The rep sheet</p>
+<h1>Every venue to call, <em>and why</em></h1>
+<p class="lede">The Scottish venues guests name for dishes in Dunns ranges, scored by proven demand and tiered for the sales team. Pick a range and a market, find each venue on the map, see where its demand sits, and open any account for the dish to lead with, the play and what guests say.</p>
+<div class="rp-kpis">{"".join(f'<div class="rp-kpi"><b>{v:,}</b><span>{E_(l)}</span></div>' for v, l in _kp)}</div>
+<p class="rp-act acct-noprint"><a class="pri" href="/partner/playbook">The account playbook</a><a href="#new-openings">New openings</a><button type="button" onclick="window.print()">Print this list</button><a href="/analysis/partner#sell-sec">Partner briefing</a></p>
 </div></section>
 <section><div class="wrap">
+<h2 class="rp-h" style="margin-top:28px">Choose a range</h2><p class="rp-sub">Each card is a Dunns range: how many venues guests name for it, the strongest three and the cost watch. Tap one to filter everything below.</p>
+<div class="rp-rcs acct-noprint" id="rep-ranges"></div>
 <p class="pg-src" id="acct-print-h"></p>
-<div id="acct-sheet"></div>
+<div id="rep-app" style="margin-top:26px"></div>
 <div class="acct-noprint">
-<h2 id="new-openings">New openings to call</h2>
+<h2 id="new-openings" class="rp-h" style="margin-top:40px">New openings to call</h2>
 <div id="acct-leads"></div>
-<h2>How to use it</h2>
+<h2 class="rp-h" style="margin-top:34px">How to use it</h2>
 <ul>
-<li><b>Pick a range and a market</b>, then work down the list. The first dish in each row is the one to open with; &ldquo;also&rdquo; lists the next two.</li>
-<li><b>Tick the venues that already buy from you.</b> &ldquo;Not yet ours&rdquo; then shows the prospects. The ticks stay in this browser only; nothing is sent to Dream Menu.</li>
-<li><b>Read it as proven demand at the venue</b>, not as who supplies it today. A venue named for scallops sells scallops guests remember; whether it buys them from you is your list, not ours.</li>
-<li><b>Check the status line</b> under each venue: the latest food hygiene result, &ldquo;new&rdquo; for a venue registered in the last year, a licence that changed hands, and for Glasgow the licensed capacity, a rough guide to account size. &ldquo;Not found on the hygiene register&rdquo; usually means closed or renamed, but sometimes a venue is registered under a company or sister name, so check before you strike it off.</li>
-<li><b>Mind the cost watch</b> line above the table: where input costs are rising, pitch the spec that protects the operator&rsquo;s margin.</li>
+<li><b>Start with a range card or Tier A.</b> Every account shows the dish to open with: the dish guests name at that venue, how often, and whether it is a dish to back.</li>
+<li><b>Read the matrix for cross-sell.</b> A venue strong in one range and empty in the next is the second conversation.</li>
+<li><b>Tick the venues that already buy from you.</b> &ldquo;Not yet ours&rdquo; then shows the prospects, and the map rings your customers. The ticks stay in this browser only; nothing is sent to Dream Menu.</li>
+<li><b>Read it as proven demand at the venue</b>, not as who supplies it today.</li>
+<li><b>Check the status chips</b> before a visit: the latest food hygiene result, &ldquo;new this year&rdquo;, a new licence holder and, for Glasgow, licensed capacity, a rough guide to account size. &ldquo;Check it still trades&rdquo; usually means closed or renamed.</li>
 </ul>
-<p class="pg-src">Source: Dream Menu, {P["n_all"]:,} interviews to {LAST_H}; {len(rows)} Scottish venues. Calls (Back, Watch, Grow) come from the partner briefing and are rechecked at every Monday refresh. Status: Food Standards Agency food hygiene register and Glasgow City Council licensed premises data, both Open Government Licence; venues are matched by postcode and name, and any match we were not sure of is left blank. Partner only: please do not share outside your organisation.</p>
+<p class="pg-src">Source: Dream Menu, {P["n_all"]:,} interviews to {LAST_H}; {len(rows)} Scottish venues. Calls (Back, Watch, Grow) come from the partner briefing and are rechecked at every Monday refresh. Tier A is the top 25 venues by demand score across all ranges, Tier B the next 50. Status: Food Standards Agency food hygiene register and Glasgow City Council licensed premises data, both Open Government Licence. Partner only: please do not share outside your organisation.</p>
 </div>
 </div></section>
 </main>'''
-open('partner/accounts.html', 'w', encoding='utf-8').write(h + BODY + FOOT.replace('</body>', '<script src="/dmviz.js"></script><script src="/partner/sell-data.js"></script><script src="/partner/sell.js"></script>\n</body>', 1))
+open('partner/accounts.html', 'w', encoding='utf-8').write(h + BODY + FOOT.replace('</body>', '<script src="/dmviz.js"></script><script src="/partner/sell-data.js"></script><script src="/partner/play-data.js"></script><script src="/partner/sell.js"></script><script src="/partner/rep.js"></script>\n</body>', 1))
 print('partner/accounts.html written')
 
 # the account playbook reads partner/sell-data.js, so it is rebuilt with it (6 Dec 2026)

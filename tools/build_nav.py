@@ -62,7 +62,7 @@ ITAGS = {
  'b1': 'about', 'b9': 'about sales', 'b10': 'costs drinks', 'b11': 'places', 'b12': 'food menu', 'b13': 'food menu',
  'b14': 'drinks', 'b15': 'menu food', 'b16': 'places', 'b17': 'places', 'b18': 'food menu', 'b19': 'food places',
  'b20': 'costs', 'b21': 'places sales', 'b22': 'places', 'b23': 'menu costs sales', 'b24': 'menu food drinks', 'b25': 'sales menu food drinks',
- 'b2': 'about menu sales', 'b6': 'about sales', 'b7': 'sales places about', 'a0': 'about', 'a1': 'about', 'a3': 'about', 'a2': 'about', 'a4': 'about',
+ 'b2': 'about menu sales', 'b6': 'about sales', 'b7': 'sales places about', 'b8': 'sales about', 'a0': 'about', 'a1': 'about', 'a3': 'about', 'a2': 'about', 'a4': 'about',
 }
 # Pages that are not destinations (sign-in, errors, internal tools, redirects); everything else on disk must be in ITEMS.
 NOT_PAGES = {'/analysis', '/index', '/404', '/login', '/geocoder', '/review', '/insights', '/intelligence', '/partner', '/briefing', '/awards', '/', '/offline'}
@@ -82,7 +82,7 @@ KEYWORDS = {
  'o5': 'behavioural psychology nudges bread decoy wait', 'o6': 'checklist bathroom sunday festive christmas january quiet season price rise supplier solo diners celebration',
  'o7': 'instagram tiktok reviews google tripadvisor reply', 'o8': 'research evidence studies nudges menu psychology pricing no-shows reminder texts loyalty cards buffet plates music cutlery wine glass', 'o10': 'myths choice overload mints wansink',
  'o11': 'test trial experiment a/b sample size', 'o12': 'audit review consultancy diagnostic mystery', 'b3': 'quarterly briefing sales team movers', 
- 'a0': 'about us mission why who founder gordon best story contact podcast napkin pitch youtube spotify', 'b1': 'partnership sponsor commission research data', 'b7': 'contact commission sponsor partner', 'a1': 'method methodology data sources interviews geocoding', 'a2': 'gdpr data protection cookies', 'a4': 'app install phone mobile home screen offline iphone android download', 'a3': 'press media journalist quote statistics logo credit',
+ 'a0': 'about us mission why who founder gordon best story contact podcast napkin pitch youtube spotify', 'b1': 'partnership sponsor commission research data', 'b7': 'rep sheet accounts venues to call map tier targets prospects sales', 'b8': 'account playbook sales plays openings protect talk track objections', 'a1': 'method methodology data sources interviews geocoding', 'a2': 'gdpr data protection cookies', 'a4': 'app install phone mobile home screen offline iphone android download', 'a3': 'press media journalist quote statistics logo credit',
 }
 AUD_ICON = {
  'food': '<path d="M7 3v7a2 2 0 0 0 4 0V3M9 3v18M17 3c-2 2-2.5 4-2.5 7H17v11"/>',
@@ -108,13 +108,13 @@ GROUPS = [  # key, label, landing page, one-line summary. Two pillars first (2 D
 # pages all list the same pages, with the same names, in the same order. Five sections.
 # Four sections (24 Nov 2026): no separate partner menu. The briefing sits with the findings, working with us and
 # the press kit with About; the rep sheet (venues to call) is reached from the briefing.
-SEC = {'analysis': ['h1', 'f24', 'f21', 'f17', 'f33', 'f22', 'f19', 'h6', 'f20', 'r1', 'b9', 'b2'],
+SEC = {'analysis': ['h1', 'f24', 'f21', 'f17', 'f33', 'f22', 'f19', 'h6', 'f20', 'r1', 'b9', 'b2', 'b7', 'b8'],
        'trends': ['h2', 'f6', 'f30', 'f7', 'h3', 'f31', 'f9', 'f13', 'f15'],
        'venues': ['o30', 'o1', 'o8', 'o12', 'o13'],
        'about': ['a0', 'a1', 'a4', 'a2', 'x1', 'b1', 'a3']}
 # Each section is split into short labelled groups: the dropdown shows them as titled columns, a short page's tab bar
 # shows only its own group, and the footer uses the same titles. Each pillar opens with its overview hub (2 Dec 2026).
-SUB = {'analysis': [('The findings', ['h1', 'f24', 'f21', 'f17', 'f33', 'f22', 'f19', 'h6']), ('Reports and briefings', ['f20', 'r1', 'b9', 'b2'])],
+SUB = {'analysis': [('The findings', ['h1', 'f24', 'f21', 'f17', 'f33', 'f22', 'f19', 'h6']), ('Reports and briefings', ['f20', 'r1', 'b9', 'b2', 'b7', 'b8'])],
        'trends': [('Find a place', ['h2', 'f6', 'f30', 'f7']), ('Play and join in', ['h3', 'f31', 'f9', 'f13', 'f15'])],
        'venues': [('Tools for your venue', ['o30', 'o1', 'o8']), ('Get a review or a badge', ['o12', 'o13'])],
        'about': [('About Dream Menu', ['a0', 'a1', 'a4', 'a2', 'x1']), ('Work with us', ['b1', 'a3'])]}
@@ -130,14 +130,14 @@ EYEBROW = {'/report': 'Reports · Report 2026, edition 6', '/cities': 'City guid
            '/privacy': 'Privacy'}
 # Where each top-level page sits (children follow their parent). MENU = the pages listed in the footer;
 # everything else is one click away on /explore and in search.
-PLACE = {'f1': 'trends', 'f19': 'analysis', 'f9': 'trends', 'f31': 'trends', 'f13': 'trends',
+PLACE = {'b7': 'analysis', 'f1': 'trends', 'f19': 'analysis', 'f9': 'trends', 'f31': 'trends', 'f13': 'trends',
          'f6': 'trends', 'f30': 'trends', 'f7': 'trends',
          'f16': 'analysis', 'r0': 'analysis', 'f20': 'analysis', 'r1': 'analysis', 'r4': 'analysis', 'r7': 'analysis', 'r12': 'analysis', 'r15': 'analysis', 'b9': 'analysis',
          'o1': 'venues', 'o30': 'venues', 'o8': 'venues', 'o13': 'venues', 'o12': 'venues',
          'b1': 'about', 'b2': 'analysis', 'h1': 'analysis', 'h2': 'trends', 'h3': 'trends', 'h6': 'analysis', 'x1': 'about', 'f22': 'analysis',
          'a0': 'about', 'a1': 'about', 'a3': 'about', 'a2': 'about', 'a4': 'about', 'f15': 'trends'}
 MENU = [i for g in SEC.values() for i in g]
-RETITLE = {'h1': 'Overview', 'h2': 'Overview', 'f22': 'Benchmarks: can we trust it?', 'b7': 'Venues to call', 'f24': 'Demand by course',
+RETITLE = {'h1': 'Overview', 'h2': 'Overview', 'f22': 'Benchmarks: can we trust it?', 'b7': 'Rep sheet: venues to call', 'f24': 'Demand by course',
            'f21': 'Rising and falling dishes', 'f17': 'City by city differences', 'f33': 'Openings for venues and suppliers', 'h6': 'Forecasts to 2031',
            'o13': 'Venue badge', 'r0': 'All reports', 'f1': 'The dream menu', 'r1': 'Report 2026 (annual)', 'b2': 'Partner briefing',
            'b1': 'Ways to work with us', 'f16': 'The analysis', 'b9': 'Insight Series (16 reports)', 'f19': 'Dish-by-dish trends',
@@ -240,7 +240,8 @@ ITEMS = [
  ('b25', 'The festive night out', '/case-studies/festive', 'December question: going out more, food and drink together, friends or office, turkey on a set menu', 'biz', 'supplier venue press food', 0, 'b9'),
  ('b2', 'Partner briefing', '/analysis/partner', 'Clear movers, buying calls, dish scores and partnership dates, read on the site. Charts unlock at sign-in', 'biz', 'supplier', 0, None),
  ('b6', 'Partner one-pager', '/onepager', 'One page to share with your team', 'biz', 'supplier', 0, 'b2'),
- ('b7', 'Rep sheet: venues to call', '/partner/accounts', 'Scottish venues guests name for rising dishes, by range, with the dish to lead with', 'biz', 'supplier', 0, 'b2'),
+ ('b7', 'Rep sheet: venues to call', '/partner/accounts', 'Every Scottish venue to call for Dunns ranges: tiers, a map, the dish to open with and the play for each account', 'biz', 'supplier', 0, None),
+ ('b8', 'Account playbook', '/partner/playbook', 'Who to call and what to say: six sales plays, new openings, accounts to protect and actions for every team', 'biz', 'supplier', 0, 'b7'),
 
  ('a0', 'About Dream Menu', '/about', 'Why we do it, what we do and who is behind it, including the Napkin Pitch podcast', 'about', 'food venue new chef supplier investor press', 1, None),
  ('a1', 'How it works', '/how-it-works', 'Where the data comes from, how venues are placed and which guides count', 'about', 'press', 0, None),
