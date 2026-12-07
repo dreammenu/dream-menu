@@ -156,3 +156,7 @@ head = re.sub(r'(<meta property="og:title" content=")[^"]*', lambda m: m.group(1
 head = re.sub(r'(<link rel="canonical" href=")[^"]*', r'\g<1>https://www.dream-menu.com/press', head)
 open('press.html', 'w', encoding='utf-8').write(head + '<main>\n' + body + '\n</main>' + foot)
 print('wrote press.html:', [f[0] for f in FACTS])
+# 7 Dec 2026: the same public facts for the "Did you know?" strip that dm-visual.js draws on the home, findings,
+# where-to-eat and about pages (figures already public in the press kit; nothing from the partner files)
+_pf = [{'b': re.sub('<[^>]+>', '', f[0]), 't': re.sub('<[^>]+>', '', html.unescape(f[1]) if 'html' in globals() else f[1])} for f in FACTS]
+open('facts-public.js', 'w', encoding='utf-8').write('/* Public facts from the press kit (tools/build_press.py). */\nwindow.DM_FACTS=' + json.dumps(_pf, ensure_ascii=False, separators=(',', ':')) + ';\n')

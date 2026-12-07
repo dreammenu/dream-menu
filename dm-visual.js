@@ -26,7 +26,20 @@ var P={
   pie:'<path d="M12 3a9 9 0 1 0 9 9h-9z"/><path d="M15 2.5A8 8 0 0 1 21.5 9H15z"/>',
   trophy:'<path d="M8 4h8v5a4 4 0 0 1-8 0z"/><path d="M8 6H4.5c0 3 1.5 4.5 3.7 4.8M16 6h3.5c0 3-1.5 4.5-3.7 4.8"/><path d="M12 13v4M8.5 21h7M9.5 17h5v4h-5z"/>',
   briefcase:'<rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V5h6v2M3 12.5h18"/>',
-  calendar:'<rect x="3.5" y="5" width="17" height="15" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4"/>'
+  calendar:'<rect x="3.5" y="5" width="17" height="15" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4"/>',
+  quote:'<path d="M6 17c-1.7 0-3-1.3-3-3V11c0-3 2-5 5-6l.6 1.3C6.8 7.2 6 8.4 6 10h3v7z"/><path d="M15 17c-1.7 0-3-1.3-3-3V11c0-3 2-5 5-6l.6 1.3c-1.8.9-2.6 2.1-2.6 3.7h3v7z"/>',
+  check:'<circle cx="12" cy="12" r="9"/><path d="m8 12.5 2.7 2.7L16.5 9.5"/>',
+  spark:'<path d="M12 3v4M12 17v4M3 12h4M17 12h4M6 6l2.5 2.5M15.5 15.5 18 18M6 18l2.5-2.5M15.5 8.5 18 6"/>',
+  book:'<path d="M4 5a2 2 0 0 1 2-2h13v15H6a2 2 0 0 0-2 2z"/><path d="M4 20a2 2 0 0 0 2 1h13v-3"/><path d="M9 7h6"/>',
+  compass:'<circle cx="12" cy="12" r="9"/><path d="m15.5 8.5-2 5-5 2 2-5z"/>',
+  coin:'<circle cx="12" cy="12" r="9"/><path d="M14.5 8.5c-.6-.9-1.6-1.3-2.7-1.3-1.6 0-2.8.9-2.8 2.2 0 3 5.6 1.8 5.6 4.9 0 1.4-1.3 2.4-3 2.4-1.2 0-2.3-.5-2.9-1.4M12 5.5v1.7M12 16.8v1.7"/>',
+  eye:'<path d="M2.5 12S6 5.5 12 5.5 21.5 12 21.5 12 18 18.5 12 18.5 2.5 12 2.5 12Z"/><circle cx="12" cy="12" r="3"/>',
+  rocket:'<path d="M12 15c3.5-2.5 6-6.5 6-11-4.5 0-8.5 2.5-11 6l5 5Z"/><path d="M7 10 4 11l2 3M14 17l-1 3-3-2"/><circle cx="14" cy="8" r="1.3"/>',
+  heart:'<path d="M12 20s-7.5-4.6-7.5-10A4.3 4.3 0 0 1 12 7.4 4.3 4.3 0 0 1 19.5 10c0 5.4-7.5 10-7.5 10Z"/>',
+  clock:'<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>',
+  leaf:'<path d="M5 19c0-8 5-14 15-14 0 10-6 15-14 15"/><path d="M5 19 13 11"/>',
+  fish:'<path d="M3 12c3-4 7-5.5 11-5 2 .3 4 1.8 5 5-1 3.2-3 4.7-5 5-4 .5-8-1-11-5Z"/><path d="M3 12 1 9v6z"/><circle cx="15.5" cy="11" r=".8"/>',
+  chat:'<path d="M4 5h16v11H9l-5 4z"/>'
 };
 function svg(k,cls){return '<svg class="dmi '+(cls||'')+'" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">'+P[k]+'</svg>'}
 window.DM_ICON=svg;
@@ -70,6 +83,102 @@ function countUp(){
   })},{threshold:.6});
   els.forEach(function(e){io.observe(e)});
 }
-function run(){decorate();countUp()}
+
+/* ---------- less text, more to look at (7 Dec 2026) ----------
+   Section headings get an icon badge; figures in long paragraphs are picked out; long runs of paragraphs fold after
+   the first two behind "Keep reading"; list bullets become ticks; quotes get a quote mark; long pages get a reading
+   bar and an estimated reading time; the home, findings, where-to-eat and about pages get a "Did you know?" strip of
+   public figures from the press kit (facts-public.js). Nothing here reads partner data. */
+var HICON=[[/playbook|lesson|hospitality book/,'book'],[/recommend|what to do|action|next step|use it|how to|ideas?\b|tips?\b/,'bulb'],[/dessert|pudding|tiramisu|sweet/,'dessert'],
+  [/drink|cocktail|wine|beer|whisky|soft|bar\b/,'drink'],[/starter/,'starter'],[/side|chips|fries/,'side'],[/\bmains?\b|steak|beef/,'main'],[/seafood|scallop|fish|oyster/,'fish'],
+  [/veg|vegan|vegetarian|salad|green/,'leaf'],[/price|cost|£|spend|budget|money|value/,'coin'],[/city|cities|glasgow|edinburgh|neighbourhood|district|market/,'city'],
+  [/map|where/,'map'],[/venue|place|restaurant|account|rep sheet/,'shop'],[/rising|falling|trend|move|change|forecast|future|2030|2031/,'trend'],
+  [/guest|who|people|foodie|operator|trade|team/,'people'],[/quote|words|said|voice/,'quote'],[/method|source|how we|trust|benchmark|check/,'shield'],
+  [/award|best|rank|top/,'trophy'],[/watch|risk|signal/,'eye'],[/new|opening|launch/,'rocket'],[/time|quarter|season|christmas|calendar|when/,'calendar'],
+  [/summary|answer|finding|key|headline|in brief|at a glance/,'target'],[/love|favourite|dream/,'heart']];
+var SKIPX='header.top,footer,nav,.pgate,.dmv-card,figure.ex,.ex-act,.dmv-act,.pb-lens,table,.cs-toc,.iv-toc,.extn,.mpanel,.h-stats,.pg-facts,.rc-card,.pg-hero,.iv-hero,.cs-cover,.hero,[class*="hero"],details summary';
+function inSkip(el){return !!el.closest(SKIPX)}
+function headings(){
+  $$('main h2').forEach(function(h){
+    if(h.querySelector('svg')||inSkip(h)||h.closest('.hf-card'))return;
+    var k=pick(h.textContent,HICON); if(!k)return;
+    h.classList.add('dmx-h'); h.insertAdjacentHTML('afterbegin','<span class="dmx-hi" aria-hidden="true">'+svg(k)+'</span>');
+  });
+}
+var NUMRX=/(£\d[\d,]*(?:\.\d+)?|\b\d{1,3}(?:,\d{3})+\b|\b\d+(?:\.\d+)?%|\b\d+(?:\.\d+)?\s?(?:times|×|pts|points)\b)/g;
+function figures(){
+  $$('main p').forEach(function(p){
+    if(p.getAttribute('data-dmx')||inSkip(p)||p.textContent.length<140||p.closest('.card h2'))return;
+    p.setAttribute('data-dmx','1');
+    var walker=doc.createTreeWalker(p,NodeFilter.SHOW_TEXT,null), nodes=[], n;
+    while((n=walker.nextNode()))if(!n.parentNode.closest('a,b,strong,mark,code'))nodes.push(n);
+    var done=0;
+    nodes.forEach(function(t){
+      if(done>=4)return; var v=t.nodeValue; NUMRX.lastIndex=0; if(!NUMRX.test(v))return; NUMRX.lastIndex=0;
+      var f=doc.createDocumentFragment(), last=0, m;
+      while((m=NUMRX.exec(v))&&done<4){f.appendChild(doc.createTextNode(v.slice(last,m.index)));var mk=doc.createElement('mark');mk.className='dmx-num';mk.textContent=m[0];f.appendChild(mk);last=m.index+m[0].length;done++}
+      f.appendChild(doc.createTextNode(v.slice(last))); t.parentNode.replaceChild(f,t);
+    });
+  });
+}
+function fold(){
+  var seen=[];
+  $$('main p').forEach(function(p){var par=p.parentNode;if(seen.indexOf(par)<0)seen.push(par)});
+  seen.forEach(function(box){
+    if(inSkip(box)||box.getAttribute('data-fold'))return;
+    var ps=[].slice.call(box.children).filter(function(x){return x.tagName==='P'&&!x.className});
+    var len=ps.reduce(function(s,x){return s+x.textContent.length},0);
+    if(ps.length<5||len<1500)return;
+    box.setAttribute('data-fold','1');
+    var hide=ps.slice(2); hide.forEach(function(x){x.classList.add('dmx-folded')});
+    var b=doc.createElement('button'); b.type='button'; b.className='dmx-more';
+    var mins=Math.max(1,Math.round(hide.reduce(function(s,x){return s+x.textContent.split(/\s+/).length},0)/220));
+    b.innerHTML=svg('book','dmi-inline')+'Keep reading <span>'+hide.length+' more paragraphs · '+mins+' min</span>';
+    b.onclick=function(){hide.forEach(function(x){x.classList.remove('dmx-folded')});b.remove()};
+    hide[hide.length-1].insertAdjacentElement('afterend',b);
+    if(location.hash){var tgt=doc.getElementById(location.hash.slice(1));if(tgt&&box.contains(tgt))b.onclick()}
+  });
+}
+function lists(){
+  $$('main ul').forEach(function(u){
+    if(inSkip(u)||u.className||u.closest('.card,.dmx-facts,.ex-recs,.ex-reads,.qr-pb,.op-do,.iv-do,nav'))return;
+    var li=[].slice.call(u.children); if(li.length<3||li.length>12)return;
+    if(li.some(function(x){return x.textContent.length>260}))return;
+    u.classList.add('dmx-ticks');
+  });
+  $$('main blockquote').forEach(function(q){if(!q.querySelector('.dmx-q')&&!inSkip(q))q.insertAdjacentHTML('afterbegin','<span class="dmx-q" aria-hidden="true">'+svg('quote')+'</span>')});
+}
+function progress(){
+  var m=doc.querySelector('main'); if(!m)return;
+  var words=m.textContent.split(/\s+/).length; if(words<1400)return;
+  var bar=doc.createElement('div'); bar.className='dmx-prog'; bar.innerHTML='<i></i>'; doc.body.appendChild(bar);
+  var i=bar.firstChild;
+  function upd(){var h=doc.documentElement, max=h.scrollHeight-h.clientHeight; i.style.width=(max>0?Math.min(100,100*h.scrollTop/max):0)+'%'}
+  window.addEventListener('scroll',upd,{passive:true}); upd();
+  var h1=doc.querySelector('main h1');
+  if(h1&&!/^\/(index)?$/.test(location.pathname.replace(/\.html$/,''))&&!doc.querySelector('.dmx-rt')){var mins=Math.max(1,Math.round(words/230));h1.insertAdjacentHTML('afterend','<p class="dmx-rt">'+svg('clock','dmi-inline')+mins+' min read</p>')}
+}
+var FACTPAGES=/^\/($|index$|findings$|eat$|about$|how-it-works$|for-business$|cities$|trends$)/;
+function facts(){
+  var path=location.pathname.replace(/\.html$/,'');
+  if(!FACTPAGES.test(path)||doc.querySelector('.dmx-facts'))return;
+  var go=function(){
+    var F=window.DM_FACTS; if(!F||!F.length)return;
+    var KI=[[/soup|starter/,'starter'],[/pasta|main|steak|turkey/,'main'],[/irn|coca|cola|coffee|tea|drink|cocktail/,'drink'],[/pineapple|pizza/,'pie'],[/dessert|pudding|tiramisu/,'dessert'],[/venue|places|hygiene/,'shop'],[/£|cost/,'coin'],[/interview|guest/,'talk']];
+    var sec=doc.createElement('section'); sec.className='dmx-facts';
+    var items=F.slice(0,12).map(function(f){var k=pick(f.t,KI)||'spark';return '<li><span class="dmx-fi">'+svg(k)+'</span><b>'+f.b+'</b><span>'+f.t+'</span></li>'}).join('');
+    sec.innerHTML='<div class="wrap"><div class="dmx-fh"><h2>'+svg('spark','dmi-inline')+'Did you know?</h2><span><button type="button" data-d="-1" aria-label="Previous">&larr;</button><button type="button" data-d="1" aria-label="Next">&rarr;</button></span></div><ul class="dmx-strip">'+items+'</ul><p class="dmx-src">From the <a href="/press">press kit</a>: figures you can quote.</p></div>';
+    var main=doc.querySelector('main'), first=main&&[].slice.call(main.children).filter(function(x){return x.tagName==='SECTION'})[0];
+    if(!first)return; first.insertAdjacentElement('afterend',sec);
+    var strip=sec.querySelector('.dmx-strip');
+    sec.querySelectorAll('button[data-d]').forEach(function(b){b.onclick=function(){strip.scrollBy({left:+b.getAttribute('data-d')*strip.clientWidth*0.8,behavior:'smooth'})}});
+  };
+  if(window.DM_FACTS)go();else{var sc=doc.createElement('script');sc.src='/facts-public.js';sc.onload=go;doc.head.appendChild(sc)}
+}
+function boxes(){
+  $$('.sowhat>b, .pb-lens>b, .op-do>b').forEach(function(b){if(!b.querySelector('.dmi'))b.insertAdjacentHTML('afterbegin',svg(b.parentNode.classList.contains('pb-lens')?'book':'bulb','dmi-inline'))});
+}
+function more(){try{boxes();headings();figures();fold();lists();progress();facts()}catch(e){}}
+function run(){decorate();countUp();more()}
 if(doc.readyState==='loading')doc.addEventListener('DOMContentLoaded',run);else run();
 })();
