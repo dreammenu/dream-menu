@@ -2,11 +2,11 @@
 "extract": "2026-12-06",
 "built": "2026-12-07",
 "source": "Food Standards Agency, Food Hygiene Information Scheme open data (Open Government Licence v3.0)",
-"n_scot": 1408,
-"n_exact": 853,
-"n_listed": 800,
-"n_new": 26,
-"n_check": 154,
+"n_scot": 1422,
+"n_exact": 855,
+"n_listed": 806,
+"n_new": 27,
+"n_check": 155,
 "ir_named": 11.3,
 "ir_all": 9.1,
 "lic": {
@@ -14,7 +14,7 @@
 "matched": 172,
 "latest": "2026-05-27"
 },
-"n_rated": 743,
+"n_rated": 749,
 "n_pool": 13118,
 "v": {
 "crabshakk-finnieston-x": {
@@ -9640,6 +9640,79 @@
 "c": 1.0,
 "rn": "Spitaki"
 },
+"ikigai-ramen-edinburgh": {
+"s": "listed",
+"r": "Pass",
+"d": "2026-11-06",
+"t": "Restaurant/Cafe/Canteen",
+"f": "1942711",
+"q": "near",
+"c": 1.0,
+"rn": "Ikigai Ramen"
+},
+"osteria-bau-bau-perth": {
+"s": "check"
+},
+"tacos-lah-edinburgh": {
+"s": "listed",
+"r": "Pass",
+"d": "2026-07-07",
+"t": "Restaurant/Cafe/Canteen",
+"f": "1950578",
+"q": "near",
+"c": 1.0,
+"rn": "Taco's Lah"
+},
+"the-ivy-asia-glasgow": {
+"s": "new",
+"r": "Awaiting Inspection",
+"d": "2026-09-10",
+"t": "Restaurant/Cafe/Canteen",
+"f": "2012268",
+"q": "postcode",
+"c": 0.9,
+"rn": "The Ivy Glasgow"
+},
+"noodle-sifu-glasgow": {
+"s": "listed",
+"r": "Improvement Required",
+"d": "2026-10-08",
+"t": "Restaurant/Cafe/Canteen",
+"f": "2000645",
+"q": "near",
+"c": 1.0,
+"rn": "Noodle Sifu"
+},
+"the-left-bank-glasgow": {
+"s": "listed",
+"r": "Pass",
+"d": "2022-08-30",
+"t": "Restaurant/Cafe/Canteen",
+"f": "21467",
+"q": "near",
+"c": 1.0,
+"rn": "The Left Bank"
+},
+"mackie-s-ice-cream-aberdeen": {
+"s": "listed",
+"r": "Pass",
+"d": "2020-02-03",
+"t": "Mobile caterer",
+"f": "1256894",
+"q": "postcode",
+"c": 0.97,
+"rn": "Mackies Ice Cream Trailer"
+},
+"the-antiquary-edinburgh": {
+"s": "listed",
+"r": "Pass",
+"d": "2024-10-20",
+"t": "Pub/bar/nightclub",
+"f": "100694",
+"q": "near",
+"c": 1.0,
+"rn": "THE ANTIQUARY"
+},
 "finsbay-flatiron-glasgow": {
 "s": "listed",
 "lic": {
@@ -10828,16 +10901,6 @@
 "mk": "Glasgow",
 "d": "2026-09-10",
 "f": "1993232",
-"dm": false
-},
-{
-"n": "The Ivy Glasgow",
-"t": "Restaurant or café",
-"a": "30 St Vincent Place, Glasgow",
-"pc": "G1 2HL",
-"mk": "Glasgow",
-"d": "2026-09-10",
-"f": "2012268",
 "dm": false
 },
 {

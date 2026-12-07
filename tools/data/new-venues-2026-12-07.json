@@ -1,0 +1,1477 @@
+{
+ "new_venues": [
+  {
+   "i": "ikigai-ramen-edinburgh",
+   "n": "Ikigai Ramen",
+   "c": "Edinburgh",
+   "tw": "",
+   "co": "United Kingdom",
+   "na": "Scotland",
+   "p": "street",
+   "la": 55.9483,
+   "lo": -3.1866,
+   "ad": "South Bridge, Edinburgh",
+   "no": "Address found online (South Bridge); pin placed on the street."
+  },
+  {
+   "i": "the-ritz-restaurant-london",
+   "n": "The Ritz Restaurant",
+   "c": "London",
+   "tw": "Mayfair",
+   "co": "United Kingdom",
+   "na": "England",
+   "p": "street",
+   "la": 51.5072,
+   "lo": -0.1416,
+   "ad": "Piccadilly, London",
+   "no": "Address found online (Piccadilly); pin placed on the street."
+  },
+  {
+   "i": "the-freemasons-at-wiswell",
+   "n": "The Freemasons at Wiswell",
+   "c": "Wiswell",
+   "tw": "",
+   "co": "United Kingdom",
+   "na": "England",
+   "p": "town",
+   "la": 53.8285,
+   "lo": -2.3929,
+   "ad": "Wiswell, Lancashire",
+   "no": "Placed in the town named by the guest; exact spot not known. The guest wrote Sitwell."
+  },
+  {
+   "i": "the-lighthouse-ashbourne",
+   "n": "The Lighthouse",
+   "c": "Ashbourne",
+   "tw": "",
+   "co": "United Kingdom",
+   "na": "England",
+   "p": "town",
+   "la": 53.0167,
+   "lo": -1.7317,
+   "ad": "Ashbourne, Derbyshire",
+   "no": "Placed in the town named by the guest; exact spot not known."
+  },
+  {
+   "i": "sloppy-s-york",
+   "n": "Sloppy's",
+   "c": "York",
+   "tw": "",
+   "co": "United Kingdom",
+   "na": "England",
+   "p": "city",
+   "la": 53.959,
+   "lo": -1.0815,
+   "ad": "York",
+   "no": "Placed in the city named by the guest; exact spot not known."
+  },
+  {
+   "i": "clucking-oinks-york",
+   "n": "Clucking Oinks",
+   "c": "York",
+   "tw": "",
+   "co": "United Kingdom",
+   "na": "England",
+   "p": "city",
+   "la": 53.96,
+   "lo": -1.083,
+   "ad": "York",
+   "no": "Placed in the city named by the guest; exact spot not known."
+  },
+  {
+   "i": "mangosteen-bristol",
+   "n": "Mangosteen",
+   "c": "Bristol",
+   "tw": "",
+   "co": "United Kingdom",
+   "na": "England",
+   "p": "city",
+   "la": 51.4545,
+   "lo": -2.5879,
+   "ad": "Bristol",
+   "no": "Placed in the city named by the guest; exact spot not known."
+  },
+  {
+   "i": "chicago-cut-steakhouse-chicago",
+   "n": "Chicago Cut Steakhouse",
+   "c": "Chicago",
+   "tw": "",
+   "co": "United States",
+   "na": "",
+   "p": "street",
+   "la": 41.888,
+   "lo": -87.633,
+   "ad": "LaSalle Street, Chicago",
+   "no": "Address found online (North LaSalle Street); pin placed on the street."
+  },
+  {
+   "i": "hudsons-steakhouse-bath",
+   "n": "Hudsons Steakhouse",
+   "c": "Bath",
+   "tw": "",
+   "co": "United Kingdom",
+   "na": "England",
+   "p": "city",
+   "la": 51.3811,
+   "lo": -2.359,
+   "ad": "Bath",
+   "no": "Placed in the city named by the guest; exact spot not known."
+  },
+  {
+   "i": "love-fish-sydney",
+   "n": "Love.Fish",
+   "c": "Sydney",
+   "tw": "Barangaroo",
+   "co": "Australia",
+   "na": "",
+   "p": "neighbourhood",
+   "la": -33.8606,
+   "lo": 151.2016,
+   "ad": "Barangaroo, Sydney",
+   "no": "Placed in Barangaroo; exact spot not known."
+  },
+  {
+   "i": "grazing-by-mark-greenaway-edinburgh",
+   "n": "Grazing by Mark Greenaway",
+   "c": "Edinburgh",
+   "tw": "",
+   "co": "United Kingdom",
+   "na": "Scotland",
+   "p": "street",
+   "la": 55.9488,
+   "lo": -3.2074,
+   "ad": "Rutland Street, Edinburgh",
+   "no": "Address found online (Waldorf Astoria Edinburgh, Rutland Street); pin placed on the street."
+  },
+  {
+   "i": "bossman-street-food-dumfries",
+   "n": "Bossman Street Food",
+   "c": "Dumfries",
+   "tw": "",
+   "co": "United Kingdom",
+   "na": "Scotland",
+   "p": "town",
+   "la": 55.07,
+   "lo": -3.605,
+   "ad": "Dumfries",
+   "no": "Placed in the town named by the guest; exact spot not known."
+  },
+  {
+   "i": "mercado-do-bolhao-porto",
+   "n": "Mercado do Bolhão",
+   "c": "Porto",
+   "tw": "",
+   "co": "Portugal",
+   "na": "",
+   "p": "street",
+   "la": 41.1496,
+   "lo": -8.6066,
+   "ad": "Rua Formosa, Porto",
+   "no": "Address found online (Mercado do Bolhão); pin placed on the street."
+  },
+  {
+   "i": "kalinga-glasgow",
+   "n": "Kalinga",
+   "c": "Glasgow",
+   "tw": "",
+   "co": "United Kingdom",
+   "na": "Scotland",
+   "p": "street",
+   "la": 55.8646,
+   "lo": -4.2593,
+   "ad": "West Regent Street, Glasgow",
+   "no": "Address found online (West Regent Street); pin placed on the street."
+  },
+  {
+   "i": "viana-barcelona",
+   "n": "Viana",
+   "c": "Barcelona",
+   "tw": "",
+   "co": "Spain",
+   "na": "",
+   "p": "city",
+   "la": 41.383,
+   "lo": 2.177,
+   "ad": "Barcelona",
+   "no": "Placed in the city named by the guest; exact spot not known."
+  },
+  {
+   "i": "osteria-bau-bau-perth",
+   "n": "Osteria Bau Bau",
+   "c": "Perth",
+   "tw": "",
+   "co": "United Kingdom",
+   "na": "Scotland",
+   "p": "street",
+   "la": 56.3953,
+   "lo": -3.43,
+   "ad": "11 South St John's Place, Perth PH1 5SU",
+   "no": "Address found online (South St John's Place); pin placed on the street."
+  },
+  {
+   "i": "tacos-lah-edinburgh",
+   "n": "Tacos Lah",
+   "c": "Edinburgh",
+   "tw": "",
+   "co": "United Kingdom",
+   "na": "Scotland",
+   "p": "street",
+   "la": 55.9551,
+   "lo": -3.1897,
+   "ad": "Bonnie & Wild, St James Quarter, Edinburgh",
+   "no": "Address found online (Bonnie & Wild food hall, St James Quarter); pin placed on the street."
+  },
+  {
+   "i": "saltwater-brig-kircubbin",
+   "n": "Saltwater Brig",
+   "c": "Kircubbin",
+   "tw": "",
+   "co": "United Kingdom",
+   "na": "Northern Ireland",
+   "p": "town",
+   "la": 54.487,
+   "lo": -5.532,
+   "ad": "Kircubbin, County Down",
+   "no": "Placed in the town named by the guest; exact spot not known."
+  },
+  {
+   "i": "ro-bi-pizzeria-ercolano",
+   "n": "Ro.Bi Pizzeria",
+   "c": "Ercolano",
+   "tw": "",
+   "co": "Italy",
+   "na": "",
+   "p": "town",
+   "la": 40.806,
+   "lo": 14.348,
+   "ad": "Ercolano",
+   "no": "Placed in Ercolano, by Herculaneum, as the guest named; exact spot not known."
+  },
+  {
+   "i": "rainey-s-chippy-donaghadee",
+   "n": "Rainey's",
+   "c": "Donaghadee",
+   "tw": "",
+   "co": "United Kingdom",
+   "na": "Northern Ireland",
+   "p": "town",
+   "la": 54.643,
+   "lo": -5.535,
+   "ad": "Donaghadee, County Down",
+   "no": "Placed in the town named by the guest; exact spot not known."
+  },
+  {
+   "i": "madame-sousou-new-york",
+   "n": "Madame Sousou",
+   "c": "New York",
+   "tw": "Astoria",
+   "co": "United States",
+   "na": "",
+   "p": "neighbourhood",
+   "la": 40.764,
+   "lo": -73.923,
+   "ad": "Astoria, Queens, New York",
+   "no": "Placed in Astoria; exact spot not known."
+  },
+  {
+   "i": "green-chilli-bangor",
+   "n": "Green Chilli",
+   "c": "Bangor",
+   "tw": "",
+   "co": "United Kingdom",
+   "na": "Northern Ireland",
+   "p": "town",
+   "la": 54.664,
+   "lo": -5.669,
+   "ad": "Bangor, County Down",
+   "no": "Placed in the town named by the guest; exact spot not known."
+  },
+  {
+   "i": "maliki-london",
+   "n": "Maliki",
+   "c": "London",
+   "tw": "Camberwell",
+   "co": "United Kingdom",
+   "na": "England",
+   "p": "neighbourhood",
+   "la": 51.474,
+   "lo": -0.093,
+   "ad": "Camberwell, London",
+   "no": "Placed in Camberwell; exact spot not known."
+  },
+  {
+   "i": "figo-london",
+   "n": "FIGO",
+   "c": "London",
+   "tw": "Stratford",
+   "co": "United Kingdom",
+   "na": "England",
+   "p": "neighbourhood",
+   "la": 51.5416,
+   "lo": -0.0034,
+   "ad": "Stratford, London",
+   "no": "Placed in Stratford as the guest named; exact spot not known."
+  },
+  {
+   "i": "natura-pizza-london",
+   "n": "Natura Pizza",
+   "c": "London",
+   "tw": "Hackney Wick",
+   "co": "United Kingdom",
+   "na": "England",
+   "p": "neighbourhood",
+   "la": 51.543,
+   "lo": -0.025,
+   "ad": "Hackney Wick, London",
+   "no": "Placed in Hackney Wick; exact spot not known."
+  },
+  {
+   "i": "the-ivy-asia-glasgow",
+   "n": "The Ivy Asia",
+   "c": "Glasgow",
+   "tw": "",
+   "co": "United Kingdom",
+   "na": "Scotland",
+   "p": "street",
+   "la": 55.8611,
+   "lo": -4.2513,
+   "ad": "30 St Vincent Place, Glasgow G1 2HL",
+   "no": "Address found online (St Vincent Place); pin placed on the street."
+  },
+  {
+   "i": "noodle-sifu-glasgow",
+   "n": "Noodle Sifu",
+   "c": "Glasgow",
+   "tw": "",
+   "co": "United Kingdom",
+   "na": "Scotland",
+   "p": "street",
+   "la": 55.8655,
+   "lo": -4.262,
+   "ad": "Sauchiehall Street, Glasgow",
+   "no": "Placed on Sauchiehall Street as the guest named; exact spot not known."
+  },
+  {
+   "i": "the-left-bank-glasgow",
+   "n": "The Left Bank",
+   "c": "Glasgow",
+   "tw": "West End",
+   "co": "United Kingdom",
+   "na": "Scotland",
+   "p": "street",
+   "la": 55.8735,
+   "lo": -4.2836,
+   "ad": "Gibson Street, Glasgow",
+   "no": "Address found online (Gibson Street, West End); pin placed on the street."
+  },
+  {
+   "i": "burtons-grill-charleston",
+   "n": "Burtons Grill",
+   "c": "Charleston",
+   "tw": "",
+   "co": "United States",
+   "na": "",
+   "p": "city",
+   "la": 32.7765,
+   "lo": -79.9311,
+   "ad": "Charleston, South Carolina",
+   "no": "Placed in the city named by the guest; exact spot not known."
+  },
+  {
+   "i": "beautiful-south-charleston",
+   "n": "Beautiful South",
+   "c": "Charleston",
+   "tw": "",
+   "co": "United States",
+   "na": "",
+   "p": "city",
+   "la": 32.778,
+   "lo": -79.933,
+   "ad": "Charleston, South Carolina",
+   "no": "Placed in Charleston, where the guest named their other places; exact spot not known."
+  },
+  {
+   "i": "xo-brasserie-charleston",
+   "n": "XO Brasserie",
+   "c": "Charleston",
+   "tw": "",
+   "co": "United States",
+   "na": "",
+   "p": "city",
+   "la": 32.775,
+   "lo": -79.929,
+   "ad": "Charleston, South Carolina",
+   "no": "Placed in Charleston, where the guest named their other places; exact spot not known."
+  },
+  {
+   "i": "ha-long-cafe-charleston",
+   "n": "Ha Long Cafe",
+   "c": "Charleston",
+   "tw": "",
+   "co": "United States",
+   "na": "",
+   "p": "city",
+   "la": 32.779,
+   "lo": -79.934,
+   "ad": "Downtown Charleston, South Carolina",
+   "no": "Placed in the city named by the guest; exact spot not known."
+  },
+  {
+   "i": "v-modern-italian-charleston",
+   "n": "V Modern Italian",
+   "c": "Charleston",
+   "tw": "",
+   "co": "United States",
+   "na": "",
+   "p": "city",
+   "la": 32.777,
+   "lo": -79.93,
+   "ad": "Charleston, South Carolina",
+   "no": "Placed in Charleston, where the guest named their other places; exact spot not known."
+  },
+  {
+   "i": "chubby-fish-charleston",
+   "n": "Chubby Fish",
+   "c": "Charleston",
+   "tw": "",
+   "co": "United States",
+   "na": "",
+   "p": "city",
+   "la": 32.78,
+   "lo": -79.936,
+   "ad": "Charleston, South Carolina",
+   "no": "Placed in the city named by the guest; exact spot not known."
+  },
+  {
+   "i": "tiki-taco-s-north-charleston",
+   "n": "Tiki Taco's",
+   "c": "North Charleston",
+   "tw": "",
+   "co": "United States",
+   "na": "",
+   "p": "city",
+   "la": 32.8546,
+   "lo": -79.9748,
+   "ad": "North Charleston, South Carolina",
+   "no": "Placed in North Charleston as the guest named; exact spot not known."
+  },
+  {
+   "i": "le-swine-london",
+   "n": "Le Swine",
+   "c": "London",
+   "tw": "",
+   "co": "United Kingdom",
+   "na": "England",
+   "p": "city",
+   "la": 51.5074,
+   "lo": -0.1278,
+   "ad": "London",
+   "no": "Placed in the city named by the guest; exact spot not known."
+  },
+  {
+   "i": "bouchon-racine-london",
+   "n": "Bouchon Racine",
+   "c": "London",
+   "tw": "Farringdon",
+   "co": "United Kingdom",
+   "na": "England",
+   "p": "street",
+   "la": 51.5207,
+   "lo": -0.1046,
+   "ad": "Cowcross Street, London",
+   "no": "Address found online (Cowcross Street, Farringdon); pin placed on the street."
+  },
+  {
+   "i": "j-sheekey-london",
+   "n": "J Sheekey",
+   "c": "London",
+   "tw": "Covent Garden",
+   "co": "United Kingdom",
+   "na": "England",
+   "p": "street",
+   "la": 51.5113,
+   "lo": -0.1276,
+   "ad": "St Martin's Court, London",
+   "no": "Address found online (St Martin's Court, Covent Garden); pin placed on the street."
+  },
+  {
+   "i": "da-enzo-modena",
+   "n": "Da Enzo",
+   "c": "Modena",
+   "tw": "",
+   "co": "Italy",
+   "na": "",
+   "p": "city",
+   "la": 44.647,
+   "lo": 10.925,
+   "ad": "Modena",
+   "no": "Placed in the city named by the guest; exact spot not known."
+  },
+  {
+   "i": "aanaar-inari",
+   "n": "Aanaar",
+   "c": "Inari",
+   "tw": "",
+   "co": "Finland",
+   "na": "",
+   "p": "town",
+   "la": 68.906,
+   "lo": 27.03,
+   "ad": "Inari, Lapland",
+   "no": "Placed in the town named by the guest; exact spot not known."
+  },
+  {
+   "i": "chef-kenny-s-las-vegas",
+   "n": "Chef Kenny's",
+   "c": "Las Vegas",
+   "tw": "",
+   "co": "United States",
+   "na": "",
+   "p": "city",
+   "la": 36.1147,
+   "lo": -115.1728,
+   "ad": "Las Vegas",
+   "no": "Placed in the city named by the guest; exact spot not known."
+  },
+  {
+   "i": "fat-tuesday-las-vegas",
+   "n": "Fat Tuesday",
+   "c": "Las Vegas",
+   "tw": "",
+   "co": "United States",
+   "na": "",
+   "p": "city",
+   "la": 36.11,
+   "lo": -115.17,
+   "ad": "Las Vegas Strip",
+   "no": "Placed on the Las Vegas Strip as the guest named; exact spot not known."
+  },
+  {
+   "i": "paco-s-perth",
+   "n": "Paco's",
+   "c": "Perth",
+   "tw": "",
+   "co": "United Kingdom",
+   "na": "Scotland",
+   "p": "city",
+   "la": 56.3966,
+   "lo": -3.437,
+   "ad": "Perth",
+   "no": "Placed in the city named by the guest; exact spot not known."
+  },
+  {
+   "i": "mackie-s-ice-cream-aberdeen",
+   "n": "Mackie's Ice Cream",
+   "c": "Aberdeen",
+   "tw": "",
+   "co": "United Kingdom",
+   "na": "Scotland",
+   "p": "street",
+   "la": 57.1489,
+   "lo": -2.0985,
+   "ad": "Marischal Square, Aberdeen",
+   "no": "Placed at Marischal Square as the guest named."
+  },
+  {
+   "i": "jg-ross-aberdeen",
+   "n": "J G Ross",
+   "c": "Aberdeen",
+   "tw": "",
+   "co": "United Kingdom",
+   "na": "Scotland",
+   "p": "city",
+   "la": 57.165,
+   "lo": -2.101,
+   "ad": "Aberdeen",
+   "no": "Placed near the University of Aberdeen, as the guest named; exact spot not known."
+  },
+  {
+   "i": "la-tupina-bordeaux",
+   "n": "La Tupina",
+   "c": "Bordeaux",
+   "tw": "",
+   "co": "France",
+   "na": "",
+   "p": "street",
+   "la": 44.832,
+   "lo": -0.565,
+   "ad": "Rue Porte de la Monnaie, Bordeaux",
+   "no": "Address found online (Rue Porte de la Monnaie); pin placed on the street."
+  },
+  {
+   "i": "white-horse-oyster-bar-edinburgh",
+   "n": "White Horse Oyster Bar",
+   "c": "Edinburgh",
+   "tw": "",
+   "co": "United Kingdom",
+   "na": "Scotland",
+   "p": "street",
+   "la": 55.9508,
+   "lo": -3.1803,
+   "ad": "Canongate, Edinburgh",
+   "no": "Address found online (Canongate); pin placed on the street."
+  },
+  {
+   "i": "the-antiquary-edinburgh",
+   "n": "The Antiquary",
+   "c": "Edinburgh",
+   "tw": "Stockbridge",
+   "co": "United Kingdom",
+   "na": "Scotland",
+   "p": "street",
+   "la": 55.9576,
+   "lo": -3.2071,
+   "ad": "St Stephen Street, Edinburgh",
+   "no": "Address found online (St Stephen Street, Stockbridge); pin placed on the street."
+  },
+  {
+   "i": "les-demoiselles-dupuy-bouzigues",
+   "n": "Les Demoiselles Dupuy",
+   "c": "Bouzigues",
+   "tw": "",
+   "co": "France",
+   "na": "",
+   "p": "town",
+   "la": 43.448,
+   "lo": 3.657,
+   "ad": "Bouzigues",
+   "no": "Placed in the town named by the guest; exact spot not known."
+  }
+ ],
+ "fix_venues": {},
+ "mentions": [
+  {
+   "row": "1282",
+   "v": "ka-pao-x",
+   "course": "s",
+   "dish": "Corn ribs and caramel fried chicken",
+   "cat": "Korean / sticky fried chicken",
+   "q": "Corn ribs and caramel fried chicken at Ka Pao"
+  },
+  {
+   "row": "1282",
+   "v": "ikigai-ramen-edinburgh",
+   "course": "m",
+   "dish": "Laksa chicken ramen",
+   "cat": "Laksa",
+   "q": "Laksa chicken ramen from Ikigai"
+  },
+  {
+   "row": "1282",
+   "v": "moo-pie-edinburgh",
+   "course": "p",
+   "dish": "Cereal milk soft serve",
+   "cat": "Soft serve / Mr Whippy",
+   "q": "Cereal milk soft serve from Moo Pie Gelato"
+  },
+  {
+   "row": "1282",
+   "v": "freddy-hicks-glasgow",
+   "course": "h",
+   "dish": "",
+   "cat": null,
+   "q": "Freddy and Hicks in Glasgow"
+  },
+  {
+   "row": "1282",
+   "v": "peacock-s-ice-cream-x",
+   "course": "h",
+   "dish": "",
+   "cat": null,
+   "q": "Peacock's Ice Cream in Battlefield; their flavours are amazing"
+  },
+  {
+   "row": "1283",
+   "v": "dulse-seafood-wine-edinburgh-west-end-x",
+   "course": "s",
+   "dish": "Mussel crumpet",
+   "cat": "Mussels / clams",
+   "q": "Mussel crumpet from Dulse"
+  },
+  {
+   "row": "1283",
+   "v": "noto-x",
+   "course": "s",
+   "dish": "Crab butter",
+   "cat": "Crab",
+   "q": "Crab butter from Noto"
+  },
+  {
+   "row": "1283",
+   "v": "gloriosa-x",
+   "course": "m",
+   "dish": "Seasonal sharing main",
+   "cat": null,
+   "q": "Anything fresh and seasonal from Gloriosa"
+  },
+  {
+   "row": "1283",
+   "v": "dishoom-x",
+   "course": "d",
+   "dish": "Chilli broccoli salad",
+   "cat": "Tenderstem / broccoli",
+   "q": "Chilli broccoli salad from Dishoom"
+  },
+  {
+   "row": "1283",
+   "v": "dogstar-x",
+   "course": "h",
+   "dish": "",
+   "cat": null,
+   "q": "Dogstar in Leith"
+  },
+  {
+   "row": "1283",
+   "v": "the-kinneuchar-inn-kilconquhar",
+   "course": "h",
+   "dish": "",
+   "cat": null,
+   "q": "Kinneuchar Inn, Fife"
+  },
+  {
+   "row": "1284",
+   "v": "dumpling-monkey-x",
+   "course": "s",
+   "dish": "Pork and Chinese leaf dumplings",
+   "cat": "Dumplings / gyoza / dim sum",
+   "q": "The pork and Chinese leaf dumplings from Dumpling Monkey"
+  },
+  {
+   "row": "1284",
+   "v": "chez-jules-x",
+   "course": "m",
+   "dish": "Steak frites",
+   "cat": "Steak frites / steak and chips",
+   "q": "Chez Jules in Edinburgh; the steak frites were exceptional"
+  },
+  {
+   "row": "1284",
+   "v": "rafa-s-glasgow",
+   "course": "k",
+   "dish": "Mango Jarritos",
+   "cat": "Italian / craft soda",
+   "q": "Mango Jarritos at Rafa's"
+  },
+  {
+   "row": "1284",
+   "v": "eighty-eight-glasgow",
+   "course": "a",
+   "dish": "Clarified tomato martini",
+   "cat": "Dirty / classic martini",
+   "q": "The clarified tomato martini at Eighty Eight"
+  },
+  {
+   "row": "1284",
+   "v": "little-capo-edinburgh",
+   "course": "h",
+   "dish": "",
+   "cat": null,
+   "q": "Little Capo was very good"
+  },
+  {
+   "row": "1284",
+   "v": "shawarma-king-x",
+   "course": "h",
+   "dish": "",
+   "cat": null,
+   "q": "Anyone who has not tried Shawarma King needs to"
+  },
+  {
+   "row": "1285",
+   "v": "bar-dani-glasgow",
+   "course": "h",
+   "dish": "",
+   "cat": null,
+   "q": "Bar Dani"
+  },
+  {
+   "row": "1286",
+   "v": "crabshakk-botanics-x",
+   "course": "s",
+   "dish": "Oysters",
+   "cat": "Oysters",
+   "q": "Oysters, Crabshakk Botanics"
+  },
+  {
+   "row": "1286",
+   "v": "ramen-dayo-x",
+   "course": "m",
+   "dish": "Ramen",
+   "cat": "Ramen",
+   "q": "I love a ramen more than anything, so Ramen Dayo"
+  },
+  {
+   "row": "1286",
+   "v": "gloriosa-x",
+   "course": "d",
+   "dish": "Butter beans in tomato and anchovy sauce",
+   "cat": "Beans (baked, refried, pinto)",
+   "q": "The butter beans in a tomato and anchovy sauce from Gloriosa"
+  },
+  {
+   "row": "1286",
+   "v": "chinaskis-x",
+   "course": "a",
+   "dish": "Margarita",
+   "cat": "Margarita (classic / frozen)",
+   "q": "The margaritas in Chinaski's, Kelvingrove Café and Gloriosa"
+  },
+  {
+   "row": "1286",
+   "v": "kelvingrove-cafe-x",
+   "course": "a",
+   "dish": "Margarita",
+   "cat": "Margarita (classic / frozen)",
+   "q": "The margaritas in Chinaski's, Kelvingrove Café and Gloriosa"
+  },
+  {
+   "row": "1286",
+   "v": "gloriosa-x",
+   "course": "a",
+   "dish": "Margarita",
+   "cat": "Margarita (classic / frozen)",
+   "q": "The margaritas in Chinaski's, Kelvingrove Café and Gloriosa"
+  },
+  {
+   "row": "1286",
+   "v": "corner-shop-x",
+   "course": "h",
+   "dish": "",
+   "cat": null,
+   "q": "I loved Corner Shop, Glasgow"
+  },
+  {
+   "row": "1286",
+   "v": "caprese-don-costanzo-x",
+   "course": "h",
+   "dish": "",
+   "cat": null,
+   "q": "Caprese Don Costanzo, Glasgow"
+  },
+  {
+   "row": "1287",
+   "v": "the-ritz-restaurant-london",
+   "course": "m",
+   "dish": "Cabbage and snail salad",
+   "cat": "Salad",
+   "q": "Cabbage and snail salad at the Ritz Restaurant"
+  },
+  {
+   "row": "1288",
+   "v": "the-freemasons-at-wiswell",
+   "course": "s",
+   "dish": "Beef brioche pie",
+   "cat": null,
+   "q": "A beef brioche pie at the Freemasons"
+  },
+  {
+   "row": "1288",
+   "v": "the-lighthouse-ashbourne",
+   "course": "h",
+   "dish": "",
+   "cat": null,
+   "q": "The Lighthouse in Ashbourne; beautifully executed menus"
+  },
+  {
+   "row": "1289",
+   "v": "sloppy-s-york",
+   "course": "h",
+   "dish": "",
+   "cat": null,
+   "q": "Sloppy's in York"
+  },
+  {
+   "row": "1289",
+   "v": "clucking-oinks-york",
+   "course": "h",
+   "dish": "",
+   "cat": null,
+   "q": "Clucking Oinks in York"
+  },
+  {
+   "row": "1290",
+   "v": "mangosteen-bristol",
+   "course": "s",
+   "dish": "Som tam salad",
+   "cat": "Lettuce wraps / Thai bites",
+   "q": "Som tam salad, Mangosteen Bristol"
+  },
+  {
+   "row": "1290",
+   "v": "chicago-cut-steakhouse-chicago",
+   "course": "m",
+   "dish": "Bone-in prime rib",
+   "cat": "Ribeye steak",
+   "q": "The bone-in prime rib at Chicago Cut Steakhouse"
+  },
+  {
+   "row": "1290",
+   "v": "mangosteen-bristol",
+   "course": "h",
+   "dish": "",
+   "cat": null,
+   "q": "Mangosteen, Bristol"
+  },
+  {
+   "row": "1290",
+   "v": "hudsons-steakhouse-bath",
+   "course": "h",
+   "dish": "",
+   "cat": null,
+   "q": "Hudsons Steakhouse, Bath"
+  },
+  {
+   "row": "1291",
+   "v": "love-fish-sydney",
+   "course": "d",
+   "dish": "Deep-fried Brussels sprouts with oyster sauce",
+   "cat": "Creamed spinach / greens",
+   "q": "Deep-fried Brussels with oyster sauce from Love.Fish in Sydney"
+  },
+  {
+   "row": "1291",
+   "v": "grazing-by-mark-greenaway-edinburgh",
+   "course": "p",
+   "dish": "Sticky toffee souffle",
+   "cat": "Souffle",
+   "q": "A sticky toffee souffle from Grazing by Mark Greenaway"
+  },
+  {
+   "row": "1291",
+   "v": "noto-x",
+   "course": "h",
+   "dish": "",
+   "cat": null,
+   "q": "Noto in Edinburgh; always an unreal meal"
+  },
+  {
+   "row": "1291",
+   "v": "bossman-street-food-dumfries",
+   "course": "h",
+   "dish": "",
+   "cat": null,
+   "q": "Bossman street food in Dumfries and Galloway"
+  },
+  {
+   "row": "1292",
+   "v": "mercado-do-bolhao-porto",
+   "course": "s",
+   "dish": "Beef carpaccio",
+   "cat": "Steak tartare / carpaccio",
+   "q": "The beef carpaccio from the beef stall at Bolhão Market, Porto"
+  },
+  {
+   "row": "1292",
+   "v": "swadish-glasgow",
+   "course": "m",
+   "dish": "Sea bream wrapped in pandan",
+   "cat": "Cod / hake / white fish",
+   "q": "The sea bream wrapped in pandan from Swadish"
+  },
+  {
+   "row": "1292",
+   "v": "ox-and-finch-x",
+   "course": "d",
+   "dish": "Carrots",
+   "cat": "Carrots / roasted veg",
+   "q": "Ox and Finch can make vegetables taste like nothing else"
+  },
+  {
+   "row": "1292",
+   "v": "margo-x",
+   "course": "p",
+   "dish": "Quince tart",
+   "cat": "Tart (other)",
+   "q": "A quince tart on the menu at Margo"
+  },
+  {
+   "row": "1292",
+   "v": "tusco-glasgow",
+   "course": "a",
+   "dish": "The Punchline (clarified pina colada)",
+   "cat": "Pina colada",
+   "q": "The Punchline from Tusco; like a spicy, clarified pina colada"
+  },
+  {
+   "row": "1292",
+   "v": "kalinga-glasgow",
+   "course": "h",
+   "dish": "",
+   "cat": null,
+   "q": "Kalinga by Sagar Massey"
+  },
+  {
+   "row": "1292",
+   "v": "viana-barcelona",
+   "course": "h",
+   "dish": "",
+   "cat": null,
+   "q": "Viana, Barcelona; great food and even better people"
+  },
+  {
+   "row": "1293",
+   "v": "eastfield-dundee",
+   "course": "d",
+   "dish": "Rarebit",
+   "cat": "Cheese (other)",
+   "q": "Eastfield rarebit"
+  },
+  {
+   "row": "1293",
+   "v": "osteria-bau-bau-perth",
+   "course": "h",
+   "dish": "",
+   "cat": null,
+   "q": "Osteria Bau Bau; great coffee and Italian sandwiches"
+  },
+  {
+   "row": "1294",
+   "v": "crabshakk-finnieston-x",
+   "course": "s",
+   "dish": "Oysters",
+   "cat": "Oysters",
+   "q": "Oysters, always, from The Crabshakk"
+  },
+  {
+   "row": "1294",
+   "v": "eusebi-deli-x",
+   "course": "m",
+   "dish": "Crab ravioli",
+   "cat": "Ravioli / filled pasta",
+   "q": "Crab ravioli at Eusebi"
+  },
+  {
+   "row": "1294",
+   "v": "bar-dani-glasgow",
+   "course": "d",
+   "dish": "Gildas",
+   "cat": "Olives",
+   "q": "The gildas at Bar Dani"
+  },
+  {
+   "row": "1294",
+   "v": "vera-strathbungo-glasgow",
+   "course": "h",
+   "dish": "",
+   "cat": null,
+   "q": "I want to try the food at Vera"
+  },
+  {
+   "row": "1294",
+   "v": "tacos-lah-edinburgh",
+   "course": "h",
+   "dish": "",
+   "cat": null,
+   "q": "Tacos Lah in Edinburgh"
+  },
+  {
+   "row": "1295",
+   "v": "saltwater-brig-kircubbin",
+   "course": "s",
+   "dish": "Deep-fried brie with strawberry coulis",
+   "cat": "Mozzarella sticks / fried cheese",
+   "q": "Deep-fried brie with strawberry coulis from Saltwater Brig in Kircubbin"
+  },
+  {
+   "row": "1295",
+   "v": "ro-bi-pizzeria-ercolano",
+   "course": "m",
+   "dish": "Buffalo margherita pizza",
+   "cat": "Margherita pizza",
+   "q": "A buffalo margherita from Ro.Bi Pizzeria by Herculaneum"
+  },
+  {
+   "row": "1295",
+   "v": "rainey-s-chippy-donaghadee",
+   "course": "d",
+   "dish": "Cheesy chips",
+   "cat": "Loaded / dirty fries",
+   "q": "Cheesy chips from Rainey's chippy in Donaghadee"
+  },
+  {
+   "row": "1295",
+   "v": "madame-sousou-new-york",
+   "course": "p",
+   "dish": "Chocolate torte",
+   "cat": "Chocolate cake / fudge cake",
+   "q": "The chocolate torte from Madame SouSou in Astoria"
+  },
+  {
+   "row": "1295",
+   "v": "green-chilli-bangor",
+   "course": "h",
+   "dish": "",
+   "cat": null,
+   "q": "The Green Chilli Indian restaurant in Bangor"
+  },
+  {
+   "row": "1295",
+   "v": "maliki-london",
+   "course": "h",
+   "dish": "",
+   "cat": null,
+   "q": "Maliki in Camberwell is my favourite place to eat in London"
+  },
+  {
+   "row": "1296",
+   "v": "figo-london",
+   "course": "h",
+   "dish": "",
+   "cat": null,
+   "q": "FIGO in Stratford for the best cacio e pepe"
+  },
+  {
+   "row": "1296",
+   "v": "natura-pizza-london",
+   "course": "h",
+   "dish": "",
+   "cat": null,
+   "q": "Natura Pizza, Hackney Wick"
+  },
+  {
+   "row": "1297",
+   "v": "the-anchor-line-x",
+   "course": "d",
+   "dish": "King prawn mac and cheese",
+   "cat": "Mac and cheese",
+   "q": "The Anchor Line's king prawn mac and cheese is amazing"
+  },
+  {
+   "row": "1297",
+   "v": "bothy-glasgow-x",
+   "course": "p",
+   "dish": "Sticky toffee pudding with clotted cream ice cream",
+   "cat": "Sticky toffee pudding",
+   "q": "A warm sticky toffee pudding, the one served at The Bothy"
+  },
+  {
+   "row": "1297",
+   "v": "the-ivy-asia-glasgow",
+   "course": "h",
+   "dish": "",
+   "cat": null,
+   "q": "Ivy Asia has just opened"
+  },
+  {
+   "row": "1297",
+   "v": "noodle-sifu-glasgow",
+   "course": "h",
+   "dish": "",
+   "cat": null,
+   "q": "Noodle Sifu on Sauchiehall Street for hand-pulled noodles"
+  },
+  {
+   "row": "1297",
+   "v": "the-left-bank-glasgow",
+   "course": "h",
+   "dish": "",
+   "cat": null,
+   "q": "The Left Bank in Glasgow's West End; some of the best fish and chips"
+  },
+  {
+   "row": "1298",
+   "v": "miller-carter-glasgow-x",
+   "course": "s",
+   "dish": "Baked cheddar mushrooms",
+   "cat": "Mushrooms",
+   "q": "Baked cheddar mushrooms and bread, Miller & Carter"
+  },
+  {
+   "row": "1298",
+   "v": "grosso-x",
+   "course": "m",
+   "dish": "Hot honey pizza",
+   "cat": "Pizza (other)",
+   "q": "Hot honey pizza, Grosso Dennistoun"
+  },
+  {
+   "row": "1298",
+   "v": "sugo-pasta-x",
+   "course": "m",
+   "dish": "Arrabbiata pasta",
+   "cat": "Amatriciana / arrabbiata / tomato pasta",
+   "q": "Sugo arrabbiata pasta"
+  },
+  {
+   "row": "1298",
+   "v": "barras-market-x",
+   "course": "h",
+   "dish": "",
+   "cat": null,
+   "q": "The Barras; so many independent businesses"
+  },
+  {
+   "row": "1299",
+   "v": "burtons-grill-charleston",
+   "course": "m",
+   "dish": "Wagyu steak",
+   "cat": "Wagyu",
+   "q": "The wagyu steak from Burtons Grill, Charleston"
+  },
+  {
+   "row": "1299",
+   "v": "beautiful-south-charleston",
+   "course": "d",
+   "dish": "Garlic green beans",
+   "cat": "Creamed spinach / greens",
+   "q": "Garlic green beans at Beautiful South"
+  },
+  {
+   "row": "1299",
+   "v": "xo-brasserie-charleston",
+   "course": "p",
+   "dish": "Midnight Snack",
+   "cat": null,
+   "q": "Midnight Snack at XO Brasserie"
+  },
+  {
+   "row": "1299",
+   "v": "ha-long-cafe-charleston",
+   "course": "k",
+   "dish": "Honeydew milk tea",
+   "cat": "Bubble tea / milk tea",
+   "q": "Honeydew milk tea at Ha Long Cafe, downtown Charleston"
+  },
+  {
+   "row": "1299",
+   "v": "v-modern-italian-charleston",
+   "course": "a",
+   "dish": "House cocktails",
+   "cat": "Cocktail (other / named house cocktail)",
+   "q": "All of the cocktails at V Modern Italian"
+  },
+  {
+   "row": "1299",
+   "v": "chubby-fish-charleston",
+   "course": "h",
+   "dish": "",
+   "cat": null,
+   "q": "I really need to get into Chubby Fish"
+  },
+  {
+   "row": "1299",
+   "v": "tiki-taco-s-north-charleston",
+   "course": "h",
+   "dish": "",
+   "cat": null,
+   "q": "Tiki Taco's, a hidden gem in North Charleston"
+  },
+  {
+   "row": "1300",
+   "v": "le-swine-london",
+   "course": "s",
+   "dish": "Bacon buttie",
+   "cat": null,
+   "q": "Bacon buttie, Le Swine, London"
+  },
+  {
+   "row": "1300",
+   "v": "bouchon-racine-london",
+   "course": "m",
+   "dish": "Veal",
+   "cat": "Beef (other)",
+   "q": "The veal, Bouchon Racine, London"
+  },
+  {
+   "row": "1300",
+   "v": "j-sheekey-london",
+   "course": "d",
+   "dish": "Mixed oysters",
+   "cat": "Oysters",
+   "q": "Fresh mixed oysters, J Sheekey's, London"
+  },
+  {
+   "row": "1300",
+   "v": "da-enzo-modena",
+   "course": "p",
+   "dish": "Tiramisu",
+   "cat": "Tiramisu",
+   "q": "Tiramisu, da Enzo, Modena"
+  },
+  {
+   "row": "1300",
+   "v": "the-palmerston-x",
+   "course": "h",
+   "dish": "",
+   "cat": null,
+   "q": "The Palmerston, Edinburgh"
+  },
+  {
+   "row": "1301",
+   "v": "aanaar-inari",
+   "course": "h",
+   "dish": "",
+   "cat": null,
+   "q": "Aanaar in Inari, Lapland"
+  },
+  {
+   "row": "1302",
+   "v": "stereo-glasgow",
+   "course": "s",
+   "dish": "Vegan camembert with sourdough",
+   "cat": "Cheese (other)",
+   "q": "The vegan camembert from Stereo in Glasgow"
+  },
+  {
+   "row": "1302",
+   "v": "chef-kenny-s-las-vegas",
+   "course": "m",
+   "dish": "Vegan dim sum, salt and chilli prawns",
+   "cat": "Vegetarian / vegan main",
+   "q": "Chef Kenny's in Las Vegas does a completely vegan dim sum"
+  },
+  {
+   "row": "1302",
+   "v": "soul-vegan-edinburgh",
+   "course": "d",
+   "dish": "Corn ribs in Guinness sauce",
+   "cat": "Corn ribs / elote",
+   "q": "The corn ribs in a Guinness sauce from Soul Vegan in Edinburgh"
+  },
+  {
+   "row": "1302",
+   "v": "fat-tuesday-las-vegas",
+   "course": "a",
+   "dish": "Frozen drink",
+   "cat": "Daiquiri",
+   "q": "A Fat Tuesday frozen drink on the Las Vegas strip"
+  },
+  {
+   "row": "1302",
+   "v": "sylvan-x",
+   "course": "h",
+   "dish": "",
+   "cat": null,
+   "q": "Sylvan in Glasgow is so incredible"
+  },
+  {
+   "row": "1302",
+   "v": "mono-x",
+   "course": "h",
+   "dish": "",
+   "cat": null,
+   "q": "Mono for their deep-fried vegan pizza crunch"
+  },
+  {
+   "row": "1302",
+   "v": "suissi-vegan-kitchen-x",
+   "course": "h",
+   "dish": "",
+   "cat": null,
+   "q": "Suissi Vegan Kitchen"
+  },
+  {
+   "row": "1303",
+   "v": "ja-mar-hall-golf-spa-resort-x",
+   "course": "a",
+   "dish": "House cocktail",
+   "cat": "Cocktail (other / named house cocktail)",
+   "q": "Mar Hall made me a cocktail that felt electric"
+  },
+  {
+   "row": "1303",
+   "v": "paco-s-perth",
+   "course": "h",
+   "dish": "",
+   "cat": null,
+   "q": "Paco's in Perth, full of cool antiques, and Italian food"
+  },
+  {
+   "row": "1304",
+   "v": "maki-ramen-x",
+   "course": "a",
+   "dish": "Geisha's Kiss",
+   "cat": "Cocktail (other / named house cocktail)",
+   "q": "Geisha's Kiss from Maki and Ramen"
+  },
+  {
+   "row": "1304",
+   "v": "mackie-s-ice-cream-aberdeen",
+   "course": "h",
+   "dish": "",
+   "cat": null,
+   "q": "Mackie's Ice Cream in Marischal Square"
+  },
+  {
+   "row": "1304",
+   "v": "jg-ross-aberdeen",
+   "course": "h",
+   "dish": "",
+   "cat": null,
+   "q": "J G Ross at Aberdeen Uni; best pies in the world"
+  },
+  {
+   "row": "1305",
+   "v": "margo-x",
+   "course": "d",
+   "dish": "Malted focaccia with whipped butter",
+   "cat": "Focaccia",
+   "q": "Malted focaccia with whipped butter, Margo, Glasgow"
+  },
+  {
+   "row": "1305",
+   "v": "margo-x",
+   "course": "h",
+   "dish": "",
+   "cat": null,
+   "q": "Margo on Miller Street; a nice balance of starters"
+  },
+  {
+   "row": "1305",
+   "v": "nippon-kitchen-glasgow",
+   "course": "h",
+   "dish": "",
+   "cat": null,
+   "q": "Nippon Kitchen in Glasgow; loved the sushi"
+  },
+  {
+   "row": "1306",
+   "v": "dulse-seafood-wine-edinburgh-west-end-x",
+   "course": "s",
+   "dish": "Oysters",
+   "cat": "Oysters",
+   "q": "Oysters in Dulse, Edinburgh"
+  },
+  {
+   "row": "1306",
+   "v": "la-tupina-bordeaux",
+   "course": "m",
+   "dish": "Duck breast and chips",
+   "cat": "Duck",
+   "q": "Duck breast and chips from La Tupina in Bordeaux"
+  },
+  {
+   "row": "1306",
+   "v": "white-horse-oyster-bar-edinburgh",
+   "course": "d",
+   "dish": "Hasselback potatoes",
+   "cat": "Crispy / smashed potatoes",
+   "q": "Hasselback potatoes from the White Horse Oyster Bar, Edinburgh"
+  },
+  {
+   "row": "1306",
+   "v": "the-antiquary-edinburgh",
+   "course": "a",
+   "dish": "Pilot Blonde",
+   "cat": "IPA / craft beer",
+   "q": "A pint of Pilot Blonde in The Antiquary"
+  },
+  {
+   "row": "1306",
+   "v": "lyla-x",
+   "course": "h",
+   "dish": "",
+   "cat": null,
+   "q": "Lyla in Edinburgh is amazing"
+  },
+  {
+   "row": "1306",
+   "v": "les-demoiselles-dupuy-bouzigues",
+   "course": "h",
+   "dish": "",
+   "cat": null,
+   "q": "Les Demoiselles Dupuy, Bouzigues; oysters in the sun"
+  }
+ ],
+ "note": "Venue mentions for interviews 1341-1365 (sheet rows 1282-1306), coded by Claude on 7 Dec 2026 from the answers; the sheet venue columns were empty. Left out: chains with no place (Five Guys, Wetherspoons, Miss Millies, Mamak's guilty pleasure), a hotel not yet open (Birnam), unnamed places (a Moroccan cafe in Longton, a local in Sydney, greasy spoons), unclear names (Gravy, Dennis), Ottolenghi Edinburgh (named by its own chef as his workplace)."
+}
