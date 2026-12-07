@@ -318,7 +318,7 @@ doc.addEventListener('keydown',function(e){
   if(!/^\/analysis(\/|$)/.test(location.pathname.replace(/\.html$/,'')))return;
   var LOCK='<svg viewBox="0 0 16 16" width="13" height="13" aria-hidden="true"><path fill="currentColor" d="M4 7V5a4 4 0 1 1 8 0v2h1v8H3V7h1Zm2 0h4V5a2 2 0 1 0-4 0v2Z"/></svg>';
   var CARDS='.dmv-card, .heat-scroll, .bm-card';
-  var KEEP=/^(dmv-head|who-s|bm-read|vinfo)$/;
+  var KEEP=/^(dmv-head|who-s|bm-read|vinfo|dmv-act)$/;
   function gateCard(c){
     if(c.getAttribute('data-gated')||c.closest('#partner')||c.closest('[data-gated]'))return;
     c.setAttribute('data-gated','1');
@@ -330,7 +330,7 @@ doc.addEventListener('keydown',function(e){
     var title=c.querySelector('.dmv-head h3,.dmv-head h4,h3,h4,header'), name=title?title.textContent.trim():'Partner chart';
     c.innerHTML='';
     kept.forEach(function(x){
-      [].slice.call(x.querySelectorAll('.dmv-tools,button:not(.vi-x),svg:not(.vi-i)')).forEach(function(n){if(!n.closest('summary'))n.remove()});
+      [].slice.call(x.querySelectorAll('.dmv-tools,button:not(.vi-x),svg:not(.vi-i)')).forEach(function(n){if(!n.closest('summary')&&!n.closest('.pgate-bar'))n.remove()});
       c.appendChild(x);
     });
     var g=doc.createElement('div'); g.className='pgate pgate-chart';

@@ -260,7 +260,8 @@ def analyse(title, sub, head, rows):
     if pb_lens and lessons:
         L = pb_lens.lesson(lessons[0])
         if L:
-            lens = f'<p class="ex-lens"><b>Playbook lens</b> <a href="{L["href"]}">{L["name"]}</a> ({L["who"]}). {L["line"]}</p>'
+            lens = (f'<p class="ex-lens"><b>Playbook lens</b> <a href="{L["href"]}">{L["name"]}</a> ({L["who"]}). {L["line"]}'
+                    + (f' <span class="ex-tip"><i>Try this:</i> {L["tip"]}</span>' if L.get('tip') else '') + '</p>')
     return reads[:4], recs[:5], lens
 
 

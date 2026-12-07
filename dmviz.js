@@ -111,6 +111,141 @@
     return '<details class="vinfo"><summary><span class="vi-i" aria-hidden="true">i</span>How to read this</summary><div class="vi-b">' +
       t.split('\n').map(function (p) { return '<p>' + p + '</p>'; }).join('') + '</div></details>';
   }
+
+  // ---------- chart insights (7 Dec 2026): key reads, recommendations by audience, a playbook lens and a tip under
+  // every chart that has a data table. Computed from the chart's own table; values quoted as the table shows them.
+  // Signed out (no partner data file), the readings and recommendations are not drawn: a greyed, locked line says how
+  // many there are and who they are for, and only the playbook lesson and its tip (public words) show.
+  var LOCKI = '<svg viewBox="0 0 16 16" width="13" height="13" aria-hidden="true"><path fill="currentColor" d="M4 7V5a4 4 0 1 1 8 0v2h1v8H3V7h1Zm2 0h4V5a2 2 0 1 0-4 0v2Z"/></svg>';
+  var TOPICS = [
+    [/dessert|pudding|tiramisu|cheesecake|toffee|ice cream|gelato|sweet/, 'Bakery, desserts and puddings', 'dessert', 'last'],
+    [/drink|cocktail|wine|beer|cider|spirit|whisky|gin\b|lager|alcohol-free|soft drink|irn|fizz/, 'Beer, wine and spirits', 'bar', 'dots'],
+    [/seafood|scallop|oyster|fish|langoustine|prawn|crab|mussel|shellfish|cullen/, 'Fish and seafood', 'seafood', 'remembered'],
+    [/steak|grill|burger|beef|meat|chicken|lamb|pork/, 'Meat and poultry', 'grill', 'value'],
+    [/\bside|chips|fries|potato|greens|vegetable|salad/, 'Potatoes, vegetables and salad', 'sides', 'people'],
+    [/pasta|italian|pizza|curry|indian|asian|ramen|noodle|thai|japanese|sushi|mediterranean|mexican/, 'World foods, pasta and rice', 'world', 'essential']];
+  var THEMES = [
+    [/price|cost|£|supplier|energy|labour|staff|rates|margin|pressure/, 'discipline', ['Operators', 'Protect the dishes guests remember first when costs bite; cut what they do not notice.', 0]],
+    [/trade|chef|critic|industry|creators|enthusiasts|who wants/, 'people', ['Marketing', 'Test menus on guests, not on the trade: the groups dream of different dishes.', 0]],
+    [/city|cities|market|glasgow|edinburgh|neighbourhood|district/, 'recommend', ['Operators', 'Lead with the dish your city over-orders: it is the one locals already go out for.', 0]],
+    [/trend|rise|rising|fall|falling|forecast|move|life cycle|quarter/, 'dots', ['Dunns category', 'Add the clear movers to the quarterly watch list and recheck them when the next quarter lands.', 1]],
+    [/venue|owner|owns|recommend|favourite|signature|named/, 'recommend', ['Operators', 'Pick one dish to be known for and make it the one guests would send a friend for.', 0]],
+    [/menu|course|demand|staple|list/, 'essential', ['Operators', 'Check your menu against the dishes guests ask for most before adding anything new.', 0]]];
+  function num(t) { var m = String(t).replace(/,/g, '').replace(/−/g, '-').match(/^[^\d-]{0,2}(-?\d+(\.\d+)?)/); return m ? parseFloat(m[1]) : NaN; }
+  function unitOf(t) { t = String(t); return t.indexOf('%') > -1 ? '%' : t.indexOf('£') > -1 ? '£' : ''; }
+  var PER = /(jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec|20\d\d|early|recent|before|after|then|now|q[1-4])/i;
+  function analyse(text, head, rows) {
+    var reads = [], recs = [], neg = /gone|fatigue|hype|tired|overdone|worst|divisive/i.test(text);
+    if (head.length >= 2 && rows.length >= 2) {
+      var labs = rows.map(function (r) { return String(r[0]); });
+      var cols = [];
+      for (var j = 1; j < head.length; j++) {
+        if (/^(p\b|p against|clear|rank|n$)/i.test(head[j]) || /change/i.test(head[j])) continue;
+        var v = rows.map(function (r) { var t = String(r[j] == null ? '' : r[j]); return t.length <= 14 && (t.match(/\d+(\.\d+)?/g) || []).length === 1 ? num(t) : NaN; });
+        var ok = v.filter(function (x) { return !isNaN(x); });
+        if (ok.length >= Math.max(2, rows.length * 0.7)) cols.push(j);
+      }
+      var per = cols.filter(function (j) { return PER.test(head[j]); });
+      var dem = cols.filter(function (j) { return /^(demand|share of answers|share|guests|answers)$/i.test(head[j]); })[0];
+      var sup = cols.filter(function (j) { return /on menus|menu/i.test(head[j]); })[0];
+      var val = function (i, j) { return num(rows[i][j]); }, raw = function (i, j) { return String(rows[i][j]); };
+      if (dem != null && sup != null && dem !== sup) {
+        var g = [];
+        rows.forEach(function (r, i) { var a = val(i, dem), b = val(i, sup); if (!isNaN(a) && b > 0) g.push([labs[i], a / b, raw(i, dem), raw(i, sup), a > b]); });
+        if (g.length >= 3) {
+          g.sort(function (a, b) { return b[1] - a[1]; });
+          var u = g[0], ov = g[g.length - 1];
+          reads.push((u[4] ? 'Most under-listed for its demand: <b>' : 'Closest to a supply gap: <b>') + esc(u[0]) + '</b>, ' + esc(u[2]) + ' of answers, on ' + esc(u[3]) + ' of menus.');
+          reads.push('Most over-listed: <b>' + esc(ov[0]) + '</b>, ' + esc(ov[2]) + ' of answers against ' + esc(ov[3]) + ' of menus.');
+          recs.push(['Dunns sales', 'Pitch ' + esc(u[0]) + ' to the venues that do not list it yet.', 1]);
+          recs.push(['Operators', 'If ' + esc(ov[0]) + ' is on your menu, check it earns its place.', 1]);
+        }
+      } else if (per.length >= 2) {
+        var a = per[0], b = per[per.length - 1], mv = [];
+        rows.forEach(function (r, i) { var x = val(i, a), y = val(i, b); if (!isNaN(x) && !isNaN(y)) mv.push([labs[i], y - x, raw(i, a), raw(i, b)]); });
+        if (mv.length >= 2) {
+          mv.sort(function (p, q) { return q[1] - p[1]; });
+          var up = mv[0], dn = mv[mv.length - 1], pu = unitOf(up[2]) === '%' ? ' pts' : '';
+          if (up[1] > 0) { reads.push('Biggest gain: <b>' + esc(up[0]) + '</b>, ' + esc(up[2]) + ' to ' + esc(up[3]) + ' (+' + up[1].toFixed(1) + pu + ').'); if (!neg) recs.push(['Dunns sales', 'Open conversations with ' + esc(up[0]) + ': the biggest gain here.', 1]); }
+          if (dn[1] < 0) { reads.push('Biggest fall: <b>' + esc(dn[0]) + '</b>, ' + esc(dn[2]) + ' to ' + esc(dn[3]) + ' (−' + Math.abs(dn[1]).toFixed(1) + pu + ').'); recs.push(['Dunns category', 'Review range depth and promotions on ' + esc(dn[0]) + '.', 1]); }
+        }
+      } else if (cols.length) {
+        var jj = dem != null ? dem : cols[0], pts = [];
+        rows.forEach(function (r, i) { var x = val(i, jj); if (!isNaN(x) && !/^(total|all\b|overall|average)/i.test(labs[i])) pts.push([labs[i], x, raw(i, jj)]); });
+        var uniq = pts.length === new Set(pts.map(function (p) { return p[0]; })).size;
+        if (pts.length >= 2 && uniq && !pts.every(function (p) { return /^\d+$/.test(p[0]); })) {
+          pts.sort(function (p, q) { return q[1] - p[1]; });
+          var l1 = pts[0], l2 = pts[1], ratio = l2[1] > 0 ? l1[1] / l2[1] : 0;
+          if (l1[1] > 0 && ratio >= 1.15) reads.push('<b>' + esc(l1[0]) + '</b> leads at ' + esc(l1[2]) + ', ' + ratio.toFixed(1) + '× the next (' + esc(l2[0]) + ', ' + esc(l2[2]) + ').');
+          else if (l1[1] > 0) reads.push('<b>' + esc(l1[0]) + '</b> and <b>' + esc(l2[0]) + '</b> are close: ' + esc(l1[2]) + ' against ' + esc(l2[2]) + '.');
+          var tot = pts.reduce(function (s, p) { return s + p[1]; }, 0);
+          if (pts.length >= 5 && unitOf(l1[2]) === '%' && tot >= 95 && tot <= 105) {
+            var t3 = pts[0][1] + pts[1][1] + pts[2][1];
+            reads.push('The top three take ' + (100 * t3 / tot).toFixed(1) + '% of the total; the other ' + (pts.length - 3) + ' share ' + (100 - 100 * t3 / tot).toFixed(1) + '%.');
+          }
+          if (pts.length >= 4) reads.push('Range: from ' + esc(l1[2]) + ' (' + esc(l1[0]) + ') down to ' + esc(pts[pts.length - 1][2]) + ' (' + esc(pts[pts.length - 1][0]) + ').');
+          var items = /dish|drink|dessert|side|main|starter|group|type|category|item|cuisine/i.test(head[0]);
+          if (items && neg) recs.push(['Operators', 'Handle ' + esc(l1[0]) + ' with care: it tops a list guests are tiring of.', 1]);
+          else if (items && ratio >= 1.5) { recs.push(['Dunns category', 'Build range depth around ' + esc(l1[0]) + ': ' + ratio.toFixed(1) + '× the next choice.', 1]); recs.push(['Operators', 'Get ' + esc(l1[0]) + ' right every time before adding variety.', 1]); }
+          else if (items && ratio < 1.15 && l1[1] > 0) recs.push(['Operators', 'Offer ' + esc(l1[0]) + ' and ' + esc(l2[0]) + ' side by side and let sales choose.', 1]);
+        }
+      }
+    }
+    var lt = text.toLowerCase(), lesson = null, costly = THEMES[0][0].test(lt);
+    for (var t = 0; t < TOPICS.length && !costly; t++) if (TOPICS[t][0].test(lt)) {
+      recs.push(['Dunns sales', 'Take it to accounts on the <a href="/partner/accounts?range=' + encodeURIComponent(TOPICS[t][1]) + '">' + TOPICS[t][1] + '</a> range; the <a href="/partner/playbook#play-' + TOPICS[t][2] + '">account playbook</a> has the talk track.', 1]);
+      lesson = TOPICS[t][3]; break;
+    }
+    for (var k = 0; k < THEMES.length; k++) if (THEMES[k][0].test(lt)) { if (recs.length < 5) recs.push(THEMES[k][2]); lesson = lesson || THEMES[k][1]; break; }
+    return { reads: reads.slice(0, 4), recs: recs.slice(0, 5), lesson: lesson };
+  }
+  // partner data can arrive after the first charts are drawn: redraw the insight blocks once everything has loaded
+  window.addEventListener('load', function () {
+    if (!window.DM_PARTNER) return;
+    document.querySelectorAll('.dmv-card').forEach(function (c) { if (c._act && c.querySelector('.dmv-locked') && !c.getAttribute('data-gated')) try { act(c, c._act[0], c._act[1], c._act[2], c._act[3]); } catch (e) {} });
+  });
+  var PB_WAIT = [];
+  function pb(cb) {
+    if (window.DM_PB) return cb(window.DM_PB);
+    PB_WAIT.push(cb);
+    if (PB_WAIT.length > 1) return;
+    var sc = document.createElement('script'); sc.src = '/pb-data.js'; sc.onload = function () { PB_WAIT.splice(0).forEach(function (f) { if (window.DM_PB) f(window.DM_PB); }); };
+    document.head.appendChild(sc);
+  }
+  function act(c, o, cols, rows, foot) {
+    c._act = [o, cols, rows, foot];
+    var text = [o.claim, o.title, o.sub].filter(Boolean).join(' ').replace(/<[^>]+>/g, '');
+    var head = cols.map(function (cl) { return cl.l; });
+    var vals = rows.map(function (r) { return cols.map(function (cl) { var v = cl.f ? cl.f(r) : r[cl.k]; return v == null ? '' : String(v); }); });
+    var A = analyse(text, head, vals), signed = !!window.DM_PARTNER;
+    var old = c.querySelector('.dmv-act'); if (old) old.remove();
+    if (!A.reads.length && !A.recs.length && !A.lesson) return;
+    var box = h('div', 'dmv-act'), html = '';
+    if (signed) {
+      if (A.reads.length) html += '<div class="dmv-reads"><b>Key reads</b><ul>' + A.reads.map(function (x) { return '<li>' + x + '</li>'; }).join('') + '</ul></div>';
+      if (A.recs.length) html += '<div class="dmv-recs"><b>Recommendations</b><ul>' + A.recs.map(function (x) { return '<li data-aud="' + x[0] + '"><span class="aud">' + x[0] + '</span><span>' + x[1] + '</span></li>'; }).join('') + '</ul></div>';
+    } else {
+      var open = A.recs.filter(function (x) { return !x[2] && !/^Dunns/.test(x[0]); }), shut = A.recs.filter(function (x) { return x[2] || /^Dunns/.test(x[0]); });
+      if (open.length) html += '<div class="dmv-recs"><b>Ideas</b><ul>' + open.map(function (x) { return '<li data-aud="' + x[0] + '"><span class="aud">' + x[0] + '</span><span>' + x[1] + '</span></li>'; }).join('') + '</ul></div>';
+      var n = A.reads.length + shut.length;
+      if (n) {
+        var who = shut.map(function (x) { return x[0]; }).filter(function (x, i, a) { return a.indexOf(x) === i; });
+        var sec = c.closest('section[id]'), back = location.pathname.replace(/\.html$/, '') + (o.id ? '#' + o.id : sec ? '#' + sec.id : '');
+        html += '<div class="dmv-locked"><a class="pgate-bar" href="/login?next=' + encodeURIComponent(back) + '">' + LOCKI + '<span>' +
+          (A.reads.length ? A.reads.length + ' key read' + (A.reads.length > 1 ? 's' : '') + (shut.length ? ', ' : '') : '') +
+          (shut.length ? shut.length + ' partner recommendation' + (shut.length > 1 ? 's' : '') + (who.length ? ' for ' + who.join(', ') : '') : '') +
+          '</span><b>Sign in to see them</b></a><ul class="xl-ghost" aria-hidden="true">' +
+          new Array(Math.min(n, 4)).join('.').split('.').map(function (_, i) { return '<li><i style="width:' + (88 - i * 14) + '%"></i></li>'; }).join('') + '</ul></div>';
+      }
+    }
+    html += '<p class="dmv-lens" data-lesson="' + (A.lesson || '') + '"></p>';
+    box.innerHTML = html;
+    c.insertBefore(box, foot);
+    if (A.lesson) pb(function (P) {
+      var L = P.lessons[A.lesson], p = box.querySelector('.dmv-lens'); if (!L || !p) return;
+      p.innerHTML = '<b>Playbook lens</b> <a href="' + L.href + '">' + esc(L.name) + '</a> (' + esc(L.who) + '). ' + esc(L.line) + (L.tip ? ' <span class="dmv-tip"><i>Try this:</i> ' + esc(L.tip) + '</span>' : '');
+    });
+  }
   // ---------- card
   function card(host, o) {
     var c = h('div', 'dmv-card');
@@ -144,6 +279,7 @@
       var t = '<table><thead><tr>' + cols.map(function (cl) { return '<th' + (cl.n ? ' class="n"' : '') + ' scope="col">' + esc(cl.l) + '</th>'; }).join('') + '</tr></thead><tbody>' +
         rows.map(function (r) { return '<tr>' + cols.map(function (cl, i) { var v = cl.f ? cl.f(r) : r[cl.k]; return (i === 0 ? '<th scope="row">' : '<td' + (cl.n ? ' class="n"' : '') + '>') + esc(v) + (i === 0 ? '</th>' : '</td>'); }).join('') + '</tr>'; }).join('') + '</tbody></table>';
       tbl.innerHTML = t;
+      try { act(c, o, cols, rows, foot); } catch (e) {}
     };
     var bt = h('button', 'dmv-btn', ICON.table + 'Table'); bt.type = 'button'; bt.setAttribute('aria-pressed', 'false');
     bt.onclick = function () { var on = c.classList.toggle('show-table'); bt.setAttribute('aria-pressed', on ? 'true' : 'false'); };

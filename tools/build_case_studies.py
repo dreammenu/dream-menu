@@ -1906,23 +1906,35 @@ def r_playbooks():
     # and the press kit quote the same lessons and verdicts as this report (tools/data/playbooks.json)
     U = '/case-studies/playbooks'
     LES = {
-        'remembered': ('Be remembered', 'Danny Meyer, Chip Conley', 'Guests remember the place for the start of the meal, not the end. Heartshare is earned dish by dish.'),
-        'last': ('Own the last impression', 'Will Guidara, Disney Institute', 'Dessert is the last thing a guest eats and the course nobody owns: the cheapest place to be remembered.'),
-        'essential': ('Scale the essential', 'Danny Meyer, Horst Schulze', 'Get the dishes guests ask for right every time before adding more to the list.'),
-        'dots': ('Collect the dots', 'Danny Meyer, Chip Conley', 'Meet the need guests have not yet put into words, such as the move to soup and to alcohol-free.'),
-        'people': ('Read the guest, not the kitchen', 'Danny Meyer, J.W. Marriott, Isadore Sharp', 'Staff come first, but test the menu on guests: the trade dreams of different dishes.'),
-        'discipline': ('Earn the 5%', 'Will Guidara', 'Under cost pressure, cut what guests do not notice and protect what they remember.'),
-        'value': ('Hold the basics everywhere', 'Ray Kroc', 'Quality, Service, Cleanliness and Value are the floor: they keep guests, they do not make them name you.'),
-        'recommend': ('Earn the recommendation', 'Fred Reichheld; Pine and Gilmore', 'Would a guest send a friend here for one dish? The memory is the product.'),
+        'remembered': ('Be remembered', 'Danny Meyer, Chip Conley', 'Guests remember the place for the start of the meal, not the end. Heartshare is earned dish by dish.',
+                       'Pick the one dish you want to be named for and put it first on the menu, the board and the socials.'),
+        'last': ('Own the last impression', 'Will Guidara, Disney Institute', 'Dessert is the last thing a guest eats and the course nobody owns: the cheapest place to be remembered.',
+                 'Offer one signature pudding, recommend it at the table and send it out for a birthday or a regular.'),
+        'essential': ('Scale the essential', 'Danny Meyer, Horst Schulze', 'Get the dishes guests ask for right every time before adding more to the list.',
+                      'Cut the main-course list to the dishes that sell and spend the saving on doing the staples brilliantly.'),
+        'dots': ('Collect the dots', 'Danny Meyer, Chip Conley', 'Meet the need guests have not yet put into words, such as the move to soup and to alcohol-free.',
+                 'Pair each main with a suggested side, pudding and drink, including an alcohol-free one.'),
+        'people': ('Read the guest, not the kitchen', 'Danny Meyer, J.W. Marriott, Isadore Sharp', 'Staff come first, but test the menu on guests: the trade dreams of different dishes.',
+                   'Before a menu change, ask ten regular guests, not the team, which dish they would miss.'),
+        'discipline': ('Earn the 5%', 'Will Guidara', 'Under cost pressure, cut what guests do not notice and protect what they remember.',
+                    'List what each dish costs and what guests say about it; trim the ones nobody names first.'),
+        'value': ('Hold the basics everywhere', 'Ray Kroc', 'Quality, Service, Cleanliness and Value are the floor: they keep guests, they do not make them name you.',
+                'Check your hygiene rating and your three best sellers every month, as a routine, not a project.'),
+        'recommend': ('Earn the recommendation', 'Fred Reichheld; Pine and Gilmore', 'Would a guest send a friend here for one dish? The memory is the product.',
+                    'Ask guests one question: would you send a friend here for this dish? Track the answer like a sales figure.'),
     }
     VERD = {'remembered': score[0][3], 'last': score[2][3], 'essential': score[3][3], 'people': score[5][3], 'dots': score[6][3], 'value': score[7][3], 'recommend': score[8][3]}
     PBJ = {'url': U, 'books': len(books), 'lessons': len(LES),
-           'lessons_by_id': {k: {'name': n, 'who': w, 'line': l, 'verdict': VERD.get(k), 'href': f'{U}#{k}'} for k, (n, w, l) in LES.items()},
+           'lessons_by_id': {k: {'name': n, 'who': w, 'line': l, 'tip': t, 'verdict': VERD.get(k), 'href': f'{U}#{k}'} for k, (n, w, l, t) in LES.items()},
            'score': [{'principle': a, 'measure': b, 'reading': c, 'verdict': d} for a, b, c, d in score],
            'anchors': {'hygiene_pass': hy.get('Pass', 0), 'hygiene_rated': rated, 'top10_share': round(sh(10), 1), 'once_share': round(once, 1)},
            # the lesson each openings finding, account-playbook range and stakeholder reads through
            'lens': {'dessert': 'last', 'owners': 'recommend', 'comfort': 'essential', 'price': 'discipline', 'trade': 'people', 'pairs': 'dots', 'with-drinks': 'dots'}}
     json.dump(PBJ, open('tools/data/playbooks.json', 'w', encoding='utf-8'), indent=1, ensure_ascii=False)
+    # the same lessons for the browser (public: words only, no partner figures), read by dmviz.js chart insights
+    open('pb-data.js', 'w', encoding='utf-8').write('/* Hospitality playbook lessons (tools/build_case_studies.py). Public text. */\nwindow.DM_PB=' + json.dumps(
+        {'url': U, 'books': len(books), 'lessons': {k: {x: v[x] for x in ('name', 'who', 'line', 'tip', 'href')} for k, v in PBJ['lessons_by_id'].items()}},
+        ensure_ascii=False, separators=(',', ':')) + ';\n')
     t_score = table(['Principle', 'Dream Menu measure', 'Reading', 'Verdict'], [[esc(a), esc(b), esc(c), f'<span class="pb-v {vcls[d]}">{d}</span>'] for a, b, c, d in score])
     ch8 = ('<div class="prose"><p>Nine principles, one measure each, read from the same data as every other page on this site. The verdict compares the reading with what the playbook would ask for.</p></div>'
            + t_score

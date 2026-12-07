@@ -95,6 +95,21 @@ def placeholder(kind, nxt):
             f'{LOCKSVG}<span>{label}</span><b>Sign in to see it</b></a>'
             f'<div class="pgate-ghost" aria-hidden="true">{ghost}</div></div>')
 
+def locked_actions(blk):
+    """The exhibit's insight block for signed-out readers (7 Dec 2026): the playbook lens and its tip stay (public words);
+    the readings and recommendations, which quote partner figures, become a greyed, locked list showing only how many
+    there are and who they are for."""
+    reads = len(re.findall(r'<li>', blk.split('ex-recs')[0])) if 'ex-reads' in blk else 0
+    auds = re.findall(r'data-aud="([^"]+)"', blk)
+    lens = re.search(r'<p class="ex-lens">.*?</p>', blk, re.S)
+    who = sorted(set(auds), key=auds.index)
+    rows = ''.join(f'<li><span class="aud">{a}</span><i style="width:{62 + (i * 13) % 30}%"></i></li>' for i, a in enumerate(auds))
+    return ('<div class="ex-act ex-act-locked"><a class="xl-bar" href="/login?next=' + '{NEXT}' + '">' + LOCKSVG + '<span>'
+            + (f'{reads} key reads, ' if reads else '') + f'{len(auds)} recommendation{"s" if len(auds) != 1 else ""}'
+            + (' for ' + ', '.join(who) if who else '') + '</span><b>Sign in to see them</b></a>'
+            + (f'<ul class="xl-ghost" aria-hidden="true">{rows}</ul>' if rows else '') + (lens.group(0) if lens else '') + '</div>')
+
+
 def keep_in_figure(body):
     """From a figure, keep the caption (the finding, in words), the source line, and empty script targets."""
     keep = []
@@ -104,6 +119,8 @@ def keep_in_figure(body):
         name, c = m.group(2).lower(), cls(m.group(3))
         if name == 'figcaption' or (name == 'footer' and 'ex-src' in c):
             keep.append(body[m.start():close_of(body, name, m.end())])
+        elif name == 'div' and 'ex-act' in c:
+            keep.append(locked_actions(body[m.start():close_of(body, name, m.end())]))
         elif name == 'svg' and attr(m.group(3), 'id'):
             end = close_of(body, name, m.end())
             inner = body[m.end():end]
@@ -130,6 +147,7 @@ def gate(s, path):
             kept = keep_in_figure(body)
             cap = [k for k in kept if k.startswith('<figcaption')]
             rest = [k for k in kept if not k.startswith('<figcaption')]
+            rest = [k.replace('{NEXT}', nxt) for k in rest]
             repl = s[m.start():m.end()] + ''.join(cap) + placeholder('chart', nxt) + ''.join(rest) + '</figure>'
         else:
             repl = placeholder('data' if name == 'div' and {'tablewrap', 'cs-table-wrap'} & set(cls(m.group(3))) else 'chart', nxt)

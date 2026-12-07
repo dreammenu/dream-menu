@@ -32,13 +32,13 @@ def note(key, extra=''):
     if not L:
         return ''
     return (f'<p class="pb-lens"><b>Playbook lens</b> <span>{L["name"]}</span> ({L["who"]}). {L["line"]}'
-            + (f' {extra}' if extra else '') + f' <a href="{L["href"]}">Read the lesson</a></p>')
+            + (f' {extra}' if extra else '') + (f' <i>Try this:</i> {L["tip"]}' if L.get('tip') else '') + f' <a href="{L["href"]}">Read the lesson</a></p>')
 
 
 def plain(key):
     """The lesson as plain text for data files (the rep sheet drawer)."""
     L = lesson(key)
-    return dict(name=L['name'], who=L['who'], line=L['line'], href=L['href']) if L else None
+    return dict(name=L['name'], who=L['who'], line=L['line'], tip=L.get('tip', ''), href=L['href']) if L else None
 
 
 CSS = ('.pb-lens{border-left:4px solid var(--navy,#14213d);background:var(--panel,#f4f2ec);padding:10px 14px;margin:10px 0 16px;max-width:72ch;font-size:15px}'

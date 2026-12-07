@@ -283,6 +283,58 @@ def pairs_card(d):
             f'<a href="/analysis/openings#pairs">How guests build the meal</a></p></div>')
 
 
+# "Ideas from the playbooks" (7 Dec 2026): each dish page reads its numbers through one hospitality-playbook lesson
+# (tools/pb_lens.py, from /case-studies/playbooks) and turns them into ideas for a venue. Public words only: the
+# supplier range, the accounts to call and the talk track are in the partner rep card below it (locked when signed out).
+import pb_lens as _pbl
+_TOPIC_L = [(r'dessert|pudding|tiramisu|cheesecake|toffee|ice cream|gelato|cake|tart|brownie|cookie|meringue|crumble|pie$|sweet', 'last'),
+            (r'drink|cocktail|wine|beer|cider|spirit|whisky|gin\b|lager|alcohol|soda|juice|coffee|tea\b|cola|coke|irn', 'dots'),
+            (r'seafood|scallop|oyster|fish|langoustine|prawn|crab|mussel|squid|calamari|lobster|salmon', 'remembered'),
+            (r'steak|beef|burger|meat|chicken|lamb|pork|duck|venison|ribs', 'value'),
+            (r'side|chips|fries|potato|greens|vegetable|salad|mac and cheese|bread', 'people'),
+            (r'pasta|italian|pizza|curry|indian|asian|ramen|noodle|thai|japanese|sushi|mexican|taco|dumpling', 'essential')]
+
+
+def dish_ideas(d, vs, v_tot):
+    txt = f"{d['l']} {d.get('g') or ''}".lower()
+    key = next((k for rx, k in _TOPIC_L if re.search(rx, txt)), 'essential')
+    best = max(d['rows'], key=lambda r: r['pct'])
+    ideas = []
+    if best['rank'] <= 3:
+        ideas.append(f'A staple: number {best["rank"]} of the {best["course"].lower()} list. If you serve it, get it right every time before adding anything new.')
+    elif best['rank'] <= 14:
+        ideas.append(f'In the {best["course"].lower()} top 14: worth a place on a focused menu, especially if a nearby venue already owns it.')
+    else:
+        ideas.append('Outside the top of its course: a point of difference rather than a must-have. Keep it if it is yours, and tell guests why.')
+    if vs:
+        k0, v0 = vs[0]
+        share = 100 * k0 / v_tot if v_tot else 0
+        if v_tot >= 5 and share >= 30:
+            ideas.append(f'{E(v0["n"])} owns it ({share:.0f}% of venue mentions): compete on a twist, not a copy.')
+        else:
+            ideas.append('Nobody owns it yet: be the place guests name for it, and ask them whether they would send a friend for it.')
+    if _MPAIR:
+        for key2, (ca, cb) in _CW.items():
+            for p in _MPAIR['pairs'][key2]['dish']['pairs']:
+                if p['a'] == d['l'] and p['n'] >= 12:
+                    ideas.append(f'Guests who choose it often pick {E(p["b"].lower())} as the {cb}: suggest the pairing on the menu.'); break
+            else:
+                continue
+            break
+    lis = ''.join(f'<li>{x}</li>' for x in ideas[:3])
+    return (f'<div class="card pb-ideas"><h2>Ideas from the playbooks</h2><ul class="pg-goes">{lis}</ul>{_pbl.note(key)}</div>')
+
+
+def venue_ideas(v, cat_items):
+    L = _pbl.lesson('recommend')
+    if not (L and cat_items):
+        return ''
+    top = re.sub('<[^>]+>', '', cat_items[0][0])
+    return (f'<div class="card pb-ideas"><h2>Ideas from the playbooks</h2><p>Guests name {E(v["n"])} most for <b>{E(top)}</b>. '
+            f'{L["line"]} <i>Try this:</i> {L["tip"]}</p><p class="pg-mut"><a href="{L["href"]}">{L["name"]} ({L["who"]})</a> · '
+            f'<a href="/case-studies/playbooks">Ten hospitality playbooks, tested on Scottish guests</a></p></div>')
+
+
 written = []
 for s, d in DISHES.items():
     ci = CI.get(d['c'])
@@ -327,12 +379,13 @@ for s, d in DISHES.items():
   {cut_card(d)}
   {pairs_card(d)}
   {benchlib.dish_card(s)}
+  {dish_ideas(d, vs, v_tot)}
   <div class="card rc-card" id="dm-rep" data-dish="{s}" hidden></div>
   <div class="card pg-lock" id="dm-move" data-slug="{s}"><h2>Is it rising?</h2><p>Quarter-by-quarter movement, a clear-move test and a trend score out of 10 for {E(d["l"])} are for Dream Menu partners.</p><p><a class="go" href="/login?next=/trends/{s}">Partner sign-in</a> · <a class="go" href="/for-business#work">Become a partner</a></p></div>
 </div></section>
 {('<section><div class="wrap"><h2 class="pg-h2">Also in ' + E(d["g"].lower()) + '</h2><div class="pg-chips">' + rel + '</div></div></section>') if rel else ''}
 <section><div class="wrap">{SRC}</div></section>
-<script src="/partner/dish-moves.js" defer></script><script src="/dish-move.js" defer></script><script src="/partner/sell-data.js" defer></script><script src="/rep-card.js" defer></script>'''
+<script src="/partner/dish-moves.js" defer></script><script src="/dish-move.js" defer></script><script src="/partner/sell-data.js" defer></script><script src="/partner/play-data.js" defer></script><script src="/rep-card.js" defer></script>'''
     ld = {'@context': 'https://schema.org', '@type': 'Article', 'headline': f'{d["l"]}: how often guests choose it', 'dateModified': P['last'],
           'publisher': {'@type': 'Organization', 'name': 'Dream Menu', 'url': SITE}, 'about': d['l'], 'url': f'{SITE}/trends/{s}'}
     written.append(page(f'/trends/{s}', f'{d["l"]}: dish trend | Dream Menu',
@@ -535,12 +588,12 @@ for v in PUBLIC_V:
   {aw_html}
   <div class="card"><h2>Also named in {E(v["c"])}</h2><ol class="pg-list">{near_html}</ol><p class="pg-mut">{('<a href="' + city_url(v) + '">The ' + E(v["c"]) + ' guide</a> · ') if city_url(v) else ''}<a href="/rankings">Full rankings</a></p></div>
 </div></section>
-<section class="rc-sec"><div class="wrap"><div class="card rc-card rc-wide" id="dm-rep" data-venue="{s}" hidden></div></div></section>
+<section class="rc-sec"><div class="wrap pg-grid">{venue_ideas(v, cat_items)}<div class="card rc-card" id="dm-rep" data-venue="{s}" hidden></div></div></section>
 {('<section><div class="wrap"><h2 class="pg-h2">In guests&rsquo; words</h2><div class="pg-quotes">' + quotes + '</div></div></section>') if quotes else ''}
 <section><div class="wrap"><div class="card pg-badge"><div><h2>Run {E(v["n"])}?</h2><p>Show guests you made the list. Add the free &ldquo;Named on Dream Menu&rdquo; badge to your website; it links back to this page.</p>
 <p><a class="go" href="/badge?v={s}">Get the badge</a> · <a class="go" href="/restaurant-mot">Restaurant MOT</a></p></div>
 <a href="/badge?v={s}"><img src="/badge.svg" alt="Named on Dream Menu" width="180" height="60"></a></div>{SRC}</div></section>
-<script src="/partner/sell-data.js" defer></script><script src="/rep-card.js" defer></script>'''
+<script src="/partner/sell-data.js" defer></script><script src="/partner/play-data.js" defer></script><script src="/rep-card.js" defer></script>'''
     ld = {'@context': 'https://schema.org', '@type': 'Restaurant', 'name': v['n'], 'url': f'{SITE}/venue/{s}'}
     if v.get('ad') and v.get('p') == 'exact':
         ld['address'] = v['ad']

@@ -448,3 +448,17 @@ html.ext-lock{overflow:hidden}
   .ext-modal{inset:0;border-radius:0}.ext-modal .ex{padding:16px}
 }
 @media print{.ext,.extn,.extn-btn,.ext-read,.ex-save,.ext-filter{display:none!important}}
+
+/* exhibit insights for signed-out readers (tools/build_gate.py locked_actions) */
+.ex-act-locked{display:block;opacity:1}
+.xl-bar{display:flex;flex-wrap:wrap;gap:6px 10px;align-items:center;padding:10px 12px;border-radius:6px;background:var(--card);border:1px dashed var(--rule-strong);color:var(--muted);text-decoration:none;font-size:13.5px}
+.xl-bar b{color:var(--ink);margin-left:auto}
+.xl-ghost{list-style:none;margin:10px 0 0;padding:0;filter:grayscale(1);opacity:.55}
+.xl-ghost li{display:flex;gap:10px;align-items:center;padding:5px 0}
+.xl-ghost li i{display:block;height:9px;border-radius:5px;background:var(--rule)}
+.ex-tip{display:block;margin-top:6px}
+.ex-tip i{font-style:normal;font-weight:700}
+.xl-bar{background:var(--ink);color:var(--paper)!important;border:0}
+.xl-bar span{opacity:.8}.xl-bar b{color:var(--gold,#e5b80b)}
+.extn-lock{display:inline-flex;gap:5px;align-items:center;padding:8px 10px;font:600 13px/1 var(--body);color:var(--muted);text-decoration:none;opacity:.6;filter:grayscale(1)}
+.extn-lock:hover{opacity:1}
