@@ -1,0 +1,25 @@
+{
+ "source": "Dream Menu (Responses) sheet, MENU RESPONSES rows 1282-1306 (interviews 1341-1365), 25 Nov to 6 Dec 2026",
+ "note": "Row 1300 (interview 1359) only, already counted on 7 Dec; used to add one venue mention.",
+ "rows": [
+  {
+   "row": "1300",
+   "no": "1359",
+   "date": "2026-12-02",
+   "group": "Industry",
+   "s": null,
+   "m": "Beef (other)",
+   "d": "Oysters",
+   "p": "Tiramisu",
+   "k": "Sparkling / still water",
+   "a": "Dirty / classic martini",
+   "water": "Sparkling",
+   "coke": "Irn Bru",
+   "tea": "Coffee",
+   "pineapple": "No",
+   "guilty": "Takeaway pizza",
+   "bin": null,
+   "counted": true
+  }
+ ]
+}

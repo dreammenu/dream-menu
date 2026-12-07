@@ -3,8 +3,8 @@
 "built": "2026-12-07",
 "source": "Food Standards Agency, Food Hygiene Information Scheme open data (Open Government Licence v3.0)",
 "n_scot": 1422,
-"n_exact": 855,
-"n_listed": 806,
+"n_exact": 856,
+"n_listed": 807,
 "n_new": 27,
 "n_check": 155,
 "ir_named": 11.3,
@@ -14,7 +14,7 @@
 "matched": 172,
 "latest": "2026-05-27"
 },
-"n_rated": 749,
+"n_rated": 750,
 "n_pool": 13118,
 "v": {
 "crabshakk-finnieston-x": {
@@ -6083,6 +6083,16 @@
 "g": "2008-06-17",
 "h": "3a401f2e0a"
 }
+},
+"ottolenghi-edinburgh": {
+"s": "listed",
+"r": "Pass",
+"d": "2026-10-05",
+"t": "Restaurant/Cafe/Canteen",
+"f": "1971927",
+"q": "postcode",
+"c": 1.0,
+"rn": "Ottolenghi"
 },
 "piggs-edinburgh": {
 "s": "listed",

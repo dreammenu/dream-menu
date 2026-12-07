@@ -1,0 +1,24 @@
+{
+ "note": "7 Dec 2026, at Gordon's request: Ottolenghi Edinburgh (92 George Street, opened 2 October 2026) placed at its address, and interview 1359's next-stop mention of it added.",
+ "new_venues": [],
+ "fix_venues": {
+  "ottolenghi-edinburgh": {
+   "p": "exact",
+   "la": 55.95295,
+   "lo": -3.20062,
+   "ad": "92 George Street, Edinburgh EH2 3DF",
+   "no": "Opened 2 October 2026 on George Street.",
+   "tw": "New Town"
+  }
+ },
+ "mentions": [
+  {
+   "row": "1300",
+   "v": "ottolenghi-edinburgh",
+   "course": "h",
+   "dish": "",
+   "cat": null,
+   "q": "Ottolenghi Edinburgh, just opened"
+  }
+ ]
+}
