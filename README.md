@@ -344,3 +344,19 @@ lesson each openings finding reads through). `tools/pb_lens.py` turns a lesson i
 `build_evidence.py`), `/findings`, `/press` (two facts), the account playbook (each play) and the rep sheet drawer
 (`partner/play-data.js` carries a `lens` per range). Notes are text only, so they are safe on public pages.
 build_pages.py runs before build_case_studies.py, so the openings page reads the playbooks file from the previous build.
+
+## Exhibit insights and the interactive toolkit (7 Dec 2026)
+
+Every Insight Series and State of the Menu exhibit (`tools/cs_kit.Ex`, 142 across 18 reports) now carries an insight
+block built by `tools/ex_insight.py` from the exhibit's own data table: **Key reads** (leader and margin, concentration,
+range, biggest gain and fall, demand against menu listing, which side of a comparison each item leans to) and
+**Recommendations** tagged Operators, Dunns sales, Dunns category, Marketing or Everyone, linked to the Dunns range on the
+rep sheet (`/partner/accounts?range=`), the account playbook and the playbook lesson. Rules only; values are quoted as the
+table prints them. The block sits inside the figure, so build_gate.py hides it on the open copies (partner-only).
+`Ex(..., recs=[(audience, text)])` adds hand-written recommendations first; `act=False` leaves the block out.
+
+`case.js` adds, per exhibit: Table view (sortable, filterable, in-cell bars), Sort and Average on bar charts, click a bar
+for a pinned readout (rank, multiple of average, gap to the leader), Focus (full-screen modal), Copy insight (text) and
+Link. A floating "Insights & actions" navigator lists every exhibit (search, filter by chart type), every recommendation
+on the page (filter by audience), and "My list": recommendations saved with Save, kept in localStorage across reports,
+copyable as text. No data downloads.

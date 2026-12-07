@@ -4,8 +4,9 @@ Charts follow the site's dataviz rules: one validated palette (case.css --c1 ind
 --c3 teal, --cm muted), emphasis by highlighting rather than rainbow colour, values on the bar
 ends, a hover tooltip on every mark (case.js reads data-tip) and a data table under every exhibit.
 """
-import html, math, random
+import html, math, random, re
 from vinfo import vinfo
+import ex_insight
 
 esc = lambda s: html.escape(str(s), quote=True)
 
@@ -57,7 +58,8 @@ class Ex:
     def __init__(self):
         self.n = 0
 
-    def __call__(self, title, sub, chart, src, data=None, legend=None, info=None):
+    def __call__(self, title, sub, chart, src, data=None, legend=None, info=None, recs=None, act=True):
+        """recs: extra (audience, text) recommendations written for this exhibit; act=False leaves out the insight block."""
         self.n += 1
         lg = ''
         if legend:
@@ -68,9 +70,12 @@ class Ex:
             th = ''.join(f'<th>{esc(h)}</th>' for h in head)
             tr = ''.join('<tr>' + ''.join(f'<td>{esc(c)}</td>' for c in r) + '</tr>' for r in rows)
             tb = f'<details class="ex-data"><summary>Show the data</summary><div class="cs-table-wrap"><table><thead><tr>{th}</tr></thead><tbody>{tr}</tbody></table></div></details>'
-        return (f'<figure class="ex" id="exhibit-{self.n}"><figcaption class="ex-cap"><span class="ex-n">Exhibit {self.n}</span>'
+        ab = ex_insight.block(re.sub('<[^>]+>', '', title), re.sub('<[^>]+>', '', sub), data, recs) if act else ''
+        kind = next((k for k, c in (('bars', 'class="hb"'), ('heat', 'class="heat'), ('matrix', 'class="mx"'), ('map', 'Map of'), ('columns', 'class="cols'),
+                                     ('stack', 'class="sb"'), ('lines', 'svgc')) if c in chart), 'chart')
+        return (f'<figure class="ex" id="exhibit-{self.n}" data-kind="{kind}"><figcaption class="ex-cap"><span class="ex-n">Exhibit {self.n}</span>'
                 f'<h3>{title}</h3><p class="exh-sub">{sub}</p>{vinfo(kind_info(chart) if info is None else info)}</figcaption>{lg}{chart}'
-                f'<footer class="ex-src">Source: {src}</footer>{tb}</figure>')
+                f'{ab}<footer class="ex-src">Source: {src}</footer>{tb}</figure>')
 
 
 LEG_C1 = ('', '', 'background:var(--c1)')

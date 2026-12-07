@@ -1,0 +1,282 @@
+"""Exhibit insight engine (7 Dec 2026).
+
+For every Insight Series and State of the Menu exhibit (tools/cs_kit.Ex), read the exhibit's own data table and
+title and return:
+  reads: two to four plain-English readings computed from the numbers (who leads and by how much, how concentrated
+         the answers are, the spread, the biggest move between two periods);
+  recs:  recommendations tagged by audience (Operators, Dunns sales, Dunns category, Marketing), drawn from the shape
+         of the data, from the dish or drink the exhibit is about (matched to a Dunns range and the rep sheet), and
+         from the hospitality playbooks lesson it reads through (tools/pb_lens.py).
+The block sits inside the figure, so the open copies (tools/build_gate.py) gate it with the chart: partner-only.
+Rules only; no numbers are invented. Values are quoted as the table prints them.
+"""
+import re
+
+try:
+    import pb_lens
+except ImportError:  # pragma: no cover
+    pb_lens = None
+
+
+def _e(s):
+    return str(s).replace('&', '&amp;').replace('<', '&lt;').replace('>', '&gt;').replace('"', '&quot;')
+
+
+NUM = re.compile(r'[−-]?\d[\d,]*\.?\d*')
+
+
+def parse(cell):
+    """'23.3%' -> (23.3, '%'); '£41.20' -> (41.2, '£'); '−18.3' -> (-18.3, ''); else None."""
+    t = str(cell).strip()
+    m = NUM.search(t)
+    if not m or (m.start() > 2 and not t.startswith('£')):
+        return None
+    try:
+        v = float(m.group(0).replace(',', '').replace('−', '-'))
+    except ValueError:
+        return None
+    unit = '%' if '%' in t else '£' if '£' in t else 'pts' if 'pt' in t else ''
+    return v, unit
+
+
+PERIOD = re.compile(r'(jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec|20\d\d|before|after|early|recent|then|now|q[1-4])', re.I)
+SKIP_H = re.compile(r'^(p\b|p against|clear|rank|#|n$)', re.I)
+
+# dish and drink topics -> the Dunns range (as the rep sheet names it), the account-playbook play, the lesson
+TOPICS = [
+    (r'dessert|pudding|tiramisu|cheesecake|toffee|ice cream|gelato|sweet', 'Bakery, desserts and puddings', 'dessert', 'last'),
+    (r'drink|cocktail|wine|beer|cider|spirit|whisky|gin|lager|alcohol-free|soft drink|irn|fizz|bar\b', 'Beer, wine and spirits', 'bar', 'dots'),
+    (r'seafood|scallop|oyster|fish|langoustine|prawn|crab|mussel|shellfish|cullen', 'Fish and seafood', 'seafood', 'remembered'),
+    (r'steak|grill|burger|beef|meat|chicken|lamb|pork', 'Meat and poultry', 'grill', 'value'),
+    (r'\bside|chips|fries|potato|greens|vegetable|salad|mac and cheese', 'Potatoes, vegetables and salad', 'sides', 'people'),
+    (r'pasta|italian|pizza|curry|indian|asian|ramen|noodle|world|thai|japanese|sushi|mediterranean|mexican', 'World foods, pasta and rice', 'world', 'essential'),
+]
+THEMES = [
+    (r'price|cost|£|supplier|energy|labour|staff|rates|margin|pressure', 'discipline',
+     ('Operators', 'Protect the dishes guests remember first when costs bite; cut what they do not notice.')),
+    (r'trade|chef|critic|industry|guests and', 'people',
+     ('Marketing', 'Test menus on guests, not on the trade: the two dream of different dishes.')),
+    (r'neighbourhood|district|street|postcode', None,
+     ('Dunns sales', 'Plan the route from the rep sheet map: start where the named venues cluster.')),
+    (r'trend|rise|rising|fall|falling|forecast|2030|fatigue|watch|move', None,
+     ('Dunns category', 'Add this to the quarterly watch list and recheck it when the next quarter lands.')),
+    (r'owner|owns|recommend|favourite|signature', 'recommend',
+     ('Operators', 'Pick one dish to be known for and make it the one guests would send a friend for.')),
+]
+
+
+ITEM_H = re.compile(r'dish|drink|dessert|side|main|starter|group|type|category|item|cuisine|product|spirit|wine|beer|cocktail|sauce', re.I)
+TIME_H = re.compile(r'^(quarter|period|year|month|wave|date)', re.I)
+NEG = re.compile(r'gone|fatigue|hype|tired|overdone|less of|stop|ban|worst|hate|divisive', re.I)
+COUNT_H = re.compile(r'answers|mentions|venues|operators|count|^guests$|^n$|respondents', re.I)
+
+
+def _col(rows, j):
+    """Parsed values of column j if it is a clean numeric column (one unit, no years, no prose)."""
+    vals = []
+    for r in rows:
+        if j >= len(r):
+            vals.append(None); continue
+        t = str(r[j]).strip()
+        p = parse(t)
+        if p and (len(NUM.findall(t)) > 1 or len(t) > 14 or (p[1] == '' and 1900 <= p[0] <= 2100 and float(p[0]).is_integer())):
+            p = None
+        vals.append(p)
+    ok = [v for v in vals if v]
+    if len(ok) < max(2, 0.7 * len(rows)) or len({v[1] for v in ok}) > 1:
+        return None
+    return vals
+
+
+def _metric(head, rows):
+    if not head or not rows or len(head) < 2:
+        return None
+    cols = {}
+    for j in range(1, len(head)):
+        if SKIP_H.search(str(head[j]).strip()) or re.search(r'change', str(head[j]), re.I):
+            continue
+        v = _col(rows, j)
+        if v:
+            cols[j] = v
+    hl = [str(h).lower() for h in head]
+    dem = next((j for j in cols if re.search(r'^(demand|share of answers|share)$', hl[j])), None)
+    sup = next((j for j in cols if re.search(r'on menus|menu share|listed', hl[j])), None)
+    if dem is not None and sup is not None:
+        return ('gap', dem, sup, cols)
+    dj = next((j for j in range(1, len(head)) if re.search(r'change', hl[j])), None)
+    if dj is not None and not [j for j in cols if PERIOD.search(str(head[j]))]:
+        v = _col(rows, dj)
+        if v:
+            return ('delta', dj, None, {dj: v})
+    if not cols:
+        return None
+    periods = [j for j in cols if PERIOD.search(str(head[j]))]
+    if len(periods) >= 2:
+        return ('change', periods[0], periods[-1], cols)
+    pref = [j for j in cols if re.search(r'share|%|per cent|rate|index|per venue', str(head[j]), re.I)]
+    def pairable(a, b):
+        va, vb = [v for v in cols[a] if v], [v for v in cols[b] if v]
+        if va[0][1] != vb[0][1]:
+            return False
+        ma, mb = max(abs(v[0]) for v in va) or 1, max(abs(v[0]) for v in vb) or 1
+        if max(ma, mb) / min(ma, mb) > 5:
+            return False
+        ta, tb = set(str(head[a]).lower().split()), set(str(head[b]).lower().split())
+        return va[0][1] == '%' or bool(ta & tb) or bool(PERIOD.search(str(head[a])) or PERIOD.search(str(head[b])))
+    pair = [j for j in cols if not COUNT_H.search(str(head[j]))]
+    if len(pair) == 2 and not pref[1:2] and pairable(*pair):
+        return ('pair', pair[0], pair[1], cols)
+    if len(pref) >= 2 and pairable(pref[0], pref[1]):
+        return ('pair', pref[0], pref[1], cols)
+    return ('level', (pref or list(cols))[0], None, cols)
+
+
+def analyse(title, sub, head, rows):
+    reads, recs = [], []
+    rows = [r for r in (rows or []) if r]
+    text = f'{title} {sub}'
+    neg = bool(NEG.search(text))
+    m = _metric(head, rows) if head else None
+    labels = [str(r[0]) for r in rows] if rows else []
+    items = (bool(head) and bool(ITEM_H.search(str(head[0]))) and len(set(labels)) == len(labels)
+             and not any(re.search(r'^(industry|creators|enthusiasts|trade|other guests|guests)$', l, re.I) for l in labels))
+    demand = bool(m) and m[0] == 'level' and bool(re.search(r'^(share|mentions|answers|share of (answers|starters|mains|sides|desserts|drinks|dream \w+))$', str(head[m[1]]).strip(), re.I))
+    topic = next((t for t in TOPICS if re.search(t[0], text.lower())), None)
+    timeish = bool(head) and (bool(TIME_H.search(str(head[0]))) or (labels and all(PERIOD.search(l) for l in labels)))
+    if m and m[0] == 'level' and len(set(labels)) == len(labels):
+        j, vals = m[1], m[3][m[1]]
+        pts = [(labels[i], vals[i], str(rows[i][j])) for i in range(len(rows)) if vals[i] and not re.match(r'(total|all\b|overall|average|uk average)', labels[i], re.I)]
+        if timeish and len(pts) >= 2:
+            (la, (va, u), ca), (lb, (vb, _), cb) = pts[0], pts[-1]
+            d = vb - va
+            unit = ' pts' if u == '%' else ''
+            dd = f'{abs(d):.0f}' if float(d).is_integer() and u == '' else f'{abs(d):.1f}'
+            reads.append(f'From {_e(la)} to {_e(lb)}: {_e(ca)} to {_e(cb)} ({"+" if d >= 0 else "−"}{dd}{unit}'
+                         + (f', {vb / va:.1f}×' if va > 0 and vb / va >= 1.5 else '') + ').')
+            peak = max(pts, key=lambda p: p[1][0])
+            if len(pts) >= 4 and peak not in (pts[0], pts[-1]):
+                reads.append(f'It peaked at {_e(peak[2])} in {_e(peak[0])}.')
+            if d > 0 and not neg and topic:
+                recs.append(('Dunns sales', 'The line is rising: bring it into conversations now, while it is still a talking point.'))
+            elif d < 0 and topic:
+                recs.append(('Dunns category', 'The line is falling: hold range depth, do not add to it, and recheck next quarter.'))
+        elif len(pts) >= 2 and not all(re.fullmatch(r'\d+', p[0]) for p in pts):
+            srt = sorted(pts, key=lambda p: -p[1][0])
+            (l1, (v1, u), c1), (l2, (v2, _), c2) = srt[0], srt[1]
+            ratio = v1 / v2 if v2 > 0 else 0
+            if v1 > 0 and ratio >= 1.15:
+                reads.append(f'<b>{_e(l1)}</b> leads at {_e(c1)}, {ratio:.1f}× the next ({_e(l2)}, {_e(c2)}).')
+            elif v1 > 0:
+                reads.append(f'<b>{_e(l1)}</b> and <b>{_e(l2)}</b> are close: {_e(c1)} against {_e(c2)}.')
+            tot = sum(p[1][0] for p in pts)
+            share_like = u == '%' and 95 <= tot <= 105
+            if len(pts) >= 5 and share_like:
+                t3 = sum(p[1][0] for p in srt[:3])
+                reads.append(f'The top three take {100 * t3 / tot:.1f}% of the total; the other {len(pts) - 3} share {100 - 100 * t3 / tot:.1f}%.')
+            if len(pts) >= 4:
+                ln, (vn, _), cn = srt[-1]
+                reads.append(f'Range: from {_e(c1)} ({_e(l1)}) down to {_e(cn)} ({_e(ln)}).')
+            if items and demand and neg:
+                recs.append(('Operators', f'Handle {_e(l1)} with care: it tops a list guests are tiring of. Keep it as a choice, not the headline.'))
+            elif items and demand and v1 > 0 and ratio >= 1.5:
+                recs.append(('Dunns category', f'Build depth around {_e(l1)}: it is {ratio:.1f}× the next choice, so range and stock there pay first.'))
+                recs.append(('Operators', f'Get {_e(l1)} right every time before adding variety; it is what most guests come for.'))
+            elif items and demand and v1 > 0 and ratio < 1.15:
+                recs.append(('Operators', f'Offer {_e(l1)} and {_e(l2)} side by side and let sales choose: guests split almost evenly.'))
+            if items and demand and share_like and len(pts) >= 8 and sum(p[1][0] for p in srt[:3]) < 50:
+                recs.append(('Operators', 'Curate the list: answers are spread thin, so trim the tail and name one signature.'))
+    elif m and m[0] in ('change', 'pair'):
+        a, b, cols = m[1], m[2], m[3]
+        mv = [(labels[i], cols[b][i][0] - cols[a][i][0], rows[i][a], rows[i][b]) for i in range(len(rows)) if cols[a][i] and cols[b][i]]
+        unit = cols[a][next(i for i in range(len(rows)) if cols[a][i])][1]
+        pu = ' pts' if unit == '%' else ''
+        ha, hb = _e(head[a]), _e(head[b])
+        if len(mv) >= 2 and m[0] == 'change':
+            up, dn = max(mv, key=lambda x: x[1]), min(mv, key=lambda x: x[1])
+            if up[1] > 0:
+                reads.append(f'Biggest gain: <b>{_e(up[0])}</b>, {_e(up[2])} to {_e(up[3])} (+{up[1]:.1f}{pu}).')
+                if not neg:
+                    recs.append(('Dunns sales', f'Open with {_e(up[0])}: it gained {up[1]:.1f}{pu} from {ha} to {hb}.'))
+            if dn[1] < 0:
+                reads.append(f'Biggest fall: <b>{_e(dn[0])}</b>, {_e(dn[2])} to {_e(dn[3])} (−{abs(dn[1]):.1f}{pu}).')
+                recs.append(('Dunns category', f'Review stock depth and promotions on {_e(dn[0])}: it lost {abs(dn[1]):.1f}{pu}.'))
+            steady = [x for x in mv if abs(x[1]) < 0.5]
+            if steady and len(mv) >= 4:
+                reads.append(f'{len(steady)} of {len(mv)} barely moved (under half a point).')
+        elif len(mv) >= 2:
+            hi, lo = max(mv, key=lambda x: x[1]), min(mv, key=lambda x: x[1])
+            if lo[1] < 0:
+                reads.append(f'<b>{_e(lo[0])}</b> leans most to {ha}: {_e(lo[2])} against {_e(lo[3])}.')
+            if hi[1] > 0:
+                reads.append(f'<b>{_e(hi[0])}</b> leans most to {hb}: {_e(hi[3])} against {_e(hi[2])}.')
+            same = [x for x in mv if abs(x[1]) <= 0.1 * max(abs(cols[a][i][0]) for i in range(len(rows)) if cols[a][i])]
+            if len(mv) >= 4 and same:
+                reads.append(f'{len(same)} of {len(mv)} read about the same in both columns.')
+    if m and m[0] == 'gap':
+        a, b, cols = m[1], m[2], m[3]
+        g = [(labels[i], cols[a][i][0], cols[b][i][0], rows[i][a], rows[i][b]) for i in range(len(rows)) if cols[a][i] and cols[b][i] and cols[b][i][0] > 0]
+        if len(g) >= 3:
+            under = max(g, key=lambda x: x[1] / x[2])
+            over = min(g, key=lambda x: x[1] / x[2])
+            if under[1] > under[2]:
+                reads.append(f'Most under-listed for its demand: <b>{_e(under[0])}</b>, {_e(under[3])} of answers but on only {_e(under[4])} of menus.')
+            else:
+                reads.append(f'Every dish here has a bigger share of menus than of answers; the closest to a gap is <b>{_e(under[0])}</b> ({_e(under[3])} of answers, {_e(under[4])} of menus).')
+            reads.append(f'Most over-listed: <b>{_e(over[0])}</b>, {_e(over[3])} of answers against {_e(over[4])} of menus.')
+            recs.append(('Dunns sales', f'Pitch {_e(under[0])} to the venues that do not list it: ' + ('demand runs ahead of supply.' if under[1] > under[2] else 'it is the closest the list comes to a supply gap.')))
+            recs.append(('Operators', f'If {_e(over[0])} is on your menu, check it earns its place; menus list it more than guests ask for it.'))
+    elif m and m[0] == 'delta':
+        j, vals = m[1], m[3][m[1]]
+        mv = [(labels[i], vals[i][0]) for i in range(len(rows)) if vals[i]]
+        if len(mv) >= 2:
+            up, dn = max(mv, key=lambda x: x[1]), min(mv, key=lambda x: x[1])
+            if up[1] > 0:
+                reads.append(f'Biggest gain: <b>{_e(up[0])}</b> (+{up[1]:.1f} pts).')
+                recs.append(('Dunns sales', f'Open with {_e(up[0])}: the clearest gain on this list.'))
+            if dn[1] < 0:
+                reads.append(f'Biggest fall: <b>{_e(dn[0])}</b> (−{abs(dn[1]):.1f} pts).')
+                recs.append(('Dunns category', f'Review range depth on {_e(dn[0])}: the clearest fall on this list.'))
+            reads.append(f'{sum(1 for x in mv if x[1] > 0)} items up, {sum(1 for x in mv if x[1] < 0)} down.')
+    # topic: a Dunns range, the rep sheet and the account playbook
+    text = text.lower()
+    if text.startswith('where to start'):
+        return [], [('Everyone', 'Start with the points top left: high impact for little effort. Plan the top-right ones as next quarter&rsquo;s bigger bets.')], ''
+    lessons = []
+    costly = re.search(THEMES[0][0], text)
+    for rx, rng, play, lesson in ([] if costly else TOPICS):
+        if re.search(rx, text):
+            recs.append(('Dunns sales', f'Take it to accounts on the <a href="/partner/accounts?range={_e(rng)}">{_e(rng)}</a> range; '
+                                        f'the <a href="/partner/playbook#play-{play}">account playbook</a> has the talk track.'))
+            lessons.append(lesson)
+            break
+    for rx, lesson, rec in THEMES:
+        if re.search(rx, text):
+            if rec not in recs and len(recs) < 5:
+                recs.append(rec)
+            if lesson:
+                lessons.append(lesson)
+            break
+    lens = ''
+    if pb_lens and lessons:
+        L = pb_lens.lesson(lessons[0])
+        if L:
+            lens = f'<p class="ex-lens"><b>Playbook lens</b> <a href="{L["href"]}">{L["name"]}</a> ({L["who"]}). {L["line"]}</p>'
+    return reads[:4], recs[:5], lens
+
+
+def block(title, sub, data, extra=None):
+    head, rows = data if data else ([], [])
+    reads, recs, lens = analyse(title, sub, head, rows)
+    if extra:
+        recs = list(extra) + recs[:max(0, 5 - len(extra))]
+    if not (reads or recs):
+        return ''
+    out = '<div class="ex-act">'
+    if reads:
+        out += '<div class="ex-reads"><b>Key reads</b><ul>' + ''.join(f'<li>{r}</li>' for r in reads) + '</ul></div>'
+    if recs:
+        out += ('<div class="ex-recs"><b>Recommendations</b><ul>'
+                + ''.join(f'<li data-aud="{_e(a)}"><span class="aud">{_e(a)}</span><span class="ex-rt">{t}</span>'
+                          f'<button type="button" class="ex-save" aria-pressed="false" title="Add to my action list">Save</button></li>' for a, t in recs)
+                + '</ul></div>')
+    return out + lens + '</div>'
