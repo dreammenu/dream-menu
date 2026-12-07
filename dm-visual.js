@@ -175,10 +175,74 @@ function facts(){
   };
   if(window.DM_FACTS)go();else{var sc=doc.createElement('script');sc.src='/facts-public.js';sc.onload=go;doc.head.appendChild(sc)}
 }
+/* ---------- prose to cards (7 Dec 2026) ----------
+   Any run of three or more plain paragraphs becomes an "At a glance" grid: one card per paragraph with an icon, the
+   paragraph's lead (its bold opening or first sentence) and its first figure in large type. The full text stays one
+   click away ("Read it in full"). Paragraphs carrying a button-style link stay visible under the cards. */
+var NOCARD=/^\/(privacy|login|logout|take-part|badge|app)(\/|$)/;
+function sentence(t){t=t.replace(/\s+/g,' ').trim();var re=/.*?[.!?](?=\s|$)/g,out='',m;while((m=re.exec(t))){out+=m[0];if(out.trim().length>=70)break}
+  var x=(out||t).trim();if(x.length>190)x=x.slice(0,180).replace(/\s+\S*$/,'')+'…';return x}
+function proseCards(){
+  if(NOCARD.test(location.pathname.replace(/\.html$/,'')))return;
+  var boxes=[];
+  $$('main p').forEach(function(p){var b=p.parentNode;if(boxes.indexOf(b)<0)boxes.push(b)});
+  boxes.forEach(function(box){
+    if(box.getAttribute('data-cards')||inSkip(box)||box.closest('blockquote,.quote,.dmx-glance,form,.card,li'))return;
+    var ps=[].slice.call(box.children).filter(function(x){return x.tagName==='P'&&!x.className&&x.textContent.trim().length>=60});
+    if(ps.length<3)return;
+    var tot=ps.reduce(function(s,x){return s+x.textContent.length},0); if(tot<600)return;
+    var keep=ps.filter(function(x){return x.querySelector('a.cta,a.go,a.btn,button')});
+    var use=ps.filter(function(x){return keep.indexOf(x)<0});
+    if(use.length<3)return;
+    box.setAttribute('data-cards','1');
+    var grid=doc.createElement('div'); grid.className='dmx-glance';
+    var cards=use.slice(0,6).map(function(p,i){
+      var lead=p.querySelector('b,strong'), lt=lead&&p.textContent.trim().indexOf(lead.textContent.trim())===0?lead.textContent.trim().replace(/[.:]$/,''):'';
+      var rest=p.textContent.trim(); if(lt)rest=rest.slice(lead.textContent.trim().length).trim();
+      var body=sentence(rest);
+      NUMRX.lastIndex=0; var num=(body.match(NUMRX)||[])[0], tm=body.match(/from [^;]*? to (£?\d[\d,]*(?:\.\d+)?%?)/); if(tm)num=tm[1].replace(/[.,]$/,'');
+      var k=pick(lt+' '+body,HICON)||['spark','bulb','target','eye','trend','people'][i%6];
+      var a=p.querySelector('a[href]');
+      return '<li><span class="dmx-gi">'+svg(k)+'</span>'+(num?'<b class="dmx-gn">'+num+'</b>':'')+(lt?'<strong>'+lt.replace(/</g,'&lt;')+'</strong>':'')+
+        '<span>'+body.replace(/</g,'&lt;')+'</span>'+(a?'<a class="dmx-ga" href="'+a.getAttribute('href')+'">'+a.textContent.replace(/</g,'&lt;').slice(0,40)+' &rarr;</a>':'')+'</li>';
+    });
+    grid.innerHTML='<p class="dmx-gh">'+svg('target','dmi-inline')+'At a glance</p><ol class="dmx-gl">'+cards.join('')+'</ol>';
+    var full=doc.createElement('div'); full.className='dmx-full'; full.hidden=true;
+    use[0].parentNode.insertBefore(grid,use[0]);
+    grid.insertAdjacentElement('afterend',full);
+    use.forEach(function(p){full.appendChild(p)});
+    var words=use.reduce(function(s,x){return s+x.textContent.split(/\s+/).length},0);
+    var b=doc.createElement('button'); b.type='button'; b.className='dmx-more';
+    b.innerHTML=svg('book','dmi-inline')+'Read it in full <span>'+use.length+' paragraphs · '+Math.max(1,Math.round(words/220))+' min</span>';
+    b.onclick=function(){var open=full.hidden;full.hidden=!open;b.firstChild.nextSibling.textContent=open?'Show less ':'Read it in full ';if(!open)grid.scrollIntoView({block:'nearest'})};
+    full.insertAdjacentElement('afterend',b);
+    if(location.hash){var t=doc.getElementById(location.hash.slice(1));if(t&&full.contains(t)){full.hidden=false}}
+  });
+}
+
+/* single long paragraphs (320+ characters) outside cards: the first sentence becomes a bold takeaway line with an
+   icon; the paragraph itself folds behind "Read more" */
+function longParas(){
+  if(NOCARD.test(location.pathname.replace(/\.html$/,'')))return;
+  $$('main p').forEach(function(p){
+    if(p.className||p.getAttribute('data-lp')||inSkip(p)||p.closest('.card,.hf-card,.fc-card,.ev-card,.sowhat,.pb-talk,.cs-answer,.vinfo,.rc-card,.dmx-glance,.dmx-full,blockquote,li,form,[class*="hero"],.pb-grid,.ex-act,.dmv-act'))return;
+    var t=p.textContent.replace(/\s+/g,' ').trim(); if(t.length<280)return;
+    p.setAttribute('data-lp','1');
+    var lead=p.querySelector('b,strong'), lt=lead&&t.indexOf(lead.textContent.trim())===0?lead.textContent.trim():'';
+    var first=sentence(lt?t.slice(lt.length).trim():t);
+    var k=pick((lt+' '+first),HICON)||'bulb';
+    var tk=doc.createElement('div'); tk.className='dmx-take';
+    tk.innerHTML='<span class="dmx-ti">'+svg(k)+'</span><p>'+(lt?'<strong>'+lt.replace(/</g,'&lt;')+'</strong> ':'')+first.replace(/</g,'&lt;')+' <button type="button" class="dmx-rm">Read more</button></p>';
+    p.parentNode.insertBefore(tk,p); p.hidden=true; p.classList.add('dmx-lp');
+    tk.querySelector('button').onclick=function(){var o=p.hidden;p.hidden=!o;this.textContent=o?'Show less':'Read more'};
+    if(location.hash){var g=doc.getElementById(location.hash.slice(1));if(g&&p.contains(g))p.hidden=false}
+  });
+}
+
 function boxes(){
   $$('.sowhat>b, .pb-lens>b, .op-do>b').forEach(function(b){if(!b.querySelector('.dmi'))b.insertAdjacentHTML('afterbegin',svg(b.parentNode.classList.contains('pb-lens')?'book':'bulb','dmi-inline'))});
 }
-function more(){try{boxes();headings();figures();fold();lists();progress();facts()}catch(e){}}
+function more(){try{boxes();proseCards();longParas();headings();figures();fold();lists();progress();facts()}catch(e){}}
 function run(){decorate();countUp();more()}
 if(doc.readyState==='loading')doc.addEventListener('DOMContentLoaded',run);else run();
 })();

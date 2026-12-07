@@ -105,8 +105,9 @@ def locked_actions(blk):
     who = sorted(set(auds), key=auds.index)
     rows = ''.join(f'<li><span class="aud">{a}</span><i style="width:{62 + (i * 13) % 30}%"></i></li>' for i, a in enumerate(auds))
     return ('<div class="ex-act ex-act-locked"><a class="xl-bar" href="/login?next=' + '{NEXT}' + '">' + LOCKSVG + '<span>'
-            + (f'{reads} key reads, ' if reads else '') + f'{len(auds)} recommendation{"s" if len(auds) != 1 else ""}'
-            + (' for ' + ', '.join(who) if who else '') + '</span><b>Sign in to see them</b></a>'
+            + ', '.join(x for x in ((f'{reads} key read{"s" if reads != 1 else ""}' if reads else ''),
+                                    (f'{len(auds)} recommendation{"s" if len(auds) != 1 else ""} for ' + ', '.join(who) if auds else '')) if x)
+            + '</span><b>Sign in to see them</b></a>'
             + (f'<ul class="xl-ghost" aria-hidden="true">{rows}</ul>' if rows else '') + (lens.group(0) if lens else '') + '</div>')
 
 
