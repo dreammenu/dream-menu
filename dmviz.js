@@ -307,6 +307,17 @@
       host.appendChild(b);
     });
   }
+  // 7 Dec 2026: show one block of a multi-course chart at a time (columns or rows headed by an h4)
+  function blockToggle(card, sel, extra) {
+    var blocks = [].slice.call(card.plot.querySelectorAll(sel)); if (blocks.length < 2) return;
+    var names = blocks.map(function (b) { var t = b.querySelector('h4'); return t ? (t.firstChild && t.firstChild.nodeType === 3 ? t.firstChild.nodeValue : t.textContent).trim() : ''; });
+    card.filters.style.display = '';
+    chips(card.filters, [['all', 'All courses']].concat(names.map(function (n) { return [n, /s$/.test(n) ? n : n + 's']; })), 'all', function (v) {
+      blocks.forEach(function (b, i) { b.style.display = v === 'all' || names[i] === v ? '' : 'none'; });
+      card.plot.classList.toggle('dmv-one', v !== 'all');
+    });
+    if (extra) { var f2 = h('div', 'dmv-filters'); card.filters.insertAdjacentElement('afterend', f2); chips(f2, extra[0], extra[1], extra[2]); }
+  }
   // re-draw on width change
   function responsive(node, draw) {
     var last = 0, t;
@@ -353,6 +364,6 @@
   };
   function tier(t) { return '<span class="tier ' + t.toLowerCase() + '">' + TIER[t] + t + '</span>'; }
 
-  window.DMV = { el: el, h: h, esc: esc, lin: lin, nice: nice, fmt: fmt, pp: pp, css: css, card: card, chips: chips, legend: setLegend,
+  window.DMV = { el: el, h: h, esc: esc, lin: lin, nice: nice, fmt: fmt, pp: pp, css: css, card: card, chips: chips, blockToggle: blockToggle, legend: setLegend,
     responsive: responsive, svg: svg, spark: spark, tip: { show: showTip, hide: hideTip, bind: bindTip }, csv: csv, tier: tier };
 })();

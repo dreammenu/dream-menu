@@ -336,7 +336,29 @@ def city_index():
             cells.append(dict(n=k, share=round(share * 100, 1), idx=round(share / base * 100) if base else None,
                               thin=k < 5))
         rows.append(dict(c=c, l=label(c), g=parent(c), n=tot[c], share=round(base * 100, 1), cells=cells))
-    return dict(markets=MARKETS, totals=[mt[m] for m in MARKETS], total=T, rows=rows,
+    # 7 Dec 2026: the same grid course by course, for the course toggle on /analysis/cities. A dish's course is the
+    # dream-menu question it is tracked under (partner trends lists); drinks combine soft and alcoholic.
+    course_of = {}
+    for k, key in (('s', 's'), ('m', 'm'), ('d', 'd'), ('p', 'p'), ('k', 'dr'), ('a', 'dr')):
+        t = P['trends'][k]
+        for it in (t.get('all') or []) + t['cats']:
+            c_ = it.get('c')
+            if c_ and c_ not in course_of:
+                course_of[c_] = key
+
+    def mkrow(c):
+        base = tot[c] / T
+        cells = []
+        for m in MARKETS:
+            k = by[m][c]
+            share = k / mt[m] if mt[m] else 0
+            cells.append(dict(n=k, share=round(share * 100, 1), idx=round(share / base * 100) if base else None, thin=k < 5))
+        return dict(c=c, l=label(c), g=parent(c), n=tot[c], share=round(base * 100, 1), cells=cells)
+    by_course = {}
+    for key in ('s', 'm', 'd', 'p', 'dr'):
+        cs = [c for c, _ in tot.most_common() if course_of.get(c) == key][:14]
+        by_course[key] = [mkrow(c) for c in cs]
+    return dict(markets=MARKETS, totals=[mt[m] for m in MARKETS], total=T, rows=rows, by_course=by_course,
                 signature=[{k: v for k, v in s_.items() if k != 'raw'} for s_ in sig])
 
 
@@ -387,6 +409,11 @@ def critics():
     csh = lambda v: round(100 * v['m'] / ctot[(v['c'], v['co'])], 1) if ctot.get((v['c'], v['co'])) else None
     champions = [dict(n=v['n'], c=v['c'], m=v['m'], s=csh(v), g=v['g'], o='; '.join(r[0] for r in OA.get(v['i'], [])[:2])) for v in vs if v['i'] not in aw][:10]
     starred = [dict(n=v['n'], c=v['c'], m=v['m'], s=csh(v), tier=tier_of(aw[v['i']]['a']), aw=aw[v['i']]['a'][0]) for v in vs if v['i'] in aw][:10]
+    # 7 Dec 2026: the same two lists for Glasgow, Edinburgh and everywhere else, for the city toggle on /analysis
+    def mk_of(v):
+        return v['c'] if v['c'] in ('Glasgow', 'Edinburgh') else 'Elsewhere'
+    champions_by = {k: [dict(n=v['n'], c=v['c'], m=v['m'], s=csh(v), g=v['g'], o='; '.join(r[0] for r in OA.get(v['i'], [])[:2])) for v in vs if v['i'] not in aw and mk_of(v) == k][:10] for k in ('Glasgow', 'Edinburgh', 'Elsewhere')}
+    starred_by = {k: [dict(n=v['n'], c=v['c'], m=v['m'], s=csh(v), tier=tier_of(aw[v['i']]['a']), aw=aw[v['i']]['a'][0]) for v in vs if v['i'] in aw and mk_of(v) == k][:10] for k in ('Glasgow', 'Edinburgh', 'Elsewhere')}
     # Pareto: cumulative share of mentions held by the top x% of venues
     tot = sum(v['m'] for v in vs)
     cum, curve = 0, []
@@ -401,7 +428,7 @@ def critics():
                 marks[p] = round(cum / tot * 100, 1)
     once = sum(1 for v in vs if v['m'] == 1)
     tier_counts = Counter(tier_of(aw[v['i']]['a']) for v in vs if v['i'] in aw)
-    return dict(venues=len(vs), mentions=tot, tops=tops, points=pts, champions=champions, starred=starred,
+    return dict(venues=len(vs), mentions=tot, tops=tops, points=pts, champions=champions, starred=starred, champions_by=champions_by, starred_by=starred_by,
                 curve=curve, marks=marks, once=once, once_pct=round(once / len(vs) * 100),
                 linked=sum(1 for v in vs if v['i'] in aw), tiers=tier_counts.most_common())
 

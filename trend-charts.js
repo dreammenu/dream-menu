@@ -130,10 +130,12 @@
   function staples(host, D) {
     var list = D.staples || [];
     if (!list.length) return;
-    var c = V.card(host, { id: 'tr-staples', claim: esc(list[0].l) + ' is the surest thing on the menu', title: 'The steady staples: each dish’s lowest, highest and overall share of its course', sub: 'Lowest to highest share in any full quarter, with the dot at the share across all answers. Safe ground for a core range.', src: src(D), fresh: ['interviews'], csv: 'dream-menu-steady-staples' });
+    var c = V.card(host, { filters: true, id: 'tr-staples', claim: esc(list[0].l) + ' is the surest thing on the menu', title: 'The steady staples: each dish’s lowest, highest and overall share of its course', sub: 'Lowest to highest share in any full quarter, with the dot at the share across all answers. Safe ground for a core range.', src: src(D), fresh: ['interviews'], csv: 'dream-menu-steady-staples' });
     var order = D.meta.courses.map(function (x) { return x[1]; });
     var rows = list.slice().sort(function (a, b) { return a.cl === b.cl ? b.pct - a.pct : order.indexOf(a.cl) - order.indexOf(b.cl); });
-    V.responsive(c.plot, function (W) {
+    var allRows = rows, selC = 'all';
+    var redraw = V.responsive(c.plot, function (W) {
+      rows = selC === 'all' ? allRows : allRows.filter(function (r) { return r.cl === selC; });
       var mob = W < 520, rowH = mob ? 44 : 26, m = { t: 8, b: 28, l: mob ? 14 : Math.min(250, W * 0.42), r: 46 }, H = m.t + m.b + rows.length * rowH;
       var s = V.svg(c.plot, W, H, 'Steady staples range');
       var top = Math.ceil(Math.max.apply(null, rows.map(function (r) { return r.hi; })) / 5) * 5;
@@ -154,6 +156,10 @@
       });
     });
     c.setTable([{ l: 'Dish', k: 'l' }, { l: 'Course', k: 'cl' }, { l: 'Share %', k: 'pct', n: 1 }, { l: 'Lowest full quarter %', k: 'lo', n: 1 }, { l: 'Highest full quarter %', k: 'hi', n: 1 }], rows);
+    var tbl = function () { c.setTable([{ l: 'Dish', k: 'l' }, { l: 'Course', k: 'cl' }, { l: 'Share %', k: 'pct', n: 1 }, { l: 'Lowest full quarter %', k: 'lo', n: 1 }, { l: 'Highest full quarter %', k: 'hi', n: 1 }], rows); };
+    var cls = order.filter(function (cl) { return allRows.some(function (r) { return r.cl === cl; }); });
+    if (cls.length > 1) V.chips(c.filters, [['all', 'All courses']].concat(cls.map(function (cl) { return [cl, cl + 's']; })), 'all', function (v) { selC = v; redraw(); tbl(); });
+    else c.filters.style.display = 'none';
   }
 
   // ------------------------------------------------------------------ where the share went (partner)
@@ -298,11 +304,19 @@
   function fans(host, D) {
     var list = D.fc.slice(0, 8);
     if (!list.length) return;
-    var c = V.card(host, { id: 'tr-fan', claim: 'Where the clear movers are heading', title: 'Share of answers so far, and a three-quarter planning range on the recent trend', sub: 'Solid line = share so far (hollow = low base); dashed line and band = a damped projection with a planning range. A planning range, not a forecast guarantee: use it to size orders, not to promise.', src: src(D) + ' Projection: recency-weighted trend, damped 0.7 per quarter (as in the Insight Series).', fresh: ['interviews'], csv: 'dream-menu-mover-projections',
+    var c = V.card(host, { filters: true, id: 'tr-fan', claim: 'Where the clear movers are heading', title: 'Share of answers so far, and a three-quarter planning range on the recent trend', sub: 'Solid line = share so far (hollow = low base); dashed line and band = a damped projection with a planning range. A planning range, not a forecast guarantee: use it to size orders, not to promise.', src: src(D) + ' Projection: recency-weighted trend, damped 0.7 per quarter (as in the Insight Series).', fresh: ['interviews'], csv: 'dream-menu-mover-projections',
       legend: [['Clearly rising', '--v-up'], ['Clearly falling', '--v-down']] });
     var grid = h('div', 'tr-sm'); c.plot.appendChild(grid);
+    (function () {
+      var sel = { cl: 'all', dir: 'all' }, cls = [];
+      list.forEach(function (r) { if (cls.indexOf(r.cl) < 0) cls.push(r.cl); });
+      var apply = function () { grid.querySelectorAll('.tr-cell').forEach(function (x) { x.style.display = (sel.cl === 'all' || x.getAttribute('data-cl') === sel.cl) && (sel.dir === 'all' || x.getAttribute('data-dir') === sel.dir) ? '' : 'none'; }); };
+      V.chips(c.filters, [['all', 'All courses']].concat(cls.map(function (x) { return [x, x + 's']; })), 'all', function (v) { sel.cl = v; apply(); });
+      var f2 = h('div', 'dmv-filters'); c.filters.insertAdjacentElement('afterend', f2);
+      V.chips(f2, [['all', 'Rising and falling'], ['up', 'Rising'], ['dn', 'Falling']], 'all', function (v) { sel.dir = v; apply(); });
+    })();
     list.forEach(function (r) {
-      var cell = h('div', 'tr-cell'); grid.appendChild(cell);
+      var cell = h('div', 'tr-cell'); grid.appendChild(cell); cell.setAttribute('data-cl', r.cl); cell.setAttribute('data-dir', r.move > 0 ? 'up' : 'dn');
       var col = r.move > 0 ? 'var(--v-up)' : 'var(--v-down)';
       cell.appendChild(h('p', 'tr-ct', '<b>' + esc(r.l) + '</b> <span class="tr-tag ' + (r.move > 0 ? 'up' : 'dn') + '">' + pp(r.move) + '</span>'));
       cell.appendChild(h('p', 'tr-cs', esc(r.cl) + (r.level === 'Group' ? ' · food group' : ' · dish') + ' · ' + pv(r.p)));
@@ -425,6 +439,7 @@
         return S ? '<details class="dx-sub dx-gd"><summary>' + row + '</summary>' + DMSub.list(S) + '</details>' : row;
       }).join('') + '</div>';
     }).join('') + '</div><p class="dx-note">Tap a food group to open it.</p>';
+    if (V.blockToggle) V.blockToggle(c, '.dx-col');
     var rows = []; M.courses.forEach(function (co) { co.groups.forEach(function (g, i) { rows.push({ c: co.label, r: i + 1, l: g.l, d: '', k: '', p: g.p }); var S = sub(g, co); (S ? S.items : []).forEach(function (x) { rows.push({ c: co.label, r: i + 1, l: g.l, d: x.l, k: '', p: x.p }); (x.parts || []).forEach(function (y) { rows.push({ c: co.label, r: i + 1, l: g.l, d: x.l, k: y.l, p: y.p }); }); }); }); });
     c.setTable([{ l: 'Course', k: 'c' }, { l: 'Group rank', n: 1, k: 'r' }, { l: 'Food group', k: 'l' }, { l: 'Dish', k: 'd' }, { l: 'Kind', k: 'k' }, { l: 'Share of answers', n: 1, f: function (r) { return r.p + '%'; } }], rows, 'demand-mix');
   }

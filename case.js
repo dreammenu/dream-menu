@@ -143,6 +143,33 @@
     r.innerHTML = html; r.hidden = !html;
   }
 
+
+  // 7 Dec 2026: where an exhibit's table has a column with two to six repeated values (course, city, group, guest
+  // type), show chips that filter the bars and the table by it
+  function filterChips(fig, hb) {
+    var tb = fig.querySelector('.ex-data table'); if (!tb || !tb.tBodies[0]) return;
+    var rows = [].slice.call(tb.tBodies[0].rows); if (rows.length < 5) return;
+    var heads = [].slice.call(tb.tHead.rows[0].cells), col = -1, vals = [];
+    for (var j = 1; j < heads.length && col < 0; j++) {
+      var v = rows.map(function (r) { return r.cells[j] ? txt(r.cells[j]) : ''; });
+      if (v.some(function (x) { return !isNaN(num(x)) && /\d/.test(x); })) continue;
+      var u = v.filter(function (x, i) { return x && v.indexOf(x) === i; });
+      if (u.length >= 2 && u.length <= 6 && u.length < rows.length) { col = j; vals = u; }
+    }
+    if (col < 0) return;
+    var wrap = document.createElement('div'); wrap.className = 'ext-chips'; wrap.setAttribute('role', 'group'); wrap.setAttribute('aria-label', 'Filter by ' + txt(heads[col]));
+    wrap.innerHTML = '<span>' + txt(heads[col]).replace(/</g, '&lt;') + '</span>' + ['All'].concat(vals).map(function (x, i) { return '<button type="button" class="ext-b" aria-pressed="' + (i ? 'false' : 'true') + '" data-v="' + x.replace(/"/g, '&quot;') + '">' + x.replace(/</g, '&lt;') + '</button>'; }).join('');
+    var bar = fig.querySelector('.ext'); bar.insertAdjacentElement('afterend', wrap);
+    var labOf = {}; rows.forEach(function (r) { labOf[txt(r.cells[0])] = r.cells[col] ? txt(r.cells[col]) : ''; });
+    wrap.addEventListener('click', function (e) {
+      var b = e.target.closest('button'); if (!b) return;
+      wrap.querySelectorAll('button').forEach(function (x) { x.setAttribute('aria-pressed', x === b ? 'true' : 'false'); });
+      var v = b.getAttribute('data-v'), all = v === 'All';
+      rows.forEach(function (r) { r.hidden = !all && (r.cells[col] ? txt(r.cells[col]) : '') !== v; });
+      if (hb) [].slice.call(hb.children).forEach(function (li) { var l = li.querySelector('.l'), k = l ? txt(l.firstChild) : ''; li.hidden = !all && labOf[k] !== undefined && labOf[k] !== v; });
+    });
+  }
+
   function setupFig(fig) {
     if (fig.querySelector('.pgate') || fig.getAttribute('data-tk')) return;
     fig.setAttribute('data-tk', '1');
@@ -154,6 +181,7 @@
     bar.appendChild(btn('Copy insight', 'copy', 'Copy the headline, readings and actions as text'));
     bar.appendChild(btn('Link', 'link', 'Copy a link to this exhibit'));
     fig.insertBefore(bar, fig.firstChild);
+    filterChips(fig, hb);
     var sortMode = 0, orig = hb ? Array.prototype.slice.call(hb.children) : [];
     bar.addEventListener('click', function (e) {
       var b = e.target.closest('button'); if (!b) return;

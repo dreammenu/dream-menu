@@ -425,3 +425,4 @@
 .dmv-locked .pgate-bar{border-radius:6px}
 @media (max-width:640px){.dmv-recs li{grid-template-columns:1fr}}
 @media print{.dmv-locked{display:none}}
+.dmv-one .dx-grid{grid-template-columns:minmax(0,640px)}

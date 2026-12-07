@@ -159,6 +159,7 @@
       out += '</div></div>';
     });
     c.plot.innerHTML = out;
+    if (V.blockToggle) V.blockToggle(c, '.wall-row', [[['all', 'Every group'], ['sig', 'Clear moves only']], 'all', function (v) { c.plot.querySelectorAll('.cell').forEach(function (x) { x.style.display = v === 'sig' && !/sig-/.test(x.className) ? 'none' : ''; }); }]);
     c.plot.querySelectorAll('.cell').forEach(function (cell) {
       var w = I.wall.filter(function (x) { return x.course === cell.getAttribute('data-w'); })[0], it = w.items[+cell.getAttribute('data-i')];
       var lateStart = w.q.indexOf(I.method.late[0]);

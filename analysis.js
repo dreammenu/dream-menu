@@ -19,7 +19,7 @@
     var sc = $('#city-sig');
     if (sc) sc.innerHTML = sigs.map(function (s) { return '<div class="kpi"><span class="lab">' + esc(s.m) + '’s signature order</span><span class="val" style="font-size:28px">' + esc(s.c) + '</span><span class="del">' + (s.pin === 100 ? 'All ' + s.n : s.pin + '% of its ' + Math.round(s.n * 100 / s.pin)) + ' venue-linked mentions are in ' + esc(s.m) + ', which holds ' + s.base + '% of all mentions. Index ' + s.idx + '.</span></div>'; }).join('') +
       '<div class="kpi"><span class="lab">Venue-linked dish mentions</span><span class="val">' + fmt(C.total) + '</span><span class="del">' + C.markets.map(function (m, i) { return esc(m) + ' ' + Math.round(C.totals[i] * 100 / C.total) + '%'; }).slice(0, 2).join(', ') + '</span></div>';
-    var c = V.card(host, { id: 'city-index', claim: 'No two cities order alike', title: 'Each dish’s share of a market’s mentions, against its share everywhere', sub: 'Cells show the share of that market’s venue-linked mentions. Colour compares it with the dish’s share across all markets, so a market with few answers reads on the same scale as Glasgow. Greyed cells rest on fewer than five mentions, so read them as a hint.', src: SRC_V, fresh: ['venues', 'interviews'], csv: 'dream-menu-city-appetite-index' });
+    var c = V.card(host, { filters: true, id: 'city-index', claim: 'No two cities order alike', title: 'Each dish’s share of a market’s mentions, against its share everywhere', sub: 'Cells show the share of that market’s venue-linked mentions. Colour compares it with the dish’s share across all markets, so a market with few answers reads on the same scale as Glasgow. Greyed cells rest on fewer than five mentions, so read them as a hint.', src: SRC_V, fresh: ['venues', 'interviews'], csv: 'dream-menu-city-appetite-index' });
     var scale = h('div', 'scale', 'Smaller share than everywhere <i style="background:var(--v-r2)"></i><i style="background:var(--v-r1)"></i><i style="background:var(--v-d0)"></i><i style="background:var(--v-d1)"></i><i style="background:var(--v-d2)"></i><i style="background:var(--v-d3)"></i> Bigger share');
     c.el.insertBefore(scale, c.plot);
     function bucket(v) {
@@ -27,21 +27,40 @@
       if (v < 60) return ['var(--v-r2)', 'b-r2']; if (v < 85) return ['var(--v-r1)', 'b-r1']; if (v <= 115) return ['var(--v-d0)', 'b-d0'];
       if (v <= 150) return ['var(--v-d1)', 'b-d1']; if (v <= 220) return ['var(--v-d2)', 'b-d2']; return ['var(--v-d3)', 'b-d3'];
     }
-    var nar = window.innerWidth <= 640, cols = (nar ? '' : 'minmax(140px,1.7fr) ') + C.markets.map(function () { return nar ? 'minmax(0,1fr)' : 'minmax(64px,1fr)'; }).join(' ');
-    var o = '<div class="heat-scroll"><div class="heat' + (nar ? ' heat-nar' : '') + '" style="grid-template-columns:' + cols + '"><div class="hh" style="text-align:left">Dish · share of all</div>' + C.markets.map(function (m, i) { return '<div class="hh">' + esc(m) + '<br><span style="font-weight:400">base ' + fmt(C.totals[i]) + '</span></div>'; }).join('');
-    C.rows.forEach(function (r, ri) {
+    // 7 Dec 2026: toggles. Course (all, or the top 14 dishes of one course), what to compare (every market, or
+    // Glasgow against Edinburgh only) and the order (most named, or the widest Glasgow and Edinburgh gap).
+    var CRS = [['all', 'All courses'], ['s', 'Starters'], ['m', 'Mains'], ['d', 'Sides'], ['p', 'Desserts'], ['dr', 'Drinks']];
+    var cur = { c: 'all', mk: 'all', o: 'n' };
+    var f2 = h('div', 'dmv-filters'); c.filters.insertAdjacentElement('afterend', f2);
+    var GI = C.markets.indexOf('Glasgow'), EI = C.markets.indexOf('Edinburgh');
+    function draw() {
+      var R = (cur.c === 'all' ? C.rows : (C.by_course || {})[cur.c] || []).slice();
+      var MI = cur.mk === 'ge' ? [GI, EI] : C.markets.map(function (_, i) { return i; });
+      var gap = function (r) { var g = r.cells[GI], e = r.cells[EI]; return g.thin && e.thin ? -1 : Math.abs((g.share || 0) - (e.share || 0)); };
+      if (cur.o === 'gap') R.sort(function (a, b) { return gap(b) - gap(a); }); else R.sort(function (a, b) { return b.n - a.n; });
+    var nar = window.innerWidth <= 640, cols = (nar ? '' : 'minmax(140px,1.7fr) ') + MI.map(function () { return nar ? 'minmax(0,1fr)' : 'minmax(64px,1fr)'; }).join(' ');
+    var o = '<div class="heat-scroll"><div class="heat' + (nar ? ' heat-nar' : '') + '" style="grid-template-columns:' + cols + '"><div class="hh" style="text-align:left">Dish · share of all</div>' + MI.map(function (i) { return '<div class="hh">' + esc(C.markets[i]) + '<br><span style="font-weight:400">base ' + fmt(C.totals[i]) + '</span></div>'; }).join('');
+    R.forEach(function (r, ri) {
       o += '<div class="hl" title="' + esc(r.l) + '"><span style="overflow:hidden;text-overflow:ellipsis">' + esc(r.l) + '</span><span style="flex:none;font-weight:400;color:var(--v-muted);margin-left:6px">' + r.share + '%</span></div>';
-      r.cells.forEach(function (cell, i) {
+      MI.forEach(function (i) { var cell = r.cells[i];
         var b = cell.thin ? ['var(--v-plane)', ''] : bucket(cell.idx);
         o += '<div class="hc ' + b[1] + '" style="background-color:' + b[0] + (cell.thin ? ';color:var(--v-muted)' : '') + '" data-r="' + ri + '" data-i="' + i + '">' + (cell.n ? cell.share + '%' : '–') + '</div>';
       });
     });
     c.plot.innerHTML = o + '</div></div>';
     c.plot.querySelectorAll('.hc').forEach(function (cell) {
-      var r = C.rows[+cell.getAttribute('data-r')], i = +cell.getAttribute('data-i'), x = r.cells[i];
+      var r = R[+cell.getAttribute('data-r')], i = +cell.getAttribute('data-i'), x = r.cells[i];
       V.tip.bind(cell, '<b>' + esc(r.l) + '</b> <span class="k">' + esc(C.markets[i]) + '</span><div class="row"><span class="k">Mentions</span><span>' + x.n + '</span></div><div class="row"><span class="k">Share of market</span><span>' + x.share + '%</span></div><div class="row"><span class="k">Share everywhere</span><span>' + r.share + '%</span></div><div class="row"><span class="k">Index</span><span>' + (x.n ? x.idx : '–') + (x.thin ? ' (thin)' : '') + '</span></div>');
     });
-    c.setTable([{ l: 'Dish', k: 'l' }, { l: 'Group', k: 'g' }, { l: 'Mentions', k: 'n', n: 1 }, { l: 'Share of all %', k: 'share', n: 1 }].concat(C.markets.map(function (m, i) { return { l: m + ' index', f: function (r) { return r.cells[i].n ? r.cells[i].idx : ''; }, n: 1 }; })).concat(C.markets.map(function (m, i) { return { l: m + ' mentions', f: function (r) { return r.cells[i].n; }, n: 1 }; })), C.rows);
+        c.setTable([{ l: 'Dish', k: 'l' }, { l: 'Group', k: 'g' }, { l: 'Mentions', k: 'n', n: 1 }, { l: 'Share of all %', k: 'share', n: 1 }].concat(C.markets.map(function (m, i) { return { l: m + ' index', f: function (r) { return r.cells[i].n ? r.cells[i].idx : ''; }, n: 1 }; })).concat(C.markets.map(function (m, i) { return { l: m + ' mentions', f: function (r) { return r.cells[i].n; }, n: 1 }; })), R);
+      var hd = c.el.querySelector('.dmv-head h3');
+      if (hd) hd.textContent = (cur.c === 'all' ? 'Each dish’s share of a market’s mentions' : CRS.filter(function (x) { return x[0] === cur.c; })[0][1] + ': each dish’s share of a market’s mentions') + (cur.mk === 'ge' ? ', Glasgow against Edinburgh' : ', against its share everywhere');
+    }
+    V.chips(c.filters, CRS.filter(function (x) { return x[0] === 'all' || (C.by_course && C.by_course[x[0]] && C.by_course[x[0]].length); }), cur.c, function (v) { cur.c = v; draw(); });
+    V.chips(f2, [['all', 'Every market'], ['ge', 'Glasgow v Edinburgh']], cur.mk, function (v) { cur.mk = v; draw(); });
+    var f3 = h('div', 'dmv-filters'); f2.insertAdjacentElement('afterend', f3);
+    V.chips(f3, [['n', 'Most named first'], ['gap', 'Biggest Glasgow and Edinburgh gap']], cur.o, function (v) { cur.o = v; draw(); });
+    draw();
     var g = sigs[0], e = sigs[1];
     setT('ta', g && e ? 'Glasgow orders the ' + esc(g.c.toLowerCase()) + ', Edinburgh the ' + esc(e.c.toLowerCase()) + ': each city has a signature order that takes a far bigger share of its answers than anywhere else' : 'Every market has its own appetite');
   })();
@@ -95,11 +114,27 @@
     var lists = h('div', 'iv-grid2 even'); host.appendChild(lists);
     var l1 = h('div'), l2 = h('div'); lists.appendChild(l1); lists.appendChild(l2);
     var c3 = V.card(l1, { id: 'champions', claim: 'The favourites the big guides miss', title: 'Most-named venues outside the guides we track', sub: 'The most-named venues not in the guides we track (MICHELIN, 50 Best, AA three Rosettes and above, Good Food Guide 100 Best Local, OAD, La Liste). Many hold other awards; this is about guide coverage, not quality.', src: SRC_V.replace(' Counts are dish mentions tied to a named venue.', ''), fresh: ['venues', 'awards'], csv: 'dream-menu-guest-champions' });
-    c3.plot.innerHTML = '<ol class="rank-list">' + K.champions.map(function (v) { return '<li><div>' + esc(v.n) + '<span>' + esc(v.c) + (v.o ? ' · Also recognised: ' + esc(v.o) : '') + '</span></div><em>' + SH(v) + '</em></li>'; }).join('') + '</ol><p class="dmv-src" style="margin-top:8px">Ranked by times named; the figure is the venue’s share of all venue mentions in its own city, so big and small cities compare fairly. Being outside the big guides says nothing about quality. "Also recognised" shows the Scottish, UK and bar awards we match by hand; a venue with none listed may still hold awards we have not found.</p>';
-    c3.setTable([{ l: 'Venue', k: 'n' }, { l: 'City', k: 'c' }, { l: 'Share of city mentions (%)', k: 's', n: 1 }, { l: 'Mentions', k: 'm', n: 1 }, { l: 'Guests naming', k: 'g', n: 1 }, { l: 'Also recognised (examples)', k: 'o' }], K.champions);
+    (function (cc, all, by) {
+      if (by) cc.filters.style.display = '';
+      function draw(k) { var L = k === 'all' || !by ? all : by[k] || [];
+      c3.plot.innerHTML = '<ol class="rank-list">' + L.map(function (v) { return '<li><div>' + esc(v.n) + '<span>' + esc(v.c) + (v.o ? ' · Also recognised: ' + esc(v.o) : '') + '</span></div><em>' + SH(v) + '</em></li>'; }).join('') + '</ol><p class="dmv-src" style="margin-top:8px">Ranked by times named; the figure is the venue’s share of all venue mentions in its own city, so big and small cities compare fairly. Being outside the big guides says nothing about quality. "Also recognised" shows the Scottish, UK and bar awards we match by hand; a venue with none listed may still hold awards we have not found.</p>';
+        c3.setTable([{ l: 'Venue', k: 'n' }, { l: 'City', k: 'c' }, { l: 'Share of city mentions (%)', k: 's', n: 1 }, { l: 'Mentions', k: 'm', n: 1 }, { l: 'Guests naming', k: 'g', n: 1 }, { l: 'Also recognised (examples)', k: 'o' }], L);
+        if (!L.length) cc.plot.innerHTML = '<p class="pg-mut">No venues here yet.</p>';
+      }
+      if (by) V.chips(cc.filters, [['all', 'Everywhere'], ['Glasgow', 'Glasgow'], ['Edinburgh', 'Edinburgh'], ['Elsewhere', 'Elsewhere']], 'all', draw);
+      draw('all');
+    })(c3, K.champions, K.champions_by);
     var c4 = V.card(l2, { id: 'award-favourites', claim: 'Where guests and critics agree', title: 'Award holders guests name most', sub: '', src: SRC_V.replace(' Counts are dish mentions tied to a named venue.', '') + ' Highest recognition shown.', fresh: ['venues', 'awards'], csv: 'dream-menu-award-favourites' });
-    c4.plot.innerHTML = '<ol class="rank-list">' + K.starred.map(function (v) { return '<li><div>' + esc(v.n) + '<span>' + esc(v.c) + ' · ' + esc(v.aw) + '</span></div><em>' + SH(v) + '</em></li>'; }).join('') + '</ol><p class="dmv-src" style="margin-top:8px">Ranked by times named; the figure is the venue’s share of all venue mentions in its own city, so big and small cities compare fairly.</p>';
-    c4.setTable([{ l: 'Venue', k: 'n' }, { l: 'City', k: 'c' }, { l: 'Recognition', k: 'aw' }, { l: 'Share of city mentions (%)', k: 's', n: 1 }, { l: 'Mentions', k: 'm', n: 1 }], K.starred);
+    (function (cc, all, by) {
+      if (by) cc.filters.style.display = '';
+      function draw(k) { var L = k === 'all' || !by ? all : by[k] || [];
+      c4.plot.innerHTML = '<ol class="rank-list">' + L.map(function (v) { return '<li><div>' + esc(v.n) + '<span>' + esc(v.c) + ' · ' + esc(v.aw) + '</span></div><em>' + SH(v) + '</em></li>'; }).join('') + '</ol><p class="dmv-src" style="margin-top:8px">Ranked by times named; the figure is the venue’s share of all venue mentions in its own city, so big and small cities compare fairly.</p>';
+        c4.setTable([{ l: 'Venue', k: 'n' }, { l: 'City', k: 'c' }, { l: 'Recognition', k: 'aw' }, { l: 'Share of city mentions (%)', k: 's', n: 1 }, { l: 'Mentions', k: 'm', n: 1 }], L);
+        if (!L.length) cc.plot.innerHTML = '<p class="pg-mut">No venues here yet.</p>';
+      }
+      if (by) V.chips(cc.filters, [['all', 'Everywhere'], ['Glasgow', 'Glasgow'], ['Edinburgh', 'Edinburgh'], ['Elsewhere', 'Elsewhere']], 'all', draw);
+      draw('all');
+    })(c4, K.starred, K.starred_by);
     var t25 = K.tops['25'], all = K.tops[String(K.venues)];
     setT('tb', 'The more guests name a venue, the likelier the critics agree: ' + Math.round(t25.award / t25.n * 100) + '% of the 25 most-named venues hold a current guide award, against ' + Math.round(all.award / all.n * 100) + '% of all venues named. Counting trade awards and other lists too: ' + Math.round(t25.any / t25.n * 100) + '% against ' + Math.round(all.any / all.n * 100) + '%');
     setT('sb', 'Recommendation is concentrated: the top 10% of venues collect <b>' + Math.round(K.marks[10]) + '%</b> of every mention, while <b>' + K.once_pct + '%</b> of venues are named only once. The venues guests love most are mostly not the ones the guides list. That gap is where a guest-led index earns its place.');

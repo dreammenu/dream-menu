@@ -462,3 +462,8 @@ html.ext-lock{overflow:hidden}
 .xl-bar span{opacity:.8}.xl-bar b{color:var(--gold,#e5b80b)}
 .extn-lock{display:inline-flex;gap:5px;align-items:center;padding:8px 10px;font:600 13px/1 var(--body);color:var(--muted);text-decoration:none;opacity:.6;filter:grayscale(1)}
 .extn-lock:hover{opacity:1}
+.ext-chips{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:-2px 0 12px}
+.ext-chips span{font:700 11px/1 var(--display);letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin-right:4px}
+.ext-chips .ext-b{border-radius:999px}
+.ext-chips .ext-b[aria-pressed="true"]{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.hb li[hidden]{display:none}
