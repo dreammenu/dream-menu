@@ -54,16 +54,28 @@ function nextD(){if(!ORDER){var h=7,s=location.pathname;for(var i=0;i<s.length;i
 function mk(cls,w){var d=document.createElement('div');d.className='dm-doodle '+cls;d.setAttribute('aria-hidden','true');d.innerHTML=nextD();if(w)d.style.width=w+'px';return d}
 var SKIP='header,footer,.top,.foot,table,figure,.dmv,.chart,canvas,svg,dialog,[hidden],#map,.leaflet-container,form';
 function contentBottom(box){var b=0;[].forEach.call(box.children,function(c){if(c.classList.contains('dm-doodle'))return;var r=c.getBoundingClientRect();if(r.height)b=Math.max(b,r.bottom)});return b}
-/* 1. cards in a row whose neighbours are taller: a small doodle in the empty lower corner */
+/* 1. every card, box and tile gets one small doodle in its lower corner (8 Dec 2026: "be consistent"). Where the
+   card has empty space at the bottom it sits there; where it is full, the card gains a little room for it */
+var CARDQ='[class*="card"], .tile, .pg-grid > div, .ct-grid > a, .grid > div, .grid > article, .rp-guide .rg-tier, .lib > a, .pb-play, .ex-act, .sowhat, .cs-answer, .cs-next, .dmx-take, .qr-note, .ph-ask, .tr-col, .hp';
+function isCard(c){if(c.matches('.tile,.pg-grid > div,.ct-grid > a,.grid > div,.grid > article,.rg-tier,.lib > a,.pb-play,.ex-act,.sowhat,.cs-answer,.cs-next,.dmx-take,.qr-note,.ph-ask,.tr-col,.hp'))return true;
+  for(var i=0;i<c.classList.length;i++)if(/^([a-z0-9]+-)*c?card$/.test(c.classList[i]))return true;return false}
 function cards(){
-  var n=0;
-  [].forEach.call(document.querySelectorAll('.card, .cs-card, .h-card, .tile, .pg-grid > div, .ct-grid > a, .grid > div, .grid > article, .hb-card'),function(c){
-    if(n>=10||c.closest(SKIP)||c.querySelector('.dm-doodle'))return;
-    var r=c.getBoundingClientRect(); if(r.width<200||r.height<140)return;
-    var gap=r.bottom-contentBottom(c); if(gap<96)return;
-    var w=Math.min(92,gap-20,r.width*.32); if(w<52)return;
-    if(getComputedStyle(c).position==='static')c.style.position='relative';
-    c.appendChild(mk('dm-in-card',w)); n++});
+  [].forEach.call(document.querySelectorAll(CARDQ),function(c){
+    if(c.hasAttribute('data-dmd')||!isCard(c)||c.closest(SKIP+',.dm-doodle'))return;
+    var r=c.getBoundingClientRect(); if(!r.width)return;            /* hidden for now: try again when it shows */
+    c.setAttribute('data-dmd','');
+    if(r.width<150||r.height<90)return;
+    var inner=c.querySelectorAll(CARDQ); for(var i=0;i<inner.length;i++)if(isCard(inner[i]))return;   /* a box of cards: the cards get them */
+    var cs=getComputedStyle(c); if(cs.position==='static')c.style.position='relative';
+    /* the biggest empty band inside the card: between two blocks (a footer pushed down) or below the last one */
+    var ks=[].filter.call(c.children,function(k){return !k.classList.contains('dm-doodle')&&getComputedStyle(k).position!=='absolute'}).map(function(k){return k.getBoundingClientRect()}).filter(function(k){return k.height}).sort(function(x,y){return x.top-y.top});
+    var best=0,at=0,lo=r.top+parseFloat(cs.borderTopWidth||0);
+    ks.forEach(function(k){if(k.top-lo>best&&lo>r.top+40){best=k.top-lo;at=lo}lo=Math.max(lo,k.bottom)});
+    var tail=r.bottom-parseFloat(cs.borderBottomWidth||0)-lo; if(tail>=best){best=tail;at=lo}
+    var d,w;
+    if(best>=72){w=Math.max(44,Math.min(88,best-24,r.width*.3));d=mk('dm-in-card',w);d.style.bottom='auto';d.style.top=(at-r.top+(best-w)/2)+'px'}
+    else{w=44;c.style.paddingBottom=(parseFloat(cs.paddingBottom)||0)+Math.max(0,58-best)+'px';d=mk('dm-in-card',w)}
+    c.appendChild(d)});
 }
 /* 2. section introductions narrower than the page: a doodle in the empty space on the right */
 function intros(){
@@ -92,11 +104,15 @@ function gutters(){
 }
 /* 4. a closing flourish above the footer */
 function closing(){
-  var f=document.querySelector('footer, .foot'); if(!f||document.querySelector('.dm-end')||/^\/(map|app)/.test(location.pathname))return;
+  var fs=[].filter.call(document.querySelectorAll('footer, .foot'),function(x){return !x.parentElement.closest('main,article,section,[class*="card"],li,form,aside')}), f=fs[fs.length-1]; if(!f||document.querySelector('.dm-end')||/^\/(map|app)/.test(location.pathname))return;
   var e=document.createElement('div');e.className='dm-end';e.setAttribute('aria-hidden','true');
   e.innerHTML='<i></i>'+nextD()+nextD()+nextD()+'<i></i>'; f.parentNode.insertBefore(e,f);
 }
 function go(){place();dividers();cards();intros();closing();gutters();
+  /* cards drawn after load (the rep sheet, rankings, filters): give them theirs too */
+  var mt;if(window.MutationObserver)new MutationObserver(function(ms){for(var i=0;i<ms.length;i++)for(var j=0;j<ms[i].addedNodes.length;j++){var n=ms[i].addedNodes[j];
+    if(n.nodeType===1&&!n.classList.contains('dm-doodle')){clearTimeout(mt);mt=setTimeout(cards,250);return}}}).observe(document.body,{childList:true,subtree:true});
+  document.addEventListener('click',function(){clearTimeout(mt);mt=setTimeout(cards,400)});
   var t;window.addEventListener('resize',function(){clearTimeout(t);t=setTimeout(gutters,300)});
   setTimeout(gutters,2500);}   /* again once charts and images have settled the page height */
 if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',go);else go();
