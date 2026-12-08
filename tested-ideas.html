@@ -55,9 +55,9 @@
 <section id="effects" class="ti-tint"><div class="wrap">
   <div class="eyebrow">Infographic</div>
   <h2>How big is the effect?</h2>
-  <p class="lede">The headline result from the best study behind each idea. Darker bars mean stronger evidence. A big number from a small study is a reason to test, not a promise.</p>
+  <p class="lede">The headline result from the best study behind each idea, as a percentage change against the comparison group, largest first. Darker bars mean stronger evidence. A big number from a small study is a reason to test, not a promise.</p>
   <div class="fx" id="fxList"></div>
-  <p class="note">Effects are relative changes in what each study measured (spend, orders, attendance, waste). Ranges show the low and high estimates where a study gave both. Ideas with no measured effect in a comparable setting are left out.</p>
+  <p class="note">Effects are relative changes in what each study measured (spend, orders, attendance, waste). Ranges show the low and high estimates where a study gave both; those ideas are ranked on the midpoint. A striped bar is a fall (less waste, or fewer veg orders when boxed). Ideas with no measured effect in a comparable setting are left out.</p>
 </div></section>
 
 <section id="league"><div class="wrap">
@@ -241,7 +241,7 @@ var D=[
   ev:'Nearly 140,000 choices in five dining halls: taste-led names were chosen 29% more than health-led ones, and 39% more vegetables were eaten.',src:['stanford'],
   trial:'Rename two sides for four weeks and compare how often they are added to a main.',
   catch:'Dining halls are not restaurants, so expect less. Worth it where sides carry good margin.'},
- {n:9,t:'Slow the music when you\'re not full',cat:'room',v:'cond',ic:'music',i:3,e:3,c:5,s:5,r:4,fx:{v:24,lab:'+11 min',what:'time at the table'},
+ {n:9,t:'Slow the music when you\'re not full',cat:'room',v:'cond',ic:'music',i:3,e:3,c:5,s:5,r:4,fx:{v:24,lab:'+24%',what:'time at the table, about 11 minutes longer'},
   bet:'Slower music slows the room, and people stay for another drink.',
   ev:'A classic study: diners stayed about 56 minutes with slow music against 45 with fast, and spent more at the bar. Old and from one restaurant.',src:['onemusic','milliman'],
   trial:'Play a slow playlist on alternate quiet nights and compare drinks per cover.',
@@ -394,11 +394,15 @@ $('stNow').textContent=D.filter(function(d){return d.v==='now'}).length;
 
 // effect bars
 (function(){
-  var a=D.filter(function(d){return d.fx}).slice().sort(function(x,y){return (y.fx.hi||y.fx.v)-(x.fx.hi||x.fx.v)});
-  var max=80;
-  $('fxList').innerHTML=a.map(function(d){var f=d.fx,w=Math.min(f.v,max)/max*100,lo=f.lo?f.lo/max*100:0,hi=f.hi?f.hi/max*100:0;
-    return '<a class="fx-row'+(f.flag?' flag':'')+'" href="#idea-'+d.n+'"><span class="fx-name">'+icon(d.ic,'ico sm')+'<span><b>'+esc(d.t)+'</b><small>'+esc(f.what)+'</small></span></span>'+
-    '<span class="fx-track"><span class="fx-bar e'+d.e+(f.neg?' neg':'')+'" style="width:'+w.toFixed(1)+'%"></span>'+(f.lo?'<span class="fx-range" style="left:'+lo.toFixed(1)+'%;width:'+(hi-lo).toFixed(1)+'%"></span>':'')+'</span>'+
+  // 8 Dec 2026: ranked by the size of the central estimate, with a stated unit and a scale
+  var a=D.filter(function(d){return d.fx}).slice().sort(function(x,y){return y.fx.v-x.fx.v||x.n-y.n});
+  var max=80, ticks=[0,20,40,60,80];
+  var head='<div class="fx-row fx-head" aria-hidden="true"><span class="fx-name"><span class="fx-rk">#</span><span><b>Idea</b><small>What the study measured</small></span></span>'+
+    '<span class="fx-axis">'+ticks.map(function(t){return '<i style="left:'+(t/max*100)+'%">'+t+'%</i>'}).join('')+'</span>'+
+    '<span class="fx-val"><small>% change</small></span><span class="fx-ev"><small>Evidence</small></span></div>';
+  $('fxList').innerHTML=head+a.map(function(d,k){var f=d.fx,w=Math.min(f.v,max)/max*100,lo=f.lo?f.lo/max*100:0,hi=f.hi?f.hi/max*100:0;
+    return '<a class="fx-row'+(f.flag?' flag':'')+'" href="#idea-'+d.n+'"><span class="fx-name"><span class="fx-rk">'+(k+1)+'</span>'+icon(d.ic,'ico sm')+'<span><b>'+esc(d.t)+'</b><small>'+esc(f.what)+'</small></span></span>'+
+    '<span class="fx-track">'+ticks.slice(1,-1).map(function(t){return '<i class="fx-tick" style="left:'+(t/max*100)+'%"></i>'}).join('')+'<span class="fx-bar e'+d.e+(f.neg||/^[−-]/.test(f.lab)?' neg':'')+'" style="width:'+w.toFixed(1)+'%"></span>'+(f.lo?'<span class="fx-range" style="left:'+lo.toFixed(1)+'%;width:'+(hi-lo).toFixed(1)+'%"></span>':'')+'</span>'+
     '<span class="fx-val">'+esc(f.lab)+'</span><span class="fx-ev">'+dots(d.e,'Evidence')+'</span></a>';}).join('');
 })();
 

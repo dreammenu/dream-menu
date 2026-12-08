@@ -173,12 +173,24 @@
         }
       } else if (per.length >= 2) {
         var a = per[0], b = per[per.length - 1], mv = [];
-        rows.forEach(function (r, i) { var x = val(i, a), y = val(i, b); if (!isNaN(x) && !isNaN(y)) mv.push([labs[i], y - x, raw(i, a), raw(i, b)]); });
+        // 8 Dec 2026: where the table carries a p-value or a "clear" column, only a clear move earns a recommendation
+        var pj = head.findIndex(function (hd) { return /^p$|^p against|^clear/i.test(String(hd).trim()); });
+        var isClear = function (i) { if (pj < 0) return null; var t = String(rows[i][pj] == null ? '' : rows[i][pj]).trim(); if (/^(yes|clear|true|✓)/i.test(t)) return true; if (/^(no|false|–|-)?$/i.test(t) && !/^p/i.test(head[pj])) return false; var pv = num(t); return isNaN(pv) ? null : pv < 0.05; };
+        rows.forEach(function (r, i) { var x = val(i, a), y = val(i, b); if (!isNaN(x) && !isNaN(y)) mv.push([labs[i], y - x, raw(i, a), raw(i, b), isClear(i)]); });
         if (mv.length >= 2) {
           mv.sort(function (p, q) { return q[1] - p[1]; });
           var up = mv[0], dn = mv[mv.length - 1], pu = unitOf(up[2]) === '%' ? ' pts' : '';
+          var sigKnown = mv.some(function (m) { return m[4] != null; });
+          if (sigKnown) {
+            var cu = mv.filter(function (m) { return m[4] && m[1] > 0; })[0], cd = mv.filter(function (m) { return m[4] && m[1] < 0; }).pop();
+            if (cu) { reads.push('Biggest clear gain: <b>' + esc(cu[0]) + '</b>, ' + esc(cu[2]) + ' to ' + esc(cu[3]) + ' (+' + cu[1].toFixed(1) + pu + ').'); if (!neg) recs.push(['Dunns sales', 'Open conversations with ' + esc(cu[0]) + ': the biggest clear gain here.', 1]); }
+            else if (up[1] > 0) reads.push('Nothing here rose clearly. The biggest rise, <b>' + esc(up[0]) + '</b> (+' + up[1].toFixed(1) + pu + '), is within the noise.');
+            if (cd) { reads.push('Biggest clear fall: <b>' + esc(cd[0]) + '</b>, ' + esc(cd[2]) + ' to ' + esc(cd[3]) + ' (−' + Math.abs(cd[1]).toFixed(1) + pu + ').'); recs.push(['Dunns category', 'Review range depth and promotions on ' + esc(cd[0]) + '.', 1]); }
+            else if (dn[1] < 0) reads.push('Nothing here fell clearly. The biggest drop, <b>' + esc(dn[0]) + '</b> (−' + Math.abs(dn[1]).toFixed(1) + pu + '), is within the noise.');
+          } else {
           if (up[1] > 0) { reads.push('Biggest gain: <b>' + esc(up[0]) + '</b>, ' + esc(up[2]) + ' to ' + esc(up[3]) + ' (+' + up[1].toFixed(1) + pu + ').'); if (!neg) recs.push(['Dunns sales', 'Open conversations with ' + esc(up[0]) + ': the biggest gain here.', 1]); }
           if (dn[1] < 0) { reads.push('Biggest fall: <b>' + esc(dn[0]) + '</b>, ' + esc(dn[2]) + ' to ' + esc(dn[3]) + ' (−' + Math.abs(dn[1]).toFixed(1) + pu + ').'); recs.push(['Dunns category', 'Review range depth and promotions on ' + esc(dn[0]) + '.', 1]); }
+          }
         }
       } else if (cols.length && (dem != null || cols.length === 1) && !head.some(function (hd, j) {
           // 8 Dec 2026: no leader read across courses (steak against tiramisu) or on a guessed column

@@ -198,11 +198,39 @@ def analyse(title, sub, head, rows):
         ha, hb = _e(head[a]), _e(head[b])
         if len(mv) >= 2 and m[0] == 'change':
             up, dn = max(mv, key=lambda x: x[1]), min(mv, key=lambda x: x[1])
-            if up[1] > 0:
+            # 8 Dec 2026: where the table carries a p-value or "clear" column, only a clear move earns a recommendation
+            pj = next((j for j, hd in enumerate(head) if re.match(r'\s*(p$|p against|clear)', str(hd), re.I)), None)
+            def _clear(lab):
+                if pj is None:
+                    return None
+                r = next((r for r in rows if str(r[0]) == lab), None)
+                t = str(r[pj]).strip() if r is not None and pj < len(r) else ''
+                if re.match(r'(yes|clear|true|✓)', t, re.I):
+                    return True
+                v = parse(t)
+                if v and isinstance(v, tuple) and str(head[pj]).strip().lower().startswith('p'):
+                    return v[0] < 0.05
+                return False if t else None
+            if pj is not None:
+                cu = [x for x in sorted(mv, key=lambda x: -x[1]) if x[1] > 0 and _clear(x[0])]
+                cd = [x for x in sorted(mv, key=lambda x: x[1]) if x[1] < 0 and _clear(x[0])]
+                if cu:
+                    reads.append(f'Biggest clear gain: <b>{_e(cu[0][0])}</b>, {_e(cu[0][2])} to {_e(cu[0][3])} (+{cu[0][1]:.1f}{pu}).')
+                    if not neg:
+                        recs.append(('Dunns sales', f'Open with {_e(cu[0][0])}: the biggest clear gain, {cu[0][1]:.1f}{pu} from {ha} to {hb}.'))
+                elif up[1] > 0:
+                    reads.append(f'Nothing here rose clearly. The biggest rise, <b>{_e(up[0])}</b> (+{up[1]:.1f}{pu}), is within the noise.')
+                if cd:
+                    reads.append(f'Biggest clear fall: <b>{_e(cd[0][0])}</b>, {_e(cd[0][2])} to {_e(cd[0][3])} (−{abs(cd[0][1]):.1f}{pu}).')
+                    recs.append(('Dunns category', f'Review stock depth and promotions on {_e(cd[0][0])}: it lost {abs(cd[0][1]):.1f}{pu}.'))
+                elif dn[1] < 0:
+                    reads.append(f'Nothing here fell clearly. The biggest drop, <b>{_e(dn[0])}</b> (−{abs(dn[1]):.1f}{pu}), is within the noise.')
+            else:
+              if up[1] > 0:
                 reads.append(f'Biggest gain: <b>{_e(up[0])}</b>, {_e(up[2])} to {_e(up[3])} (+{up[1]:.1f}{pu}).')
                 if not neg:
                     recs.append(('Dunns sales', f'Open with {_e(up[0])}: it gained {up[1]:.1f}{pu} from {ha} to {hb}.'))
-            if dn[1] < 0:
+              if dn[1] < 0:
                 reads.append(f'Biggest fall: <b>{_e(dn[0])}</b>, {_e(dn[2])} to {_e(dn[3])} (−{abs(dn[1]):.1f}{pu}).')
                 recs.append(('Dunns category', f'Review stock depth and promotions on {_e(dn[0])}: it lost {abs(dn[1]):.1f}{pu}.'))
             steady = [x for x in mv if abs(x[1]) < 0.5]
