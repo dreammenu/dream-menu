@@ -112,7 +112,9 @@ export default async function middleware(request) {
   const got = have ? have.slice(COOKIE.length + 1) : '';
   const isGuest = got === GUEST;
   const signedIn = !!got && ((want && got === want) || KEYS.has(got) || isGuest);   // a revoked key stops working at once
-  if (isGuest && GUEST_BLOCK(path)) return go('/quarterly#partner');   // partner-licensed tools stay with partners
+  // partner-licensed tools stay with partners: a guest is asked for a partner password (which replaces the guest
+  // session) and then lands on the page they wanted, instead of being sent elsewhere without a word (8 Dec 2026)
+  if (isGuest && GUEST_BLOCK(path)) return go('/login?need=partner&next=' + encodeURIComponent(path.replace(/\.html$/, '')));
   const clean = path.replace(/\.html$/, '');
   if (clean === '/analysis/partner') return go('/quarterly' + (url.hash || ''));   // merged into State of the Menu (8 Dec 2026)
   if (LOCKJS.has(path)) return signedIn ? nextPrivate() : new Response('Sign in required', { status: 401, headers: { 'Cache-Control': 'no-store' } });
