@@ -93,7 +93,7 @@
     'tr-mix': 'Each bar is one quarter, split into the five biggest food groups, so every bar adds to 100%. Watch how the size of one colour changes from bar to bar.\nCaution: faded bars have few answers and can swing on a handful of interviews.',
     'tr-board': 'Every tracked dish, filed under the stage its share pattern fits best. The tiny chart beside each dish shows its share each quarter.\nRead it as a portfolio: protect staples, trial risers, and plan an exit for faders.',
     'tr-fan': 'The solid line is what has happened; the dashed line is where the recent trend points; the shaded fan is a sensible planning range around it. The fan widens because the further ahead you look, the less certain the path.\nUse the range for stock and range decisions, never the single line.',
-    'bm-board': 'Each card sets a Dream Menu figure beside published research on the same topic. "Agrees" means the same direction or a similar picture. "Local insight" means the two differ for a reason the card explains, usually because Dream Menu hears from Scottish foodies and the trade, who lead the wider public.\nOutside figures measure different people and things (all adults, sales, menus), so they are compared on direction and rough level only, and never mixed into Dream Menu data.',
+    'bm-board': 'Each card sets a Dream Menu figure beside published research on the same topic. "Agrees" means the same direction or a similar picture. "Local insight" means the two differ for a reason the card explains, usually because Dream Menu hears from food-led guests and the trade, who lead the wider public.\nOutside figures measure different people and things (all adults, sales, menus), so they are compared on direction and rough level only, and never mixed into Dream Menu data.',
     'dr-soft': 'Each bar is the share of soft drink answers in that group; the thin line is the range the true share very likely sits in. Narrow lines mean a firm figure.\nCaution: this series only started in late August 2026, so it shows levels, not trends yet.',
     'dr-alc': 'Each bar is the share of alcoholic drink answers in that group; the thin line is the range the true share very likely sits in. "Alcohol-free instead" counts guests who chose not to drink.\nCaution: this series only started in late August 2026, so it shows levels, not trends yet.',
     'matrix': 'Across = how big a dish is (its share of answers). Up = how fast that share is growing. Bigger bubbles have more answers behind them.\nTop right: big and growing, back it. Top left: small but rising, the next staples. Bottom right: big but slipping, review it.',
@@ -128,7 +128,7 @@
     [/price|cost|£|supplier|energy|labour|staff|rates|margin|pressure/, 'discipline', ['Operators', 'Protect the dishes guests remember first when costs bite; cut what they do not notice.', 0]],
     [/trade|chef|critic|industry|creators|enthusiasts|who wants/, 'people', ['Marketing', 'Test menus on guests, not on the trade: the groups dream of different dishes.', 0]],
     [/city|cities|market|glasgow|edinburgh|neighbourhood|district/, 'recommend', ['Operators', 'Lead with the dish your city over-orders: it is the one locals already go out for.', 0]],
-    [/trend|rise|rising|fall|falling|forecast|move|life cycle|quarter/, 'dots', ['Dunns category', 'Add the clear movers to the quarterly watch list and recheck them when the next quarter lands.', 1]],
+    [/trend|rise|rising|fall|falling|forecast|move|life cycle|quarter/, 'dots', ['Category buyers', 'Add the clear movers to the quarterly watch list and recheck them when the next quarter lands.', 1]],
     [/venue|owner|owns|recommend|favourite|signature|named/, 'recommend', ['Operators', 'Pick one dish to be known for and make it the one guests would send a friend for.', 0]],
     [/menu|course|demand|staple|list/, 'essential', ['Operators', 'Check your menu against the dishes guests ask for most before adding anything new.', 0]]];
   function num(t) { var m = String(t).replace(/,/g, '').replace(/−/g, '-').match(/^[^\d-]{0,2}(-?\d+(\.\d+)?)/); return m ? parseFloat(m[1]) : NaN; }
@@ -168,7 +168,7 @@
           var u = g[ui < 0 ? 0 : ui], ov = g[oi < 0 ? g.length - 1 : oi];
           reads.push('Biggest gap for its demand: <b>' + esc(u[0]) + '</b>, ' + esc(u[2]) + ' of answers, among the most named here, but on only ' + esc(u[3]) + ' of menus.');
           reads.push('Most over-listed: <b>' + esc(ov[0]) + '</b>, on ' + esc(ov[3]) + ' of menus though only ' + esc(ov[2]) + ' of answers name it.');
-          recs.push(['Dunns sales', 'Pitch ' + esc(u[0]) + ' to the venues that do not list it yet: it ranks high on demand and low on menus.', 1]);
+          recs.push(['Sales teams', 'Pitch ' + esc(u[0]) + ' to the venues that do not list it yet: it ranks high on demand and low on menus.', 1]);
           recs.push(['Operators', 'If ' + esc(ov[0]) + ' is on your menu, check it earns its place.', 1]);
         }
       } else if (per.length >= 2) {
@@ -183,13 +183,13 @@
           var sigKnown = mv.some(function (m) { return m[4] != null; });
           if (sigKnown) {
             var cu = mv.filter(function (m) { return m[4] && m[1] > 0; })[0], cd = mv.filter(function (m) { return m[4] && m[1] < 0; }).pop();
-            if (cu) { reads.push('Biggest clear gain: <b>' + esc(cu[0]) + '</b>, ' + esc(cu[2]) + ' to ' + esc(cu[3]) + ' (+' + cu[1].toFixed(1) + pu + ').'); if (!neg) recs.push(['Dunns sales', 'Open conversations with ' + esc(cu[0]) + ': the biggest clear gain here.', 1]); }
+            if (cu) { reads.push('Biggest clear gain: <b>' + esc(cu[0]) + '</b>, ' + esc(cu[2]) + ' to ' + esc(cu[3]) + ' (+' + cu[1].toFixed(1) + pu + ').'); if (!neg) recs.push(['Sales teams', 'Open conversations with ' + esc(cu[0]) + ': the biggest clear gain here.', 1]); }
             else if (up[1] > 0) reads.push('Nothing here rose clearly. The biggest rise, <b>' + esc(up[0]) + '</b> (+' + up[1].toFixed(1) + pu + '), is within the noise.');
-            if (cd) { reads.push('Biggest clear fall: <b>' + esc(cd[0]) + '</b>, ' + esc(cd[2]) + ' to ' + esc(cd[3]) + ' (−' + Math.abs(cd[1]).toFixed(1) + pu + ').'); recs.push(['Dunns category', 'Review range depth and promotions on ' + esc(cd[0]) + '.', 1]); }
+            if (cd) { reads.push('Biggest clear fall: <b>' + esc(cd[0]) + '</b>, ' + esc(cd[2]) + ' to ' + esc(cd[3]) + ' (−' + Math.abs(cd[1]).toFixed(1) + pu + ').'); recs.push(['Category buyers', 'Review range depth and promotions on ' + esc(cd[0]) + '.', 1]); }
             else if (dn[1] < 0) reads.push('Nothing here fell clearly. The biggest drop, <b>' + esc(dn[0]) + '</b> (−' + Math.abs(dn[1]).toFixed(1) + pu + '), is within the noise.');
           } else {
-          if (up[1] > 0) { reads.push('Biggest gain: <b>' + esc(up[0]) + '</b>, ' + esc(up[2]) + ' to ' + esc(up[3]) + ' (+' + up[1].toFixed(1) + pu + ').'); if (!neg) recs.push(['Dunns sales', 'Open conversations with ' + esc(up[0]) + ': the biggest gain here.', 1]); }
-          if (dn[1] < 0) { reads.push('Biggest fall: <b>' + esc(dn[0]) + '</b>, ' + esc(dn[2]) + ' to ' + esc(dn[3]) + ' (−' + Math.abs(dn[1]).toFixed(1) + pu + ').'); recs.push(['Dunns category', 'Review range depth and promotions on ' + esc(dn[0]) + '.', 1]); }
+          if (up[1] > 0) { reads.push('Biggest gain: <b>' + esc(up[0]) + '</b>, ' + esc(up[2]) + ' to ' + esc(up[3]) + ' (+' + up[1].toFixed(1) + pu + ').'); if (!neg) recs.push(['Sales teams', 'Open conversations with ' + esc(up[0]) + ': the biggest gain here.', 1]); }
+          if (dn[1] < 0) { reads.push('Biggest fall: <b>' + esc(dn[0]) + '</b>, ' + esc(dn[2]) + ' to ' + esc(dn[3]) + ' (−' + Math.abs(dn[1]).toFixed(1) + pu + ').'); recs.push(['Category buyers', 'Review range depth and promotions on ' + esc(dn[0]) + '.', 1]); }
           }
         }
       } else if (cols.length && (dem != null || cols.length === 1) && !head.some(function (hd, j) {
@@ -215,14 +215,14 @@
           var items = /dish|drink|dessert|side|main|starter|group|type|category|item|cuisine/i.test(head[0]);
           if (shift || money || hasMove) { /* a shift, price or momentum chart: the leader's size is not a buying signal */ }
           else if (items && neg) recs.push(['Operators', 'Handle ' + esc(l1[0]) + ' with care: it tops a list guests are tiring of.', 1]);
-          else if (items && ratio >= 1.5) { recs.push(['Dunns category', 'Build range depth around ' + esc(l1[0]) + ': ' + ratio.toFixed(1) + '× the next choice.', 1]); recs.push(['Operators', 'Get ' + esc(l1[0]) + ' right every time before adding variety.', 1]); }
+          else if (items && ratio >= 1.5) { recs.push(['Category buyers', 'Build range depth around ' + esc(l1[0]) + ': ' + ratio.toFixed(1) + '× the next choice.', 1]); recs.push(['Operators', 'Get ' + esc(l1[0]) + ' right every time before adding variety.', 1]); }
           else if (items && ratio < 1.15 && l1[1] > 0) recs.push(['Operators', 'Offer ' + esc(l1[0]) + ' and ' + esc(l2[0]) + ' side by side and let sales choose.', 1]);
         }
       }
     }
     var lt = text.toLowerCase(), lesson = null, costly = THEMES[0][0].test(lt);
     for (var t = 0; t < TOPICS.length && !costly; t++) if (TOPICS[t][0].test(lt)) {
-      recs.push(['Dunns sales', 'Take it to accounts on the <a href="/partner/accounts?range=' + encodeURIComponent(TOPICS[t][1]) + '">' + TOPICS[t][1] + '</a> range; the <a href="/partner/playbook#play-' + TOPICS[t][2] + '">account playbook</a> has the talk track.', 1]);
+      recs.push(['Sales teams', 'Take it to accounts on the <a href="/partner/accounts?range=' + encodeURIComponent(TOPICS[t][1]) + '">' + TOPICS[t][1] + '</a> range; the <a href="/partner/playbook#play-' + TOPICS[t][2] + '">account playbook</a> has the talk track.', 1]);
       lesson = TOPICS[t][3]; break;
     }
     for (var k = 0; k < THEMES.length; k++) if (THEMES[k][0].test(lt)) { if (recs.length < 5) recs.push(THEMES[k][2]); lesson = lesson || THEMES[k][1]; break; }
@@ -260,7 +260,7 @@
       if (A.reads.length) html += '<div class="dmv-reads"><b>Key reads</b><ul>' + A.reads.map(function (x) { return '<li>' + x + '</li>'; }).join('') + '</ul></div>';
       if (A.recs.length) html += '<div class="dmv-recs"><b>Recommendations</b><ul>' + A.recs.map(function (x) { return '<li data-aud="' + x[0] + '"><span class="aud">' + x[0] + '</span><span>' + x[1] + '</span></li>'; }).join('') + '</ul></div>';
     } else {
-      var open = A.recs.filter(function (x) { return !x[2] && !/^Dunns/.test(x[0]); }), shut = A.recs.filter(function (x) { return x[2] || /^Dunns/.test(x[0]); });
+      var open = A.recs.filter(function (x) { return !x[2] && !/^(Sales teams|Category buyers)/.test(x[0]); }), shut = A.recs.filter(function (x) { return x[2] || /^(Sales teams|Category buyers)/.test(x[0]); });
       if (open.length) html += '<div class="dmv-recs"><b>Ideas</b><ul>' + open.map(function (x) { return '<li data-aud="' + x[0] + '"><span class="aud">' + x[0] + '</span><span>' + x[1] + '</span></li>'; }).join('') + '</ul></div>';
       var n = A.reads.length + shut.length;
       if (n) {

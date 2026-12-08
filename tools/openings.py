@@ -300,7 +300,7 @@ def concepts(PD, out, venues_for):
                       evidence=(f'On the original drink question, spirits rose {sg(spi["move"])} points and whisky {sg(whi["move"])}, lager and beer {sg(beer["move"])}, '
                                 f'while cocktails fell {sg(ck["move"])} (all clear moves, before the question was split in August 2026). '
                                 f'A pub or gastropub is the next stop for {ns.get("Pub / gastropub", 0)} guests. '
-                                + (f'Guinness and stout ({gu["pct"]:.1f}% of alcoholic picks) now sit just below spritz ({spr["pct"]:.1f}%), so the 2026 report&rsquo;s "Guinness out-polls the spritz" no longer holds.' if gu and spr and gu['pct'] < spr['pct'] else '')).replace('+-', '−').replace(' -', ' −'),
+                                + (f'Guinness and stout ({gu["pct"]:.1f}% of alcoholic picks) now sit just below spritz ({spr["pct"]:.1f}%), so the earlier read that Guinness out-polls the spritz no longer holds.' if gu and spr and gu['pct'] < spr['pct'] else '')).replace('+-', '−').replace(' -', ' −'),
                       risk='Drink trends are not weighted for the respondent mix, and the question changed in August 2026.', who='Operators, drinks suppliers'))
     # 6. shellfish beyond the one owner
     add('shellfish-bar', 'A shellfish bar beyond the market leader', 'Oysters, mussels and crab with a martini or a glass of white, outside the West End.',
@@ -311,7 +311,7 @@ def concepts(PD, out, venues_for):
     # 7. Scottish produce, named (what guests most want more of)
     loc = tags.get('Local, seasonal and Scottish produce', 0) + tags.get('Scottish food identity (morning rolls, macaroni pie)', 0)
     hb = _it(PD, 's', 'Haggis bon bons')
-    add('scottish-named', 'Scottish produce, named on the menu', 'A menu built on named Scottish suppliers, with Scottish classics (haggis bon bons, Cullen skink, the macaroni pie) done well.',
+    add('local-named', 'Local produce, named on the menu', 'A menu built on named local suppliers, with regional classics done well (in Scotland: haggis bon bons, Cullen skink, the macaroni pie).',
         ['Haggis bon bons'], 's', 'Starter',
         lambda its, s, ld: (f'Local, seasonal and Scottish produce is the trend guests most want more of ({loc} of {n_pos} tagged answers). '
                             + (f'Haggis bon bons are {its[0]["pct"]:.1f}% of dream starters and on {s:.0f}% of menus.' if its and s is not None else '')),
@@ -690,6 +690,10 @@ def section(O, chap):
               '<li><b>Investors:</b> read the stars with the watch line; a five-star gap with a seasonal risk needs a format that works all year.</li>')
         finding(8, 'concept-gaps', 'Concept gaps', f'{len(cg)} concept gaps, scored from today&rsquo;s data', t8, d8)
 
+    # 9 to 11: occasions, formats, investable theses and the questions to ask first (from the 2026 report, counts live)
+    import r26
+    body.append(r26.openings_more(O))
+
     # how solid
     hq = H['quarters']
     hb = ('<div class="op-health" id="solid"><h3 class="iv-h3">How solid is this?</h3><ul>'
@@ -706,6 +710,9 @@ def section(O, chap):
     fl = findings(O)
     if O.get('concepts'):
         fl.append(dict(id='concept-gaps', t='Concept gaps, scored live', s=f"Top: {O['concepts'][0]['name'].lower()} ({O['concepts'][0]['stars']} of 5). {len(O['concepts'])} gaps rebuilt from today&rsquo;s data."))
+    fl += [dict(id='occasions', t='Seven dining occasions, and the gap in each', s='The celebration, the first date, the work lunch, the treat, the group, the regular and the walk-in.'),
+           dict(id='theses', t='Five investable theses', s='Independent groups, the dessert destination, district formation, hotel partnerships and brunch.'),
+           dict(id='before-you-invest', t='Five questions before you invest', s='A reason to visit, a signature, digital basics, modelled economics and a clear occasion.')]
     glance = ('<ol class="op-glance">' + ''.join(
         f'<li><a href="#{x["id"]}"><span>{i}</span><b>{x["t"]}</b><em>{re.sub(r"<[^>]+>", "", x["s"])}</em></a></li>' for i, x in enumerate(fl, 1))
         + '</ol>')

@@ -158,7 +158,7 @@ print('partner/sell-data.js:', len(rows), 'venues', by_mk, '| watch', len(watch)
 # ---------------------------------------------------------------- /partner/accounts: the full rep sheet (behind sign-in)
 import html as _html
 E_ = lambda x: _html.escape(str(x), quote=True)
-TPL = open('restaurant-mot.html', encoding='utf-8').read()
+TPL = open('tools/data/page-shell.html', encoding='utf-8').read()
 HEAD, FOOT = TPL[:TPL.find('<main>')], TPL[TPL.find('</main>') + len('</main>'):]
 T = 'Rep sheet: venues to call | Dream Menu'
 DESC = 'Partner rep sheet: Scottish venues guests name for rising dishes, by supplier range.'
@@ -177,12 +177,12 @@ BODY = f'''<main class="pg">
 <section class="rp-hero"><div class="wrap">
 <p class="eyebrow">Partners · The rep sheet</p>
 <h1>Every venue to call, <em>and why</em></h1>
-<p class="lede">The Scottish venues guests name for dishes in Dunns ranges, scored by proven demand and tiered for the sales team. Pick a range and a market, find each venue on the map, see where its demand sits, and open any account for the dish to lead with, the play and what guests say.</p>
+<p class="lede">The Scottish venues guests name for dishes in supplier ranges, scored by proven demand and tiered for the sales team. Pick a range and a market, find each venue on the map, see where its demand sits, and open any account for the dish to lead with, the play and what guests say.</p>
 <div class="rp-kpis">{"".join(f'<div class="rp-kpi"><b>{v:,}</b><span>{E_(l)}</span></div>' for v, l in _kp)}</div>
-<p class="rp-act acct-noprint"><a class="pri" href="/partner/playbook">The account playbook</a><a href="#new-openings">New openings</a><button type="button" onclick="window.print()">Print this list</button><a href="/quarterly#sell-sec">Partner briefing</a></p>
+<p class="rp-act acct-noprint"><a class="pri" href="/partner/playbook">The account playbook</a><a href="#new-openings">New openings</a><button type="button" onclick="window.print()">Print this list</button><a href="/quarterly#sell-sec">Venues to call in State of the Menu</a></p>
 </div></section>
 <section><div class="wrap">
-<h2 class="rp-h" style="margin-top:28px">Choose a range</h2><p class="rp-sub">Each card is a Dunns range: how many venues guests name for it, the strongest three and the cost watch. Tap one to filter everything below.</p>
+<h2 class="rp-h" style="margin-top:28px">Choose a range</h2><p class="rp-sub">Each card is a supplier range: how many venues guests name for it, the strongest three and the cost watch. Tap one to filter everything below.</p>
 <div class="rp-rcs acct-noprint" id="rep-ranges"></div>
 <p class="pg-src" id="acct-print-h"></p>
 <div id="rep-app" style="margin-top:26px"></div>
@@ -197,7 +197,7 @@ BODY = f'''<main class="pg">
 <li><b>Read it as proven demand at the venue</b>, not as who supplies it today.</li>
 <li><b>Check the status chips</b> before a visit: the latest food hygiene result, &ldquo;new this year&rdquo;, a new licence holder and, for Glasgow, licensed capacity, a rough guide to account size. &ldquo;Check it still trades&rdquo; usually means closed or renamed.</li>
 </ul>
-<p class="pg-src">Source: Dream Menu, {P["n_all"]:,} interviews to {LAST_H}; {len(rows)} Scottish venues. Calls (Back, Watch, Grow) come from the partner briefing and are rechecked at every Monday refresh. Tier A is the top 25 venues by demand score across all ranges, Tier B the next 50. Status: Food Standards Agency food hygiene register and Glasgow City Council licensed premises data, both Open Government Licence. Partner only: please do not share outside your organisation.</p>
+<p class="pg-src">Source: Dream Menu, {P["n_all"]:,} interviews to {LAST_H}; {len(rows)} Scottish venues. Calls (Back, Watch, Grow) come from the dish scores in State of the Menu and are rechecked at every Monday refresh. Tier A is the top 25 venues by demand score across all ranges, Tier B the next 50. Status: Food Standards Agency food hygiene register and Glasgow City Council licensed premises data, both Open Government Licence. Partner only: please do not share outside your organisation.</p>
 </div>
 </div></section>
 </main>'''

@@ -348,7 +348,7 @@ secs['paths'] = ('<section class="h-sec alt" id="paths"><div class="wrap">\n'
     + _li('/forecasts', 'Forecasts to 2031', 'Dish projections, Glasgow and Edinburgh to 2030, the next wave')
     + _li('/analysis/trust', 'Benchmarks: can we trust it?', 'Checked against polls, menu trackers and sales')
     + _li('/case-studies', 'Reports and the Insight Series', 'Dated editions to read and share')
-    + _li('/quarterly#partner', 'Partner briefing', 'Buying calls, dish scores and venues to call')
+    + _li('/quarterly#partner', 'State of the Menu, for partners', 'Buying calls, dish scores and venues to call')
     + '</ul><a class="btn gold" href="/findings">Start here</a></article>'
     '<article class="hp hp-food"><a class="hp-pic" href="/map" tabindex="-1" aria-hidden="true"><img src="/map-card.webp" alt="" width="640" height="431" loading="lazy"></a>'
     '<div class="hp-tag">For foodies</div><h3>Where to eat</h3>'
@@ -378,12 +378,8 @@ if '/interest.js' not in s:
 s = re.sub(r'\s*<a class="mlink"[^>]*>.*?</a>', '', s)
 s = s.replace('<div class="mf">Share of answers for each course</div>',
               '<div class="mf">Share of answers for each course</div><a class="mlink" href="#courses">The top five in every course &rarr;</a>', 1)
-# report sponsor, under the hero buttons (Dunns is named as sponsor on /report; independence terms there)
+# 8 Dec 2026 (Gordon: less about Dunns, more about the industry and partners): no sponsor line in the hero
 s = re.sub(r'\s*<p class="h-sponsor">.*?</p>', '', s)
-s = s.replace('\n  </div>\n  <aside class="h-menu"',
-              '\n    <p class="h-sponsor"><img src="/dunns.png" alt="" width="28" height="28"><span>Report 2026 produced in partnership with <a href="/report#sponsor">Dunns Food &amp; Drinks</a>. The findings are independent.</span></p>\n  </div>\n  <aside class="h-menu"', 1)  # after the hero search box (24 Nov 2026)
-if 'class="h-sponsor"' not in s:
-    raise SystemExit('hero sponsor line: insertion point not found')
 
 # hero: two doors, one per pillar, then a dish search (2 Dec 2026)
 s = re.sub(r'\s*<form class="h-search".*?</form>', '', s, flags=re.S)

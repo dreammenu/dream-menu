@@ -621,6 +621,16 @@
       "source": "/analysis/partner",
       "destination": "/quarterly",
       "permanent": false
+    },
+    {
+      "source": "/restaurant-mot",
+      "destination": "/operators",
+      "permanent": true
+    },
+    {
+      "source": "/badge",
+      "destination": "/operators",
+      "permanent": true
     }
   ],
   "headers": [

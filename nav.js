@@ -300,7 +300,7 @@ window.addEventListener('load',function(){setTimeout(window.DM_ONPAGE,600)});   
   };
   window.DM_ONPAGE_BIND();
   // 3. breadcrumbs: where this page sits, taken from the menu itself
-  var PARENT={area:['For foodies','/map','City guides','/cities'],city:['For foodies','/map','City guides','/cities'],venue:['For foodies','/map','Venue map','/map'],trends:['Analysis','/analysis','Dish trends','/trends'],'case-studies':['Reports','/report','Insight Series','/case-studies'],report:['Reports','/report','Report 2026','/report'],quarterly:['Reports','/report','State of the Menu','/quarterly']};
+  var PARENT={area:['For foodies','/map','City guides','/cities'],city:['For foodies','/map','City guides','/cities'],venue:['For foodies','/map','Venue map','/map'],trends:['Analysis','/analysis','Dish trends','/trends'],'case-studies':['Reports','/report','Insight Series','/case-studies'],report:['Reports','/report','Reports and briefings','/report'],quarterly:['Reports','/report','State of the Menu','/quarterly']};
   var seg=path.split('/').filter(Boolean), trail=[], here=null, nextUp=null;
   var title=function(){var h=$('h1',main); return h?h.textContent.replace(/\s+/g,' ').trim():doc.title.split('|')[0].trim()};
   if(seg.length===2&&PARENT[seg[0]]){
@@ -404,5 +404,10 @@ window.addEventListener('load',function(){setTimeout(window.DM_ONPAGE,600)});   
   var here=location.pathname.replace(/\.html$/,'')+location.hash;
   if(/^\/(login|logout)/.test(here))return;
   [].slice.call(doc.querySelectorAll('a.signin, a.mnav-all')).forEach(function(a){if(/^\/login/.test(a.getAttribute('href')||''))a.href='/login?next='+encodeURIComponent(here)});
+  // 8 Dec 2026: once signed in, the button says so (dm_who is the plain partner label the sign-in sets; never the password)
+  var who=doc.cookie.match(/(?:^|; )dm_who=([a-z0-9-]+)/);
+  if(who){[].slice.call(doc.querySelectorAll('a.signin, a.mnav-all')).forEach(function(a){if(!/^\/login/.test(a.getAttribute('href')||''))return;
+    a.href='/logout';a.classList.add('is-in');a.title='Signed in'+(who[1]==='guest'?' as a guest':'')+'. Select to sign out.';
+    a.innerHTML=(a.classList.contains('mnav-all')?'Signed in &middot; sign out':'<span aria-hidden="true">&#10003;</span> Signed in');});}
 })();
 })();

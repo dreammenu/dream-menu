@@ -104,7 +104,7 @@ def build(G):
                  f'so the report can say not just what guests want but where they go for it, what they pair it with and whether menus carry it. '
                  f'The trade (chefs, owners and front of house) is {pct1(100 * trade_n / gs)} of the base, which lets us test where the people who write menus and the people who order from them disagree.</p></div>'
                  f'<div class="ex-pair"><div>{e_q}</div><div>{e_who}</div></div>{e_cov}'
-                 + sowhat('readers', f'Read national shares as the voice of Scotland&rsquo;s food-literate diners, weighted to Glasgow. A dish&rsquo;s share is the share of answers to its course; a move is only called when it passes a significance test between late 2025 and April 2026 onward.'))
+                 + sowhat('readers', f'Read the shares as the voice of food-literate diners and the trade; most answers come from Scotland, Glasgow most of all. A dish&rsquo;s share is the share of answers to its course; a move is only called when it passes a significance test between late 2025 and April 2026 onward.'))
 
     # ------------------------------------------------------------ 03 the shape of demand
     conc = {c['course']: c for c in AN.get('conc', [])}
@@ -384,6 +384,7 @@ def build(G):
               'A small sample, so read it as direction, not a measurement. <a href="/case-studies/operator-confidence">The confidence gap</a> has the full survey.</p></div>'
               f'{e_sp}'
               '<div class="qr-live" data-live="partner"><div id="c-ops"></div></div>'
+              + __import__('r26').operator_more(LK)
               + sowhat('suppliers', 'Bring the demand evidence to the price conversation. An operator cutting lines needs to know which to keep; the gap and table-stakes lists in this report are that answer.'))
 
     # ------------------------------------------------------------ recommendations, watch list, method
@@ -460,15 +461,15 @@ def build(G):
                 f'<p><a href="/analysis/trust">How the numbers are made</a> · <a href="/press">Press kit</a> · <a href="/analysis/openings">Where the openings are</a> · <a href="/analysis/demand">Demand against menus</a></p>'
                 f'<p class="pg-mut">Editions: {G["editions"]}</p></div></section>')
     nxt = ('<section id="next"><div class="cs-next"><h2>The partner edition</h2><p>Partners see every chart and table in this report, every dish that is clearly rising or falling by course and market, '
-           'and a quarterly briefing for their own range or venue.</p><a class="cs-btn" href="#partner">Partner briefing</a> <a class="cs-btn" href="/for-business#work">Become a partner</a></div></section>')
+           'and a quarterly briefing for their own range or venue.</p><a class="cs-btn" href="#partner">Partner sections</a> <a class="cs-btn" href="/for-business#work">Become a partner</a></div></section>')
 
     kpis = [(fmt(P['n_all']), 'interviews'), (fmt(D['meta']['venues']), 'venues named'), (str(D['meta']['countries']), 'countries'),
             (str(AU['n']), 'menus read against demand')] + ([(dream_cost, 'the dream menu, priced where guests eat')] if dream_cost else [])
     cover = (f'<div class="cs-strip"><div class="wrap"><b>State of the Menu, {Q_H}.</b> The quarterly market report from Dream Menu, with data to {LAST_H}. Free to read; the charts and data tables are for partners. <a href="/quarterly#signup">Get it by email</a></div></div>'
              f'<section class="cs-cover"><div class="wrap"><div class="cs-series"><span class="no">{esc(Q_H)}</span><span>Dream Menu · State of the Menu · Quarterly market report</span></div>'
              f'<h1>The quarter <em>in food</em></h1><p class="cs-stand">{G["summary"]}</p>'
-             f'<dl class="cs-meta"><div><dt>Written for</dt><dd>Operators, suppliers, the press and foodies across Scotland</dd></div><div><dt>The question</dt><dd>What do guests want on the menu, and where are menus missing it?</dd></div>'
-             f'<div><dt>Evidence</dt><dd>{fmt(P["n_all"])} interviews, {AU["n"]} menus, {LK["n"]} operators</dd></div><div><dt>Sponsor</dt><dd class="qr-spon"><img src="/dunns.png" alt="" width="28" height="28"> Dunns Food &amp; Drinks</dd></div></dl>'
+             f'<dl class="cs-meta"><div><dt>Written for</dt><dd>Operators, suppliers, the press and foodies and the trade</dd></div><div><dt>The question</dt><dd>What do guests want on the menu, and where are menus missing it?</dd></div>'
+             f'<div><dt>Evidence</dt><dd>{fmt(P["n_all"])} interviews, {AU["n"]} menus, {LK["n"]} operators</dd></div><div><dt>For</dt><dd>Operators, suppliers, investors and the trade press</dd></div></dl>'
              f'<div class="cs-kpis">{"".join(f"<div class=cs-kpi><b>{esc(v)}</b><span>{esc(l)}</span></div>" for v, l in kpis)}</div>'
-             f'<div class="cs-actions"><button class="cs-btn" type="button" data-print>Save as PDF</button><a class="cs-btn" href="#partner">Partner briefing</a></div></div></section>')
+             f'<div class="cs-actions"><button class="cs-btn" type="button" data-print>Save as PDF</button><a class="cs-btn" href="#partner">Partner sections</a></div></div></section>')
     return cover + f'<div class="wrap cs-body">{toc}<article class="cs-art">{summary}{chap}{recs_s}{watch_s}{method_s}{nxt}</article></div>'

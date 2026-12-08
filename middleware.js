@@ -44,6 +44,15 @@ async function expected() {
   const pw = (typeof process !== 'undefined' && process.env && process.env.DM_PASSWORD) || '';
   return pw ? token(pw) : null;            // no main password configured: only individual keys work
 }
+// Guest password for potential partners (8 Dec 2026): a one-way hash, never the password. Guests see what partners see,
+// except the account playbook and the rep sheet, which are licensed to a partner. Change it by replacing the hash:
+// python3 -c "import hashlib;print(hashlib.sha256(('NEWPASSWORD'+'|dream-menu-guest-v1').encode()).hexdigest())"
+const GUEST = '8856863e621da11014b50deab82bf14b4dfcd91dca9e453509c71d2c65b9205f';
+const GUEST_BLOCK = p => /^\/partner\/(playbook|accounts)(\.html)?$/.test(p) || /^\/(onepager|insights)(\.html)?$/.test(p);
+async function guestToken(pw) {
+  const buf = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(String(pw).trim().toLowerCase() + '|dream-menu-guest-v1'));
+  return [...new Uint8Array(buf)].map(b => b.toString(16).padStart(2, '0')).join('');
+}
 const KEYS = new Map([
 // partner-keys:start
   ['f1d594f74bf0a60edf55906b3ecc05a0f7a428d6932a4229976cb0d5bbe42861', 'partner-02'], // Partner 02 (added 2026-11-12)
@@ -84,6 +93,8 @@ export default async function middleware(request) {
       const form = await request.formData();
       const to = safe(form.get('next'));
       const pw = form.get('password') || '';
+      if ((await guestToken(pw)) === GUEST)
+        return go(to, `${COOKIE}=${GUEST}; Path=/; Max-Age=1209600; HttpOnly; Secure; SameSite=Lax`, 'guest');
       if (want && (await token(pw)) === want)
         return go(to, `${COOKIE}=${want}; Path=/; Max-Age=2592000; HttpOnly; Secure; SameSite=Lax`, 'main');
       if (KEYS.size && String(pw).trim().length >= 12) {
@@ -99,7 +110,9 @@ export default async function middleware(request) {
   if (PUBLIC.has(path)) return next();       // free sample report, open to everyone
   const have = (request.headers.get('cookie') || '').split(/;\s*/).find(c => c.startsWith(COOKIE + '='));
   const got = have ? have.slice(COOKIE.length + 1) : '';
-  const signedIn = !!got && ((want && got === want) || KEYS.has(got));   // a revoked key stops working at once
+  const isGuest = got === GUEST;
+  const signedIn = !!got && ((want && got === want) || KEYS.has(got) || isGuest);   // a revoked key stops working at once
+  if (isGuest && GUEST_BLOCK(path)) return go('/quarterly#partner');   // partner-licensed tools stay with partners
   const clean = path.replace(/\.html$/, '');
   if (clean === '/analysis/partner') return go('/quarterly' + (url.hash || ''));   // merged into State of the Menu (8 Dec 2026)
   if (LOCKJS.has(path)) return signedIn ? nextPrivate() : new Response('Sign in required', { status: 401, headers: { 'Cache-Control': 'no-store' } });

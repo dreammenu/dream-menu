@@ -25,8 +25,8 @@ LOCKED = ('/briefing', '/onepager', '/review', '/geocoder', '/partner', '/insigh
 
 AUD = [  # key, label, plural heading, blurb, curated picks (item ids, best first)
  ('food', 'Food lover', 'food lovers', 'What people want to eat, where to go, and the debates that never end.', ['f4', 'f6', 'f5', 'f8', 'f9', 'f14']),
- ('venue', 'Running a venue', 'people running a venue', 'Tools, benchmarks and tested ideas to lift every cover.', ['o3', 'o8', 'r9', 'r14', 'o6', 'o12']),
- ('new', 'Opening a venue', 'people opening a venue', 'Gaps in the market, neighbourhoods and the numbers to model before you sign.', ['r16', 'r8', 'r3', 'o3', 'r10', 'o12']),
+ ('venue', 'Running a venue', 'people running a venue', 'Tools, benchmarks and tested ideas to lift every cover.', ['o3', 'o8', 'r9', 'r14', 'o6']),
+ ('new', 'Opening a venue', 'people opening a venue', 'Gaps in the market, neighbourhoods and the numbers to model before you sign.', ['r16', 'r8', 'r3', 'o3', 'r10']),
  ('chef', 'Chef or kitchen lead', 'chefs and kitchen leads', 'What guests order, what is moving and what they are tired of.', ['r14', 'o4', 'r13', 'f5', 'f14', 'r10']),
  ('supplier', 'Supplier or brand', 'suppliers and brands', 'Demand signals, quarterly briefings and data to plan your range.', ['f16', 'b3', 'r13', 'r2', 'f22']),
  ('investor', 'Investor or developer', 'investors and developers', 'Where the evidence points for capital, concepts and sites.', ['r18', 'r16', 'f16', 'r2', 'r8', 'f6']),
@@ -35,11 +35,11 @@ AUD = [  # key, label, plural heading, blurb, curated picks (item ids, best firs
 INTERESTS = [  # key, label, one line, item ids best first. Drives the "I'm interested in" filter on the home page and /analysis (interest.js)
  ('food', 'Food', 'What guests want on every course, and how it is moving', ['f24', 'f19', 'f21', 'o30', 'b13', 'b12', 'b18', 'f13']),
  ('drinks', 'Drinks', 'Cocktails, alcohol-free, soft drinks and the debates', ['f25', 'b14', 'f11', 'f4', 'f28', 'f19']),
- ('sales', 'Growing sales', 'What brings guests in and gets venues recommended', ['f26', 'o8', 'o4', 'r9', 'o7', 'f28', 'r16', 'o13']),
- ('costs', 'Cutting costs', 'Margins, prices, waste and what operators are feeling', ['o3', 'f29', 'o6', 'o5', 'b10', 'b20', 'o12', 'o8']),
+ ('sales', 'Growing sales', 'What brings guests in and gets venues recommended', ['f26', 'o8', 'o4', 'r9', 'o7', 'f28', 'r16']),
+ ('costs', 'Cutting costs', 'Margins, prices, waste and what operators are feeling', ['o3', 'f29', 'o6', 'o5', 'b10', 'b20', 'o8']),
  ('menu', 'Planning a menu or range', 'What to add, protect and drop', ['f24', 'o30', 'f27', 'f21', 'r14', 'o4', 'b24', 'f19']),
  ('places', 'Places and locations', 'Where guests go, by city and neighbourhood, and where to open', ['f6', 'f30', 'f17', 'f7', 'b16', 'r8', 'b11', 'f18']),
- ('about', 'About and working with us', 'Who we are, partnerships, commissioned reports, press and how the data is made', ['a0', 'b1', 'b2', 'r0', 'a3', 'a1', 'f15', 'o12']),
+ ('about', 'About and working with us', 'Who we are, partnerships, commissioned reports, press and how the data is made', ['a0', 'b1', 'b2', 'r0', 'a3', 'a1', 'f15']),
 ]
 # Every page and section carries at least one interest, so the filter reaches the whole site.
 # build_nav.py stops with an error if an item has no interest, or if a page on disk is missing from ITEMS.
@@ -58,21 +58,20 @@ ITAGS = {
  'r18': 'places sales', 'r19': 'menu food drinks',
  'o1': 'costs sales menu', 'o2': 'sales costs', 'o3': 'costs', 'o4': 'menu sales costs', 'o5': 'sales', 'o6': 'costs sales',
  'o7': 'sales', 'o30': 'menu food', 'o8': 'sales costs', 'o9': 'sales', 'o10': 'sales', 'o11': 'sales costs',
- 'o13': 'sales', 'o12': 'sales costs menu about',
+ 
  'b1': 'about', 'b9': 'about sales', 'b10': 'costs drinks', 'b11': 'places', 'b12': 'food menu', 'b13': 'food menu',
  'b14': 'drinks', 'b15': 'menu food', 'b16': 'places', 'b17': 'places', 'b18': 'food menu', 'b19': 'food places',
  'b20': 'costs', 'b21': 'places sales', 'b22': 'places', 'b23': 'menu costs sales', 'b24': 'menu food drinks', 'b25': 'sales menu food drinks',
  'b2': 'about menu sales', 'b6': 'about sales', 'b7': 'sales places about', 'b8': 'sales about', 'b26': 'menu sales about', 'a0': 'about', 'a1': 'about', 'a3': 'about', 'a2': 'about', 'a4': 'about',
 }
 # Pages that are not destinations (sign-in, errors, internal tools, redirects); everything else on disk must be in ITEMS.
-NOT_PAGES = {'/analysis', '/index', '/404', '/login', '/geocoder', '/review', '/insights', '/intelligence', '/partner', '/briefing', '/awards', '/', '/offline',
+NOT_PAGES = {'/restaurant-mot', '/badge', '/analysis', '/index', '/404', '/login', '/geocoder', '/review', '/insights', '/intelligence', '/partner', '/briefing', '/awards', '/', '/offline',
              '/report/glasgow', '/report/operator-pulse', '/report/opportunities', '/report/whats-on-the-menu'}   # forwarders to live sections (8 Dec 2026)
 AUD_SHORT = {'food': 'food lovers', 'venue': 'operators', 'new': 'new venues', 'chef': 'chefs', 'supplier': 'suppliers', 'investor': 'investors', 'press': 'press'}
 # extra search words, so people find things by the words they use
 KEYWORDS = {
  'f1': 'dishes trends starters mains desserts drinks sides course', 'f4': 'irn-bru coke coffee tea pineapple pizza water', 'f5': 'comfort food matcha dubai chocolate tired',
- 'f20': 'quarterly edition newsletter email state of the menu headlines', 'o13': 'badge sticker website embed named venue',
- 'f19': 'dish trends tiramisu scallops steak negroni margarita dessert starter page',
+ 'f20': 'quarterly edition newsletter email state of the menu headlines', 'f19': 'dish trends tiramisu scallops steak negroni margarita dessert starter page',
  'f16': 'analysis index city glasgow edinburgh critics michelin awards concentration data', 'f23': 'partner intelligence dashboard momentum matrix opportunity score confidence segments forecast projection operator pulse', 'f22': 'benchmark compare yougov poll market data sources challenge',
  'f6': 'map restaurants bars cafes venues near me city country', 'f7': 'best restaurants top venues most named', 'f30': 'city guide glasgow edinburgh london best restaurants where to eat', 'f8': 'michelin stars 50 best bib gourmand guides',
  'f9': 'fringe cocktail sandwich edinburgh festival', 'f11': 'cocktails drinks bar bartender', 'f15': 'interview submit share my menu',
@@ -82,7 +81,7 @@ KEYWORDS = {
  'o3': 'revpash gross profit gp margin vat pricing price rise no-shows no shows deposits waste delivery apps regulars session costs labour food cost', 'o4': 'menu engineering stars dogs puzzles workhorses dish profitability',
  'o5': 'behavioural psychology nudges bread decoy wait', 'o6': 'checklist bathroom sunday festive christmas january quiet season price rise supplier solo diners celebration',
  'o7': 'instagram tiktok reviews google tripadvisor reply', 'o8': 'research evidence studies nudges menu psychology pricing no-shows reminder texts loyalty cards buffet plates music cutlery wine glass', 'o10': 'myths choice overload mints wansink',
- 'o11': 'test trial experiment a/b sample size', 'o12': 'audit review consultancy diagnostic mystery', 'b3': 'quarterly briefing sales team movers', 
+ 'o11': 'test trial experiment a/b sample size', 'b3': 'quarterly briefing sales team movers', 
  'a0': 'about us mission why who founder gordon best story contact podcast napkin pitch youtube spotify', 'b1': 'partnership sponsor commission research data', 'b7': 'rep sheet accounts venues to call map tier targets prospects sales', 'b8': 'account playbook sales plays openings protect talk track objections', 'a1': 'method methodology data sources interviews geocoding', 'a2': 'gdpr data protection cookies', 'a4': 'app install phone mobile home screen offline iphone android download', 'a3': 'press media journalist quote statistics logo credit',
 }
 AUD_ICON = {
@@ -111,13 +110,13 @@ GROUPS = [  # key, label, landing page, one-line summary. Two pillars first (2 D
 # the press kit with About; the rep sheet (venues to call) is reached from the briefing.
 SEC = {'analysis': ['h1', 'f24', 'f21', 'f17', 'f33', 'f22', 'f19', 'h6', 'f20', 'r1', 'b9', 'b2', 'b7', 'b8'],
        'trends': ['h2', 'f6', 'f30', 'f7', 'h3', 'f31', 'f9', 'f13', 'f15'],
-       'venues': ['o30', 'o1', 'o8', 'o12', 'o13'],
+       'venues': ['o30', 'o1', 'o8'],
        'about': ['a0', 'a1', 'a4', 'a2', 'x1', 'b1', 'a3']}
 # Each section is split into short labelled groups: the dropdown shows them as titled columns, a short page's tab bar
 # shows only its own group, and the footer uses the same titles. Each pillar opens with its overview hub (2 Dec 2026).
 SUB = {'analysis': [('The findings', ['h1', 'f24', 'f21', 'f17', 'f33', 'f22', 'f19', 'h6']), ('Reports and briefings', ['f20', 'r1', 'b9', 'b2', 'b7', 'b8'])],
-       'trends': [('Find a place', ['h2', 'f6', 'f30', 'f7']), ('Play and join in', ['h3', 'f31', 'f9', 'f13', 'f15'])],
-       'venues': [('Tools for your venue', ['o30', 'o1', 'o8']), ('Get a data check or a badge', ['o12', 'o13'])],
+       'trends': [('Find a place', ['h2', 'f6', 'f30', 'f7']), ('Contribute', ['h3', 'f31', 'f9', 'f13', 'f15'])],
+       'venues': [('Tools for your venue', ['o30', 'o1', 'o8'])],
        'about': [('About Dream Menu', ['a0', 'a1', 'a4', 'a2', 'x1']), ('Work with us', ['b1', 'a3'])]}
 assert all(sum((ids for _, ids in SUB[g]), []) == SEC[g] for g in SUB), 'SUB must list SEC in order'
 # Header dropdowns = the section lists. The analysis page's own parts are in its "On this page" bar.
@@ -127,23 +126,23 @@ NO_SECNAV = {'/', '/map', '/eat', '/findings', '/forecasts', '/explore'}   # the
 # Page labels (the small line above each headline) use the same name as the page's tab
 EYEBROW = {'/report': 'Reports and briefings', '/cities': 'City guides',
            '/rankings': 'Rankings', '/my-dream-menu': 'Build your dream menu', '/menu-check': 'Check my menu · Free tool',
-           '/operators': 'Operator toolkit', '/badge': 'Venue badge', '/for-business': 'Ways to work with us', '/press': 'Press kit',
+           '/operators': 'Operator toolkit', '/for-business': 'Ways to work with us', '/press': 'Press kit',
            '/privacy': 'Privacy'}
 # Where each top-level page sits (children follow their parent). MENU = the pages listed in the footer;
 # everything else is one click away on /explore and in search.
 PLACE = {'b7': 'analysis', 'f1': 'trends', 'f19': 'analysis', 'f9': 'trends', 'f31': 'trends', 'f13': 'trends',
          'f6': 'trends', 'f30': 'trends', 'f7': 'trends',
          'f16': 'analysis', 'r0': 'analysis', 'f20': 'analysis', 'r1': 'analysis', 'r4': 'analysis', 'r7': 'analysis', 'r12': 'analysis', 'r15': 'analysis', 'b9': 'analysis',
-         'o1': 'venues', 'o30': 'venues', 'o8': 'venues', 'o13': 'venues', 'o12': 'venues',
+         'o1': 'venues', 'o30': 'venues', 'o8': 'venues',
          'b1': 'about', 'b2': 'analysis', 'h1': 'analysis', 'h2': 'trends', 'h3': 'trends', 'h6': 'analysis', 'x1': 'about', 'f22': 'analysis',
          'a0': 'about', 'a1': 'about', 'a3': 'about', 'a2': 'about', 'a4': 'about', 'f15': 'trends'}
 MENU = [i for g in SEC.values() for i in g]
 RETITLE = {'h1': 'Overview', 'h2': 'Overview', 'f22': 'Benchmarks: can we trust it?', 'b7': 'Rep sheet: venues to call', 'f24': 'Demand by course',
            'f21': 'Rising and falling dishes', 'f17': 'City by city differences', 'f33': 'Openings for venues and suppliers', 'h6': 'Forecasts to 2031',
-           'o13': 'Venue badge', 'r0': 'All reports', 'f1': 'The dream menu', 'r1': 'Reports and briefings', 'b2': 'Partner briefing',
+           'r0': 'All reports', 'f1': 'The dream menu', 'r1': 'Reports and briefings', 'b2': 'Partner calls and scores',
            'b1': 'Ways to work with us', 'f16': 'The analysis', 'b9': 'Insight Series (17 reports)', 'f19': 'Dish-by-dish trends',
            'f20': 'State of the Menu (quarterly)', 'f7': 'Rankings by dish and venue', 'f30': 'City and neighbourhood guides',
-           'f9': 'Specials: Fringe, Cocktail, Sandwich', 'o1': 'Operator toolkit and calculators', 'o12': 'Restaurant MOT (diagnostic)'}
+           'f9': 'Specials: Fringe, Cocktail, Sandwich', 'o1': 'Operator toolkit and calculators'}
 
 # id, title, url, description, group, audiences, star (featured), parent id
 ITEMS = [
@@ -179,14 +178,14 @@ ITEMS = [
  ('f9', 'Specials', '/specials', 'Themed editions: Dream Fringe, Dream Cocktail and Dream Sandwich', 'food', 'food chef', 0, None),
  ('f10', 'Dream Fringe', '/specials#fringe', 'Late-night food after the shows and the best Fringe venues', 'food', 'food', 0, 'f9'),
  ('f11', 'Dream Cocktail', '/specials#cocktail', 'The drinks guests and bartenders would order', 'food', 'food chef', 0, 'f9'),
- ('f12', 'Dream Sandwich', '/specials#sandwich', 'The sandwiches Scotland dreams of', 'food', 'food', 0, 'f9'),
+ ('f12', 'Dream Sandwich', '/specials#sandwich', 'The sandwiches guests dream of', 'food', 'food', 0, 'f9'),
  ('f31', 'Build your dream menu', '/my-dream-menu', 'Pick six courses, see who agrees and which city you eat like', 'food', 'food', 0, None),
  ('f13', 'From the kitchen', '/from-the-kitchen', 'Cafés, restaurants and bars describe their menus in three words', 'food', 'food chef', 0, None),
  ('f14', 'Advice for anyone who cooks', '/from-the-kitchen#advice', 'Tips from the people who cook for a living', 'food', 'food chef', 0, 'f13'),
  ('f15', 'Take part', '/take-part', 'Share your own dream menu: five courses and the venue that does it best', 'food', 'food', 0, None),
 
- ('r0', 'All reports', '/report#library', 'Every dated publication in one place: the 2026 report, seventeen Insight Series reports and State of the Menu', 'report', 'venue new investor supplier press chef', 1, 'r1'),
- ('r1', 'Report overview', '/report', 'Every publication in one place: State of the Menu, the Insight Series, and where each 2026 report chapter now lives', 'report', 'venue new investor supplier press chef', 0, None),
+ ('r0', 'All reports', '/report#library', 'Every dated publication in one place: State of the Menu and seventeen Insight Series reports', 'report', 'venue new investor supplier press chef', 1, 'r1'),
+ ('r1', 'Report overview', '/report', 'Every publication in one place: State of the Menu and the Insight Series', 'report', 'venue new investor supplier press chef', 0, None),
  ('r2', 'Seven key findings', '/report#findings', 'The headline findings, with the top five opportunities and risks', 'report', 'investor press supplier venue', 1, 'r1'),
  ('r3', 'Five questions before you invest', '/report#questions', 'A quick test for any concept, site or menu', 'report', 'new investor', 0, 'r1'),
  ('r4', 'Operator pulse', '/quarterly#operators', 'What operators say about trading, costs and confidence, in State of the Menu', 'report', 'venue supplier investor press', 0, None),
@@ -217,31 +216,29 @@ ITEMS = [
  ('o9', 'The evidence map', '/tested-ideas#matrix', 'Every idea placed by impact and strength of evidence', 'ops', 'venue press', 0, 'o8'),
  ('o10', 'Myths busted', '/tested-ideas#myths', "Five things operators are told that don't stand up", 'ops', 'venue press', 0, 'o8'),
  ('o11', 'Trial planner', '/tested-ideas#trial', 'How long a test needs, and why pooling venues helps', 'ops', 'venue supplier', 0, 'o8'),
- ('o13', 'Named on Dream Menu badge', '/badge', 'A free badge for venues guests have named, linking to the venue page', 'ops', 'venue', 0, None),
- ('o12', 'Restaurant MOT', '/restaurant-mot', 'One venue checked against Dream Menu data, with changes ranked', 'ops', 'venue new', 0, None),
 
- ('b1', 'For business', '/for-business', 'Partnerships, commissioned reports, the Restaurant MOT and data licences', 'biz', 'supplier investor venue', 0, None),
+ ('b1', 'For business', '/for-business', 'Partnerships, commissioned reports and data licences', 'biz', 'supplier investor venue', 0, None),
  ('b9', 'Insight Series', '/case-studies', 'Seventeen deep-dive reports, free to read; partners see the charts', 'biz', 'supplier investor venue new press chef', 1, None),
  ('b10', 'The cost of a night out', '/case-studies/night-out', 'Food, drink and transport on a Glasgow night out, and what it means for a supplier', 'biz', 'supplier venue press food', 0, 'b9'),
  ('b11', 'Two cities, two appetites', '/case-studies/glasgow-edinburgh', 'How Glasgow and Edinburgh guests differ, for a group opening a second site', 'biz', 'new investor venue', 0, 'b9'),
  ('b12', "Scotland's fish and shellfish appetite", '/case-studies/seafood', 'Shellfish, fish and mixed seafood on the dream menu, and what is rising', 'biz', 'supplier chef', 0, 'b9'),
  ('b13', 'The last spend: dessert', '/case-studies/dessert', 'Which desserts guests still choose and what a range should look like', 'biz', 'supplier chef venue', 0, 'b9'),
- ('b14', 'What Scotland drinks with dinner', '/case-studies/drinks', 'Cocktails losing share to whisky and lager, and the soft-drink round', 'biz', 'supplier venue', 0, 'b9'),
+ ('b14', 'What guests drink with dinner', '/case-studies/drinks', 'Cocktails losing share to whisky and lager, and the soft-drink round', 'biz', 'supplier venue', 0, 'b9'),
  ('b15', 'Trend fatigue', '/case-studies/trend-fatigue', 'The trends guests want gone and what replaces them', 'biz', 'chef venue press', 0, 'b9'),
  ('b16', 'Where Glasgow eats', '/case-studies/neighbourhoods', 'Which districts punch above their weight, and where the next Finnieston is', 'biz', 'investor new venue', 0, 'b9'),
  ('b17', 'Guests and critics', '/case-studies/guests-and-critics', 'Free sample report: how far guest favourites and guide award winners overlap', 'biz', 'press investor food', 0, 'b9'),
  ('b18', 'The steak economy', '/case-studies/steak', 'The cuts guests name and the shift from fillet to flavour', 'biz', 'supplier chef venue', 0, 'b9'),
  ('b19', "Glasgow's Italian table", '/case-studies/italian', 'Italian on every course and how the specialists win', 'biz', 'venue supplier new', 0, 'b9'),
- ('b20', 'The confidence gap', '/case-studies/operator-confidence', 'Scottish operators back themselves but not the sector', 'biz', 'investor press supplier', 0, 'b9'),
+ ('b20', 'The confidence gap', '/case-studies/operator-confidence', 'Operators back themselves but not the sector', 'biz', 'investor press supplier', 0, 'b9'),
  ('b21', 'Glasgow to 2030', '/case-studies/glasgow-2030', 'City forecast: what Glasgow orders next, rising districts, three scenarios', 'biz', 'venue supplier investor press new', 0, 'b9'),
  ('b22', 'Edinburgh and Scotland to 2030', '/case-studies/edinburgh-2030', 'The capital\'s appetite, Leith, the levy test and the coast', 'biz', 'investor press supplier new', 0, 'b9'),
  ('b23', 'Ten forces to 2031', '/case-studies/ten-forces', 'Weight-loss drugs, less drinking, levies and the turn to fish and vegetables', 'biz', 'venue supplier investor press new', 0, 'b9'),
  ('b24', 'The edge of the menu', '/case-studies/edge-of-the-menu', '26 niche items on an adoption curve, with timing and confidence', 'biz', 'venue supplier press new', 0, 'b9'),
  ('b25', 'The festive night out', '/case-studies/festive', 'December question: going out more, food and drink together, friends or office, turkey on a set menu', 'biz', 'supplier venue press food', 0, 'b9'),
- ('b26', 'The hospitality playbooks, tested', '/case-studies/playbooks', 'Danny Meyer, Will Guidara, the Ritz-Carlton, Four Seasons, Chip Conley, Marriott and Disney, benchmarked against Scottish guests', 'biz', 'venue supplier press chef', 0, 'b9'),
- ('b2', 'Partner briefing', '/quarterly#partner', 'Clear movers, buying calls, dish scores and partnership dates, read on the site. Charts unlock at sign-in', 'biz', 'supplier', 0, None),
+ ('b26', 'The hospitality playbooks, tested', '/case-studies/playbooks', 'Danny Meyer, Will Guidara, the Ritz-Carlton, Four Seasons, Chip Conley, Marriott and Disney, benchmarked against guests', 'biz', 'venue supplier press chef', 0, 'b9'),
+ ('b2', 'Partner calls and scores', '/quarterly#partner', 'Clear movers, buying calls, dish scores and partnership dates, read on the site. Charts unlock at sign-in', 'biz', 'supplier', 0, None),
  ('b6', 'Partner one-pager', '/onepager', 'One page to share with your team', 'biz', 'supplier', 0, 'b2'),
- ('b7', 'Rep sheet: venues to call', '/partner/accounts', 'Every Scottish venue to call for Dunns ranges: tiers, a map, the dish to open with and the play for each account', 'biz', 'supplier', 0, None),
+ ('b7', 'Rep sheet: venues to call', '/partner/accounts', 'Every Scottish venue to call for supplier ranges: tiers, a map, the dish to open with and the play for each account', 'biz', 'supplier', 0, None),
  ('b8', 'Account playbook', '/partner/playbook', 'Who to call and what to say: six sales plays, new openings, accounts to protect and actions for every team', 'biz', 'supplier', 0, 'b7'),
 
  ('a0', 'About Dream Menu', '/about', 'Why we do it, what we do and who is behind it, including the Napkin Pitch podcast', 'about', 'food venue new chef supplier investor press', 1, None),
@@ -434,7 +431,7 @@ def main():
         f.write('/* Generated by tools/build_nav.py: edit the list there, not this file. */\nwindow.DM_NAV=' + json.dumps(data, ensure_ascii=False, separators=(',', ':')) + ';\n')
     foot = footer_links()
     changed = 0
-    for fn in sorted([f for f in glob.glob('*.html') if open(f, encoding='utf-8').read().find('<header class="top">') >= 0] + glob.glob('report/*.html') + glob.glob('case-studies/*.html') + glob.glob('venue/*.html') + glob.glob('city/*.html') + glob.glob('area/*.html') + glob.glob('trends/*.html') + glob.glob('quarterly/*.html') + glob.glob('analysis/*.html')):
+    for fn in sorted([f for f in glob.glob('*.html') if open(f, encoding='utf-8').read().find('<header class="top">') >= 0] + glob.glob('report/*.html') + glob.glob('case-studies/*.html') + glob.glob('venue/*.html') + glob.glob('city/*.html') + glob.glob('area/*.html') + glob.glob('trends/*.html') + glob.glob('quarterly/*.html') + glob.glob('analysis/*.html') + glob.glob('partner/*.html') + ['tools/data/page-shell.html']):   # the shell the builders copy (8 Dec 2026)
         s = open(fn).read()
         o = s
         path = '/' + fn[:-5]

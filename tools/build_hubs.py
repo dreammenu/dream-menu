@@ -187,7 +187,7 @@ def eat():
         'Dream Menu is built from answers like yours. Play with the data, read the specials, or take part.',
         '<div class="hb-grid hb-3">'
         + card('menu', 'Play', 'Build your dream menu', 'Pick six courses, see what share of guests agree and which city you eat like.', '/my-dream-menu', 'Build mine')
-        + card('glass', 'Specials', 'Fringe, Cocktail and Sandwich', 'Themed editions: late-night food after the shows, the drinks bartenders order, the sandwiches Scotland dreams of.', '/specials', 'Read the specials')
+        + card('glass', 'Specials', 'Fringe, Cocktail and Sandwich', 'Themed editions: late-night food after the shows, the drinks bartenders order, the sandwiches guests dream of.', '/specials', 'Read the specials')
         + card('chef', 'From the kitchen', 'From the kitchen', 'Caf&eacute;s, restaurants and bars describe their own menus in three words, with advice for anyone who cooks.', '/from-the-kitchen', 'Read them')
         + card('hand', 'Take part', 'Share your dream menu', 'Five courses and the places that do them best. Every answer goes on the map and into the trends.', '/take-part', 'Take part')
         + card('phone', 'On your phone', 'Get the app', 'Add Dream Menu to your home screen: free, no app store, works offline.', '/app', 'Get the app')
@@ -234,7 +234,7 @@ def findings():
     main = hero('For the hospitality trade', 'Trends and insights, <em>straight from the table</em>',
                 f'What {N_ALL} chefs, creators and foodies want to eat and drink, where they go for it, and how it moves quarter by quarter. '
                 'Changes are tested against chance and checked against outside research. Every finding ends with what to do about it.',
-                '<a class="btn gold" href="/analysis/demand">Read the findings</a><a class="btn ghost" href="/quarterly#partner">Partner briefing</a>')
+                '<a class="btn gold" href="/analysis/demand">Read the findings</a><a class="btn ghost" href="/quarterly">State of the Menu</a>')
     if now:
         main += sec('brief', 'This quarter', 'This quarter <em>in brief</em>',
                     'The headline findings right now. Grey is an outside source, kept apart as a challenge to our own data.',
@@ -245,7 +245,7 @@ def findings():
                 '<form class="hb-search" role="search" action="/trends"><input type="search" data-search-input placeholder="Look up a dish: scallops, tiramisu, negroni&hellip;" aria-label="Look up a dish" autocomplete="off"></form></div>', alt=True)
     # 6 Dec 2026: the hospitality playbooks (Insight Series No. 17), benchmarked against the findings above
     main += sec('playbooks', 'Benchmark', 'The hospitality playbooks, <em>tested</em>',
-                'Danny Meyer, Will Guidara, the Ritz-Carlton, Four Seasons, Chip Conley, Marriott, Disney, Ray Kroc, Fred Reichheld and Pine and Gilmore wrote the rules the trade lives by. We set eight of their lessons against what Scottish guests choose.',
+                'Danny Meyer, Will Guidara, the Ritz-Carlton, Four Seasons, Chip Conley, Marriott, Disney, Ray Kroc, Fred Reichheld and Pine and Gilmore wrote the rules the trade lives by. We set eight of their lessons against what guests choose.',
                 '<div class="hb-grid hb-3">'
                 + card('star', 'Lesson 1', 'Be remembered', 'Guests name a place for half their starters and mains but only a third of desserts: memory fades at the end of the meal.', '/case-studies/playbooks#remembered', 'The evidence')
                 + card('bulb', 'Lesson 2', 'Invest in the last impression', 'Guidara&rsquo;s 5% belongs on the dessert, the course menus give the least room.', '/case-studies/playbooks#last', 'The evidence')
@@ -266,9 +266,9 @@ def findings():
                 'The live findings above update as interviews come in. These are fixed editions you can cite.',
                 '<div class="hb-grid hb-4">'
                 + card('doc', 'Every quarter', 'State of the Menu', 'The quarter in food and drink, with an email edition four times a year.', '/' + latest, 'Latest edition')
-                + card('doc', 'Annual', 'Report 2026', 'Seven key findings, the operator pulse, Glasgow&rsquo;s dining landscape and the opportunities, produced with Dunns Food &amp; Drinks.', '/report', 'Read the report')
+                + card('doc', 'Library', 'Reports and briefings', 'State of the Menu each quarter and the Insight Series of commissioned reports.', '/report', 'See the reports')
                 + card('doc', f'{n_rep} reports', 'Insight Series', 'Deep dives on seafood, steak, dessert, drinks, neighbourhoods and the forecasts to 2031. Free to read; partners see the charts.', '/case-studies', 'Browse the series')
-                + card('lock', 'Partners', 'Partner briefing', 'Clear movers, a call for every category, the venues to call and a score for every dish. Charts unlock at sign-in.', '/quarterly#partner', 'Open the briefing')
+                + card('lock', 'Partners', 'State of the Menu, for partners', 'Clear movers, a call for every category, the venues to call and a score for every dish. Charts unlock at sign-in.', '/quarterly#partner', 'Open the briefing')
                 + '</div>', alt=True)
     main += sec('need', 'By what you need', 'Start from <em>your question</em>',
                 'Pick a topic and we&rsquo;ll list the pages that answer it, best first.', '<div data-interest="home"></div>')
@@ -276,7 +276,7 @@ def findings():
                 '<div class="hb-grid hb-4">'
                 + card('tool', 'For venues', 'Check my menu', 'Tick the dishes you serve and see how much of what guests want you cover.', '/menu-check', 'Check mine')
                 + card('tool', 'For venues', 'Operator toolkit and tested ideas', 'Calculators, a menu matrix, checklists and 29 ideas scored against the research.', '/operators', 'Open the toolkit')
-                + card('hand', 'For suppliers and sponsors', 'Ways to work with us', 'A quarterly partner briefing, commissioned reports on your own question, sponsorship or a Restaurant MOT.', '/for-business', 'See the options')
+                + card('hand', 'For suppliers and sponsors', 'Ways to work with us', 'State of the Menu with the full partner figures each quarter, commissioned reports on your own question or a data licence.', '/for-business', 'See the options')
                 + card('quote', 'For press', 'Press kit', 'Figures to quote, how to credit them, the method and logos.', '/press', 'Open the press kit')
                 + '</div>', alt=True)
     return shell('/findings', 'Trends and insights for hospitality',
@@ -326,8 +326,8 @@ def forecasts():
         '<div class="hb-grid hb-2">' + _fc_card('ten-forces', 'Insight Series &middot; to 2031', 'Ten forces to 2031', 'Read the ten forces')
         + _fc_card('edge-of-the-menu', 'Insight Series &middot; adoption curve', 'The edge of the menu: 26 items to watch', 'See all 26 items') + '</div>')
     if rcols:
-        main += sec('report', 'Report 2026', 'Trend forecasts: <em>now, next and later</em>',
-            'From the 2026 report: the trends already here, the ones expected between 2027 and 2030, and the longer shifts. The first six of each list are shown.',
+        main += sec('report', 'Forecasts', 'Trend forecasts: <em>now, next and later</em>',
+            'The trends already here, the ones expected between 2027 and 2030, and the longer shifts. The first six of each list are shown.',
             f'<div class="hb-grid hb-3">{rcols}</div><p class="hb-foot"><a class="btn dark" href="/forecasts">The full forecast lists</a></p>', alt=True)
     main += sec('method', 'How we forecast', 'How the forecasts <em>are made</em>', '',
         '<div class="fc-method"><p><b>Dish projections</b> use a recency-weighted trend on each dish&rsquo;s quarterly share, damped so it flattens over time, with a planning range that widens each quarter. They are for sizing orders and planning menus, not promises.</p>'

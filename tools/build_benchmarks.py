@@ -319,7 +319,7 @@ add(id='latin', topic='Latin American food', theme='Trends', tier='partner', ver
     dm=dict(dir='down', text=f"Mexican and Latin sides {lat_d['early']}% → {lat_d['late']}%{' (a clear move)' if lat_d['sig'] else ''}", base='side answers'),
     ext=dict(dir='up', text='South American dishes such as arepas, patacones and ceviche named among 2026’s rising flavours', who='Bidfood with CGA by NIQ, 2,000 UK adults', date='survey May 2025, published October 2025',
              url='https://www.bidfood.co.uk/bidfood-food-and-drink-trends-2026/'),
-    read='Not here yet. Scottish foodies are moving away from Mexican sides such as nachos and corn ribs. Stock Latin lines to order and watch the next two quarters before ranging them.')
+    read='Not here yet. Food-led guests are moving away from Mexican sides such as nachos and corn ribs. Stock Latin lines to order and watch the next two quarters before ranging them.')
 st_m, vg_d = mv('m', 'Steak and beef'), mv('d', 'Vegetables and salad')
 add(id='meatveg', topic='Meat back, vegetables beside it', theme='Dishes', tier='partner', verdict='agrees', kind='direction',
     dm=dict(dir='up', text=f"Steak and beef mains {st_m['early']}% → {st_m['late']}%{' (a clear move)' if st_m['sig'] else ' (within noise)'}; vegetable and salad sides {vg_d['early']}% → {vg_d['late']}%{' (a clear move)' if vg_d['sig'] else ''}", base='main and side answers'),

@@ -35,7 +35,7 @@ def pb_box():
     keys = ['last', 'essential', 'value', 'recommend']
     li = ''.join(f'<li><b>{P["lessons_by_id"][k]["name"]}</b> ({P["lessons_by_id"][k]["who"]}). {P["lessons_by_id"][k]["line"]} <a href="{P["lessons_by_id"][k]["href"]}">The lesson</a></li>' for k in keys)
     return ('<!--pbbox--><section id="playbooks"><div class="wrap"><div class="ev-card"><div class="eyebrow">From the hospitality playbooks</div>'
-            f'<h2>What {P["books"]} hospitality books say, tested on Scottish guests</h2><ul style="max-width:80ch;margin:0 0 10px;padding-left:18px">{li}</ul>'
+            f'<h2>What {P["books"]} hospitality books say, tested on guests</h2><ul style="max-width:80ch;margin:0 0 10px;padding-left:18px">{li}</ul>'
             f'<a href="{P["url"]}">Read the playbooks report &rarr;</a></div></div></section><!--/pbbox-->\n')
 
 

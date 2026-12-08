@@ -4,7 +4,7 @@ For every Insight Series and State of the Menu exhibit (tools/cs_kit.Ex), read t
 title and return:
   reads: two to four plain-English readings computed from the numbers (who leads and by how much, how concentrated
          the answers are, the spread, the biggest move between two periods);
-  recs:  recommendations tagged by audience (Operators, Dunns sales, Dunns category, Marketing), drawn from the shape
+  recs:  recommendations tagged by audience (Operators, Sales teams, Category buyers, Marketing), drawn from the shape
          of the data, from the dish or drink the exhibit is about (matched to a Dunns range and the rep sheet), and
          from the hospitality playbooks lesson it reads through (tools/pb_lens.py).
 The block sits inside the figure, so the open copies (tools/build_gate.py) gate it with the chart: partner-only.
@@ -57,9 +57,9 @@ THEMES = [
     (r'trade|chef|critic|industry|guests and', 'people',
      ('Marketing', 'Test menus on guests, not on the trade: the two dream of different dishes.')),
     (r'neighbourhood|district|street|postcode', None,
-     ('Dunns sales', 'Plan the route from the rep sheet map: start where the named venues cluster.')),
+     ('Sales teams', 'Plan the route from the rep sheet map: start where the named venues cluster.')),
     (r'trend|rise|rising|fall|falling|forecast|2030|fatigue|watch|move', None,
-     ('Dunns category', 'Add this to the quarterly watch list and recheck it when the next quarter lands.')),
+     ('Category buyers', 'Add this to the quarterly watch list and recheck it when the next quarter lands.')),
     (r'owner|owns|recommend|favourite|signature', 'recommend',
      ('Operators', 'Pick one dish to be known for and make it the one guests would send a friend for.')),
 ]
@@ -157,9 +157,9 @@ def analyse(title, sub, head, rows):
             if len(pts) >= 4 and peak not in (pts[0], pts[-1]):
                 reads.append(f'It peaked at {_e(peak[2])} in {_e(peak[0])}.')
             if d > 0 and not neg and topic:
-                recs.append(('Dunns sales', 'The line is rising: bring it into conversations now, while it is still a talking point.'))
+                recs.append(('Sales teams', 'The line is rising: bring it into conversations now, while it is still a talking point.'))
             elif d < 0 and topic:
-                recs.append(('Dunns category', 'The line is falling: hold range depth, do not add to it, and recheck next quarter.'))
+                recs.append(('Category buyers', 'The line is falling: hold range depth, do not add to it, and recheck next quarter.'))
         elif len(pts) >= 2 and not all(re.fullmatch(r'\d+', p[0]) for p in pts):
             srt = sorted(pts, key=lambda p: -p[1][0])
             (l1, (v1, u), c1), (l2, (v2, _), c2) = srt[0], srt[1]
@@ -184,7 +184,7 @@ def analyse(title, sub, head, rows):
             elif items and demand and neg:
                 recs.append(('Operators', f'Handle {_e(l1)} with care: it tops a list guests are tiring of. Keep it as a choice, not the headline.'))
             elif items and demand and v1 > 0 and ratio >= 1.5:
-                recs.append(('Dunns category', f'Build depth around {_e(l1)}: it is {ratio:.1f}× the next choice, so range and stock there pay first.'))
+                recs.append(('Category buyers', f'Build depth around {_e(l1)}: it is {ratio:.1f}× the next choice, so range and stock there pay first.'))
                 recs.append(('Operators', f'Get {_e(l1)} right every time before adding variety; it is what most guests come for.'))
             elif items and demand and v1 > 0 and ratio < 1.15:
                 recs.append(('Operators', f'Offer {_e(l1)} and {_e(l2)} side by side and let sales choose: guests split almost evenly.'))
@@ -217,22 +217,22 @@ def analyse(title, sub, head, rows):
                 if cu:
                     reads.append(f'Biggest clear gain: <b>{_e(cu[0][0])}</b>, {_e(cu[0][2])} to {_e(cu[0][3])} (+{cu[0][1]:.1f}{pu}).')
                     if not neg:
-                        recs.append(('Dunns sales', f'Open with {_e(cu[0][0])}: the biggest clear gain, {cu[0][1]:.1f}{pu} from {ha} to {hb}.'))
+                        recs.append(('Sales teams', f'Open with {_e(cu[0][0])}: the biggest clear gain, {cu[0][1]:.1f}{pu} from {ha} to {hb}.'))
                 elif up[1] > 0:
                     reads.append(f'Nothing here rose clearly. The biggest rise, <b>{_e(up[0])}</b> (+{up[1]:.1f}{pu}), is within the noise.')
                 if cd:
                     reads.append(f'Biggest clear fall: <b>{_e(cd[0][0])}</b>, {_e(cd[0][2])} to {_e(cd[0][3])} (−{abs(cd[0][1]):.1f}{pu}).')
-                    recs.append(('Dunns category', f'Review stock depth and promotions on {_e(cd[0][0])}: it lost {abs(cd[0][1]):.1f}{pu}.'))
+                    recs.append(('Category buyers', f'Review stock depth and promotions on {_e(cd[0][0])}: it lost {abs(cd[0][1]):.1f}{pu}.'))
                 elif dn[1] < 0:
                     reads.append(f'Nothing here fell clearly. The biggest drop, <b>{_e(dn[0])}</b> (−{abs(dn[1]):.1f}{pu}), is within the noise.')
             else:
               if up[1] > 0:
                 reads.append(f'Biggest gain: <b>{_e(up[0])}</b>, {_e(up[2])} to {_e(up[3])} (+{up[1]:.1f}{pu}).')
                 if not neg:
-                    recs.append(('Dunns sales', f'Open with {_e(up[0])}: it gained {up[1]:.1f}{pu} from {ha} to {hb}.'))
+                    recs.append(('Sales teams', f'Open with {_e(up[0])}: it gained {up[1]:.1f}{pu} from {ha} to {hb}.'))
               if dn[1] < 0:
                 reads.append(f'Biggest fall: <b>{_e(dn[0])}</b>, {_e(dn[2])} to {_e(dn[3])} (−{abs(dn[1]):.1f}{pu}).')
-                recs.append(('Dunns category', f'Review stock depth and promotions on {_e(dn[0])}: it lost {abs(dn[1]):.1f}{pu}.'))
+                recs.append(('Category buyers', f'Review stock depth and promotions on {_e(dn[0])}: it lost {abs(dn[1]):.1f}{pu}.'))
             steady = [x for x in mv if abs(x[1]) < 0.5]
             if steady and len(mv) >= 4:
                 reads.append(f'{len(steady)} of {len(mv)} barely moved (under half a point).')
@@ -262,7 +262,7 @@ def analyse(title, sub, head, rows):
             under, over = g[ui], g[oi]
             reads.append(f'Biggest gap for its demand: <b>{_e(under[0])}</b>, {_e(under[3])} of answers, among the most named here, but on only {_e(under[4])} of menus.')
             reads.append(f'Most over-listed: <b>{_e(over[0])}</b>, on {_e(over[4])} of menus though only {_e(over[3])} of answers name it.')
-            recs.append(('Dunns sales', f'Pitch {_e(under[0])} to the venues that do not list it: it ranks high on demand and low on menus.'))
+            recs.append(('Sales teams', f'Pitch {_e(under[0])} to the venues that do not list it: it ranks high on demand and low on menus.'))
             recs.append(('Operators', f'If {_e(over[0])} is on your menu, check it earns its place; menus list it more than guests ask for it.'))
     elif m and m[0] == 'delta':
         j, vals = m[1], m[3][m[1]]
@@ -271,10 +271,10 @@ def analyse(title, sub, head, rows):
             up, dn = max(mv, key=lambda x: x[1]), min(mv, key=lambda x: x[1])
             if up[1] > 0:
                 reads.append(f'Biggest gain: <b>{_e(up[0])}</b> (+{up[1]:.1f} pts).')
-                recs.append(('Dunns sales', f'Open with {_e(up[0])}: the clearest gain on this list.'))
+                recs.append(('Sales teams', f'Open with {_e(up[0])}: the clearest gain on this list.'))
             if dn[1] < 0:
                 reads.append(f'Biggest fall: <b>{_e(dn[0])}</b> (−{abs(dn[1]):.1f} pts).')
-                recs.append(('Dunns category', f'Review range depth on {_e(dn[0])}: the clearest fall on this list.'))
+                recs.append(('Category buyers', f'Review range depth on {_e(dn[0])}: the clearest fall on this list.'))
             reads.append(f'{sum(1 for x in mv if x[1] > 0)} items up, {sum(1 for x in mv if x[1] < 0)} down.')
     # topic: a Dunns range, the rep sheet and the account playbook
     text = text.lower()
@@ -284,7 +284,7 @@ def analyse(title, sub, head, rows):
     costly = re.search(THEMES[0][0], text)
     for rx, rng, play, lesson in ([] if costly else TOPICS):
         if re.search(rx, text):
-            recs.append(('Dunns sales', f'Take it to accounts on the <a href="/partner/accounts?range={_e(rng)}">{_e(rng)}</a> range; '
+            recs.append(('Sales teams', f'Take it to accounts on the <a href="/partner/accounts?range={_e(rng)}">{_e(rng)}</a> range; '
                                         f'the <a href="/partner/playbook#play-{play}">account playbook</a> has the talk track.'))
             lessons.append(lesson)
             break

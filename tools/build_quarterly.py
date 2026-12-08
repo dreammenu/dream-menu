@@ -57,7 +57,7 @@ def signup(where):
 
 
 # ---------------------------------------------------------------- page shell
-TPL = open('restaurant-mot.html', encoding='utf-8').read()
+TPL = open('tools/data/page-shell.html', encoding='utf-8').read()
 HEAD, FOOT = TPL[:TPL.find('<main>')], TPL[TPL.find('</main>') + len('</main>'):]
 HEAD = HEAD.replace('<link rel="stylesheet" href="/brand.css">', '<link rel="stylesheet" href="/brand.css">\n<link rel="stylesheet" href="/pages.css">', 1)
 
@@ -213,7 +213,7 @@ from rep_teaser import teaser as _rep_teaser   # the rep sheet, locked: counts o
 # follow as its partner part, drawn by the same scripts as the analysis pages. They replace the locked rep-sheet teaser,
 # which the "venues to call" section covers.
 _PB = json.load(open('tools/data/partner-block.json', encoding='utf-8'))
-_live = ('<section class="qr-part" id="partner-part"><div class="wrap"><p class="cs-kicker">Part two · For partners</p><h2>The partner briefing</h2>'
+_live = ('<section class="qr-part" id="partner-part"><div class="wrap"><p class="cs-kicker">Part two · For partners</p><h2>Calls, venues and scores</h2>'
          '<p class="cs-lede">The report above says what changed. This part turns it into calls: a buying call for every food group, the venues to call range by range, '
          'and a score for every dish. Every figure is live, weighted to the same respondent mix as the trends, and refreshed with each batch of interviews.</p></div></section>'
          + '<div class="iv-page qr-live-part">' + _PB['html'] + '</div>')

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Writes the partner mover alert for Dunns from partner/briefing-extra.js:
+"""Writes the partner mover alert from partner/briefing-extra.js:
 tools/data/alerts/<data date>.txt and .html (newly clear, no longer clear, top five trend scores).
 Claude puts the alert into Gmail as a draft for Gordon to check and send; the files are the record.
 
@@ -31,9 +31,9 @@ if C:
     htm.append('</ul>')
 top = X['score'][:5]
 txt += ['', 'Top trend scores (out of 10): ' + '; '.join(f'{o["l"]} ({o["cl"].lower()}) {o["s10"]:.1f}, {o["tier"]}' for o in top), '',
-        'Full detail, by course and by Dunns range: https://www.dream-menu.com/briefing (partner sign-in).']
+        'Full detail, by course and by supplier range: https://www.dream-menu.com/briefing (partner sign-in).']
 htm += ['<p><b>Top trend scores</b> (out of 10): ' + E('; '.join(f'{o["l"]} ({o["cl"].lower()}) {o["s10"]:.1f}, {o["tier"]}' for o in top)) + '</p>',
-        '<p>Full detail, by course and by Dunns range, is in the <a href="https://www.dream-menu.com/briefing">partner briefing</a> (sign-in needed).</p>']
+        '<p>Full detail, by course and by supplier range, is in the partner part of <a href="https://www.dream-menu.com/quarterly#partner">State of the Menu</a> (sign-in needed).</p>']
 os.makedirs('tools/data/alerts', exist_ok=True)
 open(f'tools/data/alerts/{X["last"]}.txt', 'w', encoding='utf-8').write(subject + '\n\n' + '\n'.join(txt) + '\n')
 open(f'tools/data/alerts/{X["last"]}.html', 'w', encoding='utf-8').write(''.join(htm))

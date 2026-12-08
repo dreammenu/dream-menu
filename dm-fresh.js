@@ -12,13 +12,13 @@
     awards: { label: 'Awards and guides', size: '21,046 award winners', to: '2026-11-11', updated: '2026-11-11',
       note: 'MICHELIN extract of 11 Oct 2026 plus later editions: Philippines 2027 (29 Oct), South Australia 2027 (14 Oct), Beijing & Tianjin 2027 (28 Oct), Kuala Lumpur & Penang 2027 (4 Nov), Chengdu 2027; World 50 Best Restaurants 2026 in full (1-50 announced 4 Nov); SLTN Awards 2026 (5 Nov); AA, Good Food Guide, OAD, La Liste, Tabelog and Gault&Millau lists.' },
     look: { label: '2026 Look Ahead operator survey', size: '55 operators', from: '2026-04-02', to: '2026-05-03', updated: '2026-10-24', checked: '2026-11-11' },
-    report: { label: 'Hospitality Intelligence Report 2026', size: 'Edition 6', to: '2026-10-09', updated: '2026-10-21' },
+    report: { label: 'Reports and briefings', size: 'State of the Menu and the Insight Series', to: '2026-12-06', updated: '2026-12-08' },
     fringe: { label: 'Dream Fringe interviews', size: '52 interviews', from: '2026-07-24', to: '2026-08-28', updated: '2026-10-21', checked: '2026-11-11' },
     cocktail: { label: 'Dream Cocktail entries', size: '16 creations', to: '2026-06-08', updated: '2026-10-21', checked: '2026-11-11' },
     sandwich: { label: 'Dream Sandwich entries', size: '20 creations', to: '2026-05-14', updated: '2026-10-21', checked: '2026-11-11' },
     kitchen: { label: 'Venue interviews', size: '64 venues', from: '2025-09-03', to: '2026-07-31', updated: '2026-10-21', checked: '2026-11-11' },
     research: { label: 'Published research reviewed', size: '29 ideas scored', updated: '2026-12-08' },
-    toolkit: { label: 'Operator toolkit', size: 'Benchmarks from the 2026 report', to: '2026-10-09', updated: '2026-10-26' },
+    toolkit: { label: 'Operator toolkit', size: 'Benchmarks from the operator survey and interviews', to: '2026-10-09', updated: '2026-10-26' },
     analysis: { label: 'Dream Menu analysis', size: 'Built from interviews and venues', to: '2026-12-06', updated: '2026-12-08' }
   };
   var M = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
@@ -68,7 +68,7 @@
     '/tested-ideas': { def: 'research', all: true, chip: ['research'] },
     '/for-business': { def: 'interviews', chip: ['interviews'], rules: [[/sponsor|Work with us/i, null]] },
     '/how-it-works': { def: null, chip: ['interviews', 'venues', 'awards'] },
-    '/restaurant-mot': { def: null, chip: null },
+    
     '/case-studies': { def: null, chip: ['interviews', 'venues'] },
     '/case-studies/night-out': { def: null, chip: null },
     '/case-studies/glasgow-edinburgh': { def: null, chip: ['interviews', 'venues'] },

@@ -750,6 +750,26 @@ main table thead th{border-radius:0!important}
 .xl-ghost li i{display:block;height:9px;border-radius:5px;background:var(--rule)}
 .pg-locked{position:relative;filter:grayscale(1)}
 .pg-locked .pgate-bar{margin:-1px -1px 12px;border-radius:4px 4px 0 0}
+/* concept gaps, scored live (8 Dec 2026) */
+#concept-gaps .op-txt{max-width:none}
+.cg-table{width:100%}.cg-table td{vertical-align:top}.cg-table td:first-child{width:24%}.cg-table td:nth-child(2){width:96px}.cg-table td:last-child{width:14%}
+.cg-table td small{display:block;color:var(--muted,#666);margin-top:4px;font-size:13px;line-height:1.45;font-weight:400}
+.cg-st{color:var(--gold,#e5b80b);letter-spacing:1px;white-space:nowrap;font-size:16px}.cg-st i{font-style:normal;color:var(--line,#ddd)}
+.cg-how{font-size:14px;color:var(--muted,#555);max-width:80ch}.cg-not{max-width:80ch}.cg-not li{margin:6px 0}.iv-h4{font-size:16px;margin:18px 0 6px}
+
+/* 2026 report content, carried into live pages (8 Dec 2026) */
+.r26-t{width:100%}
+.r26-t td{vertical-align:top}
+.r26-ol li{margin:6px 0}
+.r26-cases{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:16px}
+.r26-cases article{border-top:3px solid var(--gold,#e5b80b);padding-top:10px}
+.r26-cases h3{margin:0 0 2px;font-size:18px}
+.r26-n{margin:0 0 6px;font-size:13px;color:var(--muted,#666);font-weight:600}
+.r26-course summary small{font-weight:400;color:var(--muted,#666);margin-left:6px}
+.r26-ops h3{margin-top:18px}
+.r26-ops blockquote{margin:12px 0;padding-left:14px;border-left:3px solid var(--gold,#e5b80b)}
+.r26-ops cite{display:block;font-size:13px;color:var(--muted,#666);font-style:normal}
+
 /* home-find */
 .hf-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:22px}
 .hf-card{background:var(--card);border:1px solid var(--rule);border-top:4px solid var(--navy);border-radius:10px;padding:18px 18px 16px;display:flex;flex-direction:column}
@@ -794,9 +814,3 @@ main table thead th{border-radius:0!important}
 .hp-pic{display:block;width:100%;border-radius:10px;overflow:hidden;margin-bottom:16px}
 .hp-pic img{display:block;width:100%;height:150px;object-fit:cover}
 /* /home-find */
-/* concept gaps, scored live (8 Dec 2026) */
-#concept-gaps .op-txt{max-width:none}
-.cg-table{width:100%}.cg-table td{vertical-align:top}.cg-table td:first-child{width:24%}.cg-table td:nth-child(2){width:96px}.cg-table td:last-child{width:14%}
-.cg-table td small{display:block;color:var(--muted,#666);margin-top:4px;font-size:13px;line-height:1.45;font-weight:400}
-.cg-st{color:var(--gold,#e5b80b);letter-spacing:1px;white-space:nowrap;font-size:16px}.cg-st i{font-style:normal;color:var(--line,#ddd)}
-.cg-how{font-size:14px;color:var(--muted,#555);max-width:80ch}.cg-not{max-width:80ch}.cg-not li{margin:6px 0}.iv-h4{font-size:16px;margin:18px 0 6px}

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Account playbook for Dunns Food & Drinks (partner only, behind sign-in): /partner/playbook.
+"""Account playbook for partners (partner only, behind sign-in): /partner/playbook.
 
 Turns the rep sheet (partner/sell-data.js, tools/build_accounts.py) into a plan for each part of the sponsor:
 account tiers, six sales plays with named target venues and a talk track built on Dream Menu evidence, new openings
@@ -304,15 +304,15 @@ cat = who('Category and buying', 'Category managers, buyers and supply planning'
     ('Add noodles and soup.', f'Noodles are on {pct1(menus("Main", "Noodles and ramen"))} of menus against {pct1(noodle["pct"])} of dream mains; soup is the number 2 starter since April. Both are simple to stock.'),
 ])
 mkt = who('Marketing and partnerships', 'Brand, trade marketing and customer events', [
-    ('Put the sponsorship to work.', 'State of the Menu carries the Dunns name every quarter. Send it to every Tier A and B account with the rep&rsquo;s name on it.'),
+    ('Put the sponsorship to work.', 'State of the Menu is published every quarter. Send it to every Tier A and B account with the rep&rsquo;s name on it.'),
     ('Run a &ldquo;famous dessert&rdquo; campaign.', 'Back five accounts to make one dessert their own: photography, a social post and a window sticker. Report the venues guests name for dessert next quarter.'),
-    ('Use the Popular Venue stickers as a door-opener.', 'Venues guests name are proud of it. A Dunns-branded sticker is a reason to visit a prospect.'),
+    ('Use the Popular Venue stickers as a door-opener.', 'Venues guests name are proud of it. A branded sticker is a reason to visit a prospect.'),
     ('Ask the panel a question.', 'Up to two commissioned questions a quarter. Suggested for Q1 2027: what guests would pay for a better dessert, and which drinks they would swap a cocktail for.'),
 ])
 strat = who('Strategy and leadership', 'Directors, commercial strategy and finance', [
     ('Grow in the two cities.', f'Glasgow and Edinburgh hold most of the demand Dream Menu can read and are holding up while towns shrink (NIQ). Weight new-business targets to them.'),
     ('Win openings, protect the named.', f'Britain lost 977 licensed venues in the year to September 2026, but 2,191 opened in the third quarter alone (NIQ). Each opening is an account to win in its first 90 days; the venues guests name are the safer accounts to grow.'),
-    ('Sell value, not discount.', f'{rising} of {sup_n} operators in the Look Ahead survey see supplier prices rising and {LKp.get("Food input costs", 0)} of {LK["n"]} name food input costs as a pressure. Dunns wins by showing which lines carry demand, so cuts fall elsewhere.'),
+    ('Sell value, not discount.', f'{rising} of {sup_n} operators in the Look Ahead survey see supplier prices rising and {LKp.get("Food input costs", 0)} of {LK["n"]} name food input costs as a pressure. A supplier wins by showing which lines carry demand, so cuts fall elsewhere.'),
     ('Build a category story the market cannot copy.', f'Desserts, seafood starters and the bar shift are three demand stories backed by {fmt(P["n_all"])} interviews and {AU["n"]} menus. Own them in trade press and at customer events.'),
 ])
 chefs = who('Development chefs and menu support', 'Customer development chefs and menu engineering', [
@@ -342,18 +342,18 @@ secs = [('summary', 'In brief'), ('tiers', 'Who to call'), ('plays', 'Six sales 
 toc = '<nav class="cs-toc" aria-label="Contents"><b>Contents</b><ol>' + ''.join(f'<li><a href="#{i}"><span>{n + 1:02d}</span>{esc(t)}</a></li>' for n, (i, t) in enumerate(secs)) + '</ol></nav>'
 sec = lambda i, n, kick, h2, lede, body: f'<section id="{i}"><p class="cs-kicker">{n:02d} · {kick}</p><h2>{h2}</h2><p class="cs-lede">{lede}</p>{body}</section>'
 msgs = [
-    (str(TIER_N['A']), 'Tier A accounts', 'Start with the venues guests name most', f'{TIER_N["A"]} venues carry the most proven demand for Dunns ranges: steak houses, seafood restaurants and the best-known names in both cities.'),
+    (str(TIER_N['A']), 'Tier A accounts', 'Start with the venues guests name most', f'{TIER_N["A"]} venues carry the most proven demand for supplier ranges: steak houses, seafood restaurants and the best-known names in both cities.'),
     ('6', 'sales plays', 'Each with a list, a reason and a line to open with', 'Seafood starters, the grill, the dessert programme, pasta and noodles, sides, and the bar.'),
     (str(len(leads)), 'new venues to prospect', 'Win openings in their first 90 days', f'{lead_mk["Glasgow"]} in Glasgow and {lead_mk["Edinburgh"]} in Edinburgh registered in the last year and are not yet inspected.'),
     (str(len(prot)), 'accounts to protect', 'Retention calls before a competitor makes them', 'Venues guests name for dishes that are falling: offer the replacement first.'),
 ]
 msgs_html = ''.join(f'<li><span class="n">{esc(n)}<small>{esc(u)}</small></span><h3>{h}</h3><p>{t}</p></li>' for n, u, h, t in msgs)
 summary = (f'<section id="summary"><p class="cs-kicker">01 · In brief</p><h2>Sell what guests already name</h2>'
-           f'<div class="cs-answer"><small>In one sentence</small><p>Dream Menu shows which Scottish venues guests name and for which dishes; Dunns wins by calling those venues with the dish they are already known for, '
+           f'<div class="cs-answer"><small>In one sentence</small><p>Dream Menu shows which Scottish venues guests name and for which dishes; A supplier wins by calling those venues with the dish they are already known for, '
            f'then selling the plate around it, while the dessert list, the seafood starter and the bar shift give every rep a reason to call this quarter.</p></div><ul class="cs-msgs">{msgs_html}</ul></section>')
 body = (summary
         + sec('tiers', 2, 'Who to call', 'The accounts with the most proven demand',
-              f'Every Scottish venue guests name at least twice and for a dish worth backing: {len(V)} venues, scored by how often guests name them for dishes in Dunns ranges.',
+              f'Every Scottish venue guests name at least twice and for a dish worth backing: {len(V)} venues, scored by how often guests name them for dishes in supplier ranges.',
               f'{e_tiers}{e_pools}<h3 class="pb-h3">The top 20 accounts</h3><p class="pb-p">Ranked by demand score across all ranges. The lead range is where the venue is strongest; open with the dish guests name there.</p>{top_table}'
               + sowhat('sales leadership', 'Tier A is short enough for every venue to have a named rep and a plan. Check the status column: a venue marked &ldquo;check it is trading&rdquo; may have closed or renamed.'))
         + sec('plays', 3, 'Six sales plays', 'A reason to call, a dish to open with, a range to sell',
@@ -365,28 +365,28 @@ body = (summary
         + sec('protect', 5, 'Accounts to protect', 'Venues named for dishes that are falling',
               f'{len(prot)} venues on the rep sheet are named for a dish that is falling clearly or sits in a food group that is shrinking. These are the accounts a competitor could take with a menu refresh.',
               f'{prot_table}' + sowhat('account managers', 'Bring the replacement before the menu changes: proper chips for skinny fries, a lighter dessert for a heavy chocolate one, a whisky or lager serve for a cocktail that is no longer moving.'))
-        + sec('stakeholders', 6, 'Recommendations by team', 'What each part of Dunns can do with this',
+        + sec('stakeholders', 6, 'Recommendations by team', 'What each team can do with this',
               'The same evidence, put to work by six teams.', f'<div class="pb-whos">{reps}{lead}{cat}{mkt}{strat}{chefs}</div>')
         + sec('objections', 7, 'Handling objections', 'What the operator says, and what the data says',
               'The five objections reps will hear most, with the Dream Menu figure that answers each.', obj_tbl)
         + sec('plan', 8, 'The first 90 days', 'A plan for the rest of the partnership term', 'Built to finish before the Q1 2027 review.', plan_tbl)
         + sec('measures', 9, 'What to measure', 'Six measures that show the plays are working',
-              'Set baselines in the first fortnight from Dunns&rsquo; own sales data; Dream Menu refreshes the venue lists every Monday.', kpi_tbl)
+              'Set baselines in the first fortnight from the partner&rsquo;s own sales data; Dream Menu refreshes the venue lists every Monday.', kpi_tbl)
         + sec('method', 10, 'How it is built', 'Proven demand, not who supplies it today',
               'Read every list as where guests say the dish is good, not as a picture of anyone&rsquo;s current supply.',
               f'<div class="prose"><p>{esc(S["how"])} Tiers rank venues by the total across ranges. Plays group ranges into the six conversations above. '
               f'The dessert gap list compares each venue&rsquo;s published dessert list, read in November 2026, with the three desserts guests name most. New openings come from the Food Standards Agency food hygiene register; status lines add the latest hygiene result and, for Glasgow, licensed capacity. '
               f'Cost watch lines are outside sources, named where they appear. Source: {SRC}; {AU["n"]} published menus; {LK["n"]} operators in the 2026 Look Ahead survey.</p>'
-              f'<p>Confidential: licensed to Dunns Food &amp; Drinks for internal use under the partnership terms. Please do not share outside Dunns. <a href="/partner/accounts">Rep sheet</a> · <a href="/quarterly#partner">Partner briefing</a> · <a href="/quarterly">State of the Menu</a></p></div>'))
+              f'<p>Confidential: licensed to the partner for internal use under the partnership terms. Please do not share outside your organisation. <a href="/partner/accounts">Rep sheet</a> · <a href="/quarterly">State of the Menu</a></p></div>'))
 
-cover = (f'<div class="cs-strip"><div class="wrap"><b>Confidential.</b> Licensed to Dunns Food &amp; Drinks for internal sales, buying, marketing and strategic use under the partnership terms. Data to {LAST_H}; venue lists refresh every Monday. <a href="/logout">Sign out</a></div></div>'
-         f'<section class="cs-cover"><div class="wrap"><div class="cs-series"><span class="no">Partner</span><span>Dream Menu · Account playbook · Dunns Food &amp; Drinks</span></div>'
-         f'<h1>Who to call, <em>and what to say</em></h1><p class="cs-stand">Target venues, six sales plays and recommendations for every team at Dunns, built from {fmt(P["n_all"])} Dream Menu interviews, {AU["n"]} published menus and the food hygiene register.</p>'
-         f'<dl class="cs-meta"><div><dt>Written for</dt><dd>Dunns sales, category, marketing, strategy and development chefs</dd></div><div><dt>The question</dt><dd>Which venues should Dunns call this quarter, and with what?</dd></div>'
+cover = (f'<div class="cs-strip"><div class="wrap"><b>Confidential.</b> Licensed to Dream Menu partners for internal sales, buying, marketing and strategic use under the partnership terms. Data to {LAST_H}; venue lists refresh every Monday. <a href="/logout">Sign out</a></div></div>'
+         f'<section class="cs-cover"><div class="wrap"><div class="cs-series"><span class="no">Partner</span><span>Dream Menu · Account playbook for partners</span></div>'
+         f'<h1>Who to call, <em>and what to say</em></h1><p class="cs-stand">Target venues, six sales plays and recommendations for every team at a supplier or wholesaler, built from {fmt(P["n_all"])} Dream Menu interviews, {AU["n"]} published menus and the food hygiene register.</p>'
+         f'<dl class="cs-meta"><div><dt>Written for</dt><dd>Sales, category, marketing, strategy and development chefs</dd></div><div><dt>The question</dt><dd>Which venues should a supplier call this quarter, and with what?</dd></div>'
          f'<div><dt>Evidence</dt><dd>{len(V)} venues scored, {len(leads)} openings, {AU["n"]} menus</dd></div><div><dt>Updated</dt><dd>{dt.date.today().strftime("%-d %B %Y")}</dd></div></dl>'
          f'<div class="cs-kpis"><div class=cs-kpi><b>{len(V)}</b><span>venues scored</span></div><div class=cs-kpi><b>{TIER_N["A"]}</b><span>Tier A accounts</span></div><div class=cs-kpi><b>6</b><span>sales plays</span></div>'
          f'<div class=cs-kpi><b>{len(leads)}</b><span>openings to prospect</span></div><div class=cs-kpi><b>{len(prot)}</b><span>accounts to protect</span></div></div>'
-         f'<div class="cs-actions"><a class="cs-btn" href="/partner/accounts">Open the rep sheet</a><a class="cs-btn" href="/quarterly#partner">Partner briefing</a></div></div></section>')
+         f'<div class="cs-actions"><a class="cs-btn" href="/partner/accounts">Open the rep sheet</a><a class="cs-btn" href="/quarterly#partner">State of the Menu, for partners</a></div></div></section>')
 
 CSS = '''<style>
 .pb .pb-play{border:1px solid var(--rule);border-top:4px solid var(--gold);border-radius:6px 6px 12px 12px;padding:18px 20px 8px;margin:0 0 28px;background:var(--card)}
@@ -406,10 +406,10 @@ CSS = '''<style>
 @media(max-width:600px){.pb .pb-play{padding:14px 12px 4px}.pb .pb-t{font-size:13px}}
 </style>'''
 
-TPL = open('restaurant-mot.html', encoding='utf-8').read()
+TPL = open('tools/data/page-shell.html', encoding='utf-8').read()
 HEAD, FOOT = TPL[:TPL.find('<main>')], TPL[TPL.find('</main>') + len('</main>'):]
-TITLE = 'Account playbook for Dunns: who to call and what to say | Dream Menu'
-DESC = 'Partner only: target venues, six sales plays and recommendations for every team at Dunns Food & Drinks.'
+TITLE = 'Account playbook for partners: who to call and what to say | Dream Menu'
+DESC = 'Partner only: target venues, six sales plays and recommendations for every team at a supplier or wholesaler.'
 h = re.sub(r'<title>[^<]*</title>', f'<title>{html.escape(TITLE)}</title>', HEAD).replace(' aria-current="true"', '')
 for prop in ('name="description"', 'property="og:description"'):
     h = re.sub(r'(<meta ' + prop + r' content=")[^"]*', lambda m: m.group(1) + html.escape(DESC), h)

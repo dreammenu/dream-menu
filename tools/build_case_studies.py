@@ -129,7 +129,7 @@ def nice(a):
 
 
 # ------------------------------------------------------------------ page shell
-TPL = open('restaurant-mot.html', encoding='utf-8').read()
+TPL = open('tools/data/page-shell.html', encoding='utf-8').read()
 HEAD, FOOT = TPL[:TPL.find('<main>')], TPL[TPL.find('</main>') + len('</main>'):]
 HEAD = HEAD.replace('<link rel="stylesheet" href="/brand.css">', '<link rel="stylesheet" href="/brand.css">\n<link rel="stylesheet" href="/case.css"><script src="/case.js" defer></script>')
 
@@ -160,7 +160,7 @@ META = {
     'glasgow-edinburgh': dict(no=2, kind='Market-entry read', plain='Two cities, two appetites'),
     'seafood': dict(no=3, kind='Category deep-dive', plain="Scotland's fish and shellfish appetite"),
     'dessert': dict(no=4, kind='Category deep-dive', plain='The last spend: dessert'),
-    'drinks': dict(no=5, kind='Category deep-dive', plain='What Scotland drinks with dinner'),
+    'drinks': dict(no=5, kind='Category deep-dive', plain='What guests drink with dinner'),
     'trend-fatigue': dict(no=6, kind='Trend tracker', plain='Trend fatigue'),
     'neighbourhoods': dict(no=7, kind='Location read', plain='Where Glasgow eats'),
     'guests-and-critics': dict(no=8, kind='Reputation study', plain='Guests and critics'),
@@ -267,7 +267,7 @@ def r_night_out():
                 f'Dream Menu model; overspend from {L("https://confidentials.com/body/boozy-brits-spend-6500-a-year-on-nights-out", "Confidentials")} (78% of 18 to 35s go over budget)',
                 (['Night', 'Plan for', 'With 20% buffer'], [['The catch-up', '£40', '£48'], ['The classic Saturday', '£75', '£90'], ['The big night', '£150', '£180']]))
            + '<div class="prose"><p><b>What each night includes.</b> The catch-up: two cans at home, four pints at about £5.20, a chippy, bus in and night bus home. The classic Saturday: two courses with service, five drinks mixing pints, wine and a cocktail, bus in and half a £16 to £20 taxi. The big night: a pre-dinner cocktail, dinner with shared wine, four drinks across a cocktail bar and club, £10 entry, a late bite and a solo taxi.</p></div>'
-           + sowhat('Dunns', 'Drink and the optional extras decide the bill. That is where venues are losing spend, and where a supplier can help them keep it.'))
+           + sowhat('suppliers', 'Drink and the optional extras decide the bill. That is where venues are losing spend, and where a supplier can help them keep it.'))
     ch2 = ('<div class="prose"><p>A night out costs around a third more than it did in 2022. Glasgow remains one of the better-value big cities in the UK, which is a selling point for its venues but also caps how much of the cost stack they can pass on before losing their value reputation.</p></div>'
            + ex('Glasgow pours one of the cheapest pints of Guinness in the UK', 'Average price of a pint of Guinness, March 2026.',
                 hbar([('Glasgow', 4.93), ('UK average', 5.41), ('London', 6.87)], on={'Glasgow'}, dec=2, pre='£'),
@@ -306,13 +306,13 @@ def r_night_out():
     _sea = (P['trends']['s'].get('seafood') or {}).get('Shellfish and squid', {'n': 0})
     _bin, _gp = P['extra']['bin'], dict(P['extra']['guilty'])
     _pizza = _gp.get('Takeaway pizza', 0) + _gp.get("Domino's", 0)
-    ch5 = (f'<div class="prose"><p>Two datasets sit behind this section: all {fmt(P["n_all"])} community interviews to {LAST_H} and the operator survey from April 2026, as published in the Dream Menu Hospitality Intelligence Report 2026. All mentions are unprompted.</p></div>'
+    ch5 = (f'<div class="prose"><p>Two datasets sit behind this section: all {fmt(P["n_all"])} community interviews to {LAST_H} and the Dream Menu operator survey of April to May 2026. All mentions are unprompted.</p></div>'
            + '<div class="ex-pair"><div>' + ex(f'{_drk[0][0]} is the most-named dream drink, and classic cocktails outrank beer', f'Dream-drink mentions, {fmt(_dn)} answers.',
                 hbar(_drk, on={_drk[0][0]}),
                 'Dream Menu interviews', (['Drink', 'Mentions'], [[a, b] for a, b in _drk])) + '</div><div>'
            + ex('Food costs top the pressures; drink costs trail', 'Share of operators naming each pressure, April 2026.',
                 hbar(pressures, on={'Food input costs'}, alt={'Drink input costs'}, unit='%'),
-                'Dream Menu 2026 operator survey, as published in the 2026 report', (['Pressure', 'Share'], [[a, f'{b}%'] for a, b in pressures])) + '</div></div>'
+                'Dream Menu operator survey, April to May 2026', (['Pressure', 'Share'], [[a, f'{b}%'] for a, b in pressures])) + '</div></div>'
            + '<ul class="prose">' + ''.join(f'<li style="margin-bottom:8px">{x}</li>' for x in [
                f'<b>Classic cocktails carry the premium end of the bill.</b> Margaritas ({_dc.get("Margarita", 0)}) and martinis ({_dc.get("Martini", 0)}) together ({_cls}) outrank lager, beer and stout ({_beer}), and these are the £10 to £13.50 drinks in the price grid.',
                f'<b>No and low is no longer the cheap option.</b> Irn-Bru beats Coca-Cola {_cb["Irn Bru"]} to {_cb["Coca Cola"]}, and at £3.80 a time in town a soft round costs real money.',
@@ -323,7 +323,7 @@ def r_night_out():
     recs = [
         ('Lead sales calls with a "save the last spend" range', 'Ready-to-plate desserts in the most-named formats (ice cream 221, sticky toffee pudding 122, tiramisu 120) and batch-friendly cocktail serves: the two lines guests cut first.', 'High', 'Low', 'Quarter 1'),
         ('Launch a "Glasgow classics" bar pack', 'Tequila, gin, vermouth, citrus and premium mixers with a costed menu at a £10 to £11 sell price. Margarita 66 and martini 64 against beer 116.', 'High', 'Low', 'Quarter 1'),
-        ('Co-publish a quarterly Glasgow Night Out Index', 'A fixed basket (pint, wine, cocktail, soft drink, casual main, late bite, taxi home) in the Dunns-sponsored quarterly report: a repeatable headline for the press and the sales team.', 'High', 'Medium', 'Quarter 1'),
+        ('Co-publish a quarterly Glasgow Night Out Index', 'A fixed basket (pint, wine, cocktail, soft drink, casual main, late bite, taxi home) in the quarterly report: a repeatable headline for the press and the sales team.', 'High', 'Medium', 'Quarter 1'),
         ('Price soft drinks and no/low as margin lines', 'Premium soft drinks, Scottish mixers and alcohol-free pints with a menu template at £3.50 to £4.50. Soft drinks are the most-named dream drink.', 'Medium', 'Low', 'Quarter 1'),
         ('Build costed £22 and £30 set-menu kits', 'Around the most-named dishes (steak 251, seafood starters 303, chips 240). Set price points are what operators say convert cautious diners.', 'High', 'Medium', 'Quarter 2'),
         ('Offer one-quarter price holds on core lines', '87% of operators report supplier prices rising and 46% have changed or renegotiated suppliers in six months: a retention risk and an opening.', 'Medium', 'High', 'Quarter 2'),
@@ -333,7 +333,7 @@ def r_night_out():
         title='The cost of a <em>night out</em> in Glasgow',
         desc='What food, drink and transport cost on a Glasgow night out in 2026, how to budget for one, and what it means for a food and drink distributor.',
         stand='What food, drink and transport cost on a Glasgow night out in 2026, how to budget for one, and where a food and drink distributor can help venues keep the spend that guests are cutting.',
-        client='Dunns Food & Drinks', question='What does a night out cost, and where is the spend being lost?', evidence='Published price benchmarks, Dream Menu 2026 report, operator survey',
+        client='A foodservice wholesaler', question='What does a night out cost, and where is the spend being lost?', evidence='Published price benchmarks, Dream Menu interviews, operator survey',
         kpis=[('£74', 'a typical night out, per head'), ('£34', 'of it on drink, the most elastic line'), ('£2', 'the cheapest way home, under one soft drink'), ('72%', 'of operators see spend per head flat or falling')],
         answer='Glasgow is still good value at about £74 a head, but guests are trading down inside the bill, so the prize for a distributor is helping venues keep the dessert, the last drink and the soft round.',
         msgs=[('£74', 'a head', 'A typical night, split three ways', 'About £30 food, £34 drink and £10 transport. A low-key night is £40 and a celebration £150 or more; add 20% because most people overspend.'),
@@ -344,13 +344,13 @@ def r_night_out():
                   ('drink', 'Food and drink', 'Drink is the biggest and most elastic line', 'Where the money goes behind the bar and on the plate.', ch3),
                   ('transport', 'Transport', 'Getting home is cheap; getting home late is hard', 'A £2 night bus and a £20 solo taxi can sit either side of the same evening.', ch4),
                   ('dream-menu', 'What Dream Menu adds', 'Guests are trading down inside the bill, not staying in', f'What {fmt(P["n_all"])} interviews and the operator survey say about where the money still goes.', ch5)],
-        recs=recs, recs_lede='Seven ideas for Dunns, each linking a cost-of-night-out finding to a product, a sales conversation or joint content. Start with the four quick wins in the first quarter.',
+        recs=recs, recs_lede='Seven ideas for a wholesaler, each linking a cost-of-night-out finding to a product, a sales conversation or joint content. Start with the four quick wins in the first quarter.',
         watch=[('Rates and wage costs', 'If the 2026/27 rates rise reaches bar prices faster than expected, the night-out total moves above £80 and the set-menu kits become more urgent.'),
                ('The £2 bus cap', 'The cap is why transport got cheaper. If it ends or narrows, the taxi line grows again and late spend suffers.'),
                ('Spend per head', 'A second operator survey showing spend per head recovering would shift the focus from protecting spend to growing it.'),
                ('Cocktail share', 'Cocktails are losing share of dream drinks (see No. 05). If that continues, weight the bar pack towards whisky and lager.')],
-        method_stats=[(fmt(P['n_all']), 'Dream Menu interviews'), ('54', 'operators in the 2026 report'), ('20+', 'published price sources'), ('3', 'modelled nights out')],
-        method='<p>Glasgow price grids and personas are modelled, indicative figures, not a venue price survey. They start from published national and city benchmarks and apply typical Scottish venue-tier mark-ups. Dream Menu figures are exact counts from the 2026 report; the live archive now holds ' + f0(N_ALL) + ' interviews, which the other reports in the series use.</p>',
+        method_stats=[(fmt(P['n_all']), 'Dream Menu interviews'), ('54', 'operators surveyed, April to May 2026'), ('20+', 'published price sources'), ('3', 'modelled nights out')],
+        method='<p>Glasgow price grids and personas are modelled, indicative figures, not a venue price survey. They start from published national and city benchmarks and apply typical Scottish venue-tier mark-ups. Dream Menu figures are exact counts from the October 2026 extract; the live archive now holds ' + f0(N_ALL) + ' interviews, which the other reports in the series use.</p>',
         sources='<p><b>Sources:</b> ' + ', '.join([L(NIQ, 'NielsenIQ'), L('https://www.morningadvertiser.co.uk/Article/2026/05/21/average-pint-price-rises-33-to-534-the-morning-advertiser-finds/', 'Morning Advertiser'), L('https://www.thedrinksbusiness.com/2026/03/guinness-prices-rise-across-the-uk/', 'The Drinks Business'), L('https://www.finder.com/uk/drinking-statistics', 'Finder'), L('https://www.thinkmoney.co.uk/blog/pints-up-33percent-to-pound534-as-pound10-pints-arrive-in-london-what-it-means-fo/', 'thinkmoney'), L('https://www.expatica.com/uk/cost-of-living/glasgow/', 'Expatica (Numbeo)'), L('https://expatistan.com/cost-of-living/comparison/sofia/glasgow', 'Expatistan'), L('https://cater.affino.com/news/scottish-pubs-to-be-hit-with-staggering-increases-to-business-rates', 'UKHospitality Scotland via Cater'), L('https://www.thespiritsbusiness.com/2023/12/young-adults-avoid-booze-on-nights-out/', 'The Spirits Business'), L('https://thinkmoney.co.uk/blog/a-night-in-numbers-how-to-budget-on-nights-out', 'thinkmoney budgeting'), L('https://confidentials.com/body/boozy-brits-spend-6500-a-year-on-nights-out', 'Confidentials'), L('https://www.firstbus.co.uk/greater-glasgow/tickets/ps2-fare-cap', 'First Bus'), L('https://prod.news.stv.tv/west-central/glasgow-taxi-fares-increase-proposed-as-drivers-call-for-higher-night-charges', 'STV'), L('https://www.timeout.com/uk/news/the-major-british-rail-operator-that-has-axed-all-peak-time-fares-090225', 'Time Out')]) + '.</p>',
         card=('£74', 'a typical Glasgow night out, per head'),
         blurb='What food, drink and transport cost on a Glasgow night out, how to budget for one, and where a distributor can help venues keep the spend.'))
@@ -616,18 +616,20 @@ def r_fatigue():
               hbar([(n, v) for n, v in BIN[:10]], on=hype), f'{DM_SRC}; "bin it" question', (['Trend', 'Mentions', 'Hype-led?'], [[n, v, 'Yes' if n in hype else 'No'] for n, v in BIN[:10]]))
            + sowhat('a menu team', f'{pc(hype_n, all_n)}% of the top ten "bin it" mentions are about hype: viral flavours, filming food and gimmick plating. The fatigue is with the performance, not with any one ingredient.'))
     sides = [(g['c'], g['early'], g['late']) for g in d_t['groups'][:8]] + [(it['l'], it['early'], it['late']) for it in (sk, lf, mc, gr)]
-    ch2 = (ex('The side order is moving from chips to greens', 'Share of dream sides, early against recent.',
+    chf = item('d', 'Chips and fries')
+    _t2 = ('Chips and fries are losing ground; no single side has taken the space yet' if chf['sig'] else 'The side order is shifting, but not yet beyond chance')
+    ch2 = (ex(_t2, 'Share of dream sides, early against recent, weighted to the same respondent mix.',
               dumbbell(sides, sig=sig), f'{DM_SRC}. Clear move: p < 0.05', (['Side', EARLY, RECENT, 'Change', 'Clear?'], [[a, f'{b}%', f'{c}%', pts(c - b), 'Yes' if a in sig else 'No'] for a, b, c in sides]))
            + ex('Potato sides by quarter, against vegetables and Mediterranean sides', 'Share of dream sides each quarter, on one scale. Faded points have fewer than 100 answers.',
                 small_multiples([('Potatoes and fries', pot['share'], 'k2'), ('Vegetables and salad', veg['share'], 'k1'), ('Mediterranean sides', med['share'], 'k1')], Q, faded=faded('d')),
                 DM_SRC, (['Quarter'] + Q, [[n] + [f'{v}%' for v in it['share']] for n, it in (('Potatoes and fries', pot), ('Vegetables and salad', veg), ('Mediterranean sides', med))]))
-           + sowhat('a menu team', f'Loaded fries fell from {f1(lf["early"])}% to {f1(lf["late"])}% and potato sides lost {abs(pot["move"]):.1f} points overall. Greens, salads and mezze-style sides took the space.'))
+           + sowhat('a menu team', f'Chips and fries went from {f1(chf["early"])}% to {f1(chf["late"])}% of dream sides, {clear(chf)}. Vegetable and salad sides went from {f1(veg["early"])}% to {f1(veg["late"])}% and Mediterranean sides from {f1(med["early"])}% to {f1(med["late"])}%, {clear(veg, "a clear move", "neither yet a clear move")}. The space is opening; what fills it is still open.'))
     ch3 = (ex('Comfort food is not going anywhere', 'Guilty pleasures guests admit to, mentions.',
               hbar([(n, v) for n, v in GUILTY[:10]], on={GUILTY[0][0]}), f'{DM_SRC}; guilty pleasure question', (['Guilty pleasure', 'Mentions'], [[n, v] for n, v in GUILTY[:10]]))
            + pull('Loaded fries are stupid unless you\'ve made them yourself at 3am.', 'Dream Menu guest, October 2026')
            + sowhat('venues', 'Guests want honest comfort, not comfort dressed up for the camera. A well-made classic does not need a twist.'))
     recs = [('Drop the viral special', 'Put the effort into a dish people come back for. Hype-led trends dominate the "bin it" list.', 'High', 'Low', 'Next menu change'),
-            ('Make greens and salads as considered as the chips', f'Vegetable and salad sides rose from {f1(veg["early"])}% to {f1(veg["late"])}%{"; green vegetables clearly up" if gr["sig"] else ", green vegetables up too"}.', 'High', 'Low', 'Next menu change'),
+            ('Make greens and salads as considered as the chips', f'Vegetable and salad sides went from {f1(veg["early"])}% to {f1(veg["late"])}%, {clear(veg)}, while chips and fries {clear(chf, "clearly fell", "eased")}.', 'High' if veg['sig'] else 'Medium', 'Low', 'Next menu change'),
             ('Add a Mediterranean or mezze-style side', f'From {f1(med["early"])}% to {f1(med["late"])}% of dream sides{", a clear move" if med["sig"] else ", rising but not yet beyond chance"}.', 'Medium', 'Low', 'Next quarter'),
             ('Keep one loaded item at most', f'Loaded fries fell from {f1(lf["early"])}% to {f1(lf["late"])}%; loaded and dirty food draws {dict(BIN).get("Loaded and dirty food", 0)} "bin it" mentions.', 'Medium', 'Low', 'Now'),
             ('Explain small plates clearly', f'Small plates appear in the "bin it" list ({dict(BIN).get("Small plates", 0)}). If that is the format, be clear on portions and price.', 'Low', 'Low', 'Now')]
@@ -641,7 +643,7 @@ def r_fatigue():
               (pts(pot['move']), 'pts', 'Chips are giving way', f'Potato sides fell from {f1(pot["early"])}% to {f1(pot["late"])}% of dream sides, {clear(pot)}; chips and fries alone fell from {f1(item("d", "Chips and fries")["early"])}% to {f1(item("d", "Chips and fries")["late"])}%, {clear(item("d", "Chips and fries"))}.'),
               (str(GUILTY[0][1]), 'mentions', 'Comfort holds', f'{GUILTY[0][0]} tops the guilty pleasures, with pasta and noodles close behind.')],
         chapters=[('bin', 'What guests want gone', 'Guests are tired of food made for the camera', 'Unprompted answers to "Do you have a food trend you wish would quietly disappear?"', ch1),
-                  ('sides', 'What replaces it', 'The side order is moving from chips to greens', 'What guests actually choose, early against recent.', ch2),
+                  ('sides', 'What replaces it', _t2, 'What guests actually choose, early against recent.', ch2),
                   ('comfort', 'What stays', 'Comfort food is not going anywhere', 'The guilty pleasures guests admit to.', ch3)],
         recs=recs,
         watch=[('The next viral flavour', 'Hype cycles are short. A new entry climbing the "bin it" list within two quarters of peaking would confirm the pattern.'),
@@ -977,7 +979,7 @@ def r_confidence():
             ('Run the pulse every quarter', 'One survey is a snapshot. A quarterly pulse turns it into an early-warning system for lenders and councils.', 'Medium', 'Low', 'Quarterly')]
     return render(dict(slug='operator-confidence', ex=ex, status='sample', aud='public investor supplier', **META['operator-confidence'],
         title='The confidence <em>gap</em>', desc='A pulse of Scottish hospitality operators: trading, predictability, confidence, the pressures they face and the support they want.',
-        stand='Scottish operators back their own businesses but not the sector around them, and almost none can see beyond the next quarter. A sector pulse from the 2026 Look Ahead survey.',
+        stand='Operators back their own businesses but not the sector around them, and almost none can see beyond the next quarter. A sector pulse from the 2026 Look Ahead survey.',
         client='A lender, local authority or trade body', question='How are operators really doing, and what support would help most?', evidence=f'{n} Scottish operators, 2 April to 3 May 2026',
         kpis=[(f'{mean(c3):.1f}', 'confidence in own business, next 3 months (of 10)'), (f'{neg_call} of {sum(call.values())}', 'call the local sector mixed or deteriorating'), (f'{mean(pr):.1f}', 'predictability of the next 3 months (of 10)'), (f'{look["support"][0][1]} of {n}', 'want rates relief')],
         answer='Operators are confident in themselves but not in the sector, and almost none can see beyond a quarter, so the most useful support smooths a bad quarter: rates relief, bridging finance and footfall, aimed first at small businesses.',
@@ -993,7 +995,7 @@ def r_confidence():
                ('Closures', f'"More closures nearby" is the most-seen warning signal ({dict(look["signals"]).get("More closures nearby", 0)} of {n}). Track closures by area.'),
                ('Sample mix', f'Micro and small businesses are {len(bysize[sizes[0]]) + len(bysize[sizes[1]])} of {n} answers: a fair picture of Scottish hospitality, thin for larger operators.')],
         method_stats=[(str(n), 'operators'), (str(len(bysize[sizes[0]])), 'micro businesses'), (str(len(bysize[sizes[1]])), 'small businesses'), ('5', 'weeks of fieldwork')],
-        method='<p>The 2026 Look Ahead survey ran 2 April to 3 May 2026. Respondents were owners, chefs, managers and suppliers across cafés, restaurants, hotels, bars, street food and catering. Scores are 1 to 10. Several questions allowed more than one answer. Figures here are recomputed from the anonymised scores, so they can differ by one or two from the 2026 report, which used an earlier extract.</p>',
+        method='<p>The 2026 Look Ahead survey ran 2 April to 3 May 2026. Respondents were owners, chefs, managers and suppliers across cafés, restaurants, hotels, bars, street food and catering. Scores are 1 to 10. Several questions allowed more than one answer. Figures here are recomputed from the anonymised scores, so they can differ by one or two from earlier figures, which used an earlier extract.</p>',
         card=(f'{neg_call} of {sum(call.values())}', 'operators call their local sector mixed or deteriorating'),
         blurb='Trading, predictability and confidence from Scottish operators, the pressures they face and the support they want.'))
 
@@ -1294,7 +1296,7 @@ def r_forces():
     mx_ = matrix([(n, t, imp[n], unc[n]) for n, t, *_ in F], xl=('More certain', 'Less certain'), yl=('Lower impact', 'Higher impact'),
                  q=('Prepare scenarios', 'Plan for it', 'Track it', 'Wildcards'))
     when = [(f'{n:02d}. {t}', 'k1' if d == 'up' else 'k2' if d == 'down' else 'k3', a, b, hz) for (n, t, s, sl, body, hz, d), (a, b) in zip(F, [(2027, 2031), (2025, 2031), (2025.5, 2028.5), (2025, 2029.5), (2026.56, 2031), (2025.75, 2029), (2026, 2031), (2025.5, 2027.5), (2026.5, 2030.5), (2026, 2029.5)])]
-    ch2 = (ex('Four forces are both big and near-certain: plan for them now', 'Each force placed by our view of its impact on Scottish hospitality and how certain it is.', mx_,
+    ch2 = (ex('Four forces are both big and near-certain: plan for them now', 'Each force placed by our view of its impact on hospitality and how certain it is.', mx_,
               'Dream Menu assessment', (['Force', 'Impact (0 to 1)', 'Uncertainty (0 to 1)'], [[t, imp[n], unc[n]] for n, t, *_ in F]))
            + ex('When each force bites', 'Bars show when each force is strongest. Indigo: growing; amber: shrinking demand or margin; teal: reshaping. The dotted line is today.',
                 roadmap(when, 2025, 2031, now=2026.83), 'Dream Menu assessment from the sources cited on each force', (['Force', 'From', 'To'], [[a, ym(s), ym(e)] for a, _, s, e, _ in when])))
@@ -1327,7 +1329,7 @@ def r_forces():
     return render(dict(slug='ten-forces', ex=ex, status='sample', aud='forecast venue supplier investor public', **META['ten-forces'],
         title='Ten forces <em>to 2031</em>', desc='The ten long-term forces that will reshape eating out in Scotland to 2031, with evidence, timing, impact and what to do about each.',
         stand='Weight-loss drugs, a generation drinking less, visitor levies and a menu turning to vegetables and fish: the ten forces that will reshape eating out in Scotland over the next five years, and what to do about each.',
-        client='Any business planning beyond next quarter', question='What will reshape eating out in Scotland over the next five years?', evidence=f'Six quarters of Dream Menu data, {POS["answers"]} trend answers, published research',
+        client='Any business planning beyond next quarter', question='What will reshape eating out over the next five years?', evidence=f'Six quarters of Dream Menu data, {POS["answers"]} trend answers, published research',
         kpis=[('£1bn', 'less out-of-home spend by 2031 from weight-loss drugs'), ('24%', 'of adults did not drink in 2024'), (f'{pts(sp["move"])} pts', 'spirits as a share of dream drinks'), ('£66m', 'a year from Scotland\'s two city levies')],
         answer='The next five years will reward businesses that sell less but better: smaller portions, fewer and better drinks, vegetables, fish and named provenance, paid for in part by visitors through the new levies.',
         msgs=[('4', 'forces', 'Plan for these now', 'Rising costs, a generation drinking less, provenance and visitor levies are both high-impact and near-certain.'),
@@ -1385,7 +1387,7 @@ def r_niche():
     ]
     nW = len(W)
     up = [w for w in W if w[1] <= 2]
-    ch1 = (ex(f'{nW} items on one curve: most of what is coming is still with chefs and specialists', 'Each item placed at its current stage of adoption in Scotland. Hover a chip for the evidence.',
+    ch1 = (ex(f'{nW} items on one curve: most of what is coming is still with chefs and specialists', 'Each item placed at its current stage of adoption. Hover a chip for the evidence.',
               lanes(STG, [(w[0], w[1], w[2], w[3], w[7]) for w in W]),
               f'Dream Menu assessment from {DM_SRC}, {POS["answers"]} coded trend answers, the "bin it" question and the published sources in each profile',
               (['Item', 'Stage', 'Confidence', 'Mainstream in Glasgow'], [[w[0], STG[w[1]][0], w[2], w[3]] for w in W]))
@@ -1398,7 +1400,7 @@ def r_niche():
               ledger([(a, p, n) for a, p, n in led]), f'{DM_SRC}; "bin it" answers since July 2025; "more of" answers since 13 August 2026', (['Theme', 'Want it gone', 'Want more'], [[a, n, p] for a, p, n in led]))
            + '<div class="prose"><p>Two patterns repeat. First, a trend reaches the "bin it" list within about a year of its peak: matcha and Dubai chocolate went from novelty to irritation inside 2025 and 2026. Second, what guests ask for instead is rarely another novelty. Local and seasonal food, retro classics and ferments all point the same way: real food with a story, made properly. The exception is small plates, the one trend that is both loved and loathed, which means the format is right and the execution (portion, price, pacing) is what guests are judging.</p></div>')
     rm = [(w[0], 'k1' if w[2] == 'High' else 'k3' if w[2] == 'Medium' else 'k0', w[4], w[5], f'{STG[w[1]][0]}; {w[3]}') for w in sorted(up, key=lambda w: (w[5], w[4]))]
-    ch3 = (ex('When the arrivals reach mainstream Glasgow menus', 'Bars run from first sightings in Scotland to the point we expect the item on mainstream Glasgow menus (the dot). Indigo: high confidence; teal: medium; grey: speculative. The dotted line is today.',
+    ch3 = (ex('When the arrivals reach mainstream Glasgow menus', 'Bars run from first sightings to the point we expect the item on mainstream Glasgow menus (the dot). Indigo: high confidence; teal: medium; grey: speculative. The dotted line is today.',
               roadmap(rm, 2025, 2031, now=2026.83), 'Dream Menu judgement from the evidence in each profile', (['Item', 'First sightings', 'Mainstream', 'Confidence'], [[w[0], ym(w[4]), w[3], w[2]] for w in sorted(up, key=lambda w: (w[5], w[4]))]))
            + sowhat('suppliers', 'Most arrivals take two to three years from first sightings to mainstream in Glasgow, usually by way of London and then Edinburgh. That gap is the window to develop, test and range a product before demand peaks.'))
     prof = table(['Item', 'What it is', 'The signal', 'Stage', 'Mainstream in Glasgow', 'Confidence', 'Who should act'],
@@ -1417,9 +1419,9 @@ def r_niche():
             ('Trial one Asian dessert flavour in summer 2027', 'Pandan or black sesame in ice cream or a bun, as a limited run. Cheap to test and early on the curve.', 'Medium', 'Low', 'Spring 2027'),
             ('Partner a Scottish seaweed producer', 'Early, but uniquely Scottish. A supplier who develops it now owns the story if it crosses over.', 'Low', 'Medium', '2028')]
     return render(dict(slug='edge-of-the-menu', ex=ex, status='sample', aud='forecast supplier venue', **META['edge-of-the-menu'],
-        title='The edge <em>of the menu</em>', desc=f'A watchlist of {nW} niche foods, drinks and formats that could reach Scottish menus, placed on an adoption curve with timing and confidence.',
+        title='The edge <em>of the menu</em>', desc=f'A watchlist of {nW} niche foods, drinks and formats that could reach mainstream menus, placed on an adoption curve with timing and confidence.',
         stand=f'Hojicha, pandan, seaweed, gildas and the retro revival: {nW} niche items on one adoption curve, with when we expect each on mainstream Glasgow menus, how sure we are, and which trends are already burning out.',
-        client='A food supplier or menu development team', question='Which niche items will reach Scottish menus next, and when?', evidence=f'{POS["answers"]} trend answers, "bin it" answers, six quarters of data, trade research',
+        client='A food supplier or menu development team', question='Which niche items will reach mainstream menus next, and when?', evidence=f'{POS["answers"]} trend answers, "bin it" answers, six quarters of data, trade research',
         kpis=[(str(nW), 'items on the watchlist'), (str(sum(1 for w in W if w[1] == 2)), 'crossing over now'), (str(BN.get('Matcha', 0)), 'guests want matcha gone, the top of the list'), ('2 to 3', 'years from first sighting to mainstream Glasgow')],
         answer='The next wave is real food with a story (ferments, retro classics, smaller protein-led plates, Asian dessert flavours) rather than another viral novelty, and it reaches mainstream Glasgow menus two to three years after it first appears.',
         msgs=[(str(sum(1 for w in W if w[1] == 2)), 'crossing over', 'Where to lead', 'Ferments, Korean, retro, single-dessert shops, smaller portions and regional Mexican are moving from specialists to independents now.'),
@@ -1531,7 +1533,7 @@ def r_festive():
               (['Dish', 'Rest of the year', 'Oct to Dec 2025', 'p'], [[lab[w['l']], f'{f1(w["rest"])}%', f'{f1(w["q4"])}%', f'{w["p"]:.3f}'] for w in W]))
            + '<div class="prose"><p>Dream Menu has already lived through one festive season. In the ' + f0(q4_int) + ' interviews from October to December 2025, chips and fries jumped to ' + f1(chips_w['q4']) + '% of dream sides from ' + f1(chips_w['rest']) + '% the rest of the year, the biggest seasonal swing in the archive. Haggis, neeps and tatties rose to ' + f1(hag_w['q4']) + '% of mains (' + f1(hag_w['rest']) + '% otherwise; a small number of answers, but a clear move), and fruit vanished from dream desserts (' + f1(fruit_w['q4']) + '%, against ' + f1(fruit_w['rest']) + '%). Cheesecake, crumble and mac and cheese all rose; ice cream and steak eased.</p>'
            + '<p>Turkey does not appear even in that festive quarter. When guests choose freely in winter they go for comfort and Scottish tradition, not the Christmas bird.</p></div>'
-           + sowhat('Dunns', 'Winter demand is predictable from the data: proper chips, a Scottish main, a hot pudding. Push those lines to accounts from October, not only the Christmas specials.'))
+           + sowhat('suppliers', 'Winter demand is predictable from the data: proper chips, a Scottish main, a hot pudding. Push those lines to accounts from October, not only the Christmas specials.'))
 
     # ---- 1 going out
     city = [('Manchester', 36), ('Worcester', 35), ('Glasgow', 26), ('Bolton', 22), ('UK', 4), ('London', -8)]
@@ -1571,7 +1573,7 @@ def r_festive():
                 (['Period', 'Share'], [[EARLY, f'{f1(whisky["early"])}%'], [RECENT, f'{f1(whisky["late"])}%']]))
            + '<div class="prose"><p>The outside data says the festive spend is food-led: the highest spend per head of the year came from food-led occasions, group bookings and set menus, and food held up better than drink. Guests still split the night, though. Outside December, nearly three in five pre-drink before a big night out and 37% carry on somewhere else after (NIQ). In Dream Menu, ' + f'{f1(wine)}' + '% of dream alcoholic drinks are wine or champagne, the bottles that sit on a dinner table.</p>'
            + f'<p>Three conclusions follow from the Dream Menu drinks data. Cocktails lead ({f1(alc_g["Cocktails"]["pct"])}%), so the welcome drink should be a cocktail, not only fizz. Wine and fizz ({f1(alc_g["Wine and fizz"]["pct"])}%) is the drink of the dinner table and belongs in the set price. And {f1(alc_g["Alcohol-free instead"]["pct"])}% of guests asked for their dream alcoholic drink choose something alcohol-free; with mocktails at {f1(mock["pct"])}% of dream soft drinks, a festive package with no proper alcohol-free serve leaves out about one guest in thirteen. Whisky rose from {f1(whisky["early"])}% to {f1(whisky["late"])}%, a clear move: the Hogmanay round is a whisky round.</p></div>'
-           + sowhat('Dunns', 'The best festive accounts sell the whole night under one roof: the welcome drink, the wine with dinner and a reason to stay for the next round, rather than losing guests to the bar next door after dessert.'))
+           + sowhat('suppliers', 'The best festive accounts sell the whole night under one roof: the welcome drink, the wine with dinner and a reason to stay for the next round, rather than losing guests to the bar next door after dessert.'))
 
     # ---- 3 friends or colleagues
     party = [('Corporate average, 2024 (event-agency survey)', 172), ('Tax-free limit per employee (HMRC)', 150), ('Average small business budget per employee', 108), ('Most 71% of staff would pay themselves', 50)]
@@ -1617,7 +1619,7 @@ def r_festive():
                  heat(['Dish', 'Glasgow', 'Edinburgh'], [(x, [crow[x]['cells'][GI_]['idx'], crow[x]['cells'][EI_]['idx']]) for x in city_pick], key=('Below average', 'Above average')),
                  f'{DM_SRC}; venue-linked answers by city',
                  (['Dish', 'Glasgow index', 'Edinburgh index'], [[x, crow[x]['cells'][GI_]['idx'], crow[x]['cells'][EI_]['idx']] for x in city_pick])) if city_pick else '')
-           + sowhat('Dunns', 'Sell turkey as one choice on the festive set menu, not the whole menu. Put beef, fish and a vegetable main beside it, make the trimmings the star, and help accounts hit a clear price for two and three courses.'))
+           + sowhat('suppliers', 'Sell turkey as one choice on the festive set menu, not the whole menu. Put beef, fish and a vegetable main beside it, make the trimmings the star, and help accounts hit a clear price for two and three courses.'))
 
     # ---- 5 the question
     qrows = [['Going out more this festive season?', 'More, the same or less than the rest of the year', 'Whether the 78% who go out at Christmas holds in Scotland, and how often'],
@@ -1639,13 +1641,13 @@ def r_festive():
         ('Pitch a friends-night menu, not only the office party', 'Tables of four to eight, Thursday to Sunday, with a trade-up option. Work party attendance fell to 21%; 63% go out at Christmas for friends and family.', 'Medium', 'Low', 'Now'),
         ('Help accounts take deposits and fix a per-head price', f'{pc(sig_.get("Lower spend per head", 0), LK["n"])}% of operators see lower spend per head and {pc(sig_.get("Increased cancellations/no‑shows", 0), LK["n"])}% more no-shows. A clear all-in price under the £150 work-party limit, with a deposit, protects the few big nights.', 'Medium', 'Low', 'Now'),
         ('Tailor the range by city', 'Lead Glasgow festive menus with scallops and seafood starters; lead Edinburgh with steak and sticky toffee pudding, where both index well above average.', 'Medium', 'Low', 'For 2027'),
-        ('Publish the December answers as a joint headline', 'The question results in the January State of the Menu, with Dunns, as the opening line for 2027 festive sell-in.', 'High', 'Medium', 'January 2027'),
+        ('Publish the December answers as a joint headline', 'The question results in the January State of the Menu, with partners, as the opening line for 2027 festive sell-in.', 'High', 'Medium', 'January 2027'),
     ]
     return render(dict(slug='festive', ex=ex, status='question', dated='4 December 2026', aud='supplier venue public', **META['festive'],
         title='The <em>festive</em> night out',
         desc='Are people going out more at Christmas, do food and drink go together, is it friends or the office, and is turkey on a set menu still what they order? December 2026 question of the month.',
         stand='This month\'s Dream Menu question asks whether people go out more over the festive period, whether food and drink share the night, who they go with, and whether turkey and all the trimmings on a set menu is still the order.',
-        client='Dunns Food & Drinks and Scottish operators', question='Going out more this Christmas? Food and drink together? Friends or office? Turkey on a set menu?',
+        client='A foodservice wholesaler and its operators', question='Going out more this Christmas? Food and drink together? Friends or office? Turkey on a set menu?',
         evidence=f'Published festive research, {f0(N_ALL)} Dream Menu interviews, operator survey, December question',
         kpis=[('78%', 'went to a pub, bar or restaurant over Christmas 2025'), (f'{f1(chips_w["q4"])}%', f'of dream sides were chips in Oct to Dec 2025, against {f1(chips_w["rest"])}% the rest of the year'), (f'{f1(CONC["m"]["top3"])}%', 'of dream mains covered by three choices: steak, seafood, pasta'), (f'{tk_yes}%', f'of {tk_n} followers plan turkey on Christmas Day; ' + (f'not one of {f0(m_t["n"])} dream mains is turkey' if not turkey_n else f'{turkey_n} of {f0(m_t["n"])} dream mains are'))],
         answer=f'December is won on a few long, food-led nights with friends, and Dream Menu shows what wins them: comfort food, a cocktail, wine and an alcohol-free serve, and a three-choice set menu led by seafood or soup, steak or pasta and a hot pudding. Turkey is what {tk_yes}% of our followers will cook at home, not what anyone dreams of ordering out, so it is one option rather than the offer.',
@@ -1658,7 +1660,7 @@ def r_festive():
                   ('who', 'Friends or colleagues', 'The friends night is growing; the office party is shrinking', 'Who people go out with in December, and what work parties spend.', ch3),
                   ('turkey', 'Turkey and the set menu', 'Turkey is expected, not wanted', 'What people eat at Christmas, what they dream of ordering, and a set menu built from the data.', ch4),
                   ('question', 'The December question', 'What we are asking guests this month', 'The question, how answers are coded and when results are added.', ch5)],
-        recs=recs, recs_lede='Nine ideas for Dunns and its accounts. Each one rests on a Dream Menu finding, backed by the outside research. All but the third, eighth and ninth can still help this December.',
+        recs=recs, recs_lede='Nine ideas for a wholesaler and its accounts. Each one rests on a Dream Menu finding, backed by the outside research. All but the third, eighth and ninth can still help this December.',
         watch=[('Late bookings', 'Operators expected bookings to land late in 2025. If December 2026 follows, the second and third weeks decide the season, and drinks packages matter more than early-bird deals.'),
                ('The work party', 'If December answers show work nights holding up in Scotland, against the UK fall to 21%, the per-head party package moves up the list.'),
                ('Turkey in the answers', f'{tk_yes}% of followers plan turkey at home. If guests answering the December question also choose it when eating out, the set-menu kit should lead with it; if they do not, the gap between home and out is confirmed.'),
@@ -1761,7 +1763,7 @@ def r_playbooks():
            'and they agree on more than they disagree: the guest remembers a feeling, the feeling is made by staff, and excellence is a few things done without compromise. '
            'None of them had a way to test those ideas against what guests actually choose. Dream Menu does: each of its guests names a whole dream meal and the place that does each course best.</p></div>'
            + t_books
-           + sowhat('everyone', 'Read the books as hypotheses. The chapters that follow set eight of their lessons against Scottish guests&rsquo; answers, the menus of the venues they name and the food hygiene register, and score how well the market lives up to each.'))
+           + sowhat('everyone', 'Read the books as hypotheses. The chapters that follow set eight of their lessons against guests&rsquo; answers, the menus of the venues they name and the food hygiene register, and score how well the market lives up to each.'))
 
     # ---------------------------------------------------------------- 03 remembered
     e_tie = ex('Guests can name a place for half their starters and mains, a third of their desserts',
@@ -1777,7 +1779,7 @@ def r_playbooks():
            f'<p><b>The test.</b> A Dream Menu answer is a measure of heartshare: the guest names the dish and, unprompted, the place. Guests name a venue for {f1(tie["s"]["p"])}% of their dream starters and {f1(tie["m"]["p"])}% of mains, '
            f'but only {f1(tie["p"]["p"])}% of desserts. And heartshare is spread thin: of the {len(owners)} favourite dishes, only {len(owned)} has a clear owner, {esc(sc_o["lead"])} with {sc_o["lead_s"]}% of scallop mentions. '
            f'Steak, the biggest main, is named at {stk_o["nv"]} places and the leader has {stk_o["lead_s"]}%.</p>'
-           '<p><b>The reading.</b> Scottish dining earns memory at the start and middle of the meal, and almost none at the end. The playbooks&rsquo; ideal, a venue guests would miss, exists for one dish in one city.</p></div>'
+           '<p><b>The reading.</b> Dining earns memory at the start and middle of the meal, and almost none at the end. The playbooks&rsquo; ideal, a venue guests would miss, exists for one dish in one city.</p></div>'
            + e_tie + e_own
            + sowhat('operators', 'Pick the dish you already do well and make it the one guests name: on the menu by name, online, photographed. Heartshare follows names, and on most favourites it is still unclaimed.'))
 
@@ -1793,7 +1795,7 @@ def r_playbooks():
            f'<p><b>The test.</b> The dessert is the last thing a guest eats and the course they least tie to a place. Menus give it the least room: {cnt["Dessert"]["count"]:.1f} desserts on the average list against {cnt["Main"]["count"]:.1f} mains, '
            f'though guests need {NEED["p"]} desserts to cover half of their answers. The three most-wanted desserts, {", ".join(g["l"].lower() for g in gaps_p)}, are each on only {f1(max(g["menus"] for g in gaps_p))}% or fewer of the dessert lists we read. '
            f'And {OPJ["no_dessert"]} of the {OPJ["menus"]} menus we read had no dessert list we could find online: the menu speaks, and here it says nothing.</p>'
-           f'<p><b>The reading.</b> The overlooked moment Guidara tells operators to invest in is the one Scottish menus most neglect. Steak guests finish on sticky toffee pudding {f1(stp["within"])}% of the time against {f1(stp["base"])}% of all guests who named both courses: the ending is predictable, which makes it cheap to get right.</p></div>'
+           f'<p><b>The reading.</b> The overlooked moment Guidara tells operators to invest in is the one menus most neglect. Steak guests finish on sticky toffee pudding {f1(stp["within"])}% of the time against {f1(stp["base"])}% of all guests who named both courses: the ending is predictable, which makes it cheap to get right.</p></div>'
            + e_br
            + sowhat('operators', 'Make the dessert your 5%: one named, photographed, unmissable pudding, online as well as on the table. It costs less than a new main and is the course guests most want to remember and least can.'))
 
@@ -1808,7 +1810,7 @@ def r_playbooks():
            f'<p><b>The test.</b> The essentials are clear in the data. Steak is {f1(item("m", "Steak")["pct"])}% of dream mains and on {f1(menus("Main", "Steak"))}% of menus; chips and fries {f1(item("d", "Chips and fries")["pct"])}% of sides and on {f1(menus("Side", "Chips and fries"))}%. '
            f'Those are the table stakes, done widely. The footprint is the main list: {cnt["Main"]["count"]:.1f} dishes where {NEED["m"]} cover half of what guests want. '
            f'A few lines are listed widely but dreamed of rarely ({", ".join(over)}), and guests are clear about the trends they want gone: {", ".join(f"{esc(t[0].lower() + t[1:] if t.split()[0] not in ('Dubai',) else t)} ({n})" for t, n in BIN[:3])} lead the bin list.</p>'
-           '<p><b>The reading.</b> Scottish menus do the essentials and then keep adding. The playbooks would cut the main list and put the effort into getting the table stakes right every time.</p></div>'
+           '<p><b>The reading.</b> Menus do the essentials and then keep adding. The playbooks would cut the main list and put the effort into getting the table stakes right every time.</p></div>'
            + e_ess
            + sowhat('operators', 'Run the essential test on the main list: keep the dishes guests dream of and the table stakes, cut what is listed widely and dreamed of rarely, and spend the saving on consistency.'))
 
@@ -1817,7 +1819,7 @@ def r_playbooks():
            ('Desires: named but not listed', f'{sum(1 for r in AU["rows"] if r["read"] == "Gap")} gap dishes in the top quarter of demand on fewer than a quarter of menus', 'Tiramisu, sticky toffee pudding, noodles and ramen, mac and cheese, oysters', 'k2'),
            ('Unrecognised needs: moving before menus', 'Clear moves the market has not caught up with', f'Soup up from {f1(soup["early"])}% to {f1(soup["late"])}% of starters; {nolo["pct"]:.1f}% of soft drinks are alcohol-free; {" and ".join(gain)} gaining on the cocktail', 'k3')]
     pyr_html = '<div class="pb-pyr">' + ''.join(f'<div class="pb-lv {k}" style="width:{w}%"><b>{esc(h)}</b><span>{esc(s)}</span><small>{esc(e)}</small></div>' for (h, s, e, k), w in zip(reversed(pyr), (62, 81, 100))) + '</div>'
-    e_pyr = ex('Conley&rsquo;s pyramid, filled in with Scottish guests&rsquo; answers', 'Three levels of guest need, read from the menu audit and the clear moves in the interviews.',
+    e_pyr = ex('Conley&rsquo;s pyramid, filled in with guests&rsquo; answers', 'Three levels of guest need, read from the menu audit and the clear moves in the interviews.',
                pyr_html, f'{DM_SRC}; Dream Menu menu audit, {AU["n"]} menus; levels after Chip Conley, PEAK',
                (['Level', 'Measure', 'Examples'], [[h, s, e] for h, s, e, _ in pyr]),
                info='The base is what guests expect and most menus already give. The middle is what guests name that few menus list. The top is what is moving in guests&rsquo; answers before menus have caught up.\nConley argues that the top level is where evangelists are made.')
@@ -1841,7 +1843,7 @@ def r_playbooks():
            f'The Marriotts built a company on taking care of associates so they take care of customers ({L_("marriott")}), and Sharp on the Golden Rule, applied to staff as much as guests ({L_("sharp")}).</p>'
            f'<p><b>The test.</b> Staff first does not mean staff taste first. The trade picks oysters for {f1(oy["trade"])}% of dream starters against {f1(oy["others"])}% for other guests; other guests pick chips and fries for {f1(ch["others"])}% of sides against {f1(ch["trade"])}% for the trade. '
            f'Pasta, curry and mac and cheese lean to guests too. The people the playbooks put first are under strain: {staff.get("Issue", 0) + staff.get("Major issue", 0)} of {st_n} operators in the 2026 Look Ahead survey report a staffing issue, {staff.get("Major issue", 0)} of them major.</p>'
-           '<p><b>The reading.</b> The playbooks are right to put staff first, and Scottish operators are right to worry about them. But empathy means reading the guest, and on a handful of dishes the people who write menus would lead the guest the wrong way.</p></div>'
+           '<p><b>The reading.</b> The playbooks are right to put staff first, and operators are right to worry about them. But empathy means reading the guest, and on a handful of dishes the people who write menus would lead the guest the wrong way.</p></div>'
            + e_tr
            + sowhat('operators', 'Hire and train for the 51%, then test the menu on guests, not the kitchen: the trade under-picks chips, pasta and curry and over-picks oysters and house salad.'))
 
@@ -1850,7 +1852,7 @@ def r_playbooks():
     e_ac = ex(f'{rising} of {sup_n} operators see supplier prices rising, and they are acting', 'Actions taken in the last three to six months, number of operators.',
               hbar(a_rows, on={a_rows[0][0]}), f'2026 Look Ahead survey, {LK["n"]} operators', (['Action', 'Operators'], a_rows))
     ch7 = (f'<div class="prose"><p><b>The playbooks.</b> Guidara&rsquo;s 95/5 is first a rule of discipline: the 5% is earned by managing the other 95% to the penny. Meyer&rsquo;s latest book warns that standards slip through small compromises, and asks leaders not to settle.</p>'
-           f'<p><b>The test.</b> Scottish operators are in the 95% now. {rising} of {sup_n} see supplier prices rising, {sup.get("Rising fast ⬆️⬆️", 0)} of them fast; {acts.get("Price changes", 0)} have changed prices, '
+           f'<p><b>The test.</b> Operators are in the 95% now. {rising} of {sup_n} see supplier prices rising, {sup.get("Rising fast ⬆️⬆️", 0)} of them fast; {acts.get("Price changes", 0)} have changed prices, '
            f'{acts.get("Supplier changes / renegotiation", 0)} have changed or renegotiated suppliers and {acts.get("Menu engineering / reduced SKUs", 0)} have cut or re-engineered menus.</p>'
            '<p><b>The reading.</b> The danger is cutting the 5%. The demand evidence says where the discipline belongs (the wide main list, the over-supplied lines) and where it does not (the named dessert, the dish the venue is known for).</p></div>'
            + e_ac
@@ -1879,7 +1881,7 @@ def r_playbooks():
             f'<p><b>The test.</b> The basics hold. {hy.get("Pass", 0)} of the {rated} rated venues guests name twice or more pass their latest food hygiene inspection ({f1(100 * hy.get("Pass", 0) / max(1, rated))}%); {hy.get("Improvement Required", 0)} need improvement. '
             + (f'Kroc&rsquo;s own legacy shows up where consistency matters most: the most-named venue for chips and fries is {esc(chip_o["lead"])}, though with only {chip_o["lead_s"]}% of chip mentions across {chip_o["nv"]} places. ' if chip_o else '')
             + (f'Value is where guests and menus part: four median-priced courses on the menus we read come to £{four:.2f}; the dream menu at the places guests name costs {dream_cost}. Guests dream above the median and will pay for it when the dish is right.' if dream_cost else '')
-            + '</p><p><b>The reading.</b> Scottish dining passes Kroc&rsquo;s test on cleanliness and the basics. The value question is not price but whether the dish guests dream of is on the menu at all.</p></div>'
+            + '</p><p><b>The reading.</b> Dining passes Kroc&rsquo;s test on cleanliness and the basics. The value question is not price but whether the dish guests dream of is on the menu at all.</p></div>'
             + e_hy
             + sowhat('operators', 'Treat the hygiene result and the table stakes as the floor, not the pitch: they keep guests, they do not make them name you. Check yours before a menu launch; one in ten named venues needs to.'))
 
@@ -1951,7 +1953,7 @@ def r_playbooks():
     t_score = table(['Principle', 'Dream Menu measure', 'Reading', 'Verdict'], [[esc(a), esc(b), esc(c), f'<span class="pb-v {vcls[d]}">{d}</span>'] for a, b, c, d in score])
     ch8 = ('<div class="prose"><p>Nine principles, one measure each, read from the same data as every other page on this site. The verdict compares the reading with what the playbook would ask for.</p></div>'
            + t_score
-           + sowhat('Dunns', 'The two clear gaps, the dessert and the over-long main list, are also the two clearest supplier conversations: a dessert range for short lists, and specs that make a shorter main list pay.'))
+           + sowhat('suppliers', 'The two clear gaps, the dessert and the over-long main list, are also the two clearest supplier conversations: a dessert range for short lists, and specs that make a shorter main list pay.'))
 
     recs = [('Make one dessert the 5%', f'The course guests least tie to a place ({f1(tie["p"]["p"])}%) gets the shortest list. Name it, photograph it, put it online.', 'High', 'Low', 'This quarter'),
             ('Cut the main list to the essential', f'{cnt["Main"]["count"]:.1f} mains listed where {NEED["m"]} cover half of demand. Cut the over-supplied, keep the table stakes.', 'High', 'Medium', 'Next menu change'),
@@ -1964,12 +1966,12 @@ def r_playbooks():
     return render(dict(slug='playbooks', ex=ex, status='benchmark', aud='venue supplier public', **META['playbooks'],
         title='The hospitality playbooks, <em>tested</em>',
         desc='Ten hospitality playbooks, from Danny Meyer and Will Guidara to the Ritz-Carlton, Ray Kroc and the Net Promoter Score, distilled into eight lessons and benchmarked against Dream Menu guest answers, menus and the hygiene register.',
-        stand='Danny Meyer, Will Guidara, Horst Schulze, Isadore Sharp, Chip Conley, the Marriotts, the Disney Institute, Ray Kroc, Fred Reichheld and Pine and Gilmore wrote the rules the trade lives by. We set eight of their lessons against what Scottish guests actually choose, and score how well the market lives up to each.',
-        client='Operators, suppliers and anyone who reads the playbooks', question='Do the great hospitality playbooks hold up against what guests choose, and where does Scottish dining fall short of them?',
+        stand='Danny Meyer, Will Guidara, Horst Schulze, Isadore Sharp, Chip Conley, the Marriotts, the Disney Institute, Ray Kroc, Fred Reichheld and Pine and Gilmore wrote the rules the trade lives by. We set eight of their lessons against what guests actually choose, and score how well the market lives up to each.',
+        client='Operators, suppliers and anyone who reads the playbooks', question='Do the great hospitality playbooks hold up against what guests choose, and where does dining fall short of them?',
         evidence=f'Ten books; {f0(N_ALL)} Dream Menu interviews; {AU["n"]} menus; {LK["n"]} operators; the food hygiene register',
         kpis=[(f'{f1(tie["p"]["p"])}%', 'of dream desserts come with a venue named'), (f'{len(owned)} of {len(owners)}', 'favourite dishes have a clear owner'),
               (f'{cnt["Main"]["count"]:.1f}', f'mains on the average menu; {NEED["m"]} cover half of demand'), ('10', 'playbooks, one scorecard')],
-        answer=f'The playbooks hold up: guests remember places, not just plates. But Scottish dining lives up to them only in the middle of the meal: it gets the basics right, keeps too many mains, and neglects the last impression, the dessert, which only {f1(tie["p"]["p"])}% of guests can tie to a place.',
+        answer=f'The playbooks hold up: guests remember places, not just plates. But dining lives up to them only in the middle of the meal: it gets the basics right, keeps too many mains, and neglects the last impression, the dessert, which only {f1(tie["p"]["p"])}% of guests can tie to a place.',
         msgs=[(f'{f1(tie["p"]["p"])}%', 'of desserts', 'The last impression is the least managed', f'Guidara&rsquo;s 5% belongs here: {cnt["Dessert"]["count"]:.1f} desserts on the average list, and the most-wanted are missing from most.'),
               (f'{cnt["Main"]["count"]:.1f}', 'mains listed', 'The footprint is too big', f'Meyer&rsquo;s essential test fails at the main: {NEED["m"]} dishes cover half of what guests want.'),
               (f'{len(owned)} of {len(owners)}', 'favourites owned', 'Heartshare is still unclaimed', f'Only {esc(sc_o["lead"])} owns a favourite, with {sc_o["lead_s"]}% of scallop mentions.')],
@@ -1982,7 +1984,7 @@ def r_playbooks():
                   ('discipline', 'Lesson 6: earn the 5%', 'Under cost pressure, protect what guests remember', 'Guidara&rsquo;s discipline and Meyer&rsquo;s refusal to settle, set against the operator survey.', ch7),
                   ('value', 'Lesson 7: hold the basics everywhere', 'The floor is solid: clean, consistent, the table stakes in place', 'Kroc&rsquo;s Quality, Service, Cleanliness and Value, set against the hygiene register and the price of a dream.', ch_v),
                   ('recommend', 'Lesson 8: earn the recommendation', 'Guests remember many places and recommend few', 'Reichheld&rsquo;s ultimate question and Pine and Gilmore&rsquo;s experience economy, set against how venue mentions are spread.', ch_r),
-                  ('scorecard', 'The scorecard', 'Scottish dining against the playbooks', 'Nine principles, one measure each, and a verdict.', ch8)],
+                  ('scorecard', 'The scorecard', 'Dining against the playbooks', 'Nine principles, one measure each, and a verdict.', ch8)],
         recs=recs, recs_lede='Eight actions drawn from the books and the data, ranked by impact.',
         watch=[('Dessert recall', f'If the share of dream desserts with a venue named rises from {f1(tie["p"]["p"])}%, venues are acting on the last impression.'),
                ('Menu length', 'A second menu audit in 2027 will show whether main lists are shrinking under cost pressure, and whether the cuts fall on the right lines.'),
@@ -1995,7 +1997,7 @@ def r_playbooks():
                 'The verdicts are Dream Menu&rsquo;s judgement of the reading against what each playbook asks for.</p>'),
         sources='<p><b>Sources:</b> ' + ', '.join(L_(k) for k in PB_SRC) + '; Dream Menu interviews, menu audit and the 2026 Look Ahead survey.</p>',
         card=(f'{f1(tie["p"]["p"])}%', 'of dream desserts come with a venue named: the last impression is the least managed'),
-        blurb='Danny Meyer, Will Guidara, the Ritz-Carlton, Four Seasons, Chip Conley, Marriott, Disney, Ray Kroc, the Net Promoter Score and the experience economy, distilled into eight lessons and benchmarked against Scottish guests.'))
+        blurb='Danny Meyer, Will Guidara, the Ritz-Carlton, Four Seasons, Chip Conley, Marriott, Disney, Ray Kroc, the Net Promoter Score and the experience economy, distilled into eight lessons and benchmarked against guests.'))
 
 
 written = [fn() for fn in (r_night_out, r_two_cities, r_seafood, r_dessert, r_drinks, r_fatigue, r_neighbourhoods, r_critics, r_steak, r_italian, r_confidence,
@@ -2007,7 +2009,7 @@ cards = ''
 for s in ORDER:
     r = by[s]
     st = {'draft': 'Draft briefing', 'question': 'Question of the month', 'benchmark': 'Benchmark study'}.get(r['status'], 'Provisional sample')
-    who = r['client'] if r['client'].startswith('Dunns') else r['client'][0].lower() + r['client'][1:]
+    who = r['client'] if r['client'].startswith('A foodservice') else r['client'][0].lower() + r['client'][1:]
     cards += (f'<a href="/case-studies/{s}" data-for="{r["aud"]}"><div class="lc"><small>No. {r["no"]:02d} · {esc(r["kind"])}</small><h3>{esc(r["plain"])}</h3></div>'
               f'<div class="lb"><p>{esc(r["blurb"])}</p><span class="who">For {esc(who)} · {st}</span>'
               f'<div class="big"><b>{esc(r["card"][0])}</b><span>{esc(r["card"][1])}</span></div></div></a>')

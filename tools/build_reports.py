@@ -28,7 +28,7 @@ def data_to(fn):
 T = text('privacy.html')
 head = T[:T.index('</head>')]
 head = re.sub(r'<title>.*?</title>', '<title>Reports | Dream Menu</title>', head)
-DESC = 'Every Dream Menu publication in one place, each fixed at its data date: the Hospitality Intelligence Report 2026, the Insight Series and State of the Menu.'
+DESC = 'Every Dream Menu publication in one place: State of the Menu each quarter and the Insight Series of commissioned reports.'
 head = re.sub(r'(<meta name="description" content=")[^"]*', r'\g<1>' + DESC, head)
 head = re.sub(r'(<meta property="og:description" content=")[^"]*', r'\g<1>' + DESC, head)
 head = re.sub(r'(<meta property="og:title" content=")[^"]*', r'\g<1>Reports | Dream Menu', head)
@@ -55,7 +55,7 @@ for slug, to in MOVED.items():   # the old chapter addresses forward to the live
     open(f'report/{slug}.html', 'w', encoding='utf-8').write(
         f'<!doctype html><html lang="en-GB"><head><meta charset="utf-8"><title>Moved | Dream Menu</title><meta name="robots" content="noindex">'
         f'<link rel="canonical" href="https://www.dream-menu.com{to.split("#")[0]}"><meta http-equiv="refresh" content="0; url={to}">'
-        f'<script>location.replace({json.dumps(to)});</script></head><body><p>This chapter of the 2026 report now lives, with current data, at '
+        f'<script>location.replace({json.dumps(to)});</script></head><body><p>This page now lives, with current data, at '
         f'<a href="{to}">{to}</a>.</p></body></html>\n')
 def _load(fn, var):
     t = open(fn, encoding='utf-8').read()
@@ -93,12 +93,6 @@ def row(u, t, note='', lock=False):
 
 body = f'''<!--library--><section class="rp-sec" id="library" aria-label="All reports"><div class="wrap">
 <article class="rp-col">
-<p class="rp-kick">The 2026 report, now live</p>
-<h2>Where each chapter went</h2>
-<p>The Hospitality Intelligence Report 2026 was written once, at a spring data date. Its analysis now sits in the live sections below, rebuilt from every interview and weighted for who was asked, so nothing is out of date. Produced in partnership with Dunns Food &amp; Drinks.</p>
-<ul class="rp-list">{''.join(row(u, t, n, l) for u, t, n, l in REPORT)}</ul>
-</article>
-<article class="rp-col">
 <p class="rp-kick">Quarterly · Public</p>
 <h2><a href="/quarterly">State of the Menu</a></h2>
 <p>The public headlines each quarter: the dream menu right now, the debates, what guests want gone and the most-named venues.</p>
@@ -113,7 +107,7 @@ body = f'''<!--library--><section class="rp-sec" id="library" aria-label="All re
 </div></section><!--/library-->'''
 
 CSS = '''<style>
-.rp-sec .wrap{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:28px 36px;padding-top:32px;padding-bottom:48px}
+.rp-sec .wrap{display:grid;grid-template-columns:1fr 1fr;gap:28px 36px;padding-top:32px;padding-bottom:48px}
 .rp-col{border-top:3px solid var(--ink);padding-top:14px;min-width:0}
 .rp-col.rp-wide{grid-column:1/-1}
 .rp-kick{font:700 12px/1.3 var(--body);letter-spacing:.05em;text-transform:uppercase;color:var(--muted,#666);margin:0 0 6px}
@@ -136,16 +130,28 @@ rp = re.sub(r'<!--library-->.*?<!--/library-->\s*', '', rp, flags=re.S)
 rp = re.sub(r'<section><div class="wrap"><div class="callout signin">.*?</section>\s*', '', rp, count=1, flags=re.S)   # old "chapters need the password" note
 rp = re.sub(r'<style id="rp-css">.*?</style>\s*', '', rp, flags=re.S)
 rp = rp.replace('</head>', CSS.replace('<style>', '<style id="rp-css">', 1) + '</head>', 1)
+rp = re.sub(r'(<meta (?:name|property)="(?:og:)?description" content=")[^"]*', lambda m: m.group(1) + DESC, rp)
+rp = re.sub(r'<title>[^<]*</title>', '<title>Reports and briefings | Dream Menu</title>', rp, count=1)
+rp = re.sub(r'(<meta property="og:title" content=")[^"]*', r'\g<1>Reports and briefings | Dream Menu', rp)
 # the page: a live hero, the library and the sponsor note; the 2026 report's static findings and chapters are retired
 m = re.search(r'<section class="navyband">.*?</section>\s*', rp, re.S)
 sp = re.search(r'<section id="sponsor">.*?</section>\s*', rp, re.S)
 _q = len([x for x in _P['extra']['interviews_q'] if x])
 hero = ('<section class="navyband"><div class="wrap">\n  <div class="eyebrow">Reports and briefings</div>\n  <h1>Every Dream Menu publication, <em>kept current</em></h1>\n'
-        '  <p class="lede">State of the Menu each quarter, the Insight Series of commissioned reports, and the 2026 report&rsquo;s analysis, now living in the sections that refresh with every interview. Produced in partnership with Dunns Food &amp; Drinks.</p>'
+        '  <p class="lede">State of the Menu each quarter and the Insight Series of commissioned reports. The findings behind them live in the analysis, which refreshes with every interview.</p>'
         f'<div class="facts"><div><b>{_P["n_all"]:,}</b><span>interviews</span></div><div><b>{len(_D["venues"]):,}</b><span>venues named</span></div>'
         f'<div><b>{_q}</b><span>quarters tracked</span></div><div><b>{len(cs_items)}</b><span>Insight Series reports</span></div></div>\n</div></section>\n')
 main_a, main_b = rp.index('<main'), rp.index('</main>')
 main_open = rp[main_a:rp.index('>', main_a) + 1]
-rp = rp[:main_a] + main_open + '\n' + hero + body + '\n' + (sp.group(0) if sp else '') + rp[main_b:]
+rp = rp[:main_a] + main_open + '\n' + hero + body + '\n' + rp[main_b:]   # partnership and independence now on /about
 open('report.html', 'w', encoding='utf-8').write(rp)
+
+# the about page carries the partnership and independence note (8 Dec 2026, from the retired 2026 report)
+import sys as _s; _s.path.insert(0, os.path.join(ROOT, 'tools'))
+import r26
+ab = open('about.html', encoding='utf-8').read()
+ab = re.sub(r'<!--r26-about-->.*?<!--/r26-about-->', '', ab, flags=re.S)
+k = ab.rfind('<section', 0, ab.find('Get in touch'))
+ab = ab[:k] + r26.about_more() + '\n' + ab[k:]
+open('about.html', 'w', encoding='utf-8').write(ab)
 print('library written into report.html |', len(REPORT), 'report pages,', len(q_items), 'quarterly editions,', len(cs_items), 'Insight Series reports')

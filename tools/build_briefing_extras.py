@@ -6,8 +6,8 @@
      there too, so the next quarter compares against this one.
   2. Trend scorecard: every scored dish and drink with a score out of 10 (the opportunity score from
      tools/build_intel.py divided by 10), its verdict and a plain signal (rising, clear / rising / steady / easing / falling, clear).
-  3. By Dunns range: the parent groups rolled up into indicative supplier ranges, course by course.
-     The range list is Dream Menu's grouping; align it with Dunns' own category list when Dunns shares it.
+  3. By supplier range: the parent groups rolled up into indicative supplier ranges, course by course.
+     The range list is Dream Menu's grouping; align it with a partner's own category list when a partner shares it.
 
 Run after build_intel.py:  python3 tools/build_briefing_extras.py
 """
@@ -58,7 +58,7 @@ def signal(o):
 score = [dict(l=o['l'], cl=o['cl'], s10=round(o['score'] / 10, 1), tier=o['tier'], sig=signal(o), pct=o['pct'], move=o['move'],
               where=o.get('topv') or '', bin=bool(o.get('fatigue'))) for o in I['opp']]
 
-# ---------------------------------------------------------------- 3. by Dunns range
+# ---------------------------------------------------------------- 3. by supplier range
 from ranges import RANGES  # one list, shared with build_accounts.py
 mapped = {g for _, gs in RANGES for g in gs}
 ranges = []

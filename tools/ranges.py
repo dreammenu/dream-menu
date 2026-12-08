@@ -1,6 +1,6 @@
 """Dream Menu's indicative supplier ranges: parent food groups rolled up the way a wholesaler's catalogue is split.
-Used by build_briefing_extras.py (By Dunns range) and build_accounts.py (Where to sell it).
-Swap in Dunns' own category list when Dunns shares it; every page that uses ranges follows this one list."""
+Used by build_briefing_extras.py (By supplier range) and build_accounts.py (Where to sell it).
+Swap in a partner's own category list when a partner shares it; every page that uses ranges follows this one list."""
 RANGES = [
     ('Fish and seafood', ['Shellfish and squid', 'Fish', 'Seafood platters and mixed']),
     ('Meat and poultry', ['Steak and beef', 'Chicken', 'Pork', 'Game and duck', 'Lamb']),

@@ -88,6 +88,7 @@ for n in range(len(VENUES)):
 W_TOT = sum(W_CNT.values())
 CI = {c: i for i, c in enumerate(C['c'])}
 sys.path.insert(0, 'tools/data')
+sys.path.insert(0, 'tools')
 from category_recodes_2026_11_26 import FAMILY as _FAM, MERGE as _MRG, DRINK_FAMILY as _DFAM
 FAM_MEMBERS = {}
 for _fam in list(_FAM.values()) + list(_DFAM.values()):
@@ -97,7 +98,7 @@ for (_k, _src), _dst in _MRG.items():
     FAM_MEMBERS.setdefault(_dst, {_dst}).add(_src)
 
 # ---------------------------------------------------------------- page shell (restaurant-mot.html header and footer)
-TPL = open('restaurant-mot.html', encoding='utf-8').read()
+TPL = open('tools/data/page-shell.html', encoding='utf-8').read()
 HEAD, FOOT = TPL[:TPL.find('<main>')], TPL[TPL.find('</main>') + len('</main>'):]
 HEAD = HEAD.replace('<link rel="stylesheet" href="/brand.css">', '<link rel="stylesheet" href="/brand.css">\n<link rel="stylesheet" href="/pages.css">', 1)
 
@@ -595,9 +596,7 @@ for v in PUBLIC_V:
 </div></section>
 <section class="rc-sec"><div class="wrap pg-grid">{venue_ideas(v, cat_items)}<div class="card rc-card" id="dm-rep" data-venue="{s}" hidden></div></div></section>
 {('<section><div class="wrap"><h2 class="pg-h2">In guests&rsquo; words</h2><div class="pg-quotes">' + quotes + '</div></div></section>') if quotes else ''}
-<section><div class="wrap"><div class="card pg-badge"><div><h2>Run {E(v["n"])}?</h2><p>Show guests you made the list. Add the free &ldquo;Named on Dream Menu&rdquo; badge to your website; it links back to this page.</p>
-<p><a class="go" href="/badge?v={s}">Get the badge</a> · <a class="go" href="/restaurant-mot">Restaurant MOT</a></p></div>
-<a href="/badge?v={s}"><img src="/badge.svg" alt="Named on Dream Menu" width="180" height="60"></a></div>{SRC}</div></section>
+<section><div class="wrap">{SRC}</div></section>
 <script src="/partner/sell-data.js" defer></script><script src="/partner/play-data.js" defer></script><script src="/rep-card.js" defer></script>'''
     ld = {'@context': 'https://schema.org', '@type': 'Restaurant', 'name': v['n'], 'url': f'{SITE}/venue/{s}'}
     if v.get('ad') and v.get('p') == 'exact':
@@ -612,30 +611,10 @@ for fn in glob.glob('venue/*.html'):
     if fn not in written:
         os.remove(fn)
 
-# ---------------------------------------------------------------- badge
-open('badge.svg', 'w', encoding='utf-8').write(
-    '<svg xmlns="http://www.w3.org/2000/svg" width="180" height="60" viewBox="0 0 180 60" role="img" aria-label="Named on Dream Menu">'
-    '<rect x="1" y="1" width="178" height="58" rx="29" fill="#0b0b0b" stroke="#debd1a" stroke-width="2"/>'
-    '<circle cx="30" cy="30" r="19" fill="#fff"/><path d="M19 34h22M21 33a9 9 0 0 1 18 0M30 22v2" stroke="#1c2152" stroke-width="2.4" fill="none" stroke-linecap="round"/>'
-    '<text x="58" y="26" font-family="Arial,Helvetica,sans-serif" font-size="10" font-weight="700" fill="#debd1a" letter-spacing="1.2">NAMED ON</text>'
-    '<text x="58" y="42" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="800" fill="#fff">DREAM MENU</text></svg>\n')
-body = f'''<section class="pg-hero"><div class="wrap"><p class="eyebrow">For venues</p><h1>Named on <em>Dream Menu</em></h1>
-<p class="lede">If guests have named your venue on Dream Menu, you can show it. The badge is free and links to your venue page, where guests can see what people order and why.</p></div></section>
-<section><div class="wrap pg-grid">
-  <div class="card"><h2>1. Find your venue</h2><p>Every venue named at least twice has a page. Search the <a href="/rankings">rankings</a> or the <a href="/map">map</a>, or type your venue below.</p>
-  <label class="pg-field">Venue<input id="bq" list="bl" placeholder="Start typing a venue name" autocomplete="off"></label><datalist id="bl"></datalist></div>
-  <div class="card"><h2>2. Copy the code</h2><p>Paste this into your website where the badge should appear.</p><textarea id="bc" rows="4" readonly></textarea><p><button type="button" class="pr-copy" id="bcopy">Copy the code</button></p></div>
-  <div class="card"><h2>Preview</h2><p id="bp"><img src="/badge.svg" alt="Named on Dream Menu" width="180" height="60"></p><p class="pg-mut">The badge stays the same size on any background. On print, use the Dream Menu Popular Venue sticker instead (ask us).</p></div>
-</div></section>
-<script>(function(){{var V={json.dumps({vslug(v): v['n'] + ', ' + place(v) for v in PUBLIC_V}, ensure_ascii=False)};
-var q=document.getElementById('bq'),c=document.getElementById('bc'),l=document.getElementById('bl'),p=document.getElementById('bp');
-l.innerHTML=Object.keys(V).map(function(k){{return '<option value="'+V[k].replace(/"/g,'&quot;')+'">'}}).join('');
-function code(s){{var u='{SITE}/venue/'+s;return '<a href="'+u+'" title="Named on Dream Menu"><img src="{SITE}/badge.svg" alt="Named on Dream Menu" width="180" height="60"></a>'}}
-function set(s){{if(!s||!V[s])return;c.value=code(s);p.innerHTML=code(s);q.value=V[s]}}
-q.addEventListener('change',function(){{for(var k in V)if(V[k]===q.value)set(k)}});
-set(new URLSearchParams(location.search).get('v'));if(!c.value)c.value=code('your-venue');
-document.getElementById('bcopy').onclick=function(){{c.select();(navigator.clipboard?navigator.clipboard.writeText(c.value):Promise.reject()).then(function(){{document.getElementById('bcopy').textContent='Copied'}},function(){{document.execCommand('copy')}})}};}})();</script>'''
-written.append(page('/badge', 'Named on Dream Menu: badge for venues | Dream Menu', 'A free badge for venues Dream Menu guests have named, linking to the venue page.', body))
+# 8 Dec 2026 (Gordon): the venue badge and the Restaurant MOT are gone; /badge forwards to the operator toolkit
+for _f in ('badge.html', 'badge.svg'):
+    if os.path.exists(_f):
+        os.remove(_f)
 
 # the audited dish categories for one venue, as [code, mentions] (dm-cat.js); the raw "k" list predates the audit
 def vk(v):
@@ -815,9 +794,10 @@ def city_page(c, co):
   {aw_html}
   {list_html}
 </div></section>
+{__import__('r26').glasgow_depth() if (c, co) == ('Glasgow', 'United Kingdom') else ''}
 {('<section><div class="wrap"><h2 class="pg-h2">In guests&rsquo; words</h2><div class="pg-quotes">' + ''.join(qs[:4]) + '</div></div></section>') if qs else ''}
 <section><div class="wrap pg-grid">
-  <div class="card"><h2>Run a venue in {E(c)}?</h2><p>See how {E(c)}&rsquo;s taste differs from other cities, check whether your venue has a page, and get the free badge.</p><p><a class="go" href="/analysis/cities">Every city&rsquo;s appetite</a> · <a class="go" href="/badge">Get the badge</a> · <a class="go" href="/operators">Operator toolkit</a></p></div>
+  <div class="card"><h2>Run a venue in {E(c)}?</h2><p>See how {E(c)}&rsquo;s taste differs from other cities, and check whether your venue has a page.</p><p><a class="go" href="/analysis/cities">Every city&rsquo;s appetite</a> · <a class="go" href="/operators">Operator toolkit</a></p></div>
   {('<div class="card"><h2>By neighbourhood</h2><div class="pg-chips">' + AREA_CHIPS[(c, co)] + '</div></div>') if AREA_CHIPS.get((c, co)) else ''}
   <div class="card"><h2>Other city guides</h2><div class="pg-chips">{others}</div></div>
 </div>{SRC}</section>'''

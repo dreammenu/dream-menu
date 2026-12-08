@@ -60,7 +60,7 @@ def hub_panel():
         return (f'<a class="rt-acc" href="/partner/accounts?v={E(v["p"])}"><b>{E(v["n"])}</b><small>{E(v["c"])} · {E(rs[0])}</small>'
                 f'<span>Open with {E(l["d"])}, named {"once" if k == 1 else "twice" if k == 2 else str(k) + " times"}</span></a>')
     return (f'<section class="ph-sec" id="rep-sheet"><div class="wrap"><div class="ph-head"><h2 data-short="Rep sheet">The rep sheet this week</h2>'
-            f'<p>{c["n"]} Scottish venues scored for Dunns ranges: {c["g"]} in Glasgow, {c["e"]} in Edinburgh. Start with Tier A.</p></div>'
+            f'<p>{c["n"]} Scottish venues scored for supplier ranges: {c["g"]} in Glasgow, {c["e"]} in Edinburgh. Start with Tier A.</p></div>'
             f'<ul class="rt-n rt-n2"><li><b>{c["n"]}</b>venues scored</li><li><b>{c["a"]}</b>Tier A</li><li><b>{c["leads"]}</b>new openings</li><li><b>{c["prot"]}</b>to protect</li></ul>'
             f'<div class="rt-accs">{"".join(card(v) for v in top)}</div>'
             '<p class="ph-actions"><a class="cta" href="/partner/accounts">Open the rep sheet</a> <a class="ph-ghost" href="/partner/playbook">The account playbook</a> <a class="ph-ghost" href="/partner/accounts#new-openings">New openings</a></p></div></section>\n')

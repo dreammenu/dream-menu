@@ -43,7 +43,7 @@ def hdate(d):
 LAST = hdate(dt.date.fromisoformat(P['last']))
 START, END = dt.date(2026, 10, 1), dt.date(2027, 3, 31)
 CONTACT = 'contact.dreammenu@gmail.com'
-ASK = ('mailto:' + CONTACT + '?subject=Dunns%20commissioned%20questions&amp;body=Question%201:%0D%0A%0D%0AWhich%20department%20is%20asking:'
+ASK = ('mailto:' + CONTACT + '?subject=Partner%20commissioned%20questions&amp;body=Question%201:%0D%0A%0D%0AWhich%20department%20is%20asking:'
        '%0D%0A%0D%0AQuestion%202:%0D%0A%0D%0AWhich%20department%20is%20asking:%0D%0A')
 ARROW = '<svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path d="M3 8h9M8.5 4.5 12 8l-3.5 3.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>'
 
@@ -85,7 +85,7 @@ q_end = (dt.date(TODAY.year + (qn == 3), (qn * 3 + 3) % 12 + 1, 1) - dt.timedelt
 nq_start = q_end + dt.timedelta(days=1)
 qlab = lambda d: f'Q{(d.month - 1) // 3 + 1} {d.year}'
 steps = [
-    (START, 'Partnership started', 'Partner briefing and map trend lines opened.', 'done'),
+    (START, 'Partnership started', 'Partner figures and map trend lines opened.', 'done'),
     (TODAY, f'Now: {qlab(TODAY)} fieldwork', f'Interviews to {LAST} are already in every page. The site refreshes every Monday.', 'now'),
     (q_end + dt.timedelta(days=1), f'{qlab(q_start)} review and presentation', 'The written Quarterly Industry Insight Review and a presentation to management and sales teams, after the quarter closes.', 'next'),
     (nq_start + dt.timedelta(days=13), f'Questions for {qlab(nq_start)}', 'Send up to two commissioned questions from any department. Without them, Dream Menu sets the scope from the previous quarter.', 'next'),
@@ -131,8 +131,8 @@ TOP += ('<section class="ph-sec ph-alt" id="market-watch"><div class="wrap"><div
 # formerly on /briefing (retired 13 Nov 2026): drawn by partner/render.js from partner/briefing-extra.js
 TOP += ('<section class="ph-sec" id="changed-since"><div class="wrap"><div class="ph-head"><h2 data-short="Since last time">What changed since the last update</h2>'
         '<p>Movers that are new, no longer clear, or still clear against the last saved snapshot.</p></div><div id="bf-changes"><p class="note">Loading.</p></div></div></section>\n'
-        '<section class="ph-sec ph-alt" id="ranges"><div class="wrap"><div class="ph-head"><h2 data-short="By Dunns range">By Dunns range</h2>'
-        '<p>Food groups rolled up into supplier ranges, so each trend reads as a range call. The grouping is Dream Menu&rsquo;s and will be matched to Dunns&rsquo; own category list.</p></div>'
+        '<section class="ph-sec ph-alt" id="ranges"><div class="wrap"><div class="ph-head"><h2 data-short="By supplier range">By supplier range</h2>'
+        '<p>Food groups rolled up into supplier ranges, so each trend reads as a range call. The grouping is Dream Menu&rsquo;s and can be matched to a partner&rsquo;s own category list.</p></div>'
         '<div id="bf-ranges"><p class="note">Loading.</p></div></div></section>\n')
 BOTTOM = (TERM.replace('<section class="ph-sec">', '<section class="ph-sec" id="term">', 1)
           + FOLD.replace('<section class="ph-sec">', '<section class="ph-sec" id="terms">', 1))
@@ -146,23 +146,23 @@ def _stub(fn, title, to, msg):
     open(fn, 'w', encoding='utf-8').write(f'<!doctype html><html lang="en"><head><meta charset="utf-8"><title>{title} | Dream Menu</title>'
         f'<meta name="robots" content="noindex"><meta http-equiv="refresh" content="0; url={to}"><script>location.replace("{to}")</script></head>'
         f'<body><p>{msg} <a href="{to}">Continue</a>.</p></body></html>\n')
-_stub('briefing.html', 'Partner briefing', '/quarterly#partner', 'The partner briefing is now part of the analysis.')
+_stub('briefing.html', 'State of the Menu', '/quarterly#partner', 'The partner figures are now part of State of the Menu.')
 # /explore is the site index again (tools/build_hubs.py, 2 Dec 2026)
 _stub('awards.html', 'Award winners', '/map', 'Award winners are a layer on the venue map.')
 # the old partner area now lives inside /analysis
-open('partner.html', 'w', encoding='utf-8').write('<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Partner briefing | Dream Menu</title>'
+open('partner.html', 'w', encoding='utf-8').write('<!doctype html><html lang="en"><head><meta charset="utf-8"><title>State of the Menu | Dream Menu</title>'
     '<meta name="robots" content="noindex"><link rel="canonical" href="https://www.dream-menu.com/quarterly#partner">'
     '<meta http-equiv="refresh" content="0; url=/quarterly#partner"><script>location.replace("/quarterly"+(location.hash||"#partner"))</script></head>'
-    '<body><p>The partner area is now <a href="/quarterly#partner">the partner briefing</a>.</p></body></html>\n')
+    '<body><p>The partner area is now part of <a href="/quarterly#partner">State of the Menu</a>.</p></body></html>\n')
 
 # ---------------------------------------------------------------- /for-business: route each visitor to the right offer
 ROUTES = [
-    ('Suppliers, distributors and brands', 'A partnership', 'The partner briefing each quarter: the clear movers, a buying call for every category, the venues to call and a score for every dish, plus the map with trend lines and questions you put to the panel. All read on the site; the charts unlock when you sign in.',
-     [('/quarterly#partner', 'See the partner briefing'), ('#work', 'Talk about a partnership')]),
+    ('Suppliers, distributors and brands', 'A partnership', 'State of the Menu with the partner figures each quarter: the clear movers, a buying call for every category, the venues to call and a score for every dish, plus the map with trend lines and questions you put to the panel. All read on the site; the charts unlock when you sign in.',
+     [('/quarterly#partner', 'See State of the Menu'), ('#work', 'Talk about a partnership')]),
     ('Investors, developers and consultants', 'Commissioned reports', 'Seventeen Insight Series reports on demand, sites, neighbourhoods and concepts, or a report built around your own question.',
      [('/case-studies/guests-and-critics', 'Read the free sample'), ('/case-studies', 'See the reports')]),
-    ('Restaurants, bars and cafés', 'Tools and a check-up', 'The free operator toolkit and badge, and the Restaurant MOT: a data check of one venue against what guests want, with changes ranked.',
-     [('/operators', 'Open the toolkit'), ('/restaurant-mot', 'How the MOT works')]),
+    ('Restaurants, bars and cafés', 'Tools and a check-up', 'The free operator toolkit: calculators, a menu matrix, tested ideas and checklists, built from the interviews and the operator survey.',
+     [('/operators', 'Open the toolkit'), ('/tested-ideas', 'See the tested ideas')]),
     ('Press and researchers', 'Figures to quote', 'Headline numbers, the method and how to credit Dream Menu, all free to use with a credit.',
      [('/press', 'Open the press kit'), ('/how-it-works', 'How it works')]),
 ]

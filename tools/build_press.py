@@ -138,7 +138,7 @@ body = f'''<section class="navyband"><div class="wrap">
   <h2 id="assets">Logo and images</h2>
   <p><a href="/logo-256.png" download>Dream Menu badge (PNG, 256 px)</a> · <a href="/og.png" download>Share image (PNG)</a> · <a href="/map-preview.png" download>Venue map preview (PNG)</a></p>
   <h2 id="contact">Contact</h2>
-  <p>Gordon Best, founder. <a href="mailto:{CONTACT}?subject=Press%20enquiry">{CONTACT}</a> · <a href="https://www.instagram.com/dream.menu/" rel="noopener" target="_blank">@dream.menu</a>. Interviews, custom cuts of the data and comment on Scottish hospitality on request.</p>
+  <p>Gordon Best, founder. <a href="mailto:{CONTACT}?subject=Press%20enquiry">{CONTACT}</a> · <a href="https://www.instagram.com/dream.menu/" rel="noopener" target="_blank">@dream.menu</a>. Interviews, custom cuts of the data and comment on the hospitality industry on request.</p>
   <h2 id="podcast">Podcast</h2>
   <p><b>Napkin Pitch</b> is the Dream Menu podcast, filmed at Anxious Pete's with Denis Fisher. Guests pitch their fantasy restaurant. Watch on <a href="https://www.youtube.com/@NapkinPitchPodcast" rel="noopener" target="_blank">YouTube</a> or listen on <a href="https://open.spotify.com/show/73JUCHe4JtVNfbvh6VyUuU" rel="noopener" target="_blank">Spotify</a>.</p>
 </div></section>
@@ -146,7 +146,7 @@ body = f'''<section class="navyband"><div class="wrap">
 <script>document.querySelectorAll('.pr-copy').forEach(function(b){{b.addEventListener('click',function(){{var t=b.getAttribute('data-q');
 (navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){{b.textContent='Copied'}},function(){{prompt('Copy this line',t)}});setTimeout(function(){{b.textContent='Copy with source'}},2000)}})}})</script>'''
 
-TPL = open('restaurant-mot.html', encoding='utf-8').read()
+TPL = open('tools/data/page-shell.html', encoding='utf-8').read()
 head, foot = TPL[:TPL.find('<main>')], TPL[TPL.find('</main>') + len('</main>'):]
 title, desc = 'Press kit | Dream Menu', f'Quotable figures from {fmt(P["n_all"])} Dream Menu interviews, how to credit them, the method in brief, logos and the press contact.'
 head = re.sub(r'<title>[^<]*</title>', f'<title>{E(title)}</title>', head)

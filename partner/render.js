@@ -55,7 +55,7 @@ if($('op-falling'))$('op-falling').innerHTML=mv(P.movers.filter(function(m){retu
 if($('op-scot'))$('op-scot').innerHTML=bars(P.scotland,pct);
 })();
 
-/* briefing additions (30 Oct 2026): changes since the last briefing, trend scorecard, by Dunns range. Data: partner/briefing-extra.js */
+/* briefing additions (30 Oct 2026): changes since the last briefing, trend scorecard, by supplier range. Data: partner/briefing-extra.js */
 (function(){
 var X=window.DM_BRIEF_X;if(!X)return;
 function esc(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})}
@@ -79,7 +79,7 @@ if($('bf-score')){
   var draw=function(){var F=X.score.filter(function(o){return filt==='all'||o.tier===filt}),R=all?F:F.slice(0,20);
     $('bf-score').innerHTML='<div class="tablewrap"><table class="bf-score"><thead><tr><th>Dish or drink</th><th class="num">Score</th><th>Verdict</th><th>Signal</th><th class="num">Share</th><th class="num">Change (pts)</th><th>Where guests go for it</th></tr></thead><tbody>'+
       R.map(function(o){return '<tr><td><b>'+esc(o.l)+'</b><small>'+esc(o.cl)+(o.bin?' · also in Bin it':'')+'</small></td><td class="num"><span class="s10" style="--w:'+(o.s10*10)+'%">'+o.s10.toFixed(1)+'</span></td><td><span class="tier t-'+o.tier.toLowerCase()+'">'+esc(o.tier)+'</span></td><td>'+esc(o.sig)+'</td><td class="num">'+o.pct.toFixed(1)+'%</td><td class="num '+(/clear/.test(o.sig)?(o.move>0?'up':'down'):'')+'">'+sg(o.move)+'</td><td>'+esc(o.where)+'</td></tr>'}).join('')+'</tbody></table></div>'+
-      (F.length>R.length?'<p><button type="button" class="pr-copy" id="bf-all">Show all '+F.length+'</button></p>':'')+'<p class="note">'+R.length+' of '+X.score.length+' scored shown. Share = share of that course&rsquo;s answers; change compares '+X.late.join(', ')+' with '+X.early.join(', ')+'. Soft drinks are left out (too few answers per quarter). Weights are Dream Menu&rsquo;s and open to agreement with Dunns.</p>';
+      (F.length>R.length?'<p><button type="button" class="pr-copy" id="bf-all">Show all '+F.length+'</button></p>':'')+'<p class="note">'+R.length+' of '+X.score.length+' scored shown. Share = share of that course&rsquo;s answers; change compares '+X.late.join(', ')+' with '+X.early.join(', ')+'. Soft drinks are left out (too few answers per quarter). Weights are Dream Menu&rsquo;s and open to agreement with each partner.</p>';
     var b=$('bf-all');if(b)b.onclick=function(){all=true;draw()}};
   document.querySelectorAll('.bf-filter button').forEach(function(b){b.onclick=function(){filt=b.dataset.t;all=false;document.querySelectorAll('.bf-filter button').forEach(function(x){x.setAttribute('aria-pressed',x===b?'true':'false')});draw()}});
   draw();
