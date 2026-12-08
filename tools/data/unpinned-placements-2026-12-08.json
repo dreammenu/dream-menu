@@ -1,0 +1,1095 @@
+{
+ "note": "Placements for venues that had no pin (8 Dec 2026, Gordon: \"for the 212 not pinned, find an approximate location and pin the location\"). pin: approximate pins at the level the guest's words support (street, neighbourhood, town, city, region); merge: misspellings and fragments of venues already on the map, applied by tools/clean_venues.py. The rest are not places (a drink, a brand, a person, a film, a home kitchen or a whole country or continent) and stay counted but unpinned.",
+ "pin": {
+  "18-at-the-russacks-edinburgh": {
+   "n": "18 at the Rusacks",
+   "la": 56.3427,
+   "lo": -2.8037,
+   "p": "street",
+   "c": "St Andrews",
+   "co": "United Kingdom",
+   "cc": "GB",
+   "r": "Europe",
+   "na": "Scotland",
+   "no": "Rooftop restaurant at the Rusacks hotel, Pilmour Links."
+  },
+  "achill-island-ie": {
+   "n": null,
+   "la": 53.963,
+   "lo": -10.0,
+   "p": "region",
+   "c": "Achill Island",
+   "co": "Ireland",
+   "cc": "IE",
+   "r": "Europe",
+   "na": "",
+   "no": "Pinned on the island the guest named."
+  },
+  "amsterdam-i-edinburgh": {
+   "n": "A bar in Amsterdam",
+   "la": 52.3676,
+   "lo": 4.9041,
+   "p": "city",
+   "c": "Amsterdam",
+   "co": "Netherlands",
+   "cc": "NL",
+   "r": "Europe",
+   "na": "",
+   "no": "The guest named the city, not the bar."
+  },
+  "andrea-filosi-x": {
+   "n": "Cafe Seven",
+   "la": 42.929,
+   "lo": 12.059,
+   "p": "town",
+   "c": "Monteleone d'Orvieto",
+   "co": "Italy",
+   "cc": "IT",
+   "r": "Europe",
+   "na": "",
+   "no": "Wine chosen by Andrea Filosi; placed in the village the guest named."
+  },
+  "anna-maria-island-us": {
+   "n": null,
+   "la": 27.53,
+   "lo": -82.733,
+   "p": "region",
+   "c": "Anna Maria Island",
+   "co": "United States",
+   "cc": "US",
+   "r": "North America",
+   "na": "Florida",
+   "no": "Pinned on the island the guest named."
+  },
+  "ao-nang-th": {
+   "n": null,
+   "la": 8.0326,
+   "lo": 98.8227,
+   "p": "town",
+   "c": "Ao Nang",
+   "co": "Thailand",
+   "cc": "TH",
+   "r": "Asia",
+   "na": "",
+   "no": "Pinned in the beach town the guest named."
+  },
+  "arrochar-glasgow": {
+   "n": "Arrochar",
+   "la": 56.196,
+   "lo": -4.742,
+   "p": "town",
+   "c": "Arrochar",
+   "co": "United Kingdom",
+   "cc": "GB",
+   "r": "Europe",
+   "na": "Scotland",
+   "no": "The guest named the village, not the venue."
+  },
+  "belfast-and-i-x": {
+   "n": "A restaurant in Belfast",
+   "la": 54.5973,
+   "lo": -5.9301,
+   "p": "city",
+   "c": "Belfast",
+   "co": "United Kingdom",
+   "cc": "GB",
+   "r": "Europe",
+   "na": "Northern Ireland",
+   "no": "The guest named the city, not the restaurant."
+  },
+  "bimber-x": {
+   "n": "Bimber Distillery",
+   "la": 51.53,
+   "lo": -0.27,
+   "p": "neighbourhood",
+   "c": "London",
+   "co": "United Kingdom",
+   "cc": "GB",
+   "r": "Europe",
+   "na": "England",
+   "no": "Whisky producer, Park Royal."
+  },
+  "bullhouse-glasgow": {
+   "n": "Bullhouse Brew Co",
+   "la": 54.597,
+   "lo": -5.9,
+   "p": "neighbourhood",
+   "c": "Belfast",
+   "co": "United Kingdom",
+   "cc": "GB",
+   "r": "Europe",
+   "na": "Northern Ireland",
+   "no": "Brewery, east Belfast."
+  },
+  "cape-verde-glasgow": {
+   "n": "Cape Verde",
+   "la": 16.0,
+   "lo": -24.0,
+   "p": "country",
+   "c": "",
+   "co": "Cape Verde",
+   "cc": "CV",
+   "r": "Africa",
+   "na": "",
+   "no": "The guest named the country, not a venue."
+  },
+  "cartmel-edinburgh": {
+   "n": "Cartmel Village Shop",
+   "la": 54.2006,
+   "lo": -2.953,
+   "p": "town",
+   "c": "Cartmel",
+   "co": "United Kingdom",
+   "cc": "GB",
+   "r": "Europe",
+   "na": "England",
+   "no": "Home of Cartmel sticky toffee pudding."
+  },
+  "carvoeiro-pt": {
+   "n": null,
+   "la": 37.096,
+   "lo": -8.472,
+   "p": "town",
+   "c": "Carvoeiro",
+   "co": "Portugal",
+   "cc": "PT",
+   "r": "Europe",
+   "na": "",
+   "no": "Pinned in the town the guest named."
+  },
+  "cologne-glasgow": {
+   "n": "A restaurant in Cologne",
+   "la": 50.9375,
+   "lo": 6.9603,
+   "p": "city",
+   "c": "Cologne",
+   "co": "Germany",
+   "cc": "DE",
+   "r": "Europe",
+   "na": "",
+   "no": "The guest named the city, not the restaurant."
+  },
+  "croig-on-mull-x": {
+   "n": "Croig, Mull",
+   "la": 56.615,
+   "lo": -6.233,
+   "p": "town",
+   "c": "Croig",
+   "co": "United Kingdom",
+   "cc": "GB",
+   "r": "Europe",
+   "na": "Scotland",
+   "no": "Seafood landed at Croig harbour."
+  },
+  "derbyshire-glasgow": {
+   "n": "The Barrel Inn",
+   "la": 53.306,
+   "lo": -1.683,
+   "p": "street",
+   "c": "Bretton",
+   "co": "United Kingdom",
+   "cc": "GB",
+   "r": "Europe",
+   "na": "England",
+   "no": "Pub at Bretton, near Eyam."
+  },
+  "disney-world-x": {
+   "n": "Walt Disney World",
+   "la": 28.3852,
+   "lo": -81.5639,
+   "p": "region",
+   "c": "Orlando",
+   "co": "United States",
+   "cc": "US",
+   "r": "North America",
+   "na": "Florida",
+   "no": "Anywhere in the resort, as the guest said."
+  },
+  "duffotwn-x": {
+   "n": "Dufftown",
+   "la": 57.447,
+   "lo": -3.129,
+   "p": "town",
+   "c": "Dufftown",
+   "co": "United Kingdom",
+   "cc": "GB",
+   "r": "Europe",
+   "na": "Scotland",
+   "no": "Balvenie Street, Dufftown."
+  },
+  "dunblane-and-ive-glasgow": {
+   "n": "A hotel in Dunblane",
+   "la": 56.187,
+   "lo": -3.965,
+   "p": "town",
+   "c": "Dunblane",
+   "co": "United Kingdom",
+   "cc": "GB",
+   "r": "Europe",
+   "na": "Scotland",
+   "no": "The guest named the town, not the hotel."
+  },
+  "duration-london": {
+   "n": "Duration Brewing",
+   "la": 52.714,
+   "lo": 0.626,
+   "p": "town",
+   "c": "West Acre",
+   "co": "United Kingdom",
+   "cc": "GB",
+   "r": "Europe",
+   "na": "England",
+   "no": "Brewery in Norfolk."
+  },
+  "elviria-marbella-x": {
+   "n": "A cafe in Elviria",
+   "la": 36.499,
+   "lo": -4.772,
+   "p": "town",
+   "c": "Marbella",
+   "co": "Spain",
+   "cc": "ES",
+   "r": "Europe",
+   "na": "",
+   "no": "The guest named the area, not the cafe."
+  },
+  "fromm-edinburgh": {
+   "n": "Fromm Winery",
+   "la": -41.52,
+   "lo": 173.86,
+   "p": "town",
+   "c": "Blenheim",
+   "co": "New Zealand",
+   "cc": "NZ",
+   "r": "Oceania",
+   "na": "",
+   "no": "Winery, Marlborough."
+  },
+  "george-square-glasgow": {
+   "n": "The Atlantis, George Square",
+   "la": 55.8611,
+   "lo": -4.2502,
+   "p": "neighbourhood",
+   "c": "Glasgow",
+   "co": "United Kingdom",
+   "cc": "GB",
+   "r": "Europe",
+   "na": "Scotland",
+   "no": "Placed on George Square, as the guest said."
+  },
+  "germany-balck-forest-x": {
+   "n": "Black Forest",
+   "la": 48.0,
+   "lo": 8.2,
+   "p": "region",
+   "c": "",
+   "co": "Germany",
+   "cc": "DE",
+   "r": "Europe",
+   "na": "",
+   "no": "The guest named the region."
+  },
+  "glorious-glasgow": {
+   "n": null,
+   "la": 55.8609,
+   "lo": -4.2514,
+   "p": "city",
+   "c": "Glasgow",
+   "co": "United Kingdom",
+   "cc": "GB",
+   "r": "Europe",
+   "na": "Scotland",
+   "no": "Exact location not known; pinned in the city named by the guest."
+  },
+  "gothenburg-se": {
+   "n": null,
+   "la": 57.7089,
+   "lo": 11.9746,
+   "p": "city",
+   "c": "Gothenburg",
+   "co": "Sweden",
+   "cc": "SE",
+   "r": "Europe",
+   "na": "",
+   "no": "The guest named the city."
+  },
+  "gozo-x": {
+   "n": "ION Harbour",
+   "la": 35.899,
+   "lo": 14.514,
+   "p": "street",
+   "c": "Valletta",
+   "co": "Malta",
+   "cc": "MT",
+   "r": "Europe",
+   "na": "",
+   "no": "Restaurant in Valletta; the celeriac came from Gozo."
+  },
+  "green-lanes-bakeries-x": {
+   "n": "Green Lanes bakeries",
+   "la": 51.579,
+   "lo": -0.099,
+   "p": "neighbourhood",
+   "c": "London",
+   "co": "United Kingdom",
+   "cc": "GB",
+   "r": "Europe",
+   "na": "England",
+   "no": "Shops along Green Lanes, Harringay."
+  },
+  "isle-of-eigg-b-b-glasgow": {
+   "n": "A B&B on Eigg",
+   "la": 56.89,
+   "lo": -6.13,
+   "p": "region",
+   "c": "Isle of Eigg",
+   "co": "United Kingdom",
+   "cc": "GB",
+   "r": "Europe",
+   "na": "Scotland",
+   "no": "The guest named the island, not the B&B."
+  },
+  "kerela-glasgow": {
+   "n": "Kerala",
+   "la": 10.85,
+   "lo": 76.27,
+   "p": "region",
+   "c": "",
+   "co": "India",
+   "cc": "IN",
+   "r": "Asia",
+   "na": "",
+   "no": "The guest named the state."
+  },
+  "kobe-jp": {
+   "n": null,
+   "la": 34.6901,
+   "lo": 135.1955,
+   "p": "city",
+   "c": "Kobe",
+   "co": "Japan",
+   "cc": "JP",
+   "r": "Asia",
+   "na": "",
+   "no": "The guest named the city."
+  },
+  "l-etacq-je": {
+   "n": null,
+   "la": 49.258,
+   "lo": -2.241,
+   "p": "neighbourhood",
+   "c": "L'Etacq",
+   "co": "Jersey",
+   "cc": "JE",
+   "r": "Europe",
+   "na": "",
+   "no": "Oysters at L'Etacq, St Ouen."
+  },
+  "liverpool-food-scene-leeds": {
+   "n": "Liverpool",
+   "la": 53.4084,
+   "lo": -2.9916,
+   "p": "city",
+   "c": "Liverpool",
+   "co": "United Kingdom",
+   "cc": "GB",
+   "r": "Europe",
+   "na": "England",
+   "no": "The guest named the city."
+  },
+  "londons-chinatown-edinburgh": {
+   "n": "London's Chinatown",
+   "la": 51.5113,
+   "lo": -0.131,
+   "p": "neighbourhood",
+   "c": "London",
+   "co": "United Kingdom",
+   "cc": "GB",
+   "r": "Europe",
+   "na": "England",
+   "no": "Gerrard Street area."
+  },
+  "lossiemouth-i-x": {
+   "n": "Lossiemouth",
+   "la": 57.721,
+   "lo": -3.287,
+   "p": "town",
+   "c": "Lossiemouth",
+   "co": "United Kingdom",
+   "cc": "GB",
+   "r": "Europe",
+   "na": "Scotland",
+   "no": "The guest named the town."
+  },
+  "madiera-edinburgh": {
+   "n": "Madeira",
+   "la": 32.65,
+   "lo": -16.91,
+   "p": "region",
+   "c": "",
+   "co": "Portugal",
+   "cc": "PT",
+   "r": "Europe",
+   "na": "",
+   "no": "Brisa is a Madeira soft drink."
+  },
+  "marbella-glasgow": {
+   "n": "A rotisserie in Marbella",
+   "la": 36.5101,
+   "lo": -4.8825,
+   "p": "city",
+   "c": "Marbella",
+   "co": "Spain",
+   "cc": "ES",
+   "r": "Europe",
+   "na": "",
+   "no": "The guest named the town, not the shop."
+  },
+  "maria-sheffield-x": {
+   "n": "Maria",
+   "la": 53.3811,
+   "lo": -1.4701,
+   "p": "citycentre",
+   "c": "Sheffield",
+   "co": "United Kingdom",
+   "cc": "GB",
+   "r": "Europe",
+   "na": "England",
+   "no": "Sheffield city centre, as the guest said."
+  },
+  "matassa-glasgow": {
+   "n": "Domaine Matassa",
+   "la": 42.75,
+   "lo": 2.75,
+   "p": "town",
+   "c": "Calce",
+   "co": "France",
+   "cc": "FR",
+   "r": "Europe",
+   "na": "",
+   "no": "Wine producer, Roussillon."
+  },
+  "modena-edinburgh": {
+   "n": "Modena",
+   "la": 44.6471,
+   "lo": 10.9252,
+   "p": "city",
+   "c": "Modena",
+   "co": "Italy",
+   "cc": "IT",
+   "r": "Europe",
+   "na": "",
+   "no": "Balsamic vinegar from Modena."
+  },
+  "montalcino-glasgow": {
+   "n": "Montalcino",
+   "la": 43.058,
+   "lo": 11.489,
+   "p": "town",
+   "c": "Montalcino",
+   "co": "Italy",
+   "cc": "IT",
+   "r": "Europe",
+   "na": "",
+   "no": "The guest named the town."
+  },
+  "mosel-glasgow": {
+   "n": "Mosel",
+   "la": 49.95,
+   "lo": 7.1,
+   "p": "region",
+   "c": "",
+   "co": "Germany",
+   "cc": "DE",
+   "r": "Europe",
+   "na": "",
+   "no": "The guest named the wine region."
+  },
+  "ni-takeaway-x": {
+   "n": "Northern Irish Chinese takeaways",
+   "la": 54.6,
+   "lo": -6.6,
+   "p": "region",
+   "c": "",
+   "co": "United Kingdom",
+   "cc": "GB",
+   "r": "Europe",
+   "na": "Northern Ireland",
+   "no": "The guest named the region, not a takeaway."
+  },
+  "nami-edinburgh": {
+   "n": null,
+   "la": 55.9533,
+   "lo": -3.1883,
+   "p": "city",
+   "c": "Edinburgh",
+   "co": "United Kingdom",
+   "cc": "GB",
+   "r": "Europe",
+   "na": "Scotland",
+   "no": "Exact location not known; pinned in the city named by the guest."
+  },
+  "newark-upon-trent-michelin-x": {
+   "n": "Taylor's",
+   "la": 53.076,
+   "lo": -0.809,
+   "p": "town",
+   "c": "Newark-on-Trent",
+   "co": "United Kingdom",
+   "cc": "GB",
+   "r": "Europe",
+   "na": "England",
+   "no": "The guest named the town."
+  },
+  "north-east-of-thailand-x": {
+   "n": "Isan (north-east Thailand)",
+   "la": 15.8,
+   "lo": 103.0,
+   "p": "region",
+   "c": "",
+   "co": "Thailand",
+   "cc": "TH",
+   "r": "Asia",
+   "na": "",
+   "no": "The guest named the region."
+  },
+  "north-yorkshire-i-x": {
+   "n": "A pub in North Yorkshire",
+   "la": 54.2,
+   "lo": -1.5,
+   "p": "region",
+   "c": "",
+   "co": "United Kingdom",
+   "cc": "GB",
+   "r": "Europe",
+   "na": "England",
+   "no": "The guest named the county, not the pub."
+  },
+  "obergurgl-at": {
+   "n": null,
+   "la": 46.871,
+   "lo": 11.027,
+   "p": "town",
+   "c": "Obergurgl",
+   "co": "Austria",
+   "cc": "AT",
+   "r": "Europe",
+   "na": "",
+   "no": "The guest named the village."
+  },
+  "osaka-yakiniku-x": {
+   "n": "Yakiniku in Osaka",
+   "la": 34.6937,
+   "lo": 135.5023,
+   "p": "city",
+   "c": "Osaka",
+   "co": "Japan",
+   "cc": "JP",
+   "r": "Asia",
+   "na": "",
+   "no": "The guest named the city."
+  },
+  "pablos-x": {
+   "n": "Pablo's, Pilgrim Street",
+   "la": 54.972,
+   "lo": -1.611,
+   "p": "street",
+   "c": "Newcastle",
+   "co": "United Kingdom",
+   "cc": "GB",
+   "r": "Europe",
+   "na": "England",
+   "no": "Placed on Pilgrim Street, as the guest said."
+  },
+  "paderborn-glasgow": {
+   "n": "Paderborn",
+   "la": 51.7189,
+   "lo": 8.7575,
+   "p": "city",
+   "c": "Paderborn",
+   "co": "Germany",
+   "cc": "DE",
+   "r": "Europe",
+   "na": "",
+   "no": "Paderborner pilsner, brewed in the city."
+  },
+  "perth-leisure-pool-crieff": {
+   "n": null,
+   "la": 56.394,
+   "lo": -3.444,
+   "p": "street",
+   "c": "Perth",
+   "co": "United Kingdom",
+   "cc": "GB",
+   "r": "Europe",
+   "na": "Scotland",
+   "no": "Glasgow Road, Perth."
+  },
+  "peter-jakob-kuhn-edinburgh": {
+   "n": "Peter Jakob Kühn",
+   "la": 50.006,
+   "lo": 8.019,
+   "p": "town",
+   "c": "Oestrich-Winkel",
+   "co": "Germany",
+   "cc": "DE",
+   "r": "Europe",
+   "na": "",
+   "no": "Wine producer, Rheingau."
+  },
+  "pier-house-hotel-glasgow": {
+   "n": null,
+   "la": 56.554,
+   "lo": -5.412,
+   "p": "street",
+   "c": "Port Appin",
+   "co": "United Kingdom",
+   "cc": "GB",
+   "r": "Europe",
+   "na": "Scotland",
+   "no": "Hotel on the pier at Port Appin."
+  },
+  "plaza-nueva-bilbao": {
+   "n": null,
+   "la": 43.2593,
+   "lo": -2.9241,
+   "p": "street",
+   "c": "Bilbao",
+   "co": "Spain",
+   "cc": "ES",
+   "r": "Europe",
+   "na": "",
+   "no": "Pintxos bars around the square."
+  },
+  "reggio-emilia-x": {
+   "n": "Reggio Emilia",
+   "la": 44.6983,
+   "lo": 10.6312,
+   "p": "city",
+   "c": "Reggio Emilia",
+   "co": "Italy",
+   "cc": "IT",
+   "r": "Europe",
+   "na": "",
+   "no": "The guest named the city."
+  },
+  "renaldos-vanilla-joes-glasgow": {
+   "n": "Renaldo's and Vanilla Joe's",
+   "la": 55.4586,
+   "lo": -4.6292,
+   "p": "region",
+   "c": "Ayr",
+   "co": "United Kingdom",
+   "cc": "GB",
+   "r": "Europe",
+   "na": "Scotland",
+   "no": "Ayrshire ice cream parlours; placed in Ayrshire."
+  },
+  "rome-italy-x": {
+   "n": "Rome",
+   "la": 41.9028,
+   "lo": 12.4964,
+   "p": "city",
+   "c": "Rome",
+   "co": "Italy",
+   "cc": "IT",
+   "r": "Europe",
+   "na": "",
+   "no": "The guest named the city."
+  },
+  "rothe-glen-gb": {
+   "n": "Rothes Glen",
+   "la": 57.541,
+   "lo": -3.207,
+   "p": "street",
+   "c": "Rothes",
+   "co": "United Kingdom",
+   "cc": "GB",
+   "r": "Europe",
+   "na": "Scotland",
+   "no": "Hotel near Rothes, Speyside."
+  },
+  "rouken-glen-park-glasgow": {
+   "n": null,
+   "la": 55.806,
+   "lo": -4.306,
+   "p": "neighbourhood",
+   "c": "Glasgow",
+   "co": "United Kingdom",
+   "cc": "GB",
+   "r": "Europe",
+   "na": "Scotland",
+   "no": "The park, Giffnock."
+  },
+  "salnes-edinburgh": {
+   "n": "Val do Salnés",
+   "la": 42.5,
+   "lo": -8.8,
+   "p": "region",
+   "c": "",
+   "co": "Spain",
+   "cc": "ES",
+   "r": "Europe",
+   "na": "",
+   "no": "Albariño country, Rías Baixas."
+  },
+  "salzburg-x": {
+   "n": null,
+   "la": 47.8095,
+   "lo": 13.055,
+   "p": "city",
+   "c": "Salzburg",
+   "co": "Austria",
+   "cc": "AT",
+   "r": "Europe",
+   "na": "",
+   "no": "The guest named the city."
+  },
+  "sardinia-x": {
+   "n": null,
+   "la": 40.12,
+   "lo": 9.01,
+   "p": "region",
+   "c": "",
+   "co": "Italy",
+   "cc": "IT",
+   "r": "Europe",
+   "na": "",
+   "no": "The guest named the island."
+  },
+  "sicily-x": {
+   "n": "Taormina",
+   "la": 37.8516,
+   "lo": 15.2853,
+   "p": "town",
+   "c": "Taormina",
+   "co": "Italy",
+   "cc": "IT",
+   "r": "Europe",
+   "na": "",
+   "no": "The guest named the town."
+  },
+  "sicily-or-glasgow": {
+   "n": "Sicily",
+   "la": 37.6,
+   "lo": 14.02,
+   "p": "region",
+   "c": "",
+   "co": "Italy",
+   "cc": "IT",
+   "r": "Europe",
+   "na": "",
+   "no": "The guest named the island."
+  },
+  "skiathos-edinburgh": {
+   "n": null,
+   "la": 39.162,
+   "lo": 23.49,
+   "p": "region",
+   "c": "Skiathos",
+   "co": "Greece",
+   "cc": "GR",
+   "r": "Europe",
+   "na": "",
+   "no": "The guest named the island."
+  },
+  "skopelos-x": {
+   "n": null,
+   "la": 39.123,
+   "lo": 23.726,
+   "p": "region",
+   "c": "Skopelos",
+   "co": "Greece",
+   "cc": "GR",
+   "r": "Europe",
+   "na": "",
+   "no": "The guest named the island."
+  },
+  "sligachan-loch-edinburgh": {
+   "n": "The Three Chimneys",
+   "la": 57.439,
+   "lo": -6.648,
+   "p": "street",
+   "c": "Colbost",
+   "co": "United Kingdom",
+   "cc": "GB",
+   "r": "Europe",
+   "na": "Scotland",
+   "no": "Restaurant at Colbost, Skye."
+  },
+  "songwat-bangkok": {
+   "n": "Song Wat Road",
+   "la": 13.74,
+   "lo": 100.507,
+   "p": "street",
+   "c": "Bangkok",
+   "co": "Thailand",
+   "cc": "TH",
+   "r": "Asia",
+   "na": "",
+   "no": "Song Wat Road, Bangkok."
+  },
+  "south-west-france-glasgow": {
+   "n": null,
+   "la": 43.9,
+   "lo": 0.5,
+   "p": "region",
+   "c": "",
+   "co": "France",
+   "cc": "FR",
+   "r": "Europe",
+   "na": "",
+   "no": "The guest named the region."
+  },
+  "tenuta-san-guido-glasgow": {
+   "n": null,
+   "la": 43.23,
+   "lo": 10.61,
+   "p": "town",
+   "c": "Bolgheri",
+   "co": "Italy",
+   "cc": "IT",
+   "r": "Europe",
+   "na": "",
+   "no": "Wine producer, Bolgheri."
+  },
+  "the-highland-crieff": {
+   "n": "Highland Park Distillery",
+   "la": 58.969,
+   "lo": -2.955,
+   "p": "street",
+   "c": "Kirkwall",
+   "co": "United Kingdom",
+   "cc": "GB",
+   "r": "Europe",
+   "na": "Scotland",
+   "no": "Distillery, Kirkwall, Orkney."
+  },
+  "the-ileach-glasgow": {
+   "n": "The Ileach (Islay)",
+   "la": 55.75,
+   "lo": -6.2,
+   "p": "region",
+   "c": "Islay",
+   "co": "United Kingdom",
+   "cc": "GB",
+   "r": "Europe",
+   "na": "Scotland",
+   "no": "An Islay whisky; placed on the island."
+  },
+  "tooting-glasgow": {
+   "n": "Gourmet 2",
+   "la": 51.4275,
+   "lo": -0.168,
+   "p": "neighbourhood",
+   "c": "London",
+   "co": "United Kingdom",
+   "cc": "GB",
+   "r": "Europe",
+   "na": "England",
+   "no": "Tooting, as the guest said."
+  },
+  "venice-beach-edinburgh": {
+   "n": "C&O Trattoria",
+   "la": 33.985,
+   "lo": -118.472,
+   "p": "street",
+   "c": "Los Angeles",
+   "co": "United States",
+   "cc": "US",
+   "r": "North America",
+   "na": "California",
+   "no": "Venice Beach."
+  },
+  "verdant-aberdeen": {
+   "n": "Verdant Brewing",
+   "la": 50.15,
+   "lo": -5.08,
+   "p": "town",
+   "c": "Falmouth",
+   "co": "United Kingdom",
+   "cc": "GB",
+   "r": "Europe",
+   "na": "England",
+   "no": "Brewery, Cornwall."
+  },
+  "victorian-market-x": {
+   "n": "Victorian Market",
+   "la": 57.479,
+   "lo": -4.226,
+   "p": "street",
+   "c": "Inverness",
+   "co": "United Kingdom",
+   "cc": "GB",
+   "r": "Europe",
+   "na": "Scotland",
+   "no": "Food court, Inverness city centre."
+  },
+  "vigo-es": {
+   "n": null,
+   "la": 42.2406,
+   "lo": -8.7207,
+   "p": "city",
+   "c": "Vigo",
+   "co": "Spain",
+   "cc": "ES",
+   "r": "Europe",
+   "na": "",
+   "no": "The guest named the city."
+  },
+  "welbeck-estate-glasgow": {
+   "n": null,
+   "la": 53.265,
+   "lo": -1.165,
+   "p": "town",
+   "c": "Worksop",
+   "co": "United Kingdom",
+   "cc": "GB",
+   "r": "Europe",
+   "na": "England",
+   "no": "Home of Stichelton cheese."
+  },
+  "woven-pure-malt-aberdeen": {
+   "n": "Woven Whisky",
+   "la": 55.976,
+   "lo": -3.17,
+   "p": "neighbourhood",
+   "c": "Edinburgh",
+   "co": "United Kingdom",
+   "cc": "GB",
+   "r": "Europe",
+   "na": "Scotland",
+   "no": "Whisky makers, Leith."
+  }
+ },
+ "merge": [
+  [
+   "whip-gluten-free-bakery-glasgow",
+   "whip-bakes-by-amy-glasgow"
+  ],
+  [
+   "111-by-modou-x",
+   "111-or-studio-by-modou-i-glasgow"
+  ],
+  [
+   "time-marine-beach-bar-x",
+   "antiparos-glasgow"
+  ],
+  [
+   "fife-arms-x",
+   "braemar-glasgow"
+  ],
+  [
+   "crabshakk-finnieston-x",
+   "crab-shak-glasgow"
+  ],
+  [
+   "crabshakk-finnieston-x",
+   "crabshaak-glasgow"
+  ],
+  [
+   "crabshakk-finnieston-x",
+   "crabskak-glasgow"
+  ],
+  [
+   "gleneagles-townhouse-x",
+   "glen-glasgow"
+  ],
+  [
+   "oban-seafood-hut-glasgow",
+   "green-oban-seafood-hut-glasgow"
+  ],
+  [
+   "i-chai-glasgow",
+   "i-chai-chinese-x"
+  ],
+  [
+   "loch-fyne-oyster-bar-glasgow",
+   "loch-glasgow"
+  ],
+  [
+   "amulet-x",
+   "matt-glasgow"
+  ],
+  [
+   "mrs-falafel-x",
+   "mrs-fafafeal-glasgow"
+  ],
+  [
+   "namaste-inbhir-nis-inverness",
+   "namaste-inbhir-nis-x"
+  ],
+  [
+   "norah-edinburgh",
+   "norah-glasgow"
+  ],
+  [
+   "mother-india-restaurant-x",
+   "or-mother-india-glasgow"
+  ],
+  [
+   "ocean-basket-limassol",
+   "ocean-basket-limassol-x"
+  ],
+  [
+   "pablo-eggs-go-bao-edinburgh",
+   "pabloseggsgobao-glasgow"
+  ],
+  [
+   "padulas-x",
+   "padulas-island-stores-portree"
+  ],
+  [
+   "pepe-s-x",
+   "pepe-glasgow"
+  ],
+  [
+   "restaurant-gordon-ramsay-london",
+   "restaurant-gordon-ramsey-x"
+  ],
+  [
+   "st-luke-s-glasgow",
+   "saint-luke-edinburgh"
+  ],
+  [
+   "st-luke-s-glasgow",
+   "st-lukes-at-the-barras-x"
+  ],
+  [
+   "peckham-bazaar-x",
+   "seasonal-balkan-cooking-x"
+  ],
+  [
+   "paesano-pizza-west-end-x",
+   "sourdough-pizza-craftsmanship-glasgow"
+  ],
+  [
+   "tavern-in-the-square-salem-nh",
+   "square-boston"
+  ],
+  [
+   "taste-good-chinese-edinburgh",
+   "taste-good-x"
+  ],
+  [
+   "the-new-denver-cullen",
+   "the-new-denver-aberdeen"
+  ],
+  [
+   "tiffney-s-steak-house-edinburgh",
+   "tiffneys-glasgow"
+  ],
+  [
+   "wilson-s-glasgow",
+   "wilson-glasgow"
+  ],
+  [
+   "anarkali-indian-restaurant-x",
+   "with-pj-glasgow"
+  ],
+  [
+   "harker-s-farm-shop-clipston-on-the-wolds",
+   "blackberry-farm-glasgow"
+  ]
+ ]
+}

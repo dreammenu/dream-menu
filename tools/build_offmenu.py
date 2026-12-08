@@ -60,6 +60,7 @@ def main():
     aw = load_js('awards-map.js')
     reg = {m['n']: m['r'] for m in dm['markets'] if m['k'] == 'country'}
     reg.update(REGION_OF)
+    dm['venues'] = [v for v in dm['venues'] if v.get('os') != 'om']   # Off Menu rows folded in by add_offmenu_venues.py
     dmv = [v for v in dm['venues'] if v.get('la') is not None and v.get('p') in ('exact', 'street')]
     awp = aw['places']
 

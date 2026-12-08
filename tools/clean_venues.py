@@ -116,7 +116,8 @@ def main():
                                             key=lambda v: (-v['m'], -v.get('g', 0), prior.get(v['i'], 10 ** 6)))[:10]]
     meta = D['meta']
     named = [v for v in V if v['m'] > 0]
-    meta.update(on_map=len(V), on_map_pinned=sum(1 for v in V if 'la' in v), listed=len(V) - len(named),
+    meta.update(on_map=len(V), on_map_pinned=sum(1 for v in V if 'la' in v), listed=sum(1 for v in V if not v['m'] and v.get('os') != 'om'),
+                offmenu=sum(1 for v in V if v.get('os') == 'om'),
                 venues=len(named), pinned=sum(1 for v in named if 'la' in v),
                 located=sum(1 for v in V if v['t'] == 'L'), approximate=sum(1 for v in V if v['t'] == 'A'),
                 unpinned=sum(1 for v in V if v['t'] == 'U'), mentions=sum(v['m'] for v in V),

@@ -2,19 +2,19 @@
 "extract": "2026-12-08",
 "built": "2026-12-08",
 "source": "Food Standards Agency, Food Hygiene Information Scheme open data (Open Government Licence v3.0)",
-"n_scot": 1422,
-"n_exact": 856,
-"n_listed": 807,
+"n_scot": 1382,
+"n_exact": 857,
+"n_listed": 802,
 "n_new": 27,
-"n_check": 155,
-"ir_named": 11.3,
+"n_check": 156,
+"ir_named": 11.4,
 "ir_all": 9.1,
 "lic": {
 "n": 1306,
 "matched": 172,
 "latest": "2026-05-27"
 },
-"n_rated": 750,
+"n_rated": 747,
 "n_pool": 13122,
 "v": {
 "crabshakk-finnieston-x": {
@@ -3990,16 +3990,6 @@
 "vietfresh-restaurant-x": {
 "s": "check"
 },
-"whip-bakes-by-amy-glasgow": {
-"s": "listed",
-"r": "Pass",
-"d": "2021-09-02",
-"t": "Other catering premises",
-"f": "1403401",
-"q": "postcode",
-"c": 0.95,
-"rn": "Amy Bakes"
-},
 "white-cart-chip-shop-glasgow": {
 "s": "listed",
 "r": "Pass",
@@ -5062,6 +5052,9 @@
 "c": 1.0,
 "rn": "Fellali Cafe"
 },
+"fife-arms-x": {
+"s": "check"
+},
 "figo-s-peri-peri-x": {
 "s": "listed",
 "r": "Pass",
@@ -5091,16 +5084,6 @@
 "forum-cafe-kilmarnock": {
 "s": "check"
 },
-"fromm-edinburgh": {
-"s": "listed",
-"r": "Pass",
-"d": "2023-05-15",
-"t": "Retailers - other",
-"f": "930581",
-"q": "postcode",
-"c": 1.0,
-"rn": "From Bakery Lane"
-},
 "garlogie-inn-aberdeen": {
 "s": "listed",
 "r": "Pass",
@@ -5126,16 +5109,6 @@
 },
 "giulia-glasgow": {
 "s": "check"
-},
-"glen-glasgow": {
-"s": "listed",
-"r": "Awaiting Inspection",
-"d": "2018-06-12",
-"t": "Mobile caterer",
-"f": "1057123",
-"q": "postcode",
-"c": 0.9,
-"rn": "Glen Reader"
 },
 "glenelg-inn-x": {
 "s": "listed",
@@ -5687,16 +5660,6 @@
 "c": 1.0,
 "rn": "Little Tuscany"
 },
-"loch-glasgow": {
-"s": "listed",
-"r": "Awaiting Inspection",
-"d": "2019-07-10",
-"t": "Mobile caterer",
-"f": "1031386",
-"q": "shared",
-"c": 0.9,
-"rn": "Cruise Loch Ness Coffee Co"
-},
 "loch-fyne-oyster-bar-glasgow": {
 "s": "listed",
 "r": "Pass",
@@ -5807,16 +5770,6 @@
 "q": "postcode",
 "c": 1.0,
 "rn": "Massawa"
-},
-"matt-glasgow": {
-"s": "listed",
-"r": "Pass",
-"d": "2018-01-10",
-"t": "Other catering premises",
-"f": "1688581",
-"q": "shared",
-"c": 0.9,
-"rn": "Bakeology With Matt"
 },
 "mcdonald-glasgow": {
 "s": "listed",
@@ -6514,6 +6467,16 @@
 "q": "postcode",
 "c": 1.0,
 "rn": "Skirlies Ltd"
+},
+"sligachan-loch-edinburgh": {
+"s": "listed",
+"r": "Pass",
+"d": "2024-09-06",
+"t": "Restaurant/Cafe/Canteen",
+"f": "562260",
+"q": "near",
+"c": 1.0,
+"rn": "The Three Chimneys"
 },
 "sloans-x": {
 "s": "listed",
@@ -7440,16 +7403,6 @@
 "g": "2008-09-05",
 "h": "b0f99a860f"
 }
-},
-"wilson-glasgow": {
-"s": "listed",
-"r": "Pass",
-"d": "2025-09-12",
-"t": "Other catering premises",
-"f": "1853292",
-"q": "shared",
-"c": 0.9,
-"rn": "Sarah Wilson Bakes (Little Wren Bake Shed)"
 },
 "wilson-s-glasgow": {
 "s": "listed",

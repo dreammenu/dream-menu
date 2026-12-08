@@ -10,7 +10,7 @@
   {
    "id": "owners",
    "t": "Only one favourite has a clear owner",
-   "s": "Crabshakk Finnieston takes 36% of venue mentions for scallops. Steak is spread over 65 venues; the leader has 10%."
+   "s": "Crabshakk Finnieston takes 39% of venue mentions for scallops. Steak is spread over 65 venues; the leader has 10%."
   },
   {
    "id": "comfort",
@@ -110,10 +110,10 @@
    "l": "Scallops",
    "ans": 98,
    "tie": 54,
-   "nv": 34,
+   "nv": 32,
    "lead": "Crabshakk Finnieston",
    "lead_c": "Glasgow",
-   "lead_s": 36
+   "lead_s": 39
   },
   {
    "l": "Soup",

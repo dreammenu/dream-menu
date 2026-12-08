@@ -377,3 +377,16 @@ copyable as text. No data downloads.
 - `tools/build_offmenu.py` writes `/off-menu.js` from `tools/data/off-menu-list.json` (the Off Menu podcast's Recommended Restaurants list, (c) Plosive) and `tools/data/off-menu-recs.json` (Off Menu Recs, an unofficial fan project: guest, episode, dishes and course, no transcript quotes). City coordinates live in `tools/offmenu_places.py`.
 - The map loads it after the page is usable, as a second switchable layer beside awards. It covers 770 venues (131 at confirmed addresses matched to Dream Menu or the awards layer, the rest placed in their city or area and labelled as such) and 78 chains (listed, not pinned). The layer has filters, city and country panels, cross-links with Dream Menu venues and award records, search and `#offmenu-<id>` links.
 - It is an outside source, credited on every panel and in the footer, and is never counted in Dream Menu's interview figures. To refresh, replace the two JSON files and run the builder.
+
+### Unpinned venues and Off Menu in the datasets (8 December 2026)
+- `tools/place_unpinned.py tools/data/unpinned-placements-2026-12-08.json`, then `tools/clean_venues.py`:
+  - 80 venues that had no pin now have approximate pins, at the level the guest's words support.
+  - 32 misspellings and fragments are folded into venues already on the map (for example Crab Shak, Crabshaak and Crabskak into Crabshakk).
+  - The 100 left unpinned are not places (a drink, a brand, a person, a film, a home kitchen, a whole country), so they stay counted but unpinned.
+- `tools/add_offmenu_venues.py`, run after `build_offmenu.py` and before `clean_venues.py`:
+  - Off Menu podcast venues in cities that are not deep Dream Menu markets are added to dm-data.js with `os:'om'`, `m:0` and an `om` field holding the guests and the dishes picked on air.
+  - Dream Menu venues the show also recommends get the same `om` field.
+  - partner/data/venues-base.csv gains a `source` column.
+  - City guides for thinly covered cities get a credited Off Menu card.
+  - On the map these are teal-ringed pins with their own legend switch, and dish, course and diet filters hide them.
+  - They are never counted in mentions, shares or `meta.listed`; `meta.offmenu` holds their count.

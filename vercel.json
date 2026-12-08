@@ -631,6 +631,166 @@
       "source": "/badge",
       "destination": "/operators",
       "permanent": true
+    },
+    {
+      "source": "/venue/whip-bakes-by-amy-glasgow",
+      "destination": "/venue/whip-gluten-free-bakery-glasgow",
+      "permanent": true
+    },
+    {
+      "source": "/venue/111-or-studio-by-modou-i-glasgow",
+      "destination": "/venue/111-by-modou",
+      "permanent": true
+    },
+    {
+      "source": "/venue/antiparos-glasgow",
+      "destination": "/venue/time-marine-beach-bar",
+      "permanent": true
+    },
+    {
+      "source": "/venue/braemar-glasgow",
+      "destination": "/venue/fife-arms",
+      "permanent": true
+    },
+    {
+      "source": "/venue/crab-shak-glasgow",
+      "destination": "/venue/crabshakk-finnieston",
+      "permanent": true
+    },
+    {
+      "source": "/venue/crabshaak-glasgow",
+      "destination": "/venue/crabshakk-finnieston",
+      "permanent": true
+    },
+    {
+      "source": "/venue/crabskak-glasgow",
+      "destination": "/venue/crabshakk-finnieston",
+      "permanent": true
+    },
+    {
+      "source": "/venue/glen-glasgow",
+      "destination": "/venue/gleneagles-townhouse",
+      "permanent": true
+    },
+    {
+      "source": "/venue/green-oban-seafood-hut-glasgow",
+      "destination": "/venue/oban-seafood-hut-glasgow",
+      "permanent": true
+    },
+    {
+      "source": "/venue/i-chai-chinese",
+      "destination": "/venue/i-chai-glasgow",
+      "permanent": true
+    },
+    {
+      "source": "/venue/loch-glasgow",
+      "destination": "/venue/loch-fyne-oyster-bar-glasgow",
+      "permanent": true
+    },
+    {
+      "source": "/venue/matt-glasgow",
+      "destination": "/venue/amulet",
+      "permanent": true
+    },
+    {
+      "source": "/venue/mrs-fafafeal-glasgow",
+      "destination": "/venue/mrs-falafel",
+      "permanent": true
+    },
+    {
+      "source": "/venue/namaste-inbhir-nis",
+      "destination": "/venue/namaste-inbhir-nis-inverness",
+      "permanent": true
+    },
+    {
+      "source": "/venue/norah-glasgow",
+      "destination": "/venue/norah-edinburgh",
+      "permanent": true
+    },
+    {
+      "source": "/venue/or-mother-india-glasgow",
+      "destination": "/venue/mother-india-restaurant",
+      "permanent": true
+    },
+    {
+      "source": "/venue/ocean-basket-limassol",
+      "destination": "/venue/ocean-basket-limassol",
+      "permanent": true
+    },
+    {
+      "source": "/venue/pabloseggsgobao-glasgow",
+      "destination": "/venue/pablo-eggs-go-bao-edinburgh",
+      "permanent": true
+    },
+    {
+      "source": "/venue/padulas-island-stores-portree",
+      "destination": "/venue/padulas",
+      "permanent": true
+    },
+    {
+      "source": "/venue/pepe-glasgow",
+      "destination": "/venue/pepe-s",
+      "permanent": true
+    },
+    {
+      "source": "/venue/restaurant-gordon-ramsey",
+      "destination": "/venue/restaurant-gordon-ramsay-london",
+      "permanent": true
+    },
+    {
+      "source": "/venue/saint-luke-edinburgh",
+      "destination": "/venue/st-luke-s-glasgow",
+      "permanent": true
+    },
+    {
+      "source": "/venue/st-lukes-at-the-barras",
+      "destination": "/venue/st-luke-s-glasgow",
+      "permanent": true
+    },
+    {
+      "source": "/venue/seasonal-balkan-cooking",
+      "destination": "/venue/peckham-bazaar",
+      "permanent": true
+    },
+    {
+      "source": "/venue/sourdough-pizza-craftsmanship-glasgow",
+      "destination": "/venue/paesano-pizza-west-end",
+      "permanent": true
+    },
+    {
+      "source": "/venue/square-boston",
+      "destination": "/venue/tavern-in-the-square-salem-nh",
+      "permanent": true
+    },
+    {
+      "source": "/venue/taste-good",
+      "destination": "/venue/taste-good-chinese-edinburgh",
+      "permanent": true
+    },
+    {
+      "source": "/venue/the-new-denver-aberdeen",
+      "destination": "/venue/the-new-denver-cullen",
+      "permanent": true
+    },
+    {
+      "source": "/venue/tiffneys-glasgow",
+      "destination": "/venue/tiffney-s-steak-house-edinburgh",
+      "permanent": true
+    },
+    {
+      "source": "/venue/wilson-glasgow",
+      "destination": "/venue/wilson-s-glasgow",
+      "permanent": true
+    },
+    {
+      "source": "/venue/with-pj-glasgow",
+      "destination": "/venue/anarkali-indian-restaurant",
+      "permanent": true
+    },
+    {
+      "source": "/venue/blackberry-farm-glasgow",
+      "destination": "/venue/harker-s-farm-shop-clipston-on-the-wolds",
+      "permanent": true
     }
   ],
   "headers": [

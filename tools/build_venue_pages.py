@@ -647,8 +647,13 @@ for v in sorted(VENUES, key=lambda v: -(v.get('m') or 0)):
 # places on Dream Menu's own Google Maps list that no guest has named yet (shown on city guides, never counted)
 _bl = {}
 for v in sorted(VENUES, key=lambda v: v['n'].lower()):
-    if v.get('c') and not v.get('m') and v.get('s') != 'closed' and v.get('y') != 'area':
+    if v.get('c') and not v.get('m') and v.get('s') != 'closed' and v.get('y') != 'area' and v.get('os') != 'om':
         _bl.setdefault((v['c'], v['co']), []).append(v)
+# Off Menu podcast picks (tools/add_offmenu_venues.py): shown on the guides for cities Dream Menu covers thinly
+_omc = {}
+for v in sorted(VENUES, key=lambda v: (-len((v.get('om') or {}).get('g') or []), v['n'].lower())):
+    if v.get('om') and v.get('c') and v.get('s') != 'closed':
+        _omc.setdefault((v['c'], v['co']), []).append(v)
 cslug = lambda c, co: slugify(c if co == 'United Kingdom' else f'{c} {co}')
 CITIES = sorted([(c, co) for (c, co), lst in _bc.items() if c and (c, co) in _cm and len([v for v in lst if v.get('y') != 'area']) >= CITY_MIN_V],
                 key=lambda k: -_cm[k]['g'])
@@ -749,6 +754,13 @@ def city_page(c, co):
                  f'but not yet named by a guest, so {"they are" if len(_lv) != 1 else "it is"} not counted above.</p><ul class="pg-list">'
                  + ''.join(f'<li>{vlink(v)}</li>' for v in _lv[:12]) + '</ul>'
                  + (f'<p class="pg-mut"><a href="/map">{fmt(len(_lv) - 12)} more on the map</a></p>' if len(_lv) > 12 else '') + '</div>') if _lv else ''
+    _ov = [] if deep else _omc.get((c, co), [])
+    om_html = (f'<div class="card"><h2>Recommended on the Off Menu podcast</h2><p class="pg-mut" style="margin-top:-4px">Dream Menu&rsquo;s own coverage of {E(c)} is still thin, so here {"are" if len(_ov) != 1 else "is"} {fmt(len(_ov))} place{"s" if len(_ov) != 1 else ""} '
+               f'guests on the Off Menu podcast recommend. An outside source, not counted above.</p><ul class="pg-list">'
+               + ''.join(f'<li>{vlink(v)} <span class="pg-mut">{E(", ".join(v["om"]["g"][:2]))}{" · named by Dream Menu guests too" if v.get("m") else ""}</span></li>' for v in _ov[:12]) + '</ul>'
+               + (f'<p class="pg-mut"><a href="/map">{fmt(len(_ov) - 12)} more on the map</a></p>' if len(_ov) > 12 else '')
+               + '<p class="pg-mut" style="font-size:12px">From the <a href="https://www.offmenupodcast.co.uk/restaurants" rel="noopener">Recommended Restaurants list</a> of the Off Menu podcast with Ed Gamble and James Acaster, &copy; Plosive. '
+               + 'Dishes by episode from <a href="https://offmenurecs.com/" rel="noopener">Off Menu Recs</a>, a fan project. Dream Menu is not affiliated with the show.</p></div>') if _ov else ''
     # what this city names more than everywhere else (points of share), deep markets only
     over = ''
     if deep:
@@ -793,6 +805,7 @@ def city_page(c, co):
   {over}
   {aw_html}
   {list_html}
+  {om_html}
 </div></section>
 {__import__('r26').glasgow_depth() if (c, co) == ('Glasgow', 'United Kingdom') else ''}
 {('<section><div class="wrap"><h2 class="pg-h2">In guests&rsquo; words</h2><div class="pg-quotes">' + ''.join(qs[:4]) + '</div></div></section>') if qs else ''}
