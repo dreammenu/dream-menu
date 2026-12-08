@@ -62,7 +62,8 @@
     V.chips(f3, [['n', 'Most named first'], ['gap', 'Biggest Glasgow and Edinburgh gap']], cur.o, function (v) { cur.o = v; draw(); });
     draw();
     var g = sigs[0], e = sigs[1];
-    setT('ta', g && e ? 'Glasgow orders the ' + esc(g.c.toLowerCase()) + ', Edinburgh the ' + esc(e.c.toLowerCase()) + ': each city has a signature order that takes a far bigger share of its answers than anywhere else' : 'Every market has its own appetite');
+    var X = function (v) { return (Math.round(v.idx / 10) / 10).toString(); };
+    setT('ta', g && e ? 'Edinburgh names the ' + esc(e.c.toLowerCase()) + ' ' + X(e) + ' times its share across all markets, Glasgow the ' + esc(g.c.toLowerCase()) + ' ' + X(g) + ' times: each city has a signature order' : 'Every market has its own appetite');
   })();
 
   // =================================================================== B. guests vs critics

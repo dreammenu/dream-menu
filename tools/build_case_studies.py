@@ -17,7 +17,7 @@ from statistics import mean
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 os.chdir(ROOT)
 sys.path.insert(0, os.path.join(ROOT, 'tools'))
-from cs_kit import (Ex, esc, num, pts, hbar, dumbbell, diverge, stack, cols, heat, matrix, small_multiples,
+from cs_kit import (partial_last, Ex, esc, num, pts, hbar, dumbbell, diverge, stack, cols, heat, matrix, small_multiples,
                     strip, waterfall, glasgow_map, sowhat, pull, quotes, table,
                     project, fan_multiples, lanes, roadmap, ledger, scenarios, forces)
 
@@ -1036,7 +1036,7 @@ ym = lambda x: f'{MON[min(11, int(round((x % 1) * 12)))]} {int(x)}'
 
 def fanp(title, c, name, level='groups', k='k1'):
     it = item(c, name, level)
-    vals, fd = it['share'], faded(c)
+    vals, fd = it['share'], faded(c) | partial_last(P['trends'][c]['q'], P['last'])   # fit on whole quarters only
     ai, _ = project(vals, fd, 1)
     ai, pr = project(vals, fd, len(XL) - 1 - ai)
     return (title, vals, k, fd, ai, pr)

@@ -89,8 +89,13 @@
       if ((G.move > 0) === up) ctx.push('Part of a wider shift: the ' + esc(G.l) + ' family as a whole is ' + pts(G.move) + (G.sig ? ' (clear)' : '') + ', so this may be the category moving rather than the dish.');
       else ctx.push((up ? 'Winning inside a shrinking family' : 'Losing ground inside a growing family') + ': ' + esc(G.l) + ' overall is ' + pts(G.move) + (G.sig ? ' (clear)' : '') + ', so the swing looks specific to ' + esc(label) + '.');
     }
-    if (S.og && S.og.length) ctx.push('Across the ' + esc(r.course.toLowerCase()) + ' course, the bigger swing is ' + (up ? 'away from ' : down ? 'towards ' : 'between ') +
-      S.og.map(function (o) { return esc(o.l) + ' (' + pts(o.move) + (o.sig ? ', clear' : '') + ')'; }).join(' and ') + '.');
+    if (S.og && S.og.length) {
+      // 8 Dec 2026: name the direction; two risers (or two fallers) are not a swing between them
+      var og = S.og.slice().sort(function (a, b) { return a.move - b.move; }), fmtO = function (o) { return esc(o.l) + ' (' + pts(o.move) + (o.sig ? ', clear' : '') + ')'; };
+      var mixed = og.length > 1 && og[0].move < 0 && og[og.length - 1].move > 0;
+      ctx.push('Across the ' + esc(r.course.toLowerCase()) + ' course, ' + (mixed ? 'the bigger swing is from ' + fmtO(og[0]) + ' to ' + fmtO(og[og.length - 1])
+        : 'the biggest ' + (og[0].move > 0 ? 'gains are in ' : 'losses are in ') + og.map(fmtO).join(' and ')) + '.');
+    }
     if (!items && !ctx.length) return '';
     return '<div class="mv-th"><b>Who&rsquo;s taking share? <span class="mv-theory">Theory</span></b>' +
       (items ? '<p>' + lead + ':</p><ol>' + items + '</ol>' : '') +

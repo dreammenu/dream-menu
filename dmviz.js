@@ -133,7 +133,15 @@
     [/menu|course|demand|staple|list/, 'essential', ['Operators', 'Check your menu against the dishes guests ask for most before adding anything new.', 0]]];
   function num(t) { var m = String(t).replace(/,/g, '').replace(/−/g, '-').match(/^[^\d-]{0,2}(-?\d+(\.\d+)?)/); return m ? parseFloat(m[1]) : NaN; }
   function unitOf(t) { t = String(t); return t.indexOf('%') > -1 ? '%' : t.indexOf('£') > -1 ? '£' : ''; }
-  var PER = /(jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec|20\d\d|early|recent|before|after|then|now|q[1-4])/i;
+  var PER = /(jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec|20\d\d|earl(y|ier)|recent|later|before|after|then|now|q[1-4])/i;
+  // 8 Dec 2026: a value keeps its unit even when the table cell carries it only in the column header
+  function withUnit(t, hd) {
+    t = String(t); if (/[%£]/.test(t)) return t;
+    if (/%|share|rate|penetration/i.test(hd)) return t + '%';
+    if (/price|£|cost|spend/i.test(hd)) return '£' + t;
+    var m = String(hd).match(/mentions|answers|guests|venues|menus|dishes|times named|interviews|picks/i);
+    return m ? t + ' ' + m[0].toLowerCase() : t;
+  }
   function analyse(text, head, rows) {
     var reads = [], recs = [], neg = /gone|fatigue|hype|tired|overdone|worst|divisive/i.test(text);
     if (head.length >= 2 && rows.length >= 2) {
@@ -145,19 +153,22 @@
         var ok = v.filter(function (x) { return !isNaN(x); });
         if (ok.length >= Math.max(2, rows.length * 0.7)) cols.push(j);
       }
-      var per = cols.filter(function (j) { return PER.test(head[j]); });
+      var per = cols.filter(function (j) { return PER.test(head[j]) && !/low|high|range|lower|upper|band/i.test(head[j]); });   // 8 Dec 2026: a forecast band is not a move
       var dem = cols.filter(function (j) { return /^(demand|share of answers|share|guests|answers)$/i.test(head[j]); })[0];
       var sup = cols.filter(function (j) { return /on menus|menu/i.test(head[j]); })[0];
-      var val = function (i, j) { return num(rows[i][j]); }, raw = function (i, j) { return String(rows[i][j]); };
+      var val = function (i, j) { return num(rows[i][j]); }, raw = function (i, j) { return withUnit(rows[i][j], head[j]); };
       if (dem != null && sup != null && dem !== sup) {
         var g = [];
-        rows.forEach(function (r, i) { var a = val(i, dem), b = val(i, sup); if (!isNaN(a) && b > 0) g.push([labs[i], a / b, raw(i, dem), raw(i, sup), a > b]); });
+        rows.forEach(function (r, i) { var a = val(i, dem), b = val(i, sup); if (!isNaN(a) && b > 0) g.push([labs[i], a / b, raw(i, dem), raw(i, sup), a > b, a, b]); });
         if (g.length >= 3) {
-          g.sort(function (a, b) { return b[1] - a[1]; });
-          var u = g[0], ov = g[g.length - 1];
-          reads.push((u[4] ? 'Most under-listed for its demand: <b>' : 'Closest to a supply gap: <b>') + esc(u[0]) + '</b>, ' + esc(u[2]) + ' of answers, on ' + esc(u[3]) + ' of menus.');
-          reads.push('Most over-listed: <b>' + esc(ov[0]) + '</b>, ' + esc(ov[2]) + ' of answers against ' + esc(ov[3]) + ' of menus.');
-          recs.push(['Dunns sales', 'Pitch ' + esc(u[0]) + ' to the venues that do not list it yet.', 1]);
+          // 8 Dec 2026: compare ranks, not a ratio of two different scales (which always crowned the rarest dish)
+          var rk = function (k) { var o = g.map(function (_, i) { return i; }).sort(function (x, y) { return g[x][k] - g[y][k]; }), r = []; o.forEach(function (i, p) { r[i] = p / (g.length - 1); }); return r; };
+          var rd = rk(5), rs = rk(6), ui = -1, oi = -1;
+          g.forEach(function (_, i) { if (rd[i] >= 0.5 && (ui < 0 || rd[i] - rs[i] > rd[ui] - rs[ui])) ui = i; if (rd[i] < 0.5 && (oi < 0 || rs[i] - rd[i] > rs[oi] - rd[oi])) oi = i; });
+          var u = g[ui < 0 ? 0 : ui], ov = g[oi < 0 ? g.length - 1 : oi];
+          reads.push('Biggest gap for its demand: <b>' + esc(u[0]) + '</b>, ' + esc(u[2]) + ' of answers, among the most named here, but on only ' + esc(u[3]) + ' of menus.');
+          reads.push('Most over-listed: <b>' + esc(ov[0]) + '</b>, on ' + esc(ov[3]) + ' of menus though only ' + esc(ov[2]) + ' of answers name it.');
+          recs.push(['Dunns sales', 'Pitch ' + esc(u[0]) + ' to the venues that do not list it yet: it ranks high on demand and low on menus.', 1]);
           recs.push(['Operators', 'If ' + esc(ov[0]) + ' is on your menu, check it earns its place.', 1]);
         }
       } else if (per.length >= 2) {
@@ -169,23 +180,29 @@
           if (up[1] > 0) { reads.push('Biggest gain: <b>' + esc(up[0]) + '</b>, ' + esc(up[2]) + ' to ' + esc(up[3]) + ' (+' + up[1].toFixed(1) + pu + ').'); if (!neg) recs.push(['Dunns sales', 'Open conversations with ' + esc(up[0]) + ': the biggest gain here.', 1]); }
           if (dn[1] < 0) { reads.push('Biggest fall: <b>' + esc(dn[0]) + '</b>, ' + esc(dn[2]) + ' to ' + esc(dn[3]) + ' (−' + Math.abs(dn[1]).toFixed(1) + pu + ').'); recs.push(['Dunns category', 'Review range depth and promotions on ' + esc(dn[0]) + '.', 1]); }
         }
-      } else if (cols.length) {
+      } else if (cols.length && (dem != null || cols.length === 1) && !head.some(function (hd, j) {
+          // 8 Dec 2026: no leader read across courses (steak against tiramisu) or on a guessed column
+          return /^course$/i.test(hd) && new Set(rows.map(function (r) { return r[j]; })).size > 1; })) {
         var jj = dem != null ? dem : cols[0], pts = [];
         rows.forEach(function (r, i) { var x = val(i, jj); if (!isNaN(x) && !/^(total|all\b|overall|average)/i.test(labs[i])) pts.push([labs[i], x, raw(i, jj)]); });
+        var shift = /gave way|share went|gains and losses|lost|fell|falling|fading|earlier to recent|moved|shift/i.test(text), money = unitOf(pts.length ? pts[0][2] : '') === '£';
         var uniq = pts.length === new Set(pts.map(function (p) { return p[0]; })).size;
-        if (pts.length >= 2 && uniq && !pts.every(function (p) { return /^\d+$/.test(p[0]); })) {
+        var hasMove = head.some(function (hd) { return /change|move|momentum|growth|trend/i.test(hd); });
+        if (pts.length >= 2 && uniq && !pts.every(function (p) { return /^[\d.]+%?$/.test(p[0]); })) {
           pts.sort(function (p, q) { return q[1] - p[1]; });
           var l1 = pts[0], l2 = pts[1], ratio = l2[1] > 0 ? l1[1] / l2[1] : 0;
-          if (l1[1] > 0 && ratio >= 1.15) reads.push('<b>' + esc(l1[0]) + '</b> leads at ' + esc(l1[2]) + ', ' + ratio.toFixed(1) + '× the next (' + esc(l2[0]) + ', ' + esc(l2[2]) + ').');
+          if (shift) { /* a change chart: the text above names the move; a leader ratio says nothing */ }
+          else if (l1[1] > 0 && ratio >= 1.15) reads.push('<b>' + esc(l1[0]) + '</b> ' + (money ? 'is the highest at ' : 'leads with ') + esc(l1[2]) + ', ' + ratio.toFixed(1) + '× ' + esc(l2[0]) + ' (' + esc(l2[2]) + '), the next' + (money ? ' highest.' : '.'));
           else if (l1[1] > 0) reads.push('<b>' + esc(l1[0]) + '</b> and <b>' + esc(l2[0]) + '</b> are close: ' + esc(l1[2]) + ' against ' + esc(l2[2]) + '.');
           var tot = pts.reduce(function (s, p) { return s + p[1]; }, 0);
           if (pts.length >= 5 && unitOf(l1[2]) === '%' && tot >= 95 && tot <= 105) {
             var t3 = pts[0][1] + pts[1][1] + pts[2][1];
             reads.push('The top three take ' + (100 * t3 / tot).toFixed(1) + '% of the total; the other ' + (pts.length - 3) + ' share ' + (100 - 100 * t3 / tot).toFixed(1) + '%.');
           }
-          if (pts.length >= 4) reads.push('Range: from ' + esc(l1[2]) + ' (' + esc(l1[0]) + ') down to ' + esc(pts[pts.length - 1][2]) + ' (' + esc(pts[pts.length - 1][0]) + ').');
+          if (pts.length >= 4 && !shift) reads.push('Range: from ' + esc(l1[2]) + ' (' + esc(l1[0]) + ') down to ' + esc(pts[pts.length - 1][2]) + ' (' + esc(pts[pts.length - 1][0]) + ').');
           var items = /dish|drink|dessert|side|main|starter|group|type|category|item|cuisine/i.test(head[0]);
-          if (items && neg) recs.push(['Operators', 'Handle ' + esc(l1[0]) + ' with care: it tops a list guests are tiring of.', 1]);
+          if (shift || money || hasMove) { /* a shift, price or momentum chart: the leader's size is not a buying signal */ }
+          else if (items && neg) recs.push(['Operators', 'Handle ' + esc(l1[0]) + ' with care: it tops a list guests are tiring of.', 1]);
           else if (items && ratio >= 1.5) { recs.push(['Dunns category', 'Build range depth around ' + esc(l1[0]) + ': ' + ratio.toFixed(1) + '× the next choice.', 1]); recs.push(['Operators', 'Get ' + esc(l1[0]) + ' right every time before adding variety.', 1]); }
           else if (items && ratio < 1.15 && l1[1] > 0) recs.push(['Operators', 'Offer ' + esc(l1[0]) + ' and ' + esc(l2[0]) + ' side by side and let sales choose.', 1]);
         }
@@ -212,12 +229,18 @@
     var sc = document.createElement('script'); sc.src = '/pb-data.js'; sc.onload = function () { PB_WAIT.splice(0).forEach(function (f) { if (window.DM_PB) f(window.DM_PB); }); };
     document.head.appendChild(sc);
   }
+  // 8 Dec 2026: a page shows each recommendation and each playbook lens once, under the first chart it fits,
+  // so the advice under later charts is the advice specific to them
+  var SEEN_REC = {}, SEEN_LENS = {};
   function act(c, o, cols, rows, foot) {
     c._act = [o, cols, rows, foot];
+    var cid = o.id || (c._uid = c._uid || 'c' + Math.random().toString(36).slice(2));
     var text = [o.claim, o.title, o.sub].filter(Boolean).join(' ').replace(/<[^>]+>/g, '');
     var head = cols.map(function (cl) { return cl.l; });
     var vals = rows.map(function (r) { return cols.map(function (cl) { var v = cl.f ? cl.f(r) : r[cl.k]; return v == null ? '' : String(v); }); });
     var A = analyse(text, head, vals), signed = !!window.DM_PARTNER;
+    A.recs = A.recs.filter(function (x) { var key = x[0] + '|' + String(x[1]).replace(/<[^>]+>/g, ''); if (SEEN_REC[key] && SEEN_REC[key] !== cid) return false; SEEN_REC[key] = cid; return true; });
+    if (A.lesson && SEEN_LENS[A.lesson] && SEEN_LENS[A.lesson] !== cid) A.lesson = null; else if (A.lesson) SEEN_LENS[A.lesson] = cid;
     var old = c.querySelector('.dmv-act'); if (old) old.remove();
     if (!A.reads.length && !A.recs.length && !A.lesson) return;
     var box = h('div', 'dmv-act'), html = '';

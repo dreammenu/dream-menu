@@ -117,7 +117,7 @@ if AU and AU.get('rows'):
         AU_SUB = (f' Then supply: we read the published menus of {AU["n"]} of the venues guests name most. {_g["l"]} is the {_gc} answer of {_g["demand"]:.1f}% of guests '
                   f'but is listed on {_g["menus"]:.0f}% of the {_acn.get(_g["course"], AU["n"])} menus that print {_gc}s'
                   + (f', against {_o["menus"]:.0f}% for {_o["l"].lower()}, which {_o["demand"]:.1f}% name' if _o else '') + '.')
-        AU_V = (f' On the {_gc} list, check the {len(_same)} most-named {_gc}s first ({", ".join(r["l"].lower() for r in _same)}): '
+        AU_V = (f' On the {_gc} list, check first the {len(_same)} popular {_gc}s that few menus list ({", ".join(r["l"].lower() for r in _same)}): '
                 f'together they are {sum(r["demand"] for r in _same):.1f}% of {_gc} answers, and each is on {max(r["menus"] for r in _same):.0f}% or fewer of the menus we read.'
                 if len(_same) > 1 else f' Check {_g["l"].lower()} first: {_g["demand"]:.1f}% of guests name it and {_g["menus"]:.0f}% of the menus we read list it.')
         AU_S = (' The menu audit shows where listings trail demand: ' + '; '.join(f'{r["l"].lower()} ({r["demand"]:.1f}% of guests, {r["menus"]:.0f}% of menus)' for r in _gaps[:3]) + '.')
@@ -224,7 +224,8 @@ _DRX = (f'On the original single drink question, asked from July 2025 to August 
 _ad = open('analysis-data.js', encoding='utf-8').read()
 _AD = json.JSONDecoder().raw_decode(_ad[_ad.index('{'):])[0]
 _sig = [x for x in _AD.get('cities', {}).get('signature', []) if x.get('c')]
-_CITY_HEAD = (f"Glasgow orders the {_sig[0]['c'].lower()}, Edinburgh the {_sig[1]['c'].lower()}: each city has a signature order that takes a far bigger share of its answers than anywhere else"
+_x = lambda v: f"{v['idx'] / 100:.1f}".rstrip('0').rstrip('.')
+_CITY_HEAD = (f"Edinburgh names the {_sig[1]['c'].lower()} {_x(_sig[1])} times its share across all markets, Glasgow the {_sig[0]['c'].lower()} {_x(_sig[0])} times: each city has a signature order"
               if len(_sig) > 1 else 'Every market has its own appetite')
 
 # Question four (6 Dec 2026): where are the openings? A consultant's read of the same data (tools/openings.py)
@@ -251,7 +252,7 @@ _ROLES = [
      '/operators', 'Operator toolkit'),
     ('Opening a venue or investing',
      f'Guests broadly agree on what {_set["cl"].lower()}s should be, so compete there on quality, not novelty. {_open["cl"]}s are the most open course: that is where a signature dish can stand out. '
-     f'Recommendation is concentrated (the top 10% of venues take {_K["marks"]["10"]:.0f}% of mentions), so plan for word of mouth from day one.' + AU_I,
+     f'Recommendation is concentrated (the top 10% of venues take {int(_K["marks"]["10"] + 0.5)}% of mentions), so plan for word of mouth from day one.' + AU_I,
      '/map', 'Venue map and rankings'),
     ('Supplying venues or building a range',
      f'Build the core range around the {_n_stap} steady staples and follow the shift within {_most["cl"].lower()}s. '
@@ -268,7 +269,15 @@ ACTIONS = ('<div class="iv-roles">' + ''.join(
 CALLOUT = ('<div class="iv-callout"><svg viewBox="0 0 16 16" width="18" height="18" aria-hidden="true"><circle cx="8" cy="8" r="6.2" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M8 4.6V8l2.3 1.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg><span><b>Data to '
            + LAST_H + '.</b> Every chart includes all ' + N_ALL + ' interviews received to that date. Quarters with fewer than ' + str(P['min_n'])
            + ' answers, including the fourth quarter so far, are shown faded: read them as an early signal.</span></div>')
+import season_check as _SC
+_SEAS = _SC.sentence(_SC.compute())   # 8 Dec 2026: the like-for-like check, in words for everyone
 METHOD = open('tools/data/analysis-method.html', encoding='utf-8').read()
+# 8 Dec 2026: the test count and clear-mover count follow the data, not the day the note was written
+_si_ = open('partner/intel-data.js', encoding='utf-8').read()
+_KP = json.JSONDecoder().raw_decode(_si_[re.search(r'window\.DM_INTEL\s*=\s*', _si_).end():])[0]['kpi']
+_exp = _KP['tests'] * 0.05
+METHOD = re.sub(r'With \d+ tests, [a-z ]+ clear results would be expected by chance alone, so \d+ is a real signal',
+                f'With {_KP["tests"]} tests, about {_exp:.0f} clear results would be expected by chance alone, so {_KP["sig"]} is a real signal', METHOD)
 _ds = open('dm-data.js', encoding='utf-8').read()
 DMD = json.JSONDecoder().raw_decode(_ds[_ds.index('window.DM=') + len('window.DM='):])[0]
 _gt = sum(g['n'] for g in P['groups'])
@@ -298,7 +307,7 @@ main = f"""<main class="iv-page">
 </div></section>
 {chap(1, 'The short version', 'What the data says this quarter', 'Each line is written from the numbers and rechecked at every refresh. The pages below show the evidence.', '<div id="th-find"></div><div class="pv-body"><div class="kpis" id="x-kpis"></div><div class="sowhat" id="x-sowhat"></div><h3 class="iv-h3" id="t1"></h3></div><div data-fresh="interviews look"></div>', 'read')}
 {chap(2, 'What do guests want?', _HEAD2, f'Demand first. The chart ranks what guests name on each course: food groups, with seafood split three ways (shellfish and squid, fish, and platters and mixed) so the starter&rsquo;s shellfish and the main&rsquo;s white fish are read apart. Open any group to see its dishes. Below it is the life cycle that menu analysts use: a dish emerges, grows, becomes established and fades. {_n_stap} dishes are established staples that hold their share every quarter.{AU_SUB}', '<div id="th-demand"></div><div id="th-audit"></div><span id="life"></span><span id="settled-sec"></span><div id="th-life"></div>', 'demand', part='Question one')}
-{chap(3, 'What is changing?', ('Sides are being rewritten; elsewhere, single dishes move' if _most['course'] == 'd' else f"{_most['cl']}s changed most") if _moved else 'No course has changed beyond chance', f'{_most["obs"]}% of {_most["cl"].lower()} answers have moved to a different food group since late 2025, against about {_most["chance"]}% you would expect from the luck of who was asked. No other course has changed its overall shape more than chance would explain, but single dishes inside them still move: {_RISE} of the tracked dishes are clearly rising and {_FADE} clearly fading.{_SOUPX}', f'<div id="th-churn"></div><h3 class="iv-h3 iv-h3b" id="drinks">Drinks: a long trend, and a new baseline since August 2026</h3><p class="iv-sub">{_DRX}The drinks question was split into soft and alcoholic on 23 August 2026, so the baseline below starts there. Levels only for now; movement on the new questions will be tested once two quarters each hold 100 answers.</p><div id="th-drinks"></div>', 'changed', part='Question two')}
+{chap(3, 'What is changing?', ('Sides are being rewritten; elsewhere, single dishes move' if _most['course'] == 'd' else f"{_most['cl']}s changed most") if _moved else 'No course has changed beyond chance', f'{_most["obs"]}% of {_most["cl"].lower()} answers have moved to a different food group since late 2025, against about {_most["chance"]}% you would expect from the luck of who was asked. No other course has changed its overall shape more than chance would explain, but single dishes inside them still move: {_RISE} of the tracked dishes are clearly rising and {_FADE} clearly fading.{_SOUPX}{_SEAS}', f'<div id="th-churn"></div><h3 class="iv-h3 iv-h3b" id="drinks">Drinks: a long trend, and a new baseline since August 2026</h3><p class="iv-sub">{_DRX}The drinks question was split into soft and alcoholic on 23 August 2026, so the baseline below starts there. Levels only for now; movement on the new questions will be tested once two quarters each hold 100 answers.</p><div id="th-drinks"></div>', 'changed', part='Question two')}
 {chap(4, 'Where does it differ?', _CITY_HEAD, 'The national picture hides real differences between cities, and between what guests name and what guides reward. Shares, not counts, are used throughout, so a smaller city is compared fairly with Glasgow.', '<div id="c-cities"></div><span id="critics"></span><h3 class="iv-h3 iv-h3b" id="tb"></h3><p class="iv-sub" id="sb"></p><div id="c-critics"></div>', 'cities', tid='ta', part='Question three')}
 {OPEN_SEC}
 {chap(5, 'Can we trust it?', f'Published research backs Dream Menu on {BN("agree", _bagree)} of {BN("all", _ball)} topics; {BN("local", _bdiff)} more are local insights', f'Every finding is checked against wider hospitality research: YouGov and Drinkaware polling, trade bodies such as the SLTA and the British Soft Drinks Association, wholesaler studies from Bidfood and CGA by NIQ, Seafish and Seafood Scotland, and sales data. On {BN("agree", _bagree)} of {BN("all", _ball)} topics they point the same way. Where they differ, the reason is local: Scottish foodies and the trade see a shift before the national average does. Outside figures sit beside Dream Menu data with their source and date, never inside it. <span class="bn-pnote">{_bl.partner_note()}</span>', '<div id="th-bench"></div>', 'compare', part='Question five')}

@@ -13,7 +13,7 @@ M = json.JSONDecoder().raw_decode(t[t.index('{'):])[0]['meta']
 sec = re.search(r'<section class="h-sec" id="now">.*?</section>', s, re.S).group(0)
 txt = lambda x: html.unescape(re.sub(r'\s+', ' ', re.sub(r'<[^>]+>', ' ', x))).strip()
 cards = []
-for m in re.finditer(r'<article class="hf-card([^"]*)">.*?<h3>(.*?)</h3><p>(.*?)</p><p class="hf-do"><b>What to do</b>(.*?)</p><a class="hf-more" href="([^"]+)"', sec, re.S):
+for m in re.finditer(r'<article class="hf-card([^"]*)">.*?<h3>(.*?)</h3>(?:<figure class="hf-viz">.*?</figure>)?<p>(.*?)</p><p class="hf-do"><b>What to do</b>(.*?)</p><a class="hf-more" href="([^"]+)"', sec, re.S):
     cards.append(dict(ext='hf-ext' in m.group(1), h=txt(m.group(2)), p=txt(m.group(3)), do=txt(m.group(4)), u='https://www.dream-menu.com' + m.group(5)))
 if len(cards) < 3:
     raise SystemExit('digest: fewer than three findings found on the home page')

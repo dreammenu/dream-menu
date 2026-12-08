@@ -37,7 +37,7 @@ tap = deb['water']['c']['Tap'] + deb['water']['c'].get('Scottish tap water', 0)
 top = {}
 for k in ('s', 'm', 'd', 'p'):
     it = P['trends'][k]['cats'][0]
-    top[k] = (it.get('l') or lab(it['c']), pc(it['n'], P['trends'][k]['n']))
+    top[k] = (it.get('l') or lab(it['c']), f"{100 * it['n'] / P['trends'][k]['n']:.1f}%")   # one decimal, as on the dream menu card
 dl, dn = SC['drink_card']['c'][0]
 guest_award = sum(1 for p in A['places'] if p[15])
 MK = {m['id']: m for m in D['markets']}
@@ -66,7 +66,7 @@ FACTS = [
     (pc(deb['pineapple']['c']['No'], deb['pineapple']['n']), f'say no to pineapple on pizza: the closest debate on the menu'),
     (pc(deb['tea']['c']['Coffee'], deb['tea']['n']), f'pick coffee over tea ({fmt(deb["tea"]["n"])} answers)'),
     (pc(tap, deb['water']['n']), 'ask for tap water with dinner, close behind still at ' + pc(deb['water']['c']['Still'], deb['water']['n'])),
-    (top['p'][1], f'name {top["p"][0].lower()} as their dream dessert, the most-named single dish on any course'),
+    (top['p'][1], f'name {top["p"][0].lower()} as their dream dessert, the top dessert by a clear margin'),
     (top['s'][1], f'choose {top["s"][0].lower()} to start'),
     (f'{edi_sh:.1f}%', f'of Edinburgh venue mentions are for the {edi_dish.lower()}, against {edi_all:.1f}% across all markets'),
     (f'{P["extra"]["bin"][0][1]}', f'guests want {P["extra"]["bin"][0][0].lower()} binned: the trend they are most tired of'),

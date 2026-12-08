@@ -164,8 +164,11 @@ def analyse(title, sub, head, rows):
             srt = sorted(pts, key=lambda p: -p[1][0])
             (l1, (v1, u), c1), (l2, (v2, _), c2) = srt[0], srt[1]
             ratio = v1 / v2 if v2 > 0 else 0
-            if v1 > 0 and ratio >= 1.15:
-                reads.append(f'<b>{_e(l1)}</b> leads at {_e(c1)}, {ratio:.1f}× the next ({_e(l2)}, {_e(c2)}).')
+            mixed = len({p[0].rsplit(', ', 1)[-1] for p in pts if ', ' in p[0]}) > 1   # rows from different courses or bases
+            if mixed:
+                pass
+            elif v1 > 0 and ratio >= 1.15:
+                reads.append(f'<b>{_e(l1)}</b> leads with {_e(c1)}, {ratio:.1f}× {_e(l2)} ({_e(c2)}), the next.')
             elif v1 > 0:
                 reads.append(f'<b>{_e(l1)}</b> and <b>{_e(l2)}</b> are close: {_e(c1)} against {_e(c2)}.')
             tot = sum(p[1][0] for p in pts)
@@ -173,10 +176,12 @@ def analyse(title, sub, head, rows):
             if len(pts) >= 5 and share_like:
                 t3 = sum(p[1][0] for p in srt[:3])
                 reads.append(f'The top three take {100 * t3 / tot:.1f}% of the total; the other {len(pts) - 3} share {100 - 100 * t3 / tot:.1f}%.')
-            if len(pts) >= 4:
+            if len(pts) >= 4 and not mixed:
                 ln, (vn, _), cn = srt[-1]
                 reads.append(f'Range: from {_e(c1)} ({_e(l1)}) down to {_e(cn)} ({_e(ln)}).')
-            if items and demand and neg:
+            if mixed:
+                pass
+            elif items and demand and neg:
                 recs.append(('Operators', f'Handle {_e(l1)} with care: it tops a list guests are tiring of. Keep it as a choice, not the headline.'))
             elif items and demand and v1 > 0 and ratio >= 1.5:
                 recs.append(('Dunns category', f'Build depth around {_e(l1)}: it is {ratio:.1f}× the next choice, so range and stock there pay first.'))
@@ -216,14 +221,20 @@ def analyse(title, sub, head, rows):
         a, b, cols = m[1], m[2], m[3]
         g = [(labels[i], cols[a][i][0], cols[b][i][0], rows[i][a], rows[i][b]) for i in range(len(rows)) if cols[a][i] and cols[b][i] and cols[b][i][0] > 0]
         if len(g) >= 3:
-            under = max(g, key=lambda x: x[1] / x[2])
-            over = min(g, key=lambda x: x[1] / x[2])
-            if under[1] > under[2]:
-                reads.append(f'Most under-listed for its demand: <b>{_e(under[0])}</b>, {_e(under[3])} of answers but on only {_e(under[4])} of menus.')
-            else:
-                reads.append(f'Every dish here has a bigger share of menus than of answers; the closest to a gap is <b>{_e(under[0])}</b> ({_e(under[3])} of answers, {_e(under[4])} of menus).')
-            reads.append(f'Most over-listed: <b>{_e(over[0])}</b>, {_e(over[3])} of answers against {_e(over[4])} of menus.')
-            recs.append(('Dunns sales', f'Pitch {_e(under[0])} to the venues that do not list it: ' + ('demand runs ahead of supply.' if under[1] > under[2] else 'it is the closest the list comes to a supply gap.')))
+            # 8 Dec 2026: a share of answers and a share of menus are different scales, so dividing one by the other
+            # crowns rare dishes. Compare ranks instead: high on demand, low on menus is the gap; the reverse is over-supply.
+            def _rk(k):
+                o = sorted(range(len(g)), key=lambda i: g[i][k]); r = [0.0] * len(g)
+                for pos, i in enumerate(o): r[i] = pos / (len(g) - 1)
+                return r
+            rd, rs = _rk(1), _rk(2)
+            top = [i for i in range(len(g)) if rd[i] >= 0.5] or list(range(len(g)))
+            bot = [i for i in range(len(g)) if rd[i] < 0.5] or list(range(len(g)))
+            ui, oi = max(top, key=lambda i: rd[i] - rs[i]), max(bot, key=lambda i: rs[i] - rd[i])
+            under, over = g[ui], g[oi]
+            reads.append(f'Biggest gap for its demand: <b>{_e(under[0])}</b>, {_e(under[3])} of answers, among the most named here, but on only {_e(under[4])} of menus.')
+            reads.append(f'Most over-listed: <b>{_e(over[0])}</b>, on {_e(over[4])} of menus though only {_e(over[3])} of answers name it.')
+            recs.append(('Dunns sales', f'Pitch {_e(under[0])} to the venues that do not list it: it ranks high on demand and low on menus.'))
             recs.append(('Operators', f'If {_e(over[0])} is on your menu, check it earns its place; menus list it more than guests ask for it.'))
     elif m and m[0] == 'delta':
         j, vals = m[1], m[3][m[1]]

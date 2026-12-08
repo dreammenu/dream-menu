@@ -43,9 +43,18 @@ def times(r):
     return f'about {round(r)} times'
 
 
-def card(n, tag, title, body, do, link, label, kind=''):
+def mini(rows, cap):
+    """8 Dec 2026: each finding shows its evidence as a small bar chart. rows: (label, value in %, kind) with kind
+    'then' (the earlier figure), 'now' (the finding) or 'ext' (an outside or poll figure). One scale per card."""
+    top = max(v for _, v, _ in rows) or 1
+    bars = ''.join(f'<div class="hv-row hv-{k}"><span class="hv-l">{l}</span><span class="hv-t"><i style="width:{max(1.5, 100 * v / top):.1f}%"></i></span><b>{v:.1f}%</b></div>'
+                   for l, v, k in rows)
+    return f'<figure class="hf-viz">{bars}<figcaption>{cap}</figcaption></figure>'
+
+
+def card(n, tag, title, body, do, link, label, kind='', viz=''):
     return (f'<article class="hf-card{kind}"><div class="hf-n">{n}</div><div class="hf-tag">{tag}</div>'
-            f'<h3>{title}</h3><p>{body}</p><p class="hf-do"><b>What to do</b>{do}</p>'
+            f'<h3>{title}</h3>{viz}<p>{body}</p><p class="hf-do"><b>What to do</b>{do}</p>'
             f'<a class="hf-more" href="{link}">{label} &rarr;</a></article>')
 
 
@@ -90,10 +99,13 @@ if ck and ck.get('sig') and ck['move'] < 0:
     elif sp and sp.get('sig'):
         extra = f' Spirits went from {pct(sp["early"])} to {pct(sp["late"])}.'
     cards.append(card(1, 'Drinks', 'The cocktail&rsquo;s grip is slipping',
-        f'Cocktails fell from {pct(ck["early"])} of drink picks in {_EARLY} to {pct(ck["late"])} from April to August 2026, when the question was split in two, a move far beyond chance.{extra}'
+        f'Cocktails fell from {pct(ck["early"])} of drink picks in {_EARLY} to {pct(ck["late"])} from April to August 2026, a move far beyond chance on the same single drink question (it was split into soft and alcoholic on 23 August).{extra}'
         + (f' And {one_in(af["pct"])} now answer &ldquo;your dream alcoholic drink&rdquo; with something alcohol-free.' if af else ''),
         'Keep a tight house cocktail list, give a proper whisky and beer offer room, and price alcohol-free as a section, not a footnote.',
-        '/analysis/change#drinks', 'How drinks are moving'))
+        '/analysis/change#drinks', 'How drinks are moving',
+        viz=mini([('Cocktails, then', ck['early'], 'then'), ('Cocktails, now', ck['late'], 'now')]
+                 + ([('Whisky, then', wh['early'], 'then'), ('Whisky, now', wh['late'], 'now')] if wh and wh.get('p', 1) < 0.05 else []),
+                 f'Share of drink picks, {_EARLY} against April to August 2026')))
 
 # 2. Menus: dessert, the course nobody owns (6 Dec 2026: Question four, tools/data/openings.json), with the menu audit's
 #    favourite-dessert gap as its evidence. Tag stays "Menus" so the card keeps its place among the kept cards.
@@ -112,7 +124,9 @@ if _gaps:
             f'{_OPJ["no_dessert"]} of the {_OPJ["menus"]} menus we read had no dessert list we could find online, and {g["l"].lower()}, the dessert guests name most ({pct(g["demand"])}), '
             f'is missing from {pct(off)} of the {cn} that do.',
             f'Make one dessert famous: name it, photograph it and put it on the online menu. Start with {g["l"].lower()} if it is not there.',
-            '/analysis/openings#dessert', 'Where the openings are'))
+            '/analysis/openings#dessert', 'Where the openings are',
+            viz=mini([('Starters', _OPJ['starter_tie'], 'then')] + ([('Mains', _OPJ['main_tie'], 'then')] if _OPJ.get('main_tie') else []) + [('Desserts', _OPJ['dessert_tie'], 'now')],
+                     'Share of dream dishes where the guest names a venue')))
     else:
         lead = 'Foodies&rsquo; favourite'
         cards.append(card(2, 'Menus', f'{lead} {gc} is missing from {round(off / 25) and ["", "1 in 4", "half of", "3 in 4", "almost all"][min(4, round(off / 25))] or pct(off)} menus',
@@ -176,7 +190,9 @@ if _soup and _soup.get('sig') and _soup['move'] > 0:
         f'It was hidden while every soup was counted on its own: {_named[0]} leads, then {_named[1].lower()} and {_named[2]}.'
         + (' It is not just a winter dish: last October to December it was at its lowest.' if _low == '2025-Q4' else ''),
         'Put a proper soup on the starter list all year, not only in winter, and make it a named soup (French onion, Cullen skink) rather than &ldquo;soup of the day&rdquo;.',
-        '/trends/soup', 'The soup page'))
+        '/trends/soup', 'The soup page',
+        mini([(f'{_EARLY[0].upper()}{_EARLY[1:]}', _soup['early'], 'then'), (f'{_LATE[0].upper()}{_LATE[1:]}', _soup['late'], 'now')]
+             + ([(f'{(_lead.get("l") or _lead["c"])}, for scale', _lead['pct'], 'ext')] if _rank > 1 else []), 'Soup as a share of dream starters')))
 _pasta = _it('m', 'Pasta')
 if _pasta:
     _pp = sorted(PD['trends']['m']['parts'].get('Pasta (other)', []), key=lambda x: -x['n'])
@@ -187,7 +203,8 @@ if _pasta:
         f'No single pasta dish passes {_named[0]["n"]} answers ({(_named[0].get("l") or _named[0]["c"]).lower()} leads), so pasta looked small. Counted together it is '
         f'{pct(_pasta["pct"])} of dream mains, number {_rank} behind steak.' + (f' Noodles and ramen, counted the same way, come third at {pct(_nood["pct"])}, ahead of curry and pizza.' if _nood else ''),
         f'Judge pasta and noodles as a category, not shape by shape. One well-made pasta and one noodle bowl cover about {one_in(_pasta["pct"] + (_nood["pct"] if _nood else 0))} dream mains.',
-        '/trends/pasta', 'The pasta page'))
+        '/trends/pasta', 'The pasta page',
+        mini([((x.get('l') or x['c']), x['pct'], 'now' if x is _pasta else 'then') for x in sorted(PD['trends']['m']['cats'], key=lambda x: -x['n'])[:4]], 'Share of dream mains, top four dishes')))
 try:
     _poll = next(x for x in json.load(open('tools/data/follower-polls.json', encoding='utf-8'))['polls'] if x['id'] == 'turkey-2026')
 except (OSError, StopIteration):
@@ -200,7 +217,9 @@ if _poll:
         f'In a quick, self-selected story poll of {_poll["n"]:,} Dream Menu followers, {_tk}% plan turkey for Christmas dinner, more than the 52% of UK shoppers IGD found in 2025. '
         + (f'Yet not one of {_mains["n"]:,} dream mains names turkey.' if not _tn else f'Yet only {_tn} of {_mains["n"]:,} dream mains name turkey.') + ' Turkey is the dinner at home, not the one people go out for.',
         'On festive menus, offer turkey as one choice, not the whole menu: put steak, pasta and fish beside it and make the trimmings the star.',
-        '/case-studies/festive#turkey', 'The festive report'))
+        '/case-studies/festive#turkey', 'The festive report',
+        mini([('Plan turkey at home (poll)', float(_tk), 'ext'), ('UK shoppers, IGD 2025', 52.0, 'ext'), ('Dream mains that are turkey', 100 * _tn / _mains['n'], 'now')],
+             f'Follower poll of {_poll["n"]:,} against {_mains["n"]:,} dream mains')))
 
 def _lead_topic(i):
     """Name the topic when the Dream Menu sentence does not (5 Dec 2026: the matcha card never said 'matcha')."""
@@ -219,7 +238,7 @@ if dif:
 
 # order: the new insights first, then drinks and menus; the grey outside check stays last
 _keep = [c_ for c_ in cards if any(f'hf-tag">{t_}<' in c_ for t_ in ('Drinks', 'Menus')) or 'hf-ext' in c_]
-_built = [card(0, t_, h_, b_, d_, l_, lb_) for t_, h_, b_, d_, l_, lb_ in _new]
+_built = [card(0, t_, h_, b_, d_, l_, lb_, viz=v_) for t_, h_, b_, d_, l_, lb_, v_ in _new]
 _ext = [c_ for c_ in _keep if 'hf-ext' in c_]
 cards = _built + [c_ for c_ in _keep if 'hf-ext' not in c_] + _ext
 _n = iter(range(1, 20))

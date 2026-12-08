@@ -15,6 +15,7 @@ Also rewrites the venue, trend and badge entries in sitemap.xml.
 
 Run after refresh_static.py:  python3 tools/build_venue_pages.py && python3 tools/build_nav.py
 """
+import math
 import datetime as dt, glob, html, json, os, re
 import benchlib
 
@@ -205,10 +206,14 @@ def public_insights(d):
             n = cnt_of(MK_CNT[name], _cis)
             if wsh and MK_TOT[name] >= 50 and n >= 5:
                 x = (n / MK_TOT[name]) / wsh
-                if x >= 1.5 and (not best_mk or x > best_mk[1]):
+                # 8 Dec 2026: only a lead beyond chance (one-sided Poisson tail on the expected count, p < 0.05)
+                lam = MK_TOT[name] * wsh
+                tail = 1 - sum(math.exp(-lam) * lam ** i / math.factorial(i) for i in range(n))
+                if x >= 1.5 and tail < 0.05 and (not best_mk or x > best_mk[1]):
                     best_mk = (name, x, n)
         if best_mk:
-            out.append(('market', f'{E(best_mk[0])} names it <b>{best_mk[1]:.1f}×</b> as often as all markets do ({best_mk[2]} venue mentions).'))
+            out.append(('market', f'{E(best_mk[0])} names it <b>{best_mk[1]:.1f}×</b> as often as all markets do ({best_mk[2]} venue mentions'
+                        + (', an early signal on small numbers' if best_mk[2] < 10 else '') + ').'))
     allv = venues_for(d['c'], 10 ** 6)
     tot = sum(k for k, _ in allv)
     if tot >= 6 and allv:

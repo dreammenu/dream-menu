@@ -304,7 +304,7 @@
   function fans(host, D) {
     var list = D.fc.slice(0, 8);
     if (!list.length) return;
-    var c = V.card(host, { filters: true, id: 'tr-fan', claim: 'Where the clear movers are heading', title: 'Share of answers so far, and a three-quarter planning range on the recent trend', sub: 'Solid line = share so far (hollow = low base); dashed line and band = a damped projection with a planning range. A planning range, not a forecast guarantee: use it to size orders, not to promise.', src: src(D) + ' Projection: recency-weighted trend, damped 0.7 per quarter (as in the Insight Series).', fresh: ['interviews'], csv: 'dream-menu-mover-projections',
+    var c = V.card(host, { filters: true, id: 'tr-fan', claim: 'Where the clear movers are heading', title: 'Share of answers so far, and a three-quarter planning range on the recent trend', sub: 'Solid line = share so far (hollow = low base or the quarter still in progress, which is shown but not used for the trend); dashed line and band = a damped projection with a planning range. A planning range, not a forecast guarantee: use it to size orders, not to promise.', src: src(D) + ' Projection: recency-weighted trend, damped 0.7 per quarter (as in the Insight Series).', fresh: ['interviews'], csv: 'dream-menu-mover-projections',
       legend: [['Clearly rising', '--v-up'], ['Clearly falling', '--v-down']] });
     var grid = h('div', 'tr-sm'); c.plot.appendChild(grid);
     (function () {
@@ -485,6 +485,41 @@
     }
   }
 
+  // ------------------------------------------------------------------ same season, year on year (partner, 8 Dec 2026)
+  function season(host, D) {
+    var rows = (D.season || []).slice(); if (!rows.length) return;
+    var hold = rows.filter(function (r) { return /^Holds/.test(r.verdict); }).length;
+    var span = function (q) { var p = q.split('-Q'); return ['', 'Jan to Mar', 'Apr to Jun', 'Jul to Sep', 'Oct to Dec'][+p[1]] + ' ' + p[0]; };
+    var c = V.card(host, { id: 'tr-season', claim: hold + ' of ' + rows.length + ' clear moves hold up season for season', title: 'Each clear move, headline against the same quarter a year apart (' + span(rows[0].q0) + ' against ' + span(rows[0].q1) + ')',
+      sub: 'The early quarters are mostly October to December answers and the recent ones mostly spring and summer, so a winter dish can look as if it is falling when only the season mix changed. A hollow ring is the headline move; the filled dot is the change between the same quarter a year apart. Where the two sit on the same side of zero, the move is real, not seasonal.',
+      src: src(D) + ' Same-season figures: the latest quarter with answers against the same quarter a year earlier.', fresh: ['interviews'], csv: 'dream-menu-season-check',
+      legend: [['Holds', '--v-up'], ['Holds, smaller', '--v-s3'], ['Mostly season mix', '--v-ns'], ['Reverses', '--v-down']] });
+    var COL = { 'Holds': 'var(--v-up)', 'Holds, smaller': 'var(--v-s3)', 'Mostly season mix': 'var(--v-ns)', 'Reverses': 'var(--v-down)' };
+    V.responsive(c.plot, function (W) {
+      var narrow = W < 560, rowH = narrow ? 44 : 30, m = { t: 26, b: 30, l: narrow ? 12 : 232, r: narrow ? 100 : 76 }, H = m.t + m.b + rows.length * rowH;
+      var s = V.svg(c.plot, W, H, 'Clear moves, headline against same season');
+      var mx = Math.max(2, Math.ceil(Math.max.apply(null, rows.map(function (r) { return Math.max(Math.abs(r.move), Math.abs(r.yoy)); })) / 2) * 2);
+      var x = lin(-mx, mx, m.l, W - m.r), g = el('g', { class: 'dmv-grid' }, s);
+      [-mx, -mx / 2, 0, mx / 2, mx].forEach(function (t) { el('line', { x1: x(t), x2: x(t), y1: m.t - 6, y2: H - m.b }, g); el('text', { x: x(t), y: H - m.b + 18, 'text-anchor': 'middle' }, s, (t > 0 ? '+' : t < 0 ? '−' : '') + Math.abs(t) + ' pts'); });
+      el('line', { x1: x(0), x2: x(0), y1: m.t - 8, y2: H - m.b, stroke: 'var(--v-ink2)', 'stroke-width': 1.5 }, s);
+      el('text', { x: x(0) - 8, y: m.t - 12, 'text-anchor': 'end', fill: 'var(--v-ink2)', 'font-weight': 600 }, s, '← chosen less');
+      el('text', { x: x(0) + 8, y: m.t - 12, fill: 'var(--v-ink2)', 'font-weight': 600 }, s, 'chosen more →');
+      rows.forEach(function (r, i) {
+        var y = m.t + i * rowH + (narrow ? rowH - 12 : rowH / 2), col = COL[r.verdict] || 'var(--v-ns)', lab = r.l + (r.level === 'Group' ? ' (group)' : '') + ', ' + r.course.toLowerCase();
+        if (narrow) el('text', { x: m.l, y: y - 14, fill: 'var(--v-ink)', 'font-weight': 600 }, s, lab);
+        else el('text', { x: m.l - 12, y: y + 4, 'text-anchor': 'end', fill: 'var(--v-ink)', 'font-weight': 600 }, s, lab);
+        el('line', { x1: x(r.move), x2: x(r.yoy), y1: y, y2: y, stroke: col, 'stroke-width': 2.5, 'stroke-linecap': 'round', opacity: 0.55 }, s);
+        el('circle', { cx: x(r.move), cy: y, r: 6, fill: 'var(--v-card, #fff)', stroke: col, 'stroke-width': 2.5 }, s);
+        el('circle', { cx: x(r.yoy), cy: y, r: 6, fill: col, stroke: 'var(--v-ring)', 'stroke-width': 1.5 }, s);
+        el('text', { x: W - m.r + 8, y: y + 4, fill: col, 'font-weight': 700, 'font-size': 11.5 }, s, r.verdict.replace('Mostly season mix', 'Season mix'));
+        var hit = el('rect', { x: 0, y: y - rowH / 2, width: W, height: rowH, fill: 'transparent' }, s);
+        V.tip.bind(hit, '<b>' + esc(lab) + '</b><div class="row"><span class="k">Headline move</span><span>' + pp(r.move) + '</span></div><div class="row"><span class="k">' + span(r.q0) + '</span><span>' + r.s0.toFixed(1) + '% of ' + r.n0 + '</span></div><div class="row"><span class="k">' + span(r.q1) + '</span><span>' + r.s1.toFixed(1) + '% of ' + r.n1 + '</span></div><div class="row"><span class="k">Same season</span><span>' + pp(r.yoy) + (r.p < 0.05 ? ' (beyond chance)' : '') + '</span></div><div class="row"><span class="k">Verdict</span><span>' + esc(r.verdict) + '</span></div>');
+      });
+    });
+    c.setTable([{ l: 'Clear move', f: function (r) { return r.l + (r.level === 'Group' ? ' (group)' : ''); } }, { l: 'Course', k: 'course' }, { l: 'Headline change, pts', k: 'move', n: 1 },
+      { l: span(rows[0].q0) + ' %', k: 's0', n: 1 }, { l: span(rows[0].q1) + ' %', k: 's1', n: 1 }, { l: 'Same-season change, pts', k: 'yoy', n: 1 }, { l: 'p', k: 'p' }, { l: 'Verdict', k: 'verdict' }], rows);
+  }
+
   function start() {
     var P = window.DM_TRENDP, X = window.DM_TRENDX, g = function (id) { return document.getElementById(id); };
     if (X || window.DM_INTEL) document.documentElement.classList.add('dm-partner');
@@ -493,7 +528,7 @@
     if (window.DM_MIX && g('th-demand')) demandMix(g('th-demand'), window.DM_MIX);
     if (window.DM_AUDIT && g('th-audit')) supplyGap(g('th-audit'), window.DM_AUDIT);
     if (window.DM_CATS && g('th-cats')) scorecard(g('th-cats'), window.DM_CATS);
-    if (P && g('th-churn')) { churn(g('th-churn'), P); if (X) flows(g('th-churn'), X); }
+    if (P && g('th-churn')) { churn(g('th-churn'), P); if (X) { flows(g('th-churn'), X); season(g('th-churn'), X); } }
     if (P && g('th-conc')) { conc(g('th-conc'), P); if (X) mix(g('th-conc'), X); }
     if (P && g('th-life')) { stageBar(g('th-life'), P); staples(g('th-life'), P); if (X) { board(g('th-life'), X); slope(g('th-life'), X); } }
     if (X && g('th-fan')) fans(g('th-fan'), X);

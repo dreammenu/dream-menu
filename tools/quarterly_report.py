@@ -199,7 +199,7 @@ def build(G):
                'Most of the dream menu is stable from quarter to quarter. Two moves are big enough, and public, to report here.',
                f'<div class="prose"><p><b>Soup has more than doubled.</b> Counted as one dish, soup went from {pct1(soup["early"])} of starters in late 2025 to {pct1(soup["late"])} since April 2026, and is now the number 2 starter. It was lowest last winter, so this is not the season.</p>'
                f'<p><b>The drink is moving away from the cocktail.</b> {drx} Cocktails still lead every kind of main, but the gap to wine, beer and spirits is narrowing.</p>'
-               f'<p>In all, {len(mv)} dishes and categories pass the significance test, {n_up} chosen more often and {n_dn} less. They are named in the two partner exhibits below, with the quarter-by-quarter line for each course&rsquo;s leader.</p></div>'
+               f'<p>In all, {len(mv)} dishes and categories pass the significance test, {n_up} chosen more often and {n_dn} less.{__import__("season_check").sentence(__import__("season_check").compute(P))} They are named in the two partner exhibits below, with the quarter-by-quarter line for each course&rsquo;s leader.</p></div>'
                if soup and soup.get('sig') else '<div class="prose"><p>The full list of clear moves is in the partner exhibits below.</p></div>')
     ch_move = ch_move[:4] + (ch_move[4] + e_lines + e_mv
                              + sowhat('suppliers', 'Plan range changes on clear moves only. A dish that moves a point in one quarter is usually noise; the partner view marks which moves have held for two periods and passed the test.'),)

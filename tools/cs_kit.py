@@ -331,6 +331,18 @@ def table(head, rows, num_cols=()):
 
 
 # ------------------------------------------------------------------ forecast helpers (Nos. 12 to 15)
+def partial_last(quarters, last):
+    """8 Dec 2026: the index of the last quarter when the data stop before it ends (e.g. 2026-Q4 with data to 6 Dec).
+    A part-quarter, often a seasonal one, must not set the slope of a projection: it is shown, but not fitted."""
+    import datetime as _d
+    if not quarters or not last:
+        return set()
+    y, qn = quarters[-1].split('-Q')
+    end = _d.date(int(y), int(qn) * 3, 1)
+    end = (_d.date(end.year + (end.month == 12), end.month % 12 + 1, 1) - _d.timedelta(days=1))
+    return {len(quarters) - 1} if _d.date.fromisoformat(last) < end else set()
+
+
 def project(vals, faded=(), steps=5, phi=0.7):
     """Damped-trend projection. Fits a recency-weighted line to the solid quarters, starts from a blend
     of the last solid value and the fitted line, and damps the slope by phi each quarter.

@@ -149,3 +149,19 @@ html .hb-own .ow-n{color:#111}
 @media (max-width:760px){html .dm-status table.tstack tr{background:rgba(255,255,255,.06);border-color:rgba(255,255,255,.16)}html .dm-status table.tstack tr>*::before{color:#a9a9b0}}
 html .hb-own .ow-y{background:#1c2152;color:#fff}
 html .h-menu .vi-i{color:#5b5b5f;border-color:#9b9b9f}
+
+/* 8 Dec 2026: evidence mini-charts on the home finding cards */
+.hf-viz{margin:12px 0 14px;padding:12px 12px 10px;border-radius:10px;background:var(--panel,#f3f3f1)}
+.hv-row{display:grid;grid-template-columns:minmax(96px,42%) 1fr auto;align-items:center;gap:8px;margin:0 0 7px;font-size:12.5px;line-height:1.25}
+.hv-l{color:var(--muted)}
+.hv-t{display:block;height:10px;border-radius:5px;background:rgba(11,11,11,.06);overflow:hidden}
+.hv-t i{display:block;height:100%;border-radius:5px;background:#b6b9c6;transform-origin:left;animation:hvgrow .9s cubic-bezier(.2,.7,.2,1) both}
+.hv-now .hv-t i{background:#3b45b5}.hv-ext .hv-t i{background:repeating-linear-gradient(135deg,#c9a227 0 4px,#ddc061 4px 8px)}
+.hv-row b{font:700 13px/1 var(--display,inherit);font-variant-numeric:tabular-nums;color:var(--ink,#0b0b0b);min-width:44px;text-align:right}
+.hv-now .hv-l,.hv-now b{font-weight:700;color:var(--ink,#0b0b0b)}
+.hf-viz figcaption{margin-top:4px;font-size:11.5px;color:var(--muted)}
+@keyframes hvgrow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+@media (prefers-reduced-motion:reduce){.hv-t i{animation:none}}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .hv-t{background:rgba(255,255,255,.08)}:root:not([data-theme="light"]) .hv-t i{background:#5d606c}:root:not([data-theme="light"]) .hv-now .hv-t i{background:#8b95f2}}
+:root[data-theme="dark"] .hv-t{background:rgba(255,255,255,.08)}:root[data-theme="dark"] .hv-t i{background:#5d606c}:root[data-theme="dark"] .hv-now .hv-t i{background:#8b95f2}
+html .h-menu .vinfo summary{color:#5b5b5f}

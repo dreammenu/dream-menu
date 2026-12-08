@@ -278,13 +278,20 @@ def operators():
 
 
 def headline_kpis():
-    sig = [r for r in ROWS if r['sig']]
+    # 8 Dec 2026: count each test once. A group with a single dish (soup) is the same answers tested twice, so it was
+    # 22 movers here, 21 in the quarterly and 21 in the method note. Unique by label, course and move, as the quarterly does.
+    seen, rows = set(), []
+    for r in sorted(ROWS, key=lambda r: r.get('level') != 'Group'):
+        key = ((r.get('l') or r.get('c')), r.get('course'), r.get('move'))
+        if key not in seen:
+            seen.add(key); rows.append(r)
+    sig = [r for r in rows if r['sig']]
     up = [r for r in sig if r['move'] > 0]
     dn = [r for r in sig if r['move'] < 0]
     iq = P['extra']['interviews_q']
     return dict(n=P['n'], n_all=P['n_all'], last=P['last'], built=P['built'], interviews_q=iq,
                 quarters=P['trends']['s']['q'], sig=len(sig), up=len(up), down=len(dn),
-                tests=len(ROWS),
+                tests=len(rows),
                 biggest_up=max(up, key=lambda r: r['move']) if up else None,
                 biggest_down=min(dn, key=lambda r: r['move']) if dn else None)
 
