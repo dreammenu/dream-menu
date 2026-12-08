@@ -84,16 +84,19 @@
   function leads(host) {
     var L = S.leads || [], cur = 'All';
     if (!L.length) { host.innerHTML = '<p class="note">No new registrations to show.</p>'; return; }
-    var c = V.card(host, { id: 'new-leads', filters: true, claim: L.length + ' new restaurants, cafés and bars to get in early with', title: 'Registered for food in Glasgow and Edinburgh in the last 12 months and not yet inspected, plus Glasgow premises licences granted in that time. Newest first.',
-      src: 'Source: Food Standards Agency food hygiene register (Open Government Licence), extract ' + (S.status ? S.status.extract.split('-').reverse().join('/') : '') + '; Glasgow City Council licensed premises open data. Dream Menu has not visited or checked these; some are kitchens inside other businesses.' });
+    var c = V.card(host, { id: 'new-leads', filters: true, claim: L.length + ' new restaurants, cafés and bars to get in early with', title: 'Scotland: registered for food in the last 12 months and not yet inspected, plus Glasgow premises licences granted in that time. London and other UK cities: newest records on the register still awaiting a first inspection (England, Wales and Northern Ireland publish no registration date). Newest first.',
+      src: 'Source: Food Standards Agency food hygiene register (Open Government Licence), extract ' + (S.status ? S.status.extract.split('-').reverse().join('/') : '') + '; Glasgow City Council licensed premises open data. Dream Menu has not visited or checked these; some are kitchens inside other businesses, and outside Scotland a few may have opened some time ago.' });
     function draw() {
       var rows = L.filter(function (x) { return cur === 'All' || x.mk === cur; });
       c.plot.innerHTML = '<div class="sc-wrap"><table class="sc sell"><thead><tr><th>Name</th><th>Type</th><th>Address</th><th class="num">Registered</th><th class="num sell-g">Capacity</th></tr></thead><tbody>' + rows.slice(0, 120).map(function (x) {
-        return '<tr><td><b>' + esc(x.n) + '</b></td><td>' + esc(x.t) + '</td><td>' + esc(x.a) + ' <small>' + esc(x.pc) + '</small></td><td class="num">' + mon(x.d) + '</td><td class="num sell-g">' + (x.cap || '') + '</td></tr>';
+        return '<tr><td><b>' + esc(x.n) + '</b></td><td>' + esc(x.t) + '</td><td>' + esc(x.a) + (x.ar && x.a.toLowerCase().indexOf(x.ar.toLowerCase()) < 0 ? ', ' + esc(x.ar) : '') + ' <small>' + esc(x.pc) + '</small></td><td class="num">' + (x.d ? mon(x.d) : '<small>Awaiting first inspection</small>') + '</td><td class="num sell-g">' + (x.cap || '') + '</td></tr>';
       }).join('') + '</tbody></table></div>' + (rows.length > 120 ? '<p class="sell-more">Showing the newest 120 of ' + rows.length + '. Narrow by range or market to see the rest.</p>' : '');
-      c.setTable([{ l: 'Name', k: 'n' }, { l: 'Type', k: 't' }, { l: 'Market', k: 'mk' }, { l: 'Address', k: 'a' }, { l: 'Postcode', k: 'pc' }, { l: 'Registered', k: 'd' }, { l: 'Licence granted', k: 'lic' }, { l: 'Licensed capacity', n: 1, k: 'cap' }], rows, 'dream-menu-new-openings');
+      c.setTable([{ l: 'Name', k: 'n' }, { l: 'Type', k: 't' }, { l: 'Market', k: 'mk' }, { l: 'Borough', k: 'ar' }, { l: 'Address', k: 'a' }, { l: 'Postcode', k: 'pc' }, { l: 'Registered', k: 'd' }, { l: 'Licence granted', k: 'lic' }, { l: 'Licensed capacity', n: 1, k: 'cap' }], rows, 'dream-menu-new-openings');
     }
-    V.chips(c.filters, [['All', 'Both cities'], ['Glasgow', 'Glasgow'], ['Edinburgh', 'Edinburgh']], cur, function (k) { cur = k; draw(); });
+    var MKN = {}; L.forEach(function (x) { MKN[x.mk] = (MKN[x.mk] || 0) + 1; });
+    var SC = ['Glasgow', 'Edinburgh', 'Aberdeen', 'Dundee'], mks = Object.keys(MKN).sort(function (a, b) { var i = SC.indexOf(a), j = SC.indexOf(b); return (i < 0) - (j < 0) || (i < 0 ? MKN[b] - MKN[a] : i - j); });
+    cur = MKN.Glasgow ? 'Glasgow' : 'All';
+    V.chips(c.filters, [['All', 'Every city (' + L.length + ')']].concat(mks.map(function (m) { return [m, m + ' (' + MKN[m] + ')']; })), cur, function (k) { cur = k; draw(); });
     draw();
   }
 

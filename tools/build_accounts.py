@@ -130,7 +130,8 @@ pc = lambda x: f'{x:.1f}%'
 DMR = {
     'churn': (f"Guests name {sum(1 for v in sc_v if (v.get('m') or 0) >= MIN_M):,} Scottish venues two or more times; {len(rows)} are named for dishes worth backing and make up the rep sheet."
               + (f" On the food hygiene register, {ST['n_new']} named venues registered in the last year and {ST['n_check']} of the {ST['n_exact']} with a full address could not be found: some have closed, others trade under another name. "
-                 f"{len(ST['leads'])} restaurants, cafés and bars in Glasgow and Edinburgh registered in the last 12 months and are not yet inspected." if ST else '')),
+                 f"{sum(1 for l in ST['leads'] if l['d'])} restaurants, cafés and bars in Scotland's cities registered in the last 12 months and are not yet inspected, "
+                 f"and {sum(1 for l in ST['leads'] if not l['d']):,} more await a first inspection in London and other UK cities." if ST else '')),
     'cities': f"Glasgow and Edinburgh hold {100 * city_m / sc_m:.0f}% of Scottish venue mentions: the two places Dream Menu can read in depth.",
     'costs': f"Shellfish and squid are {pc(sea_s['pct'])} of dream starters and fish {pc(sea_m['pct'])} of mains; potatoes and fries are {pc(pot['pct'])} of sides.",
     'value': (f"The median main on the menus of the {AU['n']} most-named venues is £{main_p['median']:.2f} (middle half £{main_p['lo']:.2f} to £{main_p['hi']:.2f})."
@@ -241,7 +242,7 @@ GUIDE = f"""<section class="rp-guide" id="guide">
 </div>
 <h3 class="rg-h">New openings, refresh and limits</h3>
 <ul class="rg-list">
-<li><b>New openings to call</b> are restaurants, cafés and bars in Glasgow and Edinburgh that registered in the last 12 months and are not yet inspected. They are not scored, since guests have not named them yet; call them before their supplier list is set.</li>
+<li><b>New openings to call</b> are restaurants, cafés and bars in Glasgow, Edinburgh, Aberdeen and Dundee that registered in the last 12 months and are not yet inspected, plus the newest still awaiting a first inspection in London and 14 other UK cities (those registers give no registration date, so they are ordered newest record first). They are not scored, since guests have not named them yet; call them before their supplier list is set.</li>
 <li><b>The sheet refreshes every Monday</b> with new interviews and rechecked dish calls, so venues can change tier.</li>
 <li><b>Read the score as demand, not supply.</b> It says where guests go for dishes worth backing, not who supplies the venue.</li>
 <li><b>Small numbers move.</b> A Tier C venue named by two or three guests can rise or fall on a handful of interviews.</li>

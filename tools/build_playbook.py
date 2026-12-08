@@ -197,7 +197,8 @@ EVID = {
 }
 
 # ---------------------------------------------------------------- openings and accounts to protect
-leads = sorted(S['leads'], key=lambda l: l['d'], reverse=True)
+leads = sorted([l for l in S['leads'] if l['d']], key=lambda l: l['d'], reverse=True)   # dated: Scotland
+uk_n = sum(1 for l in S['leads'] if not l['d'])
 lead_mk = collections.Counter(l['mk'] for l in leads)
 months = collections.Counter(l['d'][:7] for l in leads)
 mlist = sorted(months)[-12:]
@@ -226,7 +227,7 @@ for r in V[:20]:
 th = ''.join(f'<th>{h}</th>' for h in ['#', 'Venue', 'Market', 'Score', 'Lead range', 'Open with', 'Next ranges', 'Status'])
 top_table = f'<div class="cs-table-wrap"><table class="cs-table pb-t"><thead><tr>{th}</tr></thead><tbody>' + ''.join('<tr>' + ''.join(f'<td>{c}</td>' for c in b) + '</tr>' for b in top_rows) + '</tbody></table></div>'
 e_open = ex(f'{len(leads)} new venues registered in the last year and not yet inspected',
-            'Restaurants, cafés and bars in Glasgow and Edinburgh newly on the food hygiene register, by month registered.',
+            'Restaurants, cafés and bars in Scotland\'s cities newly on the food hygiene register, by month registered.',
             cols([(dt.date.fromisoformat(m + '-01').strftime('%b %y'), months[m]) for m in mlist], on=tuple(dt.date.fromisoformat(m + '-01').strftime('%b %y') for m in mlist[-3:])),
             f'Food Standards Agency food hygiene register, extract {S["status"]["extract"]}' if S.get('status') else 'Food Standards Agency food hygiene register',
             data=(['Month', 'New venues'], [[m, months[m]] for m in mlist]))
@@ -359,7 +360,7 @@ body = (summary
         + sec('plays', 3, 'Six sales plays', 'A reason to call, a dish to open with, a range to sell',
               'Each play turns a Dream Menu finding into a call: why it sells, what to sell, the cost watch, a talk track and the venues to call first.', plays_html)
         + sec('openings', 4, 'New openings', 'Win the venues before their supplier list sets',
-              f'{len(leads)} restaurants, cafés and bars in Glasgow and Edinburgh registered on the food hygiene register in the last year and are not yet inspected.',
+              f'{len(leads)} restaurants, cafés and bars in Scotland\'s cities registered on the food hygiene register in the last year and are not yet inspected, and {uk_n:,} more await a first inspection in London and other UK cities.',
               f'{e_open}<h3 class="pb-h3">The newest restaurants and cafés</h3>{lead_table}<p class="pb-p">The full list, with bars and pubs, is on the <a href="/partner/accounts#new-openings">rep sheet</a>.</p>'
               + sowhat('telesales', 'Call within 30 days of registration. Lead with the opening menu: the dishes guests dream of in that city, and the gaps on menus nearby.'))
         + sec('protect', 5, 'Accounts to protect', 'Venues named for dishes that are falling',

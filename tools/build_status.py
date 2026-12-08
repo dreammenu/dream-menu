@@ -28,7 +28,15 @@ FOOD = {'Restaurant/Cafe/Canteen', 'Pub/bar/nightclub', 'Takeaway/sandwich shop'
         'Other catering premises', 'Mobile caterer', 'Retailers - other', 'Manufacturers/packers'}
 LEAD_TYPES = {'Restaurant/Cafe/Canteen', 'Pub/bar/nightclub'}
 SERVE = LEAD_TYPES | {'Takeaway/sandwich shop', 'Hotel/bed & breakfast/guest house', 'Other catering premises', 'Mobile caterer'}
-LEAD_LA = {'Glasgow City': 'Glasgow', 'Edinburgh (City of)': 'Edinburgh'}
+LEAD_LA = {'Glasgow City': 'Glasgow', 'Edinburgh (City of)': 'Edinburgh', 'Aberdeen City': 'Aberdeen', 'Dundee City': 'Dundee'}
+# 8 Dec 2026: new openings in London and the other big UK cities too. England, Wales and Northern Ireland publish no
+# registration date for a business awaiting its first inspection, so these are ordered by register ID (newest records
+# first) and shown as "awaiting first inspection", capped per city.
+UK_LEAD = {'Manchester': 'Manchester', 'Birmingham': 'Birmingham', 'Leeds': 'Leeds', 'Liverpool': 'Liverpool', 'Bristol': 'Bristol',
+           'Newcastle Upon Tyne': 'Newcastle', 'Cardiff': 'Cardiff', 'Belfast City': 'Belfast', 'Sheffield': 'Sheffield',
+           'Nottingham City': 'Nottingham', 'Brighton and Hove': 'Brighton', 'York': 'York', 'Cambridge City': 'Cambridge',
+           'Oxford City': 'Oxford', 'Bath and North East Somerset': 'Bath'}
+UK_CAP = 250
 TODAY = dt.date.today()
 NOT_LEAD = re.compile(r'school|nursery|after ?school|childcare|care home|\bcare\b|hospital|universit|college|church|academy|council|hospice|playgroup|out of school|childmind|creche|crèche|breakfast club', re.I)
 
@@ -54,6 +62,39 @@ def fetch():
         if subprocess.run(['curl', '-sfL', '-m', '300', '-o', fn, a['FileName']]).returncode == 0:
             files.append(fn)
     return files
+
+
+def uk_leads():
+    """New, not yet inspected restaurants and bars in London and other big UK cities (see UK_LEAD)."""
+    d = os.path.join(CACHE, 'uk'); os.makedirs(d, exist_ok=True)
+    aj = os.path.join(CACHE, 'authorities.json')
+    if not os.path.exists(aj):
+        return []
+    by = {}
+    for a in json.load(open(aj))['authorities']:
+        mk = 'London' if a.get('RegionName') == 'London' else UK_LEAD.get(a['Name'])
+        if not mk:
+            continue
+        fn = os.path.join(d, f"la{a['LocalAuthorityId']}.xml")
+        if not os.environ.get('DM_FHIS_OFFLINE') and not os.path.exists(fn):
+            subprocess.run(['curl', '-sfL', '-m', '300', '-o', fn, a['FileName']])
+        if not os.path.exists(fn):
+            continue
+        for e in ET.parse(fn).getroot().iter('EstablishmentDetail'):
+            t, n = e.findtext('BusinessType') or '', e.findtext('BusinessName') or ''
+            if t not in LEAD_TYPES or (e.findtext('RatingValue') or '').replace(' ', '') != 'AwaitingInspection' or NOT_LEAD.search(n):
+                continue
+            a_ = ', '.join(x for x in (e.findtext(f'AddressLine{i}') for i in (1, 2, 3, 4)) if x)
+            if not a_ or re.search(r'\bflat\b|\d+/\d+', a_, re.I):
+                continue
+            pc = (e.findtext('PostCode') or '').upper()
+            by.setdefault(mk, []).append(dict(n=n, t='Restaurant or café' if t.startswith('Restaurant') else 'Pub or bar', a=a_, pc=pc, mk=mk, d='',
+                                              f=e.findtext('FHRSID'), dm=False, ar=a['Name'] if mk == 'London' else ''))
+    out = []
+    for mk, L in by.items():
+        L.sort(key=lambda x: int(x['f'] or 0), reverse=True)
+        out += L[:UK_CAP * (3 if mk == 'London' else 1)]
+    return out
 
 
 def parse(files):
@@ -278,6 +319,7 @@ def main():
             leads.append(dict(n=L['n'], t='Licensed premises', a=L['a'], pc=PC.sub(lambda m: m.group(1) + ' ' + m.group(2), L['pc']), mk='Glasgow',
                               d=L['g'], cap=L['cap'], lic=L['g'], dm=False))
     leads.sort(key=lambda x: x['d'], reverse=True)
+    leads += uk_leads()
     # how the named venues compare with every restaurant and bar on the register in the same councils
     las = {r['la'] for r in rows if r['id'] in named}
     pool = [r for r in rows if r['la'] in las and r['t'] in LEAD_TYPES and r['r'] in ('Pass', 'Pass and Eat Safe', 'Improvement Required')]
