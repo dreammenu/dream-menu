@@ -102,6 +102,9 @@ function headings(){
   $$('main h2').forEach(function(h){
     if(h.querySelector('svg')||inSkip(h)||h.closest('.hf-card'))return;
     var k=pick(h.textContent,HICON); if(!k)return;
+    // 8 Dec 2026: the heading is a flex row (icon, then text), so the text goes in one wrapper; otherwise each inline
+    // figure or link in it became its own column ("Published research backs ... 23 of 37 topics; 11 ... more are")
+    var t=doc.createElement('span'); t.className='dmx-ht'; while(h.firstChild)t.appendChild(h.firstChild); h.appendChild(t);
     h.classList.add('dmx-h'); h.insertAdjacentHTML('afterbegin','<span class="dmx-hi" aria-hidden="true">'+svg(k)+'</span>');
   });
 }

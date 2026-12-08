@@ -11,7 +11,7 @@ Rules kept here:
   partner-only, and exhibit titles never name one (Heads of Terms 3.3 and 3.4).
 """
 import math, re
-from cs_kit import Ex, hbar, stack, cols, heat, matrix, small_multiples, diverge, sowhat, esc, num
+from cs_kit import Ex, hbar, dumbbell, stack, cols, heat, matrix, small_multiples, diverge, sowhat, esc, num
 import pb_lens
 
 
@@ -125,10 +125,12 @@ def build(G):
             brows.append((f'{CL[k]}s: dishes on the average list', LIST[k]))
     e_breadth = ex('Menus are longest at the main, where guests need least choice',
                    'How many of the most-named dishes it takes to cover half of each course&rsquo;s dream answers, against the number of dishes the average menu lists for that course.',
-                   hbar(brows, on={b[0] for b in brows if 'cover half' in b[0]}, dec=1),
-                   f'{SRC}; {SRC_AU}', data=(['Course', 'Dishes covering half of answers', 'Dishes on the average list'],
+                   dumbbell([(f'{CL[k]}s', NEED[k], LIST[k]) for k in 'smdp' if LIST[k]], unit='', dec=1, mx=max(LIST[k] or 0 for k in 'smdp') * 1.1,
+                            a_lab='Dishes that cover half of guests’ answers', b_lab='Dishes on the average menu', up_lab='more than guests need', down_lab='fewer than guests spread over', diff_lab='dishes'),   # 8 Dec 2026: one row per course, the gap is the finding
+                   f'{SRC}; {SRC_AU}', data=(['Course', 'Dishes that cover half of guests’ choices', 'Dishes on the average list'],
                                               [[CL[k], NEED[k], num(LIST[k], 1)] for k in 'smdp']),
-                   info='Dark bars: how many of the most-named dishes it takes, in order, to account for half of that course&rsquo;s dream answers. Pale bars: how many dishes the average menu we read lists on that course.\nWhere the dark bar is longer, guests spread their choices over more dishes than menus offer.')
+                   info='The ring: how many of the most-named dishes it takes, in order, to account for half of that course&rsquo;s dream answers. The dot: how many dishes the average menu we read lists on that course.\nA dot far to the right of the ring means menus offer more choice than guests spread over; a dot to the left, fewer.',
+                   act=False)   # 8 Dec 2026: the automatic reads ranked the first column ("Starter leads with 14"), which misread the chart; the chapter text and so-what carry the reading
     ch_shape = ('shape', 'The shape of demand', 'Guests want breadth at the starter and the dessert; menus put it at the main',
                 f'Two numbers explain most of the opportunity in this report: how spread out guests&rsquo; choices are on each course, and how many dishes menus offer there.',
                 f'<div class="prose"><p>Starters are the most open course. It takes the {NEED["s"]} most-named starters to cover half of all answers, yet one category holds it together: '

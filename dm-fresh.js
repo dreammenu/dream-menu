@@ -17,7 +17,7 @@
     cocktail: { label: 'Dream Cocktail entries', size: '16 creations', to: '2026-06-08', updated: '2026-10-21', checked: '2026-11-11' },
     sandwich: { label: 'Dream Sandwich entries', size: '20 creations', to: '2026-05-14', updated: '2026-10-21', checked: '2026-11-11' },
     kitchen: { label: 'Venue interviews', size: '64 venues', from: '2025-09-03', to: '2026-07-31', updated: '2026-10-21', checked: '2026-11-11' },
-    research: { label: 'Published research reviewed', size: '20 ideas scored', updated: '2026-10-26' },
+    research: { label: 'Published research reviewed', size: '29 ideas scored', updated: '2026-12-08' },
     toolkit: { label: 'Operator toolkit', size: 'Benchmarks from the 2026 report', to: '2026-10-09', updated: '2026-10-26' },
     analysis: { label: 'Dream Menu analysis', size: 'Built from interviews and venues', to: '2026-12-06', updated: '2026-12-08' }
   };

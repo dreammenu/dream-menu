@@ -13,9 +13,36 @@
     + '.dm-fold-b:focus-visible{outline:3px solid #debd1a;outline-offset:2px}';
   document.head.appendChild(css);
 
+  // 8 Dec 2026: charts are never cut through the middle. A block of charts shows its first chart whole and puts the
+  // rest behind a button that names them; a block with one chart is left open. Lists and text still fold by height.
+  function foldCards(el) {
+    var cards = Array.prototype.filter.call(el.querySelectorAll('.dmv-card'), function (c) { return !c.parentElement.closest('.dmv-card'); });
+    if (!cards.length) return false;
+    if (cards.length < 2 || el.dataset.folded) return true;
+    el.dataset.folded = '1';
+    var rest = cards.slice(1), names = rest.map(function (c) { var k = c.querySelector('.dmv-kind'), t = k ? k.textContent.split(':')[0] : (c.querySelector('h3') || {}).textContent || ''; return t.trim(); }).filter(Boolean);
+    rest.forEach(function (c) { c.hidden = true; c.setAttribute('data-foldc', '1'); });
+    var b = document.createElement('button');
+    b.type = 'button'; b.className = 'dm-fold-b dm-fold-cards'; b.setAttribute('aria-expanded', 'false');
+    var label = 'Show ' + rest.length + ' more chart' + (rest.length > 1 ? 's' : '') + (names.length ? ': ' + names.slice(0, 3).join(', ') + (names.length > 3 ? ' and more' : '') : '');
+    b.textContent = label;
+    b.addEventListener('click', function () {
+      var shut = rest[0].hidden;
+      rest.forEach(function (c) { c.hidden = !shut; });
+      b.setAttribute('aria-expanded', shut ? 'true' : 'false');
+      b.textContent = shut ? 'Show fewer charts' : label;
+      if (!shut) cards[0].scrollIntoView({ block: 'nearest' });
+      if (shut) window.dispatchEvent(new Event('resize'));   // charts drawn while hidden redraw at their width
+      if (window.DM_ONPAGE) window.DM_ONPAGE();
+    });
+    cards[0].insertAdjacentElement('afterend', b);
+    return true;
+  }
   function fold(el) {
     if (el && el.tagName === 'SECTION') el = el.querySelector('.wrap') || el;
-    if (!el || el.dataset.folded || el.offsetHeight < (phone ? 560 : 700)) return;
+    if (!el) return;
+    if (foldCards(el)) return;
+    if (el.dataset.folded || el.offsetHeight < (phone ? 560 : 700)) return;
     el.dataset.folded = '1';
     el.style.setProperty('--fh', (phone ? 380 : 460) + 'px');
     var bg = getComputedStyle(el.closest('section') || document.body).backgroundColor;
@@ -34,6 +61,8 @@
     el.parentNode.insertBefore(b, el.nextSibling);
   }
   function openFor(t) {
+    var fc = t.closest && t.closest('[data-foldc]');
+    if (fc && fc.hidden) { var btn = fc.parentElement.querySelector('.dm-fold-cards'); if (btn) btn.click(); }
     for (var e = t; e; e = e.parentElement) if (e.classList && e.classList.contains('dm-fold')) {
       e.classList.remove('dm-fold');
       var b = e.nextSibling; if (b && b.className === 'dm-fold-b') { b.textContent = 'Show less'; b.setAttribute('aria-expanded', 'true'); }

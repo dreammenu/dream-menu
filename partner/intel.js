@@ -310,27 +310,31 @@
     });
     function bar(x0, y0, w, hh) { w = Math.max(w, 2); var r = Math.min(4, w); return 'M' + x0 + ' ' + y0 + 'H' + (x0 + w - r) + 'Q' + (x0 + w) + ' ' + y0 + ' ' + (x0 + w) + ' ' + (y0 + r) + 'V' + (y0 + hh - r) + 'Q' + (x0 + w) + ' ' + (y0 + hh) + ' ' + (x0 + w - r) + ' ' + (y0 + hh) + 'H' + x0 + 'Z'; }
 
-    var c2 = V.card(b, { id: 'trade-call', claim: 'How operators see the months ahead', title: 'How operators call the next few months, and how this year compares', sub: 'Each bar is all answers. Worse to the left of the line, better to the right.', src: SRC8.replace(' Respondents could pick several options, so shares add to more than 100%.', ' “Unsure” answers left out.'), fresh: ['look'], csv: 'dream-menu-trade-call',
+    var c2 = V.card(b, { id: 'trade-call', claim: 'How operators see the months ahead', title: 'How operators call the next few months, and how this year compares', sub: 'Each bar is all answers, worse on the left to better on the right. Net balance = the share answering better minus the share answering worse, in points.', src: SRC8.replace(' Respondents could pick several options, so shares add to more than 100%.', ' “Unsure” answers left out.'), fresh: ['look'], csv: 'dream-menu-trade-call',
       legend: [['Worse', '--v-down', 'sq'], ['Neutral', '--v-ns', 'sq'], ['Better', '--v-up', 'sq']] });
     V.responsive(c2.plot, function (W) {
+      // 8 Dec 2026: a plain 100% bar, worse to better, with the net balance (better minus worse) as business surveys
+      // such as the BCC and CBI report it. The old centre line ran through the middle of the neutral answers.
       var rows = [
-        { l: 'Their call on trade', parts: [['Deteriorating', o.call[0][2], '--v-down'], ['Mixed', o.call[1][2], '--v-ns'], ['Stable', o.call[2][2], '--v-d1'], ['Improving', o.call[3][2], '--v-up']], neg: o.call[0][2] + o.call[1][2] / 2 },
-        { l: 'Trading against last year', parts: [['Worse', o.vs[0][2], '--v-down'], ['About the same', o.vs[1][2], '--v-ns'], ['Better', o.vs[2][2], '--v-d1'], ['Much better', o.vs[3][2], '--v-up']], neg: o.vs[0][2] + o.vs[1][2] / 2 }];
-      var H = 220, s = V.svg(c2.plot, W, H, 'Trade call'), m = { l: 0, r: 0 };
-      var lo = -Math.max(rows[0].neg, rows[1].neg), hi = Math.max(100 - rows[0].neg, 100 - rows[1].neg), x = lin(lo, hi, 2, W - 2);
+        { l: 'Their call on trade', parts: [['Deteriorating', o.call[0][2], '--v-down'], ['Mixed', o.call[1][2], '--v-ns'], ['Stable', o.call[2][2], '--v-d1'], ['Improving', o.call[3][2], '--v-up']] },
+        { l: 'Trading against last year', parts: [['Worse', o.vs[0][2], '--v-down'], ['About the same', o.vs[1][2], '--v-ns'], ['Better', o.vs[2][2], '--v-d1'], ['Much better', o.vs[3][2], '--v-up']] }];
+      rows.forEach(function (r) { var bad = r.parts[0][1], good = r.l === 'Their call on trade' ? r.parts[3][1] : r.parts[2][1] + r.parts[3][1]; r.net = Math.round(good - bad); });
+      var netW = W < 480 ? 70 : 96, H = 210, s = V.svg(c2.plot, W, H, 'Trade call'), x = lin(0, 100, 0, W - netW - 12);
       rows.forEach(function (r, i) {
-        var y0 = 24 + i * 92, gg = el('g', {}, s), cx = x(-r.neg);
+        var y0 = 22 + i * 92, gg = el('g', {}, s), cx = 0;
         el('text', { x: 0, y: y0, class: 't-ink', 'font-weight': 700 }, gg, r.l);
         r.parts.forEach(function (p) {
-          var w = (x(100) - x(0)) * p[1] / 100;
-          var seg = el('rect', { x: cx, y: y0 + 10, width: Math.max(0, w - 2), height: 26, fill: 'var(' + p[2] + ')', rx: 0 }, gg);
-          if (w > 34) el('text', { x: cx + w / 2 - 1, y: y0 + 27, 'text-anchor': 'middle', fill: p[2] === '--v-ns' || p[2] === '--v-d1' ? 'var(--v-ink)' : '#fff', 'font-weight': 700, 'font-size': 12 }, gg, p[1] + '%');
+          var w = x(p[1]) - x(0);
+          var seg = el('rect', { x: cx, y: y0 + 10, width: Math.max(0, w - 2), height: 28, fill: 'var(' + p[2] + ')' }, gg);
+          if (w > 34) el('text', { x: cx + w / 2 - 1, y: y0 + 28, 'text-anchor': 'middle', fill: p[2] === '--v-ns' || p[2] === '--v-d1' ? 'var(--v-ink)' : '#fff', 'font-weight': 700, 'font-size': 12 }, gg, p[1] + '%');
           V.tip.bind(seg, '<b>' + esc(p[0]) + '</b><div class="row"><span class="k">' + esc(r.l) + '</span><span>' + p[1] + '%</span></div>');
-          el('text', { x: cx + 2, y: y0 + 52, 'font-size': 10.5 }, gg, w > 60 ? p[0] : '');
+          if (w > 60) el('text', { x: cx + 2, y: y0 + 54, 'font-size': 10.5, fill: 'var(--v-ink2)' }, gg, p[0]);
           cx += w;
         });
+        var nx = W - netW + 4;
+        el('text', { x: nx, y: y0 + 12, 'font-size': 10.5, fill: 'var(--v-muted)', 'font-weight': 600 }, gg, 'Net balance');
+        el('text', { x: nx, y: y0 + 34, 'font-size': 20, 'font-weight': 800, fill: r.net < 0 ? 'var(--v-down)' : 'var(--v-up)' }, gg, (r.net > 0 ? '+' : r.net < 0 ? '−' : '') + Math.abs(r.net));
       });
-      el('line', { x1: x(0), x2: x(0), y1: 26, y2: H - 30, stroke: 'var(--v-ink2)', 'stroke-width': 1.5 }, s);
       c2.setTable([{ l: 'Question', k: 'q' }, { l: 'Answer', k: 'a' }, { l: 'Operators', k: 'n', n: 1 }, { l: 'Share %', k: 'p', n: 1 }],
         o.call.map(function (x) { return { q: 'Call on trade', a: x[0], n: x[1], p: x[2] }; }).concat(o.vs.map(function (x) { return { q: 'Against last year', a: x[0], n: x[1], p: x[2] }; })));
     });

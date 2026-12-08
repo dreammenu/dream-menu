@@ -191,7 +191,8 @@ window.DM_ONPAGE=function(){
   var used={};
   function slug(t){var b=t.toLowerCase().replace(/&[a-z]+;/g,'').replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'').slice(0,40)||'part',k=b,n=2;while(used[k]||doc.getElementById(k)&&!used[k]&&doc.getElementById(k).getAttribute('data-op')!=='1')k=b+'-'+n++;used[k]=1;return k}
   function label(el){var k=el.querySelector&&el.querySelector('.dmv-kind');var c=el.cloneNode(true);if(c.querySelectorAll)[].forEach.call(c.querySelectorAll('.pv-tag,.ptag,.mv-badge,[class*="badge"],[class*="-tag"],.lock,svg'),function(x){x.remove()});var t=(k?k.textContent.split(':')[0]:(el.getAttribute('data-short')||c.textContent)).replace(/\s+/g,' ').trim();return t.length>44?t.slice(0,42).replace(/\s+\S*$/,'')+'…':t}
-  function visible(el){return !el.closest('[hidden],.dmv-tip,.mp,.mnav,footer,.jump,dialog,details:not([open])')&&el.getClientRects().length}
+  function visible(el){var f=el.closest('[data-foldc]');if(f)return true;   /* a chart folded behind "Show more charts" is still listed; the link opens it */
+    return !el.closest('[hidden],.dmv-tip,.mp,.mnav,footer,.jump,dialog,details:not([open])')&&el.getClientRects().length}
   var marks=[];
   $$('h2, h3.iv-h3, .dmv-card[id]',main).forEach(function(el){
     if(!visible(el))return;

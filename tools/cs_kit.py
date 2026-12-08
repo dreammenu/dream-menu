@@ -101,7 +101,7 @@ def hbar(rows, on=None, alt=None, unit='', dec=0, mx=None, tip_unit=None, pre=''
     return '<ul class="hb">' + ''.join(out) + '</ul>'
 
 
-def dumbbell(rows, unit='%', dec=1, mx=None, sig=(), flat=0.6, a_lab='Jul to Dec 2025', b_lab='Apr 2026 onward'):
+def dumbbell(rows, unit='%', dec=1, mx=None, sig=(), flat=0.6, a_lab='Jul to Dec 2025', b_lab='Apr 2026 onward', up_lab='rising', down_lab='falling', diff_lab='pts'):
     """rows: (label, early, recent). Ring = early, dot = recent; colour by direction."""
     top = mx or max(max(a, b) for _, a, b in rows) * 1.08 or 1
     out = []
@@ -114,9 +114,9 @@ def dumbbell(rows, unit='%', dec=1, mx=None, sig=(), flat=0.6, a_lab='Jul to Dec
         out.append(f'<li class="{cls}" tabindex="0" data-tip="{esc(tip)}"><span class="l">{esc(lab)}</span><span class="t">'
                    f'<span class="seg" style="left:{x1:.1f}%;width:{max(0.3, x2 - x1):.1f}%"></span>'
                    f'<span class="a" style="left:{100 * a / top:.1f}%"></span><span class="b" style="left:{100 * b / top:.1f}%"></span></span>'
-                   f'<span class="v">{pts(d, dec)}<small>{"clear" if lab in sig else "pts"}</small></span></li>')
-    legend = (f'<div class="ex-legend"><span><i class="ring"></i>{esc(a_lab)}</span><span><i class="dot" style="background:var(--c1)"></i>{esc(b_lab)}, rising</span>'
-              f'<span><i class="dot" style="background:var(--c2)"></i>{esc(b_lab)}, falling</span></div>')
+                   f'<span class="v">{pts(d, dec)}<small>{"clear" if lab in sig else diff_lab}</small></span></li>')
+    legend = (f'<div class="ex-legend"><span><i class="ring"></i>{esc(a_lab)}</span><span><i class="dot" style="background:var(--c1)"></i>{esc(b_lab)}{", " + esc(up_lab) if up_lab else ""}</span>'
+              f'<span><i class="dot" style="background:var(--c2)"></i>{esc(b_lab)}{", " + esc(down_lab) if down_lab else ""}</span></div>')
     return legend + '<ul class="db">' + ''.join(out) + '</ul>'
 
 

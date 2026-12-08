@@ -453,3 +453,11 @@
 :root[data-theme="dark"] .heat .hc.b-r2{color:#fff}
 /* faded (thin-sample) heat cells stay readable */
 .heat .hc.low{opacity:.9}.heat .hh.low{opacity:1;font-style:italic}
+/* 8 Dec 2026: the benchmark legend as three readable pieces */
+.bm-key{display:flex!important;flex-wrap:wrap;align-items:center;gap:6px 16px}
+.bm-k1{display:inline-flex;align-items:center;gap:6px;font-weight:600;color:var(--v-ink)}
+.bm-k2{flex-basis:100%;color:var(--v-muted)}
+.au-list{margin:10px 0 0;font-size:13.5px;line-height:1.55;color:var(--v-ink)}.au-list span{color:var(--v-muted)}
+
+/* readable chart labels over dots and gridlines (8 Dec 2026) */
+.dmv-halo{paint-order:stroke;stroke:var(--v-surface);stroke-width:3px;stroke-linejoin:round}

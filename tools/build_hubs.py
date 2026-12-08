@@ -275,7 +275,7 @@ def findings():
     main += sec('work', 'Put it to work', 'Tools and <em>ways to work with us</em>', '',
                 '<div class="hb-grid hb-4">'
                 + card('tool', 'For venues', 'Check my menu', 'Tick the dishes you serve and see how much of what guests want you cover.', '/menu-check', 'Check mine')
-                + card('tool', 'For venues', 'Operator toolkit and tested ideas', 'Calculators, a menu matrix, checklists and 20 ideas scored against the research.', '/operators', 'Open the toolkit')
+                + card('tool', 'For venues', 'Operator toolkit and tested ideas', 'Calculators, a menu matrix, checklists and 29 ideas scored against the research.', '/operators', 'Open the toolkit')
                 + card('hand', 'For suppliers and sponsors', 'Ways to work with us', 'A quarterly partner briefing, commissioned reports on your own question, sponsorship or a Restaurant MOT.', '/for-business', 'See the options')
                 + card('quote', 'For press', 'Press kit', 'Figures to quote, how to credit them, the method and logos.', '/press', 'Open the press kit')
                 + '</div>', alt=True)

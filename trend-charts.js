@@ -198,36 +198,33 @@
 
   // ------------------------------------------------------------------ then vs now slope (partner)
   function slope(host, D) {
-    var cur = 'd';
-    var c = V.card(host, { id: 'tr-slope', claim: 'Most lines are flat; the coloured ones matter', title: 'Then and now: every tracked dish, earlier share against recent share', sub: 'Each line joins a dish’s pooled share in the earlier quarters to the recent ones. Coloured lines are clear moves; grey lines are within noise.', src: src(D), fresh: ['interviews'], csv: 'dream-menu-then-and-now', filters: true,
+    // 8 Dec 2026: was a slopegraph of every dish (40 overlapping lines). Now a dumbbell sorted by change, the form the FT
+    // Visual Vocabulary and Pew use for "before and after" across many items: each row reads on its own, clear moves in colour.
+    var cur = 'd', CL = { s: 'starters', m: 'mains', d: 'sides', p: 'desserts' };
+    var c = V.card(host, { id: 'tr-slope', claim: 'Then and now', title: 'Then and now: each tracked dish, earlier share against recent share, sorted by change', sub: 'The hollow ring is the earlier share (late 2025), the filled dot the recent share (April 2026 on). Coloured rows are clear moves; grey rows are within noise.', src: src(D), fresh: ['interviews'], csv: 'dream-menu-then-and-now', filters: true,
       legend: [['Clearly rising', '--v-up'], ['Clearly falling', '--v-down'], ['Not a clear move', '--v-ns']] });
     function draw(k) {
-      cur = k; var rows = D.life.filter(function (r) { return r.course === k; });
+      cur = k; var rows = D.life.filter(function (r) { return r.course === k; }).slice().sort(function (a, b) { return b.move - a.move; });
+      var up = rows.filter(function (r) { return r.sig && r.move > 0; }), dn = rows.filter(function (r) { return r.sig && r.move < 0; });
+      var hd = c.el.querySelector('.dmv-head h3');
+      if (hd) hd.textContent = (dn.length || up.length) ? 'In ' + CL[k] + ', ' + (dn.length ? dn[dn.length - 1].l.toLowerCase() + ' fell most (' + pp(dn[dn.length - 1].move) + ')' : '') + (dn.length && up.length ? ' and ' : '') + (up.length ? up[0].l.toLowerCase() + ' rose most (' + pp(up[0].move) + ')' : '') : 'In ' + CL[k] + ', no dish has clearly moved';
       V.responsive(c.plot, function (W) {
-        var mob = W < 520, H = 420, lab = mob ? W * 0.36 : Math.min(200, W * 0.3), m = { t: 30, b: 16, l: lab, r: lab }, s = V.svg(c.plot, W, H, 'Then and now');
-        var cut = function (t) { var n = Math.floor((lab - 34) / 5.6); return mob && t.length > n ? t.slice(0, n - 1) + '…' : t; }, fs = mob ? { style: 'font-size:10.5px' } : {};
-        var top = Math.ceil(Math.max.apply(null, rows.map(function (r) { return Math.max(r.early, r.late); })) + 1);
-        var y = lin(0, top, H - m.b, m.t), x0 = m.l, x1 = W - m.r;
-        el('text', { x: x0, y: 16, 'text-anchor': 'middle', fill: 'var(--v-ink2)', 'font-weight': 700 }, s, 'Earlier');
-        el('text', { x: x1, y: 16, 'text-anchor': 'middle', fill: 'var(--v-ink2)', 'font-weight': 700 }, s, 'Recent');
-        el('line', { x1: x0, x2: x0, y1: m.t, y2: H - m.b, class: 'dmv-axis' }, s); el('line', { x1: x1, x2: x1, y1: m.t, y2: H - m.b, class: 'dmv-axis' }, s);
-        function place(list, key) {   // spread labels so they never overlap
-          var ys = list.map(function (r) { return { r: r, y: y(r[key]) }; }).sort(function (a, b) { return a.y - b.y; });
-          for (var i = 1; i < ys.length; i++) if (ys[i].y - ys[i - 1].y < 14) ys[i].y = ys[i - 1].y + 14;
-          var over = ys.length ? ys[ys.length - 1].y - (H - m.b) : 0; if (over > 0) ys.forEach(function (o) { o.y -= over; });
-          return ys;
-        }
-        var ordered = rows.slice().sort(function (a, b) { return (a.sig ? 1 : 0) - (b.sig ? 1 : 0); });
-        ordered.forEach(function (r) {
-          var col = r.sig ? (r.move > 0 ? 'var(--v-up)' : 'var(--v-down)') : 'var(--v-ns)';
-          var ln = el('line', { x1: x0, x2: x1, y1: y(r.early), y2: y(r.late), stroke: col, 'stroke-width': r.sig ? 3 : 1.5, 'stroke-linecap': 'round' }, s);
-          el('circle', { cx: x0, cy: y(r.early), r: r.sig ? 4.5 : 3, fill: col }, s); el('circle', { cx: x1, cy: y(r.late), r: r.sig ? 4.5 : 3, fill: col }, s);
-          var hit = el('line', { x1: x0, x2: x1, y1: y(r.early), y2: y(r.late), stroke: 'transparent', 'stroke-width': 12 }, s);
+        var narrow = W < 560, rowH = narrow ? 40 : 24, m = { t: 26, b: 28, l: narrow ? 10 : 210, r: 64 }, H = m.t + m.b + rows.length * rowH;
+        var s2 = V.svg(c.plot, W, H, 'Then and now');
+        var top = Math.ceil(Math.max.apply(null, rows.map(function (r) { return Math.max(r.early, r.late); })) / 5) * 5 || 5;
+        var x = lin(0, top, m.l, W - m.r), g = el('g', { class: 'dmv-grid' }, s2);
+        for (var t = 0; t <= top; t += top > 20 ? 10 : 5) { el('line', { x1: x(t), x2: x(t), y1: m.t - 6, y2: H - m.b }, g); el('text', { x: x(t), y: H - m.b + 18, 'text-anchor': 'middle' }, s2, t + '%'); }
+        rows.forEach(function (r, i) {
+          var y = m.t + i * rowH + (narrow ? rowH - 10 : rowH / 2), col = r.sig ? (r.move > 0 ? 'var(--v-up)' : 'var(--v-down)') : 'var(--v-ns)';
+          if (narrow) el('text', { x: m.l, y: y - 13, fill: r.sig ? 'var(--v-ink)' : 'var(--v-ink2)', 'font-weight': r.sig ? 700 : 500 }, s2, r.l);
+          else el('text', { x: m.l - 10, y: y + 4, 'text-anchor': 'end', fill: r.sig ? 'var(--v-ink)' : 'var(--v-ink2)', 'font-weight': r.sig ? 700 : 500 }, s2, r.l);
+          el('line', { x1: x(r.early), x2: x(r.late), y1: y, y2: y, stroke: col, 'stroke-width': r.sig ? 3 : 2, 'stroke-linecap': 'round', opacity: r.sig ? 0.7 : 0.5 }, s2);
+          el('circle', { cx: x(r.early), cy: y, r: 5, fill: 'var(--v-card, #fff)', stroke: col, 'stroke-width': 2 }, s2);
+          el('circle', { cx: x(r.late), cy: y, r: 5, fill: col }, s2);
+          el('text', { x: W - m.r + 8, y: y + 4, fill: r.sig ? col : 'var(--v-muted)', 'font-weight': 700, 'font-size': 11.5 }, s2, pp(r.move));
+          var hit = el('rect', { x: 0, y: y - rowH / 2, width: W, height: rowH, fill: 'transparent' }, s2);
           V.tip.bind(hit, '<b>' + esc(r.l) + '</b><div class="row"><span class="k">Earlier</span><span>' + r.early + '%</span></div><div class="row"><span class="k">Recent</span><span>' + r.late + '%</span></div><div class="row"><span class="k">Change</span><span>' + pp(r.move) + ', ' + pv(r.p) + '</span></div><div class="row"><span class="k">Stage</span><span>' + esc(r.stage) + '</span></div>');
-          void ln;
         });
-        place(rows, 'early').forEach(function (o) { el('text', Object.assign({ x: x0 - 10, y: o.y + 4, 'text-anchor': 'end', fill: o.r.sig ? 'var(--v-ink)' : 'var(--v-muted)', 'font-weight': o.r.sig ? 700 : 400 }, fs), s, cut(o.r.l) + ' ' + o.r.early.toFixed(1)); });
-        place(rows, 'late').forEach(function (o) { el('text', Object.assign({ x: x1 + 10, y: o.y + 4, fill: o.r.sig ? 'var(--v-ink)' : 'var(--v-muted)', 'font-weight': o.r.sig ? 700 : 400 }, fs), s, o.r.late.toFixed(1) + ' ' + cut(o.r.l)); });
       });
       c.setTable([{ l: 'Dish', k: 'l' }, { l: 'Earlier %', k: 'early', n: 1 }, { l: 'Recent %', k: 'late', n: 1 }, { l: 'Change, pts', k: 'move', n: 1 }, { l: 'p', k: 'p', n: 1 }, { l: 'Stage', k: 'stage' }], rows, 'dream-menu-then-and-now-' + k);
     }
@@ -378,7 +375,7 @@
           return '<a class="bm-pill" href="#bm-' + b.id + '">' + esc(b.topic) + dir + '</a>';
         }).join('') : '<p class="tr-quiet">None in this theme.</p>') + '</div>';
       });
-      o += '</div><p class="bm-key"><span class="bm-dm">' + ARR.up + '</span> Dream Menu &nbsp; <span class="bm-ex">' + ARR.up + '</span> outside source &nbsp; · &nbsp; level comparisons show Dream Menu first. Select a topic to open its evidence.</p><details class="iv-ref bm-more"><summary>Every comparison, with sources <small>Figures, dates and what each one means</small></summary><div class="bm-grid">';
+      o += '</div><p class="bm-key"><span class="bm-k1"><span class="bm-dm">' + ARR.up + '</span>Dream Menu</span><span class="bm-k1"><span class="bm-ex">' + ARR.up + '</span>Outside source</span><span class="bm-k2">Arrows show which way each moved. Where two figures are shown, Dream Menu&rsquo;s comes first. Select a topic to open its evidence.</span></p><details class="iv-ref bm-more"><summary>Every comparison, with sources <small>Figures, dates and what each one means</small></summary><div class="bm-grid">';
       list.forEach(function (b) {
         o += '<article class="bm-card" id="bm-' + b.id + '"><header><h4>' + esc(b.topic) + '</h4>' + vchip(b.verdict) + '</header>';
         if (b.kind === 'level') {
@@ -463,19 +460,56 @@
 
   // ---------- menu audit: what guests ask for against what venues list
   function supplyGap(host, A) {
-    var order = { 'Gap': 0, 'Over-supplied': 1, 'Table stakes': 2, 'Niche': 3, 'Not comparable': 4 }, cur = 'Gap', gaps = A.rows.filter(function (r) { return r.read === 'Gap'; }).sort(function (a, b) { return b.demand - a.demand; });
-    var c = V.card(host, { id: 'menu-gap', claim: gaps.length ? esc(gaps[0].l) + ' leads ' + gaps.length + ' dishes guests want more than menus offer' : 'Menus cover what guests ask for', title: 'Share of guests naming each dish, beside the share of ' + A.n + ' audited menus that list it',
-      src: 'Source: Dream Menu interviews, and the published menus of ' + A.n + ' of the most-named venues, read ' + String(A.collected || '').split('-').reverse().join('/') + (A.mapped ? ', dishes matched to the current dish list ' + String(A.mapped).split('-').reverse().join('/') : '') + '. A menu counts once however many versions of a dish it lists; each share is of the menus that print that course.' });
-    // both bars on a 0 to 100% scale, so a guest share and a menu share of the same size draw the same length
-    var top = 100;
-    var w = function (v) { return v > 0 ? Math.max(1.5, 100 * v / top).toFixed(1) : '0'; };
+    // 8 Dec 2026: was a 20-row table where every row read "Gap", with two hair-thin bars. Demand against supply is a
+    // correlation question, so it is now a quadrant scatter (FT Visual Vocabulary: "correlation"), with the gaps named.
+    var COL = { 'Gap': 'var(--v-up)', 'Table stakes': 'var(--v-s3)', 'Over-supplied': 'var(--v-down)', 'Niche': 'var(--v-ns)', 'Not comparable': 'var(--v-ns)' };
+    var gaps = A.rows.filter(function (r) { return r.read === 'Gap'; }).sort(function (a, b) { return b.demand - a.demand; }), cur = 'All';
+    var c = V.card(host, { id: 'menu-gap', claim: gaps.length ? esc(gaps[0].l) + ' leads ' + gaps.length + ' dishes guests want more than menus offer' : 'Menus cover what guests ask for',
+      title: 'Each dish: share of guests naming it on its course, against the share of ' + A.n + ' audited menus that list it',
+      sub: 'Top left is the gap: wanted, rarely listed. Top right, table stakes. Bottom right, over-supplied: listed often, named by few. The dashed line is ' + (A.supply || 25) + '% of menus.',
+      legend: [['Gap', '--v-up'], ['Table stakes', '--v-s3'], ['Over-supplied', '--v-down'], ['Niche', '--v-ns']], filters: true,
+      src: 'Source: Dream Menu interviews, and the published menus of ' + A.n + ' of the most-named venues, read ' + String(A.collected || '').split('-').reverse().join('/') + (A.mapped ? ', dishes matched to the current dish list ' + String(A.mapped).split('-').reverse().join('/') : '') + '. A menu counts once however many versions of a dish it lists; each share is of the menus that print that course. A gap is a dish in the top quarter of demand on its course that fewer than a quarter of menus list.' });
     function draw() {
-      var rows = A.rows.filter(function (r) { return cur === 'All' || r.read === cur; }).sort(function (a, b) { return order[a.read] - order[b.read] || b.demand - a.demand; });
-      c.plot.innerHTML = '<p class="au-scale">Both bars share one scale, 0 to ' + top + '%, so their lengths compare directly.</p><div class="sc-wrap"><table class="sc sc-au"><thead><tr><th>Read</th><th>Dish</th><th>Course</th><th class="num">Guests naming it</th><th class="num">On menus</th><th class="num">Typical price</th></tr></thead><tbody>' + rows.map(function (r) {
-        return '<tr><td><span class="sc-call ' + (r.read === 'Gap' ? 'sc-grow' : r.read === 'Over-supplied' ? 'sc-trim' : 'sc-core') + '">' + r.read + '</span></td><td><b>' + esc(r.l) + '</b></td><td>' + esc(r.course) + '</td><td class="num"><i class="sc-bar"><b style="width:' + w(r.demand) + '%"></b></i>' + r.demand.toFixed(1) + '%</td><td class="num"><i class="sc-bar"><b style="width:' + w(r.menus) + '%;background:var(--v-ns,#b8b6ae)"></b></i>' + r.menus.toFixed(0) + '%</td><td class="num">' + (r.price ? '£' + r.price.toFixed(2) : '<small>too few</small>') + '</td></tr>';
-      }).join('') + '</tbody></table></div>';
+      var rows = A.rows.filter(function (r) { return r.read !== 'Not comparable' && (cur === 'All' || r.course === cur); });
+      c.plot.innerHTML = '';
+      var box = h('div'); c.plot.appendChild(box);
+      V.responsive(box, function (W) {
+        var H = W < 560 ? 340 : 400, m = { t: 14, b: 40, l: 46, r: 16 }, s2 = V.svg(box, W, H, 'Demand against menu supply');
+        var ymax = Math.ceil(Math.max.apply(null, rows.map(function (r) { return r.demand; })) / 2) * 2 || 2;
+        var x = lin(0, 100, m.l, W - m.r), y = lin(0, ymax, H - m.b, m.t), g = el('g', { class: 'dmv-grid' }, s2);
+        [0, 25, 50, 75, 100].forEach(function (t) { el('line', { x1: x(t), x2: x(t), y1: m.t, y2: H - m.b }, g); el('text', { x: x(t), y: H - m.b + 16, 'text-anchor': 'middle' }, s2, t + '%'); });
+        for (var t = 0; t <= ymax; t += ymax > 10 ? 4 : 2) { el('line', { x1: m.l, x2: W - m.r, y1: y(t), y2: y(t) }, g); el('text', { x: m.l - 6, y: y(t) + 4, 'text-anchor': 'end' }, s2, t + '%'); }
+        el('text', { x: (m.l + W - m.r) / 2, y: H - 4, 'text-anchor': 'middle', fill: 'var(--v-ink2)', 'font-weight': 600 }, s2, 'Share of menus that list it →');
+        el('text', { x: 12, y: m.t + (H - m.b - m.t) / 2, 'text-anchor': 'middle', fill: 'var(--v-ink2)', 'font-weight': 600, transform: 'rotate(-90 12 ' + (m.t + (H - m.b - m.t) / 2) + ')' }, s2, 'Share of guests naming it →');
+        var sx = x(A.supply || 25);
+        el('line', { x1: sx, x2: sx, y1: m.t, y2: H - m.b, stroke: 'var(--v-ink2)', 'stroke-dasharray': '4 4', 'stroke-width': 1.2 }, s2);
+        el('text', { x: sx - 8, y: m.t + 12, 'text-anchor': 'end', fill: 'var(--v-up)', 'font-weight': 700 }, s2, '← Gaps');
+        var narrow = W < 560;
+        el('text', { x: W - m.r - 4, y: m.t + 12, 'text-anchor': 'end', fill: 'var(--v-ink2)', 'font-weight': 700 }, s2, 'Table stakes');
+        if (!narrow) el('text', { x: W - m.r - 4, y: H - m.b - 8, 'text-anchor': 'end', fill: 'var(--v-down)', 'font-weight': 700 }, s2, 'Over-supplied');
+        var pts = rows.slice().sort(function (a, b) { return (a.read === 'Gap') - (b.read === 'Gap'); });
+        pts.forEach(function (r) {
+          var col = COL[r.read] || 'var(--v-ns)', big = r.read === 'Gap' || r.read === 'Over-supplied';
+          var dot = el('circle', { cx: x(r.menus), cy: y(r.demand), r: big ? 6 : 4.5, fill: col, 'fill-opacity': big ? 0.9 : 0.55, stroke: 'var(--v-ring)', 'stroke-width': 1.2 }, s2);
+          V.tip.bind(dot, '<b>' + esc(r.l) + '</b> <span class="k">' + esc(r.course) + '</span><div class="row"><span class="k">Guests naming it</span><span>' + r.demand.toFixed(1) + '%</span></div><div class="row"><span class="k">On menus</span><span>' + r.menus.toFixed(0) + '%</span></div><div class="row"><span class="k">Read</span><span>' + esc(r.read) + '</span></div>' + (r.price ? '<div class="row"><span class="k">Typical price</span><span>£' + r.price.toFixed(2) + '</span></div>' : ''));
+        });
+        // name the biggest gaps and the most over-supplied, with simple collision avoidance
+        var lab = rows.filter(function (r) { return r.read === 'Gap'; }).sort(function (a, b) { return b.demand - a.demand; }).slice(0, narrow ? 3 : 6)
+          .concat(narrow ? [] : rows.filter(function (r) { return r.read === 'Over-supplied'; }).sort(function (a, b) { return b.menus - a.menus; }).slice(0, 2)), used = [];
+        lab.forEach(function (r) {
+          var t = r.l + (cur === 'All' && !narrow ? ' (' + r.course.toLowerCase() + ')' : ''), tw = t.length * 6.2;
+          var px = x(r.menus), left = px + 9 + tw > W - m.r, lx = left ? px - 9 : px + 9, ly = y(r.demand) + 4;
+          var x0 = function () { return left ? lx - tw : lx; };
+          while (used.some(function (u) { return Math.abs(u[1] - ly) < 13 && x0() < u[0] + u[2] && u[0] < x0() + tw; }) && ly < H - m.b - 6) ly += 13;
+          if (ly > H - m.b - 6) return;
+          used.push([x0(), ly, tw]);
+          el('text', { x: lx, y: ly, 'text-anchor': left ? 'end' : 'start', fill: 'var(--v-ink)', 'font-weight': 600, 'font-size': 11.5, class: 'dmv-halo' }, s2, t);
+        });
+      });
+      var top = rows.filter(function (r) { return r.read === 'Gap'; }).sort(function (a, b) { return b.demand - a.demand; }).slice(0, 5);
+      if (top.length) box.insertAdjacentHTML('afterend', '<p class="au-list"><b>Biggest gaps:</b> ' + top.map(function (r) { return esc(r.l) + ' <span>(' + r.demand.toFixed(1) + '% of guests, on ' + r.menus.toFixed(0) + '% of menus)</span>'; }).join(' · ') + '</p>');
     }
-    V.chips(c.filters, [['Gap', 'Gaps'], ['Over-supplied', 'Over-supplied'], ['Table stakes', 'Table stakes'], ['Niche', 'Niche'], ['All', 'All ' + A.rows.length]], cur, function (k) { cur = k; draw(); });
+    V.chips(c.filters, [['All', 'Every course'], ['Starter', 'Starters'], ['Main', 'Mains'], ['Side', 'Sides'], ['Dessert', 'Desserts']], cur, function (k) { cur = k; draw(); });
     draw();
     c.setTable([{ l: 'Dish', k: 'l' }, { l: 'Course', k: 'course' }, { l: 'Read', k: 'read' }, { l: 'Guests naming it', n: 1, f: function (r) { return r.demand + '%'; } }, { l: 'On menus', n: 1, f: function (r) { return r.menus + '%'; } }, { l: 'Typical price', n: 1, f: function (r) { return r.price ? '£' + r.price : ''; } }], A.rows, 'menu-audit');
     if (A.prices && A.prices.length) {

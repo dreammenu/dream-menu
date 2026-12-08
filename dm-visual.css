@@ -165,3 +165,4 @@ html .h-menu .vi-i{color:#5b5b5f;border-color:#9b9b9f}
 @media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .hv-t{background:rgba(255,255,255,.08)}:root:not([data-theme="light"]) .hv-t i{background:#5d606c}:root:not([data-theme="light"]) .hv-now .hv-t i{background:#8b95f2}}
 :root[data-theme="dark"] .hv-t{background:rgba(255,255,255,.08)}:root[data-theme="dark"] .hv-t i{background:#5d606c}:root[data-theme="dark"] .hv-now .hv-t i{background:#8b95f2}
 html .h-menu .vinfo summary{color:#5b5b5f}
+.dmx-ht{display:block;min-width:0}
