@@ -1,0 +1,19 @@
+#url https://www.dakhin.com/
+m|Masala Dosa|
+m|South Indian Thali|
+m|Erachi Mappas|
+m|Kodi Biryani|
+s|Kerala spiced chicken|
+s|Paneer 65|
+s|King prawns|
+s|Papadums with chutneys|
+m|Slow cooked lamb shank|
+m|Kerala fish curry|
+m|Chicken with fennel and coconut|
+m|Vegan vegetable curry|
+d|Ghee rice|
+d|Kallappam|
+d|Appam|
+d|Pachadi|
+p|Champagne sorbet|
+p|Vermicelli and carrot payasam|

@@ -1,0 +1,36 @@
+#url https://www.locandadegusti.com/menu
+s|Puparuolo (stuffed peppers)|
+s|Alici (anchovies)|
+s|SalsicciAmo (sausage)|
+s|Ravioli|15
+s|Tartare|19
+s|Polpettone (meatloaf)|12
+s|Caprese di Mare|13
+s|Crostata|12
+s|Polipo (octopus)|16
+s|Burrata|14
+m|Pasta of the day|
+m|Pesce del Giorno (fish of the day)|
+m|Carne del giorno|
+m|Torta Salata|
+m|Paccheri pasta|30
+m|Pasta All'Astice (lobster)|38
+m|Pasta A'Pescatora|30
+m|Pasta Ragu|24
+m|Pasta Genovese|24
+m|Fusilli pasta|22
+m|Ravioli|24
+m|Mare nel Piatto (seafood platter)|43
+m|Grigliata di Pesce (seafood platter)|40
+m|Agnello (lamb)|32
+m|Coniglio (rabbit)|29
+m|Pasta A'Scarpone|20
+d|Verdure (vegetables)|7
+d|Insalata|7
+p|Vanilla ice cream|
+p|Maritozzo (pastry)|8
+p|Pistachio Panna cotta|8
+p|Delizia al limone (cake)|10
+p|Cannolo|8
+p|Formaggi|15
+p|Affogato|8

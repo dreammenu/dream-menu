@@ -1,0 +1,26 @@
+#url https://ubiquitouschip.co.uk/venues/the-upstairs-brasserie/ (brasserie menu, venue's own file)
+s|Taramasalata, Togarashi, Seaweed Crackers|8
+d|Sourdough, Shallot Butter|6
+d|Arran Leaf & Herb Salad, Mustard Vinaigrette|6
+d|Fried Ratte Potatoes, Malt Vinegar Aioli|7
+s|Burrata, Heirloom Tomatoes, Green Gazpacho|15
+s|Crab Rarebit, Pickled Veg, Dill|15
+s|Cured Bream, Coconut Tiger Milk, Chilli, Avocado|14
+s|Lamb Leg Salad, Grilled Artichoke, Labneh|15
+s|Grilled Asparagus, Bagna Cauda|11
+m|Chip's Own Haggis, Neeps & Tatties, Pepper Sauce|12
+d|Hispi Cabbage, Baba Ganoush, Romesco|12
+m|Gnocchi, Pancetta, Spring Greens, Parmesan|15
+s|Shetland Mussels, Coconut and Tamarind Broth|14
+s|Grilled Sardines, Nduja Butter, Sourdough Toast|15
+s|Venison Kofta, Garlic Yoghurt, Harissa|15
+m|Chip's Sharing Platter, Charcuterie, Cured and Smoked Seafood|35
+m|Fried Chicken, Bombay Potatoes, Raita, Curry Oil|22
+m|Miso Glazed Pork Tomahawk, Burnt Apple, Cider Jus|32
+m|Whole Seabass, Garlic & Chilli Oil, Mussels|32
+d|Whole Globe Artichoke, Lemon Dressing, Aioli|9
+m|Chargrilled Dry Aged 225g Flat Iron, Café de Paris Butter|26
+p|Elderflower Custard, Strawberry, Meringue|8
+p|Stilton, Fruit Loaf, Onion Chutney|9
+p|Passion Fruit, Dark Chocolate Mousse, Olive Oil Cake|9
+p|Miso Profiteroles, Chocolate Sauce|9

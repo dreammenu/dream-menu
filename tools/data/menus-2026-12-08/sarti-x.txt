@@ -1,0 +1,88 @@
+#url https://www.sarti.co.uk/lunch-dinner-menu/
+s|Gamberoni alla Griglia|15.5
+s|Cozze alla Livornese o al Vino Bianco|12
+s|Sardine al Forno alla Sarda|11.5
+s|Antipasto Misto|14.6
+s|Involtino Mozzarella e Speck|10.5
+s|Prosciutto di Parma e Burrata|16.5
+s|Bruschetta e Coppa di Parma|12.5
+s|Bresaola Punta D'Anca|15.95
+s|Piattone D'Assaggi Sarti|62.5
+s|Caponata|10.5
+s|Caprese di Pomodori, Mozzarella, Basilico|13.6
+s|Bruschetta|9.5
+s|Olives|4.4
+s|Minestrone Sarti|7
+s|Ribollita|8
+s|Pane all'aglio|5.95
+s|Pane all'aglio e mozzarella|7
+s|Focaccia all'aglio|7.5
+m|Cozze alla Livornese o al Vino Bianco|18.95
+m|Spaghetti allo Scoglio|25.95
+m|Spaghetti alle Vongole Veraci|24.5
+m|Spaghetti alle Cozze|18.95
+m|Risotto allo Scoglio|25.95
+m|Spaghetti Gamberoni|24.5
+m|Lasagne al Forno Sarti|14.5
+m|Pasta Pomodoro|12
+m|Pasta Ragù|13.95
+m|Penne alla Norcina|15.2
+m|Penne Deliziose|15.2
+m|Tortiglioni con Salsiccia Toscana|15.2
+m|Spaghetti alla Carbonara|15.2
+m|Spaghetti alle Polpette della Nonna|17.95
+m|Penne all'Amatriciana|15.2
+m|Tagliatelle Pollo e Peperoni|15.95
+m|Tagliatelle Pollo, Broccoli e Panna|15.95
+m|Ravioli Salvia e Burro|15.2
+m|Tortelli al Cinghiale|17.95
+m|Cannelloni alla Ricotta e Spinaci|13.85
+m|Raviolini con Crema di Ricotta di Bufala|16.95
+m|Gnocchi alla Sorrentina|15.95
+m|Spaghetti Aglio, Olio e Peperoncino|11.95
+m|Linguine al Pesto Genovese|15.95
+m|Penne al Mascarpone|13.95
+m|Penne all'Arrabbiata|14.8
+m|Penne al Gorgonzola|15.2
+m|Lasagne Vegetariane|15.2
+m|Tondoni Ripieni con Ceci e Peperoncino|16.95
+m|Merluzzo alla Livornese|24.95
+m|Salmone Taormina|24.5
+m|Pesce Azzurro|24.5
+m|Scaloppine di Maiale al Marsala|22.95
+m|Porchetta alla Brace|22.95
+m|Pollo Friulano|24.95
+m|Pollo Milanese|24.5
+m|Vitello Saltimbocca|27.5
+m|Salsiccia alla Brace|22.95
+m|Insalata Tonno|14.3
+m|Insalata Estiva|14.3
+m|Insalata Americana|14.3
+m|Pizza Margherita|13.5
+m|Pizza Napoletana|15
+m|Pizza Dolce Vita|15
+m|Pizza 4 Stagioni|17.5
+m|Pizza Bianca|15.45
+m|Pizza Viareggina|19.95
+m|Pizza Parmigiana|17.45
+m|Pizza Lombarda|17.45
+m|Pizza Infernale|15
+m|Pizza Diavoletta|15.45
+m|Pizza Gran Premio|15.45
+m|Pizza Capricciosa|17
+m|Pizza N'Duja e Gorgonzola|18.45
+m|Pizza Nonno Pietro|15.45
+m|Pizza Tirolese|16
+m|Pizza Cremonese|15.45
+m|Pizza Toscana|15
+m|Pizza Quattro Formaggi|15
+m|Pizza Ortolana|15
+m|Pizza Primavera|15.45
+m|Pizza Funghi|14.45
+m|Pizza Prosciutto|14.45
+d|Insalata Mista|5.95
+d|Rucola, Parmigiano e Pomodorini|5.95
+d|Verdure Grigliate|5.95
+d|Lenticchie Lesse|5.95
+d|Fagioli Borlotti o Cannellini|5.95
+d|Spinaci con Aglio|5.95

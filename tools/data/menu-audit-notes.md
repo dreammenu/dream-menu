@@ -196,3 +196,14 @@ Menus were read only from each venue's own website or its own PDF. Dish names an
 ## 5 December 2026: matched to the current dish list
 
 The menus were read on 13 November 2026 against that day's labels. The category audits of 26 November and 4 December folded guests' answers into whole dishes (pasta, soup, noodles and ramen, curry, lamb) and added labels (burger, olives, focaccia, panna cotta and others), but this file kept two retired labels and left every printed dish whose label did not exist yet unmapped, so the menu gap table said no audited menu listed pasta, soup or ramen. `tools/remap_menu_audit_2026_12_05.py` renamed "Other pasta" to Pasta (128 lines with "Other chocolate desserts" to "Chocolate, any style") and matched 555 unlabelled dishes to the current labels by name. Dishes left unmapped on purpose above stay unmapped (`KEEP_NULL`). "Chocolate, any style" and "Potatoes, any style" read Not comparable: they are ingredient-level answers with no like-for-like menu line. After the remap the table holds 20 gaps (was 24); pasta, soup and lamb are table stakes, and noodles and ramen, curry and mash remain gaps.
+
+# Second round, 8 December 2026
+
+Added 8 menus (53 in all): Sarti, Ubiquitous Chip (brasserie), Number 16, Dakhin, Ranjit's Kitchen, Ho Wong (Glasgow); Locanda de Gusti, Baba (Edinburgh).
+Read from each venue's own site or its own PDF, as before. Dishes were mapped with the keyword rules in tools/add_menus.py and checked by hand.
+
+- Ho Wong's long à la carte was recorded with one line per sauce style (sizzling, satay, black bean and so on), not every protein.
+- Dakhin's site prints no prices.
+- Tried and not read this round: Dulse (site error), Heron and Stockbridge Eating House (no dishes on the site), Café Andaluz, Panang and Spanish Butcher
+  (Squarespace PDFs the fetch tool cannot follow), Eusebi Deli (PDF with no text), Mister Singh's India (PDF refused), The Merchant Steakhouse
+  (only the steak list readable), Stravaigin and Sylvan (no readable menu text), and several venues whose own site could not be found.

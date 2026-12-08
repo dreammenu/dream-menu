@@ -1,0 +1,32 @@
+#url https://baba.restaurant/menus/
+s|Baharat-spiced nuts|4.5
+d|House marinated gordal olives|4.5
+s|Cauliflower fritters, zhug|6
+s|Spiced chicken and haggis skewers (kebab)|7
+d|Grilled pita bread|2.5
+s|Hummus, rose harissa burnt butter|7.5
+s|Muhammara dip|7
+s|Whipped smoked cods roe dip|7.5
+s|Baba ganoush|7
+s|Spiced keshkeh, falafel|8
+s|Buffalo mozzarella, zhug, pickled jalapeños|10
+s|House cured sea trout, golden beetroot|10.5
+s|Venison carpaccio, honey roasted shallots|11
+m|Merguez sausage, saffron split pea, labneh|13.5
+m|BBQ duck leg, roasted plum|16.5
+m|Pork neck, roasted pineapple, mojo verde|14.75
+m|Flat iron steak, spiced lentil sauce|22
+m|Slow-cooked lamb shoulder, spiced bulgur|15
+m|Charred hispi cabbage, green tahini, turmeric rice|12
+m|Poached dumplings, red pepper sauce, feta|12
+m|Cod, chraimeh, butter beans|16
+m|Seared tuna, spinach, sesame (fish)|18
+d|Harissa-roasted cauliflower|7.5
+d|Blackened sweet potato|5
+d|Fried brussels sprouts, almond labneh|7
+d|Heritage carrots, honey tahini|7
+m|Whole grilled seabream, verbena harissa|28.5
+m|BABA mix grill (kebab platter)|35
+p|Dark chocolate and tahini crémeux|7.5
+p|Mandarin crème brûlée|8.5
+p|Fig frangipane tart, milkshake ice cream|8.5

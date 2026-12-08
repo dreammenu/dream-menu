@@ -1,0 +1,54 @@
+#url https://howongglasgow.com/menus/
+s|Chicken noodle soup|7.9
+s|Coconut king prawn soup|9.5
+s|Chicken sweetcorn soup|7.9
+s|Hot and sour soup|7.9
+s|Wonton soup|8.5
+s|Ha kau (dim sum)|10.9
+s|Siu mai|10.9
+s|Hong Kong gyoza|10.9
+s|Dim sum platter|17.8
+s|Mixed hors d'oeuvres platter|28.8
+s|Aromatic crispy duck|25
+s|Prawn-stuffed green chilli|14.8
+s|Crystal king prawns|14.8
+s|Fresh langoustine|
+s|Yuk sung|14.8
+s|King prawns, chilli and salt|14.8
+s|Crispy seaweed|9.9
+s|Special spring roll|9.9
+s|Soft shell crab|18.5
+s|Spare ribs, capital sauce|15.5
+s|Deep fried wonton|11.5
+s|Sesame prawn toast|14.8
+s|Fresh mussels|14.8
+s|Chillied spicy squid|14.8
+s|Steamed scallop|8.9
+s|Satay chicken|13.9
+s|Chicken wings|12.9
+s|Sauteed beef fillet|18.5
+s|Fried tofu|9.9
+s|Aubergine, chilli and salt|9.9
+m|Sweet and sour chicken|22.9
+m|Satay seafood|29.9
+m|Sizzling Cantonese beef|30.9
+m|Sizzling king prawn|26.9
+m|Chicken teriyaki|22.8
+m|Lemon chicken|22.8
+m|Kung po chicken|22.8
+m|Chicken, chilli and salt|22.8
+m|Beef, green pepper black bean|29.9
+m|Beef, oyster sauce|29.9
+m|Szechuan shredded beef|23.9
+m|Mapo tofu|19.5
+m|Mixed veg, black bean (vegetarian)|19.5
+m|King prawns, cashew nuts|24.9
+m|King prawns, chilli and salt|24.9
+m|Crispy sea bass|27.9
+m|Whole sea bass|27.9
+m|Scallops, ginger and onion|31.9
+m|Lemon sole, chilli and salt|29.9
+m|Scottish lobster|72
+m|Monkfish, black bean|28.9
+m|Light green curry monkfish|27.9
+m|Steamed halibut|28.9

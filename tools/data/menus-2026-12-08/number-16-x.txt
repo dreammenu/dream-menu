@@ -1,0 +1,18 @@
+#url https://number16.co.uk/menu.html
+s|Gordal olives and parmesan shortbread|7
+s|Sourdough with whipped smoked butter|3
+s|Curried parsnip soup, coconut cream, cashews|8
+s|Braised pork cheek, celeriac and parmesan purée|13
+s|Black Bomber cheddar custard, herb cracker|11
+s|Pan fried squid, tom yum broth, pak choi|13
+s|Balvenie cured salmon, whipped crowdie, pear and whisky gel|12
+m|Jerusalem artichoke ravioli, brown butter, hazelnuts|22
+m|Fillet of hake, Ratte potatoes, vadouvan butter|28
+m|Roast loin of Perthshire venison, potato fondant, beetroot|33
+m|Rump of Scotch beef, potato terrine, truffle purée|33
+m|Fillet of cod, parsnip purée, samphire|36
+p|Vanilla and honey panna cotta, figs, fig sorbet|10
+p|Milk chocolate mousse, banana purée, peanut butter ice cream|11
+p|Yuzu curd, coconut sorbet, poached nashi pear|10.5
+p|Mango parfait, vanilla ice cream, mango tuile|11
+p|Selection of George Mewes' cheese, chutney, crackers|15

@@ -1,0 +1,28 @@
+#url https://www.ranjitskitchen.com/menu
+m|Daal of the day|8
+m|Sabji of the day (curry)|9
+m|Ranjit's panjabi thali|13.95
+s|Ranjit's special pakora|7.95
+s|Samosa channa special|9.5
+s|Aloo tikki special (chaat)|8.95
+s|Aloo tikki (chaat)|6
+s|Samosas|6
+s|Mixed vegetable rolls|7.5
+s|Paneer pakora|8.45
+s|Paneer rolls|7.5
+m|Sweet channa with paneer (curry)|8
+m|Scrambled paneer (curry)|8.5
+m|Saag|8.5
+d|Roti|1.8
+d|Maki di roti|2.85
+d|Plain parantha|2.2
+d|Sweet parantha|2.4
+d|Mixed vegetable parantha|2.95
+d|Stuffed parantha|3.95
+d|Homemade natural yoghurt|3.5
+d|Pickles|2.5
+p|Barfi|
+p|Gulab jamun|
+p|Boondi ladoo|
+p|Jalebi|
+p|Gajrela|
