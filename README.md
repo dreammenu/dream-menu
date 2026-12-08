@@ -422,3 +422,8 @@ copyable as text. No data downloads.
   - The library grows to 16: pint, croissant, pizza, chilli, oyster, cherries and teapot are added.
   - `doodles.js` now also places doodle dividers (a sketch between two fine rules) at the top of major sections, report chapters or main headings. They are at least ~1,000px apart, at most six per page, and never inside cards, grids, tables or charts. They run on every screen size and are smaller on phones.
   - Each page gets its own order of doodles.
+- Doodles in blank space (`doodles.js`). Every spot is measured first, so nothing overlaps content.
+  - Cards with empty lower corners, up to 10 per page.
+  - Section introductions with empty space to their right (900px and wider), up to 5 per page.
+  - The page margins on wide screens (when there are 96px or more each side), alternating sides every ~760px and re-placed when the window is resized.
+  - A closing flourish of three doodles above the footer, on every page except the map and the app.

@@ -58,7 +58,59 @@ function dividers(){
     else el.parentElement.insertBefore(d,el);
     last=y; n++});
 }
-function go(){place();dividers()}
+/* fill blank space (8 Dec 2026, "every page with blank space should have some doodles"): every spot is measured
+   first, so nothing ever sits over text, cards or charts */
+var NEXT=0, ORDER=null;
+function nextD(){if(!ORDER){var h=7,s=location.pathname;for(var i=0;i<s.length;i++)h=(h*33+s.charCodeAt(i))>>>0;ORDER=K.slice();
+  for(var i=ORDER.length-1;i>0;i--){h=(h*1103515245+12345)>>>0;var j=h%%(i+1),t=ORDER[i];ORDER[i]=ORDER[j];ORDER[j]=t}}return D[ORDER[NEXT++%%ORDER.length]]}
+function mk(cls,w){var d=document.createElement('div');d.className='dm-doodle '+cls;d.setAttribute('aria-hidden','true');d.innerHTML=nextD();if(w)d.style.width=w+'px';return d}
+var SKIP='header,footer,.top,.foot,table,figure,.dmv,.chart,canvas,svg,dialog,[hidden],#map,.leaflet-container,form';
+function contentBottom(box){var b=0;[].forEach.call(box.children,function(c){if(c.classList.contains('dm-doodle'))return;var r=c.getBoundingClientRect();if(r.height)b=Math.max(b,r.bottom)});return b}
+/* 1. cards in a row whose neighbours are taller: a small doodle in the empty lower corner */
+function cards(){
+  var n=0;
+  [].forEach.call(document.querySelectorAll('.card, .cs-card, .h-card, .tile, .pg-grid > div, .ct-grid > a, .grid > div, .grid > article, .hb-card'),function(c){
+    if(n>=10||c.closest(SKIP)||c.querySelector('.dm-doodle'))return;
+    var r=c.getBoundingClientRect(); if(r.width<200||r.height<140)return;
+    var gap=r.bottom-contentBottom(c); if(gap<96)return;
+    var w=Math.min(92,gap-20,r.width*.32); if(w<52)return;
+    if(getComputedStyle(c).position==='static')c.style.position='relative';
+    c.appendChild(mk('dm-in-card',w)); n++});
+}
+/* 2. section introductions narrower than the page: a doodle in the empty space on the right */
+function intros(){
+  if(window.innerWidth<900)return; var n=0;
+  [].forEach.call(document.querySelectorAll('.h-head, section > .wrap > h2:first-child, .iv-head, .pg-intro, .sec-head'),function(h){
+    if(n>=5||h.closest(SKIP+',.pg-hero,.hero,.card'))return;
+    var box=h.closest('section')||h.parentElement, wrap=h.closest('.wrap')||box; if(!box||box.querySelector(':scope > .dm-side, :scope .dm-side'))return;
+    var rg=document.createRange(),right=0;rg.selectNodeContents(h);[].forEach.call(rg.getClientRects(),function(x){right=Math.max(right,x.right)});
+    var wr=wrap.getBoundingClientRect(), hr=h.getBoundingClientRect(), room=wr.right-right;
+    if(room<260||hr.height<60)return;
+    var d=mk('dm-side',Math.min(170,room-90)); if(getComputedStyle(box).position==='static')box.style.position='relative';
+    var br=box.getBoundingClientRect(); d.style.top=(hr.top-br.top+Math.max(0,(hr.height-110)/2))+'px'; d.style.right=(br.right-wr.right+20)+'px';
+    box.appendChild(d); n++});
+}
+/* 3. wide screens: the empty margins either side of the page, down its length */
+function gutters(){
+  var old=document.getElementById('dm-gutters'); if(old)old.remove();
+  var W=document.documentElement.clientWidth, g=(W-1180)/2; if(g<96)return;
+  var top=(document.querySelector('.pg-hero,.hero')||{getBoundingClientRect:function(){return{bottom:300}}}).getBoundingClientRect().bottom+window.scrollY+120;
+  var H=document.documentElement.scrollHeight-((document.querySelector('footer')||{offsetHeight:400}).offsetHeight)-240;
+  var box=document.createElement('div');box.id='dm-gutters';box.setAttribute('aria-hidden','true');
+  var w=Math.min(118,g-44), side=0;
+  for(var y=top;y<H;y+=760){var d=mk('dm-gut',w);d.style.top=y+'px';d.style[side?'right':'left']=Math.max(16,(g-w)/2)+'px';
+    d.style.transform='rotate('+((side?1:-1)*(4+(y%%7)))+'deg)';box.appendChild(d);side=1-side}
+  document.body.appendChild(box);
+}
+/* 4. a closing flourish above the footer */
+function closing(){
+  var f=document.querySelector('footer, .foot'); if(!f||document.querySelector('.dm-end')||/^\/(map|app)/.test(location.pathname))return;
+  var e=document.createElement('div');e.className='dm-end';e.setAttribute('aria-hidden','true');
+  e.innerHTML='<i></i>'+nextD()+nextD()+nextD()+'<i></i>'; f.parentNode.insertBefore(e,f);
+}
+function go(){place();dividers();cards();intros();closing();gutters();
+  var t;window.addEventListener('resize',function(){clearTimeout(t);t=setTimeout(gutters,300)});
+  setTimeout(gutters,2500);}   /* again once charts and images have settled the page height */
 if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',go);else go();
 })();
 ''' % (json.dumps(svgs, ensure_ascii=False, separators=(',', ':')), json.dumps(S.DOODLES))
