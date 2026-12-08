@@ -1040,7 +1040,7 @@ section.blk h3 small{font-weight:500;letter-spacing:.04em;text-transform:none}
         <option value="aw">Also in the awards and guides</option>
         <option value="open">Still open</option>
       </select>
-      <span class="omcredit">Venues from the <a href="https://www.offmenupodcast.co.uk/restaurants" target="_blank" rel="noopener">Off Menu podcast&rsquo;s list</a> (Plosive). Dishes from Off Menu Recs, a fan project.</span>
+      <span class="omcredit">Venues from the <a href="https://www.offmenupodcast.co.uk/restaurants" target="_blank" rel="noopener">Off Menu podcast&rsquo;s list</a> (Plosive). Dishes from <a href="https://offmenurecs.com/" target="_blank" rel="noopener">Off Menu Recs</a>, a fan project.</span>
     </div>
     <div class="map-fresh" data-fresh="venues awards"></div>
   </div></div>
@@ -1099,7 +1099,7 @@ document.getElementById('hCountries').textContent=META.countries;
 document.getElementById('facts').innerHTML=[
   [fmt(META.venues),'venues named by guests'],[fmt(META.on_map_pinned||META.pinned),'places on the map'],[fmt(META.cities),'cities'],[fmt(META.interviews),'dream-menu interviews']
 ].concat([[fmt(META.mentions),'venue mentions']]).map(function(f){return '<div><b>'+f[0]+'</b> <span>'+f[1]+'</span></div>'}).join('');
-function setFoot(){document.getElementById('foot').innerHTML=(window.DM_OM?'<div>Off Menu layer: '+fmt(DM_OM.meta.venues)+' venues and '+DM_OM.meta.chains+' chains from the <a href="https://www.offmenupodcast.co.uk/restaurants" target="_blank" rel="noopener">Recommended Restaurants list</a> of the Off Menu podcast with Ed Gamble and James Acaster (&copy; Plosive), with dishes picked on air by episode from Off Menu Recs, an unofficial fan project. '+fmt(DM_OM.meta.exact)+' are at confirmed addresses; the rest are placed in the city or area the list names. An outside source, shown beside Dream Menu interviews and never counted in them. Dream Menu is not affiliated with the show.</div>':'')+(window.DM_AWARDS?'<div>Awards: '+Object.keys(window.DM_AWARDS.sources).map(function(k){var s=window.DM_AWARDS.sources[k];return s.n+'. '+s.note}).join(' ')+' Venues on a list but not in the guide are placed in their city until a street address is confirmed.</div>':'')+
+function setFoot(){document.getElementById('foot').innerHTML=(window.DM_OM?'<div>Off Menu layer: '+fmt(DM_OM.meta.venues)+' venues and '+DM_OM.meta.chains+' chains from the <a href="https://www.offmenupodcast.co.uk/restaurants" target="_blank" rel="noopener">Recommended Restaurants list</a> of the Off Menu podcast with Ed Gamble and James Acaster (&copy; Plosive), with dishes picked on air by episode from <a href="https://offmenurecs.com/" target="_blank" rel="noopener">Off Menu Recs</a>, an unofficial fan project. '+fmt(DM_OM.meta.exact)+' are at confirmed addresses; the rest are placed in the city or area the list names. An outside source, shown beside Dream Menu interviews and never counted in them. Dream Menu is not affiliated with the show.</div>':'')+(window.DM_AWARDS?'<div>Awards: '+Object.keys(window.DM_AWARDS.sources).map(function(k){var s=window.DM_AWARDS.sources[k];return s.n+'. '+s.note}).join(' ')+' Venues on a list but not in the guide are placed in their city until a street address is confirmed.</div>':'')+
   '<div>Data: '+fmt(META.interviews)+' dream-menu interviews to 6 December 2026. Venues mapped from every interview to 6 December 2026, the Dream Menu 2025/26 Google map list and venue research.</div>'+
   '<div>Locations: '+fmt(META.located)+' confirmed addresses, '+fmt(META.approximate)+' approximate pins (street, neighbourhood or town level), '+fmt(META.unpinned)+' venues counted by city or country until an address is confirmed.</div>'+
   '<div>Category shares appear once at least '+META.thresholds.min_guests_shares+' guests have named venues in a market; quarter-by-quarter lines need '+META.thresholds.min_mentions_trend+' mentions.</div>';}
@@ -1642,7 +1642,7 @@ function omInMarket(o,m){
 }
 function omSrcHTML(rc){
   return '<p class="omsrc">Venues and guests from the <a href="'+esc(OMD.meta.sources[0].url)+'" target="_blank" rel="noopener">Recommended Restaurants list</a> of the Off Menu podcast with Ed Gamble and James Acaster, &copy; Plosive.'+
-    (rc?' Dishes and episodes from Off Menu Recs, an unofficial fan project.':'')+' An outside source, shown beside Dream Menu&rsquo;s own interviews and never counted in them.</p>';
+    (rc?' Dishes and episodes from <a href="https://offmenurecs.com/" target="_blank" rel="noopener">Off Menu Recs</a>, an unofficial fan project.':'')+' An outside source, shown beside Dream Menu&rsquo;s own interviews and never counted in them.</p>';
 }
 function omPicksHTML(rc){
   if(!rc)return '';
