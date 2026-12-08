@@ -771,6 +771,14 @@ main table thead th{border-radius:0!important}
 .r26-ops cite{display:block;font-size:13px;color:var(--muted,#666);font-style:normal}
 
 /* home-find */
+.an-qs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:16px;margin-top:22px}
+.an-q{display:flex;flex-direction:column;gap:6px;background:var(--card);border:1px solid var(--rule);border-top:4px solid var(--navy);border-radius:10px;padding:18px;text-decoration:none;color:var(--ink);transition:transform .15s,box-shadow .15s}
+.an-q:hover{transform:translateY(-2px);box-shadow:0 8px 22px rgba(0,0,0,.08)}
+.an-q b{font-size:20px;line-height:1.2}.an-q em{font-style:normal;font-size:15px;line-height:1.5;color:var(--ink)}
+.an-q .an-n{font:700 12px/1 inherit;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.an-q .an-go{margin-top:auto;padding-top:6px;font-weight:700;font-size:14px;color:var(--navy)}
+.an-q-menus{border-top-color:var(--gold);background:var(--hl,#fff6cf)}
+.an-more{margin:16px 0 0;font-size:15px}
 .hf-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:22px}
 .hf-card{background:var(--card);border:1px solid var(--rule);border-top:4px solid var(--navy);border-radius:10px;padding:18px 18px 16px;display:flex;flex-direction:column}
 .hf-card.hf-ext{border-top-color:var(--rule-strong);background:var(--panel)}

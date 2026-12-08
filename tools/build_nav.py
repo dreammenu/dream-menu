@@ -46,7 +46,7 @@ INTERESTS = [  # key, label, one line, item ids best first. Drives the "I'm inte
 ITAGS = {
  'h6': 'food drinks menu places sales',
  'h1': 'food drinks sales costs menu places', 'h2': 'places food drinks', 'h3': 'food drinks', 'h4': 'places', 'h5': 'places food', 'x1': 'about',
- 'f1': 'food drinks', 'f16': 'food drinks sales costs menu places', 'f17': 'places food', 'f33': 'food menu sales costs places', 'f18': 'places', 'f21': 'food drinks menu',
+ 'f1': 'food drinks', 'f16': 'food drinks sales costs menu places', 'f34': 'food menu sales costs', 'f17': 'places food', 'f33': 'food menu sales costs places', 'f18': 'places', 'f21': 'food drinks menu',
  'f22': 'food drinks', 'f24': 'food menu sales', 'f25': 'drinks', 'f26': 'sales costs menu', 'f27': 'menu food costs',
  'f28': 'sales menu drinks food', 'f29': 'costs sales', 'f2': 'food menu', 'f4': 'drinks food', 'f5': 'food menu',
  'f6': 'places', 'f20': 'food drinks', 'f19': 'food drinks menu', 'f30': 'places', 'f7': 'places sales',
@@ -72,7 +72,7 @@ AUD_SHORT = {'food': 'food lovers', 'venue': 'operators', 'new': 'new venues', '
 KEYWORDS = {
  'f1': 'dishes trends starters mains desserts drinks sides course', 'f4': 'irn-bru coke coffee tea pineapple pizza water', 'f5': 'comfort food matcha dubai chocolate tired',
  'f20': 'quarterly edition newsletter email state of the menu headlines', 'f19': 'dish trends tiramisu scallops steak negroni margarita dessert starter page',
- 'f16': 'analysis index city glasgow edinburgh critics michelin awards concentration data', 'f23': 'partner intelligence dashboard momentum matrix opportunity score confidence segments forecast projection operator pulse', 'f22': 'benchmark compare yougov poll market data sources challenge',
+ 'f16': 'analysis index city glasgow edinburgh critics michelin awards concentration data', 'f34': 'menus audit supply gaps prices price table stakes', 'f23': 'partner intelligence dashboard momentum matrix opportunity score confidence segments forecast projection operator pulse', 'f22': 'benchmark compare yougov poll market data sources challenge',
  'f6': 'map restaurants bars cafes venues near me city country', 'f7': 'best restaurants top venues most named', 'f30': 'city guide glasgow edinburgh london best restaurants where to eat', 'f8': 'michelin stars 50 best bib gourmand guides',
  'f9': 'fringe cocktail sandwich edinburgh festival', 'f11': 'cocktails drinks bar bartender', 'f15': 'interview submit share my menu',
  'r2': 'headline summary key findings opportunities risks', 'r4': 'survey operators costs confidence trading energy labour', 'r8': 'finnieston southside shawlands barras west end rents sites location',
@@ -95,7 +95,7 @@ AUD_ICON = {
 }
 
 GROUPS = [  # key, label, landing page, one-line summary. Two pillars first (2 Dec 2026 restructure): the trade, then foodies
- ('analysis', 'Trends & insights', '/findings', 'For the hospitality trade: demand, rising and falling dishes, city differences, forecasts, and the reports and briefings'),
+ ('analysis', 'The analysis', '/findings', 'The core of Dream Menu: what guests want against what menus list, demand, rising and falling dishes, city differences, forecasts, and the reports and briefings'),
  ('trends', 'Where to eat', '/eat', 'For foodies: the places guests name, city guides, rankings and the great debates'),
  ('venues', 'For venues', '/menu-check', 'Free tools and a diagnostic for people running a venue'),
  ('about', 'About', '/about', 'Our story, how the data works, and how to work with us'),
@@ -132,7 +132,7 @@ EYEBROW = {'/report': 'Reports and briefings', '/cities': 'City guides',
 # everything else is one click away on /explore and in search.
 PLACE = {'b7': 'analysis', 'f1': 'trends', 'f19': 'analysis', 'f9': 'trends', 'f31': 'trends', 'f13': 'trends',
          'f6': 'trends', 'f30': 'trends', 'f7': 'trends',
-         'f16': 'analysis', 'r0': 'analysis', 'f20': 'analysis', 'r1': 'analysis', 'r4': 'analysis', 'r7': 'analysis', 'r12': 'analysis', 'r15': 'analysis', 'b9': 'analysis',
+         'f16': 'analysis', 'f34': 'analysis', 'r0': 'analysis', 'f20': 'analysis', 'r1': 'analysis', 'r4': 'analysis', 'r7': 'analysis', 'r12': 'analysis', 'r15': 'analysis', 'b9': 'analysis',
          'o1': 'venues', 'o30': 'venues', 'o8': 'venues',
          'b1': 'about', 'b2': 'analysis', 'h1': 'analysis', 'h2': 'trends', 'h3': 'trends', 'h6': 'analysis', 'x1': 'about', 'f22': 'analysis',
          'a0': 'about', 'a1': 'about', 'a3': 'about', 'a2': 'about', 'a4': 'about', 'f15': 'trends'}
@@ -155,6 +155,7 @@ ITEMS = [
  ('x1', 'Site index', '/explore', 'Every page on Dream Menu, grouped by section', 'about', 'food venue new chef supplier investor press', 0, None),
  ('f1', 'Food trends', '/', f'What {N_ALL} guests dream of eating, course by course and city by city', 'food', 'food chef supplier press', 1, None),
  ('f16', 'The findings', '/analysis/demand', 'What guests want, what is changing, how cities differ, where the openings are, how it compares, and what to do', 'food', 'food investor press supplier', 1, None),
+ ('f34', 'What is on the menu', '/analysis/menus', 'Published menus read line by line against what guests want: the gaps, the table stakes and what dishes cost', 'food', 'venue new chef supplier investor press', 1, 'f16'),
  ('f32', 'The short version', '/#now', 'What the data says this quarter, in a few lines', 'food', 'food venue new chef supplier investor press', 0, 'f16'),
  ('f17', "Every city's appetite", '/analysis/cities', 'Which dishes take a bigger share in each market than everywhere else', 'food', 'investor new supplier', 0, 'f16'),
  ('f33', 'Where the openings are', '/analysis/openings', 'The dessert gap, dishes nobody owns, comfort against dream, the price of a dream, trade against public, course pairings and drinks with the meal', 'food', 'venue new chef supplier investor', 1, 'f16'),

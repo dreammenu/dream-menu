@@ -339,8 +339,9 @@ secs['paths'] = ('<section class="h-sec alt" id="paths"><div class="wrap">\n'
     '  <div class="h-head"><div class="eyebrow">Two ways in</div><h2>Hungry, or <em>in the business?</em></h2>\n'
     '  <p class="lede">The same answers, read two ways. Pick the one that fits, or both.</p></div>\n'
     '  <div class="hp-grid">'
-    '<article class="hp hp-trade"><div class="hp-tag">For the hospitality trade</div><h3>Trends and insights</h3>'
+    '<article class="hp hp-trade"><div class="hp-tag">For the hospitality trade</div><h3>The analysis</h3>'
     '<p>What guests want, what is moving, how cities differ and what to do about it. Free to read; partners also see the charts.</p><ul>'
+    + _li('/analysis/menus', 'What is on the menu', 'Published menus against what guests want')
     + _li('/analysis/demand', 'Demand by course', 'What guests order on every course, and the gaps on menus')
     + _li('/analysis/change', 'Rising and falling dishes', 'What is moving, tested against chance')
     + _li('/analysis/cities', 'City by city differences', 'What each city orders more, and guests against the critics')
@@ -360,9 +361,36 @@ secs['paths'] = ('<section class="h-sec alt" id="paths"><div class="wrap">\n'
     + _li('/my-dream-menu', 'Build your dream menu', 'See who agrees and which city you eat like')
     + '</ul><a class="btn dark" href="/eat">Start here</a></article>'
     '</div>\n</div></section>\n\n')
+# 8 Dec 2026 (Gordon: make the analysis the core of the website): the questions, each with its answer, straight after the
+# hero. Answers are the headline of each analysis page as built this run, so they stay current.
+def _ans(slug):
+    try:
+        t = open(f'analysis/{slug}.html', encoding='utf-8').read()
+    except FileNotFoundError:
+        return ''
+    m = re.search(r'<h2 class="iv-title"[^>]*>(.*?)</h2>', t, re.S) or re.search(r'<h1>(.*?)</h1>', t, re.S)
+    return re.sub(r'<[^>]+>', '', m.group(1)).replace('&nbsp;', ' ').strip() if m else ''
+try:
+    _MS = json.load(open('tools/data/menus-summary.json', encoding='utf-8'))
+except FileNotFoundError:
+    _MS = None
+_Q = [('demand', 'What do guests want?'), ('change', 'What is changing?'), ('cities', 'Where does it differ?'), ('openings', 'Where are the openings?')]
+_mcard = ''
+if _MS:
+    _tg = _MS.get('top_gap') or {}
+    _mans = (f'{_MS["n"]} menus read line by line: {_MS["gaps"]} dishes guests want that few menus list'
+             + (f', led by {_tg["l"].lower()} ({_tg["d"]:.1f}% of guests, {_tg["m"]:.1f}% of menus)' if _tg else '') + '.')
+    _mcard = (f'<a class="an-q an-q-menus" href="/analysis/menus"><span class="an-n">New</span><b>What is on the menu?</b><em>{_mans}</em><span class="an-go">Demand against supply &rarr;</span></a>')
+secs['analysis'] = ('<section class="h-sec" id="analysis"><div class="wrap">\n'
+    f'  <div class="h-head"><div class="eyebrow">The analysis</div><h2>What {N_ALL:,} guests want, <em>against what menus serve</em></h2>\n'
+    '  <p class="lede">Every answer is tested against chance, set beside published menus and checked against outside research. Start with any question.</p></div>\n'
+    '  <div class="an-qs">' + _mcard
+    + ''.join(f'<a class="an-q" href="/analysis/{sl}"><span class="an-n">{i}</span><b>{q}</b><em>{_ans(sl)}</em><span class="an-go">Read the analysis &rarr;</span></a>' for i, (sl, q) in enumerate(_Q, 1))
+    + f'<a class="an-q" href="/analysis/trust"><span class="an-n">5</span><b>Can we trust it?</b><em>{_ans("trust")}</em><span class="an-go">The benchmarks &rarr;</span></a>'
+    + '</div>\n  <p class="an-more"><a href="/forecasts">Forecasts to 2031</a> · <a href="/trends">Every dish</a> · <a href="/case-studies">Reports</a> · <a href="/quarterly">State of the Menu</a></p>\n</div></section>\n\n')
 for _k in ('pick', 'try', 'mood', 'rising', 'doors', 'debates'):
     secs.pop(_k, None)
-order = ['h-hero', 'h-stats', 'how', 'paths', 'now', 'courses', 'voices']
+order = ['h-hero', 'h-stats', 'analysis', 'now', 'paths', 'how', 'courses', 'voices']
 missing = [k for k in secs if k not in order]
 if missing:
     raise SystemExit(f'home sections not in the order list: {missing}')
@@ -384,7 +412,7 @@ s = re.sub(r'\s*<p class="h-sponsor">.*?</p>', '', s)
 # hero: two doors, one per pillar, then a dish search (2 Dec 2026)
 s = re.sub(r'\s*<form class="h-search".*?</form>', '', s, flags=re.S)
 s = re.sub(r'<div class="h-ctas">.*?</div>',
-           '<div class="h-ctas"><a class="btn gold" href="/findings">Trends &amp; insights</a><a class="btn ghost" href="/eat">Where to eat</a></div>', s, count=1, flags=re.S)
+           '<div class="h-ctas"><a class="btn gold" href="#analysis">The analysis</a><a class="btn ghost" href="/eat">Where to eat</a></div>', s, count=1, flags=re.S)
 s = s.replace('<a class="btn ghost" href="/eat">Where to eat</a></div>',
               '<a class="btn ghost" href="/eat">Where to eat</a></div>'
               '<form class="h-search" role="search" action="/trends"><label for="hSearch">Look up any dish</label>'
@@ -400,6 +428,14 @@ open(fn, 'w', encoding='utf-8').write(s)
 css_fn = 'brand.css'
 css = open(css_fn, encoding='utf-8').read()
 block = """/* home-find */
+.an-qs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:16px;margin-top:22px}
+.an-q{display:flex;flex-direction:column;gap:6px;background:var(--card);border:1px solid var(--rule);border-top:4px solid var(--navy);border-radius:10px;padding:18px;text-decoration:none;color:var(--ink);transition:transform .15s,box-shadow .15s}
+.an-q:hover{transform:translateY(-2px);box-shadow:0 8px 22px rgba(0,0,0,.08)}
+.an-q b{font-size:20px;line-height:1.2}.an-q em{font-style:normal;font-size:15px;line-height:1.5;color:var(--ink)}
+.an-q .an-n{font:700 12px/1 inherit;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.an-q .an-go{margin-top:auto;padding-top:6px;font-weight:700;font-size:14px;color:var(--navy)}
+.an-q-menus{border-top-color:var(--gold);background:var(--hl,#fff6cf)}
+.an-more{margin:16px 0 0;font-size:15px}
 .hf-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:22px}
 .hf-card{background:var(--card);border:1px solid var(--rule);border-top:4px solid var(--navy);border-radius:10px;padding:18px 18px 16px;display:flex;flex-direction:column}
 .hf-card.hf-ext{border-top-color:var(--rule-strong);background:var(--panel)}
