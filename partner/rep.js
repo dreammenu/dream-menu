@@ -57,7 +57,8 @@
       return '<i style="flex:' + v.r[r].x + ' 1 0;background:' + COL[r] + '" title="' + esc(r) + '"></i>';
     }).join('') + '</span>' + (big ? '' : '') + '<span class="sr">' + Object.keys(v.r).map(function (r) { return r + ' ' + Math.round(100 * v.r[r].x / tot) + '%'; }).join(', ') + '</span>';
   }
-  var tierB = function (t) { return '<b class="rp-tier t' + t + '" title="Tier ' + t + '">' + t + '</b>'; };
+  var TIERT = {A: 'Tier A: one of the 25 venues with the most proven demand for dishes to back. Call first.', B: 'Tier B: the next 50 venues. Strong in one range or steady across several.', C: 'Tier C: the rest. Named less often, so the figures rest on fewer guests.'};
+  var tierB = function (t) { return '<b class="rp-tier t' + t + '" title="' + TIERT[t] + '">' + t + '</b>'; };
 
   // ------------------------------------------------------------ range overview
   function ranges() {
@@ -210,7 +211,7 @@
     var count = function (r) { return S.v.filter(function (v) { return r === 'All' || v.r[r]; }).length; };
     bar($('rp-f-r'), [['All', 'All ranges (' + count('All') + ')']].concat(RANGES.map(function (r) { return [r, SHORT[r] + ' (' + count(r) + ')', COL[r]]; })), st.r, function (k) { st.r = k; st.more = 24; draw(true); });
     bar($('rp-f-m'), [['All', 'All Scotland']].concat(MK.map(function (m) { return [m, m]; })), st.m, function (k) { st.m = k; st.more = 24; draw(true); });
-    bar($('rp-f-t'), [['All', 'Every tier'], ['A', 'Tier A'], ['B', 'Tier B'], ['C', 'Tier C']], st.t, function (k) { st.t = k; st.more = 24; draw(true); });
+    bar($('rp-f-t'), [['All', 'Every tier'], ['A', 'Tier A · top 25'], ['B', 'Tier B · next 50'], ['C', 'Tier C · the rest']], st.t, function (k) { st.t = k; st.more = 24; draw(true); });
     bar($('rp-f-o'), [['all', 'Every venue'], ['new', 'Not yet ours'], ['ours', 'Ours']], st.o, function (k) { st.o = k; st.more = 24; draw(true); });
     bar($('rp-f-v'), [['cards', 'Cards'], ['table', 'Table']], st.view, function (k) { st.view = k; draw(true); });
   }

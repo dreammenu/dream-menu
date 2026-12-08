@@ -228,7 +228,7 @@ function proseCards(){
 function longParas(){
   if(NOCARD.test(location.pathname.replace(/\.html$/,'')))return;
   $$('main p').forEach(function(p){
-    if(p.className||p.getAttribute('data-lp')||inSkip(p)||p.closest('.card,.hf-card,.fc-card,.ev-card,.sowhat,.pb-talk,.cs-answer,.vinfo,.rc-card,.dmx-glance,.dmx-full,blockquote,li,form,[class*="hero"],.pb-grid,.ex-act,.dmv-act'))return;
+    if(p.className||p.getAttribute('data-lp')||inSkip(p)||p.closest('.card,.hf-card,.fc-card,.ev-card,.sowhat,.pb-talk,.cs-answer,.vinfo,.rc-card,.dmx-glance,.dmx-full,blockquote,li,form,[class*="hero"],.pb-grid,.ex-act,.dmv-act,.rp-guide'))return;
     var t=p.textContent.replace(/\s+/g,' ').trim(); if(t.length<280)return;
     p.setAttribute('data-lp','1');
     var lead=p.querySelector('b,strong'), lt=lead&&t.indexOf(lead.textContent.trim())===0?lead.textContent.trim():'';

@@ -173,30 +173,111 @@ LAST_H = dt.date.fromisoformat(P['last']).strftime('%-d %B %Y')
 _tA = sum(1 for r in rows if r['tier'] == 'A')
 _kp = [(len(rows), 'venues scored'), (_tA, 'Tier A accounts'), (by_mk['Glasgow'], 'in Glasgow'), (by_mk['Edinburgh'], 'in Edinburgh'),
        (len(ST['leads']) if ST else 0, 'new openings'), (sum(1 for r in rows if r['w']), 'to protect'), (sum(1 for r in rows if r['aw']), 'with an award or listing')]
+# ---------------------------------------------------------------- the guide (8 Dec 2026, Gordon: "include a guide for the rep sheet: tiering etc")
+_top = rows[0]
+_sig = sorted(((s_, rng) for rng, b in _top['r'].items() for s_ in b['s']), key=lambda t: -(t[0]['k'] * WT.get(t[0]['t'], .2) * (t[0].get('sc') or 6) / 10))[:3]
+def _contrib(s_):
+    w = WT.get(s_['t'], 0.2) * ((s_.get('sc') or 6) / 10 if s_['t'] in WT else 1)
+    return s_['k'] * (WT[s_['t']] * s_['sc'] / 10 if s_['t'] in WT else 0.33 * 0.6)
+_ex = ''.join(f'<li>{E_(s_["d"])} ({E_(rng.lower())}): named {s_["k"]} time{"s" if s_["k"] != 1 else ""}, '
+              + (f'a {s_["t"]} dish at {s_["sc"]:.1f}/10, so {s_["k"]} × {WT[s_["t"]]:g} × {s_["sc"] / 10:.2f} = <b>{_contrib(s_):.2f}</b>' if s_['t'] in WT
+                 else f'in a food group to grow, so {s_["k"]} × 0.2 = <b>{_contrib(s_):.2f}</b>') + '</li>' for s_, rng in _sig)
+_cut = lambda i: rows[min(i, len(rows) - 1)]['sc']
+_nB, _nC = sum(1 for r in rows if r['tier'] == 'B'), sum(1 for r in rows if r['tier'] == 'C')
+GUIDE = f"""<section class="rp-guide" id="guide">
+<h2 class="rp-h" style="margin-top:40px">How the rep sheet works</h2>
+<p class="rp-sub">Who is on it, how the score and the tiers are worked out, and how to read every part of the page.</p>
+<div class="rg-grid">
+<article class="rg-card"><h3>Who is on the sheet</h3>
+<p>Every Scottish venue that guests name at least {MIN_M} times, and name for at least one dish in a supplier range that is worth backing. That is <b>{len(rows)}</b> venues today: {by_mk["Glasgow"]} in Glasgow, {by_mk["Edinburgh"]} in Edinburgh and {by_mk["Rest of Scotland"]} elsewhere. A venue named only for dishes that are falling is left off; its falling dishes show as &ldquo;Watch out&rdquo; on venues that are on the sheet.</p></article>
+<article class="rg-card"><h3>The demand score</h3>
+<p>Each time guests name a venue for a dish counts towards the range that dish belongs to, weighted by the dish&rsquo;s call:</p>
+<ul><li><b>Back</b> counts in full, scaled by its score out of 10.</li><li><b>Watch</b> counts half, scaled the same way.</li><li><b>Grow</b>: a dish in a food group called to grow, but not scored itself, counts a fifth.</li><li><b>Review</b>: falling dishes add nothing and show as &ldquo;Watch out&rdquo;.</li></ul>
+<p>A venue&rsquo;s score is its range scores added together. It measures proven demand at the venue, not who supplies it today.</p></article>
+<article class="rg-card rg-ex"><h3>Worked example: {E_(_top["n"])}</h3>
+<p>Number 1 on the sheet, with a score of <b>{_top["sc"]:.2f}</b>. Its three biggest contributions:</p><ul>{_ex}</ul>
+<p class="rg-mut">Every other dish it is named for adds a little more, and the ranges are summed into one score.</p></article>
+</div>
+<h3 class="rg-h">The tiers</h3>
+<p class="rp-sub">Every venue is ranked by score across all ranges. The tiers are cut by rank, so they always hold the same number of venues and move as the data does.</p>
+<div class="rg-tiers">
+<div class="rg-tier"><b class="rp-tier tA">A</b><div><h4>Tier A: the top 25</h4><p>Scores from {_top["sc"]:.2f} down to {_cut(24):.2f}. The venues with the deepest proven demand for dishes to back. Suggested: a named owner, a visit or a call this quarter, opening with the dish on the card.</p></div></div>
+<div class="rg-tier"><b class="rp-tier tB">B</b><div><h4>Tier B: the next {_nB}</h4><p>Scores from {_cut(25):.2f} down to {_cut(74):.2f}. Strong in one range or steady across several. Suggested: a call with a sample or a tasting offer, and the cross-sell range from the matrix.</p></div></div>
+<div class="rg-tier"><b class="rp-tier tC">C</b><div><h4>Tier C: the other {_nC}</h4><p>Scores below {_cut(74):.2f}. Named less often or for fewer dishes to back, so each figure rests on fewer guests. Suggested: email or a visit when nearby; watch for a move up at the Monday refresh.</p></div></div>
+</div>
+<h3 class="rg-h">The dish calls</h3>
+<p class="rp-sub">The calls come from the dish scores in State of the Menu, rechecked every Monday. Each dish is scored out of 100 and shown out of 10.</p>
+<div class="rg-calls">
+<div><b class="rg-call back">Back</b><p>Clearly rising in a significance test, or a score of 60 or more.</p></div>
+<div><b class="rg-call watch">Watch</b><p>A score of 45 to 59, or not clearly moving.</p></div>
+<div><b class="rg-call grow">Grow</b><p>Not scored on its own, but in a food group State of the Menu says to grow.</p></div>
+<div><b class="rg-call review">Review</b><p>Clearly falling, or a low score and moving down. Shown as &ldquo;Watch out&rdquo;, never scored.</p></div>
+</div>
+<p class="rg-mut">The score: demand (the dish&rsquo;s share of its course) 30%, momentum (its move between late 2025 and now) 35%, strength of evidence 15%, and room to enter (how much guests tie the dish to one venue) 20%, less 10 points when guests also want it binned.</p>
+<h3 class="rg-h">Reading the page</h3>
+<div class="rg-grid">
+<article class="rg-card"><h3>An account card</h3><ul>
+<li><b>Tier badge, city, cuisine</b> and how many guests name the venue.</li>
+<li><b>Yellow strip:</b> an award or listing, where it has one.</li>
+<li><b>Open with:</b> the range and dish to lead with, how often guests name it there, and its call and score.</li>
+<li><b>The coloured bar:</b> how the venue&rsquo;s demand splits across ranges.</li>
+<li><b>Play:</b> the sales play that fits (the account playbook explains each).</li>
+<li><b>Watch out:</b> dishes guests name there that are falling: bring the replacement.</li>
+<li><b>Account detail:</b> the rank and score, every range and dish, guest quotes, the venue page and Google Maps.</li></ul></article>
+<article class="rg-card"><h3>Status labels</h3><ul>
+<li><b>Hygiene: pass</b> or <b>improvement required</b>: the latest Food Standards Agency result.</li>
+<li><b>New this year</b> and <b>new licence holder</b>: a new owner or operator is a reason to call.</li>
+<li><b>Capacity</b> (Glasgow only): licensed capacity, a rough guide to account size.</li>
+<li><b>Check it still trades:</b> no match on the hygiene register, usually closed or renamed.</li></ul></article>
+<article class="rg-card"><h3>The map and the matrix</h3><ul>
+<li><b>Map:</b> a bigger dot means more demand in the range you picked. Dark is Tier A, gold Tier B, grey Tier C, and a ring marks your own customers.</li>
+<li><b>Matrix:</b> the top 20 accounts in your selection against every range. A filled cell is a range guests name the venue for, with the dish; a stronger colour means deeper demand.</li>
+<li><b>Cross-sell:</b> a venue strong in one range and empty in the next is the second conversation.</li></ul></article>
+<article class="rg-card"><h3>Filters and your customers</h3><ul>
+<li>Filter by <b>range</b> (the cards at the top), <b>market</b>, <b>tier</b> and <b>owner</b>, and switch between cards and a table.</li>
+<li>Tick <b>Already our customer</b> in an account&rsquo;s detail, or <b>Ours</b> on a card. &ldquo;Not yet ours&rdquo; then lists the prospects, and the map rings your customers.</li>
+<li>Ticks stay in this browser only; nothing is sent to Dream Menu.</li>
+<li><b>Print this list</b> prints the current selection.</li></ul></article>
+</div>
+<h3 class="rg-h">New openings, refresh and limits</h3>
+<ul class="rg-list">
+<li><b>New openings to call</b> are restaurants, cafés and bars in Glasgow and Edinburgh that registered in the last 12 months and are not yet inspected. They are not scored, since guests have not named them yet; call them before their supplier list is set.</li>
+<li><b>The sheet refreshes every Monday</b> with new interviews and rechecked dish calls, so venues can change tier.</li>
+<li><b>Read the score as demand, not supply.</b> It says where guests go for dishes worth backing, not who supplies the venue.</li>
+<li><b>Small numbers move.</b> A Tier C venue named by two or three guests can rise or fall on a handful of interviews.</li>
+<li><b>Partner only.</b> Please don&rsquo;t share outside your organisation.</li>
+</ul>
+</section>"""
 BODY = f'''<main class="pg">
 <section class="rp-hero"><div class="wrap">
 <p class="eyebrow">Partners · The rep sheet</p>
 <h1>Every venue to call, <em>and why</em></h1>
 <p class="lede">The Scottish venues guests name for dishes in supplier ranges, scored by proven demand and tiered for the sales team. Pick a range and a market, find each venue on the map, see where its demand sits, and open any account for the dish to lead with, the play and what guests say.</p>
 <div class="rp-kpis">{"".join(f'<div class="rp-kpi"><b>{v:,}</b><span>{E_(l)}</span></div>' for v, l in _kp)}</div>
-<p class="rp-act acct-noprint"><a class="pri" href="/partner/playbook">The account playbook</a><a href="#new-openings">New openings</a><button type="button" onclick="window.print()">Print this list</button><a href="/quarterly#sell-sec">Venues to call in State of the Menu</a></p>
+<p class="rp-act acct-noprint"><a class="pri" href="/partner/playbook">The account playbook</a><a href="#new-openings">New openings</a><a href="#guide">How it works</a><button type="button" onclick="window.print()">Print this list</button><a href="/quarterly#sell-sec">Venues to call in State of the Menu</a></p>
 </div></section>
 <section><div class="wrap">
+<div class="rp-key" id="key">
+<div class="rk-col"><p class="rk-h">The tiers</p>
+<p><b class="rp-tier tA">A</b><span><b>Tier A</b>: the 25 venues with the most proven demand for dishes to back. Call these first.</span></p>
+<p><b class="rp-tier tB">B</b><span><b>Tier B</b>: the next 50. Strong in one range, or steady across several.</span></p>
+<p><b class="rp-tier tC">C</b><span><b>Tier C</b>: the other {_nC}. Named less often, so the figures rest on fewer guests.</span></p></div>
+<div class="rk-col"><p class="rk-h">The dish calls</p>
+<p><b class="rg-call back">Back</b><span>Rising, or scored 6 out of 10 or more: lead with it.</span></p>
+<p><b class="rg-call watch">Watch</b><span>Steady, or scored 4.5 to 5.9: worth offering.</span></p>
+<p><b class="rg-call grow">Grow</b><span>In a food group State of the Menu says to grow.</span></p>
+<p><b class="rg-call review">Review</b><span>Falling: shown as &ldquo;Watch out&rdquo;, bring the replacement.</span></p></div>
+<div class="rk-col rk-score"><p class="rk-h">The score</p>
+<p>How often guests name the venue for dishes worth backing, weighted by each dish&rsquo;s call. Tiers rank every venue by that score: it shows demand at the venue, not who supplies it.</p>
+<p><a href="#guide">How the score and the tiers work &rarr;</a></p></div>
+</div>
 <h2 class="rp-h" style="margin-top:28px">Choose a range</h2><p class="rp-sub">Each card is a supplier range: how many venues guests name for it, the strongest three and the cost watch. Tap one to filter everything below.</p>
 <div class="rp-rcs acct-noprint" id="rep-ranges"></div>
 <p class="pg-src" id="acct-print-h"></p>
 <div id="rep-app" style="margin-top:26px"></div>
 <div class="acct-noprint">
-<h2 id="new-openings" class="rp-h" style="margin-top:40px">New openings to call</h2>
-<div id="acct-leads"></div>
-<h2 class="rp-h" style="margin-top:34px">How to use it</h2>
-<ul>
-<li><b>Start with a range card or Tier A.</b> Every account shows the dish to open with: the dish guests name at that venue, how often, and whether it is a dish to back.</li>
-<li><b>Read the matrix for cross-sell.</b> A venue strong in one range and empty in the next is the second conversation.</li>
-<li><b>Tick the venues that already buy from you.</b> &ldquo;Not yet ours&rdquo; then shows the prospects, and the map rings your customers. The ticks stay in this browser only; nothing is sent to Dream Menu.</li>
-<li><b>Read it as proven demand at the venue</b>, not as who supplies it today.</li>
-<li><b>Check the status chips</b> before a visit: the latest food hygiene result, &ldquo;new this year&rdquo;, a new licence holder and, for Glasgow, licensed capacity, a rough guide to account size. &ldquo;Check it still trades&rdquo; usually means closed or renamed.</li>
-</ul>
+<div id="new-openings" style="margin-top:40px;scroll-margin-top:90px"><div id="acct-leads"></div></div>
+{GUIDE}
 <p class="pg-src">Source: Dream Menu, {P["n_all"]:,} interviews to {LAST_H}; {len(rows)} Scottish venues. Calls (Back, Watch, Grow) come from the dish scores in State of the Menu and are rechecked at every Monday refresh. Tier A is the top 25 venues by demand score across all ranges, Tier B the next 50. Status: Food Standards Agency food hygiene register and Glasgow City Council licensed premises data, both Open Government Licence. Partner only: please do not share outside your organisation.</p>
 </div>
 </div></section>
