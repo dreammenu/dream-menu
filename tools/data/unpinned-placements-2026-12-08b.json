@@ -1,0 +1,51 @@
+{
+ "note": "Junk hidden-gem records that each stand for one real venue the guest named (rows 1120, 1136, 1144, 1154, 1158).",
+ "pin": {
+  "novelty-and-giant-versions-glasgow": {
+   "n": "Señor Ceviche",
+   "la": 51.513,
+   "lo": -0.137,
+   "p": "neighbourhood",
+   "c": "London",
+   "co": "United Kingdom",
+   "cc": "GB",
+   "r": "Europe",
+   "na": "England",
+   "no": "Soho, as the guest said."
+  },
+  "odd-serving-vessels-edinburgh": {
+   "n": "Maison François",
+   "la": 51.5078,
+   "lo": -0.1372,
+   "p": "street",
+   "c": "London",
+   "co": "United Kingdom",
+   "cc": "GB",
+   "r": "Europe",
+   "na": "England",
+   "no": "Duke Street, St James's."
+  },
+  "local-independent-bistros-x": {
+   "n": "Shack a Patates",
+   "la": 46.654,
+   "lo": -80.948,
+   "p": "town",
+   "c": "Hanmer",
+   "co": "Canada",
+   "cc": "CA",
+   "r": "North America",
+   "na": "",
+   "no": "Hanmer, Ontario, as the guest said."
+  }
+ },
+ "merge": [
+  [
+   "number-16-x",
+   "neighbourhood-fine-bistro-dining-glasgow"
+  ],
+  [
+   "bertie-s-x",
+   "traditional-fish-chips-x"
+  ]
+ ]
+}

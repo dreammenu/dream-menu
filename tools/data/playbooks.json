@@ -120,15 +120,15 @@
   {
    "principle": "Earn the recommendation (Reichheld, Pine and Gilmore)",
    "measure": "Share of venue mentions held by the ten most-named venues",
-   "reading": "9.6%; 32.8% go to venues named once",
+   "reading": "9.8%; 31.7% go to venues named once",
    "verdict": "Mixed"
   }
  ],
  "anchors": {
   "hygiene_pass": 172,
   "hygiene_rated": 191,
-  "top10_share": 9.6,
-  "once_share": 32.8
+  "top10_share": 9.8,
+  "once_share": 31.7
  },
  "lens": {
   "dessert": "last",

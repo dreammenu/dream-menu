@@ -103,7 +103,7 @@ def main():
 
     # markets: venue counts, pins, mentions, courses and top 10 (dish shares are unchanged: no mention was added or lost)
     for mk in D['markets']:
-        vs = [v for v in V if av.member(mk, v)]
+        vs = [v for v in V if av.member(mk, v) and v.get('y') != 'not-venue']
         mk['v'] = len(vs)
         mk['pn'] = sum(1 for v in vs if 'la' in v)
         mk['mn'] = sum(v['m'] for v in vs)
@@ -116,11 +116,13 @@ def main():
                                             key=lambda v: (-v['m'], -v.get('g', 0), prior.get(v['i'], 10 ** 6)))[:10]]
     meta = D['meta']
     named = [v for v in V if v['m'] > 0]
-    meta.update(on_map=len(V), on_map_pinned=sum(1 for v in V if 'la' in v), listed=sum(1 for v in V if not v['m'] and v.get('os') != 'om'),
-                offmenu=sum(1 for v in V if v.get('os') == 'om'),
+    real = [v for v in V if v.get('y') != 'not-venue']
+    own = [v for v in real if v.get('os') != 'om']
+    meta.update(on_map=len(real), on_map_pinned=sum(1 for v in real if 'la' in v), listed=sum(1 for v in own if not v['m']),
+                offmenu=len(real) - len(own),
                 venues=len(named), pinned=sum(1 for v in named if 'la' in v),
-                located=sum(1 for v in V if v['t'] == 'L'), approximate=sum(1 for v in V if v['t'] == 'A'),
-                unpinned=sum(1 for v in V if v['t'] == 'U'), mentions=sum(v['m'] for v in V),
+                located=sum(1 for v in own if v['t'] == 'L'), approximate=sum(1 for v in own if v['t'] == 'A'),
+                unpinned=sum(1 for v in own if v['t'] == 'U'), mentions=sum(v['m'] for v in V),
                 countries=len({v['co'] for v in named if v['co']}),
                 cities=sum(1 for mk in D['markets'] if mk['k'] == 'city' and mk['mn'] > 0))
     av.save('dm-data.js', 'DM', dparts, D)

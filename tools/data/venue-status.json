@@ -2,10 +2,10 @@
 "extract": "2026-12-08",
 "built": "2026-12-08",
 "source": "Food Standards Agency, Food Hygiene Information Scheme open data (Open Government Licence v3.0)",
-"n_scot": 1382,
+"n_scot": 1394,
 "n_exact": 857,
-"n_listed": 802,
-"n_new": 27,
+"n_listed": 803,
+"n_new": 28,
 "n_check": 156,
 "ir_named": 11.4,
 "ir_all": 9.1,
@@ -14,7 +14,7 @@
 "matched": 172,
 "latest": "2026-05-27"
 },
-"n_rated": 747,
+"n_rated": 748,
 "n_pool": 13122,
 "v": {
 "crabshakk-finnieston-x": {
@@ -9676,6 +9676,26 @@
 "c": 1.0,
 "rn": "THE ANTIQUARY"
 },
+"pho-roll-edinburgh": {
+"s": "new",
+"r": "Awaiting Inspection",
+"d": "2026-07-09",
+"t": "Restaurant/Cafe/Canteen",
+"f": "1969825",
+"q": "near",
+"c": 1.0,
+"rn": "Pho & Roll"
+},
+"om-city-edinburgh": {
+"s": "listed",
+"r": "Pass",
+"d": "2012-04-27",
+"t": "Retailers - other",
+"f": "95634",
+"q": "postcode",
+"c": 1.0,
+"rn": "City Deli"
+},
 "finsbay-flatiron-glasgow": {
 "s": "listed",
 "lic": {
@@ -11444,16 +11464,6 @@
 "mk": "Glasgow",
 "d": "2026-07-10",
 "f": "1967140",
-"dm": false
-},
-{
-"n": "Pho & Roll",
-"t": "Restaurant or café",
-"a": "15-19 Jeffrey Street, Edinburgh",
-"pc": "EH1 1DR",
-"mk": "Edinburgh",
-"d": "2026-07-09",
-"f": "1969825",
 "dm": false
 },
 {

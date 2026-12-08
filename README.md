@@ -390,3 +390,15 @@ copyable as text. No data downloads.
   - City guides for thinly covered cities get a credited Off Menu card.
   - On the map these are teal-ringed pins with their own legend switch, and dish, course and diet filters hide them.
   - They are never counted in mentions, shares or `meta.listed`; `meta.offmenu` holds their count.
+- Later the same day:
+  - **Sheet misalignment** (`tools/data/venue-mention-fixes-2026-12-08.json`, `unpinned-placements-2026-12-08b.json`): in MENU RESPONSES rows 1120-1196, the hidden-gem venue cell (AO) and the drink venue cells (U, X) often hold values from other columns. The fixes are:
+    - 68 records created from those cells are marked not-venue, which clears 70 mentions.
+    - 3 are renamed to the venue the guest actually named (Señor Ceviche, Maison François, Shack a Patates).
+    - 2 are merged (Number 16, Bertie's).
+    - 11 hidden-gem mentions are corrected (1 removed, 10 added, 5 of them new venues).
+    - Records marked not-venue are no longer counted anywhere: not as places on Dream Menu's own list, not as unpinned venues, not in market counts, and not on the map.
+  - **Off Menu venues for every city**, not only thin ones (719 added).
+  - **Rankings**: a third "Rank by" option, "Off Menu guests" (`rank-data.js` gains `om`).
+  - **City guides**: every guide gets the Off Menu card.
+  - **Map**: the Off Menu bar now switches and filters these pins in the main layer.
+  - The "Award" tag after venue names in the "Most named" lists is removed.

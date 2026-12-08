@@ -23,6 +23,13 @@ tag = os.path.basename(fn)
 if tag in D['meta'].get('fixes', []):
     print('already applied:', tag); sys.exit(0)
 STOP = {'the', 'and', 'restaurant', 'bar', 'kitchen', 'glasgow', 'edinburgh', 'cafe', 'of', 'at', 'in', 'co', 'by', 'london'}
+# new venues named by a guest that the data had missed (8 Dec 2026): inserted before any Off Menu rows, which carry no
+# dm-cat.js entries, so no existing position-keyed entry moves
+_new = [dict(nv, t='A', tw='', m=0, g=0, cs={}) for nv in spec.get('new_venues', []) if nv['i'] not in {v['i'] for v in D['venues']}]
+if _new:
+    _cut = next((n for n, v in enumerate(D['venues']) if v.get('os') == 'om'), len(D['venues']))
+    D['venues'][_cut:_cut] = _new
+    C['n'] = len(D['venues'])
 V = D['venues']; byid = {v['i']: v for v in V}; vidx = {v['i']: n for n, v in enumerate(V)}
 
 

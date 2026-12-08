@@ -1,15 +1,15 @@
 #!/usr/bin/env python3
 """Fold Off Menu podcast picks into the venue data where Dream Menu's own coverage is thin (8 Dec 2026).
 
-Gordon: "include the off menu items in all my datasets for less covered cities and venues".
+Gordon: "include the off menu items in all my datasets for less covered cities and venues", then (16:50) "Off menu data
+should be included in the rankings and city guides as well as any other relevant datasets": every city now.
 
   python3 tools/build_offmenu.py && python3 tools/add_offmenu_venues.py && python3 tools/clean_venues.py
 
 Reads /off-menu.js (built from the Off Menu podcast's Recommended Restaurants list, offmenupodcast.co.uk/restaurants,
 (c) Plosive, plus dishes by episode from Off Menu Recs, offmenurecs.com) and:
   * venues Dream Menu guests already named: gain an 'om' field (Off Menu guests, dishes picked on air), every city
-  * Off Menu venues in a city that is not a deep Dream Menu market (Glasgow, Edinburgh and London are deep), or in
-    a place Dream Menu has no market for: added to dm-data.js as venues with os='om', m=0 and g=0, so they show on
+  * every other Off Menu venue: added to dm-data.js as venues with os='om', m=0 and g=0, so they show on
     the map, the city guides and the partner extract, labelled and credited, and never count as a guest mention
   * partner/data/venues-base.csv: a 'source' column, with the Off Menu rows added
 Chains are not added (no single location). Safe to rerun: earlier Off Menu rows are removed first.
@@ -44,8 +44,6 @@ added, tagged = [], 0
 for o in O['places']:
     if o[10] and o[10] in byid:
         byid[o[10]]['om'] = om_info(o); tagged += 1
-        continue
-    if (o[5], o[6]) in deep:
         continue
     cc = CC.get(o[6]) or next((v['cc'] for v in V if v['co'] == o[6] and v.get('cc')), '')
     v = {'i': 'om-' + o[0], 'n': o[1], 't': 'L' if o[4] == 'e' else 'A', 'p': PREC[o[4]], 'c': o[5], 'cc': cc, 'co': o[6],
@@ -87,5 +85,5 @@ out = io.StringIO()
 w = csv.DictWriter(out, fieldnames=cols, lineterminator='\r\n', extrasaction='ignore')
 w.writeheader(); w.writerows(rows)
 open(fn, 'w', encoding='utf-8-sig').write(out.getvalue())
-print(f'Off Menu: {tagged} Dream Menu venues tagged, {len(added)} venues added in less-covered places '
+print(f'Off Menu: {tagged} Dream Menu venues tagged, {len(added)} venues added '
       f'({len({(v["c"], v["co"]) for v in added})} places, {len({v["co"] for v in added})} countries)')

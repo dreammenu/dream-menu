@@ -791,6 +791,16 @@
       "source": "/venue/blackberry-farm-glasgow",
       "destination": "/venue/harker-s-farm-shop-clipston-on-the-wolds",
       "permanent": true
+    },
+    {
+      "source": "/venue/neighbourhood-fine-bistro-dining-glasgow",
+      "destination": "/venue/number-16",
+      "permanent": true
+    },
+    {
+      "source": "/venue/traditional-fish-chips",
+      "destination": "/venue/bertie-s",
+      "permanent": true
     }
   ],
   "headers": [
