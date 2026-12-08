@@ -411,3 +411,5 @@ window.addEventListener('load',function(){setTimeout(window.DM_ONPAGE,600)});   
     a.innerHTML=(a.classList.contains('mnav-all')?'Signed in &middot; sign out':'<span aria-hidden="true">&#10003;</span> Signed in');});}
 })();
 })();
+/* hand-drawn header doodles (tools/build_doodles.py), loaded after the page settles */
+(function(){if(window.innerWidth<820)return;var go=function(){var sc=document.createElement('script');sc.src='/doodles.js';sc.async=true;document.head.appendChild(sc)};if('requestIdleCallback' in window)requestIdleCallback(go,{timeout:1500});else setTimeout(go,400)})();

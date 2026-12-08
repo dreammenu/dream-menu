@@ -404,3 +404,13 @@ copyable as text. No data downloads.
   - The "Award" tag after venue names in the "Most named" lists is removed.
 - **Master sheet:** 127 venue cells in MENU RESPONSES rows 1120-1191 corrected in the Google Sheet itself (`tools/data/sheet-corrections-2026-12-08.json` lists every cell).
 - **Early city guides:** 43 placeholder guides (`early_page` in build_venue_pages.py) for cities with at least 3 places between Dream Menu guests and the Off Menu list. They list venues with counts, not shares, carry the credited Off Menu card, and sit in their own section on /cities.
+
+### Sketches and fun facts (8 December 2026)
+- `tools/sketch.py` draws original hand-drawn style line sketches as inline SVG. They use `currentColor`, so they follow the light and dark themes, and the same city always draws the same way.
+  - Skylines are built from a library of about 40 landmark shapes, with a faint back row of rooftops for depth.
+  - It also draws food doodles.
+- Every city guide (all 63, full and early) has a "Did you know?" fact and a skyline sketch along the bottom of its header. The landmark recipes and facts are in `tools/data/city-sketches.json`.
+- `tools/build_doodles.py` writes `/doodles.js`, which nav.js loads on wide screens.
+  - It places one faint food doodle in a page's header, but only where there is clear space to the right of the text.
+  - It adds another doodle beside the footer logo.
+  - City guides are skipped, because they have their skyline.

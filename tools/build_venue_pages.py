@@ -737,6 +737,20 @@ def best_for(vs, place, market_id, min_v=2, n_show=5):
 
 
 
+import sketch as _sk
+_SK = json.load(open(os.path.join(ROOT, 'tools/data/city-sketches.json'), encoding='utf-8'))['cities']
+
+
+def city_art(c, co):
+    """A fun fact and an original line sketch of the city's skyline, for the guide's header (8 Dec 2026)."""
+    k = cslug(c, co); spec = _SK.get(k)
+    if not spec:
+        return ''
+    svg = _sk.skyline(k, [tuple(i) if isinstance(i, list) else i for i in spec['items']], water=spec['water'], label=f'A line sketch of {c}')
+    return (f'<p class="ct-fact"><b>Did you know?</b><span>{E(spec["fact"])}</span></p>'
+            f'<figure class="ct-sky">{svg}</figure>')
+
+
 def city_page(c, co):
     M, vs = _cm[(c, co)], [v for v in _bc[(c, co)] if v.get('y') != 'area' and v.get('s') != 'closed']
     deep, tot = M['g'] >= DEEP_G, sum(v['m'] for v in vs) or 1
@@ -801,6 +815,7 @@ def city_page(c, co):
   <p class="lede">{lede}</p>{early}
   <div class="pg-facts"><div><b>{fmt(M["g"])}</b><span>guests</span></div><div><b>{fmt(len(vs))}</b><span>venues named</span></div><div><b>{100 * tot / max(1, D["meta"]["mentions"]):.1f}%</b><span>of all mentions</span></div><div><b>{aw_n}</b><span>hold a guide award</span></div></div>
   <p class="pg-mut"><a href="#best-for">Best for seafood, cocktails and more</a> · <a href="/map">Open {E(c)} on the map</a> · <a href="/rankings?market={quote(M['id'])}">Rankings</a></p>
+  {city_art(c, co)}
 </div></section>
 {('<section><div class="wrap"><h2 class="pg-h2">The ' + E(c) + ' dream menu</h2><p class="pg-mut" style="margin:-6px 0 12px">The venue guests name most for each course.</p><div class="ct-menu">' + ''.join(picks) + '</div></div></section>') if len(picks) >= 3 else ''}
 {best_for(vs, c, M['id'], min_v=2 if deep else 1)}
@@ -914,6 +929,7 @@ def early_page(c, co):
   <p class="pg-early"><b>Early guide.</b> There aren&rsquo;t enough interviews here yet for shares or rankings, so this page lists places rather than ranking them. It fills in as more guests take part. <a href="/take-part">Add your dream menu</a>.</p>
   <div class="pg-facts"><div><b>{fmt(g)}</b><span>guest{"" if g == 1 else "s"}</span></div><div><b>{fmt(len(dm))}</b><span>named by guests</span></div><div><b>{fmt(len(om))}</b><span>Off Menu picks</span></div></div>
   <p class="pg-mut"><a href="/map">Open {E(c)} on the map</a>{(" · <a href=" + chr(34) + "/rankings?market=" + quote(M["id"]) + chr(34) + ">Rankings</a>") if M.get("id") else ""}</p>
+  {city_art(c, co)}
 </div></section>
 <section><div class="wrap pg-grid">
   {dm_html}

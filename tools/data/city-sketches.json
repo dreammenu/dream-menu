@@ -1,0 +1,810 @@
+{
+ "note": "City guide sketches and fun facts (8 Dec 2026). items: landmark shapes from tools/sketch.py, left to right; water: draw ripples under the ground line. Facts are kept to well-documented ones; contested origin stories are worded as claims.",
+ "cities": {
+  "aberdeen": {
+   "items": [
+    "spire",
+    "block",
+    "skyscraper",
+    "lighthouse",
+    "boat"
+   ],
+   "water": true,
+   "fact": "Much of Aberdeen's centre is built from silver-grey local granite, which is why it's called the Granite City."
+  },
+  "amsterdam-netherlands": {
+   "items": [
+    "canal",
+    "spire",
+    "canal",
+    "dome",
+    "canal",
+    "boat"
+   ],
+   "water": true,
+   "fact": "Amsterdam's 17th-century ring of canals has been a UNESCO World Heritage Site since 2010."
+  },
+  "atlanta-united-states": {
+   "items": [
+    "skyscraper",
+    "stepped",
+    "crown_spire",
+    "skyscraper",
+    "wheel"
+   ],
+   "water": false,
+   "fact": "Coca-Cola was invented in Atlanta in 1886 and first sold at Jacobs' Pharmacy."
+  },
+  "auchterarder": {
+   "items": [
+    [
+     "hill",
+     1.2
+    ],
+    "castle",
+    "flag",
+    [
+     "hill",
+     0.9
+    ]
+   ],
+   "water": false,
+   "fact": "Gleneagles, just outside Auchterarder, hosted the G8 summit in 2005 and golf's Ryder Cup in 2014."
+  },
+  "auckland-new-zealand": {
+   "items": [
+    [
+     "volcano",
+     0.8
+    ],
+    "needle",
+    "skyscraper",
+    "skyscraper",
+    "boat",
+    "boat"
+   ],
+   "water": true,
+   "fact": "Auckland is built on a field of around 50 volcanoes."
+  },
+  "austin-united-states": {
+   "items": [
+    "skyscraper",
+    "dome",
+    "skyscraper",
+    "stepped",
+    [
+     "stonebridge",
+     1.2
+    ]
+   ],
+   "water": true,
+   "fact": "Around 1.5 million bats live under Austin's Congress Avenue Bridge, the largest urban bat colony in North America."
+  },
+  "ayr": {
+   "items": [
+    "spire",
+    "stonebridge",
+    "canal",
+    "clock",
+    [
+     "hill",
+     0.8
+    ]
+   ],
+   "water": true,
+   "fact": "Robert Burns was born in Alloway, on the southern edge of Ayr, in 1759."
+  },
+  "bangkok-thailand": {
+   "items": [
+    "prang",
+    "skyscraper",
+    "pagoda",
+    "prang",
+    "skyscraper",
+    "boat"
+   ],
+   "water": true,
+   "fact": "Bangkok's full ceremonial name is one of the longest place names in the world."
+  },
+  "barcelona-spain": {
+   "items": [
+    "gothic",
+    "gothic",
+    "gothic",
+    "canal",
+    "dome",
+    [
+     "hill",
+     1.1
+    ],
+    "boat"
+   ],
+   "water": true,
+   "fact": "Work on Gaudí's Sagrada Família began in 1882 and is still going."
+  },
+  "bath": {
+   "items": [
+    "cathedral",
+    "arches",
+    "dome",
+    [
+     "stonebridge",
+     1.1
+    ]
+   ],
+   "water": true,
+   "fact": "The whole city of Bath is a UNESCO World Heritage Site, listed for its Roman baths and Georgian streets."
+  },
+  "belfast": {
+   "items": [
+    "gantry",
+    "gantry",
+    "dome",
+    "skyscraper",
+    "spire",
+    "ship"
+   ],
+   "water": true,
+   "fact": "The Titanic was built at Harland & Wolff in Belfast and launched in 1911."
+  },
+  "birmingham": {
+   "items": [
+    "clock",
+    "skyscraper",
+    "spire",
+    "dome",
+    "canal",
+    "chimney"
+   ],
+   "water": true,
+   "fact": "Cadbury has made chocolate at Bournville in Birmingham since 1879."
+  },
+  "brighton": {
+   "items": [
+    "onion",
+    "dome",
+    "onion",
+    "needle",
+    "pier"
+   ],
+   "water": true,
+   "fact": "Brighton's Palace Pier opened in 1899."
+  },
+  "bristol": {
+   "items": [
+    "spire",
+    [
+     "hill",
+     0.8
+    ],
+    "susp",
+    "canal",
+    "boat"
+   ],
+   "water": true,
+   "fact": "Brunel's Clifton Suspension Bridge in Bristol opened in 1864."
+  },
+  "charleston-united-states": {
+   "items": [
+    "spire",
+    "canal",
+    "palm",
+    "spire",
+    "susp"
+   ],
+   "water": true,
+   "fact": "Rainbow Row in Charleston is a run of thirteen pastel-painted Georgian houses on East Bay Street."
+  },
+  "chicago-united-states": {
+   "items": [
+    "skyscraper",
+    "stepped",
+    "skyscraper",
+    "crown_spire",
+    "skyscraper",
+    "wheel"
+   ],
+   "water": true,
+   "fact": "Chicago's Home Insurance Building, finished in 1885, is often called the world's first skyscraper."
+  },
+  "copenhagen-denmark": {
+   "items": [
+    "gothic",
+    "canal",
+    "dome",
+    "canal",
+    "spire",
+    "boat"
+   ],
+   "water": true,
+   "fact": "Nyhavn harbour in Copenhagen dates from the 1670s, and Hans Christian Andersen lived there."
+  },
+  "cumbria": {
+   "items": [
+    [
+     "mountain",
+     1.1
+    ],
+    [
+     "mountain",
+     0.8
+    ],
+    "block",
+    "boat"
+   ],
+   "water": true,
+   "fact": "Grasmere in Cumbria has sold its own gingerbread since Sarah Nelson first baked it in 1854."
+  },
+  "dublin-ireland": {
+   "items": [
+    "needle",
+    "dome",
+    "stonebridge",
+    "chimney",
+    "canal"
+   ],
+   "water": true,
+   "fact": "Guinness has been brewed at St James's Gate in Dublin since 1759, on a 9,000-year lease."
+  },
+  "dundee": {
+   "items": [
+    "ship",
+    "block",
+    "skyscraper",
+    [
+     "archbridge",
+     1.1
+    ],
+    [
+     "hill",
+     0.7
+    ]
+   ],
+   "water": true,
+   "fact": "Dundee is known as the home of marmalade, which the Keiller family made famous in the 1790s."
+  },
+  "edinburgh": {
+   "items": [
+    [
+     "castle",
+     1.25
+    ],
+    "gothic",
+    "clock",
+    [
+     "hill",
+     1.2
+    ]
+   ],
+   "water": false,
+   "fact": "Edinburgh Castle stands on Castle Rock, the plug of an extinct volcano."
+  },
+  "glasgow": {
+   "items": [
+    "crane",
+    "armadillo",
+    "gothic",
+    "needle",
+    "stonebridge",
+    "spire"
+   ],
+   "water": true,
+   "fact": "Chicken tikka masala is widely claimed to have been invented at Glasgow's Shish Mahal in the 1970s."
+  },
+  "hong-kong-hong-kong": {
+   "items": [
+    "skyscraper",
+    "crown_spire",
+    "skyscraper",
+    "pyramid",
+    "skyscraper",
+    [
+     "mountain",
+     0.8
+    ],
+    "junk"
+   ],
+   "water": true,
+   "fact": "Hong Kong has more skyscrapers than any other city in the world."
+  },
+  "inverness": {
+   "items": [
+    "castle",
+    "cathedral",
+    "susp",
+    [
+     "mountain",
+     0.7
+    ]
+   ],
+   "water": true,
+   "fact": "Inverness is the northernmost city in the UK."
+  },
+  "kettering": {
+   "items": [
+    "spire",
+    "canal",
+    "block",
+    "chimney"
+   ],
+   "water": false,
+   "fact": "Weetabix has been made just outside Kettering, in Burton Latimer, since 1932."
+  },
+  "kilmarnock": {
+   "items": [
+    "clock",
+    "canal",
+    "spire",
+    [
+     "hill",
+     0.8
+    ]
+   ],
+   "water": false,
+   "fact": "Johnnie Walker whisky began in a Kilmarnock grocer's shop in 1820."
+  },
+  "kilwinning": {
+   "items": [
+    "ruin",
+    "gothic",
+    "canal"
+   ],
+   "water": false,
+   "fact": "Kilwinning's Papingo archery shoot is said to have been held since 1488."
+  },
+  "kingston-canada": {
+   "items": [
+    "dome",
+    "canal",
+    "lighthouse",
+    "boat"
+   ],
+   "water": true,
+   "fact": "Kingston was the first capital of the Province of Canada, from 1841 to 1844."
+  },
+  "las-vegas-united-states": {
+   "items": [
+    "needle",
+    "palm",
+    "lattice",
+    "pyramid",
+    "wheel",
+    "palm"
+   ],
+   "water": false,
+   "fact": "Most of the Las Vegas Strip lies outside the city limits, in the town of Paradise."
+  },
+  "leeds": {
+   "items": [
+    "clock",
+    "skyscraper",
+    "canal",
+    "dome",
+    "chimney"
+   ],
+   "water": true,
+   "fact": "Marks & Spencer began as a penny bazaar stall in Leeds Kirkgate Market in 1884."
+  },
+  "leicester": {
+   "items": [
+    "clock",
+    "spire",
+    "canal",
+    "skyscraper"
+   ],
+   "water": false,
+   "fact": "Walkers crisps began in Leicester in 1948 and are still made in the city."
+  },
+  "liverpool": {
+   "items": [
+    "clock",
+    "dome",
+    "cathedral",
+    "wheel",
+    "ship"
+   ],
+   "water": true,
+   "fact": "Scouse, Liverpool's stew, takes its name from lobscouse, a dish sailors brought to the port."
+  },
+  "london": {
+   "items": [
+    "clock",
+    "wheel",
+    "dome",
+    "shard",
+    "gherkin",
+    "skyscraper"
+   ],
+   "water": true,
+   "fact": "Borough Market has traded on or near its London site for around a thousand years."
+  },
+  "los-angeles-united-states": {
+   "items": [
+    "palm",
+    [
+     "hill",
+     1.1
+    ],
+    "dome",
+    "skyscraper",
+    "palm",
+    "skyscraper",
+    "palm"
+   ],
+   "water": false,
+   "fact": "Roy Choi's Kogi truck, selling Korean tacos from 2008, helped make Los Angeles a food-truck city."
+  },
+  "madison-united-states": {
+   "items": [
+    "canal",
+    [
+     "dome",
+     1.2
+    ],
+    "skyscraper",
+    "boat"
+   ],
+   "water": true,
+   "fact": "Madison sits on a narrow isthmus between two lakes, Mendota and Monona."
+  },
+  "manchester": {
+   "items": [
+    "clock",
+    "skyscraper",
+    "chimney",
+    "canal",
+    "skyscraper"
+   ],
+   "water": true,
+   "fact": "The world's first inter-city passenger railway station, Liverpool Road, opened in Manchester in 1830."
+  },
+  "melbourne-australia": {
+   "items": [
+    "dome",
+    "skyscraper",
+    "spire",
+    "skyscraper",
+    "crown_spire",
+    "boat"
+   ],
+   "water": true,
+   "fact": "Melbourne's Queen Victoria Market has been trading since 1878."
+  },
+  "modena-italy": {
+   "items": [
+    "gothic",
+    "dome",
+    "arches",
+    "cypress"
+   ],
+   "water": false,
+   "fact": "Traditional balsamic vinegar of Modena is aged for at least 12 years in wooden barrels."
+  },
+  "new-orleans-united-states": {
+   "items": [
+    "cathedral",
+    "canal",
+    "palm",
+    "dome",
+    "ship"
+   ],
+   "water": true,
+   "fact": "The muffuletta sandwich was created at Central Grocery in New Orleans in 1906."
+  },
+  "new-york-united-states": {
+   "items": [
+    "stepped",
+    "crown_spire",
+    "skyscraper",
+    "skyscraper",
+    "susp"
+   ],
+   "water": true,
+   "fact": "Lombardi's, licensed in 1905, is generally named New York's first pizzeria."
+  },
+  "newcastle-upon-tyne": {
+   "items": [
+    "spire",
+    "archbridge",
+    "canal",
+    "stonebridge"
+   ],
+   "water": true,
+   "fact": "Greggs opened its first shop in Gosforth, Newcastle, in 1951."
+  },
+  "north-berwick": {
+   "items": [
+    [
+     "hill",
+     0.9
+    ],
+    "canal",
+    "lighthouse",
+    [
+     "hill",
+     0.5
+    ],
+    "boat"
+   ],
+   "water": true,
+   "fact": "The Bass Rock, off North Berwick, is home to one of the world's largest colonies of northern gannets."
+  },
+  "nottingham": {
+   "items": [
+    [
+     "castle",
+     1.1
+    ],
+    "dome",
+    "canal",
+    "spire"
+   ],
+   "water": false,
+   "fact": "Nottingham's Ye Olde Trip to Jerusalem claims to be England's oldest inn."
+  },
+  "orlando-united-states": {
+   "items": [
+    "palm",
+    [
+     "castle",
+     0.9
+    ],
+    "wheel",
+    "palm",
+    "skyscraper"
+   ],
+   "water": true,
+   "fact": "Walt Disney World opened near Orlando in 1971."
+  },
+  "padstow": {
+   "items": [
+    [
+     "hill",
+     0.9
+    ],
+    "canal",
+    "canal",
+    "boat",
+    "boat"
+   ],
+   "water": true,
+   "fact": "Rick Stein opened his Seafood Restaurant in Padstow in 1975."
+  },
+  "paris-france": {
+   "items": [
+    "lattice",
+    "cathedral",
+    "dome",
+    "canal"
+   ],
+   "water": true,
+   "fact": "The croissant grew from the Austrian kipferl, which became a Paris favourite in the 19th century."
+  },
+  "perth": {
+   "items": [
+    "spire",
+    "canal",
+    [
+     "stonebridge",
+     1.1
+    ],
+    [
+     "hill",
+     0.8
+    ]
+   ],
+   "water": true,
+   "fact": "Scottish kings were crowned at Scone, just outside Perth."
+  },
+  "pitlochry": {
+   "items": [
+    [
+     "mountain",
+     1
+    ],
+    "spire",
+    "canal",
+    [
+     "mountain",
+     0.7
+    ]
+   ],
+   "water": true,
+   "fact": "Salmon climb past the dam in Pitlochry using a fish ladder built in the 1950s."
+  },
+  "portland-united-states": {
+   "items": [
+    [
+     "mountain",
+     1.1
+    ],
+    "skyscraper",
+    "stepped",
+    "susp"
+   ],
+   "water": true,
+   "fact": "Portland's food-cart pods, parked lots of trucks, are a fixture of the city's food scene."
+  },
+  "portree": {
+   "items": [
+    [
+     "mountain",
+     0.9
+    ],
+    "canal",
+    "canal",
+    "boat"
+   ],
+   "water": true,
+   "fact": "Portree's harbour is lined with brightly painted houses."
+  },
+  "rome-italy": {
+   "items": [
+    "dome",
+    "cypress",
+    "arches",
+    "gothic",
+    "cypress"
+   ],
+   "water": false,
+   "fact": "Carbonara, cacio e pepe, amatriciana and gricia are Rome's four classic pastas."
+  },
+  "san-francisco-united-states": {
+   "items": [
+    "susp",
+    [
+     "hill",
+     0.7
+    ],
+    "pyramid",
+    "needle",
+    "canal"
+   ],
+   "water": true,
+   "fact": "Sourdough became a San Francisco staple during the 1849 Gold Rush."
+  },
+  "sicily-italy": {
+   "items": [
+    [
+     "volcano",
+     1.1
+    ],
+    "dome",
+    "cypress",
+    "canal",
+    "boat"
+   ],
+   "water": true,
+   "fact": "Cannoli and arancini both come from Sicily."
+  },
+  "st-andrews": {
+   "items": [
+    "ruin",
+    "cathedral",
+    "block",
+    "flag"
+   ],
+   "water": true,
+   "fact": "St Andrews is known as the home of golf, played on its Old Course for around 600 years."
+  },
+  "stirling": {
+   "items": [
+    [
+     "castle",
+     1.1
+    ],
+    [
+     "hill",
+     0.7
+    ],
+    "gothic",
+    [
+     "hill",
+     0.9
+    ]
+   ],
+   "water": false,
+   "fact": "Stirling Castle was a favourite home of the Stewart kings and queens."
+  },
+  "sydney-australia": {
+   "items": [
+    "sails",
+    "archbridge",
+    "needle",
+    "skyscraper"
+   ],
+   "water": true,
+   "fact": "The Sydney Opera House roof is covered with more than a million tiles."
+  },
+  "tampa-united-states": {
+   "items": [
+    "onion",
+    "onion",
+    "skyscraper",
+    "palm",
+    "skyscraper",
+    "palm"
+   ],
+   "water": true,
+   "fact": "The Cuban sandwich as it's known today took shape in Tampa's Ybor City."
+  },
+  "tokyo-japan": {
+   "items": [
+    "lattice",
+    "needle",
+    "pagoda",
+    "skyscraper",
+    [
+     "volcano",
+     0.7
+    ]
+   ],
+   "water": false,
+   "fact": "Tokyo has more MICHELIN-starred restaurants than any other city."
+  },
+  "toronto-canada": {
+   "items": [
+    "needle",
+    "dome",
+    "skyscraper",
+    "skyscraper",
+    "boat"
+   ],
+   "water": true,
+   "fact": "The peameal bacon sandwich is a Toronto classic, best known from St. Lawrence Market."
+  },
+  "vancouver-canada": {
+   "items": [
+    [
+     "mountain",
+     1.1
+    ],
+    "skyscraper",
+    "sails",
+    "skyscraper",
+    [
+     "mountain",
+     0.8
+    ]
+   ],
+   "water": true,
+   "fact": "The California roll is often credited to Vancouver chef Hidekazu Tojo."
+  },
+  "whitstable": {
+   "items": [
+    "huts",
+    "canal",
+    "pier",
+    "boat"
+   ],
+   "water": true,
+   "fact": "Oysters have been harvested at Whitstable since Roman times."
+  },
+  "york": {
+   "items": [
+    "cathedral",
+    "wall",
+    "canal",
+    "stonebridge"
+   ],
+   "water": true,
+   "fact": "KitKat was first made in York, by Rowntree's, in 1935."
+  },
+  "yorkshire": {
+   "items": [
+    [
+     "hill",
+     1.1
+    ],
+    "ruin",
+    [
+     "hill",
+     0.9
+    ],
+    "block"
+   ],
+   "water": false,
+   "fact": "Yorkshire pudding first appeared in print in 1737, as a 'dripping pudding'."
+  }
+ }
+}
