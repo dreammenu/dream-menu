@@ -591,6 +591,36 @@ def doodle(name):
         p.line([(40, 70), (70, 48), (120, 46), (146, 66), (120, 92), (70, 92), (40, 70)])
         p.line([(146, 66), (170, 46), (166, 70), (170, 92), (146, 74)])
         p.dot(64, 64, 2); p.arc(100, 70, 10, 18, -1.2, 1.2, n=8); p.arc(116, 70, 10, 18, -1.2, 1.2, n=8)
+    elif name == 'pint':
+        p.line([(70, 28), (76, 116), (124, 116), (130, 28)]); p.arc(100, 28, 30, 7, 0, 2 * math.pi, n=18)
+        p.line([(72, 46), (128, 46)], step=20)
+        for bx, by in ((92, 70), (108, 84), (98, 98), (112, 62)):
+            p.arc(bx, by, 2.2, 2.2, 0, 2 * math.pi, n=6)
+    elif name == 'croissant':
+        p.arc(100, 96, 66, 46, math.pi * 1.08, math.pi * 1.92, n=26)
+        p.line([(40, 104), (52, 96), (148, 96), (160, 104)], step=99)
+        for k in (-34, -12, 12, 34):
+            p.arc(100 + k, 96, 12, 30 - abs(k) * .35, math.pi * 1.1, math.pi * 1.9, n=8)
+    elif name == 'pizza':
+        p.line([(100, 120), (48, 30), (152, 30), (100, 120)])
+        p.arc(100, 30, 52, 8, math.pi, 2 * math.pi, n=16)
+        for cx, cy in ((100, 52), (84, 44), (116, 46), (100, 82), (92, 66)):
+            p.arc(cx, cy, 5, 5, 0, 2 * math.pi, n=8)
+    elif name == 'chilli':
+        p.line([(130, 26), (138, 14)], step=99)
+        p.line([(120, 34), (130, 26), (142, 34), (138, 52), (120, 84), (92, 108), (60, 116), (78, 100), (102, 72), (114, 46), (120, 34)], step=10)
+    elif name == 'oyster':
+        p.line([(40, 78), (60, 50), (100, 40), (142, 48), (164, 74), (140, 98), (96, 104), (58, 98), (40, 78)], step=10)
+        p.arc(100, 74, 40, 20, 0, 2 * math.pi, n=24); p.arc(108, 72, 8, 8, 0, 2 * math.pi, n=10)
+    elif name == 'cherries':
+        p.arc(76, 96, 18, 18, 0, 2 * math.pi, n=20); p.arc(124, 102, 18, 18, 0, 2 * math.pi, n=20)
+        p.line([(80, 78), (98, 40), (112, 18)], step=8); p.line([(120, 84), (114, 46), (112, 18)], step=8)
+        p.line([(112, 18), (136, 10), (150, 22), (126, 26), (112, 18)], step=99)
+    elif name == 'teapot':
+        p.arc(96, 80, 40, 34, 0, 2 * math.pi, n=30); p.line([(70, 112), (122, 112)])
+        p.line([(136, 76), (160, 56), (166, 50)], step=8); p.line([(134, 90), (162, 58)], step=8)
+        p.arc(58, 80, 14, 18, math.pi * .5, math.pi * 1.5, n=10)
+        p.arc(96, 48, 18, 6, 0, 2 * math.pi, n=12); p.arc(96, 38, 5, 5, 0, 2 * math.pi, n=8)
     else:  # herb sprig
         p.line([(60, 118), (90, 80), (110, 50), (126, 14)], step=10)
         for k, (lx, ly, d) in enumerate(((84, 88, -1), (94, 74, 1), (102, 62, -1), (112, 46, 1), (118, 32, -1))):
@@ -599,4 +629,4 @@ def doodle(name):
     return p.svg('0 0 200 130', 'dd', '', width=1.5).replace('role="img" aria-label=""', 'aria-hidden="true"')
 
 
-DOODLES = ['plate', 'glass', 'cup', 'bowl', 'wine', 'cake', 'lemon', 'fish', 'herbs']
+DOODLES = ['plate', 'glass', 'cup', 'bowl', 'wine', 'cake', 'lemon', 'fish', 'herbs', 'pint', 'croissant', 'pizza', 'chilli', 'oyster', 'cherries', 'teapot']

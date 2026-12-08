@@ -127,9 +127,17 @@ a.signin.is-in{background:var(--gold,#e5b80b);color:#111;border-color:var(--gold
 
 /* hand-drawn doodles (doodles.js) and city sketches (8 Dec 2026): ink lines, faint, theme-aware */
 .pg-hero,.hero{position:relative}
-.dm-doodle{position:absolute;right:max(24px,calc((100vw - 1180px)/2));bottom:18px;color:var(--ink);opacity:.17;pointer-events:none;z-index:0}
+.dm-doodle{position:absolute;right:max(24px,calc((100vw - 1180px)/2));bottom:18px;color:var(--ink);opacity:.24;pointer-events:none;z-index:0}
 .dm-doodle svg{display:block;width:100%;height:auto}
 .footband{position:relative}
 .dm-doodle-foot{width:120px;bottom:auto;top:50%;transform:translateY(-50%);opacity:.22;color:currentColor}
 @media (max-width:819px){.dm-doodle{display:none}}
 @media print{.dm-doodle{display:none}}
+
+/* doodle dividers (doodles.js): a small ink sketch between two fine rules */
+.dm-div{display:flex;align-items:center;gap:20px;max-width:460px;margin:8px auto 32px;color:var(--ink);opacity:.55;pointer-events:none}
+.dm-div i{flex:1;height:1px;background:linear-gradient(90deg,transparent,currentColor 35%,currentColor 65%,transparent);opacity:.6}
+.dm-div i:last-child{background:linear-gradient(90deg,transparent,currentColor 35%,currentColor 65%,transparent)}
+.dm-div svg{width:96px;height:auto;flex:none}
+@media (max-width:640px){.dm-div{max-width:260px;margin:2px auto 22px}.dm-div svg{width:58px}}
+@media print{.dm-div{display:none}}

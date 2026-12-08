@@ -418,3 +418,7 @@ copyable as text. No data downloads.
   - The Off Menu card now sits straight after "Most named". For each venue it shows the cuisine, the guests who recommended it, the episodes and up to three different dishes picked on air.
   - The header shows an Off Menu count.
   - 20 venues filed under the wrong city were moved to the city in their confirmed address (`tools/fix_venue_city.py`, `tools/data/venue-city-fixes-2026-12-08.json`).
+- More doodles:
+  - The library grows to 16: pint, croissant, pizza, chilli, oyster, cherries and teapot are added.
+  - `doodles.js` now also places doodle dividers (a sketch between two fine rules) at the top of major sections, report chapters or main headings. They are at least ~1,000px apart, at most six per page, and never inside cards, grids, tables or charts. They run on every screen size and are smaller on phones.
+  - Each page gets its own order of doodles.

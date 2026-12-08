@@ -32,7 +32,34 @@ function place(){
   hero.appendChild(d);
   var f=document.querySelector('.footband'); if(f&&!f.querySelector('.dm-doodle')){var e=document.createElement('div');e.className='dm-doodle dm-doodle-foot';e.setAttribute('aria-hidden','true');e.innerHTML=D[K[(K.indexOf(pick())+3)%%K.length]];f.appendChild(e)}
 }
-if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',place);else place();
+/* dividers: a small doodle between two fine rules, at the top of every other major section or before a long
+   article's main headings, at least ~1,000px apart and never inside cards, grids, tables or charts (8 Dec 2026) */
+function dividers(){
+  var main=document.querySelector('main')||document.body; if(main.querySelector('.dm-div'))return;
+  if(/^\/(map|app|login|logout)/.test(location.pathname))return;
+  var h=0,s=location.pathname;for(var i=0;i<s.length;i++)h=(h*31+s.charCodeAt(i))>>>0;
+  var order=K.slice();for(var i=order.length-1;i>0;i--){h=(h*1103515245+12345)>>>0;var j=h%%(i+1),t=order[i];order[i]=order[j];order[j]=t}
+  var cands=[];
+  [].forEach.call(main.querySelectorAll(':scope > section, :scope > article, article > section, section.iv-sec, h2'),function(el){
+    if(el.matches('.pg-hero,.hero,.subnav,.secnav')||el.closest('header,footer,.top,.foot,.pg-hero,.hero,.card,.pg-grid,.ct-grid,table,figure,.dmv,.chart,details,nav,.kids,.h-grid,.grid,dialog,[hidden]'))return;
+    if(el.tagName==='H2'){var par=el.parentElement;if(!par||par.matches('.h-head,.card,li'))return}
+    cands.push(el)});
+  if(cands.length<4)[].forEach.call(main.querySelectorAll('h3'),function(el){   /* chart-led pages: use subheadings too */
+    if(el.closest('header,footer,.top,.foot,.pg-hero,.hero,.card,.pg-grid,.ct-grid,table,figure,.dmv,.chart,details,nav,.kids,.h-grid,.grid,dialog,[hidden],li,.blk'))return;cands.push(el)});
+  cands.sort(function(a,b){return a.compareDocumentPosition(b)&2?1:-1});
+  var last=-1e9,n=0,used=0;
+  cands.forEach(function(el){
+    if(n>=6)return; var y=el.getBoundingClientRect().top+window.scrollY;
+    if(y-last<1000)return;
+    if(y<700){last=y;return}          /* not right under the header */
+    var d=document.createElement('div'); d.className='dm-div'; d.setAttribute('aria-hidden','true');
+    d.innerHTML='<i></i>'+D[order[used++%%order.length]]+'<i></i>';
+    if(el.tagName==='SECTION'||el.tagName==='ARTICLE'){var w=el.querySelector(':scope > .wrap, :scope > .iv-wrap')||el; w.insertBefore(d,w.firstChild)}
+    else el.parentElement.insertBefore(d,el);
+    last=y; n++});
+}
+function go(){place();dividers()}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',go);else go();
 })();
 ''' % (json.dumps(svgs, ensure_ascii=False, separators=(',', ':')), json.dumps(S.DOODLES))
 open(os.path.join(ROOT, 'doodles.js'), 'w', encoding='utf-8').write(js)
