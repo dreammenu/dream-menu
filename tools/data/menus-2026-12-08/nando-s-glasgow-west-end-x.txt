@@ -1,0 +1,54 @@
+#url https://www.nandos.co.uk/food/menu/
+s|Chicken chorizo|
+s|Halloumi sticks and chilli jam|
+s|Houmous with PERi-PERi drizzle|
+s|Sweet potato wedges|
+s|3 chicken wings|
+s|Cheesy garlic pitta|
+s|Spicy mixed olives|
+s|PERi-PERi nuts|
+m|Sol bowl|
+m|Hearty bowl|
+m|Chicken butterfly|
+m|4 boneless chicken thighs|
+m|Chicken livers and Portuguese roll|
+m|Half chicken|
+m|Quarter chicken|
+m|Whole chicken|
+m|5 chicken wings|
+m|5 extra saucy wings|
+m|Butterfly burger|
+m|Sunset burger|
+m|Fino pitta|
+m|Garlic churrasco burger|
+m|Grilled chicken wrap|
+m|Double chicken wrap|
+m|Grilled chicken burger|
+m|Double chicken burger|
+m|Grilled chicken pitta|
+m|Double chicken pitta|
+m|Spicy rice bowl|
+m|Mediterranean salad|
+m|Caesar salad|
+m|Full platter|
+m|The Great Imitator wrap (plant-based)|
+m|Beanie burger|
+d|Fully loaded chips|
+d|PERi-mac and cheese|
+d|Charred corn|
+d|Portuguese tomato salad|
+d|PERi-salted chips|
+d|Garlic bread|
+d|Spicy rice|
+d|Coleslaw|
+d|Creamy mash|
+d|Corn on the cob|
+d|Tenderstem broccoli|
+d|Macho peas|
+d|Rainbow slaw|
+p|Pastel de nata|
+p|Chocolate brownie|
+p|Soft swirl tub|
+p|Choc-a-lot cake|
+p|Caramel cheesecake|
+p|Mango gelado|

@@ -1,0 +1,9 @@
+#url https://rajaranirestaurant.com/
+s|Fish pakoras|
+m|Chilli paneer (Indo-Chinese spicy cheese)|
+m|Palak paneer (spinach and cheese curry)|
+m|Paneer makhani (cheese in butter masala)|
+m|Tandoori chicken|
+m|Chicken curry|
+m|Malai tikka (creamy chicken kebabs)|
+m|Paneer tikka masala|

@@ -1,0 +1,50 @@
+#url https://www.santaluciaglasgow.com/wp-content/uploads/2026/11/Santa-Lucia-MC-A-La-Carte.pdf
+s|Bruschetta Classica|8
+s|Arancina salsiccia nduja (fried rice ball)|8.5
+s|Cozze al pomodorino (mussels, yellow tomato)|11
+s|Zuppa (soup of the day)|7
+s|Burrata e peperoni|10.5
+s|Frittura di pesce (fried seafood)|14
+s|Polipetti alla Luciana (baby octopus)|13
+s|Zucca arrosto e stracchino (roast squash)|8
+m|Spaghetti arrabbiata|15
+m|Mezze maniche all'amatriciana|16
+m|Mezze maniche al pesto rosso (sun-dried tomato pesto)|15
+m|Spaghetti cozze, aglio, olio e peperoncino (mussels)|18
+m|Spaghetti gamberi e limone (prawn, lemon)|19
+m|Ox cheek lasagne|17
+m|Gnocchi culurgiones (Sardinian dumplings)|18
+m|Ravioli casoncelli (beef ravioli)|17
+m|Risotto Milanese (saffron risotto)|22
+m|Controfiletto (sirloin steak)|22
+m|Costata d'agnello (lamb chops)|24
+m|Pollo arrosto e peperoni (roast chicken)|19
+m|Cernia all'acqua pazza (stone bass)|22
+m|Salmone (salmon)|19
+m|Pizza Margherita|14
+m|Pizza Margherita rustica|13
+m|Pizza Cosacca|13.5
+m|Pizza Marinara, capers and anchovies|14.5
+m|Pizza Diavolina|16
+m|Pizza Autunno|18
+m|Pizza cicoria e peperoni (chicory, peppers)|16
+m|Pizza prosciutto e funghi (ham, mushroom)|16
+m|Pizza rucola e grana (rocket, Grana cheese)|15
+d|Olives|6.5
+d|Rosemary focaccia|7.5
+d|Sourdough bread|5
+d|Cherry tomato focaccia|9.5
+d|Skin-on fries|5
+d|Focaccia di Recco (stracchino focaccia)|12.5
+d|Garlic bread|5
+d|Cheesy garlic bread|6.5
+d|Mixed salad|6
+d|Rocket and roast squash salad|8
+d|Spaghetti al pomodoro (tomato spaghetti)|7
+p|Cranachan all'Italiana|10
+p|Tiramisu|8.5
+p|Lemon brulee|9
+p|Affogato|7.5
+p|Cannolo scomposto (deconstructed cannoli)|7.5
+p|Delizia al caffe (coffee dessert)|7.5
+p|Gelato|6.5

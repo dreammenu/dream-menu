@@ -1,0 +1,9 @@
+#url https://www.cheeseboxglasgow.co.uk/menu?menu=cheeseboxglasgowmenu
+m|Raclette cheese sandwich|6.95
+m|Meaty raclette cheese sandwich|7.95
+m|Raclette cheese and potatoes|6.95
+m|Meaty raclette cheese and potatoes|7.95
+m|Zapiekanka El Clasico (cheesy baguette, buttery mushroom)|6.5
+m|Zapiekanka Cheesato (cheesy baguette, tomato sauce)|6.5
+m|Zapiekanka Dragon's Breath (pepperoni, jalapenos)|6.5
+p|Burnt Basque cheesecake (whole cake)|45

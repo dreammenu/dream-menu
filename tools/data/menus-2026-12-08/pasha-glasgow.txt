@@ -1,0 +1,78 @@
+#url https://pashaglasgow.co.uk/wp-content/uploads/2024/06/A3-Flat_Pasha-Sit-In-Menu_March-2024_240629_111219.pdf
+s|Hot wings, peri peri|6.5
+s|Kibbeh (bulgur shell stuffed with mince)|6
+s|Falafel starter|5.5
+s|Hummus with falafel|6.5
+s|Hummus with shawarma|7.5
+s|Grilled halloumi|6.5
+s|Chicken fillet tenders|6.5
+s|Onion rings|4
+s|Mozzarella sticks|6.5
+s|Hummus|5
+s|Baba ganoush (smoked aubergine dip)|5
+s|Fattoush (bread salad)|6
+s|Tabbouleh (bulgur and parsley salad)|6
+s|Warak inab (stuffed vine leaves)|4.5
+s|Spicy hummus|5.5
+s|Mezze starter platter (sharing)|25
+s|Mixed pickles|4
+s|Mixed olives|4
+m|Chicken shawarma wrap|6.5
+m|Lamb shawarma wrap|7.5
+m|Mixed shawarma wrap|7
+m|Shawarma araby (chicken shawarma bites, pickles)|10
+m|Cheesy shawarma|10
+m|Shashlik shawarma (with peppers)|10
+m|Peri shawarma|10
+m|Shawarma sharing platter (for 4)|45
+m|Chicken tikka wrap|6.5
+m|Chicken shish wrap|6.5
+m|Lamb kofta wrap|6.5
+m|Falafel wrap|5.5
+m|Grilled halloumi wrap|6
+m|Chicken shawarma pitta|6.5
+m|Lamb shawarma pitta|7.5
+m|Mixed shawarma pitta|7
+m|Falafel pitta|5.5
+m|Grilled halloumi pitta|6
+m|Mixed grill for one|15
+m|Mixed grill for two|30
+m|Jumbo mixed grill (3-4 people)|55
+m|Mixed shawarma plate|12.5
+m|Mixed chicken kebab|20
+m|Mixed lamb kebab|25
+m|Arabic kofta kebab|12.5
+m|Lamb shish meshwi (lamb fillet skewer)|14.5
+m|Lamb kabsa (lamb shank on spiced rice)|14
+m|Lamb shashlik|15
+m|Lamb chops (6)|16
+m|Chicken shish tawook (chicken skewer)|12.5
+m|Chicken tikka|12.5
+m|Chicken shawarma main|12.5
+m|Chicken shashlik|13.5
+m|Half grilled chicken|9
+m|Full grilled chicken|12.5
+m|Chicken kabsa (chicken on spiced rice)|10
+m|Peri chicken wings (charcoal)|12
+m|Halloumi and chicken tawook special|14
+m|Beef burger|5
+m|Cheeseburger|5.5
+m|Chicken fillet burger|5.5
+m|Zinger chicken burger|5.5
+m|Chicken shawarma burger|6
+m|Falafel araby (falafel bites, pickles)|9.5
+m|Falafel sharing platter (for 4)|45
+m|Hummus and falafel wrap|6
+m|Aubergine and falafel wrap|6
+m|Chicken shawarma loaded fries|8
+m|Lamb shawarma loaded fries|9
+m|Mixed shawarma loaded fries|8.5
+m|Falafel loaded fries|6.5
+m|Halloumi loaded fries|6.5
+d|Okra stew (bamyah)|4.5
+d|Bean stew (fasolyah)|4.5
+d|Chips|3.8
+d|Peri chips|4
+d|Chips and cheese|4.5
+d|Rice|4
+d|Naan bread|1

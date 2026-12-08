@@ -1,0 +1,12 @@
+#url https://www.sumupbookings.com/the-real-wan-ltd
+s|Fengwei liangcai (cold vegetable dish)|4
+s|Guiyang chilli shells|3
+s|Sichuan green peppercorn prawns|10
+m|Hongshao yangrou fen (red-braised lamb rice noodles)|15.5
+m|Jiha doufu (Guiyang tofu dish)|15
+m|Youpo geda (chilli oil-splashed chunky noodles)|7.5
+m|Fanqie jidan wudong (tomato and egg udon)|8.5
+d|Danchaofan (egg fried rice)|5
+p|Brown sugar mochi|3.8
+p|Coffee cream roll|4.8
+p|Pineapple shortbread|1.8

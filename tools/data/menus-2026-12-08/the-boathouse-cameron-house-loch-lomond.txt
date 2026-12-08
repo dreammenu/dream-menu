@@ -1,0 +1,43 @@
+#url https://www.cameronhouse.co.uk/dine-drink/restaurants-bars/la-vista/
+s|Gordal olives|4.5
+s|Smoked nuts|4.5
+s|Bread selection, salted butter|6
+s|Cumbrae oysters (three)|14
+s|Soup of the day|8
+s|Classic prawn cocktail|14
+s|Chicken liver parfait, onion chutney, brioche|12
+s|Smoked haddock, mussel gratin|12
+s|Crispy spiced cauliflower|9
+s|Shetland steamed mussels|12
+s|Crispy tempura|10
+s|Caesar salad|14
+s|Goat's cheese and beetroot salad|15
+m|Penne arrabbiata|16
+m|Garlic king prawn linguine|18
+m|Macaroni and cheese|14
+m|Pizza Margherita|15
+m|Pizza ham and mushroom|18
+m|Pizza Ortolano (vegetable)|16
+m|Pizza spicy salami|18
+m|Pizza pork and herb meatballs|19
+m|Pizza wild mushroom and prosciutto|21
+m|Fish and chunky chips|23
+m|Roast marinated half chicken|26
+m|Steak frites|32
+m|La Vista burger|23
+m|Roast butternut squash|16
+m|Fillet of salmon|29
+m|Scottish fish pie|26
+m|La Vista masala, pilau rice|18
+d|Koffmann fries|6
+d|Chunky chips|6
+d|Garlic pizza bread|6
+d|Green salad|6
+d|Grilled tenderstem broccoli|6
+p|Lemon tart|10
+p|Brownie sundae|11
+p|Warm chocolate fondant|11
+p|Sticky toffee pudding|11
+p|Ice cream|8
+p|Affogato|7
+p|Selection of cheese|18

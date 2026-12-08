@@ -1,0 +1,21 @@
+#url https://twofatladiesrestaurant.com/buttery/wp-content/uploads/2023/10/Buttery-Menu-Autumn-TDH.pdf
+s|Soup of the day|
+s|Cullen skink (smoked haddock soup)|
+s|Scottish smoked salmon, cured sea trout|
+s|Braised beef brisket, hazelnut crumb, enoki mushrooms|
+s|Salt baked beetroot and fig, marinated feta|
+m|Gressingham duck breast, black pudding, raspberry jus|
+m|Fillet of Scotch beef, wild mushrooms, madeira sauce|
+m|Sea trout, samphire, rose harissa hollandaise|
+m|Chargrilled aubergine, vegetable couscous|
+m|Bacon-wrapped chicken and haggis|
+d|Triple cooked chips|6
+d|Soy and chilli tenderstem, crispy onions|6
+d|Dauphinoise potatoes|6.5
+d|Sauteed wild mushrooms and spinach|6
+d|Creamed savoy cabbage and bacon|6
+p|Polenta cake, candied kumquat|
+p|Chocolate pecan tart, ginger ice cream|
+p|Iced mango and coconut terrine|
+p|Trio of ice creams|
+p|IJ Mellis cheeses|

@@ -1,0 +1,36 @@
+#url https://fathippo.co.uk/menus/food/
+s|Frickles (fried pickles)|5.9
+s|Corn ribs, smoked chilli butter, parmesan|5.9
+s|Trash browns, tater tots, cream cheese aioli, jalapenos|6.5
+s|Cheeseballs, buffalo sauce, ranch|7.5
+s|Buffalo chicken fingers, blue cheese ranch|8.5
+s|Crack chicken fingers, garlic herb butter, parmesan|8.5
+s|White Rabbit chicken fingers, jalapeno honey butter|8.5
+m|Plain beef burger|11.9
+m|Big Poppa beef burger, fried jalapenos, chilli jam|12.9
+m|American beef burger, cheese, pickles, mustard|12.9
+m|Wild Bill beef burger, bacon, Carolina BBQ, cajun hash|13.9
+m|Uncle Phil beef burger, cheddar, caramelised onion|13.9
+m|Fat Hippo beef burger, bacon, chorizo jam, onion rings|14.9
+m|Born Slippy beef burger, braised pork rib, hot honey|14.9
+m|Plain buttermilk chicken burger|12.9
+m|Triple G chicken burger, cheesy garlic crumb|13.9
+m|White Rabbit chicken burger, jalapeno honey butter|13.9
+m|Hangover III chicken burger, bacon, BBQ, ranch|14.9
+m|Bruce Almighty chicken burger, cajun hash, buffalo|14.9
+m|Five Lies plant-based burger|12.9
+m|Harlem Fake vegan chicken burger, hot honey|14.9
+m|Notorious VFC vegan chicken burger, buffalo|14.9
+m|Little American lunch burger|9.9
+m|Little Buffalo chicken tenders lunch burger|9.9
+d|Handcut fries|3.9
+d|Tater tots|4.5
+d|Purple slaw|3.5
+d|Dirty fries, bacon bits|5.9
+d|Dirty tots, bacon bits|5.9
+d|Onion rings (5)|4.5
+d|Superfries, bacon, hot honey buffalo, ranch|4.5
+p|Baby Spice, Biscoff sauce, ice cream|6.5
+p|Lamar's Bar, battered Mars bar, salted caramel|6.5
+p|Gimme S'more, Oreo, torched marshmallow|6.5
+p|Ice cream cookie sandwich|6.5

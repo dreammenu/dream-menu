@@ -1,0 +1,18 @@
+#url https://www.festaglasgow.com/festa-menu
+s|Nuts|3
+s|Hot olives|5
+s|Artichokes|5
+s|Sun-blushed tomatoes|5
+s|Dry-cured sausage|6
+s|Smoked beef|8
+s|Cheese board (pick three)|9.5
+s|Feta whip, fig jam, pecans|6
+s|Charred pepper dip|6
+s|Beefy croquettes|6
+s|Zucchini flowers (battered courgette flowers)|5
+s|Crispy anchovies|5
+d|Bread|5
+d|Crackers|3.5
+d|Fries|6
+p|Ice cream, tahini, jammy cherries|7
+p|Affogato|7

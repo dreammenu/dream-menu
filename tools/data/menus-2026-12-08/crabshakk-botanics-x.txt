@@ -1,0 +1,52 @@
+#url https://static1.squarespace.com/static/61f6af2eda35940165dc0042/t/67f1041b5ec4c36e0dbce537/1743848477147/CrabshakkBotanics_MainMenu_8pp105x267mm_Mar25.v1-1.pdf
+s|Olive and pickle mix|6
+s|Cocktail nuts|5.5
+s|Boquerones anchovies|5.5
+s|Pickled vegetables|6.5
+s|Taramasalata, charred toast|10.5
+s|Tinned sardines and toast|15.75
+s|Deep fried whitebait|9
+s|Shellfish chowder, bread|15
+s|Crabshakk bisque, croutons, saffron aioli|13.5
+s|Seasonal vegetable soup|9.5
+s|Gravadlax, celeriac remoulade, rye bread|15
+s|Oysters on ice (each)|4.25
+s|Tempura squid, soy and coriander dip|17
+s|Salt and pepper squid and gurnard, chilli slaw|15
+s|Crab cakes (3), lemon mayo|17
+s|Seared scallops, anchovy butter and sage (small)|17
+s|Mussels mariniere (small)|17
+s|Wee supper (small fish and chips)|11
+m|Crab cakes (6), lemon mayo|34
+m|Seared scallops, anchovy butter and sage (large)|29
+m|Mussels mariniere (large)|29
+m|Whole or half lobster, grilled with garlic butter|
+m|Lobster thermidor|
+m|Fruits de mer platter (for two)|
+m|Langoustines, grilled with garlic butter|
+m|Smoked fish plate, Arbroath smokie, smoked salmon|25
+m|Fish and chips with tartare|21
+m|Breaded monkfish cheeks, skinny fries|27
+m|Smoked fish club sandwich, fries|23
+m|Linguine vongole (clams)|25
+m|Whole lemon sole, brown shrimp and caper butter|
+m|Steak frites, Cafe de Paris butter|35
+m|Charred hispi cabbage, miso whipped tofu|18
+m|Baked carrots, squash and haricot bean casserole|17
+m|Beetroot, barley and spelt grain risotto|11
+m|Spiced cauliflower and coconut dhal|10
+s|Heirloom tomato, charred watermelon, salsa verde|9
+d|Bread and butter|5.5
+d|House salad|5.5
+d|Caesar style salad|6.5
+d|Tenderstem broccoli|6.5
+d|New potatoes, dulse butter|6.5
+d|Skinny fries|5
+d|Chunky chips|5
+p|Salted caramel tart, ginger ice cream|11
+p|Chocolate cake, brown butter ice cream|11
+p|Milk chocolate and hazelnut mousse|11
+p|Lemon curd and pistachio sponge|11
+p|Brandy and vanilla cheesecake|11
+p|Affogato|8
+p|Cheese plate and crackers|15

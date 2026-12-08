@@ -1,0 +1,45 @@
+#url https://www.lebowskis.co.uk/files/Lebowski-ALC-Menu-July-2026.pdf
+s|The Highlander (loaded dish)|14
+s|Buff it Out (loaded dish)|14
+m|Return of the Mac (mac and cheese)|13.5
+s|Nachos|13.5
+s|The Chili Nelson (loaded dish)|14.5
+s|The Spice Bag (loaded dish)|14.5
+s|Crispy oyster mushrooms|
+s|Haggis and black pudding bites|
+s|Crispy pork belly|
+s|Carrot and corn ribs|
+s|Deep-fried lasagne bites|
+s|Battered fish and shoestring fries|
+s|Crispy fried prawns|
+m|OG Plant burger|13.5
+m|The Chimi Buffett burger|14
+m|Earth, Wind and Fryer burger|14
+m|The Rabbie burger (haggis)|14.5
+m|OG Beef burger|13.5
+m|Piggie Smalls burger (pork)|14
+m|The Bonnie Clyde burger|14
+m|Hash It Out burger|14.5
+m|Crispy Business burger|14.5
+m|OG Burd burger (chicken)|13
+m|The Smoky Bandit burger|14
+m|The Buffalo Bill burger|14.5
+m|El Jefe burger|14.5
+m|The Garlicky One burger|14.5
+m|Chicago hot dog|10
+m|Coney Island hot dog|10
+m|The Ripper hot dog|10
+m|Nashville hot dog|10
+m|The NOTdog (vegan hot dog)|13
+m|The Big Lebowski (sharing platter)|20
+m|Animal Farm (sharing platter)|22
+m|Wafflin' On (sharing platter)|20
+m|The Six-Pack (sharing platter)|25
+d|Skinny fries|5
+d|BBQ wedges|5
+d|Tater tots|5
+d|Onion rings|5
+d|Mac and cheese (side)|5
+d|Frickles (fried pickles)|5
+d|Ranch slaw|5
+d|House salad|5

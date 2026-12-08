@@ -1,0 +1,13 @@
+#url https://www.gagaglasgow.com/food?menu=food
+s|Mamak chicken wings|7.3
+s|Prawn toast, Kewpie mayo|8
+s|Toona tamarind noodle salad (tuna)|8
+s|Taiwanese popcorn chicken, lime leaf, white pepper mayo|
+s|Crispy chickpea tamarind noodle salad|7.5
+s|Sweetcorn fritters, carrot and tamarind salad|7.5
+d|Chaat and chilli fries|4
+d|Smokin' wok greens|6
+d|Sticky gingery potatoes|5.5
+d|Salt and curry leaf popcorn|3
+p|Milk bread Hainanese toast with butter|7
+p|Matchamisu (matcha tiramisu)|7

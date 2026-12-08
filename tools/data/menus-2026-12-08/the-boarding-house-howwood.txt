@@ -1,0 +1,51 @@
+#url https://theboardinghouse.co.uk/wp-content/uploads/2025/07/boarding-house-LUNCH-menu.pdf
+s|Soup of the day|4.95
+s|Chicken liver pate, oatcakes|7.5
+s|Chicken Caesar croquettes|7.5
+s|Bourbon chicken strips|7.95
+s|Roast red pepper and harissa hummus|6.9
+s|Fish tacos, breaded haddock|7.95
+s|Grilled halloumi, peach salad, hot honey|7.5
+s|Bang bang cauliflower|7.5
+s|Haggis bon bons|7.95
+s|Prawn cocktail|7.95
+s|Vegetable pakora|
+m|Steak and ale pie|16.95
+m|Chicken Balmoral (haggis-stuffed chicken)|15.95
+m|Isle of Mull macaroni cheese|11.95
+m|Macsween's haggis, neeps and tatties|11.95
+m|Lemongrass and coconut curry|13.95
+m|Fish and chips|15.95
+m|Lemon and herb chicken skewers|16.5
+m|Salmon tagliatelle|16.95
+m|Pan seared monkfish tail, chorizo cassoulet|17.95
+m|Roast pork loin|15.95
+m|Boarding House burger|13.5
+m|Moving Mountains vegan burger|15.5
+m|Bourbon chicken burger|13.5
+m|Steak frites|16.95
+m|8oz ribeye steak|26.95
+m|Classic Caesar salad|10.95
+m|Goat's cheese salad|13.95
+m|Ploughman's|9.95
+m|Steak ciabatta|11.95
+m|Triple stacked club sandwich|10.95
+m|Caprese open sandwich|9.95
+m|Chicken BLT|10.95
+m|North Atlantic prawn ciabatta|10.95
+m|Meatball parm ciabatta|10.95
+d|Truffle and parmesan fries|5.95
+d|Cajun fries|4.95
+d|Salt and chilli rustic chips|4.95
+d|Rustic chips|4.25
+d|Onion rings|3.95
+d|Seasonal vegetables|3.5
+d|Rocket and parmesan salad|4.95
+d|Garlic bread|2.95
+d|Mini mac'n'cheese|5.25
+p|Rhubarb and ginger pavlova|7.95
+p|Salted caramel brownie sundae|8.5
+p|Scottish cheese selection|9.5
+p|White chocolate parfait|7.95
+p|Sticky toffee pudding|7.95
+p|Ice cream|5.95

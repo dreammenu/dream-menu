@@ -1,0 +1,20 @@
+#url https://stravaigin.co.uk/wp-content/uploads/2025/12/STRAV-CELLAR-MENU-2025-1.pdf
+s|Sourdough, whipped butter or velvet hummus|6
+s|Burrata, tomato and sherry fondue|10
+s|Nocellara olives, oregano, chilli, lemon|5.5
+s|Smoked ham hough bitterballen, dijon mayo|8
+s|Oaxacan roasted peanuts, lime|5
+s|Nassau fish fritters, scotch bonnet|9
+s|Stravaigin's own haggis, neeps and mash tatties|9
+s|Veggie haggis, neeps and mash tatties|8.5
+s|Grilled sardines, Malaysian rendang broth|12
+s|Char siu celeriac, garlic tahini, cashew furikake|12.5
+s|Miso caramel pig cheek, peanut miang, daikon|14.5
+m|Loch Melfort sea trout, lime leaf bisque|28.5
+m|Heritage carrots, walnut cream, crispy tofu|18
+m|Glenfeshie estate pigeon breast, potato terrine|32
+m|Aged ribeye steak, chunky chips, pepper sauce|38
+m|Cambodian red curry, pilau rice, paratha|17.5
+d|Baby potatoes, hot sauce, creme fraiche|6
+d|Chilli and garlic greens|6.5
+d|Paratha|1.5

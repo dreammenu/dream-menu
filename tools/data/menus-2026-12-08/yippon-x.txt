@@ -1,0 +1,71 @@
+#url https://yipponsushi.co.uk/wp-content/uploads/2024/10/YipponMenu.pdf
+s|Chicken noodle soup|3.9
+s|Miso soup|3.9
+s|Chicken gyozas (4)|5.3
+s|Vegetable gyozas (4)|5.3
+s|Honey chilli chicken wings (4)|5.3
+s|Mini veg spring rolls (6)|5.3
+s|Sweet potato tempura|4.9
+s|Tempura king prawns (4)|6.5
+s|Salt and chilli hash browns|5.9
+s|Salted edamame beans|4.3
+s|Spicy edamame beans|4.3
+s|Seaweed salad|4.5
+s|Chicken katsu bao|4.7
+s|Prawn tempura bao|4.9
+s|Crispy tofu bao|4.7
+s|Crispy duck bao|4.9
+s|California roll (8)|10.3
+s|Chicken katsu roll (8)|11.3
+s|Cream cheese salmon roll (8)|11.5
+s|Crispy avocado roll (8)|9.5
+s|Crispy duck roll (8)|10.9
+s|Crunchy prawn tempura roll (8)|11.3
+s|Futomaki roll (8)|9.5
+s|Salmon dynamite roll (8)|11.5
+s|Salmon dragon roll (8)|11.5
+s|Sweet potato roll (8)|9.5
+s|The Yippon roll (8)|12.5
+s|Salmon and avocado hand roll|5.3
+s|Deep-fried salmon sushi roll (6)|14.5
+s|Salmon sushi set (17)|17.5
+s|Yasai vegetable sushi set (12)|10.9
+s|Salmon maki (12)|8.9
+s|Avocado maki (12)|7.8
+s|Salmon nigiri (6)|11.5
+s|Prawn nigiri (6)|10.9
+s|Tamago nigiri (egg, 6)|9.9
+s|Inari nigiri (tofu pouch, 6)|9.9
+s|Spicy seared salmon nigiri (6)|11.9
+s|Salt and chilli munchie box|19.1
+m|Spicy broth ramen|11.5
+m|Miso broth ramen|11.5
+m|Spicy salmon poke bowl|10.2
+m|Salmon poke bowl|10.2
+m|Avocado and mango poke bowl|9.9
+m|Yippon special, salt and chilli chicken, chips, curry sauce|12.9
+m|Chicken katsu curry|10.9
+m|Beef curry|10.9
+m|Black pepper beef|10.9
+m|Chilli beef|10.9
+m|Chilli king prawns|14.9
+m|Black bean tofu|9.9
+m|Firecracker chicken|10.9
+m|Honey sesame chicken|10.9
+m|Orange chicken|10.9
+m|Salt and chilli chicken|10.9
+m|Salt and chilli tofu|10.5
+m|Satay chicken|10.9
+m|Sweet and sour chicken|10.9
+m|Sweet potato tempura curry|9.5
+m|Three cup chicken|10.9
+m|Teriyaki chicken rice bowl|10.9
+m|Chicken chow mein|9.3
+m|Chicken fried rice|8.9
+m|Chicken satay noodles|9.3
+m|Vegetable stir fry noodles|8.1
+d|Salt and chilli chips|5.9
+d|Egg fried rice|4.3
+d|Steamed rice|4.3
+d|Mixed salad bowl|7.9
+d|Curry sauce|1.5

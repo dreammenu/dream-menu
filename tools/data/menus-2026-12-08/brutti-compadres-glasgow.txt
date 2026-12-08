@@ -1,0 +1,13 @@
+#url https://www.brutticompadres.com/
+s|Turkey meatballs|8.2
+s|Rabo de toro (braised oxtail)|7.95
+s|Scallop, chorizo and black pudding|9.95
+s|Manchego and quince|7.25
+s|Tempeh baharat (spiced tempeh)|9.95
+s|Monkfish hawayij skewers (spiced monkfish)|9.95
+s|Olive bread and marinated olives, feta|5.95
+m|Seafood paella, scallops, calamari, prawns|8.95
+m|Guiso de marisco (seafood stew)|9.95
+d|Shredded sprouts|5.95
+p|Walnut baklava|2.5
+p|Baklava with pistachio ice cream|4

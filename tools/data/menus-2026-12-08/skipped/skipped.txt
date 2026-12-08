@@ -1,0 +1,175 @@
+crabshakk-finnieston-x|Crabshakk Finnieston|menu PDF on own site refused (client error)
+gloriosa-x|Gloriosa|own site URL blocked (permission not granted)
+the-clarence-glasgow-x|The Clarence Glasgow|menu PDF redirects to squarespace CDN, fetch blocked
+la-bodega-x|La Bodega|own site is JS ordering page, no menu text
+outlier-x|OUTLIER|no own website (Instagram only)
+ting-thai-caravan-glasgow|Ting Thai Caravan|own menu page image-only; Byres Road page blocked
+eight-coffee-co-x|Eight Coffee Co|no own website, drinks-led cafe
+devil-of-brooklyn-x|Devil of Brooklyn|cocktail bar, no food menu on own site
+pakistani-street-food-pollokshields-x|Pakistani Street Food Pollokshields|own site robots.txt unreachable
+mrs-falafel-x|Mrs Falafel|no own website (delivery listings only)
+station-kitchen-glasgow|Station Kitchen|no own website
+rafa-s-glasgow|Rafa's|no own website
+cuvee-glasgow-x|Cuvee Glasgow|own site lists no dishes or prices
+joia-italian-restaurant-and-bar-x|Joia Italian Restaurant and Bar|own site not found in search
+mini-grill-steakhouse-glasgow-x|Mini Grill Steakhouse|own menus page failed (client error)
+roasters-paisley|Roasters|no own website found
+caprese-don-costanzo-x|Caprese Don Costanzo|only own menu found is ~15 years old
+oban-seafood-hut-glasgow|Oban Seafood Hut|no own website
+big-slope-x|Big Slope|no own website found
+chinatown-restaurant-glasgow-x|Chinatown Restaurant Glasgow|own site has no menu prices or dish list
+henrys-cafe-bar-restaurant-x|Henry's cafe bar restaurant|no own website (social only)
+mactassos-x|MacTassos|not searched: web search budget exhausted
+namak-mandi-x|Namak Mandi|not searched: web search budget exhausted
+salandini-s-x|Salandini's|not searched: web search budget exhausted
+the-iron-duke-glasgow|The Iron Duke|not searched: web search budget exhausted
+trust-by-modou-x|Trust by Modou|not searched: web search budget exhausted
+kahawa-mzuri-specialty-coffee-x|Kahawa Mzuri Specialty Coffee|not searched: web search budget exhausted
+pure-sweet-x|Pure Sweet|not searched: web search budget exhausted
+big-counter-x|Big Counter|no own website menu (changing menu posted on Instagram only)
+suissi-vegan-kitchen-x|Suissi Vegan Kitchen|own site has no readable menu
+paesano-pizza-west-end-x|Paesano Pizza West End|own site lists only 4 specials, full menu not published
+west-side-tavern-x|West Side Tavern|image-only menu
+oro-x|ORO|own Square site renders no readable menu text
+bar-vini-x|Bar Vini|no own website found
+pad-taye-hamilton-x|Pad T'aye Hamilton|no own website found
+the-malletsheugh-x|The Malletsheugh|own menu page has no readable items (JS/image)
+finsbay-flatiron-glasgow|Finsbay Flatiron|no own website found
+the-anchor-line-x|The Anchor Line|call cap reached; a la carte PDF at https://www.theanchorline.co.uk/s/AL-A3-ALC-MENU-AW2026-Web-Copy.pdf
+ssamm-korean-bbq-x|Ssamm Korean BBQ|menu page https://ssamm.uk/glasgow blocked (permission not granted)
+sylvan-x|Sylvan|daily changing menu, not readable on own site
+kaf-glasgow|Kaf|no own website menu found
+panang-x|Panang|call cap reached; a la carte PDF at https://www.panang.co.uk/s/PG-A3-Placemat-SS26.pdf
+eusebi-deli-x|Eusebi Deli|dinner menu PDF is image-only (no text)
+monster-munchies-x|Monster Munchies|market stall, no own website
+yianni-s-x|Yianni's|no own website found
+meze-meze-x|Meze Meze|own menu PDF (mezemezeglasgow.co.uk aug-2025) stuck in redirect loop; ordering site has no prices
+boteco-do-brasil-x|Boteco Do Brasil|no own website found
+choux-x|Choux|no own website menu found (patisserie, Choux and Brew)
+epicures-x|Epicures|no current own-site menu found (only 2023 brunch PDF)
+meat-joint-scottish-steakhouse-x|Meat Joint Scottish Steakhouse|call cap reached; a la carte PDF at https://meatjointglasgow.com/wp-content/uploads/2016/12/mjALC2026-1.pdf
+salt-hamilton-x|Salt|not searched: shared web search budget exhausted
+the-jolly-tamil-x|The Jolly Tamil|not searched: shared web search budget exhausted
+vietfresh-restaurant-x|Vietfresh Restaurant|not searched: shared web search budget exhausted
+loch-fyne-oyster-bar-glasgow|Loch Fyne Oyster Bar|not searched: shared web search budget exhausted
+roots-and-fruits-glasgow|Roots and Fruits|not searched: shared web search budget exhausted
+st-luke-s-glasgow|St Luke's|own site https://www.stlukesglasgow.com/ blocked (permission not granted); only 2015 PDFs found
+corner-shop-x|Corner Shop|own site shows only Instagram captions, no menu or prices
+fallachan-kitchen-x|Fallachan Kitchen|single tasting menu only, no dish list on own site
+smokey-trotters-kitchen-x|Smokey Trotters Kitchen|no own website menu found (listings only)
+kelvingrove-cafe-x|Kelvingrove Café|own site menu is image-only
+errol-s-hot-pizza-glasgow|Errol's Hot Pizza|no own website found (third-party listings only)
+ottoman-coffeehouse-x|Ottoman Coffeehouse|only Toast online ordering, no own website menu
+heytea-byres-road-x|HEYTEA (Byres Road)|drinks only, no food menu
+the-big-taquero-x|The Big Taquero|site unreachable (robots error), no other own menu
+anxious-pete-s-x|Anxious Pete's|no own website found
+koko-house-x|Koko House|no own website found (third-party listings only)
+piatto-glasgow|Piatto|no own website found (delivery listings only)
+the-duke-s-umbrella-x|The Duke's Umbrella|own site menu not found in search
+haylynn-canteen-x|Haylynn Canteen|own site has only placeholder pop-up shop items, no menu
+bloc-x|Bloc+|no own website menu found
+falafel-to-go-x|Falafel To Go|no own website (third-party pages only; menu is 2 items)
+turkiye-efes-restaurant-x|Turkiye EFES Restaurant|own site menu is image-only
+sunny-acre-x|Sunny Acre|no own website; chalkboard menu
+the-corset-club-x|The Corset Club|no own food menu found (pizza brought in from Nonna Said)
+cottonrake-cafe-x|Cottonrake Cafe|no own website menu found in search
+313-detroit-pizza-x|313 DETROIT PIZZA|own site pages empty or erroring
+colpi-x|Colpi|ice cream shop, flavour list only, no dish menu
+il-pastaio-by-otello-glasgow|Il Pastaio by Otello|own site blocked by robots.txt
+mharsanta-scottish-restaurant-bar-x|Mharsanta|menu page fetch refused (permission prompt timed out)
+sandro-s-glasgow|Sandro's|menu PDF on flipdish CDN refused (permission prompt timed out)
+the-noble-glasgow|The Noble|not searched: shared web search budget used up
+white-cart-chip-shop-glasgow|White Cart Chip Shop|not searched: shared web search budget used up
+malo-glasgow|Malo|not searched: shared web search budget used up
+stereo-glasgow|Stereo|not searched: shared web search budget used up
+porter-rye-x|Porter & Rye|own menu page porterandrye.com/menus.php fetch refused (permission)
+celino-s-partick-x|Celino's Partick|a la carte PDF is image-only (no text)
+the-caravan-shop-x|The Caravan Shop|menu PDF redirects to squarespace CDN, fetch refused (permission)
+dumpling-monkey-x|Dumpling Monkey|no own website (Facebook only)
+table-twenty-eight-x|Table Twenty Eight|own site table28.co.uk fetch refused (permission)
+cail-bruich-x|Cail Bruich|tasting menu only, no a la carte dishes on own site
+maison-by-glaschu-x|Maison by Glaschu|own menus page names only 3 dishes, no prices (menu likely image/PDF)
+la-masa-x|La Masa|no own website menu found
+frank-s-pizzeria-x|Frank's Pizzeria|no own website menu found
+beirut-star-x|Beirut Star|own ordering site blocked (robots disallowed)
+the-italian-kitchen-x|The Italian Kitchen|a la carte is a PDF on own site, not readable within call budget
+fook-mei-x|Fook Mei|no own website menu found
+bamboleo-x|Bamboléo|own site bamboleoglasgow.co.uk returned client error
+the-anchor-at-the-abbey-paisley|The Anchor at the Abbey|no own website menu found
+pickled-ginger-x|Pickled Ginger|own site menus page has no dishes/prices; site is Finnieston branch, no Gordon St menu
+the-pakora-bar-x|The Pakora Bar|not searched: shared web search budget exhausted
+yummy-roast-glasgow-x|Yummy Roast Glasgow|not searched: shared web search budget exhausted
+dakota-glasgow-glasgow|Dakota Glasgow|not searched: shared web search budget exhausted
+sword-sushi-x|Sword Sushi|not searched: shared web search budget exhausted
+alston-bar-beef-x|Alston Bar & Beef|not searched: shared web search budget exhausted
+cafe-andaluz-glasgow|Cafe Andaluz, St Vincent Place|not searched: shared web search budget exhausted
+crazy-wok-x|Crazy Wok|not searched: shared web search budget exhausted
+gamba-x|Gamba|not searched: shared web search budget exhausted
+kochchi-glasgow-x|KOCHCHI Glasgow|not searched: shared web search budget exhausted
+momo-hub-mother-nepal-x|Momo Hub Mother Nepal|not searched: shared web search budget exhausted
+rickshaw-co-x|Rickshaw & Co|not searched: shared web search budget exhausted
+sprigg-x|Sprigg|not searched: shared web search budget exhausted
+the-riverside-1901-x|The Riverside 1901|not searched: shared web search budget exhausted
+bothy-glasgow-x|Bothy Glasgow|not searched: shared web search budget exhausted
+peacock-s-ice-cream-x|Peacock's Ice Cream|not searched: shared web search budget exhausted
+the-finnieston-x|The Finnieston|not searched: shared web search budget exhausted
+celentano-s-x|Celentano's|menu PDF fetch failed (client error); moved to Arthouse Hotel, no current menu found
+brett-x|Brett|own site fetch refused (permission prompt timed out); now set-price menu
+the-loveable-rogue-x|The Loveable Rogue|menu is a PDF on squarespace CDN, redirect fetch refused (permission)
+ho-lee-fook-x|Ho Lee Fook|no own website menu found
+little-hoi-an-x|Little Hoi An|only Wix site found is a different restaurant (Australia); no own menu
+mono-x|Mono|no own website menu found in search
+malaga-tapas-bearsden-x|Malaga Tapas Bearsden|no own website menu found (only aggregator listings)
+qasba-glasgow|Qasba|no own website; daily-changing menu
+the-locale-x|The Locale|food menu is image-only
+henry-healy-mitchell-street-x|Henry Healy Mitchell Street|no own website (cash-only takeaway cafe)
+leopardo-pizza-x|Leopardo Pizza|own menu page fetch refused (permission)
+the-butchershop-x|The Butchershop|menu PDF redirects to squarespace CDN, fetch refused (permission)
+banca-di-roma-x|Banca Di Roma|a la carte PDF has no readable text (image-only)
+the-ben-nevis-x|The Ben Nevis|whisky pub, no food menu on own website
+pica-luna-pizza-small-plates-x|Pica Luna Pizza & Small Plates|own website has no menu content
+the-parlour-x|The Parlour|own website fetch refused (permission)
+zhima-x|Zhima|a la carte PDF redirects to squarespace CDN (fetches there refused this session)
+himalayan-dine-glasgow|Himalayan Dine|not attempted: shared web search budget used up
+thundercat-pub-diner-x|Thundercat Pub + Diner|not attempted: shared web search budget used up
+basta-glasgow|Basta|not attempted: shared web search budget used up
+cardosi-s-x|Cardosi's|not attempted: shared web search budget used up
+curious-liquids-x|Curious Liquids|not attempted: shared web search budget used up
+glaschu-restaurant-bar-x|Glaschu Restaurant & Bar|not attempted: shared web search budget used up
+kinara-glasgow|Kinara|not attempted: shared web search budget used up
+mondo-coatbridge|Mondo|not attempted: shared web search budget used up
+riva-x|Riva|not attempted: shared web search budget used up
+sub-rosa-pizza-x|Sub Rosa Pizza|not attempted: shared web search budget used up
+toast-tea-x|Toast Tea|not attempted: shared web search budget used up
+dunya-restaurant-glasgow-x|Dunya Restaurant Glasgow|not attempted: shared web search budget used up
+pepe-s-x|Pepe's|not attempted: shared web search budget used up
+tiffney-s-steak-house-edinburgh|Tiffney's Steak House|not attempted: shared web search budget used up
+the-spanish-butcher-glasgow-x|The Spanish Butcher Glasgow|own site menu not in search results (only festive/set PDFs)
+gost-bar-restaurant-x|Gōst Bar & Restaurant|own site fetch refused (permission prompt)
+el-jefes-x|El Jefe's|food menu PDF fetch refused (permission prompt)
+battlefield-rest-x|Battlefield Rest|own site not in search results
+amore-ristorante-e-pizzeria-x|Amore Ristorante e Pizzeria|a la carte menu is image-only
+unalome-by-graeme-cheevers-x|UNALOME by Graeme Cheevers|menu PDF redirects to Squarespace CDN, fetch refused
+loon-fung-cantonese-restaurant-x|Loon Fung Cantonese Restaurant|own site error (client_error)
+nippon-kitchen-glasgow|Nippon Kitchen|menu PDF http/https redirect loop
+daddy-marmalades-x|Daddy Marmalades|no own website menu found (cocktail bar listings only)
+noodles-and-dumplings-x|Noodles and Dumplings|no own website found
+cafe-andaluz-x|Cafe Andaluz, West End|own site error (client_error)
+chaakoo-bombay-cafe-x|Chaakoo Bombay Cafe|own website menu not in search results
+the-merchant-steakhouse-glasgow|The Merchant Steakhouse|own site error (client_error); a la carte not found
+barolo-italian-bar-kitchen-x|Barolo Italian Bar & Kitchen|own website not in search results
+il-pavone-x|Il Pavone|a la carte menu is image-only
+little-vietnam-restaurant-x|Little Vietnam Restaurant|own website menu not in search results
+burnfield-bakery-x|Burnfield Bakery|no own website menu (daily bakes, no menu)
+mosob-bar-restaurant-x|Mosob Bar & Restaurant|no own website (mosob.com is a different Mosob, not Glasgow)
+bibis-restaurant-x|Bibis Restaurant|own website not in search results
+china-sea-restaurant-x|China Sea Restaurant|own site http/https redirect loop
+damasqino-restaurant-cafe-x|Damasqino Restaurant & Cafe|own site error (client_error)
+happy-meal-polish-cafe-glasgow|Happy Meal (Polish cafe)|no own website menu in search results
+naked-soup-glasgow|Naked Soup|not attempted: web search budget used up
+rude-cookies-x|Rude Cookies|not attempted: web search budget used up
+the-burnside-hotel-x|The Burnside Hotel|not attempted: web search budget used up
+top-cut-glasgow|Top Cut|not attempted: web search budget used up
+eighty-eight-glasgow|Eighty Eight|not attempted: web search budget used up
+piada-x|Piada|not attempted: web search budget used up
+chinaskis-x|Chinaskis|not attempted: web search budget used up

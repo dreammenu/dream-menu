@@ -207,3 +207,11 @@ Read from each venue's own site or its own PDF, as before. Dishes were mapped wi
 - Tried and not read this round: Dulse (site error), Heron and Stockbridge Eating House (no dishes on the site), Café Andaluz, Panang and Spanish Butcher
   (Squarespace PDFs the fetch tool cannot follow), Eusebi Deli (PDF with no text), Mister Singh's India (PDF refused), The Merchant Steakhouse
   (only the steak list readable), Stravaigin and Sylvan (no readable menu text), and several venues whose own site could not be found.
+
+# Third round, 8 December 2026 (helpers)
+
+Six helper agents worked through the 228 Glasgow venues guests name at least twice: 53 menus written, 47 used after review (100 in the audit).
+Left out: two bakeries (shop listings, not menus), and menus older than 2024 (La Vita Byres Road 2021, La Vita Spuntini 2022, The McMillan 2022 partial, Aroma 2019).
+Some menus are takeaway or festive editions where that was the only food menu online (Mister Singh's, Kelp). Skipped venues and reasons:
+tools/data/menus-2026-12-08/skipped/skipped.txt. About 54 venues were not searched because the shared web search allowance ran out; retry them first.
+Squarespace-hosted PDFs (static1.squarespace.com) were refused by the fetch tool; allowing that host would recover several venues.

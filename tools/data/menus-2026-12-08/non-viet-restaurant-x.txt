@@ -1,0 +1,27 @@
+#url https://nonviet.co.uk/takeaway-sauchiehall-1
+s|Prawn crackers|3
+s|Sesame seed crackers|3.2
+s|Summer rolls|8.75
+s|Crispy spring rolls|8.75
+s|Vietnamese fried fish cakes|8.95
+s|Crispy wok fried prawn|10.75
+s|Mango salad|8.45
+s|Indochine beef salad|10.5
+s|Salt & pepper tofu, squid or king prawn|9.75
+m|Pho noodle soup|13.95
+m|Hue spicy noodle soup|13.95
+m|Lemongrass & chilli stir fry|13.95
+m|Stir fried flat rice noodles|13.95
+m|Stir fry with vegetables|13.95
+m|Coconut curry|13.95
+m|Stir fried tilapia fish|16.95
+m|Stewed beef brisket|15.9
+m|Caramelised tofu & aubergine|15.95
+m|Caramelised pork belly & egg|15.95
+d|Stir fried pak choi & garlic|8.75
+d|Jasmine steamed rice|3.5
+d|Egg fried rice|4.25
+d|Vermicelli noodles|3.5
+p|Fried ice cream|6.25
+p|Mango spring rolls, mango sauce|5.5
+p|Jackfruit ice cream|5.75

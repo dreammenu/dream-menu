@@ -1,0 +1,20 @@
+#url https://thepotstill.co.uk/food
+m|Scotch pie|3.5
+m|Steak pie|4.5
+m|Pot Still pie (haggis, lorne sausage, black pudding)|4.5
+m|Haggis, neeps and tatties pie|4.5
+m|Haggis, neeps and tatties vegan pie|4.5
+m|Mince and tatties gluten-free pie|4.5
+m|Mince and tatties pie|4.5
+s|Soup|4.5
+m|Haggis, cheese and caramelised onion toastie|4.5
+m|Pesto chicken, mozzarella and tomato toastie|4.5
+m|Mac and cheese toastie|4.5
+m|Sausage and onion toastie|4.5
+m|BBQ chicken melt toastie|4.5
+m|Cheesy beano toastie|4.5
+m|Pot Still toastie|5.5
+d|Potato wedges|2.5
+d|Spicy potato wedges|3
+s|Crisps|1
+s|Nuts|1

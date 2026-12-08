@@ -1,0 +1,10 @@
+#url https://www.cameronhouse.co.uk/dine-drink/restaurants-bars/loma/
+s|Loch Fyne langoustines, tomatoes, XO sauce|
+s|Grilled Orkney scallops, carrot and ginger, yuzu kosho butter|
+s|Roasted veal sweetbread, baby gem, new season garlic|
+m|Ayrshire lamb cutlet and neck fillet, asparagus, peas, Jersey Royals|
+m|Sirloin of Black Angus beef, morel, white asparagus, bone marrow|
+m|Fillet of wild sea bass, lobster Koshihikari rice|
+p|Jasmine tea and English strawberries, rose sorbet|
+p|Michel Cluizel dark chocolate, whisky caramel|
+p|Farmhouse cheeses from the trolley|20

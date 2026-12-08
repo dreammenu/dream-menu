@@ -1,0 +1,91 @@
+#url https://dimsum-glasgow.com/wp-content/uploads/2026/03/DIM-SUM-2026-A-LA-CARTE-MENU-COVERS.pdf
+s|Crispy rolls with chicken|7.5
+s|Crispy rolls with prawns|7.5
+s|Crispy rolls with duck|7.5
+s|Crispy calamari|7.5
+s|Stornoway black pudding wontons with scallops|7.5
+s|Fried king prawn dumplings|7.5
+s|Crispy wonton wrapped prawns|7.5
+s|Crispy golden prawns, spicy Thai sauce|8.5
+s|Grilled pork dumplings, Chinese vinegar|14.5
+s|Steamed dim sum platter for 2|22.5
+s|Fried dim sum platter for 2|22.5
+s|Chicken satay buns|7.5
+s|Char siu buns (BBQ pork)|7.5
+s|Chicken and king prawn siu mai|7.5
+s|Xiao long bao (Shanghai pork soup dumplings)|7.5
+s|Har gow (spinach and king prawn dumplings)|7.5
+s|Beef and ginger dumplings|7.5
+s|Prawn and sweetcorn dumplings|7.5
+s|Chicken and king prawn leek dumplings|7.5
+s|Beef sticky rice parcels|7.5
+s|Prawn and chive dumplings|7.5
+s|Satay beef dumplings|7.5
+s|Thai beef dumplings|7.5
+s|Vegetable dumplings with saffron|7.5
+s|Spare ribs in black bean sauce|7.5
+s|Kung po seabass dumplings|7.5
+s|Haggis curry dumplings|7.5
+s|Squid ink and cuttlefish tobiko dumplings|9.5
+s|Crispy aromatic duck (quarter)|20
+s|Salt and chilli spare ribs|7.4
+s|Peking style spare ribs|7.4
+s|Salt and chilli chicken wings|7.4
+s|Honey pork ribs|7.4
+s|Salt and chilli chicken|6.7
+s|Vegetable spring rolls|7
+s|Sesame prawn toast|6.4
+s|Chicken satay skewers|7.4
+s|Salt and chilli squid|7.4
+s|Salt and chilli tofu|7
+s|Yuk sung (pork lettuce wraps)|10.5
+s|Salt and chilli stuffed jalapenos with prawns|10.5
+s|Seafood soup|7
+s|Hot and sour soup|6.5
+s|Chicken sweetcorn soup|6
+s|Wonton soup|6
+s|Tom yum soup|6.5
+m|Steamed seabass, ginger and spring onion|21.95
+m|Thai sweet chilli seabass|21.95
+m|Sliced seabass in hot Sichuan oil|23.95
+m|Sliced beef in hot Sichuan oil|21.95
+m|Xinjiang cumin lamb ribs|20.5
+m|Lamb with cumin and coriander|18.5
+m|Stuffed aubergine with prawns, warm soy|19.5
+m|Dry fried chicken, Sichuan peppercorn and chilli|16.5
+m|Hunan style beef brisket|18.5
+m|Black pepper lamb ribs|20.5
+m|Sweet and sour king prawn balls|17.5
+m|Sweet and sour chicken balls|15.5
+m|Sweet and sour pork|15.5
+m|Chicken in lemon sauce|15.5
+m|Crispy shredded beef|15.5
+m|Salt and chilli pork chops|16.5
+m|Shredded pork in Peking sauce with pancakes|16.5
+m|Mapo tofu with pork mince|15.5
+m|Chicken curry|15.5
+m|Chicken Thai red curry|17
+m|Squid with ginger and spring onion|18.5
+m|Salt and chilli scallops|22.5
+m|King prawns, salt and chilli|17
+m|Sizzling seafood skillet, chilli black bean|25.5
+m|Chicken satay|16.5
+m|Duck in orange sauce|17.5
+m|Mixed seafood soup noodles|20.5
+m|Beef brisket ho fan soup noodles|19.5
+m|Wonton soup noodles|19.5
+m|Wok fried beef ho fan|16.2
+m|Singapore rice noodles|16.2
+m|Chicken chow mein|14.2
+m|Yangzhou fried rice|15.2
+m|Century egg congee with pork|13.2
+d|Broccoli stems with garlic|14.5
+d|Pak choi with garlic|15
+d|Stir fried mixed vegetables|13.5
+d|Braised aubergine in sweet soy|13.5
+d|Soft noodles (side)|4
+d|Egg fried rice|4
+d|Steamed jasmine rice|3.5
+d|Chips|5
+d|Salt and chilli chips|5
+d|Wok fried beansprouts|5

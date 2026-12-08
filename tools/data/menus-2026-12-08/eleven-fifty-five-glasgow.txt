@@ -1,0 +1,26 @@
+#url https://www.bistroelevenfiftyfive.com/menu?menu=dinner-menu
+d|Milk bread and butter|5
+d|Wheaten bread and butter|5
+s|Pork croquette, pickled vegetables, herb mayo|6
+s|Oysters, plain or house hot sauce (each)|4
+s|Vietnamese oysters (each)|5
+s|Beef tartare, caramelised bone marrow, sourdough crisps|15.5
+s|Heritage beetroot and radish, almond cream|13
+s|Citrus wild halibut, cherry tomatoes, horseradish ice cream|14.5
+s|Leek vinaigrette, Isle of Mull Royale, chicory|12.5
+s|Hand-dived Orkney scallop, white pudding, pancetta sauce|16.5
+s|Seared bluefin tuna, heritage tomatoes, horseradish ice cream|16
+m|Wild sea bass, mixed grains, langoustine sauce|42
+m|Herb gnocchi, mixed mushrooms, cavolo nero, Mull cheddar sauce|27
+m|Cairngorm red deer, rosti potato, roast salsify|38
+m|Himalayan salt-aged ribeye, Madeira sauce or Cafe de Paris butter|41
+m|Whole John Dory, new potatoes, chicken and green peppercorn sauce|37
+m|Salt-aged club steak 500g|85
+d|New potatoes|7
+d|Heritage tomato salad|7.5
+d|Courgette with herb gremolata|7.5
+p|Chocolate bar, praline, caramel, Guinness ice cream|15
+p|Wee Knob buttermilk mousse, sea buckthorn, sesame tuile|12
+p|Sticky toffee madeleines, chocolate ice cream|12
+p|Honey cake, apple, creme anglaise, walnuts|12
+p|George Mewes cheeses x3|18

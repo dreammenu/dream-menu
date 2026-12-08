@@ -1,0 +1,29 @@
+#url https://ichiban.co.uk/a-la-carte
+s|Ebi tempura (prawn tempura)|
+s|Yasai tempura (vegetable tempura)|
+s|Salmon teriyaki|
+s|Kushiyaki (teriyaki skewers)|
+s|Gyoza (dumplings)|
+s|Ebi fry (breaded prawns)|
+s|Tonkatsu (pork cutlet)|
+s|Korroke (croquettes)|
+s|Agedashi tofu|
+s|Gyuniku maki (sirloin steak rolls)|
+s|Chashu (braised pork)|
+s|Edamame|
+m|Noodles in hot broth (ramen, udon or soba)|
+m|Yakisoba (wok-fried noodles)|
+m|Yaki udon (wok-fried thick noodles)|
+m|Chahan (Japanese fried rice)|11.9
+m|Japanese curry|
+m|Donburi (rice bowl)|
+m|Bento box|
+m|Nigiri sushi|
+m|Maki sushi rolls|
+m|Inari (tofu pocket sushi)|
+d|Steamed rice|
+d|Egg fried rice|
+d|Wok-fried noodles|
+d|Mixed vegetables|
+d|Chips|
+d|Miso soup|

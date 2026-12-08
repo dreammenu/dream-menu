@@ -1,0 +1,12 @@
+#url https://thedelphine.com/menus/
+s|Monkfish tacos, salsa, crisp slaw|
+s|Jamon croquettes, Manchego|
+s|Halloumi fries, chipotle mayo|
+s|Fried calamari, chipotle mayo|
+s|Smoked haddock fishcake, poached egg, mustard cream|
+m|Vietnamese mango and noodle salad, peanuts, lime|
+m|Smash burger, aged cheddar, pickles|
+m|Seafood linguine, prawns, mussels, salmon, squid|
+m|Fillet tail stroganoff, brandy, tarragon cream|
+p|Sticky toffee pudding, vanilla gelato|
+p|Pornstar cheesecake, mango and passionfruit|

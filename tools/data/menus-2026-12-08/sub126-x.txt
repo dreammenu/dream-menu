@@ -1,0 +1,18 @@
+#url https://sub126.com/__l5e/assets-v1/eddf11fd-06cd-4bf4-beea-681f2a5e7e23/sub126-west-regent-menu.pdf
+m|Cold cuts sub (salami, prosciutto cotto, mortadella, mozzarella)|9.5
+m|Cold cuts II sub (spicy salami, prosciutto cotto, Calabrian chilli mayo)|9.5
+m|Spicy salami sub, cheddar, hot honey, harissa butter|9
+m|Spicy salami II sub, ricotta, roasted peppers, hot honey|9
+m|Mortadella sub, burrata, pesto|9.5
+m|Porchetta sub, parmesan, salsa verde|8.5
+m|Chicken BLT sub|9
+m|Chicken Caesar sub|9.5
+m|Meatball parm sub|8.5
+m|Tuna sub|8
+m|Caprese sub (mozzarella, tomato, pesto mayo)|8.5
+m|Roast aubergine sub, romesco|8
+m|Braised beef shortrib sub|14
+m|Chicken Caesar salad box|8.5
+m|Caprese salad box|7
+m|Tuna salad box|7
+m|Burrata salad box|8.5

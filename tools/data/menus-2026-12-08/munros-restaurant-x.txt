@@ -1,0 +1,54 @@
+#url https://munrosrestaurant.com/our-menus/
+s|Chicken liver pate, oatcakes, apple chutney|
+s|Lentil soup|
+s|Garlic mushrooms, Orkney cheddar sauce|
+s|Salt and chilli chicken or cauliflower|
+s|Haggis bon bons, whisky sauce|
+s|West coast mussels|
+s|Potato terrine|
+s|Spicy king prawns|
+s|Cullen skink|
+s|Wild mushroom and spinach crostini|
+s|Pulled lamb shoulder croquettes|
+m|Steak and sausage pie|
+m|Chicken and leek pie|
+m|Fish and chips|
+m|Munros parmigiana|
+m|Bangers and mash|
+m|Bacon cheeseburger|
+m|Highlander chicken burger|
+m|Fiesta chicken burger|
+m|Munros burger, brisket and haggis|
+m|Veggie burger|
+m|Butternut squash and wild mushroom Wellington|
+m|Munros mac and cheese|
+m|Stornoway black pudding mac and cheese|
+m|Balmoral chicken (haggis-stuffed chicken)|
+m|Featherblade of beef|
+m|Smoked haddock mornay|
+m|Seabass|
+m|Crisp pork belly|
+m|Chicken supreme|
+m|Fish pie|
+m|Short rib of beef pie|
+m|Shepherds pie|
+m|Rib-eye steak|
+m|Fillet steak|
+p|Sticky toffee pudding|
+p|Cheesecake of the day|
+p|Chocolate brownie|
+p|Apple and wild berry crumble|
+p|Strawberry sundae|
+p|Shortbread sundae|
+p|Brownie sundae|
+p|Sticky toffee sundae|
+d|Homemade bread and butter|4
+d|Macaroni cheese|5.5
+d|Yorkies and gravy|4.5
+d|Handcut chips|4.5
+d|Fries|4
+d|Mixed vegetables|4.5
+d|Mixed salad|4
+d|Cauliflower cheese|5.5
+d|Onion rings|4.5
+d|Garlic bread|4.5

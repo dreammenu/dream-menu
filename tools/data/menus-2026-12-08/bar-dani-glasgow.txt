@@ -1,0 +1,17 @@
+#url https://www.bardaniglasgow.com/
+s|Perello olives|5
+s|Gilda (anchovy, olive and pepper skewer)|4
+s|Tortilla (Spanish potato omelette)|7
+s|Aioli|8
+s|Sobrasada toast, guindilla pepper, hot honey (cured sausage spread)|8
+s|Bifana (pork sandwich)|7
+s|Tomato salad|8
+s|Smoked white bean, charred greens, Idiazabal cheese|7.5
+s|Clams and txistorra (Basque sausage)|14
+s|Ganbara-style mushrooms|12
+s|Lamb belly skewer, guindilla pepper|8
+m|Dani burger|9
+m|Bavette steak, frites, Dani sauce|18
+p|Chocolate mousse|8
+p|Basque cheesecake|7
+p|Ice cream|6.5

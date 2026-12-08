@@ -1,0 +1,14 @@
+#url https://chateaux-restaurant.co.uk/all-menus/a-la-carte/
+m|Chateaubriand 500g|
+m|Prime beef club steak 400g|
+m|Porterhouse 1.2kg|
+m|Tomahawk steak|
+m|Ribeye steak|
+m|Flat iron steak|
+m|Hasselback courgette, broad bean hummus|
+d|Sticky beef mac n cheese|7
+d|Hand cut chips, malt vinegar|4.5
+d|Confit baby potatoes, garlic aioli|5.5
+d|Beef dripping carrots, tarragon pesto|6
+d|Truffled cauliflower cheese|7
+d|Tobacco onions|4.5

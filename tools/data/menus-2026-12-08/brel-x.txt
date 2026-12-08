@@ -1,0 +1,37 @@
+#url https://www.brelbar.com/menu
+s|Gordal picante olives|5.5
+s|Focaccia|6
+s|French onion soup|9.5
+s|Breaded brie|9
+s|Fried squid|12
+s|Garlic & chilli prawns|12
+s|Chicken skewers|12
+m|Poutine, mozzarella, beef gravy|11
+m|Poutine, peppercorn & steak|16
+m|Truffle poutine|11
+m|Manchego poutine|12
+s|Raclette for 2|47.5
+s|Cheese fondue for 2|47.5
+m|Scottish steamed mussels, frites|23
+m|Steak frites|32.5
+m|Chicken schnitzel|19.75
+m|Chorizo chicken schnitzel|19.75
+m|Prawn linguine|22
+m|Caesar salad|13.5
+m|Haddock crêpe|15
+m|Chicken & avocado crêpe|14
+m|Brel macaroni cheese|14.75
+m|Beef burger|18
+m|Chicken burger|18
+m|French dip sandwich|19
+d|Frites|6
+d|Mini macaroni|6
+d|Belgian beer battered onion rings|5.25
+d|Chilli & lemon tenderstem broccoli|5.75
+d|Raclette potatoes|9
+d|Garden salad|5.25
+p|Waffle fingers|9.5
+p|S'mores|10.5
+p|S'mores skillet|10
+p|Chocolate fondue|19.5
+p|Raspberry crème brûlée|9

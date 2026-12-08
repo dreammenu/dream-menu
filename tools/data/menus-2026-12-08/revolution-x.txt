@@ -1,0 +1,41 @@
+#url https://www.revolution-bars.co.uk/bar/glasgow-mitchell-street/menus/food-menu/
+s|Corn ribs, habanero mayo|6.75
+s|Cheesy garlic bread|6.25
+s|Flatbread and dips|6.75
+s|Calamari, garlic mayo|7
+s|Harissa chicken skewers|7.5
+s|Halloumi fries|7.25
+s|Cauli wings (fried cauliflower)|6.5
+s|Rev's buttermilk fried chicken|7.75
+s|Sharing loaded nachos|7.25
+m|Fried chicken wrap|11.5
+m|Fish finger butty|11.5
+m|Chicken parm|12
+m|Halloumi parm|12
+m|Steak focaccia|13.5
+m|The OG double smash burger|14
+m|Cheesy Baconator burger|15.5
+m|Truffle Maker burger|15.5
+m|BBQ bacon burger|16.5
+m|Winner Winner fried chicken burger|14
+m|K-Pop burger|15.5
+m|Cauliflower kebab flatbread|14
+m|Chicken kebab flatbread|14
+m|Steak frites|19
+m|Fish and chips|15
+m|Mac'n'cheese|12
+m|Nourish bowl|11
+m|Buddha bowl|11
+m|BBQ Bird pizza|14
+m|Heatwave pizza|14
+m|Truff Love pizza (truffle)|12
+m|Pep Talk pizza (double pepperoni)|12
+m|Kick Ass Marg pizza (margherita)|9.5
+d|Fries|3.5
+d|Onion rings|3.5
+d|Mac'n'cheese side|4.5
+d|Garlic bread|4.75
+d|House salad|3.5
+p|Chocolate brownie|5.5
+p|Salted caramel chouxnut|5
+p|Vanilla ice cream|4

@@ -1,0 +1,39 @@
+#url https://cocktailsandsteaks.co.uk/wp-content/uploads/2026/12/Cocktail-Steak-A-La-Carte-Dec-26.pdf
+s|Soup of the day|7.95
+s|Haggis bon bons, pepper sauce|10.95
+s|Cumbrae oysters x6|21
+s|Scottish smoked salmon, pickled beetroot|12.5
+s|Chicken liver parfait, sourdough|10.5
+s|Scallops, black pudding, crispy bacon|18
+s|Baked Camembert for two, hot honey|13.5
+s|Warm ciabatta, olive oil, butter|6.5
+s|Mixed olives|5
+s|Pigs in blankets, hot honey|8
+m|Butchers burger, Monterey Jack|20
+m|Surf and turf, 8oz fillet|42
+m|Surf and turf, 10oz ribeye|40
+m|Feather blade of beef, garlic mash, red wine jus|28
+m|Butternut squash and sage ravioli|18.5
+m|Pan-roasted sea bass, saffron cream sauce|27
+m|Ballotine of turkey, Parma ham|25
+m|Chateaubriand (per 100g)|15.5
+m|Tomahawk steak (per 100g)|11
+m|8oz flat iron steak|28
+m|10oz sirloin steak|39
+m|10oz ribeye steak|40
+m|8oz fillet steak|42
+m|17oz T-bone steak|55
+d|Hand-cut chips|5.5
+d|Skinny fries|5.5
+d|Roast garlic mash|5.5
+d|Honey-glazed carrots|6.5
+d|Garlic mushrooms|6.5
+d|Onion rings|6.5
+d|Chilli and garlic tenderstem broccoli|6.5
+d|Seasonal mixed vegetables|6.5
+d|Chilli garlic king prawns|10
+d|Crispy sprouts, pancetta, chestnuts|6.5
+d|Truffle and parmesan dauphinoise|6.5
+d|Mac and cheese, smoked bacon|7.5
+d|Red cabbage and apple|6.5
+d|Peppercorn sauce|3.5

@@ -1,0 +1,27 @@
+#url https://twofatladiesrestaurant.com/buttery/wp-content/uploads/2025/10/Buttery-A-La-Carte-Xmas-2025-DRAFT-V3.pdf
+s|Gordal olives|5
+s|Lentil and ham hough soup|9
+s|Cullen skink|13
+s|Seafood Marie Rose crostini (crab, prawn, lobster)|15
+s|Seared West Coast scallops, chorizo, cauliflower puree|18
+s|Game terrine mille feuille, duck liver parfait|16
+s|Goats cheese and honey panna cotta|12
+m|Wild Highland venison, savoy cabbage, mulled wine jus|37
+m|Scotch beef fillet, bordelaise, blue cheese croquette|45
+m|Halibut and king prawns|40
+m|Grilled sole, capers, anchovies|38
+m|Turkey ballotine, sage stuffing|30
+m|Seared West Coast scallops, chorizo (main)|34
+d|Triple-cooked chips|6.5
+d|Pan-fried sprouts, pancetta, chestnuts|6.5
+d|Dauphinoise potatoes|6.5
+d|Creamed savoy cabbage and bacon|6.5
+d|Honey-roast carrots and parsnips|6.5
+p|Creme brulee, ginger shortbread|12
+p|Clootie dumpling, advocaat custard|12
+p|Chocolate Charlotte, raspberries, Drambuie|12
+p|Iced chestnut parfait|12
+p|Apple, raisin and blackberry strudel|12
+p|The Buttery's grand dessert (sharing)|48
+p|Trio of ice creams|10
+p|I.J. Mellis cheese selection|17

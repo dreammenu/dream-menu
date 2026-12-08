@@ -1,0 +1,51 @@
+#url https://lihao-g20.co.uk/
+s|Chicken and sweetcorn soup|3.5
+s|Chicken noodle soup|3.5
+s|Crab meat and sweetcorn soup|3.5
+s|Hot and sour soup|3.7
+s|Crispy aromatic duck, quarter|11
+s|Crispy aromatic duck, half|18
+s|Crispy chicken wings, sweet and sour sauce|5.8
+s|BBQ spare ribs|8
+s|Mini vegetable spring rolls (10)|4
+s|Crispy won ton|5.5
+s|Satay king prawn skewers|8.5
+s|Satay chicken skewers|6.8
+s|Mixed starters|9.5
+s|Spring rolls (2)|4
+s|Curry puffs (10)|4
+s|Chicken balls in batter|5.8
+s|Sesame prawn toast|5
+s|Salt and pepper shredded chicken|6.5
+s|Salt and pepper ribs|8
+s|Salt and pepper king prawn|8.5
+s|Salt and pepper tofu|6.5
+s|Salt and pepper chicken wings|5.8
+m|Chicken curry|6.8
+m|Beef curry|6.8
+m|Char siu curry|6.5
+m|Combination curry|7.8
+m|Sweet and sour chicken, Cantonese style|6.5
+m|Szechuan chicken|6.5
+m|Kung po mixed vegetables|6
+m|Chicken chop suey|6.5
+m|Chicken chow mein|8.5
+m|Vegetable chow mein|7
+m|Beef with onions|6.5
+m|Roast duck, Cantonese style|7.8
+m|King prawn with tomato|7.8
+m|Mushroom and onion foo yung|6
+m|Roast chicken|8.8
+m|Snack box, fried rice with sauce|5.3
+d|Salt and pepper chips|5
+d|Chips|3
+d|Boiled rice|3
+d|Fried rice|3
+d|Vegetable fried rice|7
+d|Fried beansprouts|4.5
+d|Onion rings|4.5
+d|Plain chow mein|4.5
+d|Prawn crackers|1.2
+d|Curry sauce|3.3
+p|Pineapple fritter with syrup|4
+p|Banana fritter with syrup|4

@@ -1,0 +1,50 @@
+#url https://murphyspakorabar.co.uk/menu.pdf
+s|Vegan mixed pakora|10
+s|Mixed pakora, chicken, veg and haggis|12
+s|Vegetable pakora|5
+s|Paneer pakora|6
+s|Stuffed mushroom pakora|6
+s|Cauliflower pakora, cumin, pomegranate|6
+s|Hot mirchi pakora (stuffed green chilli)|6
+s|Aubergine fritter|6
+s|Vegan haggis pakora|7
+s|Three cheese pakora|7
+s|Fish amritsari pakora (haddock)|7
+s|Chicken pakora|7
+s|Chorizo pakora|7
+s|Black pudding pakora, apple, kale|7
+s|Haggis pakora, whisky sauce|7
+s|Golgappe (crisp puri, tamarind water)|4
+s|Channa poori (chickpea curry, fried bread)|6
+s|Samosa chaat|8
+s|Paneer paratha roll|8
+s|Cauliflower tacos, curry mayo|7
+s|Amritsari fish or lamb bhoona tacos|9
+s|Indian fish and chips, masala fries|9
+s|Achari prawns (pickle-spiced king prawns)|11
+s|Butter chicken wings|8
+s|Indian fried chicken tenders, honey|10
+s|Duck samosa|11
+s|Keema beef sliders, onion bhaji ring|11
+m|Daal of the day (lentil curry)|7
+m|Channa masala (chickpea curry)|7
+m|Mixed veg tikka masala|9
+m|Palak paneer (spinach and cheese curry)|9
+m|Chicken chasni|9
+m|Chicken tikka masala|9
+m|Butter chicken|10
+m|Chicken korma|9
+m|Lamb bhoona|10
+m|Lamb rogan josh|10
+m|Desi lamb, bone-in|12
+d|Popadoms (per person)|1
+d|Spiced onions|2
+d|Mixed pickle|2
+d|Poori (fried bread)|2
+d|Paratha|2
+d|Jeera rice (cumin rice)|3
+d|Raita|3
+d|Masala fries|3.5
+d|Kuchumber salad|3
+p|Pineapple fritter, cinnamon sugar, honey|6
+p|Banana fritter, honey|5

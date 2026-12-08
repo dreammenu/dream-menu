@@ -1,0 +1,83 @@
+#url https://www.mistersinghsindia.com/takeaway.pdf
+s|Popadoms & dips|4.75
+s|Vegetable pakora|4.75
+s|Mushroom pakora|4.75
+s|Chicken pakora|5.95
+s|Haggis pakora|4.85
+s|Mixed pakora|6.25
+s|Spicy fried chicken wings|5.95
+s|Vegetable samosa|5.25
+s|Malai mushrooms|5.65
+s|Salmon pakora|7.95
+s|Haggis, neeps & tatties samosa|6.45
+s|Poori|5.75
+s|Bhatura|5.75
+s|Chicken tikka starter|6.25
+s|Lamb tikka starter|6.75
+s|Salmon tikka starter|7.45
+s|Mixed tikka starter|8.25
+s|Tandoori chicken chaat|5.95
+s|King prawn tandoori starter|8.55
+s|Garlic & lime chicken tikka starter|6.75
+s|Tandoori lamb chops starter|7.25
+m|Kashmiri korma|12.25
+m|Mughlai korma|12.25
+m|Ceylonese korma (coconut)|12.25
+m|Traditional curry|12.25
+m|Bhoona|12.25
+m|Dopiaza|12.25
+m|Dansac|12.25
+m|Patia|12.25
+m|Biryani|12.25
+m|Mixed vegetable bhaji|9.95
+m|Aloo palak (potato & spinach)|9.95
+m|Paneer palak|9.95
+m|Shahi paneer|9.95
+m|Tarka daal|9.95
+m|Chana karahi|9.95
+m|Chana dahi masala|9.95
+m|Karahi bhoona|12.25
+m|Chasni|12.25
+m|South Indian garlic chilli chicken|12.25
+m|Malidar|12.25
+m|Ambala|12.25
+m|Balti|12.25
+m|Rogan josh|12.25
+m|Maharani|12.25
+m|Garlic garam masala|12.25
+m|Jalandhri|12.25
+m|Lamb pasanda|13.25
+m|Chicken tikka masala|13.25
+m|Keema aloo methi|12.25
+m|Sati-Ranga|12.25
+m|Chena mastana|13.55
+m|Ginger chilli bhoona|12.25
+m|Fish jarnelly|14.95
+m|Mutton makta|17.35
+m|Lamb palak|16.75
+m|Chicken desi|13.25
+m|Lamb desi|14.25
+m|Aloo keema & peas curry|13.25
+m|Chicken tikka main|14.25
+m|Lamb tikka main|15.25
+m|Salmon tikka main|15.55
+m|King prawn tandoori main|17.95
+m|Tandoori lamb chops main|15.25
+m|Tandoori mixed grill|19.25
+m|Tandoori chicken|14.25
+d|Basmati boiled rice|4.25
+d|Pilau rice|4.35
+d|Mushroom & jeera rice|4.75
+d|Lemon grass rice|4.75
+d|Spicy desi rice|4.75
+d|Plain nan|4.25
+d|Garlic nan|4.75
+d|Peshwari nan|4.75
+d|Chilli & cheese nan|4.75
+d|Haggis nan|4.75
+d|Keema nan|4.95
+d|Plain paratha|4.25
+d|Haggis paratha|4.95
+d|Tandoori roti|3.25
+d|Raita|2.05
+d|Chips|2.45

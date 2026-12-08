@@ -1,0 +1,29 @@
+#url https://theduckclub.co.uk/
+s|Nocellara green olives|5.95
+s|Black Bomber cheese spread, hot honey, sourdough|8.95
+s|Frickles (fried pickles), ranch|8.5
+s|Twice baked Orkney crab and cheddar souffle|14.95
+s|Crispy Asian cauliflower, chilli, sesame|9.95
+s|Roast beef tattie scone, bearnaise|10.5
+s|Cheese and tomato chowder, sweetcorn|8.95
+s|Southern fried halloumi|9.25
+s|Raw tenderstem salad|5.96
+s|Hash brown, hummus, fried tomato|8.95
+m|Beef short rib pasta, nduja bolognese, tagliatelle|22.5
+m|Glazed 12 hour duck leg, duck fat fries, pineapple chutney|26.95
+m|Shetland cod scampi, thousand island|23.95
+m|Chicken milanese, buffalo mozzarella|22.95
+m|Duck Club bun|15.5
+m|Shredded hoisin duck sub|15.5
+m|Rib cap royale with cheese burger|16.5
+m|Christmas sandwich|16.5
+d|Duck fat fries|7.5
+d|Duck fat fries, truffle mayo|7.5
+d|Beef dripping onion rings|7.5
+d|Herb salad|7.5
+d|Green bean and parmesan salad|7.95
+p|Hot chocolate pudding|9.25
+p|Sticky toffee souffle|12.95
+p|Deep fried ice cream cinnamon bun|9.25
+p|Affogato|7.95
+p|Soy vanilla ice cream|8.5

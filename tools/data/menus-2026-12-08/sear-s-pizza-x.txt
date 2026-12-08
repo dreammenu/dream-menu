@@ -1,0 +1,15 @@
+#url https://www.searspizza.com/menu
+m|Pizza tomato, 18 inch (slice 2)|16
+m|Pizza cheese, 18 inch (slice 3.50)|20
+m|Pizza pepperoni, 18 inch (slice 3.90)|22
+m|Pizza mushroom and truffle, 18 inch (slice 3.90)|22
+m|Sear's pizza, vodka sauce and pesto, 18 inch (slice 3.90)|22
+m|Pizza buffalo chicken, 18 inch (slice 4.50)|24
+s|Chicken tenders|6
+s|Buffalo chicken tenders|7
+d|Fries|4
+d|Truffle parmesan fries|6.5
+d|Buffalo ranch fries|6
+d|Dip, ranch|1.5
+d|Dip, hot honey|1.5
+d|Dip, vodka sauce|1.5

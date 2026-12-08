@@ -1,0 +1,36 @@
+#url https://ardnamurchan.biz/wp-content/uploads/2026/11/ardna-alaCarte1126a-W.pdf
+s|Soup of the day|8
+s|Cullen skink|9.5
+s|Haggis, neeps and tatties|9.5
+s|Poached pear, goat's cheese|10.5
+s|Marinated globe artichoke|10.5
+s|Crispy pork belly|11
+s|Seared Hebridean scallops|16
+s|Loch Duart salmon rillettes|12
+s|Chicken and ham terrine|10.5
+s|Beef stovies|10.5
+s|Shetland mussels|13
+s|Grilled langoustines|16.5
+m|Lamb rump|30
+m|Beef short rib|29.5
+m|Chicken tikka masala|20
+m|Seafood stew|20
+m|Venison pave|31
+m|Braised wild venison stew|21
+m|Grilled langoustines with fries|33
+m|Haggis, neeps and tatties|19.5
+m|Roast celeriac risotto|19.5
+m|Cheddar mac and cheese|19.5
+m|Roast halibut|29
+m|Wild venison fillet|31
+m|Sirloin steak|35
+m|Rib-eye steak|37
+m|Fillet steak|39
+d|House chips|6
+d|Crispy new potatoes|5.5
+d|Skinny fries|5
+d|Cheddar mac and cheese (side)|8
+d|Butter-braised hispi cabbage|6
+d|Winter leaf salad|6
+d|Fine green beans|5.5
+d|Sourdough bread|5

@@ -1,0 +1,73 @@
+#url https://www.koiglasgow.com/menu
+s|Salmon nigiri|4.15
+s|Tuna nigiri|4.4
+s|Eel nigiri|4.4
+s|Inari nigiri (sweet tofu pouch)|3.7
+s|Sea bass nigiri|4.15
+s|Salmon sashimi|8.2
+s|Tuna sashimi|8.75
+s|Sea bass sashimi|8.2
+s|Mixed sashimi|12.25
+s|Salmon maki|4.15
+s|Tuna maki|4.4
+s|Avocado maki|3.7
+s|Cucumber maki|3.7
+s|Crab stick maki|3.7
+s|Sea bass maki|4.15
+s|Salmon temaki (hand roll)|4.75
+s|Spicy tuna temaki (hand roll)|4.95
+s|California temaki (hand roll)|4.75
+s|Grilled eel temaki (hand roll)|4.95
+s|Yasai temaki (vegetable hand roll)|4.5
+s|Salmon mini iso (inside-out roll)|8.95
+s|Spicy salmon mini iso|8.95
+s|California mini iso|8.5
+s|Spicy tuna mini iso|9.5
+s|Spicy chicken katsu mini iso|8.95
+s|Yasai mini iso (vegetable)|7.95
+s|Koi mini iso (prawn katsu)|9.95
+s|Volcano mini iso (salmon and crab)|9.95
+s|Grilled eel mini iso|9.95
+s|Alaska mini iso (salmon and crab)|9.95
+s|Chicken gyoza|6.25
+s|Veg gyoza|6.25
+s|Prawn tempura|8.5
+s|Chicken yakitori|6.25
+s|Chicken karaage (Japanese fried chicken)|6.25
+m|Alaska sushi burrito (salmon, crab stick)|12.95
+m|Salmon sushi burrito|12.95
+m|Tuna sushi burrito|13.95
+m|Rainbow sushi burrito (salmon, tuna, sea bass)|13.95
+m|Prawn katsu sushi burrito|13.95
+m|Chicken katsu sushi burrito|12.95
+m|Yasai sushi burrito (vegetable)|12.95
+m|Pumpkin katsu sushi burrito|12.95
+m|Chicken ramen|13.5
+m|Salmon teriyaki ramen|14.5
+m|Chicken gyoza ramen|13.5
+m|Veg gyoza ramen|13.5
+m|Chicken katsu curry donburi (rice bowl)|12.95
+m|Pumpkin katsu curry donburi|12.95
+m|Spicy Korean chicken donburi|12.95
+m|Chicken teriyaki donburi|12.95
+m|Salmon teriyaki donburi|13.95
+m|Tofu teriyaki donburi|12.95
+m|Chicken teriyaki bento|16.95
+m|Salmon teriyaki bento|16.95
+m|Tofu teriyaki bento|16.95
+m|Chicken katsu curry bento|16.95
+m|Pumpkin katsu curry bento|16.95
+m|Spicy Korean chicken bento|16.95
+m|Osaka sushi set|13.95
+m|Omegasan sushi set|15.5
+m|Kyoto sushi set|13.5
+m|Tokyo sushi set|14.95
+m|Yasai sushi set (vegetable)|23.95
+m|Yamakoshi sushi set|31.95
+m|Koi sushi set with mixed sashimi|31.95
+d|Kaiso salad (seaweed salad)|5.95
+d|Miso soup|2.95
+d|Edamame|5.5
+p|Custard dorayaki (pancake with custard)|5.5
+p|Chocolate mochi|5.5
+p|Strawberry mochi|5.5

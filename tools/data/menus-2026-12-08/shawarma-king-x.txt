@@ -1,0 +1,10 @@
+#url https://shawarmakingglasgow.com/Menu/
+s|Hummus|4.5
+s|Baba ghanoush (smoked aubergine, peppers, pomegranate)|4.5
+s|Moutabel (smoked aubergine, yoghurt, tahini)|4.5
+s|Tzatziki|4.5
+s|Vine leaves|4.5
+s|Mixed cold starter, hummus, vine leaves, tzatziki|12
+s|Soup of the day|3.5
+s|Mozzarella sticks|4.5
+s|Halloumi|4.5

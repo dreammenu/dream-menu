@@ -1,0 +1,31 @@
+#url https://kelp-restaurant.com/wp-content/uploads/2026/11/kelp-xmas-combo-alacarte.pdf
+s|Croustade, smoked mussel pate|6.5
+s|Sourdough, seaweed butter|5.5
+s|Gordal olives|5
+s|Gilda (anchovy, olive, pepper skewer)|4
+s|Oysters, six|18
+s|Tobermory trout, apple|15
+s|Soused herring, grape|14
+s|Barra scallops, black garlic|18
+s|Shetland hake, winter squash|18
+s|Squid, morcilla (black pudding)|14
+s|Arbroath smokie croquetas|14
+s|Roast seasonal gourds, cashew|13
+s|Turkey kyiv, parsnip|14
+s|Scallop and trout cappelletti (filled pasta)|17
+s|Shetland mussels, cider|14
+s|Langoustines, garlic butter|20
+s|Jerusalem artichoke, pear|13
+s|Orkney crab donut, chilli|15
+s|Venison link sausage, cranberry|14
+s|Market fish of the day|
+d|Samphire slaw|5
+d|Skin-on fries|5.5
+d|Hash brown, trout roe|7
+d|Roast sand carrots, yoghurt|6.5
+p|Parsnip and pear madeleine|9
+p|Dark chocolate, malt ice cream|9
+p|Caramel, chestnut, mascarpone ice cream|
+p|Burnt Basque cheesecake|9
+p|Choux au craquelin, creme patissiere|9
+p|Blood orange, brandy butter ice cream|

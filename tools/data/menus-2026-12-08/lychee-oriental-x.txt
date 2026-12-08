@@ -1,0 +1,66 @@
+#url https://www.lycheeoriental.co.uk/menus
+s|Prawn crackers|3
+s|Spicy Thai crackers, sweet chilli dip|3.5
+s|Hot 'n' sour soup (king prawn & pork)|5.5
+s|Wonton dumpling soup|6.5
+s|Crabmeat & sweetcorn soup|6.5
+s|Chicken broth noodle soup|5.5
+s|Mixed starter platter|17.5
+s|Yuk sung (lettuce wraps)|8.5
+s|Chicken satay skewers|8.5
+s|Spare ribs in Peking sauce|9.5
+s|Crispy duck rolls|8.5
+s|Steamed dim sum platter|17.5
+s|Sesame king prawn toast|9.5
+s|Mushrooms, garlic & wine sauce|7.5
+s|Chilli 'n' salt tofu|8.5
+s|Chilli 'n' salt soft shell crab|11.5
+s|Chilli 'n' salt pork spare ribs|9.5
+s|Chilli 'n' salt squid|9.5
+s|Chilli 'n' salt chicken wings|8.5
+m|Hong Kong sweet 'n' sour chicken|15.5
+m|Kung po chicken|15.5
+m|Traditional Chinese curry|14.5
+m|Crispy lemon chicken|15.5
+m|Spicy chicken with cashews|15.5
+m|Stir fried tofu, mixed veg, black bean sauce|15.5
+m|Shiitake mushrooms with tofu|15.5
+m|Buddha's delight claypot|15.5
+m|Szechuan mixed veg stir fry|15.5
+m|Chargrilled fillet of beef sizzler|27.5
+m|Chargrilled rib-eye sizzler|25.5
+m|Surf 'n' turf sizzler, fillet & king prawns|26.5
+m|King scallops sizzler|27
+m|Wok-fried chicken sizzler|16.5
+m|Thai chilli rib-eye beef|25
+m|Pulled aromatic duck|24
+m|Roast duck|18.5
+m|Honey chilli chicken|16.5
+m|Thai red curry|15.5
+m|Roast duck with lychees, plum sauce|21.5
+m|Chicken katsu curry|15.5
+m|Chicken claypot, Chinese sausage & cloud fungus|16.5
+m|Stir fried beef with asparagus|17.5
+m|Claypot duck|18.5
+m|Crispy shredded sweet 'n' chilli chicken|16.5
+m|Twice cooked pork belly|17.5
+m|Thai style crispy seabass|21
+m|Monkfish claypot|25
+m|Steamed seabass|22
+m|King scallops, chilli garlic|26
+m|Thai sweet 'n' chilli tiger prawns|18.5
+m|Mixed seafood claypot with tofu|22
+m|Crispy monkfish|25
+m|Halibut fillets|28
+d|Jasmine rice|3.5
+d|Egg fried rice|4
+d|Fried rice with pancetta|5
+d|Egg fried rice with Chinese sausage|5
+d|Wok fried noodles|4.5
+d|Singapore rice noodles|7.5
+d|Pak choi in oyster sauce|7.5
+d|Broccoli in garlic|5.5
+d|Seasonal veg stir fry|5.5
+d|Wok fried udon noodles|5.5
+d|Skinny fries|4
+d|Chilli 'n' salt fries|4.5

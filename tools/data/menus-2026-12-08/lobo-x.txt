@@ -1,0 +1,17 @@
+#url https://loboglasgow.co.uk/menus/
+s|Gordal olives, oregano|4
+d|Rosemary focaccia|4
+s|Hummus, za'atar|6
+s|Padron peppers, salt and sherry vinegar|8
+s|Roast garlic panisse (chickpea fritter), goat's curd|8
+s|Hash browns, ox tongue, chimichurri|8
+s|Charred leeks, walnut ragu, pangrattato, pecorino|12
+s|Mackerel, ajo blanco, melon|12
+s|Harissa lamb shoulder, roast aubergine flatbread|8
+s|Crown Prince squash, labneh, salsa macha|14
+m|Cavatelli, tenderstem broccoli, green olive|16
+m|Pork chop, cime di rapa (turnip greens)|18
+m|Sea trout, white beans, fennel, mussel sauce|18
+m|Prawn raviolo, bisque, lemon and chilli|16
+d|Crispy new season potatoes, herb vinaigrette, aioli|7
+d|House salad, pickles|6

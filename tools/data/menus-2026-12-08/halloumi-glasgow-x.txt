@@ -1,0 +1,47 @@
+#url https://halloumiglasgow.co.uk/menus/
+s|Houmous with pitta|6.5
+s|Taramasalata (cod roe dip)|6.5
+s|Tzatziki|6.5
+s|Pantzarosalata (beetroot yogurt dip)|6.5
+s|Melitzanosalata (aubergine dip)|6.5
+s|Tirokafteri (spicy feta dip)|6.5
+s|Grilled halloumi and pomegranate salad|9
+s|Greek salad|7
+s|Chicken salad|11
+s|Halloumi fries|8.5
+s|Loaded fries, chilli, spicy mayo|9.5
+s|Fasolia karavisia (bean and vegetable stew)|8
+s|Lamb dolmades (vine leaves)|8
+s|Kolokithokeftedes (courgette and feta fritters)|7.5
+s|Vegetable dolmades (vine leaves)|7.5
+s|Spanakopita (spinach and cheese pie)|8.5
+s|Keftedes (lamb meatballs)|8.5
+s|Feta tempura, mango|9
+s|Grilled halloumi bruschetta|8
+s|Grilled halloumi|8.5
+s|King prawns, chilli and garlic|10
+s|Grilled octopus, smoked paprika|15
+s|Crispy calamari|9
+m|Gyros (flatbread with meat or halloumi, chips)|11.5
+m|Halloumi and sweet potato burger|9
+m|Greek mac and cheese|8.5
+m|Giaourtlou (meat in tomato sauce with yogurt)|11
+m|Lamb moussaka|9.9
+m|Vegetable moussaka|9.5
+m|Stifado (beef and shallot stew)|11
+m|Spetsofai (sausage and pepper stew)|9.9
+m|Chicken souvlaki|9.5
+m|Pork souvlaki|9.5
+m|Lamb souvlaki|13.3
+m|Swordfish and king prawn souvlaki|13
+m|Pan-fried sea bream|11
+m|King prawn saganaki (tomato and feta)|11.5
+d|Olives and feta|6
+d|Garlic bread|3
+d|Toasted pitta|2.5
+d|Mixed olives|4.5
+d|Chips|4.5
+d|Chips with grated halloumi|6.5
+d|Feta cheese|5
+d|Warm crusty bread|3.95
+d|Mediterranean rice|4.5

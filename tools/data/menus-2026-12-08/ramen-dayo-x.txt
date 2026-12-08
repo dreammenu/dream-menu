@@ -1,0 +1,33 @@
+#url https://ramendayo.com/pages/glasgow-renfieldst-restaurant
+s|Edamame|4.5
+s|Wasabi peas|3.5
+s|Wakame salad|4.9
+s|Garlic sesame salad|5.5
+s|Piri-kara moyashi (spicy beansprouts)|3.5
+s|Pork gyoza|6.9
+s|Chicken gyoza|6.9
+s|Vegetable gyoza|6.9
+s|Bulgogi beef gyoza|6.9
+s|Chicken karaage|6.9
+s|Takoyaki (octopus balls)|6.5
+s|Pumpkin korokke (croquettes)|6.5
+d|Togarashi fries|5.5
+d|Steamed rice|3.9
+m|New Wave Tokyo style ramen, chicken broth|13.5
+m|Kamakura ramen, chashu pork belly|13.5
+m|Tonkotsu 2.0 pork broth ramen|13.9
+m|Tantanmen sesame chilli ramen|13.9
+m|Shiitake x porcini ramen|12.9
+m|Miso black ramen|13.9
+m|Devil spicy ramen|13.9
+m|Sansho pepper ramen|13.9
+m|Tantan mazemen (brothless noodles)|13.9
+m|Deluxe Dayo ramen|17.5
+m|Chicken katsu curry|13.5
+m|Ebi prawn katsu curry|14.5
+m|Veggie katsu curry|11.9
+m|Karaage don (fried chicken rice bowl)|11.9
+m|Salmon don rice bowl|13.9
+m|Chashu don (pork belly rice bowl)|11.9
+m|Pumpkin korokke don|10.9
+p|Ice cream|5.5

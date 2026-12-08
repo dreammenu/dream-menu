@@ -1,0 +1,81 @@
+#url https://www.okomepaisley.co.uk/online-ordering-1
+s|Miso soup|3.8
+s|Edamame beans|3.8
+s|Takoyaki (octopus balls)|6.8
+s|Chicken yakitori skewers|6.8
+s|Sesame chicken wings|7.2
+s|Salt and chilli squid|8.2
+s|Salt and chilli tofu|7.3
+s|Salt and chilli chicken|7.9
+s|Popcorn prawn|8.2
+s|Seaweed salad|4.95
+s|Tofu and avocado salad|5.3
+s|Kimchi|5
+s|Vegetable spring rolls|5.3
+s|Duck spring rolls|5.8
+s|Pumpkin croquette|5.8
+s|Chicken gyoza|5.9
+s|Yasai vegetable gyoza|5.9
+s|Prawn gyoza|5.9
+s|Pork belly bao bun|6.5
+s|Crispy duck bao bun|6.5
+s|Bulgogi beef bao bun|6.5
+s|Braised tofu bao bun|5.8
+s|King prawn tempura|11.2
+s|Soft shell crab tempura|12
+s|Vegetable tempura|9.8
+s|Mixed tempura|12.5
+s|Salmon nigiri|4
+s|Seared salmon nigiri|5.2
+s|Salmon maki|5
+s|California roll|6.2
+s|Spicy tuna roll|6.3
+s|Salmon sashimi|7.5
+s|Mixed sashimi|16.5
+s|Spicy salmon temaki (hand roll)|5
+s|Seasonal fruit ceviche with salmon|7
+s|Taco (2pcs)|7
+m|Chicken katsu curry rice bowl|11.5
+m|Teriyaki rice bowl|11.5
+m|Classic beef rice bowl|11.8
+m|Sweet and sour rice bowl|11.5
+m|Tofu kimchi rice bowl|11.5
+m|Grilled eel rice bowl|15.95
+m|Garlic and chilli rice bowl|12
+m|Beef bibimbap|13.5
+m|Tofu and mushroom bibimbap|13
+m|Seafood chahan (fried rice)|13.8
+m|Kimchi chahan (fried rice)|12
+m|Salmon chahan (fried rice)|13.5
+m|White broth ramen|12.3
+m|Chilli broth ramen|12.3
+m|Shoyu ramen|12.3
+m|Curry ramen|12.3
+m|Seafood yakisoba (fried noodles)|13.8
+m|Chicken yakisoba (fried noodles)|12.5
+m|Spicy garlic seafood yakisoba|14.2
+m|Chicken katsu curry bento box|11.95
+m|Teriyaki chicken bento box|11.95
+m|Dragon roll|14.5
+m|Rainbow roll|14.8
+m|Soft shell crab roll|15.2
+m|Salmon Philadelphia roll|14.8
+m|Lava roll|16.5
+m|Texan steak roll|15.2
+m|Salmon and tuna sushi set|10.5
+m|Okome sushi set|14.5
+m|Salmon feast|14.95
+m|Mixed sushi platter|30.95
+d|Fries|4.8
+d|Sriracha mayo fries|5.5
+d|Kimchi cheesy fries|8.3
+d|Loaded chicken katsu fries|10.3
+d|Salt and chilli fries|5.8
+d|Steamed Japanese rice|2.9
+d|Fried rice|4
+d|Curry sauce|3
+p|Dorayaki (pancake sandwich)|3.5
+p|Ice cream mochi|7.7
+p|Black sesame mochi|7.7
+p|Matcha Basque cheesecake|7.2
+p|Yuzu mousse|7.2
