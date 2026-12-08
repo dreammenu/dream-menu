@@ -121,3 +121,6 @@ html.rp-lock{overflow:hidden}
 /* the same dark colours when dark mode is picked by hand (8 Dec 2026) */
 :root[data-theme="dark"] .rp-aw{background:#3a3210;color:#f3e3a0}:root[data-theme="dark"] .rp-water{stroke:#2a4258}:root[data-theme="dark"] .rp-st.warn,:root[data-theme="dark"] .rp-st.check{background:#3a1d1a;color:#ff9b8f}:root[data-theme="dark"] .rp-st.new{background:#24284d;color:#cfd4f7}
 .rp-talk{color:var(--ink)}
+/* set here too, so it never depends on a cached copy of site.css */
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .rp-talk{background:#3a3214;color:#f3efe2}}
+:root[data-theme="dark"] .rp-talk{background:#3a3214;color:#f3efe2}
