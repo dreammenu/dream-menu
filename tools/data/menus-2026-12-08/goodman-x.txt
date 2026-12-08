@@ -1,0 +1,38 @@
+#url https://www.goodmanrestaurants.com/mayfair-menus
+s|Maldon oyster (each)|5
+s|Irish steak tartare|21
+s|Artichoke alla Romana|14
+s|Prawn tempura, gochujang mayo|18
+s|XL Puglian burrata (half)|18
+s|Scallops (3)|24
+s|Goodman Caesar salad|18
+s|Bluefin tuna tartare|26
+s|Foie gras|25
+m|Irish fillet steak 250g|38
+m|USDA ribeye 350g|69
+m|USDA sirloin 350g|58
+m|Australian ribeye 400g|65
+m|Australian sirloin 350g|43
+m|Australian fillet 250g|55
+m|A5 Wagyu sirloin 200g|95
+m|The Goodman burger|25
+m|Grilled corn fed half chicken|30
+m|Wild turbot on the bone|48
+m|Bluefin tuna burger|29
+d|Chips|6
+d|Skinny fries|7
+d|Mac and cheese|9.5
+d|Mushrooms|8.5
+d|Mixed baby leaf salad|8
+d|Josper roasted onions|7
+d|Spinach|6.5
+d|Mash|8.5
+d|Spiced carrots|7
+d|Tenderstem broccoli|9.5
+p|Tiramisu|9
+p|Goodman cheesecake|9.5
+p|Strawberry semifreddo|9.5
+p|Cookie sundae|9
+p|White chocolate creme brulee|8.5
+p|Ice creams and sorbets|6
+p|Selection of cheeses|18

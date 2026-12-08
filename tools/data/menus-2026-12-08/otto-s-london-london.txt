@@ -1,0 +1,13 @@
+#url https://www.ottos-restaurant.com/menus/a-la-carte.pdf
+s|Sashimi de loup de mer (sea bass sashimi, ginger)|24
+s|Boudin noir aux pommes (black pudding, apple, cider)|25
+s|Six escargots à la bourguignonne (snails, garlic butter)|22
+s|Suprême de pigeon aux mûres (pigeon, blackberries)|33
+s|Seared duck foie gras, caramelised pear, Sauternes|35
+s|Scottish smoked salmon carved to order|27
+s|Goats' cheese and Fourme d'Ambert soufflé|29
+s|Lamb's lettuce salad, parmesan, cherry tomatoes|14.5
+s|Andalusian gazpacho with king prawns|25
+s|Sea bream tartare, mango, lime|22.5
+s|Ballotine de foie gras, grape marmalade|29.5
+s|Scallop and lobster ravioles|32

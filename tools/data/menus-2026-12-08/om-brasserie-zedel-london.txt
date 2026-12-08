@@ -1,0 +1,68 @@
+#url https://www.brasseriezedel.com/wp-content/uploads/2020/02/00728_Zedel_Winter_2026_MainMenu_and_WineList_KCAL.pdf
+s|Carottes râpées (shredded carrot salad)|6.75
+s|Roasted celeriac soup, crème fraîche|6.5
+s|Céleri rémoulade (celeriac slaw)|7.5
+s|Quiche florentine (spinach quiche)|8.75
+s|French onion soup gratinée|9.75
+s|Smoked herring, potato salad|9.75
+s|Black pudding, duck egg & pear salad|13.25
+s|Pâté en croûte|13.5
+s|Salade niçoise (small)|13.75
+s|Endive, pear & Roquefort salad|11.5
+s|Steak tartare (starter)|16
+s|Escargots in parsley butter (six snails)|17.25
+s|Coquilles Saint-Jacques gratinées (scallops)|17.5
+s|Prawn & avocado cocktail|18
+s|Émietté de crabe (dressed Dorset crab)|19.75
+s|Jersey rock oysters (six)|25
+m|Poulet au curry (mild chicken curry, plat du jour)|22
+m|Cassoulet de Toulouse (plat du jour)|22
+m|Hachis parmentier (lamb shoulder, mash, plat du jour)|22
+m|Lapin à la moutarde (rabbit, mustard cream, plat du jour)|22
+m|Fishcake au beurre blanc (plat du jour)|22
+m|Tagine d'agneau (lamb tagine, plat du jour)|22
+m|Steak haché et frites (chopped steak, peppercorn sauce)|16
+m|Coq au vin|25.5
+m|Boeuf bourguignon|27.25
+m|Steak tartare, frites|26.5
+m|Andouillette de Troyes grillée (tripe sausage)|26
+m|Flat-iron steak à la bordelaise|28.5
+m|Pork chop, Calvados sauce|27.75
+m|Magret de canard aux cerises (duck breast, cherries)|31.5
+m|Choucroute de Strasbourg (sauerkraut, sausage)|22.5
+m|Choucroute Alsacienne (sauerkraut, pork belly)|25
+m|Choucroute Zédel (sauerkraut, ham hock, sausages)|27.5
+m|Sardines à la provençale|19.25
+m|Haddock goujonettes, frites|24
+m|Sea bream with ratatouille|27
+m|Pot-au-feu de la mer (Breton fish stew)|29.5
+m|Crab quenelle, lobster bisque|22.5
+m|Ravioles du Dauphiné (Comté & spinach ravioli)|21.75
+m|Dal makhani (curried butter dhal)|16.75
+m|Warm goat's cheese & beetroot salad (large)|19
+m|Soufflé Suisse (cheese soufflé)|19.75
+m|Artichoke ragout, preserved lemon, couscous|21.5
+m|Grilled sirloin steak, frites|36.5
+m|Halibut, clams, beurre blanc|35.5
+m|Venison haunch, celeriac purée|35.5
+d|Pickled cucumber salad|5.95
+d|Green salad|5.95
+d|Potato & leek raclette|5.95
+d|Mashed potatoes|5.95
+d|French fries|5.95
+d|Ratatouille|5.95
+d|Creamed spinach|5.95
+d|French beans, maître d'hôtel butter|5.95
+p|Ice cream or sorbet (scoop)|3.75
+p|Salted caramel, popcorn & peanut coupe|9.75
+p|Café liégeois coupe|9.5
+p|Black Forest coupe|9.75
+p|Baked Alaska to share|18.5
+p|Lemon meringue tart|8.5
+p|Floating island (île flottante)|8.25
+p|Chocolate & hazelnut mousse|9.5
+p|Crème brûlée|9.25
+p|Apple tarte tatin à la mode|9.95
+p|Café gourmand (coffee, petits fours)|9.95
+p|Mandarin & cranberry iced soufflé|8.5
+p|La grande profiterole|7.95

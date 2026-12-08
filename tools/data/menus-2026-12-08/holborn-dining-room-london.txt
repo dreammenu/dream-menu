@@ -1,0 +1,34 @@
+#url https://holborndiningroom.com/wp-content/uploads/2026/09/Sunday-Roast-ALC-September.pdf
+s|White sourdough, Longman butter|6
+s|Pea soup, whipped goat curd|15
+s|Scotch egg, herb mayonnaise|18
+s|Grilled peach & burrata|22
+s|Pâté royale (chicken liver)|26
+s|Maldon oysters|27
+s|Native lobster & crayfish roll|32
+s|Seafood platter|96
+m|Aubergine pie|27
+m|Braised king oyster mushroom pie|27
+m|Cheese & potato pie, truffle sauce|28
+m|Free range chicken & wild mushroom pie|29
+m|Beef ribs pie|33
+m|Holborn burger|32
+m|Haddock & chips|28
+m|Loch Duart salmon fillet|36
+m|Suffolk porchetta|37
+m|Norfolk dry-aged sirloin|39
+m|Beetroot, squash & mushroom pithivier|29
+m|Roasted corn-fed chicken|56
+d|Spring leaf salad|6
+d|Mashed potato|8
+d|Triple cooked chips|8
+d|Parmesan fries|8
+d|Tenderstem broccoli|9
+d|Roasted vegetables|9
+p|Trinity pudding|12
+p|Vanilla cheesecake|14
+p|Fig tart|14
+p|Guanaja chocolate brownie|16
+p|Strawberries & cream|16
+p|British cheese selection|28
+p|Homemade ice cream & sorbets|12

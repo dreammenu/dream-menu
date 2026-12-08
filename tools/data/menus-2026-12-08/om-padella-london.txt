@@ -1,0 +1,24 @@
+#url https://www.padella.co/
+s|Nocellara olives|4
+s|Sourdough with Le Ferre olive oil|5.5
+s|Radicchio, mint, parmesan & balsamic|7.5
+s|Salame Molinari|8.5
+s|Burrata with olive oil|9.5
+s|Bruschetta, winter tomato & oregano|11.5
+s|Beef fillet carpaccio, parmesan|14
+s|Anchovies, butter & crostini|14.5
+m|Tagliarini, dried chilli, garlic & pangrattato|9.5
+m|Tagliarini, slow cooked tomato sauce|12.5
+m|Cavatelli, cavolo nero & olive oil|13
+m|Pici cacio e pepe|13.5
+m|Stracci, Gorgonzola fonduta & sweet onions|13.5
+m|Fettuccine, nduja, mascarpone & lemon|14
+m|Ravioli of pumpkin & ricotta, sage butter|14.5
+m|Agnolotti of braised beef & porcini|15
+m|Tagliarini, mussels, lemon & chilli|15.5
+m|Tagliarini, Dorset crab, chilli & lemon|16.5
+m|Pappardelle, 8-hour beef shin ragu|16.5
+p|Tiramisu|8.5
+p|Biscotti & Marsala|7.5
+p|Amalfi lemon tart|7.5
+p|Pear & almond tart|6.5

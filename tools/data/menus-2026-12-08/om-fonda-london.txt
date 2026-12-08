@@ -1,0 +1,27 @@
+#url https://fondalondon.com/wp-content/uploads/2026/10/fonda-alc-slim.pdf
+s|Sikil pak (roasted pumpkin seed mole dip)|9
+s|Aguachile oyster (chilli-lime)|6
+s|Sweetcorn esquites (corn)|9
+s|Yellowfin tuna crudo|20
+s|Sea bass ceviche|21
+s|Butternut squash aguachile|14
+s|Crab tostadas|19
+s|Baja fish tacos|14
+s|Wild mushroom tacos|12
+s|Beef fillet & grilled cheese costras (tacos)|15
+s|Buttermilk fried chicken tacos|13
+s|Beetroot & burrata tostadas|12
+s|Truffle quesadillas|16
+s|Trio of salsas|5
+m|Bone-in short rib in mole|46
+m|Slow-cooked lamb birria|38
+m|Yucatán-style butterflied bream|36
+m|Roasted cauliflower, salsa roja|22
+m|Pork shoulder carnitas|42
+d|Refried beans, fresh cheese|6
+d|Mexican red rice|6
+d|Pickled carrot & red cabbage|6
+p|Churros, chocolate & caramel|12
+p|Santiago's cheesecake|10
+p|Chocolate sorbet, pasilla chilli|8
+p|Fig & mezcal rice pudding|10

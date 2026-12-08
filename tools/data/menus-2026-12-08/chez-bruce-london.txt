@@ -1,0 +1,23 @@
+#url https://www.chezbruce.co.uk/food/recent-menu/
+s|Chestnut soup, smoked sausage, sage|
+s|Miso-glazed aubergine, ginger, puffed rice, sesame|
+s|Pork belly tonnato, green beans, anchovy, crackling|
+s|Grilled Scottish salmon, prawn croustillant, sweetcorn chowder|
+s|Hand-rolled cavatelli, braised rabbit, Morteau sausage|
+s|Tuna crudo, avocado, pickled fennel|
+s|Lobster raviolo, bisque sauce, brown shrimps|
+m|Chateaubriand, hand-cut chips, béarnaise|
+m|Roast jerusalem artichokes, cabbage, fonduta, walnuts|
+m|Duck breast, spiced duck leg jalousie, red cabbage, foie gras|
+m|Veal fillet, tongue and cheek, Café de Paris butter|
+m|Venison loin, savoy cabbage, venison sausage, sauce poivrade|
+m|Wild sea bass, Cornish mussels, saffron beurre blanc|
+m|Roast cod, olive oil mash, wild mushrooms, hazelnuts|
+p|Pear and almond tart, clotted cream|
+p|Autumn trifle, quince, sloe gin, orange|
+p|Hot spiced apple croustade, cinnamon ice cream|
+p|Coconut pannacotta, pineapple, mango sorbet|
+p|Moelleux au chocolat, apricot ginger compote|
+p|Coffee walnut parfait, toasted marshmallow, rum|
+p|Prune and Armagnac ice cream|
+p|Cheeses from the board|

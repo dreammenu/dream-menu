@@ -1,12 +1,12 @@
 {
- "n": 159,
- "dishes": 5876,
- "gaps": 21,
+ "n": 158,
+ "dishes": 5786,
+ "gaps": 20,
  "top_gap": {
   "l": "Tiramisu",
   "c": "Dessert",
   "d": 12.0,
-  "m": 12.2
+  "m": 12.4
  },
  "main": 16.95,
  "no_dessert": 61,
@@ -15,7 +15,6 @@
   "Edinburgh": 44,
   "Auchterarder": 1,
   "Aberdeen": 1,
-  "United Kingdom": 1,
   "Dumfries": 1
  }
 }

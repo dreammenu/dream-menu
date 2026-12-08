@@ -1,0 +1,17 @@
+#url https://dirty-bones.com/menus/new-page
+s|Mac and cheese|7
+s|Chicken wings|11
+s|BBQ corn ribs|7
+m|Half rotisserie chicken|18
+m|Whole rotisserie chicken|30
+m|Chicken over rice|12
+m|Chicken over Caesar|12
+m|Chicken over greens|12
+m|Chopped cheese hero sandwich|12
+m|Buffalo chicken hero sandwich|12
+m|Chicken club hero sandwich|12
+d|Chicken fat roasted potatoes|8
+d|Skinny fries|5
+d|Buffalo fries|10
+d|Cheesy truffle fries|10
+d|Asparagus and miso salad|7

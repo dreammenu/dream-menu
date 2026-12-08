@@ -1,0 +1,26 @@
+#url https://www.hyattrestaurants.com/en/london/restaurant-bar/decimo/menu
+s|Salted almonds|6
+s|Manzanilla olives|6
+s|Manchego nachos|15
+s|Bread and olive oil|7
+s|Marinated red peppers|8
+s|Gilda (anchovy, olive, chilli skewer)|
+s|Oyster, arbol chilli|
+s|Trout aguachile, red chilli|24
+s|Hamachi aguachile, herbs|24
+s|Tuna ceviche, yuzu|19
+s|Octopus, salsa macha|12
+s|Tostada, tuna and N25 caviar|9
+s|Tostada, tuna, guindillas|11
+s|Tostada, beetroot, summer truffle|
+m|Classic Spanish tortilla|
+m|Tortilla with N25 caviar|35
+m|Lamb chop, birria|45
+m|Iberico pork chop|34
+m|Beef fillet|39.5
+m|Beef rib|110
+m|Black cod in banana leaf|35
+m|Monkfish, pimenton|28
+m|Scallop, Mexteca|25
+m|Turbot, lime|42
+m|Red mullet a la talla|50

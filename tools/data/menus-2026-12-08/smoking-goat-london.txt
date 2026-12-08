@@ -1,0 +1,20 @@
+#url https://www.smokinggoatbar.com/cms/uploads/file/food-menu-smoking-goat-shoreditch.pdf
+s|Fish sauce chilli wing|3.9
+s|BBQ pork skewer|4.9
+s|Crispy chicken skins|4.9
+s|Turmeric fried sardines|9.6
+s|BBQ scallop and orange nahm jim|12.5
+s|Fried chicken and nahm prik som|9.9
+s|Daikon and roasted cashew som tam (salad)|8.9
+s|Tomato and anise hyssop som tam (salad)|8.9
+m|Stir fried squid and salted duck egg|14.6
+m|Pad phet talay mussels (spicy seafood stir fry)|16.2
+m|Cornish crab fat egg drop curry|18
+m|BBQ whole turmeric pepper mackerel|24
+m|Chicken liver jungle stir fry|12.2
+m|Tom yum mama noodles and Tamworth pork|14.9
+m|Massaman curry grilled bavette|24.2
+m|Moo hong belly chop (braised pork belly)|32.8
+m|Pad see yew and mushrooms (stir-fried noodles)|14
+d|House made roti|3.6
+d|Jasmine rice|3.9

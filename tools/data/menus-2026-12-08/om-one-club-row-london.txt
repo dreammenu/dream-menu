@@ -1,0 +1,27 @@
+#url https://oneclubrow.com/menus/
+s|House sourdough, salted butter|4
+s|Pickled jalapeno gougeres|9
+s|Cantabrian anchovies, marinated red pepper|14
+s|Crab toast|5
+s|Lobster croquettes|5.5
+s|Roasted scallop, confit garlic butter|10.5
+s|Leeks vinaigrette, spiced hazelnuts|13
+s|Stracciatella, courgette, lemon|14
+s|Caesar salad, aged parmesan|14
+s|Tuna crudo, smoked aubergine, Amalfi lemon|16
+s|Steak tartare, beef dripping toast|15
+m|Pumpkin and ricotta ravioli, wild mushroom, sage|23
+m|Cauliflower, cavolo nero, chimichurri|23
+m|Cheeseburger au poivre|23
+m|Pork schnitzel, mustard sauce, gorgonzola|28
+m|Red mullet bouillabaisse, mussels, prawn|29
+m|Roasted cod, brown shrimp, lemon, capers|30
+m|300g grass-fed sirloin, sauce au poivre|38
+m|800g grass-fed ribeye, beef fat bearnaise|92
+d|House salad|7
+d|French fries, aioli|7
+d|Green beans, almonds, bacon jam|7
+p|Pistachio ice cream, lemon ice|9
+p|Twice baked chocolate cake, creme fraiche|10
+p|Rice pudding creme brulee, spiced apple|10
+p|New York cheesecake, strawberry, basil|12

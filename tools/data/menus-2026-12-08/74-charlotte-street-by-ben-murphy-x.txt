@@ -1,0 +1,30 @@
+#url https://74charlottestreet.com/a-la-carte-menu/
+s|Fried chicken|10
+s|Truffle gougeres, Comte|10
+s|Egg and soldiers, chicken liver, brioche|10
+s|Cod taco, Thai curry|10
+s|Milk bread, harissa, noisette butter|10
+s|Tuna, radish, sesame, calamansi|23
+s|Lobster, carrot, lemongrass, lime|32
+s|Cod cheek, beef tongue, ponzu|16
+s|Beef tartare, brioche, smoked mayo|19
+s|Anjou squab pigeon, artichoke, juniper|26
+s|Roscoff onion, aged Parmesan, black garlic|18
+s|Beetroot, horseradish, raspberry|15
+s|Hen of the woods mushroom, slow cooked egg|17
+m|Brill, lemon, hazelnut, sherry|37
+m|Cornish cod loin, squid bolognese, bisque|36
+m|Beef fillet, parsnip, Earl Grey|49
+m|Venison, celeriac, quince|45
+m|English duck, liver, chicory, turnip|38
+m|Butternut ravioli, rocket, Parmesan|27
+m|Beef Wellington (for two)|120
+d|Mixed leaf salad|9
+d|Ben's chips, peri peri|9
+d|Charred hispi cabbage, chicken skin|9
+d|Beefy chips, braised oxtail|10
+p|Meringue, yuzu, lemon verbena|15
+p|Chocolate souffle, pistachio|18
+p|Salted caramel, coconut, dark chocolate|15
+p|Ice cream trolley|15
+p|Cheese selection|18

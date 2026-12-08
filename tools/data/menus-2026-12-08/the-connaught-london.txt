@@ -1,0 +1,36 @@
+#url https://dxp.maybourne.com/globalassets/our-hotels/the-connaught/rb/the-connaught-grill/menus/2026/september/the-connaught-grill-a--la-carte-menu-02.09.26.pdf
+s|Gillardeau oysters (six)|54
+s|Imperial Oscietra gold caviar|170
+s|Smoked heirloom beetroot|26
+s|Charred courgette flower|25
+s|Baby artichoke and red gem salad|26
+s|Hereford beef tartare|32
+s|Cherry tomato tart|32
+s|Grilled Cornish octopus|30
+s|XL Orkney scallop|29
+s|Scotch egg, truffle mayonnaise|29
+s|Roast veal carpaccio|32
+m|Spit roasted black leg chicken (half)|48
+m|Veal cutlet|68
+m|Lamb cutlets|56
+m|Hereford beef fillet 200g|76
+m|Aberdeen Angus beef ribeye 250g|58
+m|Japanese black beef sirloin 200g|87
+m|A5 Kobe beef ribeye 100g|168
+m|Scottish salmon on the bone|43
+m|Catch of the day|
+m|Dover sole|84
+m|Scottish lobster|100
+m|Grilled artichoke and borlotti beans|34
+m|Hereford beef rib (to share)|78
+m|Sea bass en croute (to share)|110
+m|Tomahawk steak (to share)|200
+m|T-bone steak (to share)|168
+d|Connaught Grill chips, smoked garlic mayonnaise|12.5
+d|Mashed potatoes|12
+d|Boulangere potato|18
+d|Herb creamed spinach|12
+d|Yellow dwarf beans|12
+d|Stuffed heirloom tomato|15
+d|Green leaf salad|12
+d|Chargrilled heritage courgettes|12

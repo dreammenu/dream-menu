@@ -1,0 +1,15 @@
+#url https://www.aulis.co.uk/aulis-london/menu
+s|Beetroot with Devonshire eel, pickled blackberries (tasting course)|
+s|Roasted chicken skin, smoked cod roe, pickled carrots (tasting course)|
+s|Cornish mackerel cured in gin, kohlrabi (tasting course)|
+s|Truffle pudding, Corra Linn cheese (tasting course)|
+s|Herdwick lamb belly doughnut (tasting course)|
+s|Raw Belted Galloway beef, pumpkin seed, caper jam (tasting course)|
+m|Roasted Orkney scallops, seaweed, turnips (tasting course)|
+m|Musselburgh leeks, yeasted potatoes, cod roe sauce (tasting course)|
+m|Aged monkfish, fermented fennel, squash (tasting course)|
+m|Pork neck, gem lettuce, horseradish, walnuts (tasting course)|
+p|Frozen Tunworth cheese, malt crumb, plums (tasting course)|
+p|Spiced bee pollen cake, miso ice cream, pear (tasting course)|
+p|Fig leaf mousse, apple, gooseberry (tasting course)|
+p|Juniper fudge tart, Kendal mint cake (tasting course)|

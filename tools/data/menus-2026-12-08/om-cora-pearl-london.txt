@@ -1,0 +1,31 @@
+#url https://www.corapearl.co.uk/menu/a-la-carte/
+s|Bread & butter|4.5
+s|Gordal olives|4.5
+s|Salted almonds|4.5
+s|Dill pickles|7
+s|Cheese straws|6
+s|Whipped cod's roe, caraway wafers|7
+s|Jamón croquettes & aioli|9.5
+s|Curried cauliflower soup|11
+s|Radicchio, fennel, orange & goat's cheese|15
+s|Twice-baked Montgomery cheddar & Guinness soufflé|18
+s|Vodka & beetroot trout gravlax, crème fraîche|16
+s|Portland crab toast, chilli, sesame|20
+s|Steak tartare, shoestring fries (starter)|19
+s|Ham & cheese toastie, pickle|16
+m|Steak tartare, shoestring fries (main)|28
+m|Spinach, mushroom & truffle cannelloni|27
+m|Stone bass, Jerusalem artichoke, cavolo nero|35
+m|Cuttlefish ink risotto, Orkney scallops, bottarga|29
+m|Tamworth pork chop, celeriac choucroute|32
+m|Dry-aged Aberdeen sirloin, Café de Paris butter (to share)|105
+d|Chips|7.5
+d|Parmesan chips|10
+d|Green salad|6
+d|Caesar salad|10
+d|Buttered hispi cabbage|7
+p|Milk & cookies|10
+p|Apple tarte tatin, vanilla ice cream|13
+p|Valrhona chocolate & Frangelico mousse|9
+p|Stavordale cheddar, quince jelly & crackers|7
+p|Ice cream & sorbet|7

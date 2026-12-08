@@ -1,0 +1,72 @@
+#url https://www.zumarestaurant.com/en/london/menu
+s|Chef's selection nigiri (6 pieces)|39
+s|Sashimi selection (4 variations)|46
+s|Nigiri and sashimi maki selection|35
+s|Tuna nigiri|15
+s|Fatty tuna (toro) nigiri|24
+s|Salmon nigiri|12
+s|Yellowtail nigiri|14
+s|Prawn nigiri|14
+s|Salmon roe nigiri|16
+s|Tuna maki|14
+s|Crab and avocado maki|19
+s|Prawn tempura maki|20
+s|Soft shell crab maki|21
+s|Spicy tuna maki|20
+s|Lobster tempura maki|52
+s|Prime tuna and caviar maki|30
+s|Steamed spinach with sesame|12
+s|Yellowtail sashimi, green chilli, ponzu|22
+s|Sea bass sashimi with yuzu, truffle oil|21
+s|Seared salmon with lime and shiso|19
+s|Seared tuna with chilli daikon|20
+s|Edamame|8
+s|Spicy edamame|9
+s|Crispy fried squid|18
+s|Black cod and prawn gyoza|21
+s|Soft shell crab katsu|21
+s|Japanese aubergine with sesame|16
+s|Beef and pumpkin gyoza|32
+s|Miso soup|6
+s|Fried tofu and avocado salad|20
+s|Crab salad with mizuna|36
+s|Assorted vegetable tempura|16
+s|Tiger prawn tempura|24
+s|Rock shrimp tempura|26
+s|Salmon and tuna tartare, oscietra caviar|42
+s|Chu toro tartare|75
+s|Wagyu tartare|52
+s|Beef cheek croquette|20
+s|Seared toro tataki|44
+s|Chicken wings, sake, lime (robata)|9
+s|Beef skewers|15
+s|Chicken skewers with baby leeks|11
+s|Scallops with ume and shiso|33
+s|Grilled tofu skewers|15
+m|Slow cooked wagyu short rib, apple miso|51
+m|Barley miso baby chicken, cedar roasted|35
+m|Roasted whole lobster, chilli garlic shiso butter|88
+m|Crispy langoustine, red chilli dashi|41
+m|Grilled Chilean sea bass, green chilli ginger|52
+m|Seared wagyu sirloin tataki, truffle ponzu|64
+m|Wagyu ribeye (160g)|118
+m|Norwegian king crab|95
+m|Jumbo tiger prawn|45
+m|Teriyaki salmon fillet|31
+m|Robata sea bass|29
+m|Grilled lamb chops|34
+m|Iberico pork|38
+m|Rib eye steak|51
+m|Spicy beef tenderloin|53
+d|Roasted pumpkin|15
+d|Asparagus with wafu sauce|14
+d|Tenderstem broccoli|15
+d|Grilled sweetcorn|16
+p|Caramelised apple and hazelnut crumble|13
+p|Mango tejina|13
+p|Pecan pie and kokuto caramel sundae|14
+p|Chawan mushi (custard)|12
+p|Baked cheesecake|24
+p|Green tea and banana cake|14
+p|Exotic and seasonal fruit platter|18
+p|Sorbet and ice cream|11

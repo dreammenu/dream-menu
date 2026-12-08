@@ -220,6 +220,48 @@ timberyard-x|TIMBERYARD|tasting menu only, no à la carte dishes listed
 the-canmore-dunfermline|The Canmore|fetch of canmorehouse.co.uk blocked (permission request unanswered)
 juniper-edinburgh-x|Juniper Edinburgh|menus page juniperedinburgh.co.uk/menus/ site error
 nobles-edinburgh|Nobles|fetch of noblesbarleith.co.uk blocked (permission request unanswered)
+quality-chop-house-london|Quality Chop House|own site menu page shows no dishes (daily menu not published)
+maxwell-s-london|Maxwell's|menu PDF fetch blocked (redirect)
+ave-mario-glasgow|Ave Mario|bigmammagroup menu page failed / no dishes on own site
+crisp-london|Crisp|no own website menu (only third-party ordering page)
+giulia-glasgow|Giulia|closed June 2026
+morito-london|Morito|own site only serves an old stale menu; listed as closed by Good Food Guide
+shaston-arms-london|Shaston Arms|dining menu PDF has no readable text (image only); menu written daily
+om-jolene-london|Jolene|daily changing blackboard menu, not published on own site
+om-sune-london|Sune|no own-website menu found in search
+om-ledbury-london|The Ledbury|tasting menu only; own page rendered no course list
+bob-bob-ricard-edinburgh|Bob Bob Ricard|own site menu is an image only (bobbob.com unreachable)
+dans-le-noir-london-restaurant-x|Dans le Noir ? London Restaurant|surprise set menu only, no dish list or prices
+plimsoll-london|Plimsoll|no own website menu found (listings only)
+om-bao-london|Bao|own site menu is an image only
+om-cafe-cecilia-london|Cafe Cecilia|own site has no menu text or menu links
+om-jose-london|José|daily blackboard menu, not published online
+the-blind-pig-at-sael-london-x|The Blind Pig at Sael London|cocktail bar; saellondon.com redirects to an unrelated domain
+the-white-cross-london|The White Cross|venue ambiguous (no address); Richmond site food page shows only 4 sandwiches, main menu not found
+gordon-ramsay-burger-harrods-london|Gordon Ramsay Burger (Harrods)|closed (Harrods site says it has closed its doors)
+lords-x|Lord's|cricket ground, no restaurant a la carte on own site (matchday set menus only)
+om-behind-london|Behind|surprise tasting menu only, no menu published
+om-chishuru-london|Chishuru|set menu only, no dish list on own site (London menu PDF link not found)
+om-da-terra-london|Da Terra|blind tasting menu only, no dish list published
+om-kol-london|KOL|tasting menu only, no a la carte published
+om-honey-and-co-london|Honey and Co|hit 3-call cap; current a la carte PDF found but not read: https://honeyandco-cdn-1.s3.eu-west-2.amazonaws.com/wp-content/uploads/2020/07/26181549/Bloomsbury-a-la-carte-26.11.26.pdf
+om-devonshire-london|The Devonshire|hit 3-call cap; a la carte PDF found but not read: https://www.devonshiresoho.co.uk/menus/restaurant-menu.pdf
+om-restaurant-story-london|Restaurant Story|tasting menu only, no menu published
+restaurant-gordon-ramsay-london|Restaurant Gordon Ramsay|menu only as images/PDF download, no readable dishes
+le-gavroche-london|Le Gavroche|closed January 2024
+coach-and-horses-london|Coach and Horses|no food menu on own site (bar snacks only)
+dorian-edinburgh|Dorian|own website not found in search
+gymkhana-london|Gymkhana|own menu page gymkhanarestaurants.com/london/menus/ errored
+noble-rot-london|Noble Rot|menu PDF api.noblerot.co.uk/media/nobleRot_LambsConduit_food.pdf refused (robots unreachable)
+scotts-mount-glasgow|Scott's|call limit hit; menu PDF https://scotts-mayfair.com/wp-content/uploads/2026/11/ALC-MENU-18.11.26-.pdf
+sushinoen-london|Sushinoen|call limit hit; menu PDF https://www.sushinoen.com/_files/ugd/9c061c_8bf5c93235654489bb02ae423e38dc06.pdf
+om-artusi-london|Artusi|call limit hit; menu likely at https://artusi.co.uk/food (chalkboard, changes daily)
+om-clipstone-london|Clipstone|menus page has no dish text (daily menu behind link not exposed)
+om-bibi-london|Bibi|tasting menu only; homepage has no dishes, try https://www.bibirestaurants.com/menu/
+om-kricket-london|Kricket|own menu page has no dish list or PDF
+om-singburi-london|Singburi|own site singburi.london has no menu (daily changing)
+om-french-house-london|The French House|no menu on website (handwritten daily)
+om-tamil-prince-london|The Tamil Prince|call limit hit; menu at https://www.thetamilprince.com/menus
 roots-and-fruits-glasgow|Roots and Fruits|cafe menu is a JPG image only; page text lists breakfast dishes without prices
 curious-liquids-x|Curious Liquids|bar menu only via Google Docs/Drive link, not readable
 stereo-glasgow|Stereo|food menu not in page text on stereocafebar.com, no readable menu link

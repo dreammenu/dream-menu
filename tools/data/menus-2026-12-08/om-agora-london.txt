@@ -1,0 +1,30 @@
+#url https://www.agora.london/agora-menu
+s|Hummus, masabacha, hot crisps|6
+s|Tahini, red zhoug|6
+s|Ezme salata, chopped tomato, green chilli|6
+s|Chard borani, crispy garlic|6
+s|Spicy feta, roasted peppers, pickled chilli|6
+s|Wood-fired feta, tomato, friggitelli pepper|7.5
+s|Mushroom and spring onion skewer|3.5
+s|Shishito pepper skewer, ladolemono|4
+s|Lamb kebab skewer, sumac|4.5
+s|Pork souvlaki skewer, oregano|5
+s|Slow grilled chicken thigh skewer|7
+s|Grilled onion, pomegranate, sumac salad|7.5
+s|Tomato, shallot, capers salad|9.5
+s|Greek salad, carob rusk, galomizithra cheese|11.5
+m|Slow cooked chickpeas, green zhoug|9
+m|Slow braised oxtail, Santorini fava|18
+m|Flatbread, roasted tomato and kalamata tapenade|11
+m|Flatbread, spanakopita, graviera, crispy potato|11.5
+m|Flatbread, spicy pork sausage, pineapple, hot honey|11.5
+m|Flatbread, lamb adana, spiced tomato, garlic yoghurt|12.5
+m|Flatbread, carbonara, guanciale, cured egg yolk|13
+m|Cornish mackerel (rotisserie)|16
+m|Middle White pork belly (rotisserie)|17
+m|Cornish lamb souvla (rotisserie)|18
+d|Hot potato crisps|3.5
+d|Wildfarmed flatbread|4
+d|Sesame koulouri pita|4
+p|Tiramisu|7
+p|Portokalopita (orange filo cake)|7

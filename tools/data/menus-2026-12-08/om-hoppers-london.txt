@@ -1,0 +1,38 @@
+#url https://hoppersrestaurants.com/wp-content/uploads/2026/10/Hoppers-Soho-Main-Menu-1.pdf
+s|Chilli garlic broccoli|9.8
+s|Hot butter squid|13.2
+s|Beef rib fry|15.6
+s|Yoghurt vadai (lentil fritter in yoghurt)|9.4
+s|Chettinad chicken chukka|10
+s|Bone marrow varuval, roti|14.2
+s|Chickpea and raw mango salad|7
+s|Devilled paneer|11.2
+s|Mutton rolls|9.8
+m|Kerala fish kari (curry)|17.6
+m|Upcountry brinjal (aubergine) kari|12.2
+m|Sweet potato dhal kari|12.2
+m|Lankan chicken kari|15.2
+m|Jaggery lamb kari|17.6
+m|Black pork kari|16.6
+m|Jaffna pumpkin kari|12.4
+m|Charred hispi cabbage|13.4
+m|Lamb shoulder buriani (biryani)|28
+m|Chicken buriani (biryani)|24.6
+m|Mushroom and lentil buriani (biryani)|23.4
+m|Jackfruit kothu roti (chopped flatbread stir-fry)|
+m|Lamb kothu roti (chopped flatbread stir-fry)|
+d|Hopper (rice pancake bowl)|6.6
+d|Egg hopper|7.8
+d|Dosa|6.8
+d|Chilli cheese dosa|8.6
+d|Steamed string hoppers|6.6
+d|Pilau rice|4.8
+d|Roti|3.8
+d|House sambols|3.2
+d|House chutneys|3.2
+d|Brinjal moju (aubergine pickle)|4.3
+d|Steamed idli|
+d|Cabbage and kale mallung|
+d|Curry leaf and mustard raita|
+d|Potato fry|
+d|Kiri hodi (coconut milk gravy)|

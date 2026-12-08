@@ -1,0 +1,18 @@
+#url https://www.thewolseleypiccadilly.com/app/uploads/2026/02/00506_WOLSELEY_Winter_2025_Lunch_Menu_A4-4pp_Kcals_WEB-copy.pdf
+s|Leek & Comté tart, crispy kale|13.5
+s|Pâté en croûte, port jelly, gherkins|14.95
+s|Matjes herrings, beetroot, horseradish|15.5
+s|Croustade of quail eggs & hollandaise|15.75
+s|Oak smoked salmon, seeded bread|19.95
+s|Escargots à la bourguignonne (half dozen snails)|17.5
+s|Seared scallops, saffron mousseline|23.5
+s|Goujons of haddock, tartar sauce|17.75
+s|Steak tartare with toast (small)|17.95
+s|Eggs Benedict (small)|13.95
+s|Cream of mushroom soup|11.95
+s|Chicken soup|11.25
+m|Steak tartare with salad and frites (large)|32.75
+m|Eggs Benedict (large)|21.5
+m|Smoked haddock kedgeree|25.5
+m|Roast fillet of cod|36.5
+m|Choucroute à l'Alsacienne (sauerkraut, sausages)|28.95

@@ -1,0 +1,29 @@
+#url https://bonedaddies.com/menus/
+m|The Three Birds ramen|15.5
+m|Tonkotsu ramen (the OG)|15.5
+m|Yuzu tonkotsu ramen|16.3
+m|Pork Pork Chilli ramen|16.4
+m|Spicy miso tonkotsu ramen|15.9
+m|Breakfast ramen (sausage, hash brown)|14.5
+m|Tokyo Cock Cock ramen (fried chicken)|13.9
+m|T22 ramen|16.1
+m|Tantanmen 2 ramen (chicken mince)|16.3
+m|Curry Curry ramen|15.9
+m|Spicy miso ramen (vegan)|15.9
+m|Mushroom ramen|15.9
+m|Tantanmen 3 ramen|14.9
+s|Buldak tater tots|7.9
+s|Korean fried wings|9.5
+s|Chashu pork croquettes|7.8
+s|Edamame|4.9
+s|Fried chicken, yuzu kosho mayo|8.95
+s|Pig bones (pork ribs)|9.5
+s|Tenderstem broccoli, yuzu kosho mayo|6.5
+s|Black pepper wings|9.5
+s|Oyster mushroom bao bun|7.3
+s|Chashu pork bao bun|
+s|Crispy duck bao bun|
+s|Fried chicken bao bun|
+s|Fried miso aubergine bao bun|
+s|Katsu chicken bao bun|
+p|Kinako French toast|8.5

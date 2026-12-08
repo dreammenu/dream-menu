@@ -1,0 +1,53 @@
+#url https://stksteakhouse.com/en-gb/location/london-strand/menu/
+s|Baby gem Caesar salad|
+s|Burrata|
+s|Crispy calamari|
+s|Yellowfin tuna tartare|
+s|Wagyu cigarols|
+s|Crispy chicken|
+s|Tiger prawns|
+s|Corn ribs|
+s|Wagyu meatballs|
+s|Cured salmon tacos|
+s|Shellfish platter|
+s|Oysters on the half shell|
+s|Seabass ceviche|
+s|Spicy tuna crispy rice|
+s|Snow crab cocktail|
+m|Lil' Brgs (mini burgers)|
+m|Steak frites|
+m|King prawn linguini|
+m|Braised short ribs|
+m|Miso black cod|
+m|Roasted chicken supreme|
+m|Seared salmon|
+m|Lamb rack|
+m|Mushroom and truffle tagliatelle|
+m|Filet steak 200g|
+m|Flat iron steak 290g|
+m|New York strip 250g|
+m|Picanha 250g|
+m|Sirloin 350g|
+m|Ribeye 350g|
+m|Tomahawk 900g|
+m|Porterhouse 900g|
+m|Cowboy ribeye 650g|
+m|Chateaubriand 450g|
+m|Japanese A5 wagyu filet 100g|
+m|New Zealand ribeye 300g|
+m|Australian flank 300g|
+m|Filet and grilled king prawns|
+d|Triple cooked chips|
+d|Truffle and Parmesan fries|
+d|Creamed spinach|
+d|Tenderstem broccolini|
+d|Mashed potatoes|
+d|Truffle mash|
+d|Sautéed field mushrooms|
+d|Honey and bourbon glazed carrots|
+d|Mac and cheese|
+p|Sticky toffee sundae|
+p|New York cheesecake|
+p|Apple crumble|
+p|Chocolate lava cake|
+p|Passion fruit crème brûlée|

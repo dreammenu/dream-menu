@@ -1,0 +1,22 @@
+#url https://www.saborrestaurants.co.uk/downloads/pdfs/COUNTER%20MENU%202026%20April.pdf
+s|Pan tomate (tomato bread)|12.8
+s|Piquillo pepper croquetas, Manchego|10.5
+s|Payoyo cheese croquetas, olive picada|10.5
+s|Monkfish tempura, chilli jam aioli|16.5
+s|Txistorra tortilla (Basque chorizo omelette)|19.8
+m|Presa Iberica (Iberian pork), mojo verde|20.5
+m|Stuffed piquillo pepper with braised oxtail|19.8
+m|Milk fed lamb sweetbreads and capers|22.8
+m|40 day aged ribeye, tximitxurri|45.8
+m|Cuttlefish pappardelle, Manchego pesto|21.5
+m|Seared tuna, ajo blanco, almonds|19.8
+m|Octopus, mojo rojo, baby potatoes|29.8
+m|Arroz negro (black rice), monkfish tempura, aioli|33.5
+d|Gem salad, bottarga, Manchego, pine nuts|12.8
+d|Chargrilled Spanish red peppers, hazelnut|16.5
+d|Tomato, cucumber and tuna ventresca salad|15.8
+p|Bombas de chocolate (chocolate bombs)|14.8
+p|Sabor tartaleta (tart)|12.8
+p|Goat's cheese ice cream, liquorice sauce|9.8
+p|Pineapple sorbet|8.8
+p|Spanish cheese selection, quince jam|18.8

@@ -1,0 +1,38 @@
+#url https://stjohnrestaurant.com/restaurants/smithfield/
+s|Olives|5
+s|Oysters|5
+s|Beef broth|10.8
+s|Brawn|12.8
+s|Potted pork|13.8
+s|Grilled Jerusalem artichoke, red onion and olive|12.2
+s|Deep fried pollock and aioli|12.8
+s|Grilled pork belly and celeriac|14
+s|Brown crab meat on toast|16
+s|Smoked cod's roe on toast|15
+s|Roast bone marrow and parsley salad|16.5
+s|Welsh rarebit|12.5
+m|Roast veal, fennel and green sauce|38
+m|Gilthead bream, chips and tartare sauce|34
+m|Swede cake, radicchio and goat's curd|22.8
+m|Venison liver, chicory and pickled walnut|31
+m|Crispy pig's cheek, puntarelle and roast shallot|28
+m|Hake, leeks and laverbread|30
+m|Hereford pie (to share)|60
+m|Roast teal, carrots and aioli|31
+m|Devilled tripe, chips and ketchup|25
+m|Braised rabbit, bacon, creme fraiche and mash|32
+d|Potatoes|7
+d|Greens|5.5
+d|Green salad|7
+p|Eccles cake and Lancashire cheese|12.5
+p|Date loaf and butterscotch sauce|11.8
+p|Hot chocolate pudding|12.5
+p|Walnut cake|11.5
+p|Apple crumble|11.5
+p|Apple pie|11.5
+p|Burnt cream|11.5
+p|Pear jelly and baked custard|11.8
+p|Brown bread ice cream|5.5
+p|Blackberry sorbet and vodka|10
+p|Cheese|16
+p|Madeleines (half dozen)|10

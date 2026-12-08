@@ -1,0 +1,29 @@
+#url https://trattoriaburro.com/menus/
+s|Focaccia|5.5
+s|Nocellara olives|5
+s|Salumi selection|15
+s|Anchovies, crostini and butter|15
+s|Fried artichoke, bottarga and lemon|14
+s|Bruschetta, Venetian chicken livers and prunes|15.5
+s|Vitello tonnato (veal, tuna sauce)|18.5
+s|Mozzarella, roasted Delica pumpkin, hazelnut, crispy sage|16.5
+s|Cuttlefish alla puttanesca|18
+s|Bitter leaf salad, muscat grapes, walnuts, gorgonzola dolce|14.5
+m|Fettuccine, duck and porcini ragu|21
+m|Strozzapreti all'Amatriciana|17.5
+m|Pici, cime di rapa, anchovy and chilli|16
+m|Agnolotti, ricotta, chard and sage|17
+m|Scottish cod, wilted spinach, dressed Devon crab|36
+m|Braised Swaledale lamb shoulder, bitter greens, confit garlic|34
+m|Grilled red mullet, Florence fennel, puntarelle, bagnat vert|34
+m|Red-legged partridge, Castelluccio lentils, glazed endive|36
+m|Roasted aubergine, scamorza, cannellini beans, peperonata|24
+m|42-day aged T-bone for 2-3, Marsala|110
+m|Lasagna for 3-4 to share|48
+d|Roseval potatoes|7
+d|Leaves|7
+p|Tiramisu doughnuts|11
+p|Almond cake, creme fraiche, glass of Marsala|12.5
+p|Chocolate and amaretto bunet|11
+p|Hazelnut gelato, brandy figs|7.5
+p|Italian cheese selection|17

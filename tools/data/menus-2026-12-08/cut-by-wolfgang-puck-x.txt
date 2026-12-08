@@ -1,0 +1,48 @@
+#url https://www.dorchestercollection.com/media/nhrm3crv/45-park-lane-cut-dinner-menu.pdf
+s|Spicy tuna tartare cones|19
+s|Prawn spring rolls, spiced honey|22
+s|Wolfgang Puck's crab & lobster roll|28
+s|Steak tartare bites, black truffle|24
+s|King's Beluga caviar (30g)|280
+s|Yellowtail, truffle ponzu, pickled wasabi|32
+s|Bigeye tuna tartare, avocado cream, caviar|34
+s|USDA Prime steak tartare, wagyu dripping toast|28
+s|Achill rock oysters (half dozen)|22
+s|Dorset crab & lobster Louis cocktail|32
+s|Broccoli rapini, tomato, garlic|14
+s|Wild mushrooms, shishito peppers|16
+s|Roasted sweet corn, broad beans|16
+s|Buttermilk onion rings, truffle ranch|14
+s|Sweet corn soup, corn relish|24
+s|Heritage tomato, burrata, basil pesto|32
+s|Butter lettuce salad, avocado, Stilton|20
+s|Apple, fennel, endive, dates & feta salad|18
+s|Seared Orkney scallops, garlic & chilli butter|34
+s|Sweet corn agnolotti, parmesan|34
+m|Tagliatelle, native blue lobster, confit tomatoes|68
+m|Wild mushroom risotto, chanterelles, truffle|48
+m|USDA Prime filet mignon 6oz|84
+m|USDA Prime ribeye 14oz|96
+m|Australian wagyu filet mignon 6oz|110
+m|Australian wagyu New York sirloin 6oz|105
+m|Australian wagyu ribeye 10oz|125
+m|Japanese A5 wagyu filet mignon 6oz|174
+m|Japanese A5 wagyu New York sirloin 6oz|160
+m|Japanese A5 wagyu ribeye 8oz|170
+m|Taste of CUT (three-beef tasting)|160
+m|Dry-aged native beef fillet on the bone 10oz|78
+m|Dry-aged native beef ribeye 12oz|72
+m|Kingsbury Irish wagyu New York sirloin 10oz|115
+m|Bone-in tomahawk steak 35oz|340
+m|Grilled black tiger prawns, avocado mousse|42
+m|Cornish Dover sole à la meunière|64
+m|Grilled Scottish halibut, béarnaise|52
+m|Wild sea bass Hong Kong style, sticky rice|48
+m|Grilled Scottish lobster, chilli butter|64
+m|Launceston lamb saddle & double lamb chop, chimichurri|48
+d|Roasted bone marrow|12
+d|Désirée potato purée|12
+d|Crispy French fries, herbs|12
+d|Cavatappi mac & cheese|14
+d|Sautéed French beans, confit shallots|12
+d|Creamed spinach, organic egg|14

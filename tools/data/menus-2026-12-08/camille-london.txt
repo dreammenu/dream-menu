@@ -1,0 +1,24 @@
+#url https://www.camillerestaurant.co.uk/menu
+s|Olives|4
+s|Carlingford oyster, verjus and lovage|5
+s|Puffed pig skin, smoked eel and tarragon|9
+s|Pheasant and foie gras terrine|18
+s|Beetroot, radicchio and Sinodun Hill cheese|15
+s|Snout cassoulet|16
+s|Boudin noir (black pudding) and apple mustard|16
+s|Venison tartare and black trompettes|17
+s|Calves brain, anchovy and Café de Paris butter|18
+s|Pollock, brown shrimp grenobloise|19
+m|Winter vegetable and Comté en croûte|28
+m|Chalkstream trout, chicken beurre blanc, turnip|36
+m|Duck, pomme purée and prune|48
+m|Angus steak au Riesling|
+d|Baguette and butter|4.5
+d|Pommes frites and aioli|8
+d|Autumn leaves and Spenwood cheese salad|9
+p|Cheeses: St Cera, Montgomery's Cheddar, Sparkenhoe Blue|16
+p|Meyer lemon sorbet and meringue|11
+p|Riz au lait (rice pudding) and poached pear|12
+p|Buddha's hand crêpe Suzette|12
+p|Burnt milk tart|12
+p|Brown butter canelé|3

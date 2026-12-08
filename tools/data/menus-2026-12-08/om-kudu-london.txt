@@ -1,0 +1,30 @@
+#url https://kuducollective.com/app/uploads/2026/09/menus-for-web-site-27-sep-2026-dinner.pdf
+s|Kudu bread, melted butter & house cured bacon|9
+s|Kudu bread, melted shrimp butter & seaweed|9
+s|Kudu bread, Cape Malay butter & curried shallots|9
+s|Kalahari spiced biltong|12
+s|Artichoke, labneh, honey|10
+s|Smoked prawn cruller, miso, pickled cucumber|9
+s|Oysters, tomato dashi, wakame|10
+s|Harissa chopped beef, crispy shallots|15
+s|Burrata, broad bean, pea, white anchovy|17
+s|Grilled jumbo tiger prawn, peri peri|29
+s|Cured sea trout, melon, yuzu|14
+s|Quail skewer, hot sauce, apricot|18
+m|Cape Malay monkfish, green tomato, fennel|38
+m|Poussin, pastrami spice, 'nduja|28
+m|Lamb Barnsley chop, tomato vierge|34
+m|Pork chop, monkey gland sauce|28
+m|Beef sirloin (300g), kampot pepper sauce|45
+m|Hispi cabbage, mushroom XO|24
+m|Whole sea bass (800g), zhug butter rotis|62
+m|Prime rib (850g), bordelaise, to share|98
+d|Beef fat crispy fingerling potatoes|9
+d|African carrot, ras el hanout, goat's curd|9
+d|Tenderstem broccoli, tahini|9
+d|Iceberg wedge, crème fraîche, tarragon|10
+d|Marinated tomato salad|10
+p|Rum and raisin ice cream, sherry caramel|11
+p|Kudu "Kit Kat", burnt marshmallow, kumquat|13
+p|Strawberry, elderflower cremeux, pain perdu|13
+p|Blue cheese canelé, smoked maple|6

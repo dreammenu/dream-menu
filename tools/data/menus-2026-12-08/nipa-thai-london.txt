@@ -1,0 +1,43 @@
+#url https://www.royallancaster.com/wp-content/uploads/2017/06/Nipa-ALC-Menu-Jan-2026-PAGES.pdf
+s|Ruam mitr (Thai starter selection)|30
+s|Kao krieb pak moh (chicken and peanut rice dumplings)|14
+s|Satay kai (chicken satay)|13
+s|Por pia tod (crab spring rolls)|11
+s|Tod mun pla (Thai fishcakes)|12
+s|Toong ngern yuang (crispy prawn dumplings)|14
+s|Tod mun kao pod (sweetcorn fritters)|11
+s|Phoo nim (soft-shell crab)|16
+s|Prawn crackers|6
+s|Tom kha kai (coconut soup with chicken)|14
+s|Tom yum koong (spicy prawn soup)|16
+s|Keiw nam koong (broth with prawn dumplings)|20
+s|Kaeng jued tao hoo (vegetable broth with bean curd)|14
+s|Som tam (green papaya salad)|16
+s|Yum nuea (spicy grilled beef salad)|23
+m|Panang curry with beef or pork|22
+m|Kaeng ka ree kai (yellow chicken curry)|22
+m|Kaeng kiew warn kai (green chicken curry)|24
+m|Massaman curry, chicken or beef|22
+m|Green curry with bean curd and vegetables|18
+m|Khanom jeen nam ya pu (rice noodles in crab curry)|28
+m|Kai yang (grilled marinated chicken)|24
+m|Chicken stir-fried with cashews|22
+m|Sweet and sour chicken with pineapple|22
+m|Pla nueng ma nao (steamed seabass, lime broth)|32
+m|Beef stir-fried with oyster sauce|25
+m|Phad kra prao (chicken or pork with chilli and basil)|22
+m|See krong moo tod (pork spare ribs)|22
+m|Phad kra prao koong (prawns with chilli and basil)|29
+m|Prawns with white pepper and fried garlic|29
+m|Pla phad char (fried seabass, peppercorns, lemongrass)|32
+m|Suer rong hai (grilled rib-eye, chilli sauce)|32
+m|Phad Thai with prawns|23
+m|Phad Thai with vegetables and tofu|17
+m|Phad see iew kai (flat noodles with chicken)|21
+d|Stir-fried mixed vegetables|14
+d|Kao phad koong (prawn fried rice)|20
+d|Kao phad kai (chicken fried rice)|18
+d|Egg fried rice|7
+d|Jasmine rice|7
+d|Sticky rice|7
+d|Coconut rice|7

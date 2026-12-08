@@ -1,0 +1,19 @@
+#url https://www.kilnsoho.com/menus/kiln-food-menu.pdf
+s|Aged cull yaw and cumin skewer|3.8
+s|Miang of brill and gooseberry|4.4
+s|Roasted pepper relish with pork skin|11.6
+s|Beef nahm d'tok with mustard leaf (grilled beef salad)|13.8
+s|Laap spiced mushrooms|15.6
+s|Courgette and radish salad|7.9
+s|Berries and freshwater fish sauce|14.4
+s|Vientiane koi salad of pollock|20.2
+m|Sour curry of mussels with courgette|18.1
+m|Slow grilled black bream|41.3
+m|Hang lay of braised beef neck (Northern Thai curry)|18.9
+m|Prik laap of cull yaw|20.2
+m|Gai yang with kohlrabi (grilled chicken)|22.8
+m|Tamworth pork chop with galangal relish|38.5
+m|Claypot baked glass noodles, Tamworth belly and brown crab|9.8
+d|Stir fried summer greens and soy|8.4
+d|Brown jasmine rice|2.9
+d|Sticky rice|2.9

@@ -1,0 +1,58 @@
+#url https://brigadierslondon.com/menus/a-la-carte/
+s|Pappadums and chutneys|10
+s|Achari chicken skins|9
+s|Punjabi vegetable samosas|10
+s|Kaala mutton samosas|14
+s|Prawn, softshell crab and squid Tellicherry fry|18
+s|Smoked aubergine missi rotis|10
+s|Cheese and onion bhajias|12.5
+s|Original BBQ butter chicken wings|14
+s|Aloo tokri chaat (potato basket chaat)|12
+s|Afghani lamb ribeye kebab skewer|13.5
+s|Lasooni (garlic) chicken tikka skewer|12
+s|Konkani coast masala scallops|16
+s|Indo Chinese chilli paneer lettuce cups|12
+s|Hyderabadi jheenga (prawn) poori|14
+s|Tandoori malai guinea fowl tikka puffs|12
+s|Goat tikki bun kebabs|14.5
+s|Amritsari fried fish paos (buns)|14.5
+s|Tandoori aloo gobhi vada paos|13
+s|Wagyu seekh kebab anda kati roll|15
+s|Paneer kurchan anda kati roll|14
+s|Guinea fowl reshmi kebabs|20
+s|Tandoori masala jheenga (prawns)|26
+s|Tandoori saunfia salmon|24
+s|Achari paneer shashlik|20
+m|Vegetarian sizzler|35
+m|Mixed grill sizzler (serves 2)|75
+m|Achari beef short rib|28
+m|Tandoori lamb chops|37
+m|Methi chicken chops|20
+m|Bhuna ghee masala kid goat chops|28
+m|Wood roasted sea bream pollichathu|28
+m|Sikandari kid goat shoulder|28
+m|Mixed mushroom pepper fry, Malabar paratha|22
+m|Chicken tikka butter masala|30
+m|Wagyu beef keema, bone marrow, kulcha|19
+m|Dum beef shin and bone marrow biryani|35
+m|Tawa prawn biryani|32
+m|South Indian aubergine biryani|27
+d|Bread basket|12
+d|Chilli cheese naan|4
+d|Onion and coriander kulcha|4
+d|Pudina lacha paratha|4
+d|Brigadiers house dal|7
+d|Dal makhani|8
+d|Aloo baingan masala|10
+d|Chaat masala aloos|8
+d|Paneer butter masala|13
+d|Channa masala|9
+d|Pine nut and onion pilau|7.5
+d|Tomato and onion salad|7
+d|Aubergine raita|3.5
+d|Tadka seasonal greens|10
+p|Tender coconut kulfi|12
+p|Tiramisu|12
+p|Saffron kulfi|12
+p|Gulab jamun|12
+p|BBQ brownie|12

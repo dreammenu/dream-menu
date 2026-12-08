@@ -1,0 +1,48 @@
+#url https://mountainbeakstreet.com/menu/mountain-food-menu.pdf
+s|Raw sobrassada with honey (each)|6.5
+s|Grilled sobrassada|12.5
+s|Cured dairy beef|17
+s|Pembrokeshire cockles|8.5
+s|Walnut bread with peach and sardines (each)|10
+s|Oyster with plum (each)|5.8
+s|Fresh cheese and anchovy (each)|9.5
+s|Culatta di montagna (cured ham), gem lettuce, almonds|19
+s|Courgette and fennel fritto|17
+s|Cucumber, green strawberries and mint|15.5
+s|Wild mushrooms|19
+s|Cured pollock and monkfish|22
+s|Tripe|18
+s|Roasted shellfish soup|22
+s|Grilled snails, chickpeas and onion|22
+s|Squid, black pudding and roasted red peppers|25
+s|Braised beans with cotechino sausage|20.5
+s|Spider crab omelette|19.5
+s|Beef sweetbreads and leeks|29
+s|Langoustines (each)|9.8
+m|Brill, gurnard and cockles|26
+m|Dover sole|35
+m|John Dory|32
+m|Mutton chops|28
+m|Roasted duck|70
+m|Tamworth pork collar chop|80
+m|Beef short rib|40
+m|Grilled rump|48
+m|Jersey beef sirloin|95
+m|Friesian beef sirloin|105
+m|Whole lobster caldereta (stew)|145
+d|Bread and butter|6
+d|Roasted summer vegetables|19.5
+d|Bitter leaves and anchovy|11
+d|Wood fired rice|9.5
+d|Grilled bread|6.5
+d|Smoked potatoes|9.5
+d|Tomato salad with soft curd|18.5
+d|Braised courgettes and Wakebridge cheese|18.5
+d|Shishito peppers|15.5
+d|Aubergines with plum and tomatoes|25
+p|Ensaimada (pastry) with peaches|12.5
+p|Torrija (French toast) with grilled strawberries|11.5
+p|Vanilla set cream with raspberries|14
+p|Sorbet|9
+p|Ice cream|10
+p|Cheese (per piece)|8.8

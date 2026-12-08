@@ -225,3 +225,10 @@ Left out: Pure Sweet (a dessert shop; it would tilt the dessert shares). Alston'
 
 Four helpers worked through the 83 Edinburgh venues guests name at least twice: 38 menus written, 36 used (159 in the audit: 111 Glasgow, 44 Edinburgh).
 Left out as too old: Makars Mash Bar (2021), Kampong Ah Lee (2022 delivery menu). /analysis/menus gains a Glasgow against Edinburgh section.
+
+# Sixth round, 8 December 2026 (London helpers)
+
+Four helpers worked through London's 89 listed venues: 47 menus written, 45 used (left out: Bubala, read from a search snippet; The Shoap, six vague items).
+London menus are kept out of the demand-against-supply shares (the guest panel is mostly Scottish) and compared on their own on /analysis/menus.
+From this round tools/build_menu_audit.py reads Scottish menus only; Sticks'n'Sushi (a UK chain) moves out of the main read.
+Some London files have no prices (Chez Bruce's set dinner, STK) or are partial (Sexy Fish).

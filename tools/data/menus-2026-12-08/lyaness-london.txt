@@ -1,0 +1,14 @@
+#url https://www.lyaness.com/
+s|English coastal oysters (each), blackcurrant mignonette|4
+s|Blistered peppers, paprika|10
+s|Aubergine dip, cassava chips|11
+s|Seabass ceviche tacos, red onion salsa|12
+s|Mushroom sausage roll, marmite puff pastry|11
+s|Four cheese croquettes, jalapeno mayo|13
+s|Popcorn buffalo chicken, pickled celery|14
+s|Jumbo shrimp cocktail|15
+s|Nocellara olives|7
+s|Cambrook nuts|7
+s|Salt and vinegar seaweed crisp|7
+d|Fries, Old Bay mayonnaise|7
+d|Tater tots, buttermilk ranch|9

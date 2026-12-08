@@ -1,0 +1,11 @@
+#url https://plates-london.com/tasting-menu
+s|Laminated sourdough bread, cultured butter, confit garlic|
+s|Smoked almond ricotta, English pear, verjus|
+m|Barbecued maitake mushroom, black bean mole, kimchi|
+m|Chioggia beetroot, pickled cherry, macadamia|
+m|Kabocha squash and passionfruit cappuccino|
+m|Cornish potatoes, mint, sweet and sour apricot|
+s|Apple and fennel seed sorbet|
+m|Caramelised lion's mane mushroom, quince, pickled onion|
+p|Rice pudding ice cream, jam, mulberries|
+p|Warm cacao sponge, parsnip ice cream|

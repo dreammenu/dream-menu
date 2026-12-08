@@ -47,7 +47,11 @@ if not os.path.exists(FN):
     print('menu audit: no data yet')
     raise SystemExit
 A = json.load(open(FN, encoding='utf-8'))
-V = [v for v in A['venues'] if v.get('dishes')]
+# 8 Dec 2026: the demand side is a Scottish panel, so supply is read from Scottish menus only. Menus read elsewhere
+# (London so far) stay in the audit file and are compared on /analysis/menus (tools/build_menus.py).
+_DM = js('dm-data.js')
+_NA = {v['i']: v.get('na') for v in _DM['venues']}
+V = [v for v in A['venues'] if v.get('dishes') and _NA.get(v['id']) == 'Scotland']
 PICK, P = js('pick-data.js'), js('partner-data.js')
 if len(V) < 10:
     write(None)

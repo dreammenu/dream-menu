@@ -1,0 +1,27 @@
+#url https://www.rivercafe.co.uk/
+s|Puntarelle alla Romana (chicory, anchovy dressing)|30
+s|Carciofi alla Giudea (fried whole artichokes)|35
+s|Calamari ai ferri (grilled squid, chilli, rocket)|37
+s|Mozzarella di bufala, squash, agretti|36
+s|Mazzancolle al forno (roast langoustines, garlic)|49
+s|Carpaccio di manzo (beef carpaccio)|38
+s|Pizzetta, radicchio, speck, rosemary|33
+s|Ribollita (Tuscan bread soup)|30
+m|Linguine con granchio (Devon crab, chilli, lemon)|40
+m|Taglierini al pomodoro (fine pasta, slow-cooked tomato)|34
+m|Panzotti, ricotta, walnut sauce|35
+m|Tagliatelle al ragu (veal, rabbit, pancetta)|36
+m|Rombo al forno (roast turbot, potatoes, olives)|66
+m|Coda di rospo (monkfish, clams, capers)|67
+m|Branzino ai ferri (grilled sea bass, salsa verde)|68
+m|Piccione al forno (roast pigeon, speck, celeriac)|67
+m|Stinco di vitello (veal shin, marrow, sage)|67
+m|Controfiletto di manzo (grilled sirloin, spinach)|68
+p|Chocolate Nemesis|15
+p|Lemon tart|15
+p|Prune and almond tart|15
+p|Pannacotta, grappa, rhubarb|15
+p|Lemon, almond and polenta cake|15
+p|Biscotti misti|15
+p|Gelati|12
+p|Italian cheese board|18

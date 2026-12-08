@@ -1,0 +1,24 @@
+#url https://www.oma.london/sample-food-menu
+s|Salt cod XO, labneh|7
+s|Ajvar, mizithra, hazelnut|7
+s|Hummus, tahini, hot honey|7
+s|Tarama, pickled cucumber, carob rusk|7
+s|Babaghanoush, tahini, Jerusalem artichoke crisp|7
+s|Seabass crudo, citrus|15
+s|Tuna ceviche, citrus ponzu, tempura shiso|18
+s|Datterini tomato, caper, mizithra, carob|14
+s|Endive, anchovy, graviera|15
+s|Spanakopita gratin, malwach|16
+s|Mussel saganaki, tsalafouti|16
+s|Charred lamb belly, hummus, shallot and mint salad|15
+m|Charred squid skewer, confit garlic and za'atar|28
+m|Oxtail giouvetsi (orzo bake), bone marrow|38
+m|Grilled lamb rump, salsa verde|42
+m|Cornish monkfish, XO chilli butter|45
+m|Dry-aged sirloin, girolles|68
+d|Hot potato crisps|4
+d|Wildfarmed laffa flatbread|4
+d|Açma verde (Turkish bread roll)|4.5
+d|Fennel and herb salad|7
+d|Greens and charred leek dressing|7
+d|Crispy potato, labneh, pul biber butter|8

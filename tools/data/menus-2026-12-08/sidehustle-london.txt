@@ -1,0 +1,17 @@
+#url https://www.hilton.com/en/hotels/lonnmnd-nomad-london/dining/side-hustle/
+s|Guacamole|8
+s|Sikil pak (tomato, guajillo and hazelnut dip)|6
+s|Green pipian (pistachio and jalapeno dip)|7
+s|Oysters, jalapeno mignonette (six)|28
+s|Padron peppers|9
+s|Seabass ceviche|16
+s|Vegan ceviche|12
+s|Tuna tostada|14
+s|Quesadilla|12
+s|Shiitake tacos|12
+s|Baja fish tacos|12
+s|Chicken tinga tacos|12
+s|Pork carnitas tacos|12
+s|Carne asada tacos|12
+p|Cookies and crema|12
+p|Churros|12

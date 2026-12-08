@@ -1,0 +1,51 @@
+#url https://sexyfish.com/wp-content/uploads/2026/12/SF_ALC-Menu_LDN.pdf
+s|Salt and pepper squid|
+s|Wagyu taco|
+s|King crab croquettes|
+s|Miso soup|
+s|A5 wagyu toast|
+s|Steamed edamame|
+s|Gyoza|
+s|Wagyu and foie gras gyoza|
+s|Lobster tempura|
+s|Crispy rock shrimp|
+s|Tiger prawn tempura|
+s|Yellowtail sashimi|
+s|Salmon ceviche|
+s|Wagyu tataki|
+s|O-toro tartare|
+s|Tuna tataki|
+s|Spicy tuna roll|
+s|Soft shell crab spicy miso roll|
+s|Dragon roll|
+s|Snow crab California roll|
+s|Vegan sushi (10 pieces)|26
+s|Akami sashimi (3 pieces)|24
+s|Chu-toro sashimi|24
+s|O-toro sashimi|40
+s|Hamachi sashimi|27
+m|Grilled scallops (robata)|
+m|Chicken yakitori (robata)|
+m|Grilled octopus (robata)|
+m|Glazed pork belly (robata)|
+m|Salmon teriyaki (robata)|
+m|Caramelised black cod|
+m|Japanese A5 sirloin|
+m|Australian tomahawk|
+m|Spicy beef tenderloin|
+m|Chilean seabass|
+m|Grilled lobster|
+m|King crab and bone marrow|
+m|Whole baby chicken|
+m|Caramelised lamb rack|
+m|Australian prime ribeye|
+m|Lobster udon ramen|
+d|House salad|18
+d|Japanese herbs and edamame salad|21
+d|Kimchi fried rice|
+d|Sweetcorn fried rice and truffle|
+d|Steamed rice|9
+d|Udon noodles|
+d|Grilled sweet potato|
+d|Green asparagus|
+d|Tenderstem broccoli|

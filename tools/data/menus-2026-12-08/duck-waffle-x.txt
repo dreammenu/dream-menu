@@ -1,0 +1,34 @@
+#url https://duckandwaffle.com/london/menu/dinner/
+s|Cheesy polenta croquetas (each)|5
+s|Grand pig in a blanket (each)|8
+s|Duck barbacoa tacos (each)|8.5
+s|Rare breed pork sausage roll|10
+s|Corn ribs, black garlic and fermented chilli|10
+s|BBQ-spiced pig ears|9
+s|Cranberry and squash focaccia|10
+s|House bread, spiced butter|10
+s|Rosemary and garlic bread|11
+s|'Nduja and Gruyere bread|12
+s|Harissa roasted cauliflower, dukkha, tahini|12
+s|White onion soubise soup|12
+s|Smoked salmon roulade|19
+s|Mushroom parfait, brioche|17
+s|Native beef tartare|19
+s|Foie gras creme brulee|21
+s|Lobster roll|21
+s|Scottish rope mussels, 'nduja, cider|17
+s|Sticky pork ribs|20
+s|Caesar salad|16
+m|Duck & waffle, crispy leg confit, fried duck egg|26
+m|'Wanna be' duck & waffle (oyster mushroom)|25
+m|Roasted bronze turkey|29
+m|Sirloin au poivre|49.5
+m|Wild mushroom ragu|24
+m|Roasted loin of cod|36
+m|Braised beef shin|37
+d|French fries|10
+d|Truffle and parmesan fries|11
+d|Mac 'n' cheese|16
+d|Truffle mash|10
+d|Roasted sprouts|9
+d|Harissa roasted carrots|9

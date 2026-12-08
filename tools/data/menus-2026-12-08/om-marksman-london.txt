@@ -1,0 +1,23 @@
+#url https://www.marksmanpublichouse.com/a-la-carte-sample-menu
+s|Green olives|4
+s|Pickles|4
+s|Black treacle and caraway sourdough, cultured butter|4
+s|Beef and barley bun, horseradish cream|6
+s|Devilled pig's skin, smoked cod's roe, radishes|6
+s|Lindisfarne oysters (half dozen)|19
+s|Spenwood cheese fritters, pickled walnuts|9
+s|Dorset cockles, sweetcorn, sea purslane|12
+s|Grilled ox tongue, beetroot, cobnuts|9
+s|Welsh rarebit|9
+m|Barley, goat's curd and ceps|19
+m|Grilled Brixham sole, devilled dulse butter|24
+m|Pigeon and Tamworth sausage, mash|19
+m|Chicken and girolles pie (for two)|45
+m|Grilled Hereford sirloin (for two)|70
+d|Pressed potatoes|5
+d|Buttered spring greens|5
+d|Keats Farm salad|8
+p|Brown butter and honey tart|9
+p|Baked chocolate and buckwheat, creme fraiche|9
+p|Plum and apple crumble, bay custard|9
+p|British cheeses, oat biscuits|12

@@ -1,0 +1,15 @@
+#url https://cornusrestaurant.co.uk/wp-content/uploads/2026/09/Sample-ALC-Menu-September-2026.pdf
+s|Seabass tartare, oyster cream, green apple, shiso|32
+s|Devon crab, avocado, wasabi, finger lime|36
+s|Cornish bluefin tuna, peach, basil, tomato vierge|40
+s|Provence tomatoes, Ribblesdale curd, cherries|22
+s|Vegetable tart, crispy quail's eggs, horseradish|24
+m|Spaghetti of Cornish lobster, N25 caviar|42
+m|Cornish monkfish, creamed potato, chanterelles|58
+m|Roast Scottish cod, cuttlefish, Alsace bacon|54
+m|Roast Yorkshire grouse, damson, spaghetti squash|68
+m|Roast Basque chicken, cepes, langoustines|62
+m|Roast Bresse pigeon, beetroot, cherry, foie gras|64
+m|Belted Galloway cote de boeuf (to share)|145
+d|Creamed potato with lobster|14
+d|Large leaf spinach|8

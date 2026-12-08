@@ -1,0 +1,21 @@
+#url https://moro.co.uk/menu/
+s|Ajo blanco (chilled almond gazpacho), white peaches|10
+s|Fried aubergines, spiced labneh, anchovies|14.5
+s|Cornish octopus salad, new potatoes, paprika|14.5
+s|Pan fried pigeon breast, caramelised figs|14.5
+s|Lamb's kidneys, chanterelles, jamon, toast|14.5
+s|Courgette ceviche, Manchego, almonds|14
+m|Wood roasted chicken, tabbouleh, pistachio sauce|36
+m|Charcoal grilled seabass, grilled courgette|38
+m|Charcoal grilled lamb with lentils|38
+m|Wood roasted pork belly, smoked aubergine puree|35
+m|Cornish bluefin tuna a la plancha|38
+m|Mixed vegetable mezze|30
+d|Patatas bravas|8
+d|Leaf salad|7
+p|Yoghurt cake, pistachios and pomegranate|12
+p|Malaga raisin ice cream, Pedro Ximenez|11
+p|Rosewater and cardamom ice cream|11
+p|Bowl of cherries|6
+p|Chocolate and apricot tart|12
+p|Cheese plate|18

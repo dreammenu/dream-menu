@@ -1,0 +1,19 @@
+#url https://trinityrestaurant.co.uk/menus/
+s|Trinity beef tartare|
+s|Cornish bluefin tuna Nicoise|
+s|Soused mackerel, salt baked beetroot, horseradish, buttermilk|
+s|Tartlet of Delica squash, brassicas, mushroom bolognese|
+s|Terrine of pheasant, pistachio, Sauternes glazed pear, endive|
+s|Cornish cod, oysters, salsify, champagne veloute|
+s|Warm semi smoked trout, beurre blanc, dulse, cucumber|
+s|Warm chestnut and artichoke dumpling, black truffle|
+s|Vol au vent of sweetbreads, choucroute, mustard, Alsace bacon|
+m|Game of the day|
+m|Steamed sea bass, prawn mousseline, Delica squash|
+m|Fillet of Cumbrian beef, Bourgogne onions|
+m|Fosse Meadow chicken, creamed potato, sauce vin jaune, leek|
+p|Gateau Opera|
+p|Salted caramel custard tart|
+p|Clapham honey souffle, beeswax ice cream|
+p|Warm Trinity mince pie, Christmas pudding butter|
+p|Seasonal cheese selection, house chutney|15

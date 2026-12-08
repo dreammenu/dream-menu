@@ -1,0 +1,31 @@
+#url https://www.trullorestaurant.com/menu/dinner/
+s|Sourdough with olive oil|5.5
+s|Nocellara olives|5
+s|Finocchiona salumi crochettes|9.5
+s|Salumi della rosa (cured meats)|14.5
+s|Mozzarella di bufala, grilled radicchio, sultanas|16
+s|Castelfranco, clementine, pomegranate, salted ricotta|13.5
+s|Chopped veal fillet, lardo crostini, chestnut|18
+s|Puntarelle alla Romana (chicory, anchovy)|14.5
+s|Norfolk quail with quince aioli|16
+s|Paignton scallops, 'nduja, Amalfi lemon|19
+m|Pappardelle with beef shin ragu|18
+m|Pici cacio e pepe|14
+m|Fettuccine with duck, cinnamon and orange ragu|21
+m|Tagliarini with Devon crab, chilli and lemon|24
+m|Ravioli of Delica pumpkin, gorgonzola fonduta|17
+m|Tagliarini with white truffle|48
+m|Jerusalem artichoke, cavolo nero and Baron Bigod crespelle|24
+m|Skate wing, spinach and smoked eel|33
+m|Monkfish tail, artichoke and bottarga|39
+m|Braised rabbit leg, cannellini beans, mushrooms|35
+m|Dorset lamb rump, potato, tardivo, anchovy|38
+m|Hereford chateaubriand, polenta, gorgonzola (to share)|98
+d|Leaves|6.5
+d|Cornish Mids potatoes|6.5
+p|Vanilla pannacotta with poached quince|10
+p|Tiramisu|11
+p|Chocolate and salted caramel tart|11
+p|Ricotta doughnuts, vanilla custard|12
+p|Chocolate sorbetto|7
+p|Taleggio with rye crackers and honey|14.5

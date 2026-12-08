@@ -1,0 +1,36 @@
+#url https://rules.co.uk/our-menus/
+s|Poole rock oysters (each)|5.75
+s|Loch Ryan native oysters (each)|6.75
+s|Roasted squash & apple soup|11.95
+s|Duck rillettes, fig & apple chutney|16.5
+s|Warm smoked mackerel salad, horseradish|17.5
+s|Roasted heritage beetroot salad|17.95
+s|Game terrine, blackcurrant jam|18.5
+s|Carmarthen ham, celeriac remoulade|19.95
+s|Potted shrimps with toast|19.25
+s|Salad of Dorset crab|22.95
+s|Uig Lodge smoked salmon|20.95
+m|Steak & kidney pie|26.95
+m|Steak & kidney pudding|26.95
+m|Chicken, leek & mushroom pie|26.95
+m|Fillet of Cornish pollock|29.95
+m|Roast breast of Yorkshire pheasant|29.95
+m|Cider braised pork cheeks|31.5
+m|Roasted crown of mallard|34.95
+m|Slow braised shoulder of venison|35.95
+m|Rump steak 10oz|37.25
+m|Whole grilled lemon sole|40.5
+m|Roast rib of beef for two (850g)|55
+m|Whole roast young grouse|49.5
+d|Potatoes (chips, dauphinoise or mash)|6.95
+d|Side salad (Caesar, baby gem or tomato)|8.95
+d|Creamed spinach / carrot & swede / red cabbage|6.95
+p|Apple & blackberry crumble, custard|11.95
+p|Layered hazelnut brownie|11.95
+p|Panna cotta, spiced pears|11.95
+p|Fig & almond tart|11.95
+p|Sticky toffee pudding|11.5
+p|Golden syrup sponge|11.5
+p|English cheese plate|14.95
+p|Ice creams & sorbets (per scoop)|3.75
+p|Welsh rarebit on sourdough (savoury)|8.95
