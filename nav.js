@@ -178,22 +178,49 @@ doc.addEventListener('keydown',function(e){
 });
 
 /* ---------- "On this page" jump bars ---------- */
-(function(){
-  var main=$('main'); if(!main||$('.jump',main)||$('.cs-toc',main)||$('.anav',main)||doc.body.classList.contains('no-onpage'))return;   // a page with its own contents list needs no second bar
-  function label(h){return (h.getAttribute('data-short')||h.textContent).replace(/\s+/g,' ').trim()}
-  var hs=$$('h2',main).filter(function(h){return h.id||(h.closest('section')&&h.closest('section').id&&$('h2',h.closest('section'))===h)});
-  if(hs.length<3)hs=$$('h3[id]',main);
-  if(hs.length<3)return;
-  var links=hs.slice(0,18).map(function(h){var id=h.id||h.closest('section').id;return '<a href="#'+id+'"'+(h.closest('.iv-pzone')?' class="jp-p"':'')+'>'+esc(label(h))+'</a>'}).join('');
-  var bar=doc.createElement('nav'); bar.className='jump onpage'; bar.setAttribute('aria-label','On this page');
+/* 8 Dec 2026 (Gordon: the scrolling contents is useful for navigation, put it on every desktop page): every page with
+   three or more places to jump to gets the sticky bar. Headings without an id get one; chart cards count as places, so
+   the analysis pages list their charts, and the bar is rebuilt once charts drawn after load have arrived.
+   Pages with their own contents list (the Insight Series and the quarterly side contents) keep that instead. */
+window.DM_ONPAGE=function(){
+  var main=$('main'); if(!main||$('.cs-toc',main)||$('.anav',main)||$('#map',main)&&!$('h2',main))return;
+  var own=$('.jump:not(.onpage)',main);   // a page with its own jump list keeps it, and it now follows the reader too
+  if(own){own.classList.add('onpage');own.setAttribute('aria-label','On this page');if(window.DM_ONPAGE_BIND)window.DM_ONPAGE_BIND();return;}
+  if($('.jump.onpage:not([data-auto])',main)&&!$('.jump.onpage[data-auto]',main)){if(window.DM_ONPAGE_BIND)window.DM_ONPAGE_BIND();return;}
+  var old=$('.jump.onpage',main); if(old&&!old.hasAttribute('data-auto'))return;
+  var used={};
+  function slug(t){var b=t.toLowerCase().replace(/&[a-z]+;/g,'').replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'').slice(0,40)||'part',k=b,n=2;while(used[k]||doc.getElementById(k)&&!used[k]&&doc.getElementById(k).getAttribute('data-op')!=='1')k=b+'-'+n++;used[k]=1;return k}
+  function label(el){var k=el.querySelector&&el.querySelector('.dmv-kind');var c=el.cloneNode(true);if(c.querySelectorAll)[].forEach.call(c.querySelectorAll('.pv-tag,.ptag,.mv-badge,[class*="badge"],[class*="-tag"],.lock,svg'),function(x){x.remove()});var t=(k?k.textContent.split(':')[0]:(el.getAttribute('data-short')||c.textContent)).replace(/\s+/g,' ').trim();return t.length>44?t.slice(0,42).replace(/\s+\S*$/,'')+'…':t}
+  function visible(el){return !el.closest('[hidden],.dmv-tip,.mp,.mnav,footer,.jump,dialog,details:not([open])')&&el.getClientRects().length}
+  var marks=[];
+  $$('h2, h3.iv-h3, .dmv-card[id]',main).forEach(function(el){
+    if(!visible(el))return;
+    if(el.tagName==='H2'&&el.closest('.dmv-card'))return;
+    var host=el;
+    if(el.tagName==='H2'){var sec=el.closest('section');if(!el.id&&sec&&sec.id&&$('h2',sec)===el)host=sec;}
+    var t=el.classList.contains('dmv-card')?label(el):label(el.tagName==='H2'?el:el);
+    if(!t||t.length<2)return;
+    if(!host.id){host.id=slug(t);host.setAttribute('data-op','1');}
+    if(marks.some(function(m){return m[1]===t})){var kk=el.querySelector&&el.querySelector('.dmv-kind');var tail=kk&&kk.textContent.split(':')[1];if(tail)t=tail.trim().replace(/^./,function(x){return x.toUpperCase()});}
+    marks.push([host.id,t,!!el.closest('.iv-pzone')]);
+  });
+  var seen={};marks=marks.filter(function(m){if(seen[m[0]])return false;seen[m[0]]=1;return true});
+  if(marks.length<3){if(old)old.remove();return;}
+  var links=marks.slice(0,24).map(function(m){return '<a href="#'+m[0]+'"'+(m[2]?' class="jp-p"':'')+'>'+esc(m[1])+'</a>'}).join('');
+  var bar=old||doc.createElement('nav'); bar.className='jump onpage'; bar.setAttribute('aria-label','On this page'); bar.setAttribute('data-auto','1');
   bar.innerHTML='<div class="wrap"><span class="onpage-l">On this page</span>'+links+'</div>';
-  var sub=$('.subnav:not(.secnav)',main), first=main.firstElementChild;
-  while(first&&first.classList.contains('secnav'))first=first.nextElementSibling;
-  var after=sub||(first&&first.tagName==='SECTION'?first:null);
-  if(!after&&first&&first.classList.contains('confidential')){var nx=first.nextElementSibling;after=nx&&nx.tagName==='SECTION'?nx:first;}
-  if(after&&after.nextElementSibling&&after.nextElementSibling.classList.contains('h-stats'))after=after.nextElementSibling;
-  if(after)after.insertAdjacentElement('afterend',bar);
-})();
+  if(!old){
+    var sub=$('.subnav',main), first=main.firstElementChild;
+    while(first&&first.classList.contains('secnav'))first=first.nextElementSibling;
+    var after=sub||(first&&(first.tagName==='SECTION'||first.tagName==='HEADER')?first:null);
+    if(!after&&first&&first.classList.contains('confidential')){var nx=first.nextElementSibling;after=nx&&nx.tagName==='SECTION'?nx:first;}
+    if(after&&after.nextElementSibling&&after.nextElementSibling.classList.contains('h-stats'))after=after.nextElementSibling;
+    if(after)after.insertAdjacentElement('afterend',bar);else main.insertAdjacentElement('afterbegin',bar);
+  }
+  if(window.DM_ONPAGE_BIND)window.DM_ONPAGE_BIND();
+};
+window.DM_ONPAGE();
+window.addEventListener('load',function(){setTimeout(window.DM_ONPAGE,600)});   // charts drawn from data that loads late
 
 /* ---------- Explore page ---------- */
 (function(){
@@ -255,17 +282,22 @@ doc.addEventListener('keydown',function(e){
       });
     },{passive:true});
   }
-  // 2. "On this page" follows the reader and marks the current section
-  var bar=$('.jump.onpage');
-  if(bar&&'IntersectionObserver' in window){
-    var links=$$('a[href^="#"]',bar), map={}, cur=null;
-    links.forEach(function(a){var t=doc.getElementById(a.getAttribute('href').slice(1)); if(t){var sec=t.tagName==='SECTION'?t:(t.closest('section')||t); map[sec.id||t.id]=a;}});
-    var io=new IntersectionObserver(function(es){
-      es.forEach(function(e){ if(e.isIntersecting){ var a=map[e.target.id]; if(a&&a!==cur){ if(cur)cur.removeAttribute('aria-current'); cur=a; a.setAttribute('aria-current','true');
-        var w=a.parentNode; if(w.scrollWidth>w.clientWidth)w.scrollTo({left:a.offsetLeft-w.clientWidth/2+a.offsetWidth/2,behavior:'smooth'}); } } });
-    },{rootMargin:'-20% 0px -70% 0px'});
-    Object.keys(map).forEach(function(id){var t=doc.getElementById(id); if(t)io.observe(t)});
-  }
+  // 2. "On this page" follows the reader and marks the current section (re-bound when the bar is rebuilt)
+  var _io=null;
+  window.DM_ONPAGE_BIND=function(){
+    var bar=$('.jump.onpage'); if(!bar)return;
+    // 8 Dec 2026: the current item is the last place whose top the reader has scrolled past (works for grids and charts)
+    var items=$$('a[href^="#"]',bar).map(function(a){return [a,doc.getElementById(a.getAttribute('href').slice(1))]}).filter(function(x){return x[1]});
+    var cur=null, tick=false;
+    function pick(){tick=false;var line=innerHeight*0.28,best=null,bt=-1e9;
+      items.forEach(function(x){var r=x[1].getBoundingClientRect();if(r.height===0&&r.width===0)return;if(r.top<=line&&r.top>bt){bt=r.top;best=x[0]}});
+      if(!best&&items.length)best=null;
+      if(best!==cur){if(cur)cur.removeAttribute('aria-current');cur=best;if(best){best.setAttribute('aria-current','true');var w=best.parentNode;if(w.scrollWidth>w.clientWidth)w.scrollTo({left:best.offsetLeft-w.clientWidth/2+best.offsetWidth/2,behavior:'smooth'});}}}
+    if(bar._onScroll)removeEventListener('scroll',bar._onScroll);
+    bar._onScroll=function(){if(!tick){tick=true;requestAnimationFrame(pick)}};
+    addEventListener('scroll',bar._onScroll,{passive:true});pick();
+  };
+  window.DM_ONPAGE_BIND();
   // 3. breadcrumbs: where this page sits, taken from the menu itself
   var PARENT={area:['For foodies','/map','City guides','/cities'],city:['For foodies','/map','City guides','/cities'],venue:['For foodies','/map','Venue map','/map'],trends:['Analysis','/analysis','Dish trends','/trends'],'case-studies':['Reports','/report','Insight Series','/case-studies'],report:['Reports','/report','Report 2026','/report'],quarterly:['Reports','/report','State of the Menu','/quarterly']};
   var seg=path.split('/').filter(Boolean), trail=[], here=null, nextUp=null;
