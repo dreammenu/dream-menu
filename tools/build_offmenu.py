@@ -34,7 +34,9 @@ def norm(s):
 REGION_OF = {'Ghana': 'Africa', 'Morocco': 'Africa', 'Pakistan': 'Asia', 'Belgium': 'Europe', 'Norway': 'Europe'}
 
 
-ALIAS = {'jenis splendid ice creams': 'jenis ice cream', 'st johns': 'st john'}
+# spellings the show's own list uses for one venue
+ALIAS = {'jenis splendid ice creams': 'jenis ice cream', 'st johns': 'st john', 'hija de sanches': 'hija de sanchez',
+         'bertles salon': 'bertels', 'bertels salon': 'bertels', 'dumplings legend': 'dumplings legend'}
 
 
 def km(a, b, c, d):

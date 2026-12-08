@@ -879,7 +879,53 @@ def area_page(ck, an):
                  'itemListElement': [{'@type': 'ListItem', 'position': i, 'name': v['n']} for i, v in enumerate(vs[:12], 1)]})
 
 
+# Early guides (8 Dec 2026, Gordon: "build city guides as placeholders with smaller numbers"): every other city with at
+# least EARLY_MIN places between Dream Menu guests and the Off Menu podcast's list. Counts only, no shares: too few guests.
+EARLY_MIN = 3
+_cset = set(CITIES)
+EARLY = sorted([k for k in set(_bc) | set(_omc) if k[0] and k not in _cset
+                and len([v for v in _bc.get(k, []) if v.get('y') != 'area']) + len(_omc.get(k, [])) >= EARLY_MIN],
+               key=lambda k: (-len(_bc.get(k, [])), -len(_omc.get(k, [])), k[0]))
+
+
+def early_page(c, co):
+    M = _cm.get((c, co)) or {}
+    dm = [v for v in _bc.get((c, co), []) if v.get('y') != 'area' and v.get('s') != 'closed']
+    om = _omc.get((c, co), [])
+    g = M.get('g') or 0
+    where = co if co != 'United Kingdom' else (M.get('na') or (dm or om)[0].get('na') or co)
+    lede = (f'{fmt(g)} Dream Menu guest{" has" if g == 1 else "s have"} named {fmt(len(dm))} place{"" if len(dm) == 1 else "s"} in {E(c)} so far'
+            if dm else f'No Dream Menu guest has named a place in {E(c)} yet')
+    lede += (f', and guests on the Off Menu podcast recommend {fmt(len(om))} more.' if om and dm else
+             f'. Guests on the Off Menu podcast recommend {fmt(len(om))}.' if om else '.')
+    dm_html = ('<div class="card ct-wide"><h2>Named by Dream Menu guests</h2><ol class="pg-list">'
+               + ''.join(f'<li>{vlink(v)} <span class="pg-mut">{fmt(v["m"])} mention{"" if v["m"] == 1 else "s"}'
+                         f'{(" · " + E((v.get("k") or [[""]])[0][0])) if v.get("k") else ""}</span></li>' for v in dm[:15]) + '</ol></div>') if dm else ''
+    om_card = ('<div class="card ct-wide"><h2>Recommended on the Off Menu podcast</h2><ol class="pg-list">'
+               + ''.join(f'<li>{vlink(v)} <span class="pg-mut">{E(", ".join(v["om"]["g"][:2]))}</span></li>' for v in om[:15]) + '</ol>'
+               + (f'<p class="pg-mut"><a href="/map">{fmt(len(om) - 15)} more on the map</a></p>' if len(om) > 15 else '')
+               + '<p class="pg-mut" style="font-size:12px">From the <a href="https://www.offmenupodcast.co.uk/restaurants" rel="noopener">Recommended Restaurants list</a> of the Off Menu podcast with Ed Gamble and James Acaster, &copy; Plosive. '
+               + 'Dishes by episode from <a href="https://offmenurecs.com/" rel="noopener">Off Menu Recs</a>, a fan project. An outside source, not counted in Dream Menu figures. Dream Menu is not affiliated with the show.</p></div>') if om else ''
+    others = ''.join(f'<a class="pg-chip" href="/city/{cslug(*k)}">{E(k[0])}</a>' for k in CITIES[:12])
+    body = f'''<section class="pg-hero"><div class="wrap">
+  <p class="eyebrow"><a href="/cities">City guides</a> · {E(where)}</p>
+  <h1>Where {E(c)}&rsquo;s foodies <em>eat</em></h1>
+  <p class="lede">{lede}</p>
+  <p class="pg-early"><b>Early guide.</b> There aren&rsquo;t enough interviews here yet for shares or rankings, so this page lists places rather than ranking them. It fills in as more guests take part. <a href="/take-part">Add your dream menu</a>.</p>
+  <div class="pg-facts"><div><b>{fmt(g)}</b><span>guest{"" if g == 1 else "s"}</span></div><div><b>{fmt(len(dm))}</b><span>named by guests</span></div><div><b>{fmt(len(om))}</b><span>Off Menu picks</span></div></div>
+  <p class="pg-mut"><a href="/map">Open {E(c)} on the map</a>{(" · <a href=" + chr(34) + "/rankings?market=" + quote(M["id"]) + chr(34) + ">Rankings</a>") if M.get("id") else ""}</p>
+</div></section>
+<section><div class="wrap pg-grid">
+  {dm_html}
+  {om_card}
+  <div class="card"><h2>Fuller city guides</h2><div class="pg-chips">{others}</div></div>
+</div>{SRC}</section>'''
+    return page(f'/city/{cslug(c, co)}', f'Where {c}’s foodies eat: early guide | Dream Menu',
+                f'An early guide to {c}: the places Dream Menu guests have named so far, with restaurants recommended on the Off Menu podcast.', body)
+
+
 cwritten = [city_page(*k) for k in CITIES]
+cwritten += [early_page(*k) for k in EARLY]
 cwritten += [area_page(ck, an) for (ck, an) in AREA_V]
 for fn in glob.glob('area/*.html'):
     if fn not in cwritten:
@@ -891,11 +937,16 @@ _cards = ''.join(
     f'<a class="ct-card" href="/city/{cslug(*k)}"><b>{E(k[0])}</b><span>{E(k[1] if k[1] != "United Kingdom" else (_cm[k].get("na") or ""))}</span>'
     f'<em>{fmt(len([v for v in _bc[k] if v.get("y") != "area"]))} venues · {fmt(_cm[k]["g"])} guest{"" if _cm[k]["g"] == 1 else "s"}</em>'
     f'<small>{E(_bc[k][0]["n"])} leads</small>{"" if _cm[k]["g"] >= DEEP_G else "<i>Early signal</i>"}</a>' for k in CITIES)
+_early_cards = ''.join(
+    f'<a class="ct-card" href="/city/{cslug(*k)}"><b>{E(k[0])}</b><span>{E(k[1] if k[1] != "United Kingdom" else ((_cm.get(k) or {}).get("na") or ""))}</span>'
+    f'<em>{fmt(len(_bc.get(k, [])))} named · {fmt(len(_omc.get(k, [])))} Off Menu</em><i>Early guide</i></a>' for k in EARLY)
 cwritten.append(page('/cities', 'City guides: where foodies eat, city by city | Dream Menu',
-    f'{len(CITIES)} city guides built from Dream Menu interviews: the venues food-led guests name most, hidden gems and what sets each city apart.',
+    f'{len(CITIES)} city guides and {len(EARLY)} early guides built from Dream Menu interviews: the venues food-led guests name most, hidden gems and what sets each city apart.',
     f'''<section class="pg-hero"><div class="wrap"><p class="eyebrow">Where to eat</p><h1>City guides, <em>by the people who eat there</em></h1>
 <p class="lede">No critics and no paid placements. Each guide is built from the venues guests name when asked for their dream menu. Cities appear once guests have named at least {CITY_MIN_V} places there.</p></div></section>
 <section><div class="wrap"><div class="ct-grid">{_cards}</div>
+<h2 class="pg-h2" style="margin-top:26px">Early guides</h2><p class="pg-mut" style="margin:-6px 0 12px">Cities with too few interviews to rank yet: the places guests have named so far, with Off Menu podcast picks.</p>
+<div class="ct-grid">{_early_cards}</div>
 <p class="pg-mut">Your city missing or thin? <a href="/take-part">Add your dream menu</a>, or explore every venue on the <a href="/map">map</a>.</p>{SRC}</div></section>''',
     {'@context': 'https://schema.org', '@type': 'CollectionPage', 'name': 'Dream Menu city guides', 'url': f'{SITE}/cities'}))
 written += cwritten

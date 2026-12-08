@@ -402,3 +402,5 @@ copyable as text. No data downloads.
   - **City guides**: every guide gets the Off Menu card.
   - **Map**: the Off Menu bar now switches and filters these pins in the main layer.
   - The "Award" tag after venue names in the "Most named" lists is removed.
+- **Master sheet:** 127 venue cells in MENU RESPONSES rows 1120-1191 corrected in the Google Sheet itself (`tools/data/sheet-corrections-2026-12-08.json` lists every cell).
+- **Early city guides:** 43 placeholder guides (`early_page` in build_venue_pages.py) for cities with at least 3 places between Dream Menu guests and the Off Menu list. They list venues with counts, not shares, carry the credited Off Menu card, and sit in their own section on /cities.
