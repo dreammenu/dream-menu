@@ -1,0 +1,27 @@
+#!/usr/bin/env python3
+"""Move venues to the city their confirmed address is in, then rerun clean_venues.py to recount markets.
+
+  python3 tools/fix_venue_city.py tools/data/venue-city-fixes-2026-12-08.json && python3 tools/clean_venues.py
+Corrected names are also queued under 'rename' in venue-cleanup.json so the partner extract rows are rewritten.
+"""
+import json, os, sys
+sys.path.insert(0, os.path.dirname(__file__))
+import add_venues as av  # noqa: E402
+
+spec = json.load(open(sys.argv[1], encoding='utf-8'))['fix']
+parts = av.load('dm-data.js', 'DM'); D = parts[1]
+V = {v['i']: v for v in D['venues']}
+rules = json.load(open('tools/data/venue-cleanup.json', encoding='utf-8'))
+n = 0
+for vid, f in spec.items():
+    v = V.get(vid)
+    if not v:
+        continue
+    v['c'] = f['c']; v['na'] = f['na']; v['tw'] = ''
+    if f.get('n'):
+        v['n'] = f['n']
+    rules['rename'][vid] = v['n']   # also makes clean_venues rewrite the partner row
+    n += 1
+av.save('dm-data.js', 'DM', parts, D)
+open('tools/data/venue-cleanup.json', 'w', encoding='utf-8').write(json.dumps(rules, indent=1, ensure_ascii=False) + '\n')
+print('moved', n, 'venues to their address city')

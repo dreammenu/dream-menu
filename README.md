@@ -414,3 +414,7 @@ copyable as text. No data downloads.
   - It places one faint food doodle in a page's header, but only where there is clear space to the right of the text.
   - It adds another doodle beside the footer logo.
   - City guides are skipped, because they have their skyline.
+- City guides, later the same day:
+  - The Off Menu card now sits straight after "Most named". For each venue it shows the cuisine, the guests who recommended it, the episodes and up to three different dishes picked on air.
+  - The header shows an Off Menu count.
+  - 20 venues filed under the wrong city were moved to the city in their confirmed address (`tools/fix_venue_city.py`, `tools/data/venue-city-fixes-2026-12-08.json`).

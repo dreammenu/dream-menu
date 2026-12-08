@@ -1,0 +1,105 @@
+{
+ "note": "Venues filed under the wrong city (usually the guest's home city) although their confirmed address is elsewhere; found by checking every address against its city, 8 Dec 2026. city, nation, optional corrected name.",
+ "fix": {
+  "agacan-glasgow": {
+   "c": "Dundee",
+   "na": "Scotland",
+   "n": null
+  },
+  "taco-libre-glasgow": {
+   "c": "Edinburgh",
+   "na": "Scotland",
+   "n": null
+  },
+  "100-princes-street-glasgow": {
+   "c": "Edinburgh",
+   "na": "Scotland",
+   "n": null
+  },
+  "amuse-by-kevin-dalgleish-edinburgh": {
+   "c": "Aberdeen",
+   "na": "Scotland",
+   "n": null
+  },
+  "ave-mario-glasgow": {
+   "c": "London",
+   "na": "England",
+   "n": null
+  },
+  "bangkok-diners-club-glasgow": {
+   "c": "Manchester",
+   "na": "England",
+   "n": null
+  },
+  "bob-bob-ricard-edinburgh": {
+   "c": "London",
+   "na": "England",
+   "n": null
+  },
+  "cafe-boheme-edinburgh": {
+   "c": "Aberdeen",
+   "na": "Scotland",
+   "n": null
+  },
+  "dorian-edinburgh": {
+   "c": "London",
+   "na": "England",
+   "n": null
+  },
+  "fisher-s-on-the-shore-glasgow": {
+   "c": "Edinburgh",
+   "na": "Scotland",
+   "n": null
+  },
+  "giulia-glasgow": {
+   "c": "London",
+   "na": "England",
+   "n": null
+  },
+  "harajuku-glasgow": {
+   "c": "Edinburgh",
+   "na": "Scotland",
+   "n": "Harajuku Kitchen"
+  },
+  "la-bonne-auberge-edinburgh": {
+   "c": "Glasgow",
+   "na": "Scotland",
+   "n": null
+  },
+  "mary-glasgow": {
+   "c": "Edinburgh",
+   "na": "Scotland",
+   "n": "Mary's Milk Bar"
+  },
+  "mountain-glasgow": {
+   "c": "London",
+   "na": "England",
+   "n": null
+  },
+  "new-wave-glasgow": {
+   "c": "Manchester",
+   "na": "England",
+   "n": "New Wave Ramen"
+  },
+  "sargasso-whitstable": {
+   "c": "Margate",
+   "na": "England",
+   "n": null
+  },
+  "scotts-mount-glasgow": {
+   "c": "London",
+   "na": "England",
+   "n": "Scott's"
+  },
+  "tiffney-s-steak-house-edinburgh": {
+   "c": "Glasgow",
+   "na": "Scotland",
+   "n": null
+  },
+  "hitchen-s-barn-oakham": {
+   "c": "Oakham",
+   "na": "England",
+   "n": null
+  }
+ }
+}

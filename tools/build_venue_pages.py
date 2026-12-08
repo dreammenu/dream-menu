@@ -741,6 +741,36 @@ import sketch as _sk
 _SK = json.load(open(os.path.join(ROOT, 'tools/data/city-sketches.json'), encoding='utf-8'))['cities']
 
 
+OM_CREDIT = ('<p class="pg-mut" style="font-size:12px;margin-top:10px">From the <a href="https://www.offmenupodcast.co.uk/restaurants" rel="noopener">Recommended Restaurants list</a> '
+             'of the Off Menu podcast with Ed Gamble and James Acaster, &copy; Plosive. Dishes picked on air from <a href="https://offmenurecs.com/" rel="noopener">Off Menu Recs</a>, '
+             'a fan project. An outside source, never counted in Dream Menu figures. Dream Menu is not affiliated with the show.</p>')
+
+
+def om_card(c, vs, n=15, wide=True):
+    """Off Menu podcast picks for a city: who recommended each place on the show, its cuisine and the dishes picked on air."""
+    if not vs:
+        return ''
+    rows = []
+    for v in vs[:n]:
+        o = v['om']; g = o.get('g') or []
+        dishes, seen = [], set()
+        for p in (o.get('p') or []):
+            for d in p[2]:
+                key = ' '.join(sorted(set(re.findall(r'[a-z]+', d.lower())) - {'with', 'and', 'the', 'of', 'a'}))[:40]
+                if key and key not in seen and not any(key in k2 or k2 in key for k2 in seen):
+                    seen.add(key); dishes.append(d)
+        dishes = dishes[:3]
+        eps = sorted({p[1] for p in (o.get('p') or [])})
+        meta = ' · '.join(x for x in [E(o.get('cu') or ''), E(', '.join(g[:3]) + (f' and {len(g) - 3} more' if len(g) > 3 else ''))] if x)
+        rows.append(f'<li><div class="om-h">{vlink(v)}<span class="om-n">{len(g)} guest{"" if len(g) == 1 else "s"}</span></div>'
+                    f'<div class="pg-mut">{meta}{(" · episode" + ("s " if len(eps) > 1 else " ") + ", ".join(map(str, eps[:4]))) if eps else ""}</div>'
+                    + (f'<div class="om-d">{"".join(f"<span>{E(d)}</span>" for d in dishes)}</div>' if dishes else '') + '</li>')
+    more = f'<p class="pg-mut"><a href="/map">{fmt(len(vs) - n)} more on the map</a> · <a href="/rankings">Rank them all</a></p>' if len(vs) > n else '<p class="pg-mut"><a href="/rankings">Off Menu rankings</a></p>'
+    return (f'<div class="card{" ct-wide" if wide else ""} om-card" id="off-menu"><h2>Recommended on the Off Menu podcast</h2>'
+            f'<p class="pg-mut" style="margin-top:-4px">{fmt(len(vs))} place{"s" if len(vs) != 1 else ""} in {E(c)} recommended by guests on the podcast, most recommended first.</p>'
+            f'<ol class="om-list">{"".join(rows)}</ol>{more}{OM_CREDIT}</div>')
+
+
 def city_art(c, co):
     """A fun fact and an original line sketch of the city's skyline, for the guide's header (8 Dec 2026)."""
     k = cslug(c, co); spec = _SK.get(k)
@@ -774,12 +804,7 @@ def city_page(c, co):
                  + ''.join(f'<li>{vlink(v)}</li>' for v in _lv[:12]) + '</ul>'
                  + (f'<p class="pg-mut"><a href="/map">{fmt(len(_lv) - 12)} more on the map</a></p>' if len(_lv) > 12 else '') + '</div>') if _lv else ''
     _ov = _omc.get((c, co), [])
-    om_html = (f'<div class="card"><h2>Recommended on the Off Menu podcast</h2><p class="pg-mut" style="margin-top:-4px">{fmt(len(_ov))} place{"s" if len(_ov) != 1 else ""} in {E(c)} '
-               f'{"are" if len(_ov) != 1 else "is"} recommended by guests on the Off Menu podcast, most recommended first. An outside source, not counted above.</p><ul class="pg-list">'
-               + ''.join(f'<li>{vlink(v)} <span class="pg-mut">{E(", ".join(v["om"]["g"][:2]))}</span></li>' for v in _ov[:12]) + '</ul>'
-               + (f'<p class="pg-mut"><a href="/map">{fmt(len(_ov) - 12)} more on the map</a></p>' if len(_ov) > 12 else '')
-               + '<p class="pg-mut" style="font-size:12px">From the <a href="https://www.offmenupodcast.co.uk/restaurants" rel="noopener">Recommended Restaurants list</a> of the Off Menu podcast with Ed Gamble and James Acaster, &copy; Plosive. '
-               + 'Dishes by episode from <a href="https://offmenurecs.com/" rel="noopener">Off Menu Recs</a>, a fan project. Dream Menu is not affiliated with the show.</p></div>') if _ov else ''
+    om_html = om_card(c, _ov)
     # what this city names more than everywhere else (points of share), deep markets only
     over = ''
     if deep:
@@ -813,7 +838,7 @@ def city_page(c, co):
   <p class="eyebrow"><a href="/cities">City guides</a> · {E(co if co != "United Kingdom" else (M.get("na") or co))}</p>
   <h1>Where {E(c)}&rsquo;s foodies <em>eat</em></h1>
   <p class="lede">{lede}</p>{early}
-  <div class="pg-facts"><div><b>{fmt(M["g"])}</b><span>guests</span></div><div><b>{fmt(len(vs))}</b><span>venues named</span></div><div><b>{100 * tot / max(1, D["meta"]["mentions"]):.1f}%</b><span>of all mentions</span></div><div><b>{aw_n}</b><span>hold a guide award</span></div></div>
+  <div class="pg-facts"><div><b>{fmt(M["g"])}</b><span>guests</span></div><div><b>{fmt(len(vs))}</b><span>venues named</span></div><div><b>{100 * tot / max(1, D["meta"]["mentions"]):.1f}%</b><span>of all mentions</span></div><div><b>{aw_n}</b><span>hold a guide award</span></div>{f'<div><b>{fmt(len(_ov))}</b><span><a href="#off-menu">Off Menu picks</a></span></div>' if _ov else ''}</div>
   <p class="pg-mut"><a href="#best-for">Best for seafood, cocktails and more</a> · <a href="/map">Open {E(c)} on the map</a> · <a href="/rankings?market={quote(M['id'])}">Rankings</a></p>
   {city_art(c, co)}
 </div></section>
@@ -821,11 +846,11 @@ def city_page(c, co):
 {best_for(vs, c, M['id'], min_v=2 if deep else 1)}
 <section><div class="wrap pg-grid">
   <div class="card ct-wide"><h2>Most named in {E(c)}</h2>{_vi(f'Each bar is a venue’s share of all venue mentions in {c}. One guest can name several venues, so this measures how often a place comes to mind, not how good it is.' + ('' if deep else chr(10) + 'With few guests so far, the order can change with a handful of interviews.'))}{top_html}</div>
+  {om_html}
   {('<div class="card"><h2>Hidden gems and next stops</h2><p class="pg-mut" style="margin-top:-4px">Outside the top ten, named by guests as a gem or the place they want to try next.</p><ol class="pg-list">' + gems_html + '</ol></div>') if gems else ''}
   {over}
   {aw_html}
   {list_html}
-  {om_html}
 </div></section>
 {__import__('r26').glasgow_depth() if (c, co) == ('Glasgow', 'United Kingdom') else ''}
 {('<section><div class="wrap"><h2 class="pg-h2">In guests&rsquo; words</h2><div class="pg-quotes">' + ''.join(qs[:4]) + '</div></div></section>') if qs else ''}
@@ -916,11 +941,7 @@ def early_page(c, co):
     dm_html = ('<div class="card ct-wide"><h2>Named by Dream Menu guests</h2><ol class="pg-list">'
                + ''.join(f'<li>{vlink(v)} <span class="pg-mut">{fmt(v["m"])} mention{"" if v["m"] == 1 else "s"}'
                          f'{(" · " + E((v.get("k") or [[""]])[0][0])) if v.get("k") else ""}</span></li>' for v in dm[:15]) + '</ol></div>') if dm else ''
-    om_card = ('<div class="card ct-wide"><h2>Recommended on the Off Menu podcast</h2><ol class="pg-list">'
-               + ''.join(f'<li>{vlink(v)} <span class="pg-mut">{E(", ".join(v["om"]["g"][:2]))}</span></li>' for v in om[:15]) + '</ol>'
-               + (f'<p class="pg-mut"><a href="/map">{fmt(len(om) - 15)} more on the map</a></p>' if len(om) > 15 else '')
-               + '<p class="pg-mut" style="font-size:12px">From the <a href="https://www.offmenupodcast.co.uk/restaurants" rel="noopener">Recommended Restaurants list</a> of the Off Menu podcast with Ed Gamble and James Acaster, &copy; Plosive. '
-               + 'Dishes by episode from <a href="https://offmenurecs.com/" rel="noopener">Off Menu Recs</a>, a fan project. An outside source, not counted in Dream Menu figures. Dream Menu is not affiliated with the show.</p></div>') if om else ''
+    om_html = om_card(c, om)
     others = ''.join(f'<a class="pg-chip" href="/city/{cslug(*k)}">{E(k[0])}</a>' for k in CITIES[:12])
     body = f'''<section class="pg-hero"><div class="wrap">
   <p class="eyebrow"><a href="/cities">City guides</a> · {E(where)}</p>
@@ -933,7 +954,7 @@ def early_page(c, co):
 </div></section>
 <section><div class="wrap pg-grid">
   {dm_html}
-  {om_card}
+  {om_html}
   <div class="card"><h2>Fuller city guides</h2><div class="pg-chips">{others}</div></div>
 </div>{SRC}</section>'''
     return page(f'/city/{cslug(c, co)}', f'Where {c}’s foodies eat: early guide | Dream Menu',

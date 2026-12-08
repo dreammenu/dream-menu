@@ -2,19 +2,19 @@
 "extract": "2026-12-08",
 "built": "2026-12-08",
 "source": "Food Standards Agency, Food Hygiene Information Scheme open data (Open Government Licence v3.0)",
-"n_scot": 1394,
-"n_exact": 857,
+"n_scot": 1386,
+"n_exact": 850,
 "n_listed": 803,
 "n_new": 28,
-"n_check": 156,
+"n_check": 149,
 "ir_named": 11.4,
 "ir_all": 9.1,
 "lic": {
 "n": 1306,
-"matched": 172,
+"matched": 173,
 "latest": "2026-05-27"
 },
-"n_rated": 748,
+"n_rated": 747,
 "n_pool": 13122,
 "v": {
 "crabshakk-finnieston-x": {
@@ -4195,9 +4195,6 @@
 "c": 0.9,
 "rn": "Atlantic"
 },
-"ave-mario-glasgow": {
-"s": "check"
-},
 "avoca-express-x": {
 "s": "listed",
 "r": "Pass",
@@ -4400,9 +4397,6 @@
 "g": "2008-10-10",
 "h": "158da16354"
 }
-},
-"bob-bob-ricard-edinburgh": {
-"s": "check"
 },
 "bonnar-edinburgh": {
 "s": "check"
@@ -4866,9 +4860,6 @@
 "c": 1.0,
 "rn": "Doh"
 },
-"dorian-edinburgh": {
-"s": "check"
-},
 "dory-bistro-gallery-glasgow": {
 "s": "listed",
 "r": "Pass",
@@ -5106,9 +5097,6 @@
 "q": "postcode",
 "c": 1.0,
 "rn": "GIO'S BY LA LOMBARDA"
-},
-"giulia-glasgow": {
-"s": "check"
 },
 "glenelg-inn-x": {
 "s": "listed",
@@ -5754,12 +5742,12 @@
 "mary-glasgow": {
 "s": "listed",
 "r": "Pass",
-"d": "2024-07-12",
-"t": "Restaurant/Cafe/Canteen",
-"f": "1709348",
-"q": "near",
+"d": "2024-06-12",
+"t": "Takeaway/sandwich shop",
+"f": "662711",
+"q": "postcode",
 "c": 1.0,
-"rn": "Mary's Bistro Cafe"
+"rn": "Mary's Milk Bar"
 },
 "massawa-x": {
 "s": "listed",
@@ -5870,9 +5858,6 @@
 "c": 1.0,
 "rn": "The Mosque Kitchen"
 },
-"mountain-glasgow": {
-"s": "check"
-},
 "mr-chef-uddingston": {
 "s": "listed",
 "r": "Pass",
@@ -5948,9 +5933,6 @@
 "q": "postcode",
 "c": 1.0,
 "rn": "Neka"
-},
-"new-wave-glasgow": {
-"s": "check"
 },
 "nishiki-edinburgh": {
 "s": "listed",
@@ -6385,9 +6367,6 @@
 "q": "postcode",
 "c": 1.0,
 "rn": "Sano Pizza"
-},
-"scotts-mount-glasgow": {
-"s": "check"
 },
 "scotts-south-queensferry-edinburgh": {
 "s": "check"
@@ -7118,7 +7097,13 @@
 "f": "799164",
 "q": "postcode",
 "c": 0.9,
-"rn": "Tiffney's"
+"rn": "Tiffney's",
+"lic": {
+"no": "GC0761",
+"cap": 60,
+"g": "2008-10-06",
+"h": "a41159e554"
+}
 },
 "tiki-bar-and-kitch-glasgow": {
 "s": "listed",
