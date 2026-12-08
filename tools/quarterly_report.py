@@ -64,10 +64,11 @@ def build(G):
     owners = OPJ.get('owners', [])
     owned = [o for o in owners if o['lead_s'] >= 20]
     pasta, noodle = item('m', 'Pasta'), item('m', 'Noodles and ramen')
-    seafood_s = next((g for g in T['s']['groups'] if g['c'] == 'Seafood'), None)
-    seafood_m = next((g for g in T['m']['groups'] if g['c'] == 'Seafood'), None)
-    sea_m_menus = next((g['menus'] for g in AU.get('groups', []) if g['course'] == 'Main' and g['l'] == 'Seafood'), None)
-    sea_s_menus = next((g['menus'] for g in AU.get('groups', []) if g['course'] == 'Starter' and g['l'] == 'Seafood'), None)
+    # 8 Dec 2026: seafood is split; shellfish carries the starter, fish the main
+    seafood_s = (T['s'].get('seafood') or {}).get('Shellfish and squid')
+    seafood_m = (T['m'].get('seafood') or {}).get('Fish')
+    sea_m_menus = next((g['menus'] for g in AU.get('groups', []) if g['course'] == 'Main' and g['l'] == 'Fish'), None)
+    sea_s_menus = next((g['menus'] for g in AU.get('groups', []) if g['course'] == 'Starter' and g['l'] == 'Shellfish and squid'), None)
     gain = [g for g in T['a']['groups'] if g.get('sig') and g['move'] > 0]
     qlab = lambda q: f'Q{q.split("-Q")[1]} {q[2:4]}'
     QL = [qlab(q) for q in T['s']['q']]
@@ -131,12 +132,12 @@ def build(G):
     ch_shape = ('shape', 'The shape of demand', 'Guests want breadth at the starter and the dessert; menus put it at the main',
                 f'Two numbers explain most of the opportunity in this report: how spread out guests&rsquo; choices are on each course, and how many dishes menus offer there.',
                 f'<div class="prose"><p>Starters are the most open course. It takes the {NEED["s"]} most-named starters to cover half of all answers, yet one category holds it together: '
-                f'seafood is {pct1(seafood_s["pct"])} of every dream starter. Sides are the opposite, a course of one dish: chips and fries alone take {pct1(item("d", "Chips and fries")["pct"])} and potatoes in every form {pct1(g1["d"]["pct"])}.</p>'
+                f'shellfish and squid are {pct1(seafood_s["pct"])} of every dream starter. Sides are the opposite, a course of one dish: chips and fries alone take {pct1(item("d", "Chips and fries")["pct"])} and potatoes in every form {pct1(g1["d"]["pct"])}.</p>'
                 f'<p>The mismatch is at the two ends of the meal. Menus list {num(LIST["m"], 1)} mains on average, though {NEED["m"]} dishes cover half of dream mains. They list only {num(LIST["p"], 1)} desserts, '
                 f'though guests need {NEED["p"]} to cover half of theirs. The dessert list is the shortest on the menu and the one guests most want to be longer.</p></div>'
                 f'{e_conc}{e_breadth}'
                 + sowhat('operators', f'Move breadth from the main to the dessert. A tighter main list ({_and([lab(x).lower().replace("sunday", "Sunday").replace("cod, hake and white fish", "white fish") for x in sorted(T["m"]["all"], key=lambda x: -x["pct"])[:7]])} together cover {pct1(sum(x["pct"] for x in sorted(T["m"]["all"], key=lambda x: -x["pct"])[:7]))} of dream mains) frees the kitchen to carry two or three more desserts.')
-                + sowhat('suppliers', 'The range that wins is deep where guests spread out (shellfish and seafood for starters, a dessert programme) and simple where they converge (one excellent chip, one steak specification).'))
+                + sowhat('suppliers', 'The range that wins is deep where guests spread out (shellfish for starters, a dessert programme) and simple where they converge (one excellent chip, one steak specification).'))
 
     # ------------------------------------------------------------ 04 the dream menu, course by course
     def course_ex(k, title, sub):
@@ -159,11 +160,11 @@ def build(G):
                G['menu_words'],
                f'<div class="card qr-card"><div class="tablewrap" style="border:0"><table class="q-table"><thead><tr><th>Course</th><th>Leads</th><th>Runner-up</th><th>How settled</th><th>Where guests go for the leader</th></tr></thead><tbody>{G["mrows"]}</tbody></table></div>'
                '<p class="pg-mut">Share of each course&rsquo;s answers, all interviews. A close race is under 2 points between first and second. &ldquo;Up for grabs&rdquo;: no venue holds a fifth of the mentions for the dish. <a href="/trends">Every dish</a></p></div>'
-               + sm('Starters', f'{lab(sc)} ({pct1(sc["pct"])}) and {lab(pr).lower()} ({pct1(pr["pct"])}) lead, but no starter reaches a tenth of answers. Seafood is the thread: scallops, prawns and langoustines, oysters, crab and mussels together make seafood {pct1(seafood_s["pct"])} of dream starters, and it is on {pct1(sea_s_menus)} of the menus we read. '
+               + sm('Starters', f'{lab(sc)} ({pct1(sc["pct"])}) and {lab(pr).lower()} ({pct1(pr["pct"])}) lead, but no starter reaches a tenth of answers. Shellfish is the thread: scallops, prawns and langoustines, oysters, crab, mussels and squid together make up {pct1(seafood_s["pct"])} of dream starters, and it is on {pct1(sea_s_menus)} of the menus we read. '
                     f'Guests name a venue for {pct1(s_tie)} of their starters, the highest of any course: this is where reputations are made.' if s_tie and sea_s_menus is not None else '')
                + e_s
                + sm('Mains', f'Steak is {pct1(lead["m"]["pct"])} of dream mains, more than any other dish on any course except chips. Pasta, counted as one dish, is second at {pct1(pasta["pct"])}, and noodles and ramen third at {pct1(noodle["pct"])}. '
-                    f'Seafood is {pct1(seafood_m["pct"])} of dream mains but on {pct1(sea_m_menus)} of menus: guests want their seafood first, as a starter, and their main from the grill.' if sea_m_menus is not None else '')
+                    f'Fish is {pct1(seafood_m["pct"])} of dream mains and on {pct1(sea_m_menus)} of menus, led by white fish; shellfish, so strong at the start, falls to {pct1(T["m"]["seafood"]["Shellfish and squid"]["pct"])} of mains.' if sea_m_menus is not None else '')
                + e_m + (f'<div class="qr-note"><b>Counted as one dish</b><ul>{rows1}</ul></div>' if rows1 else '')
                + sm('Sides', f'Chips and fries take {pct1(item("d", "Chips and fries")["pct"])} of dream sides and are on {pct1(menu_of("d", "Chips and fries"))} of menus. Green vegetables ({pct1(item("d", "Green vegetables")["pct"])}) and mac and cheese ({pct1(item("d", "Mac and cheese")["pct"])}) follow; mac and cheese is on only {pct1(menu_of("d", "Mac and cheese"))} of menus, the clearest gap on the side list.')
                + e_d
@@ -382,7 +383,7 @@ def build(G):
         ('Make one dessert famous', f'Name it, photograph it and put it on the online menu. Dessert has the lowest venue recall ({pct1(tie["p"]["p"])}) and the most-wanted desserts are the least listed.', 'High', 'Low', 'Operators'),
         ('Lengthen the dessert list, shorten the main', f'Menus carry {num(LIST["m"], 1)} mains and {num(LIST["p"], 1)} desserts; guests need about {NEED["m"]} and {NEED["p"]}. Move two lines from one to the other.', 'High', 'Medium', 'Operators'),
         ('Build a premium dessert range for short lists', f'Tiramisu, sticky toffee pudding and cheesecake are gaps on most dessert lists. A ready-to-finish range answers them without a pastry section.', 'High', 'Medium', 'Suppliers'),
-        ('Lead the starter list with seafood', f'Seafood is {pct1(seafood_s["pct"])} of dream starters; scallops, prawns and oysters are the three seafood favourites. Keep shellfish supply steady through the winter.', 'High', 'Medium', 'Operators and suppliers'),
+        ('Lead the starter list with shellfish', f'Shellfish and squid are {pct1(seafood_s["pct"])} of dream starters; scallops, prawns and oysters are the three favourites. Keep shellfish supply steady through the winter.', 'High', 'Medium', 'Operators and suppliers'),
         ('Keep a named soup all year', f'Soup is now the number 2 starter ({pct1(soup["late"])} since April). A named soup, not a soup of the day, is cheap to make, easy to hold and gives the starter list a dish guests remember.', 'Medium', 'Low', 'Operators'),
         ('Cover pasta and noodles as categories', f'One good pasta and one noodle bowl cover {pct1(pasta["pct"] + noodle["pct"])} of dream mains; noodles are on only {pct1(menu_of("m", "Noodles and ramen"))} of menus.', 'Medium', 'Medium', 'Operators and suppliers'),
         ('Test menus on guests, not only the kitchen', 'The trade over-picks oysters and salad and under-picks chips, pasta and curry. A guest panel catches it before print.', 'Medium', 'Low', 'Operators'),
@@ -407,7 +408,7 @@ def build(G):
         (pct1(lead['m']['pct']), 'of dream mains', 'Steak and chips anchor the plate',
          f'Steak leads the mains and chips and fries ({pct1(lead["d"]["pct"])}) the sides. Both are on most menus: table stakes that must be right but will not set a venue apart.'),
         (str(NEED['s']), 'starters cover half the answers', 'The starter is the most open course',
-         f'No starter reaches a tenth of answers, but seafood holds {pct1(seafood_s["pct"])} of them. Guests name a venue for {pct1(tie["s"]["p"])} of starters: reputations are made here.'),
+         f'No starter reaches a tenth of answers, but shellfish and squid hold {pct1(seafood_s["pct"])} of them. Guests name a venue for {pct1(tie["s"]["p"])} of starters: reputations are made here.'),
         (num(LIST['p'], 1), 'desserts on the average list', 'Dessert is the under-served course',
          f'Against {num(LIST["m"], 1)} mains. Tiramisu and sticky toffee pudding lead but are each on only {pct1(menu_of("p", "Tiramisu"))} of dessert lists, and only {pct1(tie["p"]["p"])} of dream desserts come with a venue.'),
         (pct1(soup['late']), 'of starters are soup since April', 'Soup has more than doubled',

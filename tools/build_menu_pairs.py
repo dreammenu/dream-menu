@@ -83,7 +83,7 @@ def main():
     # what follows the most-chosen starter group (seafood), and how often starter and main share a food group
     rs = [d for d in per.values() if 's' in d and 'm' in d and d['s'][1] and d['m'][1]]
     cs = collections.Counter(d['s'][1] for d in rs); cm = collections.Counter(d['m'][1] for d in rs)
-    sea = [d for d in rs if d['s'][1] == 'Seafood']
+    sea = [d for d in rs if d['s'][1] == 'Shellfish and squid']
     out['seafood_starter'] = dict(n=len(sea), mains=[[g, n] for g, n in collections.Counter(d['m'][1] for d in sea).most_common(5)])
     out['same_group'] = dict(n=len(rs), same=sum(1 for d in rs if d['s'][1] == d['m'][1]),
                              expected=round(sum(cs[g] * cm[g] for g in cs) / len(rs), 1))

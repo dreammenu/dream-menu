@@ -9,7 +9,7 @@
   var MK = ['Glasgow', 'Edinburgh', 'Rest of Scotland'];
   var COL = { 'Fish and seafood': '#2f6fb3', 'Meat and poultry': '#b8453b', 'Potatoes, vegetables and salad': '#4f8a3c', 'World foods, pasta and rice': '#d1891c',
     'Bakery, desserts and puddings': '#b0569a', 'Dairy, cheese and frozen': '#5aa7c7', 'Beer, wine and spirits': '#7a5230', 'Soups and sauces': '#8c8a2e' };
-  var SHORT = { 'Fish and seafood': 'Seafood', 'Meat and poultry': 'Meat', 'Potatoes, vegetables and salad': 'Potatoes and veg', 'World foods, pasta and rice': 'World and pasta',
+  var SHORT = { 'Fish and seafood': 'Fish and shellfish', 'Meat and poultry': 'Meat', 'Potatoes, vegetables and salad': 'Potatoes and veg', 'World foods, pasta and rice': 'World and pasta',
     'Bakery, desserts and puddings': 'Desserts', 'Dairy, cheese and frozen': 'Dairy and frozen', 'Beer, wine and spirits': 'Bar', 'Soups and sauces': 'Soups' };
   var esc = function (s) { return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); };
   var times = function (k) { return k === 1 ? 'once' : k === 2 ? 'twice' : k + ' times'; };

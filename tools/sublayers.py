@@ -9,7 +9,7 @@ matches the dish pages. Dishes with fewer than ten answers, leftovers ("other se
 group that is not ranked as a dish are shown together as one "Other" line, so the layers add up to the group.
 
     from sublayers import sub_layers
-    S = sub_layers(P)   # {'Seafood': {'s': {'n', 'base', 'p', 'label', 'items': [{'l','n','p','slug', 'parts'?}]}}}
+    S = sub_layers(P)   # {'Shellfish and squid': {'s': {'n', 'base', 'p', 'label', 'items': [{'l','n','p','slug', 'parts'?}]}}}
 """
 import os, re
 

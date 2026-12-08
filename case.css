@@ -467,3 +467,17 @@ html.ext-lock{overflow:hidden}
 .ext-chips .ext-b{border-radius:999px}
 .ext-chips .ext-b[aria-pressed="true"]{background:var(--ink);color:var(--paper);border-color:var(--ink)}
 .hb li[hidden]{display:none}
+
+/* 8 Dec 2026: visibility pass */
+.cs-toc ol span{color:#6b6b70}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .cs-toc ol span{color:#9a9aa2}}
+:root[data-theme="dark"] .cs-toc ol span{color:#9a9aa2}
+.heat .h4{background:#5560c0}
+.ex-recs .aud{font-size:11px}
+.ex-recs li[data-aud="Dunns sales"] .aud,.ex-recs .aud.sales{background:#3b45b5!important;color:#fff!important}
+.ex-recs li[data-aud="Dunns category"] .aud,.ex-recs .aud.cat{background:#08745e!important;color:#fff!important}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .ex-n{color:#f08a8a}:root:not([data-theme="light"]) .mx .pt b,:root:not([data-theme="light"]) .sb .bar span.k1,:root:not([data-theme="light"]) .sb .bar span.k3{color:#0b0b0b}}
+:root[data-theme="dark"] .ex-n{color:#f08a8a}:root[data-theme="dark"] .mx .pt b,:root[data-theme="dark"] .sb .bar span.k1,:root[data-theme="dark"] .sb .bar span.k3{color:#0b0b0b}
+.ex-n{font-size:11.5px}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .recs .tg.hi{color:#0b0b0b}}
+:root[data-theme="dark"] .recs .tg.hi{color:#0b0b0b}

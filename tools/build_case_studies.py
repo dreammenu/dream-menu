@@ -153,7 +153,7 @@ ORDER = ['night-out', 'glasgow-edinburgh', 'seafood', 'dessert', 'drinks', 'tren
 META = {
     'night-out': dict(no=1, kind='Price and cost briefing', plain='The cost of a night out in Glasgow'),
     'glasgow-edinburgh': dict(no=2, kind='Market-entry read', plain='Two cities, two appetites'),
-    'seafood': dict(no=3, kind='Category deep-dive', plain="Scotland's seafood appetite"),
+    'seafood': dict(no=3, kind='Category deep-dive', plain="Scotland's fish and shellfish appetite"),
     'dessert': dict(no=4, kind='Category deep-dive', plain='The last spend: dessert'),
     'drinks': dict(no=5, kind='Category deep-dive', plain='What Scotland drinks with dinner'),
     'trend-fatigue': dict(no=6, kind='Trend tracker', plain='Trend fatigue'),
@@ -298,7 +298,7 @@ def r_night_out():
     _drk.sort(key=lambda x: -x[1])
     _cb = SC['debates']['coke']['c']
     _pi = lambda k, l: next((x for x in P['trends'][k]['all'] if (x.get('l') or x['c']) == l), {'n': 0})
-    _sea = next((g for g in P['trends']['s']['groups'] if g['c'] == 'Seafood'), {'n': 0})
+    _sea = (P['trends']['s'].get('seafood') or {}).get('Shellfish and squid', {'n': 0})
     _bin, _gp = P['extra']['bin'], dict(P['extra']['guilty'])
     _pizza = _gp.get('Takeaway pizza', 0) + _gp.get("Domino's", 0)
     ch5 = (f'<div class="prose"><p>Two datasets sit behind this section: all {fmt(P["n_all"])} community interviews to {LAST_H} and the operator survey from April 2026, as published in the Dream Menu Hospitality Intelligence Report 2026. All mentions are unprompted.</p></div>'
@@ -311,7 +311,7 @@ def r_night_out():
            + '<ul class="prose">' + ''.join(f'<li style="margin-bottom:8px">{x}</li>' for x in [
                f'<b>Classic cocktails carry the premium end of the bill.</b> Margaritas ({_dc.get("Margarita", 0)}) and martinis ({_dc.get("Martini", 0)}) together ({_cls}) outrank lager, beer and stout ({_beer}), and these are the £10 to £13.50 drinks in the price grid.',
                f'<b>No and low is no longer the cheap option.</b> Irn-Bru beats Coca-Cola {_cb["Irn Bru"]} to {_cb["Coca Cola"]}, and at £3.80 a time in town a soft round costs real money.',
-               f'<b>Diners spend on classics, not gimmicks.</b> Steak ({_pi("m", "Steak")["n"]}), seafood starters ({_sea["n"]}, scallops alone {_pi("s", "Scallops")["n"]}) and chips ({_pi("d", "Chips and fries")["n"]}) lead; {_bin[0][0]} ({_bin[0][1]}) and {_bin[1][0]} ({_bin[1][1]}) top the trends people want gone.',
+               f'<b>Diners spend on classics, not gimmicks.</b> Steak ({_pi("m", "Steak")["n"]}), shellfish starters ({_sea["n"]}, scallops alone {_pi("s", "Scallops")["n"]}) and chips ({_pi("d", "Chips and fries")["n"]}) lead; {_bin[0][0]} ({_bin[0][1]}) and {_bin[1][0]} ({_bin[1][1]}) top the trends people want gone.',
                '<b>The extras are what get cut.</b> 72% of operators report spend per head flat or falling; guests skip the starter, the second cocktail or the dessert.',
                f'<b>The late-night end is comfort food.</b> Pizza ({_pizza}, takeaway and Domino&rsquo;s), Super Noodles ({_gp.get("Super Noodles and Pot Noodles", 0)}) and the chippy ({_gp.get("Chippy chips with cheese and curry sauce", 0)}) lead the guilty pleasures; late-night dessert is a documented concept gap.',
            ]) + '</ul>')
@@ -410,68 +410,76 @@ def r_two_cities():
 
 # ================================================================== 03 seafood
 def r_seafood():
+    # 8 Dec 2026: seafood is read as three groups (shellfish and squid, fish, platters and mixed), not one
     ex = Ex()
-    s_sea, m_sea = item('s', 'Seafood', 'groups'), item('m', 'Seafood', 'groups')
-    cats = [it for it in s_t['cats'] if it.get('g') == 'Seafood'][:7]
-    sub_s, sub_m = SUB['Seafood']['s']['items'], SUB['Seafood']['m']['items']
+    SH, FI, MX, FS = 'Shellfish and squid', 'Fish', 'Seafood platters and mixed', 'Fish and shellfish (all)'
+    sea = lambda c: P['trends'][c].get('seafood') or {}
+    s_sh, s_fi, m_sh, m_fi = sea('s')[SH], sea('s')[FI], sea('m')[SH], sea('m')[FI]
+    m_mx = sea('m').get(MX)
+    sub_s, sub_m = SUB[SH]['s']['items'], SUB[FI]['m']['items']
     cod, scal_i = item('m', 'Cod, hake and white fish'), item('s', 'Scallops')
-    others = [g for g in s_t['groups'] if g['c'] != 'Seafood'][:4]
+    others = [g for g in s_t['groups'] if g['c'] not in (SH, FI, MX)][:4]
     sea_v = sorted(DM['venues'], key=lambda v: -cat_count(v, 'Seafood'))[:10]
-    grp = {g: dict(GROUPS[g]['top_groups']).get('Seafood', 0) for g in GROUPS}
+    grp = {g: dict(GROUPS[g]['top_groups']).get(FS, 0) for g in GROUPS}
     top3 = sum(it['p'] for it in sub_s[:3])
-    db_rows = [('Seafood mains (group)', m_sea['early'], m_sea['late']), ('Cod, hake and white fish (main)', cod['early'], cod['late']), ('Seafood starters (group)', s_sea['early'], s_sea['late'])] + [(it['l'], it['early'], it['late']) for it in cats[:5]]
-    ch1 = (ex('Seafood takes over a third of all dream starters, more than the next four groups combined', 'Share of dream starters by food group.',
-              hbar([(s_sea['c'], s_sea['pct'])] + [(g['c'], g['pct']) for g in others], on={'Seafood'}, unit='%', dec=1),
-              f'{DM_SRC}; {f0(s_t["n"])} starters', (['Group', 'Share', 'Answers'], [[g['c'], f'{g["pct"]}%', g['n']] for g in [s_sea] + others]))
-           + ex(f'Scallops lead, and the shellfish top three cover {top3:.0f}% of all starters', f'Every seafood starter guests named, as a share of all {f0(s_t["n"])} starters.',
+    split_rows = [(f'{SH}, starters', s_sh['pct']), (f'{FI}, starters', s_fi['pct']), (f'{SH}, mains', m_sh['pct']), (f'{FI}, mains', m_fi['pct'])] + ([(f'{MX}, mains', m_mx['pct'])] if m_mx else [])
+    db_rows = [('Fish mains (group)', m_fi['early'], m_fi['late']), ('Cod, hake and white fish (main)', cod['early'], cod['late']),
+               ('Shellfish and squid mains (group)', m_sh['early'], m_sh['late']), ('Shellfish and squid starters (group)', s_sh['early'], s_sh['late']),
+               ('Fish starters (group)', s_fi['early'], s_fi['late'])] + [(it['l'], it['early'], it['late']) for it in s_t['cats'] if it.get('g') == SH][:4]
+    ch1 = (ex('Shellfish carries the starter; fish carries the main', 'Each group as a share of that course&rsquo;s dream answers.',
+              hbar(split_rows, on={f'{SH}, starters', f'{FI}, mains'}, unit='%', dec=1),
+              f'{DM_SRC}; {f0(s_t["n"])} starters, {f0(m_t["n"])} mains', (['Group and course', 'Share'], [[a, f'{b}%'] for a, b in split_rows]))
+           + ex(f'Shellfish and squid alone outweigh the next four food groups on the starter', 'Share of dream starters by food group.',
+                hbar([(g['c'], g['pct']) for g in [s_sh, s_fi] + others], on={SH}, unit='%', dec=1),
+                f'{DM_SRC}; {f0(s_t["n"])} starters', (['Group', 'Share', 'Answers'], [[g['c'], f'{g["pct"]}%', g['n']] for g in [s_sh, s_fi] + others]))
+           + ex(f'Scallops lead, and the shellfish top three cover {top3:.0f}% of all starters', f'Every shellfish and squid starter guests named, as a share of all {f0(s_t["n"])} starters.',
                 hbar([(it['l'], it['p']) for it in sub_s], on={it['l'] for it in sub_s[:3]}, unit='%', dec=1),
                 DM_SRC, (['Dish', 'Mentions', 'Share of starters'], [[it['l'], it['n'], f'{it["p"]}%'] for it in sub_s]))
-           + ex(f'On the main course, white fish leads seafood at {f1(sub_m[0]["p"])}% of all mains', f'Every seafood main guests named, as a share of all {f0(m_t["n"])} mains.',
+           + ex(f'On the main course, white fish leads fish at {f1(sub_m[0]["p"])}% of all mains', f'Every fish main guests named, as a share of all {f0(m_t["n"])} mains.',
                 hbar([(it['l'], it['p']) for it in sub_m], on={sub_m[0]['l']}, unit='%', dec=1),
                 DM_SRC, (['Dish', 'Mentions', 'Share of mains'], [[it['l'], it['n'], f'{it["p"]}%'] for it in sub_m])))
     ch2 = (ex('White fish is the clear riser on the main course' if cod['sig'] else 'White fish is rising on the main course', 'Share of dream mains and starters, early against recent.',
               dumbbell(db_rows, sig={'Cod, hake and white fish (main)'}),
               f'{DM_SRC}. Clear move: two-proportion test, p < 0.05', (['Item', EARLY, RECENT, 'Change'], [[a, f'{b}%', f'{c}%', pts(c - b)] for a, b, c in db_rows]))
-           + ex('Seafood mains, white fish and scallops by quarter', 'Share of answers each quarter, on one scale. Faded points have fewer than 100 answers.',
-                small_multiples([('Seafood mains', m_sea['share'], 'k1'), ('White fish mains', cod['share'], 'k1'), ('Scallop starters', scal_i['share'], 'k0'), ('Seafood starters', s_sea['share'], 'k0')], Q, faded=faded('m')),
-                DM_SRC, (['Quarter'] + Q, [[n] + [f'{v}%' for v in it['share']] for n, it in (('Seafood mains', m_sea), ('White fish mains', cod), ('Scallop starters', scal_i), ('Seafood starters', s_sea))]))
-           + sowhat('a seafood supplier', f'The volume is in starters; the growth is in mains. White fish rose from {f1(cod["early"])}% to {f1(cod["late"])}% of dream mains{', a clear move' if cod['sig'] else ', not yet beyond chance'}, while starters hold steady around a third.'))
-    ch3 = ('<div class="ex-pair"><div>' + ex('One venue owns seafood; Leith and the coast share the rest', 'Seafood mentions by venue.',
-              hbar([(v['n'], cat_count(v, 'Seafood'), vloc(v)) for v in sea_v], on={sea_v[0]['n']}), DM_SRC, (['Venue', 'Place', 'Seafood mentions'], [[v['n'], vloc(v), cat_count(v, 'Seafood')] for v in sea_v])) + '</div><div>'
-           + ex('The trade names seafood most', 'Seafood as a share of everything each group names.',
+           + ex('Fish mains, white fish and shellfish starters by quarter', 'Share of answers each quarter, on one scale. Faded points have fewer than 100 answers.',
+                small_multiples([('Fish mains', m_fi['share'], 'k1'), ('White fish mains', cod['share'], 'k1'), ('Scallop starters', scal_i['share'], 'k0'), ('Shellfish starters', s_sh['share'], 'k0')], Q, faded=faded('m')),
+                DM_SRC, (['Quarter'] + Q, [[n] + [f'{v}%' for v in it['share']] for n, it in (('Fish mains', m_fi), ('White fish mains', cod), ('Scallop starters', scal_i), ('Shellfish starters', s_sh))]))
+           + sowhat('a seafood supplier', f'The volume is in shellfish starters; the growth is in fish mains. White fish rose from {f1(cod["early"])}% to {f1(cod["late"])}% of dream mains{", a clear move" if cod["sig"] else ", not yet beyond chance"}, while shellfish starters hold steady around {f1(s_sh["pct"])}%.'))
+    ch3 = ('<div class="ex-pair"><div>' + ex('One venue owns fish and shellfish; Leith and the coast share the rest', 'Fish and shellfish mentions by venue.',
+              hbar([(v['n'], cat_count(v, 'Seafood'), vloc(v)) for v in sea_v], on={sea_v[0]['n']}), DM_SRC, (['Venue', 'Place', 'Fish and shellfish mentions'], [[v['n'], vloc(v), cat_count(v, 'Seafood')] for v in sea_v])) + '</div><div>'
+           + ex('The trade names fish and shellfish most', 'Fish and shellfish together, as a share of everything each group names. Not yet split by group: that needs the next export of the response sheet.',
                 hbar([(g, grp[g]) for g in ('Industry', 'Enthusiasts', 'Creators')], on={'Industry'}, unit='%', dec=1), DM_SRC,
-                (['Group', 'Seafood share'], [[g, f'{grp[g]}%'] for g in grp])) + '</div></div>'
+                (['Group', 'Fish and shellfish share'], [[g, f'{grp[g]}%'] for g in grp])) + '</div></div>'
            + quotes([('Hand dived Orkney scallops with chipotle, mussel, squash and pata negra from Heron in Leith.', 'Dream Menu guest'),
                      ('Scallops in anchovy butter, Crabshakk. The butter has to be soaked up with a side of skinny fries and a basket of bread!', 'Dream Menu guest'),
                      ('Fish pastrami from Barry Fish in Leith. It\'s sensational.', 'Dream Menu guest')])
-           + sowhat('a supplier', f'Guests repeat provenance back word for word: hand-dived, Orkney, Leith. Named origin is the selling point, and outside {sea_v[0]["n"]} no venue has yet claimed a seafood dish as its own.'))
+           + sowhat('a supplier', f'Guests repeat provenance back word for word: hand-dived, Orkney, Leith. Named origin is the selling point, and outside {sea_v[0]["n"]} no venue has yet claimed a fish or shellfish dish as its own.'))
     recs = [('Make named-origin scallops the hero line', f'Scallops are {f1(scal_i["pct"])}% of all starters, the single most-named starter. Sell hand-dived and named-harbour scallops with the story attached.', 'High', 'Low', 'Next quarter'),
-            ('Build a white fish range for mains', f'Cod, hake and white fish mains rose from {f1(cod["early"])}% to {f1(cod["late"])}%: {"the clearest seafood riser" if cod["sig"] else "rising, though not yet beyond chance"}. Portioned, with one sauce idea per cut.', 'High', 'Medium', 'Next two quarters'),
-            ('Sell to chefs first', f'The trade names seafood at {f1(grp["Industry"])}% of everything it names, ahead of enthusiasts ({f1(grp["Enthusiasts"])}%). Sampling and kitchen visits beat consumer marketing.', 'Medium', 'Low', 'Ongoing'),
-            ('Help one venue per district own a seafood dish', 'Demand outside the top venue is thin and spread. Co-develop a signature with venues guests already name for one seafood dish.', 'Medium', 'Medium', 'Six months'),
-            ('Track the starter share quarterly', 'Seafood starters are steady around a third. A fall below 30% would be the first sign of fatigue.', 'Low', 'Low', 'Quarterly')]
+            ('Build a white fish range for mains', f'Cod, hake and white fish mains rose from {f1(cod["early"])}% to {f1(cod["late"])}%: {"the clearest fish riser" if cod["sig"] else "rising, though not yet beyond chance"}. Portioned, with one sauce idea per cut.', 'High', 'Medium', 'Next two quarters'),
+            ('Sell to chefs first', f'The trade names fish and shellfish at {f1(grp["Industry"])}% of everything it names, ahead of enthusiasts ({f1(grp["Enthusiasts"])}%). Sampling and kitchen visits beat consumer marketing.', 'Medium', 'Low', 'Ongoing'),
+            ('Help one venue per district own a fish or shellfish dish', 'Demand outside the top venue is thin and spread. Co-develop a signature with venues guests already name for one dish.', 'Medium', 'Medium', 'Six months'),
+            ('Track the shellfish starter share quarterly', f'Shellfish starters are steady around {f1(s_sh["pct"])}%. A fall of three points would be the first sign of fatigue.', 'Low', 'Low', 'Quarterly')]
     return render(dict(slug='seafood', ex=ex, status='sample', aud='supplier venue', **META['seafood'],
-        title="Scotland's <em>seafood</em> appetite", desc='Where seafood sits on the dream menu, which dishes lead, what is rising and which venues own it.',
-        stand='Seafood is the single biggest idea on Scotland\'s dream menu. This report reads it across starters and mains, tracks it quarter by quarter, and names the venues guests associate with it.',
-        client='A Scottish seafood supplier planning its foodservice range', question='Which seafood products should we push next year, and to whom?', evidence=f'{f0(s_t["n"])} starters, {f0(m_t["n"])} mains, venue mentions',
-        kpis=[(f'{f1(s_sea["pct"])}%', 'of dream starters are seafood'), (f'{f1(scal_i["pct"])}%', 'name scallops, the top starter'), (f'{f1(m_sea["pct"])}%', 'of dream mains are seafood'), (f'{pts(cod["move"])} pts', 'white fish mains, a clear rise' if cod['sig'] else 'white fish mains, rising')],
-        answer='Seafood owns the starter and is growing on the main course, so the range should pair a named-origin scallop hero with a white fish line for mains, sold to chefs first.',
-        msgs=[(f'{f1(s_sea["pct"])}%', 'of starters', 'Seafood owns the starter', f'{f0(s_t["n"])} dream starters; seafood takes {f1(s_sea["pct"])}%, and scallops alone {f1(scal_i["pct"])}%.'),
+        title="Scotland's <em>fish and shellfish</em> appetite", desc='Shellfish, fish and mixed seafood on the dream menu: which dishes lead, what is rising and which venues own them.',
+        stand='Shellfish owns the dream starter and fish the dream main. This report reads the two apart across starters and mains, tracks them quarter by quarter, and names the venues guests associate with them.',
+        client='A Scottish seafood supplier planning its foodservice range', question='Which fish and shellfish products should we push next year, and to whom?', evidence=f'{f0(s_t["n"])} starters, {f0(m_t["n"])} mains, venue mentions',
+        kpis=[(f'{f1(s_sh["pct"])}%', 'of dream starters are shellfish or squid'), (f'{f1(scal_i["pct"])}%', 'name scallops, the top starter'), (f'{f1(m_fi["pct"])}%', 'of dream mains are fish'), (f'{pts(cod["move"])} pts', 'white fish mains, a clear rise' if cod['sig'] else 'white fish mains, rising')],
+        answer='Shellfish owns the starter and fish is growing on the main course, so the range should pair a named-origin scallop hero with a white fish line for mains, sold to chefs first.',
+        msgs=[(f'{f1(s_sh["pct"])}%', 'of starters', 'Shellfish owns the starter', f'{f0(s_t["n"])} dream starters; shellfish and squid take {f1(s_sh["pct"])}%, fish {f1(s_fi["pct"])}%, and scallops alone {f1(scal_i["pct"])}%.'),
               (pts(cod['move']), 'pts', 'White fish is the riser', f'Cod, hake and white fish mains rose from {f1(cod["early"])}% to {f1(cod["late"])}%{", a clear move" if cod["sig"] else ", not yet beyond chance"}.'),
-              (f'{f1(grp["Industry"])}%', 'of trade picks', 'Chefs are the advocates', 'Hospitality professionals name seafood more than any other group.')],
-        chapters=[('starter', 'The starter', 'Seafood takes a third of all dream starters', 'Where seafood sits against every other food group, and which dishes lead.', ch1),
-                  ('trend', 'The trend', 'The growth is moving to the main course', 'Early against recent, and quarter by quarter.', ch2),
-                  ('where', 'Where and who', 'One venue owns it; the trade champions it', 'The venues guests name for seafood, and which guests name it most.', ch3)],
+              (f'{f1(grp["Industry"])}%', 'of trade picks', 'Chefs are the advocates', 'Hospitality professionals name fish and shellfish more than any other group.')],
+        chapters=[('starter', 'Starter and main', 'Shellfish carries the starter, fish the main', 'Each group against every other food group, and the dishes that lead them.', ch1),
+                  ('trend', 'The trend', 'The growth is moving to fish mains', 'Early against recent, and quarter by quarter.', ch2),
+                  ('where', 'Where and who', 'One venue owns it; the trade champions it', 'The venues guests name for fish and shellfish, and which guests name them most.', ch3)],
         recs=recs,
         watch=[('Scallop prices', 'Hand-dived scallop supply is weather and season dependent. A price spike would test how far the hero line can carry a menu price.'),
                ('Prawns and langoustines', 'Prawns started high in the first quarter of fieldwork and have settled. A further fall would suggest fatigue with prawn starters.'),
                ('White fish confirmation', 'Two more quarters at or above the recent share would turn the white fish move from clear to established.' if cod['sig'] else 'The white fish rise is not yet beyond chance. One or two more quarters at the recent share would confirm it.'),
-               ('Seafood outside Glasgow', 'The rest of Scotland indexes highly for scallops on few mentions. Targeted fieldwork on the coast would show whether that is real.')],
-        method_stats=[(f0(s_t['n']), 'dream starters'), (f0(m_t['n']), 'dream mains'), (f0(sum(cat_count(v, 'Seafood') for v in DM['venues'])), 'seafood venue mentions'), ('6', 'quarters tracked')],
-        method='<p>Starter and main shares use interviews with a codable answer for that course. Venue figures use mentions tied to a named venue. Quarters with fewer than 100 answers are shown faded.</p>',
-        card=(f'{f1(s_sea["pct"])}%', 'of dream starters are seafood'),
-        blurb='Where seafood sits on the dream menu, which dishes lead, what is rising and which venues own it.'))
-
+               ('Outside Glasgow', 'The rest of Scotland indexes highly for scallops on few mentions. Targeted fieldwork on the coast would show whether that is real.')],
+        method_stats=[(f0(s_t['n']), 'dream starters'), (f0(m_t['n']), 'dream mains'), (f0(sum(cat_count(v, 'Seafood') for v in DM['venues'])), 'fish and shellfish venue mentions'), ('6', 'quarters tracked')],
+        method='<p>Three groups, each answer counted once. Shellfish and squid: scallops, prawns and langoustines, oysters, mussels and clams, crab, lobster, prawn cocktail, squid and octopus. Fish: white fish, salmon, smoked and cured fish, tuna, sushi and sashimi, ceviche and crudo, caviar, fish and chips, fish cakes and other fish. Platters and mixed: seafood platters and stews, surf and turf, paella. Seafood soups and seafood pasta count with soup and pasta. Starter and main shares use interviews with a codable answer for that course. Venue figures use mentions tied to a named venue. Quarters with fewer than 100 answers are shown faded.</p>',
+        card=(f'{f1(s_sh["pct"])}%', 'of dream starters are shellfish or squid'),
+        blurb='Shellfish, fish and mixed seafood on the dream menu: which dishes lead, what is rising and which venues own them.'))
 
 # ================================================================== 04 dessert
 def r_dessert():
@@ -1099,7 +1107,7 @@ def r_glasgow_2030():
            + sowhat('Glasgow venues', 'The visitor levy is the one force on this list that adds money rather than taking it away. From 2027 about £16m a year will be spent on the visitor economy. Venues that get into the events and marketing plans early will be the ones that benefit.'))
     panels = [fanp('Spirits (of dream drinks)', 'a', 'Spirits'), fanp('Cocktails (of dream drinks)', 'a', 'Cocktails', k='k2'),
               fanp('Vegetables and salad (of sides)', 'd', 'Vegetables and salad'), fanp('Potatoes and fries (of sides)', 'd', 'Potatoes and fries', k='k2'),
-              fanp('Seafood (of mains)', 'm', 'Seafood'), fanp('Steak and beef (of mains)', 'm', 'Steak and beef'),
+              fanp('Fish (of mains)', 'm', 'Fish'), fanp('Steak and beef (of mains)', 'm', 'Steak and beef'),
               fanp('Ice cream and frozen (of desserts)', 'p', 'Ice cream and frozen'), fanp('Chocolate desserts (of desserts)', 'p', 'Chocolate desserts', k='k2')]
     sp = panels[0]
     pp = panels[3]

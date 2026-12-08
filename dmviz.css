@@ -426,3 +426,30 @@
 @media (max-width:640px){.dmv-recs li{grid-template-columns:1fr}}
 @media print{.dmv-locked{display:none}}
 .dmv-one .dx-grid{grid-template-columns:minmax(0,640px)}
+
+/* 8 Dec 2026: visibility and type pass (Gordon: "ensure all colours are visible throughout and headers are suitable sizes")
+   Every text colour clears WCAG AA (4.5:1, 3:1 for large text) on its own background, light and dark. */
+:root{--v-muted:#67666b;--v-text-down:#b3302f;--v-text-up:#1f62b5}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--v-muted:#a3a2a9;--v-text-down:#f08a8a;--v-text-up:#79b0f2}}
+:root[data-theme="dark"]{--v-muted:#a3a2a9;--v-text-down:#f08a8a;--v-text-up:#79b0f2}
+/* the "Try this" line under each chart shared a class with the hover tooltip, so it was drawn at opacity 0 */
+.dmv-lens .dmv-tip{position:static;opacity:1;transform:none;background:none;border:0;box-shadow:none;padding:0;max-width:none;pointer-events:auto;z-index:auto;font:inherit;color:var(--v-ink2)}
+.dmv-lens .dmv-tip i{color:var(--v-ink)}
+.iv-eyebrow,.iv-eyebrow .iv-num{color:var(--v-text-down)}
+.tr-tag.up{color:var(--v-text-up)}.tr-tag.dn{color:var(--v-text-down)}
+.kpi .del.down{color:var(--v-text-down)}
+.heat .hc.b-d2,.heat .hc.b-r2{color:#0b0b0b}
+.dmv-act > div > b,.dmv-lens > b{color:var(--v-muted);font-size:11.5px}
+/* headings: chart titles stand clear of the 17px body copy, sub-heads clear of the 14px notes */
+.dmv-head h3{font-size:21px;line-height:1.22}
+.dmv-head p{font-size:15px}
+.dmv-kind{font-size:12px!important}
+.dx-col h4{font-size:15.5px}
+.wall-row h4{font-size:14px}
+.iv-eyebrow{font-size:13px}
+@media (max-width:640px){.dmv-head h3{font-size:19px}.dmv-head p{font-size:14.5px}}
+.wall .cell .cv .down,.wall .cell .down{color:var(--v-text-down)}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .heat .hc.b-r2{color:#fff}}
+:root[data-theme="dark"] .heat .hc.b-r2{color:#fff}
+/* faded (thin-sample) heat cells stay readable */
+.heat .hc.low{opacity:.9}.heat .hh.low{opacity:1;font-style:italic}

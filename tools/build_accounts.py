@@ -125,14 +125,14 @@ nolo = re.search(r'([\d.]+)% answer the alcoholic drink question with something 
 binned = dict(P['extra']['bin']).get('Small plates', 0)
 aw_n = sum(1 for r in rows if r['aw'])
 vs, fm, ck, bc = gp('d', 'Vegetables and salad'), gp('p', 'Fruit and meringue'), gp('a', 'Cocktails'), gp('a', 'Beer and cider')
-sea_s, sea_m, pot = gp('s', 'Seafood'), gp('m', 'Seafood'), gp('d', 'Potatoes and fries')
+sea_s, sea_m, pot = gp('s', 'Shellfish and squid'), gp('m', 'Fish'), gp('d', 'Potatoes and fries')
 pc = lambda x: f'{x:.1f}%'
 DMR = {
     'churn': (f"Guests name {sum(1 for v in sc_v if (v.get('m') or 0) >= MIN_M):,} Scottish venues two or more times; {len(rows)} are named for dishes worth backing and make up the rep sheet."
               + (f" On the food hygiene register, {ST['n_new']} named venues registered in the last year and {ST['n_check']} of the {ST['n_exact']} with a full address could not be found: some have closed, others trade under another name. "
                  f"{len(ST['leads'])} restaurants, cafés and bars in Glasgow and Edinburgh registered in the last 12 months and are not yet inspected." if ST else '')),
     'cities': f"Glasgow and Edinburgh hold {100 * city_m / sc_m:.0f}% of Scottish venue mentions: the two places Dream Menu can read in depth.",
-    'costs': f"Seafood is {pc(sea_s['pct'])} of dream starters and {pc(sea_m['pct'])} of mains; potatoes and fries are {pc(pot['pct'])} of sides.",
+    'costs': f"Shellfish and squid are {pc(sea_s['pct'])} of dream starters and fish {pc(sea_m['pct'])} of mains; potatoes and fries are {pc(pot['pct'])} of sides.",
     'value': (f"The median main on the menus of the {AU['n']} most-named venues is £{main_p['median']:.2f} (middle half £{main_p['lo']:.2f} to £{main_p['hi']:.2f})."
               if main_p else 'The menu audit has too few priced mains to compare yet.'),
     'lighter': f"Vegetable and salad sides moved from {pc(vs['early'])} to {pc(vs['late'])} of answers and fruit desserts from {pc(fm['early'])} to {pc(fm['late'])}; {100 * binned / P.get('n_sheet', P['n_all']):.1f}% of guests want small plates binned.",

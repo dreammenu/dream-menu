@@ -2,7 +2,7 @@
 Used by build_briefing_extras.py (By Dunns range) and build_accounts.py (Where to sell it).
 Swap in Dunns' own category list when Dunns shares it; every page that uses ranges follows this one list."""
 RANGES = [
-    ('Fish and seafood', ['Seafood']),
+    ('Fish and seafood', ['Shellfish and squid', 'Fish', 'Seafood platters and mixed']),
     ('Meat and poultry', ['Steak and beef', 'Chicken', 'Pork', 'Game and duck', 'Lamb']),
     ('Potatoes, vegetables and salad', ['Potatoes and fries', 'Vegetables and salad']),
     ('World foods, pasta and rice', ['Pasta and Italian', 'Asian', 'Indian', 'Mexican and Latin', 'Mediterranean and Middle Eastern']),

@@ -109,3 +109,43 @@ main ol:not([class])>li::before{content:counter(st);position:absolute;left:0;top
 :root[data-theme="dark"] .dmx-rm{color:var(--gold)}
 p.dmx-lp{margin-top:-4px}
 @media print{.dmx-take{display:none}p.dmx-lp[hidden]{display:block}}
+
+/* 8 Dec 2026: visibility pass across the site. Bands that keep a dark background in both themes use fixed colours,
+   because --ink, --navy and --gold change in dark mode and left gold text on a pale band. */
+html .su,html .dm-ins{background:#0b0b0b;color:#f3f3f1;border-color:#2b2b31}
+html .su .eyebrow,html .su .eyebrow *{color:#debd1a!important}
+html .su h2{color:#fff}html .su-note a,html .su p a{color:#e8c843}
+html .dm-ins h2{color:#e8c843}
+html .rt{background:#1c2152}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .rt{background:#141842}}
+:root[data-theme="dark"] .rt{background:#141842}
+html .an-next a{background:var(--card)}
+html .an-next small,html .an-next em{color:var(--muted)}
+html .op-k span{color:#0b0b0b}
+html .rk .r{color:#8a6d00}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .rk .r{color:#e8c843}}
+:root[data-theme="dark"] .rk .r{color:#e8c843}
+html .hf-bench span{color:#23775a}
+html .h-menu .mf{color:#626267}
+html .hf-card .dmi-badge+.hf-n{color:var(--muted);opacity:.75}
+html .navyband .dmx-rt,html .iv-hero .dmx-rt,html .cs-cover .dmx-rt{color:#d9dbe8;opacity:1}
+html .mv-tag.ind-up{color:#06705b;border-color:#06705b}html .mv-tag.ind-down{color:#8a5700;border-color:#8a5700}
+html .mv-th b.up{color:#06705b}html .mv-th b.down{color:#8a5700}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .mv-tag.ind-up,:root:not([data-theme="light"]) .mv-th b.up{color:#3cc9a3;border-color:#3cc9a3}:root:not([data-theme="light"]) .mv-tag.ind-down,:root:not([data-theme="light"]) .mv-th b.down{color:#e8a838;border-color:#e8a838}}
+:root[data-theme="dark"] .mv-tag.ind-up,:root[data-theme="dark"] .mv-th b.up{color:#3cc9a3;border-color:#3cc9a3}:root[data-theme="dark"] .mv-tag.ind-down,:root[data-theme="dark"] .mv-th b.down{color:#e8a838;border-color:#e8a838}
+html .q-race{color:#111}
+html .msearch svg,html .h-search svg{stroke:currentColor}
+html .crumbs i{opacity:1;color:var(--muted)}
+/* headings big enough to lead the eye: small uppercase labels were standing in for headings in panels */
+html .panel section.blk h3{font-size:12.5px!important}
+html .dm-status td small{color:#a9a9b0}
+html .su h2 em{color:#e8c843}
+html .op-glance a{background:var(--card)}
+html .q-race.settl{background:#1c2152;color:#fff}
+html .hb-own .ow-n{color:#111}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .hf-bench span{color:#4cc28f}}
+:root[data-theme="dark"] .hf-bench span{color:#4cc28f}
+/* the data status table sits in the dark footer; stacked on phones its rows took a white card but kept pale text */
+@media (max-width:760px){html .dm-status table.tstack tr{background:rgba(255,255,255,.06);border-color:rgba(255,255,255,.16)}html .dm-status table.tstack tr>*::before{color:#a9a9b0}}
+html .hb-own .ow-y{background:#1c2152;color:#fff}
+html .h-menu .vi-i{color:#5b5b5f;border-color:#9b9b9f}

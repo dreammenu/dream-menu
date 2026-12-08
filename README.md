@@ -360,3 +360,9 @@ for a pinned readout (rank, multiple of average, gap to the leader), Focus (full
 Link. A floating "Insights & actions" navigator lists every exhibit (search, filter by chart type), every recommendation
 on the page (filter by audience), and "My list": recommendations saved with Save, kept in localStorage across reports,
 copyable as text. No data downloads.
+
+## Added 8 December 2026: seafood split, visibility pass, leaner Restaurant MOT
+
+- **Seafood is three food groups**: Shellfish and squid, Fish, and Seafood platters and mixed (`SEAFOOD_SPLIT` in `tools/data/category_recodes_2026_11_26.py`, so a full rebuild keeps it). `tools/split_seafood_2026_12_08.py` applied it to `dm-labels.js`, `partner-data.js` (groups rebuilt from the dish series; all three kept under `trends[k].seafood` even when one falls outside the top ten) and the menu audit. Segment and course-pairing figures need respondent rows, so until the next sheet export they keep one combined line, "Fish and shellfish (all)". The venue-level map filter and venue cuisine labels still say seafood, as a diner would search.
+- **Visibility pass**: every text colour on the main pages clears WCAG AA in light and dark (fixes at the end of `dmviz.css`, `dm-visual.css` and `case.css`). The "Try this" line under each chart had been invisible (it shared the tooltip class). Chart titles are 21px (19px on phones) so they stand clear of body copy.
+- **Restaurant MOT** is now a data check only: four scores (guest pull, menu fit, trend exposure, price position) and up to ten ranked changes, from the venue's menu and Dream Menu data. No visits or extra interviews.

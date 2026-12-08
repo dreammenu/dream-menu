@@ -168,7 +168,7 @@ def compute():
     G = {x['g']: dict(x['top_groups']) for x in PD['groups']}
     gn = {x['g']: x['n'] for x in PD['groups']}
     trade = []
-    for grp in ('Seafood', 'Potatoes and fries', 'Steak and beef', 'Cocktails', 'Vegetables and salad'):
+    for grp in ('Fish and shellfish (all)', 'Potatoes and fries', 'Steak and beef', 'Cocktails', 'Vegetables and salad'):
         row = {k: G[k].get(grp) for k in G}
         if all(v is not None for v in row.values()):
             trade.append(dict(l=grp, **row))
@@ -274,13 +274,14 @@ def _trade_dish(O):
 def _sea_line(MP, sea_pasta):
     """Seafood starters: what they lead to beyond chance (lift), not just the most popular main, which is steak for everyone."""
     g = MP['pairs']['sm']['group']['pairs']
-    ups = [p for p in g if p['a'] == 'Seafood' and p['lift'] > 1]
+    FS = 'Fish and shellfish (all)'
+    ups = [p for p in g if p['a'] == FS and p['lift'] > 1]
     if not ups:
         return ''
     best = max(ups, key=lambda p: p['n'])
     seq = sorted(ups, key=lambda p: -p['lift'])
-    t = (f'<p>Seafood is the most-chosen starter group, and it shapes what follows. Guests who start with seafood pick a seafood main {best["lift"]:.1f} times as often as chance '
-         f'({pct(best["within"], 1)} against {pct(best["base"], 1)} of all guests who named both courses)' if best['b'] == 'Seafood' else f'<p>Guests who start with seafood pick {best["b"].lower()} {best["lift"]:.1f} times as often as chance')
+    t = (f'<p>Fish and shellfish, taken together, are the most-chosen starters, and they shape what follows. Guests who start with fish or shellfish pick a fish or shellfish main {best["lift"]:.1f} times as often as chance '
+         f'({pct(best["within"], 1)} against {pct(best["base"], 1)} of all guests who named both courses)' if best['b'] == FS else f'<p>Guests who start with fish or shellfish pick {best["b"].lower()} {best["lift"]:.1f} times as often as chance')
     other = [p for p in seq if p is not best]
     if other:
         t += f', and {other[0]["b"].lower()} {other[0]["lift"]:.1f} times'
@@ -436,9 +437,9 @@ def section(O, chap):
     gn = O['groups_n']
     if td or O['trade']:
         tr = {t['l']: t for t in O['trade']}
-        sea, pot = tr.get('Seafood'), tr.get('Potatoes and fries')
+        sea, pot = tr.get('Fish and shellfish (all)'), tr.get('Potatoes and fries')
         t5 = (f'<p>The panel has three kinds of guest: {gn.get("Industry", 0)} in the trade, {gn.get("Creators", 0)} food creators and {gn.get("Enthusiasts", 0)} enthusiasts. '
-              + (f'At the level of food groups, seafood is {pct(sea["Industry"], 1)} of trade answers but {pct(sea["Creators"], 1)} of creators&rsquo;, and potatoes and fries '
+              + (f'At the level of food groups, fish and shellfish together are {pct(sea["Industry"], 1)} of trade answers but {pct(sea["Creators"], 1)} of creators&rsquo;, and potatoes and fries '
                  f'{pct(pot["Creators"], 1)} of creators&rsquo; answers against {pct(pot["Industry"], 1)} for the trade.</p>' if sea and pot else '</p>'))
         if td:
             up, dn = td
@@ -458,7 +459,7 @@ def section(O, chap):
                    f'Source: the Responses sheet, the {gn.get("Industry", 0)} trade guests against the {gn.get("Creators", 0) + gn.get("Enthusiasts", 0)} creators and enthusiasts who answered the dish questions, '
                    f'recoded as the published shares. Shares are of each group&rsquo;s answers to that course. '
                    f'{len(O["mp"]["trade"]) if O.get("mp") else ""} dishes were compared, so one or two &ldquo;indicative&rdquo; rows (p &lt; 0.05) could be chance; &ldquo;strong&rdquo; rows pass p &lt; 0.01.')
-        title5 = f'The trade dreams of {td[0][0]["l"].lower()}; everyone else of {td[1][0]["l"].lower()}' if td else 'Chefs dream of seafood; creators dream of chips'
+        title5 = f'The trade dreams of {td[0][0]["l"].lower()}; everyone else of {td[1][0]["l"].lower()}' if td else 'Chefs dream of fish and shellfish; creators dream of chips'
         finding(5, 'trade', 'Who is asking', title5, t5, d5, c5)
 
     # 6. how guests build the meal: course pairings from the Responses sheet
@@ -471,7 +472,7 @@ def section(O, chap):
         side_bits = [f'{p["b"].lower()} ({p["lift"]:.1f}&times;)' for p in md if p['a'] == stp['a']]
         piz = next((p for p in mpg if p['a'] == 'Pizza'), None)
         sm_g = MP['pairs']['sm']['group']['pairs']
-        sea_pasta = next((p for p in sm_g if p['a'] == 'Seafood' and p['b'] == 'Pasta and Italian'), None)
+        sea_pasta = next((p for p in sm_g if p['a'] == 'Fish and shellfish (all)' and p['b'] == 'Pasta and Italian'), None)
         t6 = (f'<p>Every guest names a whole menu, so we can see which dishes travel together. Steak is the clearest case. {pct(stp["within"], 1)} of the {stp["na"]} guests whose dream main is '
               f'{stp["a"].lower()} finish with {stp["b"].lower()}, against {pct(stp["base"], 1)} of all guests who named both courses'
               + (f', and they pick {" and ".join(side_bits)} as their side far more than chance would give.' if side_bits else '.') + ' The steakhouse menu writes itself.</p>'
@@ -480,7 +481,7 @@ def section(O, chap):
               + f'</p><p>Most guests mix, helped by naming dishes from different venues: only {pct(100 * sg["same"] / sg["n"])} keep their starter and main in the same food group, '
               f'though that is more than the {pct(100 * sg["expected"] / sg["n"])} chance would give.</p>')
         d6 = ('<li><b>Venues:</b> build set menus and bundles from pairings guests already make: steak, a gratin or mac and cheese, sticky toffee pudding. Put the dessert on the table before the bill.</li>'
-              '<li><b>Venues:</b> a seafood starter is the natural opener for a steak menu; pair the two on a tasting or Sunday menu.</li>'
+              '<li><b>Venues:</b> a shellfish starter is the natural opener for a steak menu; pair the two on a tasting or Sunday menu.</li>'
               '<li><b>Suppliers:</b> sell the meal, not the line: range the side and the pudding with the steak.</li>')
         prs = ([dict(p, c='Main and side') for p in md] + [dict(p, c='Main and dessert') for p in mpg])
         rows6 = ''.join(f'<tr><td>{p["a"]}</td><td>{p["b"]}</td><td>{p["c"]}</td><td>{p["n"]}</td><td>{pct(p["within"], 1)}</td><td>{pct(p["base"], 1)}</td><td>{p["lift"]:.1f}&times;</td></tr>'

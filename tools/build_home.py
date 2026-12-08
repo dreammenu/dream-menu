@@ -134,10 +134,11 @@ if t10 and all_:
 # 4. Who you ask changes the menu: chefs and industry against creators
 grp = {x['g']: dict(x['top_groups']) for x in PD.get('groups', [])}
 ind, cre = grp.get('Industry', {}), grp.get('Creators', {})
-if ind.get('Seafood') and cre.get('Potatoes and fries'):
-    cards.append(card(4, 'Who orders what', 'Chefs dream of seafood. Creators dream of chips',
-        f'Seafood is {pct(ind["Seafood"])} of what hospitality professionals choose, against {pct(cre.get("Seafood", 0))} for food creators, '
-        f'who rate potatoes and fries ({pct(cre["Potatoes and fries"])}) as highly as seafood. The people who cook and the people who post want different plates.',
+FS = 'Fish and shellfish (all)'
+if ind.get(FS) and cre.get('Potatoes and fries'):
+    cards.append(card(4, 'Who orders what', 'Chefs dream of fish and shellfish. Creators dream of chips',
+        f'Fish and shellfish together are {pct(ind[FS])} of what hospitality professionals choose, against {pct(cre.get(FS, 0))} for food creators, '
+        f'who rate potatoes and fries ({pct(cre["Potatoes and fries"])}) as highly as fish and shellfish. The people who cook and the people who post want different plates.',
         'Write the menu for your guests, and the specials board for the people who will photograph it.',
         '/analysis/demand', 'What guests want, by who they are'))
 

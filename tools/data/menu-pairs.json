@@ -8,7 +8,7 @@
     "n": 1066,
     "pairs": [
      {
-      "a": "Seafood",
+      "a": "Fish and shellfish (all)",
       "b": "Game and duck",
       "n": 25,
       "na": 379,
@@ -28,8 +28,8 @@
       "p": 0.0073
      },
      {
-      "a": "Seafood",
-      "b": "Seafood",
+      "a": "Fish and shellfish (all)",
+      "b": "Fish and shellfish (all)",
       "n": 61,
       "na": 379,
       "within": 16.1,
@@ -38,7 +38,7 @@
       "p": 0.0049
      },
      {
-      "a": "Seafood",
+      "a": "Fish and shellfish (all)",
       "b": "Pasta and Italian",
       "n": 37,
       "na": 379,
@@ -642,7 +642,7 @@
     102
    ],
    [
-    "Seafood",
+    "Fish and shellfish (all)",
     61
    ],
    [
@@ -1255,7 +1255,7 @@
    },
    {
     "level": "group",
-    "main": "Seafood",
+    "main": "Fish and shellfish (all)",
     "fam": "Wine and fizz",
     "n": 120,
     "k": 27,
@@ -1265,7 +1265,7 @@
    },
    {
     "level": "group",
-    "main": "Seafood",
+    "main": "Fish and shellfish (all)",
     "fam": "Spirits",
     "n": 120,
     "k": 12,
@@ -1275,7 +1275,7 @@
    },
    {
     "level": "group",
-    "main": "Seafood",
+    "main": "Fish and shellfish (all)",
     "fam": "Cocktails",
     "n": 120,
     "k": 64,
@@ -1285,7 +1285,7 @@
    },
    {
     "level": "group",
-    "main": "Seafood",
+    "main": "Fish and shellfish (all)",
     "fam": "No and low alcohol",
     "n": 120,
     "k": 4,
@@ -1295,7 +1295,7 @@
    },
    {
     "level": "group",
-    "main": "Seafood",
+    "main": "Fish and shellfish (all)",
     "fam": "Beer and cider",
     "n": 120,
     "k": 13,

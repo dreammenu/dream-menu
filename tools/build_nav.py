@@ -116,7 +116,7 @@ SEC = {'analysis': ['h1', 'f24', 'f21', 'f17', 'f33', 'f22', 'f19', 'h6', 'f20',
 # shows only its own group, and the footer uses the same titles. Each pillar opens with its overview hub (2 Dec 2026).
 SUB = {'analysis': [('The findings', ['h1', 'f24', 'f21', 'f17', 'f33', 'f22', 'f19', 'h6']), ('Reports and briefings', ['f20', 'r1', 'b9', 'b2', 'b7', 'b8'])],
        'trends': [('Find a place', ['h2', 'f6', 'f30', 'f7']), ('Play and join in', ['h3', 'f31', 'f9', 'f13', 'f15'])],
-       'venues': [('Tools for your venue', ['o30', 'o1', 'o8']), ('Get a review or a badge', ['o12', 'o13'])],
+       'venues': [('Tools for your venue', ['o30', 'o1', 'o8']), ('Get a data check or a badge', ['o12', 'o13'])],
        'about': [('About Dream Menu', ['a0', 'a1', 'a4', 'a2', 'x1']), ('Work with us', ['b1', 'a3'])]}
 assert all(sum((ids for _, ids in SUB[g]), []) == SEC[g] for g in SUB), 'SUB must list SEC in order'
 # Header dropdowns = the section lists. The analysis page's own parts are in its "On this page" bar.
@@ -161,7 +161,7 @@ ITEMS = [
  ('f18', 'Guests and critics', '/analysis/cities#critics', 'How far guest favourites and guide award winners overlap', 'food', 'food press', 0, 'f16'),
  ('f21', 'What changed', '/analysis/change', 'How much each course moved, against chance, and the steady staples', 'food', 'food chef supplier press', 0, 'f16'),
  ('f22', 'How we compare', '/analysis/trust', 'Dream Menu against national polls, eating-out data, menu trackers and sales', 'food', 'food press investor supplier', 1, 'f16'),
- ('f24', 'What guests want', '/analysis/demand', 'Each course ranked by food group with seafood dish by dish, the dish life cycle, the staples, and demand against what menus list', 'food', 'food chef supplier venue', 0, 'f16'),
+ ('f24', 'What guests want', '/analysis/demand', 'Each course ranked by food group, with seafood split into shellfish, fish and mixed, the dish life cycle, the staples, and demand against what menus list', 'food', 'food chef supplier venue', 0, 'f16'),
  ('f25', 'Drinks baseline', '/analysis/change#drinks', 'Soft and alcoholic drinks since August 2026, including the alcohol-free share', 'food', 'venue supplier', 0, 'f16'),
  ('f26', 'What should I do?', '/operators#evidence', 'The evidence read for venues, investors, suppliers and press', 'food', 'venue new supplier investor press', 0, 'f16'),
  ('f27', 'Category scorecard', '/analysis/partner#category-sec', 'Partners: a grow, defend, trim, core or niche call for every food group', 'food', 'supplier', 0, 'f16'),
@@ -218,13 +218,13 @@ ITEMS = [
  ('o10', 'Myths busted', '/tested-ideas#myths', "Five things operators are told that don't stand up", 'ops', 'venue press', 0, 'o8'),
  ('o11', 'Trial planner', '/tested-ideas#trial', 'How long a test needs, and why pooling venues helps', 'ops', 'venue supplier', 0, 'o8'),
  ('o13', 'Named on Dream Menu badge', '/badge', 'A free badge for venues guests have named, linking to the venue page', 'ops', 'venue', 0, None),
- ('o12', 'Restaurant MOT', '/restaurant-mot', 'An independent four-week diagnostic of one venue', 'ops', 'venue new', 0, None),
+ ('o12', 'Restaurant MOT', '/restaurant-mot', 'One venue checked against Dream Menu data, with changes ranked', 'ops', 'venue new', 0, None),
 
  ('b1', 'For business', '/for-business', 'Partnerships, commissioned reports, the Restaurant MOT and data licences', 'biz', 'supplier investor venue', 0, None),
  ('b9', 'Insight Series', '/case-studies', 'Seventeen deep-dive reports, free to read; partners see the charts', 'biz', 'supplier investor venue new press chef', 1, None),
  ('b10', 'The cost of a night out', '/case-studies/night-out', 'Food, drink and transport on a Glasgow night out, and what it means for a supplier', 'biz', 'supplier venue press food', 0, 'b9'),
  ('b11', 'Two cities, two appetites', '/case-studies/glasgow-edinburgh', 'How Glasgow and Edinburgh guests differ, for a group opening a second site', 'biz', 'new investor venue', 0, 'b9'),
- ('b12', "Scotland's seafood appetite", '/case-studies/seafood', 'Where seafood sits on the dream menu and what is rising', 'biz', 'supplier chef', 0, 'b9'),
+ ('b12', "Scotland's fish and shellfish appetite", '/case-studies/seafood', 'Shellfish, fish and mixed seafood on the dream menu, and what is rising', 'biz', 'supplier chef', 0, 'b9'),
  ('b13', 'The last spend: dessert', '/case-studies/dessert', 'Which desserts guests still choose and what a range should look like', 'biz', 'supplier chef venue', 0, 'b9'),
  ('b14', 'What Scotland drinks with dinner', '/case-studies/drinks', 'Cocktails losing share to whisky and lager, and the soft-drink round', 'biz', 'supplier venue', 0, 'b9'),
  ('b15', 'Trend fatigue', '/case-studies/trend-fatigue', 'The trends guests want gone and what replaces them', 'biz', 'chef venue press', 0, 'b9'),

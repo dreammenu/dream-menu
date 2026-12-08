@@ -678,7 +678,7 @@ _DGT = open('dish-groups.js', encoding='utf-8').read()
 DGROUPS = _ast.literal_eval(re.search(r'var G=(\[.*?\n\]);', _DGT, re.S).group(1))
 # The map and /rankings read the audited categories; map each one to a filter group by its food group, so the
 # filters count every dish (26 Nov 2026: the filters only knew the old labels and missed most mentions on the map).
-_PG = {'Seafood': 'seafood', 'Steak and beef': 'steak', 'Chicken': 'burgers', 'Burgers and fried food': 'burgers', 'Lamb': 'grill',
+_PG = {'Shellfish and squid': 'seafood', 'Fish': 'seafood', 'Seafood platters and mixed': 'seafood', 'Steak and beef': 'steak', 'Chicken': 'burgers', 'Burgers and fried food': 'burgers', 'Lamb': 'grill',
        'Pork': 'grill', 'Game and duck': 'grill', 'Pasta and Italian': 'italian', 'Pizza': 'italian', 'Asian': 'asian', 'Indian': 'indian',
        'Mexican and Latin': 'mexican', 'Mediterranean and Middle Eastern': 'mideast', 'Scottish and British classics': 'british',
        'Soup': 'british', 'Pâté and charcuterie': 'small', 'Cheese': 'small', 'Brunch, sandwiches and eggs': 'cafe',

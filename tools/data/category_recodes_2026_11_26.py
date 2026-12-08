@@ -201,3 +201,17 @@ GROUP.update({'Pasta (other)': 'Pasta and Italian', 'Noodles (other)': 'Asian', 
               'Chocolate (other)': 'Chocolate desserts'})
 DRINK_FAMILY['a'].update({"Tommy's margarita": 'Margarita (classic / frozen)', 'Hugo / limoncello / other spritz': 'Aperol spritz',
                           'Prosecco / cava / sparkling': 'Champagne'})
+
+# ---- 8 Dec 2026: Seafood split into three groups (Gordon: "a clearer split where appropriate, granularity but clarity") ----
+SHELL, FISH, MIXED = 'Shellfish and squid', 'Fish', 'Seafood platters and mixed'
+COMBINED = 'Fish and shellfish (all)'   # only where respondent rows are needed to split (segments, course pairings)
+SEAFOOD_SPLIT = {c: SHELL for c in (
+    'Scallops', 'Prawns / langoustines', 'Langoustines / prawns', 'Oysters', 'Mussels / clams', 'Mussels', 'Crab', 'Lobster',
+    'Crab / lobster', 'Prawn cocktail', 'Prawn toast / sesame toast', 'Squid / calamari / octopus', 'Calamari / squid')}
+SEAFOOD_SPLIT.update({c: FISH for c in (
+    'Cod / hake / white fish', 'Salmon', 'Smoked salmon / cured fish', 'Tuna / swordfish', 'Sushi', 'Sushi / sashimi',
+    'Sushi / sashimi / ceviche', 'Ceviche / crudo / raw fish', 'Caviar', 'Fish and chips', 'Fish cakes / fish fritters',
+    'Fried fish / whitebait / seafood', 'Fish (other)', 'Cullen skink')})
+SEAFOOD_SPLIT.update({c: MIXED for c in (
+    'Seafood platter', 'Surf and turf', 'Paella', 'Seafood pasta', 'Seafood soup / chowder / bisque')})
+GROUP2.update(SEAFOOD_SPLIT)

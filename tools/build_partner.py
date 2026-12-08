@@ -161,7 +161,7 @@ ROUTES = [
      [('/analysis/partner', 'See the partner briefing'), ('#work', 'Talk about a partnership')]),
     ('Investors, developers and consultants', 'Commissioned reports', 'Seventeen Insight Series reports on demand, sites, neighbourhoods and concepts, or a report built around your own question.',
      [('/case-studies/guests-and-critics', 'Read the free sample'), ('/case-studies', 'See the reports')]),
-    ('Restaurants, bars and cafés', 'Tools and a check-up', 'The free operator toolkit and badge, and the Restaurant MOT: a four-week independent check of one venue against what its guests say.',
+    ('Restaurants, bars and cafés', 'Tools and a check-up', 'The free operator toolkit and badge, and the Restaurant MOT: a data check of one venue against what guests want, with changes ranked.',
      [('/operators', 'Open the toolkit'), ('/restaurant-mot', 'How the MOT works')]),
     ('Press and researchers', 'Figures to quote', 'Headline numbers, the method and how to credit Dream Menu, all free to use with a credit.',
      [('/press', 'Open the press kit'), ('/how-it-works', 'How it works')]),

@@ -133,7 +133,7 @@ no_des = [v for v in MA['venues'] if not any(d['course'] == 'p' for d in v['dish
 N_DES = len(MA['venues']) - len(no_des)
 
 # ---------------------------------------------------------------- the evidence each play stands on (live)
-sc, sea_s = item('s', 'Scallops'), next(g for g in T['s']['groups'] if g['c'] == 'Seafood')
+sc, sea_s = item('s', 'Scallops'), next(g for g in T['s']['groups'] if g['c'] == 'Shellfish and squid')
 oy = next((r for r in MP.get('trade', []) if r['l'] == 'Oysters'), None)
 stk, chips, stp_i = item('m', 'Steak'), item('d', 'Chips and fries'), item('p', 'Sticky toffee pudding')
 pairs = (MP.get('pairs') or {}).get('mp', {}).get('dish', {}).get('pairs', [])
@@ -154,12 +154,12 @@ costline = lambda *ks: '; '.join(f'{k} {COST[k]["level"].lower()} ({esc(COST[k][
 
 EVID = {
     'seafood': dict(
-        why=f'Seafood is {pct1(sea_s["pct"])} of every dream starter, and scallops ({pct1(sc["pct"])}) are the most-named starter of all, yet scallops are on only {pct1(menus("Starter", "Scallops"))} of the menus we read. '
+        why=f'Shellfish and squid are {pct1(sea_s["pct"])} of every dream starter, and scallops ({pct1(sc["pct"])}) are the most-named starter of all, yet scallops are on only {pct1(menus("Starter", "Scallops"))} of the menus we read. '
             + (f'The trade picks oysters for {pct1(oy["trade"])} of starters, other guests for {pct1(oy["others"])}: oysters are a chef&rsquo;s dish, scallops and prawns are the guest&rsquo;s. ' if oy else '')
             + f'Guests name a venue for {pct1(tie["s"]["p"])} of their starters, the highest of any course, so a good seafood starter builds a venue&rsquo;s name.',
         talk='&ldquo;Scallops are the starter guests name most in all {n} interviews, and they remember where they had them: half of dream starters come with a venue. You already sell seafood here; let&rsquo;s make one starter the one they name, at a portion spec that holds your margin while seafood prices climb.&rdquo;'.format(n=fmt(P['n_all'])),
         sell='Scallops, prawns and langoustines, crab and mussels; portion-controlled and frozen-at-sea specs where price matters.',
-        cost=costline('Seafood')),
+        cost=costline('Shellfish and squid')),
     'grill': dict(
         why=f'Steak is {pct1(stk["pct"])} of dream mains, the biggest dish on any course after chips, and on {pct1(menus("Main", "Steak"))} of menus. '
             + (f'Steak guests finish on sticky toffee pudding {pct1(stp["within"])} of the time against {pct1(stp["base"])} of all guests who named both courses' if stp else '')
@@ -272,7 +272,7 @@ plays_html = ''.join(play_card(p, i + 1) for i, p in enumerate(PLAYS))
 # ---------------------------------------------------------------- stakeholders
 OBJ = [
     ('&ldquo;We already have a dessert.&rdquo;', f'The average list has {cnt["Dessert"]["count"]:.1f}; guests spread their dream desserts over seven dishes. The question is whether it is one guests name: only {pct1(tie["p"]["p"])} of dream desserts come with a venue.'),
-    ('&ldquo;Seafood is too expensive right now.&rdquo;', f'It is the one category guests name most at the start of the meal ({pct1(sea_s["pct"])} of starters). Protect it with spec and portion, not by taking it off.'),
+    ('&ldquo;Seafood is too expensive right now.&rdquo;', f'Shellfish is the one category guests name most at the start of the meal ({pct1(sea_s["pct"])} of starters). Protect it with spec and portion, not by taking it off.'),
     ('&ldquo;Our chef knows what guests want.&rdquo;', f'The trade and guests disagree on a handful of dishes: chips and fries are {pct1(next(r["others"] for r in MP["trade"] if r["l"] == "Chips and fries"))} of other guests&rsquo; sides against {pct1(next(r["trade"] for r in MP["trade"] if r["l"] == "Chips and fries"))} of the trade&rsquo;s. Test on guests.'),
     ('&ldquo;We are cutting the menu, not adding to it.&rdquo;', f'Good: {AU["n"]} menus show which lines carry demand. Cut the over-supplied ({", ".join(r["l"].lower() for r in AU["rows"] if r["read"] == "Over-supplied")}) and keep the table stakes.'),
     ('&ldquo;Cocktails are our margin.&rdquo;', f'They still lead, but fell from {pct1(ck["early"])} to {pct1(ck["late"])} of drink picks. A whisky and a lager worth naming hold the guest who has stopped ordering the second cocktail.'),
@@ -297,7 +297,7 @@ lead = who('Sales leadership', 'Regional and national sales managers', [
     ('Measure plays, not just revenue.', 'Track how many calls use a play and the range lines won per Tier A account. The measures are at the end of this playbook.'),
 ])
 cat = who('Category and buying', 'Category managers, buyers and supply planning', [
-    ('Deepen the seafood starter range.', f'Seafood is {pct1(sea_s["pct"])} of dream starters. Hold scallops, prawns and langoustines and mussels through the winter, with a lower-cost spec alongside each.'),
+    ('Deepen the seafood starter range.', f'Shellfish and squid are {pct1(sea_s["pct"])} of dream starters. Hold scallops, prawns and langoustines and mussels through the winter, with a lower-cost spec alongside each.'),
     ('Build a dessert range for short lists.', 'Ready-to-finish tiramisu, sticky toffee pudding and cheesecake answer the biggest gap on the menu. Dairy costs are rising, so quote a spec that uses less.'),
     ('Shift potato mix from skinny fries to proper chips.', (f'Skinny fries fell {pts(fries_mv["move"])}; ' if fries_mv else '') + 'triple-cooked and crispy potatoes, mac and cheese and greens are where sides are going. Potatoes are tight for 2026/27: secure volume early.'),
     ('Rebalance the bar.', f'Spirits rose from {pct1(sp["early"])} to {pct1(sp["late"])} of alcoholic picks, whisky and lager clearly. Widen whisky and lager; keep cocktail ingredients but do not grow them. Grow alcohol-free.'),

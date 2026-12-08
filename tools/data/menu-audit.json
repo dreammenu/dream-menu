@@ -21,14 +21,14 @@
 "name": "native oysters (raw)",
 "price": 8.0,
 "dish": "Oysters",
-"group": "Seafood"
+"group": "Shellfish and squid"
 },
 {
 "course": "s",
 "name": "native oysters (grilled)",
 "price": 8.0,
 "dish": "Oysters",
-"group": "Seafood"
+"group": "Shellfish and squid"
 },
 {
 "course": "s",
@@ -70,14 +70,14 @@
 "name": "chalkstream trout ceviche",
 "price": 9.5,
 "dish": "Ceviche and crudo",
-"group": "Seafood"
+"group": "Fish"
 },
 {
 "course": "s",
 "name": "sea bream",
 "price": 12.5,
 "dish": null,
-"group": "Seafood"
+"group": "Fish"
 },
 {
 "course": "m",
@@ -105,7 +105,7 @@
 "name": "barbecued squid and prawn",
 "price": 14.5,
 "dish": "Squid and octopus",
-"group": "Seafood"
+"group": "Shellfish and squid"
 },
 {
 "course": "s",
@@ -424,7 +424,7 @@
 "name": "White crab, calamansi and coconut",
 "price": 4.25,
 "dish": "Crab",
-"group": "Seafood"
+"group": "Shellfish and squid"
 },
 {
 "course": "s",
@@ -459,14 +459,14 @@
 "name": "Grilled stone bass, som tam",
 "price": 12.5,
 "dish": null,
-"group": "Seafood"
+"group": "Fish"
 },
 {
 "course": "s",
 "name": "Shetland mussels, laksa broth",
 "price": 10.0,
 "dish": "Mussels and clams",
-"group": "Seafood"
+"group": "Shellfish and squid"
 },
 {
 "course": "s",
@@ -480,7 +480,7 @@
 "name": "Cured halibut",
 "price": 12.0,
 "dish": "Ceviche and crudo",
-"group": "Seafood"
+"group": "Fish"
 },
 {
 "course": "m",
@@ -501,14 +501,14 @@
 "name": "Whole grilled sea bream",
 "price": 19.75,
 "dish": "Cod, hake and white fish",
-"group": "Seafood"
+"group": "Fish"
 },
 {
 "course": "m",
 "name": "Red curry of cod",
 "price": 14.5,
 "dish": "Cod, hake and white fish",
-"group": "Seafood"
+"group": "Fish"
 },
 {
 "course": "m",
@@ -529,7 +529,7 @@
 "name": "Skate wing, coconut, cashew and mint nam jim",
 "price": 15.5,
 "dish": "Cod, hake and white fish",
-"group": "Seafood"
+"group": "Fish"
 },
 {
 "course": "m",
@@ -543,7 +543,7 @@
 "name": "Jungle curry of hand-dived scallops and pork belly",
 "price": 27.5,
 "dish": "Thai curry",
-"group": "Seafood"
+"group": "Shellfish and squid"
 },
 {
 "course": "m",
@@ -691,21 +691,21 @@
 "name": "Cured chalkstream trout",
 "price": 12.5,
 "dish": "Ceviche and crudo",
-"group": "Seafood"
+"group": "Fish"
 },
 {
 "course": "s",
 "name": "White crab vol-au-vent",
 "price": 14.0,
 "dish": "Crab",
-"group": "Seafood"
+"group": "Shellfish and squid"
 },
 {
 "course": "s",
 "name": "Shetland mussels",
 "price": 11.5,
 "dish": "Mussels and clams",
-"group": "Seafood"
+"group": "Shellfish and squid"
 },
 {
 "course": "s",
@@ -733,14 +733,14 @@
 "name": "Poached hake",
 "price": 15.0,
 "dish": "Cod, hake and white fish",
-"group": "Seafood"
+"group": "Fish"
 },
 {
 "course": "m",
 "name": "Skate wing with peppercorn sauce",
 "price": 18.5,
 "dish": "Cod, hake and white fish",
-"group": "Seafood"
+"group": "Fish"
 },
 {
 "course": "m",
@@ -788,7 +788,7 @@
 "course": "m",
 "name": "Fish of the day",
 "dish": "Cod, hake and white fish",
-"group": "Seafood"
+"group": "Fish"
 },
 {
 "course": "d",
@@ -881,49 +881,49 @@
 "name": "Natural oysters",
 "price": 12.0,
 "dish": "Oysters",
-"group": "Seafood"
+"group": "Shellfish and squid"
 },
 {
 "course": "s",
 "name": "Scotch bonnet oysters",
 "price": 12.75,
 "dish": "Oysters",
-"group": "Seafood"
+"group": "Shellfish and squid"
 },
 {
 "course": "s",
 "name": "Charcoal-roasted scallops",
 "price": 20.0,
 "dish": "Scallops",
-"group": "Seafood"
+"group": "Shellfish and squid"
 },
 {
 "course": "s",
 "name": "Langoustine scampi",
 "price": 15.0,
 "dish": "Prawns and langoustines",
-"group": "Seafood"
+"group": "Shellfish and squid"
 },
 {
 "course": "s",
 "name": "Armstrong's smoked salmon",
 "price": 16.0,
 "dish": "Smoked salmon",
-"group": "Seafood"
+"group": "Fish"
 },
 {
 "course": "s",
 "name": "Dozen shell-on prawns",
 "price": 14.0,
 "dish": "Prawns and langoustines",
-"group": "Seafood"
+"group": "Shellfish and squid"
 },
 {
 "course": "s",
 "name": "Eyemouth crab on toast",
 "price": 18.0,
 "dish": "Crab",
-"group": "Seafood"
+"group": "Shellfish and squid"
 },
 {
 "course": "s",
@@ -1069,13 +1069,13 @@
 "course": "m",
 "name": "Monkfish",
 "dish": "Cod, hake and white fish",
-"group": "Seafood"
+"group": "Fish"
 },
 {
 "course": "m",
 "name": "Whole native lobster",
 "dish": "Lobster",
-"group": "Seafood"
+"group": "Shellfish and squid"
 },
 {
 "course": "m",
@@ -1089,7 +1089,7 @@
 "name": "Charcoal-roasted hake",
 "price": 21.0,
 "dish": "Cod, hake and white fish",
-"group": "Seafood"
+"group": "Fish"
 },
 {
 "course": "m",
@@ -1259,7 +1259,7 @@
 "name": "Whipped cod roe",
 "price": 7.0,
 "dish": "Hummus and dips",
-"group": "Seafood"
+"group": "Fish"
 },
 {
 "course": "s",
@@ -1287,14 +1287,14 @@
 "name": "Scottish crab salad",
 "price": 13.5,
 "dish": "Crab",
-"group": "Seafood"
+"group": "Shellfish and squid"
 },
 {
 "course": "s",
 "name": "Chalkstream trout crudo",
 "price": 11.0,
 "dish": "Ceviche and crudo",
-"group": "Seafood"
+"group": "Fish"
 },
 {
 "course": "s",
@@ -1308,28 +1308,28 @@
 "name": "Cod cheeks, chorizo",
 "price": 9.5,
 "dish": null,
-"group": "Seafood"
+"group": "Fish"
 },
 {
 "course": "m",
 "name": "Skate wing",
 "price": 16.0,
 "dish": "Cod, hake and white fish",
-"group": "Seafood"
+"group": "Fish"
 },
 {
 "course": "m",
 "name": "Cod fillet",
 "price": 16.5,
 "dish": "Cod, hake and white fish",
-"group": "Seafood"
+"group": "Fish"
 },
 {
 "course": "m",
 "name": "Crispy haddock",
 "price": 13.5,
 "dish": "Cod, hake and white fish",
-"group": "Seafood"
+"group": "Fish"
 },
 {
 "course": "m",
@@ -1364,7 +1364,7 @@
 "name": "Shetland monkfish tail",
 "price": 35.0,
 "dish": "Cod, hake and white fish",
-"group": "Seafood"
+"group": "Fish"
 },
 {
 "course": "m",
@@ -1611,7 +1611,7 @@
 "name": "Hand-dived scallops",
 "price": 15.5,
 "dish": "Scallops",
-"group": "Seafood"
+"group": "Shellfish and squid"
 },
 {
 "course": "m",
@@ -1732,14 +1732,14 @@
 "name": "Sucuk Scallops",
 "price": 18.95,
 "dish": "Scallops",
-"group": "Seafood"
+"group": "Shellfish and squid"
 },
 {
 "course": "s",
 "name": "Harissa & Garlic Prawns",
 "price": 11.95,
 "dish": "Prawns and langoustines",
-"group": "Seafood"
+"group": "Shellfish and squid"
 },
 {
 "course": "s",
@@ -1961,19 +1961,19 @@
 "course": "s",
 "name": "smoked haddock & ratte potato soup",
 "dish": "Soup",
-"group": "Seafood"
+"group": "Fish"
 },
 {
 "course": "s",
 "name": "firth of clyde shrimp",
 "dish": "Prawns and langoustines",
-"group": "Seafood"
+"group": "Shellfish and squid"
 },
 {
 "course": "s",
 "name": "scallop",
 "dish": "Scallops",
-"group": "Seafood"
+"group": "Shellfish and squid"
 },
 {
 "course": "s",
@@ -1985,25 +1985,25 @@
 "course": "s",
 "name": "line caught squid",
 "dish": "Squid and octopus",
-"group": "Seafood"
+"group": "Shellfish and squid"
 },
 {
 "course": "s",
 "name": "mussels",
 "dish": "Mussels and clams",
-"group": "Seafood"
+"group": "Shellfish and squid"
 },
 {
 "course": "s",
 "name": "surf clams",
 "dish": "Mussels and clams",
-"group": "Seafood"
+"group": "Shellfish and squid"
 },
 {
 "course": "s",
 "name": "razor clams",
 "dish": "Mussels and clams",
-"group": "Seafood"
+"group": "Shellfish and squid"
 },
 {
 "course": "d",
@@ -2021,7 +2021,7 @@
 "course": "m",
 "name": "turbot",
 "dish": "Cod, hake and white fish",
-"group": "Seafood"
+"group": "Fish"
 },
 {
 "course": "m",
@@ -2100,7 +2100,7 @@
 "name": "Caledonian oyster",
 "price": 4.0,
 "dish": "Oysters",
-"group": "Seafood"
+"group": "Shellfish and squid"
 },
 {
 "course": "s",
@@ -2163,14 +2163,14 @@
 "name": "Mango & crayfish salad",
 "price": 13.5,
 "dish": null,
-"group": "Seafood"
+"group": "Fish"
 },
 {
 "course": "s",
 "name": "Squid, sobrasada, guindillas",
 "price": 16.5,
 "dish": "Squid and octopus",
-"group": "Seafood"
+"group": "Shellfish and squid"
 },
 {
 "course": "m",
@@ -2184,7 +2184,7 @@
 "name": "Coley, clams, rice cakes, coconut & shellfish broth",
 "price": 18.5,
 "dish": "Cod, hake and white fish",
-"group": "Seafood"
+"group": "Fish"
 },
 {
 "course": "m",
@@ -2249,14 +2249,14 @@
 "name": "Prawn Cocktail",
 "price": 9.95,
 "dish": "Prawns and langoustines",
-"group": "Seafood"
+"group": "Shellfish and squid"
 },
 {
 "course": "s",
 "name": "Salt & Pepper Calamari",
 "price": 9.25,
 "dish": "Squid and octopus",
-"group": "Seafood"
+"group": "Shellfish and squid"
 },
 {
 "course": "s",
@@ -2305,14 +2305,14 @@
 "name": "Sweet & Smoky King Prawns",
 "price": 10.25,
 "dish": "Prawns and langoustines",
-"group": "Seafood"
+"group": "Shellfish and squid"
 },
 {
 "course": "s",
 "name": "Pan-Seared Scallops and Pork Belly",
 "price": 12.75,
 "dish": "Scallops",
-"group": "Seafood"
+"group": "Shellfish and squid"
 },
 {
 "course": "s",
@@ -2459,7 +2459,7 @@
 "name": "Sea Bass Fillet",
 "price": 22.95,
 "dish": "Cod, hake and white fish",
-"group": "Seafood"
+"group": "Fish"
 },
 {
 "course": "m",
@@ -2487,7 +2487,7 @@
 "name": "Pan-Roasted Cod",
 "price": 23.95,
 "dish": "Cod, hake and white fish",
-"group": "Seafood"
+"group": "Fish"
 },
 {
 "course": "m",
@@ -2741,7 +2741,7 @@
 "name": "Oysters",
 "price": 16.0,
 "dish": "Oysters",
-"group": "Seafood"
+"group": "Shellfish and squid"
 },
 {
 "course": "s",
@@ -2769,7 +2769,7 @@
 "name": "BBQ prawn",
 "price": 12.0,
 "dish": "Prawns and langoustines",
-"group": "Seafood"
+"group": "Shellfish and squid"
 },
 {
 "course": "s",
@@ -2790,7 +2790,7 @@
 "name": "Mussel & chorizo flatbread",
 "price": 15.0,
 "dish": null,
-"group": "Seafood"
+"group": "Shellfish and squid"
 },
 {
 "course": "m",
@@ -2869,14 +2869,14 @@
 "course": "s",
 "name": "New England Clam Chowder",
 "dish": "Soup",
-"group": "Seafood"
+"group": "Shellfish and squid"
 },
 {
 "course": "s",
 "name": "Lobster & Crayfish Mac & Cheese Croquette",
 "price": 6.0,
 "dish": "Croquettes and croquetas",
-"group": "Seafood"
+"group": "Shellfish and squid"
 },
 {
 "course": "m",
@@ -3244,7 +3244,7 @@
 "course": "s",
 "name": "Pan-Seared Scallops",
 "dish": "Scallops",
-"group": "Seafood"
+"group": "Shellfish and squid"
 },
 {
 "course": "s",
@@ -3314,13 +3314,13 @@
 "course": "m",
 "name": "Shetland Mussels",
 "dish": null,
-"group": "Seafood"
+"group": "Shellfish and squid"
 },
 {
 "course": "m",
 "name": "Grilled Seabass",
 "dish": "Cod, hake and white fish",
-"group": "Seafood"
+"group": "Fish"
 },
 {
 "course": "m",
@@ -3490,14 +3490,14 @@
 "name": "Salade de maquereau fume aux capres",
 "price": 6.9,
 "dish": null,
-"group": "Seafood"
+"group": "Fish"
 },
 {
 "course": "s",
 "name": "Moules a l'etuvee",
 "price": 8.9,
 "dish": "Mussels and clams",
-"group": "Seafood"
+"group": "Shellfish and squid"
 },
 {
 "course": "s",
@@ -3539,7 +3539,7 @@
 "name": "Les crevettes sel et poivre",
 "price": 9.95,
 "dish": "Prawns and langoustines",
-"group": "Seafood"
+"group": "Shellfish and squid"
 },
 {
 "course": "m",
@@ -3644,21 +3644,21 @@
 "name": "Poisson du jour",
 "price": 19.9,
 "dish": "Cod, hake and white fish",
-"group": "Seafood"
+"group": "Fish"
 },
 {
 "course": "m",
 "name": "Scottish lobster",
 "price": 23.5,
 "dish": "Lobster",
-"group": "Seafood"
+"group": "Shellfish and squid"
 },
 {
 "course": "m",
 "name": "Moules frites",
 "price": 16.9,
 "dish": null,
-"group": "Seafood"
+"group": "Fish"
 },
 {
 "course": "m",
@@ -3707,7 +3707,7 @@
 "name": "Le plateau de fruit de mer au homard",
 "price": 59.9,
 "dish": "Seafood platters and stews",
-"group": "Seafood"
+"group": "Seafood platters and mixed"
 },
 {
 "course": "m",
@@ -3877,7 +3877,7 @@
 "name": "Butter Pepper Crab",
 "price": 26.9,
 "dish": null,
-"group": "Seafood"
+"group": "Shellfish and squid"
 },
 {
 "course": "m",
@@ -3933,7 +3933,7 @@
 "name": "Mixed Seafood Fry",
 "price": 11.2,
 "dish": null,
-"group": "Seafood"
+"group": "Fish"
 },
 {
 "course": "s",
@@ -4003,7 +4003,7 @@
 "name": "Masala Prawns",
 "price": 17.9,
 "dish": "Curry",
-"group": "Seafood"
+"group": "Shellfish and squid"
 },
 {
 "course": "m",
@@ -4173,7 +4173,7 @@
 "name": "Bombay Butter Prawns",
 "price": 9.3,
 "dish": "Prawns and langoustines",
-"group": "Seafood"
+"group": "Shellfish and squid"
 },
 {
 "course": "s",
@@ -4462,14 +4462,14 @@
 "name": "Mexican Ceviche",
 "price": 9.0,
 "dish": "Ceviche and crudo",
-"group": "Seafood"
+"group": "Fish"
 },
 {
 "course": "s",
 "name": "Yellowfin Tuna Tostada",
 "price": 9.0,
 "dish": null,
-"group": "Seafood"
+"group": "Fish"
 },
 {
 "course": "s",
@@ -4497,7 +4497,7 @@
 "name": "Pastel de Camarão",
 "price": 10.0,
 "dish": null,
-"group": "Seafood"
+"group": "Fish"
 },
 {
 "course": "s",
@@ -4553,7 +4553,7 @@
 "name": "Fish & Chips Tacos",
 "price": 9.95,
 "dish": null,
-"group": "Seafood"
+"group": "Fish"
 },
 {
 "course": "m",
@@ -4594,7 +4594,7 @@
 "name": "Charcoal Grill Seabream",
 "price": 19.0,
 "dish": "Cod, hake and white fish",
-"group": "Seafood"
+"group": "Fish"
 },
 {
 "course": "d",
@@ -4724,7 +4724,7 @@
 "name": "Cullen skink croquetas",
 "price": 8.0,
 "dish": "Croquettes and croquetas",
-"group": "Seafood"
+"group": "Fish"
 },
 {
 "course": "s",
@@ -4752,21 +4752,21 @@
 "name": "Shellfish Bisque",
 "price": 14.0,
 "dish": "Soup",
-"group": "Seafood"
+"group": "Fish"
 },
 {
 "course": "s",
 "name": "Wolfcraig Cured Oban Sea Trout",
 "price": 13.0,
 "dish": "Ceviche and crudo",
-"group": "Seafood"
+"group": "Fish"
 },
 {
 "course": "s",
 "name": "Hand-Dived Orkney Scallop",
 "price": 16.0,
 "dish": "Scallops",
-"group": "Seafood"
+"group": "Shellfish and squid"
 },
 {
 "course": "s",
@@ -4815,14 +4815,14 @@
 "name": "North Sea Cod",
 "price": 32.0,
 "dish": "Cod, hake and white fish",
-"group": "Seafood"
+"group": "Fish"
 },
 {
 "course": "m",
 "name": "1/2 Scottish Lobster",
 "price": 38.0,
 "dish": "Lobster",
-"group": "Seafood"
+"group": "Shellfish and squid"
 },
 {
 "course": "m",
@@ -5148,14 +5148,14 @@
 "name": "Spuntini di Gamberi",
 "price": 14.0,
 "dish": "Prawns and langoustines",
-"group": "Seafood"
+"group": "Shellfish and squid"
 },
 {
 "course": "s",
 "name": "Sanguinaccio è Gamberoni",
 "price": 15.0,
 "dish": "Prawns and langoustines",
-"group": "Seafood"
+"group": "Shellfish and squid"
 },
 {
 "course": "s",
@@ -5204,7 +5204,7 @@
 "name": "Capesante – Scallops",
 "price": 16.0,
 "dish": "Scallops",
-"group": "Seafood"
+"group": "Shellfish and squid"
 },
 {
 "course": "m",
@@ -5344,7 +5344,7 @@
 "name": "Salmone",
 "price": 24.0,
 "dish": null,
-"group": "Seafood"
+"group": "Fish"
 },
 {
 "course": "m",
@@ -5667,21 +5667,21 @@
 "name": "Salt and Pepper Squid",
 "price": 12.5,
 "dish": "Squid and octopus",
-"group": "Seafood"
+"group": "Shellfish and squid"
 },
 {
 "course": "s",
 "name": "The Ivy Cure Smoked Salmon",
 "price": 15.25,
 "dish": "Smoked salmon",
-"group": "Seafood"
+"group": "Fish"
 },
 {
 "course": "s",
 "name": "Gratinated Scallop and Prawns",
 "price": 15.5,
 "dish": "Scallops",
-"group": "Seafood"
+"group": "Shellfish and squid"
 },
 {
 "course": "s",
@@ -5702,7 +5702,7 @@
 "name": "Prawn and Avocado Cocktail",
 "price": 13.25,
 "dish": "Prawns and langoustines",
-"group": "Seafood"
+"group": "Shellfish and squid"
 },
 {
 "course": "s",
@@ -5723,14 +5723,14 @@
 "name": "Traditional Fish and Chips",
 "price": 22.5,
 "dish": "Cod, hake and white fish",
-"group": "Seafood"
+"group": "Fish"
 },
 {
 "course": "m",
 "name": "Crab, Smoked Haddock and Salmon Fishcake",
 "price": 19.25,
 "dish": "Cod, hake and white fish",
-"group": "Seafood"
+"group": "Fish"
 },
 {
 "course": "m",
@@ -5744,7 +5744,7 @@
 "name": "Teriyaki Salmon",
 "price": 25.95,
 "dish": "Donburi, teriyaki and Japanese",
-"group": "Seafood"
+"group": "Fish"
 },
 {
 "course": "m",
@@ -6026,7 +6026,7 @@
 "name": "Smoked Cod's Roe",
 "price": 15.0,
 "dish": "Hummus and dips",
-"group": "Seafood"
+"group": "Fish"
 },
 {
 "course": "s",
@@ -6061,21 +6061,21 @@
 "name": "Scottish Salmon Crudo",
 "price": 23.0,
 "dish": "Ceviche and crudo",
-"group": "Seafood"
+"group": "Fish"
 },
 {
 "course": "s",
 "name": "Grilled Octopus",
 "price": 23.0,
 "dish": "Squid and octopus",
-"group": "Seafood"
+"group": "Shellfish and squid"
 },
 {
 "course": "s",
 "name": "Fire-Baked Chilli & Garlic Prawns",
 "price": 24.0,
 "dish": "Prawns and langoustines",
-"group": "Seafood"
+"group": "Shellfish and squid"
 },
 {
 "course": "s",
@@ -6173,21 +6173,21 @@
 "name": "Grilled Lobster",
 "price": 50.0,
 "dish": "Lobster",
-"group": "Seafood"
+"group": "Shellfish and squid"
 },
 {
 "course": "m",
 "name": "Fire-Baked Scottish Salmon",
 "price": 32.0,
 "dish": null,
-"group": "Seafood"
+"group": "Fish"
 },
 {
 "course": "m",
 "name": "Butterflied Branzino",
 "price": 39.0,
 "dish": "Cod, hake and white fish",
-"group": "Seafood"
+"group": "Fish"
 },
 {
 "course": "m",
@@ -6402,14 +6402,14 @@
 "name": "Thai spiced calamari",
 "price": 12.0,
 "dish": "Squid and octopus",
-"group": "Seafood"
+"group": "Shellfish and squid"
 },
 {
 "course": "s",
 "name": "Fish pakora",
 "price": 9.5,
 "dish": "Pakora, bhaji and samosa",
-"group": "Seafood"
+"group": "Fish"
 },
 {
 "course": "s",
@@ -6443,7 +6443,7 @@
 "course": "m",
 "name": "Whole pho glazed seabass",
 "dish": "Cod, hake and white fish",
-"group": "Seafood"
+"group": "Fish"
 },
 {
 "course": "m",
@@ -6713,7 +6713,7 @@
 "name": "Salmon Tartare Tacos",
 "price": 9.95,
 "dish": "Ceviche and crudo",
-"group": "Seafood"
+"group": "Fish"
 },
 {
 "course": "s",
@@ -6748,21 +6748,21 @@
 "name": "Sea Bass Ceviche",
 "price": 14.5,
 "dish": "Ceviche and crudo",
-"group": "Seafood"
+"group": "Fish"
 },
 {
 "course": "s",
 "name": "Spiced Scallops",
 "price": 19.0,
 "dish": "Scallops",
-"group": "Seafood"
+"group": "Shellfish and squid"
 },
 {
 "course": "s",
 "name": "Tuna Tartare",
 "price": 14.5,
 "dish": "Ceviche and crudo",
-"group": "Seafood"
+"group": "Fish"
 },
 {
 "course": "s",
@@ -6783,21 +6783,21 @@
 "name": "Crab on Toast",
 "price": 13.5,
 "dish": "Crab",
-"group": "Seafood"
+"group": "Shellfish and squid"
 },
 {
 "course": "s",
 "name": "Gaucho-Cured Smoked Salmon",
 "price": 15.5,
 "dish": "Smoked salmon",
-"group": "Seafood"
+"group": "Fish"
 },
 {
 "course": "s",
 "name": "Argentine Prawn Cocktail",
 "price": 17.95,
 "dish": "Prawns and langoustines",
-"group": "Seafood"
+"group": "Shellfish and squid"
 },
 {
 "course": "s",
@@ -6846,7 +6846,7 @@
 "name": "Grilled Sea Bass",
 "price": 25.95,
 "dish": "Cod, hake and white fish",
-"group": "Seafood"
+"group": "Fish"
 },
 {
 "course": "m",
@@ -6860,7 +6860,7 @@
 "name": "Salmon Steak",
 "price": 25.95,
 "dish": null,
-"group": "Seafood"
+"group": "Fish"
 },
 {
 "course": "m",
@@ -7072,7 +7072,7 @@
 "name": "FRITTURA MISTA",
 "price": 24.95,
 "dish": null,
-"group": "Seafood"
+"group": "Fish"
 },
 {
 "course": "s",
@@ -7149,7 +7149,7 @@
 "name": "CALAMARI FRITTI",
 "price": 13.95,
 "dish": "Squid and octopus",
-"group": "Seafood"
+"group": "Shellfish and squid"
 },
 {
 "course": "s",
@@ -7177,21 +7177,21 @@
 "name": "GAMBERONI ALLA SICILIA",
 "price": 12.95,
 "dish": "Prawns and langoustines",
-"group": "Seafood"
+"group": "Shellfish and squid"
 },
 {
 "course": "s",
 "name": "CAPESANTE CON SANGUINACCIO",
 "price": 15.95,
 "dish": "Scallops",
-"group": "Seafood"
+"group": "Shellfish and squid"
 },
 {
 "course": "s",
 "name": "INVOLTINO DI SALMONE",
 "price": 12.95,
 "dish": null,
-"group": "Seafood"
+"group": "Fish"
 },
 {
 "course": "s",
@@ -7205,7 +7205,7 @@
 "name": "COZZE ALLA MARINARA",
 "price": 11.95,
 "dish": "Mussels and clams",
-"group": "Seafood"
+"group": "Shellfish and squid"
 },
 {
 "course": "s",
@@ -7415,7 +7415,7 @@
 "name": "INSALATA DI SALMONE",
 "price": 19.95,
 "dish": null,
-"group": "Seafood"
+"group": "Fish"
 },
 {
 "course": "m",
@@ -7506,48 +7506,48 @@
 "name": "CAPPESANTE AL N'DUJA CON FETTUCINE",
 "price": 28.95,
 "dish": "Pasta",
-"group": "Seafood"
+"group": "Fish"
 },
 {
 "course": "m",
 "name": "GAMBERONI PICCANTI",
 "price": 28.5,
 "dish": "Prawns and langoustines",
-"group": "Seafood"
+"group": "Shellfish and squid"
 },
 {
 "course": "m",
 "name": "BRANZINO AL LIMONE",
 "price": 27.95,
 "dish": "Cod, hake and white fish",
-"group": "Seafood"
+"group": "Fish"
 },
 {
 "course": "m",
 "name": "SOGLIOLA ALLA GRIGLIA",
 "price": 32.95,
 "dish": "Cod, hake and white fish",
-"group": "Seafood"
+"group": "Fish"
 },
 {
 "course": "m",
 "name": "ZUPPA DI PESCE",
 "price": 38.95,
 "dish": "Seafood platters and stews",
-"group": "Seafood"
+"group": "Seafood platters and mixed"
 },
 {
 "course": "m",
 "name": "LANGOUSTINE LANTERNA",
 "dish": "Prawns and langoustines",
-"group": "Seafood"
+"group": "Shellfish and squid"
 },
 {
 "course": "m",
 "name": "SALMONE IN CROSTA",
 "price": 24.95,
 "dish": null,
-"group": "Seafood"
+"group": "Fish"
 },
 {
 "course": "d",
@@ -7675,7 +7675,7 @@
 "name": "Oysters",
 "price": 8.0,
 "dish": "Oysters",
-"group": "Seafood"
+"group": "Shellfish and squid"
 },
 {
 "course": "s",
@@ -7689,7 +7689,7 @@
 "name": "Cured halibut",
 "price": 6.0,
 "dish": "Ceviche and crudo",
-"group": "Seafood"
+"group": "Fish"
 },
 {
 "course": "s",
@@ -7702,7 +7702,7 @@
 "course": "s",
 "name": "Trout pâté",
 "dish": "Pâté and parfait",
-"group": "Seafood"
+"group": "Fish"
 },
 {
 "course": "s",
@@ -7720,7 +7720,7 @@
 "course": "m",
 "name": "Coley",
 "dish": "Cod, hake and white fish",
-"group": "Seafood"
+"group": "Fish"
 },
 {
 "course": "m",
@@ -8076,21 +8076,21 @@
 "name": "Charred John Ross Smoked Salmon 'old fashioned'",
 "price": 18.0,
 "dish": "Smoked salmon",
-"group": "Seafood"
+"group": "Fish"
 },
 {
 "course": "s",
 "name": "Scottish Monkfish Scampi",
 "price": 18.0,
 "dish": null,
-"group": "Seafood"
+"group": "Fish"
 },
 {
 "course": "s",
 "name": "Seared Scallops & West Coast Langoustine Tail",
 "price": 19.0,
 "dish": "Scallops",
-"group": "Seafood"
+"group": "Shellfish and squid"
 },
 {
 "course": "s",
@@ -8139,7 +8139,7 @@
 "name": "1/2 Dozen Oysters",
 "price": 30.0,
 "dish": "Oysters",
-"group": "Seafood"
+"group": "Shellfish and squid"
 },
 {
 "course": "m",
@@ -8167,7 +8167,7 @@
 "name": "Seared Peterhead Hake",
 "price": 28.0,
 "dish": "Cod, hake and white fish",
-"group": "Seafood"
+"group": "Fish"
 },
 {
 "course": "m",
@@ -8433,21 +8433,21 @@
 "name": "Hot Smoked Sea Trout",
 "price": 14.5,
 "dish": null,
-"group": "Seafood"
+"group": "Fish"
 },
 {
 "course": "s",
 "name": "Cullen Skink",
 "price": 14.0,
 "dish": "Soup",
-"group": "Seafood"
+"group": "Fish"
 },
 {
 "course": "m",
 "name": "Shetland Cod",
 "price": 28.0,
 "dish": "Cod, hake and white fish",
-"group": "Seafood"
+"group": "Fish"
 },
 {
 "course": "m",
@@ -8475,7 +8475,7 @@
 "name": "Roast Hake",
 "price": 32.0,
 "dish": "Cod, hake and white fish",
-"group": "Seafood"
+"group": "Fish"
 },
 {
 "course": "d",
@@ -8603,21 +8603,21 @@
 "name": "Sake No Tartar",
 "price": 13.9,
 "dish": "Ceviche and crudo",
-"group": "Seafood"
+"group": "Fish"
 },
 {
 "course": "s",
 "name": "Spicy Tuna Tartar",
 "price": 15.8,
 "dish": "Ceviche and crudo",
-"group": "Seafood"
+"group": "Fish"
 },
 {
 "course": "s",
 "name": "Seafood Salad",
 "price": 17.5,
 "dish": null,
-"group": "Seafood"
+"group": "Fish"
 },
 {
 "course": "s",
@@ -9277,7 +9277,7 @@
 "name": "Cozze Modo dello Chef",
 "price": 11.0,
 "dish": "Mussels and clams",
-"group": "Seafood"
+"group": "Shellfish and squid"
 },
 {
 "course": "s",
@@ -9291,7 +9291,7 @@
 "name": "Calamari Fritti",
 "price": 10.0,
 "dish": "Squid and octopus",
-"group": "Seafood"
+"group": "Shellfish and squid"
 },
 {
 "course": "s",
@@ -9719,7 +9719,7 @@
 "name": "Muek Prik Kluea",
 "price": 12.65,
 "dish": "Squid and octopus",
-"group": "Seafood"
+"group": "Shellfish and squid"
 },
 {
 "course": "s",
@@ -9859,7 +9859,7 @@
 "name": "Pla Sam Rod",
 "price": 29.15,
 "dish": "Cod, hake and white fish",
-"group": "Seafood"
+"group": "Fish"
 },
 {
 "course": "m",
@@ -10043,14 +10043,14 @@
 "name": "Fiery Garlic Prawns",
 "price": 11.0,
 "dish": "Prawns and langoustines",
-"group": "Seafood"
+"group": "Shellfish and squid"
 },
 {
 "course": "s",
 "name": "Seafood Croquettes",
 "price": 9.0,
 "dish": "Croquettes and croquetas",
-"group": "Seafood"
+"group": "Fish"
 },
 {
 "course": "s",
@@ -10423,21 +10423,21 @@
 "name": "Spiced Haddock",
 "price": 9.5,
 "dish": null,
-"group": "Seafood"
+"group": "Fish"
 },
 {
 "course": "s",
 "name": "Ginger & Green Chilli Fish Pakora",
 "price": 9.5,
 "dish": "Pakora, bhaji and samosa",
-"group": "Seafood"
+"group": "Fish"
 },
 {
 "course": "s",
 "name": "Prawn and Crab Dosa",
 "price": 9.8,
 "dish": null,
-"group": "Seafood"
+"group": "Shellfish and squid"
 },
 {
 "course": "s",
@@ -10684,14 +10684,14 @@
 "name": "Hiramasa Kataifi",
 "price": 14.0,
 "dish": null,
-"group": "Seafood"
+"group": "Fish"
 },
 {
 "course": "s",
 "name": "Tuna Tartare Bites",
 "price": 13.0,
 "dish": "Ceviche and crudo",
-"group": "Seafood"
+"group": "Fish"
 },
 {
 "course": "s",
@@ -10705,7 +10705,7 @@
 "name": "Kani Korokke",
 "price": 9.9,
 "dish": "Crab",
-"group": "Seafood"
+"group": "Shellfish and squid"
 },
 {
 "course": "s",
@@ -10719,7 +10719,7 @@
 "name": "Shake Tataki",
 "price": 12.0,
 "dish": null,
-"group": "Seafood"
+"group": "Fish"
 },
 {
 "course": "s",
@@ -10740,7 +10740,7 @@
 "name": "Shake Ceviche",
 "price": 11.5,
 "dish": "Ceviche and crudo",
-"group": "Seafood"
+"group": "Fish"
 },
 {
 "course": "s",
@@ -10754,7 +10754,7 @@
 "name": "Ebi Sando",
 "price": 11.5,
 "dish": "Prawns and langoustines",
-"group": "Seafood"
+"group": "Shellfish and squid"
 },
 {
 "course": "s",
@@ -10782,14 +10782,14 @@
 "name": "Maguro Carpaccio",
 "price": 12.5,
 "dish": "Ceviche and crudo",
-"group": "Seafood"
+"group": "Fish"
 },
 {
 "course": "s",
 "name": "Ebi Bites",
 "price": 9.9,
 "dish": "Prawns and langoustines",
-"group": "Seafood"
+"group": "Shellfish and squid"
 },
 {
 "course": "s",
@@ -10810,7 +10810,7 @@
 "name": "Exmoor Royal Beluski Caviar",
 "price": 22.0,
 "dish": null,
-"group": "Seafood"
+"group": "Fish"
 },
 {
 "course": "m",
@@ -11139,21 +11139,21 @@
 "name": "Shake Teriyaki",
 "price": 3.5,
 "dish": "Donburi, teriyaki and Japanese",
-"group": "Seafood"
+"group": "Fish"
 },
 {
 "course": "m",
 "name": "Gindara no Miso",
 "price": 11.5,
 "dish": null,
-"group": "Seafood"
+"group": "Fish"
 },
 {
 "course": "m",
 "name": "Aka Ebi",
 "price": 8.0,
 "dish": null,
-"group": "Seafood"
+"group": "Fish"
 },
 {
 "course": "m",
@@ -11244,7 +11244,7 @@
 "name": "Hiramasa Kama",
 "price": 26.0,
 "dish": null,
-"group": "Seafood"
+"group": "Fish"
 },
 {
 "course": "m",
@@ -11309,14 +11309,14 @@
 "name": "Sea Trout Chaat",
 "price": 12.0,
 "dish": "Chaat and Indian street food",
-"group": "Seafood"
+"group": "Fish"
 },
 {
 "course": "s",
 "name": "Crispy Kekda",
 "price": 15.0,
 "dish": "Crab",
-"group": "Seafood"
+"group": "Shellfish and squid"
 },
 {
 "course": "s",
@@ -11365,7 +11365,7 @@
 "name": "Malabari Mussels",
 "price": 11.0,
 "dish": "Mussels and clams",
-"group": "Seafood"
+"group": "Shellfish and squid"
 },
 {
 "course": "m",
@@ -11682,14 +11682,14 @@
 "name": "Tempura prawn lollipops",
 "price": 9.75,
 "dish": "Prawns and langoustines",
-"group": "Seafood"
+"group": "Shellfish and squid"
 },
 {
 "course": "s",
 "name": "Salt & pepper squid",
 "price": 10.0,
 "dish": "Squid and octopus",
-"group": "Seafood"
+"group": "Shellfish and squid"
 },
 {
 "course": "s",
@@ -11794,7 +11794,7 @@
 "name": "Tempura fish & chips",
 "price": 19.5,
 "dish": "Cod, hake and white fish",
-"group": "Seafood"
+"group": "Fish"
 },
 {
 "course": "m",
@@ -11850,7 +11850,7 @@
 "name": "Crispy curried fish",
 "price": 22.0,
 "dish": null,
-"group": "Seafood"
+"group": "Fish"
 },
 {
 "course": "m",
@@ -11864,7 +11864,7 @@
 "name": "Lobster mac & cheese",
 "price": 21.0,
 "dish": "Lobster",
-"group": "Seafood"
+"group": "Shellfish and squid"
 },
 {
 "course": "m",
@@ -12034,21 +12034,21 @@
 "name": "Cumbrae Oyster",
 "price": 4.0,
 "dish": "Oysters",
-"group": "Seafood"
+"group": "Shellfish and squid"
 },
 {
 "course": "s",
 "name": "Caviar",
 "price": 40.0,
 "dish": null,
-"group": "Seafood"
+"group": "Fish"
 },
 {
 "course": "s",
 "name": "Scallop A la Nage",
 "price": 15.0,
 "dish": "Scallops",
-"group": "Seafood"
+"group": "Shellfish and squid"
 },
 {
 "course": "s",
@@ -12076,7 +12076,7 @@
 "name": "Sea Bass Mi-Cuit",
 "price": 16.0,
 "dish": null,
-"group": "Seafood"
+"group": "Fish"
 },
 {
 "course": "m",
@@ -12097,7 +12097,7 @@
 "name": "Roasted Turbot & Stuffed Mussel",
 "price": 40.0,
 "dish": "Cod, hake and white fish",
-"group": "Seafood"
+"group": "Fish"
 },
 {
 "course": "d",
@@ -12169,7 +12169,7 @@
 "name": "Gamberoni All'Aglio",
 "price": 9.95,
 "dish": "Prawns and langoustines",
-"group": "Seafood"
+"group": "Shellfish and squid"
 },
 {
 "course": "s",
@@ -12246,7 +12246,7 @@
 "name": "Cozze",
 "price": 9.95,
 "dish": "Mussels and clams",
-"group": "Seafood"
+"group": "Shellfish and squid"
 },
 {
 "course": "s",
@@ -12708,35 +12708,35 @@
 "name": "Merluzzo Fritto (Fish & Chips)",
 "price": 15.95,
 "dish": "Cod, hake and white fish",
-"group": "Seafood"
+"group": "Fish"
 },
 {
 "course": "m",
 "name": "Branzino alla Genovese",
 "price": 21.95,
 "dish": "Cod, hake and white fish",
-"group": "Seafood"
+"group": "Fish"
 },
 {
 "course": "m",
 "name": "Salmone alla Costa Azzura",
 "price": 24.95,
 "dish": null,
-"group": "Seafood"
+"group": "Fish"
 },
 {
 "course": "m",
 "name": "Salmone al Forno",
 "price": 20.95,
 "dish": null,
-"group": "Seafood"
+"group": "Fish"
 },
 {
 "course": "m",
 "name": "Moules Frites",
 "price": 20.95,
 "dish": null,
-"group": "Seafood"
+"group": "Fish"
 },
 {
 "course": "m",
@@ -12913,7 +12913,7 @@
 "name": "Chargrilled Sea Bream",
 "price": 19.0,
 "dish": "Cod, hake and white fish",
-"group": "Seafood"
+"group": "Fish"
 },
 {
 "course": "m",
@@ -13046,14 +13046,14 @@
 "name": "Calamari Rings",
 "price": 9.0,
 "dish": "Squid and octopus",
-"group": "Seafood"
+"group": "Shellfish and squid"
 },
 {
 "course": "s",
 "name": "Prawn Saganaki",
 "price": 12.0,
 "dish": "Prawns and langoustines",
-"group": "Seafood"
+"group": "Shellfish and squid"
 },
 {
 "course": "s",
@@ -13251,14 +13251,14 @@
 "name": "Lasooni King Prawn Tandoori",
 "price": 8.5,
 "dish": "Prawns and langoustines",
-"group": "Seafood"
+"group": "Shellfish and squid"
 },
 {
 "course": "s",
 "name": "Salmon Tikka",
 "price": 9.0,
 "dish": null,
-"group": "Seafood"
+"group": "Fish"
 },
 {
 "course": "s",
@@ -13392,7 +13392,7 @@
 "course": "s",
 "name": "Chilli Fish Pakora",
 "dish": "Pakora, bhaji and samosa",
-"group": "Seafood"
+"group": "Fish"
 },
 {
 "course": "m",

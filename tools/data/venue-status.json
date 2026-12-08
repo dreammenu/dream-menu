@@ -1,6 +1,6 @@
 {
-"extract": "2026-12-06",
-"built": "2026-12-07",
+"extract": "2026-12-08",
+"built": "2026-12-08",
 "source": "Food Standards Agency, Food Hygiene Information Scheme open data (Open Government Licence v3.0)",
 "n_scot": 1422,
 "n_exact": 856,
@@ -15,7 +15,7 @@
 "latest": "2026-05-27"
 },
 "n_rated": 750,
-"n_pool": 13118,
+"n_pool": 13122,
 "v": {
 "crabshakk-finnieston-x": {
 "s": "listed",
@@ -10074,16 +10074,6 @@
 "dm": false
 },
 {
-"n": "Amazing",
-"t": "Restaurant or café",
-"a": "55 -57 West Nicolson Street, Edinburgh",
-"pc": "EH8 9DB",
-"mk": "Edinburgh",
-"d": "2026-11-06",
-"f": "2011842",
-"dm": false
-},
-{
 "n": "Bellevue Community Café",
 "t": "Restaurant or café",
 "a": "Rodney Street, Edinburgh",
@@ -10794,16 +10784,6 @@
 "dm": false
 },
 {
-"n": "Rocksalt",
-"t": "Restaurant or café",
-"a": "1 Merchiston Place, Edinburgh",
-"pc": "EH10 4NP",
-"mk": "Edinburgh",
-"d": "2026-09-28",
-"f": "2000121",
-"dm": false
-},
-{
 "n": "Stay Hush/Mile Yard",
 "t": "Restaurant or café",
 "a": "4 Crichton's Close, Edinburgh",
@@ -11071,16 +11051,6 @@
 "mk": "Glasgow",
 "d": "2026-08-20",
 "f": "1980165",
-"dm": false
-},
-{
-"n": "Funky Winky",
-"t": "Restaurant or café",
-"a": "70 Gilmerton Dykes Street, Edinburgh",
-"pc": "EH17 8PL",
-"mk": "Edinburgh",
-"d": "2026-08-19",
-"f": "1980517",
 "dm": false
 },
 {

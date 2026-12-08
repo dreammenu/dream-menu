@@ -243,8 +243,8 @@
       });
       c.setTable([{ l: mode === 'groups' ? 'Food group' : 'Dish', k: 'g' }].concat(S.segs.map(function (sg) { return { l: sg.g + ' %', f: function (r) { var v = r.v[sg.g]; return v === null || v === undefined ? '<' + r.floor[sg.g] : v.toFixed(1); }, n: 1 }; })), R);
     }
-    var pf = S.groups.filter(function (g) { return g.g === 'Potatoes and fries'; })[0], sf = S.groups.filter(function (g) { return g.g === 'Seafood'; })[0];
-    setT('t6', 'The trade orders seafood, creators order chips: ' + sf.v.Industry + '% of industry answers are seafood, and ' + pf.v.Creators + '% of creator answers are potatoes and fries');
+    var pf = S.groups.filter(function (g) { return g.g === 'Potatoes and fries'; })[0], sf = S.groups.filter(function (g) { return g.g === 'Fish and shellfish (all)'; })[0];
+    setT('t6', 'The trade orders fish and shellfish, creators order chips: ' + sf.v.Industry + '% of industry answers are fish or shellfish, and ' + pf.v.Creators + '% of creator answers are potatoes and fries');
   })();
 
   // =================================================================== 7. opportunity scorecard
