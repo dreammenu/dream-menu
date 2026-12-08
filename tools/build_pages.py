@@ -342,6 +342,9 @@ main = f"""<main class="iv-page">
 <p class="iv-eyebrow">Method</p>
 <h2 class="iv-title" data-short="Method">Who answers, and how these numbers are made</h2>
 {WHO}
+<h3 class="iv-h3 iv-h3b">Who was asked, and the weighting</h3>
+<p>The mix of people interviewed changed over the fieldwork: in late 2025 about half were content creators, since spring 2026 nearly half work in hospitality. The groups choose differently, so every trend figure (quarterly shares, early against recent moves, clear-move flags, projections and the season check) is weighted to one fixed mix: the mix of the whole survey. Counts and all-time shares are left unweighted, because they describe everyone interviewed rather than a change over time.</p>
+<div id="th-weight"></div>
 <h3 class="iv-h3 iv-h3b">Supporting charts</h3>
 <details class="iv-ref" id="ref-settled"><summary>How settled is each course? <small>Share of answers in the top three food groups</small></summary><h3 class="iv-h3" id="tc"></h3><div id="c-conc"></div></details>
 <details class="iv-ref" id="converging"><summary>Are guests converging on the same favourites? <small>Top-five share by quarter</small></summary><div id="th-conc"></div></details>

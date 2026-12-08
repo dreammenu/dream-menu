@@ -58,7 +58,8 @@ def main(batch_fn):
         t = P['trends'][k]
         q, nq = t['q'], list(t['n_q'])
         items = t['groups'] + t['cats'] + t.get('all', [])   # 'all': every dish with 10+ answers (26 Nov 2026), kept in step with the published list
-        counts = {id(it): [round((s or 0) * n / 100) if n else 0 for s, n in zip(it['share'], nq)] for it in items}
+        # share_u: the unweighted shares (build_weights.py puts the weighted ones in 'share'); counts come from those
+        counts = {id(it): [round((s or 0) * n / 100) if n else 0 for s, n in zip(it.get('share_u') or it['share'], nq)] for it in items}
         for r in batch:
             c = r.get(k)
             if not c:
@@ -92,6 +93,24 @@ def main(batch_fn):
         t['cats'].sort(key=lambda x: -x['n'])
         if 'all' in t:
             t['all'].sort(key=lambda x: -x['n'])
+
+    # respondent rows for the weighting (build_weights.py recomputes every food figure from these, weighted and not)
+    rr_fn = 'tools/data/respondent-rows.json'
+    RR = json.load(open(rr_fn, encoding='utf-8'))
+    have = {r['row'] for r in RR['rows']}
+    sys.path.insert(0, os.path.join(ROOT, 'tools', 'data'))
+    import category_recodes_2026_11_26 as C
+    for r in batch:
+        if int(r['row']) in have:
+            continue
+        code = {}
+        for k in ('s', 'm', 'd', 'p'):
+            c = (r.get(k) or '').strip()
+            code[k + 'r'] = c or None
+            c = C.MERGE.get((k, c), c)
+            code[k] = C.FAMILY.get(k, {}).get(c, c) or None
+        RR['rows'].append(dict(row=int(r['row']), mo=r['date'][:7], g=r.get('group') or 'Unknown', **code))
+    json.dump(RR, open(rr_fn, 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
 
     # movers: every clear move across all courses, largest rise first
     mv = []

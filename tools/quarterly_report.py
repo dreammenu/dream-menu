@@ -41,6 +41,7 @@ def build(G):
             if cum >= 50:
                 return i + 1
         return None
+    _W = P.get('weighting') or {'ref': {'Industry': 0, 'Creators': 0, 'Enthusiasts': 0}}
     NEED = {k: need50(k) for k in 'smdp'}
     LIST = {k: auprice.get(CL[k], {}).get('count') for k in 'smdp'}
     lead = {k: T[k]['cats'][0] for k in 'smdp'}
@@ -449,6 +450,7 @@ def build(G):
     method_s = (f'<section id="method"><p class="cs-kicker">{n0 + 2:02d} · Appendix</p><h2>Method and sources</h2><div class="method-grid">{"".join(f"<div><b>{esc(v)}</b><span>{esc(l)}</span></div>" for v, l in ms)}</div>'
                 f'<div class="prose"><p>Source: Dream Menu, {fmt(P["n_all"])} interviews, September 2025 to {LAST_H}; {AU["n"]} published menus read in November 2026; pairings and venue naming from each guest&rsquo;s full answer; operator figures from the 2026 Look Ahead survey ({LK["n"]} operators). '
                 f'Every soup, pasta shape and noodle dish counts once, as guests think of them. A <b>clear move</b> means a two-proportion test between July to December 2025 and April 2026 onward came out at p &lt; 0.05; on drinks the test uses the original single drink question only. '
+                f'<b>Weighting:</b> the mix of people interviewed changed (creators were about half of interviews in late 2025, a quarter by late 2026), so food trend figures are weighted to the whole-survey mix of respondent groups ({_W["ref"]["Industry"]:.0f}% trade, {_W["ref"]["Creators"]:.0f}% creators, {_W["ref"]["Enthusiasts"]:.0f}% enthusiasts), with tests on the effective sample size. All-time shares and counts are unweighted. Drink trends are not weighted. '
                 'Dream Menu is qualitative fieldwork with food-literate guests, chefs and hospitality staff, not a statistically representative survey. Credit: Dream Menu (dream-menu.com).</p>'
                 f'<p><a href="/analysis/trust">How the numbers are made</a> · <a href="/press">Press kit</a> · <a href="/analysis/openings">Where the openings are</a> · <a href="/analysis/demand">Demand against menus</a></p>'
                 f'<p class="pg-mut">Editions: {G["editions"]}</p></div></section>')

@@ -185,7 +185,7 @@ if _soup and _soup.get('sig') and _soup['move'] > 0:
     _q = PD['trends']['s']['q']
     _low = _q[_sh.index(min(v for v in _sh if v is not None))] if _sh else ''
     _new.append(('Starters', f'Soup has more than doubled as a dream starter' if _soup['late'] >= 2 * _soup['early'] else 'Soup is the starter on the rise',
-        f'Counted as one dish, soup went from {pct(_soup["early"])} of dream starters in {_EARLY} to {pct(_soup["late"])} {_LATE}, a move far beyond chance, and is now number {_rank}'
+        f'Counted as one dish, soup went from {pct(_soup["early"])} of dream starters in {_EARLY} to {pct(_soup["late"])} {_LATE}, a move beyond chance with the respondent mix held constant, and is now number {_rank}'
         + (f' behind {(_lead.get("l") or _lead["c"]).lower()}' if _rank > 1 else '') + '. '
         f'It was hidden while every soup was counted on its own: {_named[0]} leads, then {_named[1].lower()} and {_named[2]}.'
         + (' It is not just a winter dish: last October to December it was at its lowest.' if _low == '2025-Q4' else ''),

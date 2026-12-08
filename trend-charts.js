@@ -22,7 +22,55 @@
   function src(D) {
     return 'Source: Dream Menu interviews, ' + fmt(D.meta.n) + ' answering the dish questions, to ' + (window.DM_FRESH ? window.DM_FRESH.fmt(D.meta.last) : D.meta.last) +
       '. Shares of answers within each course. Earlier = ' + D.meta.early.map(ql).join(' and ') + '; recent = ' + D.meta.late.map(ql).join(', ') +
-      '. Quarters under ' + D.meta.min_n + ' answers shown hollow.';
+      '. Quarters under ' + D.meta.min_n + ' answers shown hollow.' + wnote(D);
+  }
+  // 8 Dec 2026: every trend figure is weighted to one respondent mix (tools/build_weights.py); say so on each chart
+  function wnote(D) {
+    var W = D.meta && D.meta.weight; if (!W) return '';
+    return ' Weighted: each period is weighted to the whole-survey mix of respondents (Industry ' + Math.round(W.ref.Industry) + '%, Creators ' + Math.round(W.ref.Creators) +
+      '%, Enthusiasts ' + Math.round(W.ref.Enthusiasts) + '%), so a change in who was asked is not read as a change in taste.';
+  }
+
+  // ------------------------------------------------------------------ who was asked, and the weighting (8 Dec 2026)
+  function weighting(host, D) {
+    var W = D.meta && D.meta.weight; if (!W) return;
+    var G = W.groups, qs = Object.keys(W.quarters).sort(), KC = { Industry: '--v-s1', Creators: '--v-s2', Enthusiasts: '--v-s3' };
+    var first = W.quarters[qs[0]], late = W.quarters[qs[qs.length - 1]];
+    var c = V.card(host, { id: 'tr-weight', claim: 'Who was asked changed: creators fell from ' + Math.round(W.quarters[qs[1]].mix.Creators) + '% to ' + Math.round(late.mix.Creators) + '% of interviews, so every trend is weighted',
+      title: 'Respondent groups by quarter, against the whole-survey mix every quarter is weighted to',
+      sub: 'Each bar is one quarter of interviews (main course answers). The last bar is the target. On the right, the interviews and the effective sample size once weighted: weighting never adds confidence, it costs a little.',
+      src: 'Source: Dream Menu interviews, the respondent group recorded at interview. ' + esc(W.method) + ' The same weighting is used for the same-season check (' + esc(W.season.a) + ' against ' + esc(W.season.b) + ').',
+      legend: G.map(function (g) { return [g, KC[g]]; }), fresh: ['interviews'], csv: 'dream-menu-respondent-weighting', act: false });
+    var rows = qs.map(function (q) { var x = W.quarters[q]; return { l: ql(q), mix: x.mix, n: x.n, neff: x.neff, w: x.w }; });
+    rows.push({ l: 'Whole survey (target)', mix: W.ref, n: W.n, neff: null, target: true });
+    var box = h('div'); c.plot.appendChild(box);
+    V.responsive(box, function (Wd) {
+      var narrow = Wd < 560, rowH = 30, m = { t: 8, b: 8, l: narrow ? 92 : 170, r: narrow ? 70 : 150 }, H = m.t + m.b + rows.length * rowH + 8;
+      var sv = V.svg(box, Wd, H, 'Respondent mix by quarter'), x = lin(0, 100, m.l, Wd - m.r);
+      rows.forEach(function (r, i) {
+        var y = m.t + i * rowH + (r.target ? 8 : 0), x0 = 0;
+        el('text', { x: m.l - 10, y: y + 18, 'text-anchor': 'end', fill: 'var(--v-ink)', 'font-weight': r.target ? 700 : 600 }, sv, r.l);
+        G.forEach(function (g) {
+          var v = r.mix[g] || 0, rc = el('rect', { x: x(x0), y: y + 4, width: Math.max(0, x(x0 + v) - x(x0)), height: rowH - 10, fill: 'var(' + KC[g] + ')', 'fill-opacity': r.target ? 1 : 0.85, stroke: 'var(--v-surface)', 'stroke-width': 1 }, sv);
+          V.tip.bind(rc, '<b>' + esc(r.l) + '</b><div class="row"><span class="k">' + g + '</span><span>' + v.toFixed(1) + '%</span></div>' + (r.w ? '<div class="row"><span class="k">Weight</span><span>×' + r.w[g].toFixed(2) + '</span></div>' : ''));
+          if (v >= 12 && !narrow) el('text', { x: x(x0 + v / 2), y: y + 18, 'text-anchor': 'middle', fill: '#fff', 'font-weight': 700, 'font-size': 11.5 }, sv, Math.round(v) + '%');
+          x0 += v;
+        });
+        el('text', { x: Wd - m.r + 10, y: y + 18, fill: 'var(--v-ink2)', 'font-size': 12 }, sv, r.target ? fmt(r.n) + ' in all' : (narrow ? fmt(r.n) : fmt(r.n) + ' · effective ' + fmt(r.neff)));
+      });
+      // the target line for creators, so the drift is visible against it
+      var tx = x(W.ref.Industry);
+      el('line', { x1: tx, x2: tx, y1: m.t, y2: H - m.b, stroke: 'var(--v-ink)', 'stroke-dasharray': '3 3', 'stroke-width': 1.2 }, sv);
+      el('text', { x: tx + 4, y: H - m.b - 2, fill: 'var(--v-ink2)', 'font-size': 11, 'font-weight': 600 }, sv, 'target Industry share');
+    });
+    var ch = W.changes || [];
+    if (ch.length) {
+      c.plot.insertAdjacentHTML('beforeend', '<p class="au-list"><b>What the weighting changed:</b> ' + ch.map(function (r) {
+        return esc(r.l) + ' <span>(' + esc(r.course.toLowerCase()) + ', ' + pp(r.move_u) + ' unweighted, ' + pp(r.move) + ' weighted: ' + esc(r.verdict.toLowerCase()) + ')</span>';
+      }).join(' · ') + '</p>');
+    }
+    c.setTable([{ l: 'Quarter', k: 'l' }].concat(G.map(function (g) { return { l: g + ' %', n: 1, f: function (r) { return r.mix[g]; } }; }))
+      .concat([{ l: 'Interviews', n: 1, k: 'n' }, { l: 'Effective size', n: 1, f: function (r) { return r.neff == null ? '' : r.neff; } }]), rows, 'dream-menu-weighting');
   }
   function courseChips(card, D, cur, draw) {
     V.chips(card.filters, D.meta.courses.map(function (c) { return [c[0], c[1] + 's']; }), cur, draw);
@@ -523,9 +571,9 @@
   function season(host, D) {
     var rows = (D.season || []).slice(); if (!rows.length) return;
     var hold = rows.filter(function (r) { return /^Holds/.test(r.verdict); }).length;
-    var span = function (q) { var p = q.split('-Q'); return ['', 'Jan to Mar', 'Apr to Jun', 'Jul to Sep', 'Oct to Dec'][+p[1]] + ' ' + p[0]; };
+    var span = function (q) { if (q.indexOf('-Q') < 0) return q; var p = q.split('-Q'); return ['', 'Jan to Mar', 'Apr to Jun', 'Jul to Sep', 'Oct to Dec'][+p[1]] + ' ' + p[0]; };
     var c = V.card(host, { id: 'tr-season', claim: hold + ' of ' + rows.length + ' clear moves hold up season for season', title: 'Each clear move, headline against the same quarter a year apart (' + span(rows[0].q0) + ' against ' + span(rows[0].q1) + ')',
-      sub: 'The early quarters are mostly October to December answers and the recent ones mostly spring and summer, so a winter dish can look as if it is falling when only the season mix changed. A hollow ring is the headline move; the filled dot is the change between the same quarter a year apart. Where the two sit on the same side of zero, the move is real, not seasonal.',
+      sub: 'The early quarters are autumn and winter answers and the recent ones mostly spring and summer, so a winter dish can look as if it is falling when only the season changed. A hollow ring is the headline move; the filled dot is the change between the same months a year apart (September to December), both weighted to the same respondent mix. Where the two sit on the same side of zero, the move is not a season effect.',
       src: src(D) + ' Same-season figures: the latest quarter with answers against the same quarter a year earlier.', fresh: ['interviews'], csv: 'dream-menu-season-check',
       legend: [['Holds', '--v-up'], ['Holds, smaller', '--v-s3'], ['Mostly season mix', '--v-ns'], ['Reverses', '--v-down']] });
     var COL = { 'Holds': 'var(--v-up)', 'Holds, smaller': 'var(--v-s3)', 'Mostly season mix': 'var(--v-ns)', 'Reverses': 'var(--v-down)' };
@@ -569,6 +617,7 @@
     if (window.DM_DRINKS && g('th-drinks')) drinks(g('th-drinks'), window.DM_DRINKS);
     var BX = window.DM_BENCHX, BP = window.DM_BENCHP;
     if ((BX || BP) && g('th-bench')) bench(g('th-bench'), BX || BP, !!BX);
+    if ((X || P) && g('th-weight')) weighting(g('th-weight'), X || P);
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', start); else start();
 

@@ -49,6 +49,15 @@ def compute(P=None):
             continue
         seen.add(key)
         q, nq = t['q'], t['n_q']
+        ss = it.get('ss')
+        if ss and ss.get('n0') and ss.get('n1'):
+            # 8 Dec 2026: build_weights.py pools the same months in both years (September to December) and weights both
+            # to the same respondent mix, so the check controls for season and for who was asked
+            W = P.get('weighting', {}).get('season', {})
+            out.append(dict(l=m['l'], course=m['course'], level=m['level'], move=m['move'], q0=W.get('a', 'Sep to Dec 2025'),
+                            q1=W.get('b', 'Sep to Dec 2026'), s0=ss['s0'], s1=ss['s1'], n0=ss['n0'], n1=ss['n1'], yoy=ss['move'],
+                            p=ss['p'], verdict=verdict(m['move'], ss['move']), weighted=True))
+            continue
         i1 = max(i for i, n in enumerate(nq) if n)                       # the latest quarter with answers
         y, qn = q[i1].split('-Q')
         i0 = q.index(f'{int(y) - 1}-Q{qn}') if f'{int(y) - 1}-Q{qn}' in q else None
@@ -68,6 +77,8 @@ QN = {'1': 'January to March', '2': 'April to June', '3': 'July to September', '
 
 
 def span(q):
+    if '-Q' not in q:
+        return q
     y, n = q.split('-Q')
     return f'{QN[n]} {y}'
 
@@ -92,9 +103,11 @@ def table_html(rows, partial_to=None):
                     f'<td data-label="Headline move">{_pts(r["move"])}</td><td data-label="{span(q0)}">{r["s0"]:.1f}%</td>'
                     f'<td data-label="{span(q1)}">{r["s1"]:.1f}%</td><td data-label="Same season">{_pts(r["yoy"])}{star}</td>'
                     f'<td data-label="Verdict"><span class="sc-v">{r["verdict"]}</span></td></tr>')
-    return (f'<div class="tablewrap sc-wrap"><table class="stack sc-table"><thead>{head}</thead><tbody>{"".join(body)}</tbody></table></div>'
-            '<p class="iv-src">Same quarter a year apart, from the same interviews. * The same-season change alone passes a two-proportion test (p &lt; 0.05). '
-            'One quarter holds about 130 to 350 answers, too few to test most single-season changes on their own, so the verdict reads direction and size: '
+    return (f'<div class="tablewrap sc-wrap"><table class="stack sc-table"><thead>{head}</thead><tbody>{"".join(body)}</tbody></table></div>' +
+            ('<p class="iv-src">The same months a year apart (September to December), both weighted to the same respondent mix. '
+             if rows[0].get('weighted') else '<p class="iv-src">Same quarter a year apart, from the same interviews. ') +
+            '* The same-season change alone passes a two-proportion test (p &lt; 0.05). '
+            'Each season holds about 180 to 300 answers, too few to test most single-season changes on their own, so the verdict reads direction and size: '
             'Holds (60% or more of the headline move), Holds, smaller (a third or more), Mostly season mix (less than a third), Reverses.</p>')
 
 
@@ -104,8 +117,9 @@ def sentence(rows):
     hold = [r for r in rows if r['verdict'] in ('Holds', 'Holds, smaller')]
     mix = [r for r in rows if r['verdict'] == 'Mostly season mix']
     rev = [r for r in rows if r['verdict'] == 'Reverses']
-    t = (f' Because the early quarters are mostly October to December answers and the recent ones mostly spring and summer, every clear move is also checked '
-         f'season for season, {span(rows[0]["q0"])} against {span(rows[0]["q1"])}: {len(hold)} of {len(rows)} hold their direction')
+    t = (f' Because the early quarters are autumn and winter answers and the recent ones mostly spring and summer, every clear move is also checked '
+         f'season for season, {span(rows[0]["q0"])} against {span(rows[0]["q1"])}' + (' with the same respondent mix' if rows[0].get('weighted') else '') +
+         f': {len(hold)} of {len(rows)} hold their direction')
     if mix:
         t += ', while ' + ' and '.join(f'{r["l"].lower()} ({r["move"]:+.1f} pts headline, {r["yoy"]:+.1f} same season)' for r in mix[:2]) + (' is' if len(mix) == 1 else ' are') + ' mostly season mix'
     if rev:

@@ -334,7 +334,8 @@ public_find = [x for x in public_find if x]
 partner_find = [x for x in partner_find if x]
 
 meta = dict(last=P['last'], early=EARLY, late=LATE, min_n=MIN_N, n=P['n'], n_all=P['n_all'],
-            stages=STAGES, courses=[[k, LABEL[k]] for k in FOOD])
+            stages=STAGES, courses=[[k, LABEL[k]] for k in FOOD],
+            weight=P.get('weighting'))   # 8 Dec 2026: respondent-mix weighting (build_weights.py), shown on every trend chart
 
 public = dict(meta=meta, find=public_find,
               churn=[dict(course=k, cl=LABEL[k], **{kk: CH[k]['group'][kk] for kk in ('obs', 'chance', 'beyond', 'p', 'p95', 'n1', 'n2')},

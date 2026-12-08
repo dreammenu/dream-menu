@@ -78,6 +78,11 @@ def item(c, name, level='cats'):
     raise KeyError(f'{c}: {name}')
 
 
+def clear(it, yes='a clear move', no='not yet a clear move once the respondent mix is weighted'):
+    """8 Dec 2026: every 'clear move' claim reads the weighted flag (build_weights.py) instead of being written in."""
+    return yes if it.get('sig') else no
+
+
 def sig_set(c):
     t = trend(c)
     return {it.get('l') or it['c'] for it in t['groups'] + t['cats'] if it['sig']}
@@ -516,8 +521,8 @@ def r_dessert():
            + sowhat('restaurants', f'Only {spend["Up"]} of {sum(spend.values())} operators see spend per head rising. When a venue\'s own dessert is forgettable, guests take the last spend to the gelato shop next door.'))
     recs = [('Make tiramisu and sticky toffee pudding the volume lines', f'Together {f1(tir["pct"] + stp_i["pct"])}% of {f0(p_t["n"])} dream desserts, both steady. Ready-to-plate at a quality guests notice.', 'High', 'Low', 'Next quarter'),
             ('Offer a smaller dessert at a lower price', 'Guests skip dessert to save money. A smaller format keeps the course on the bill and the spend in the venue.', 'High', 'Low', 'Next quarter'),
-            ('Add a seasonal fruit and meringue line', f'Fruit and meringue rose from {f1(frm["early"])}% to {f1(frm["late"])}%, a clear move. Pavlova and Eton mess that change each quarter.', 'High', 'Medium', 'Next quarter'),
-            ('Reduce baked cheesecake; test a Basque style', f'Baked cheesecake fell from {f1(chs["early"])}% to {f1(chs["late"])}%, a clear move.', 'Medium', 'Low', 'Six months'),
+            ('Add a seasonal fruit and meringue line', f'Fruit and meringue rose from {f1(frm["early"])}% to {f1(frm["late"])}%, {clear(frm)}. Pavlova and Eton mess that change each quarter.', 'High', 'Medium', 'Next quarter'),
+            ('Reduce baked cheesecake; test a Basque style' if chs['sig'] else 'Watch baked cheesecake before cutting it', f'Baked cheesecake fell from {f1(chs["early"])}% to {f1(chs["late"])}%, {clear(chs)}.', 'Medium', 'Low', 'Six months'),
             ('Do not build a range on viral flavours', f'Dubai chocolate draws {binx.get("Dubai chocolate", 0)} "bin it" mentions and pistachio-everything {binx.get("Pistachio (everything)", 0)}.', 'Medium', 'Low', 'Now')]
     return render(dict(slug='dessert', ex=ex, status='sample', aud='supplier venue', **META['dessert'],
         title='The last spend: <em>dessert</em>', desc='Which desserts guests still choose, what is rising and falling, and what a dessert range should look like.',
@@ -631,9 +636,9 @@ def r_fatigue():
         stand='Every interview asks which food trend should quietly disappear. Set against what guests actually choose, the answers show which trends are tiring and what is replacing them.',
         client='A menu development team or food editor', question='What are guests tired of, and what replaces it?', evidence=f'"Bin it" answers, {f0(d_t["n"])} dream sides, guilty pleasures',
         kpis=[(str(BIN[0][1]), f'want {BIN[0][0].lower()} gone'), (str(BIN[1][1]), f'want {BIN[1][0].lower()} gone'), (f'{pts(pot["move"])} pts', 'potato sides on dream menus'), (f'{pts(veg["move"])} pts', 'vegetable and salad sides')],
-        answer='Guests are tired of food made to be posted, not of comfort: hype-led trends top the "bin it" list while chips give way to greens and mezze, and the honest classics hold.',
+        answer='Guests are tired of food made to be posted, not of comfort: hype-led trends top the "bin it" list, chips and fries lose ground, and the honest classics hold.',
         msgs=[(f'{pc(hype_n, all_n)}%', 'of top-10 "bin it"', 'The fatigue is with the hype', 'Matcha, Dubai chocolate and filming food lead, with viral TikTok food close behind.'),
-              (pts(pot['move']), 'pts', 'Chips are giving way', f'Potato sides fell from {f1(pot["early"])}% to {f1(pot["late"])}% of dream sides, a clear move.'),
+              (pts(pot['move']), 'pts', 'Chips are giving way', f'Potato sides fell from {f1(pot["early"])}% to {f1(pot["late"])}% of dream sides, {clear(pot)}; chips and fries alone fell from {f1(item("d", "Chips and fries")["early"])}% to {f1(item("d", "Chips and fries")["late"])}%, {clear(item("d", "Chips and fries"))}.'),
               (str(GUILTY[0][1]), 'mentions', 'Comfort holds', f'{GUILTY[0][0]} tops the guilty pleasures, with pasta and noodles close behind.')],
         chapters=[('bin', 'What guests want gone', 'Guests are tired of food made for the camera', 'Unprompted answers to "Do you have a food trend you wish would quietly disappear?"', ch1),
                   ('sides', 'What replaces it', 'The side order is moving from chips to greens', 'What guests actually choose, early against recent.', ch2),
@@ -809,44 +814,44 @@ def r_steak():
     ch1 = (ex('A quarter of all dream mains are steak or beef, the largest main course group', 'Share of dream mains by food group.',
               hbar([(sb['c'], sb['pct'])] + [(g['c'], g['pct']) for g in others], on={'Steak and beef'}, unit='%', dec=1),
               f'{DM_SRC}; {f0(m_t["n"])} mains', (['Group', 'Share', 'Answers'], [[g['c'], f'{g["pct"]}%', g['n']] for g in [sb] + others]))
-           + ex('Guests name the cut, and the braise is catching the fillet', 'Dream beef mains by cut, mentions. Highlighted: the risers.',
-                hbar([(it['l'], it['n']) for it in cuts], on={'Short rib and braised beef', 'Ribeye steak', 'Steak pie'}),
+           + ex('Guests name the cut: steak first, then the braise and the pie', 'Dream beef mains by cut, mentions. Highlighted: rising since late 2025 (none yet a clear move).',
+                hbar([(it['l'], it['n']) for it in cuts], on={it['l'] for it in cuts if (it.get('move') or 0) > 0}),
                 DM_SRC, (['Cut', 'Mentions', 'Share of mains'], [[it['l'], it['n'], f'{it["pct"]}%'] for it in cuts])))
-    ch2 = (ex('Flavour cuts and the steak pie are rising; fillet is slipping', 'Share of dream mains, early against recent.',
+    ch2 = (ex('How the beef dishes and cuts moved, early against recent', 'Share of dream mains, early against recent, weighted to the same respondent mix. Coloured rows are clear moves.',
               dumbbell(db_rows, sig=sig),
               f'{DM_SRC}. Clear move: p < 0.05', (['Cut', EARLY, RECENT, 'Change', 'Clear?'], [[a, f'{b}%', f'{c}%', pts(c - b), 'Yes' if a in sig else 'No'] for a, b, c in db_rows]))
            + ex('Beef mains by quarter: the group, short rib, ribeye and steak pie', 'Share of dream mains each quarter, on one scale. Faded points have fewer than 100 answers.',
                 small_multiples([('Steak and beef', sb['share'], 'k1'), ('Short rib', sr['share'], 'k1'), ('Ribeye', rb['share'], 'k1'), ('Steak pie', pie['share'], 'k1')], Q, faded=faded('m')),
                 DM_SRC, (['Quarter'] + Q, [[n] + [f'{v}%' for v in it['share']] for n, it in (('Steak and beef', sb), ('Short rib', sr), ('Ribeye', rb), ('Steak pie', pie))]))
-           + sowhat('a beef supplier', f'Guests are trading towards flavour: short rib ({f1(sr["early"])}% to {f1(sr["late"])}%), ribeye ({f1(rb["early"])}% to {f1(rb["late"])}%) and steak pie ({f1(pie["early"])}% to {f1(pie["late"])}%, a clear move) are rising while fillet slips ({f1(fl["early"])}% to {f1(fl["late"])}%). Those are typically the cuts with the better margin per plate.'))
+           + sowhat('a beef supplier', f'No single beef dish or cut has a clear move yet once the respondent mix is weighted. The direction is towards ribeye ({f1(rb["early"])}% to {f1(rb["late"])}%) and steak pie ({f1(pie["early"])}% to {f1(pie["late"])}%), with fillet ({f1(fl["early"])}% to {f1(fl["late"])}%) and short rib ({f1(sr["early"])}% to {f1(sr["late"])}%) flat to down. Read it as a lean, not a shift: worth a trial line, not a range change.'))
     ch3 = ('<div class="ex-pair"><div>' + ex('The steakhouse venues guests name', 'Beef and steak mentions by venue.',
               hbar([(v['n'], cat_count(v, 'Steak / beef'), vloc(v)) for v in sv], on={sv[0]['n'], sv[1]['n']}), DM_SRC,
               (['Venue', 'Place', 'Beef mentions'], [[v['n'], vloc(v), cat_count(v, 'Steak / beef')] for v in sv])) + '</div><div>'
-           + ex('Greens are rising as the steak side; chips hold', 'Share of dream sides, early against recent.',
+           + ex('The steak sides, early against recent', 'Share of dream sides, early against recent, weighted to the same respondent mix.',
                 dumbbell(sides, sig=sig), DM_SRC, (['Side', EARLY, RECENT], [[a, f'{b}%', f'{c}%'] for a, b, c in sides])) + '</div></div>'
-           + sowhat('venues', f'The steak plate is changing around the meat: green vegetables rose from {f1(gr["early"])}% to {f1(gr["late"])}% of dream sides{", a clear move" if gr["sig"] else ", rising but not yet beyond chance"}. Steak tartare and carpaccio hold {f1(tart["pct"])}% of starters.'))
-    recs = [('Lead the range with flavour cuts', 'Short rib and ribeye are rising; fillet is slipping. Flavour cuts deliver the experience guests name at a better cost per plate.', 'High', 'Low', 'Next quarter'),
-            ('Supply a premium steak pie', f'Steak pie rose from {f1(pie["early"])}% to {f1(pie["late"])}% of dream mains, a clear move. A named-beef pie for pubs and bistros.', 'High', 'Medium', 'Next quarter'),
+           + sowhat('venues', f'Around the meat, skinny fries fell from {f1(sk["early"])}% to {f1(sk["late"])}% of dream sides, {clear(sk, "a clear fall", "not yet a clear move")}; green vegetables went from {f1(gr["early"])}% to {f1(gr["late"])}%, {clear(gr)}. Steak tartare and carpaccio hold {f1(tart["pct"])}% of starters.'))
+    recs = [('Trial flavour cuts beside fillet', f'Ribeye is edging up ({f1(rb["early"])}% to {f1(rb["late"])}%) and fillet is flat to down, neither a clear move yet. A flavour-cut line beside fillet tests the lean at a better cost per plate.', 'Medium', 'Low', 'Next quarter'),
+            ('Supply a premium steak pie', f'Steak pie went from {f1(pie["early"])}% to {f1(pie["late"])}% of dream mains, {clear(pie)}. A named-beef pie for pubs and bistros is a low-risk way to test it.', 'High' if pie['sig'] else 'Medium', 'Medium', 'Next quarter'),
             ('Package braises for small kitchens', 'Short rib is a braise: pre-cooked, portioned short rib lets small kitchens put it on without the labour.', 'Medium', 'Medium', 'Six months'),
-            ('Sell the plate, not just the cut', f'Pair beef with green vegetables, {"the clear riser among sides" if gr["sig"] else "a rising side"}. A costed steak-plate card for chefs.', 'Medium', 'Low', 'Next quarter'),
+            ('Sell the plate, not just the cut', f'Green vegetables are named for {f1(gr["pct"])}% of dream sides. A costed steak-plate card for chefs, greens beside the chips.', 'Medium', 'Low', 'Next quarter'),
             ('Target the venues guests already name', f'Start with {sv[0]["n"]}, {sv[1]["n"]} and {sv[2]["n"]}, and the steakhouses that follow them.', 'Medium', 'Low', 'Now')]
     return render(dict(slug='steak', ex=ex, status='sample', aud='supplier venue', **META['steak'],
         title='The <em>steak</em> economy', desc='Steak and beef on the dream menu: the cuts guests name, what is rising, the sides that go with them and the venues that own them.',
         stand='Steak is the largest single idea on the main course. This report reads the cuts guests name, the quiet shift from fillet to flavour, and the plate around the meat.',
         client='A beef supplier or butcher selling to restaurants', question='Which cuts and products should we push to restaurants next?', evidence=f'{f0(m_t["n"])} mains, {f0(d_t["n"])} sides, venue mentions',
-        kpis=[(f'{f1(sb["pct"])}%', 'of dream mains are steak or beef'), (f'{pts(sb["move"])} pts', 'beef mains, early against recent'), (f'{pts(pie["move"])} pts', 'steak pie, a clear rise'), (f'{pts(fl["move"])} pts', 'fillet, slipping')],
-        answer='Steak is the biggest main course idea and still growing, but guests are moving from fillet to flavour cuts, braises and the steak pie, so the range should follow the flavour.',
+        kpis=[(f'{f1(sb["pct"])}%', 'of dream mains are steak or beef'), (f'{pts(sb["move"])} pts', 'beef mains, early against recent'), (f'{pts(pie["move"])} pts', 'steak pie, ' + clear(pie, 'a clear rise', 'not yet a clear move')), (f'{pts(fl["move"])} pts', 'fillet, not a clear move')],
+        answer='Steak is the biggest main course idea. Within it there is a lean from fillet towards ribeye and the steak pie, but no cut has a clear move yet once the respondent mix is weighted, so test flavour cuts beside fillet rather than replace it.',
         msgs=[(f'{f1(sb["pct"])}%', 'of mains', 'Beef leads the main course', f'{f0(sb["n"])} of {f0(m_t["n"])} dream mains, rising from {f1(sb["early"])}% to {f1(sb["late"])}% (not yet a clear move).'),
-              (pts(pie['move']), 'pts', 'The steak pie is back', f'From {f1(pie["early"])}% to {f1(pie["late"])}% of mains: a clear move.'),
-              (pts(fl['move']), 'pts', 'Fillet is slipping', 'Short rib and ribeye rise as fillet falls: guests are trading to flavour.')],
+              (pts(pie['move']), 'pts', 'The steak pie is edging up', f'From {f1(pie["early"])}% to {f1(pie["late"])}% of mains: {clear(pie)}.'),
+              (pts(fl['move']), 'pts', 'Fillet is flat to down', f'Ribeye {f1(rb["early"])}% to {f1(rb["late"])}%, fillet {f1(fl["early"])}% to {f1(fl["late"])}%: a lean, not yet a clear move.')],
         chapters=[('main', 'The main course', 'A quarter of dream mains are steak or beef', 'Where beef sits against every other main course group, and the cuts guests name.', ch1),
-                  ('cuts', 'The cuts', 'Guests are trading from fillet to flavour', 'Early against recent, and quarter by quarter.', ch2),
-                  ('plate', 'The plate and the venues', 'Greens are the new steak side', 'The venues guests name for beef, and what goes beside it.', ch3)],
+                  ('cuts', 'The cuts', 'A lean from fillet to flavour, not yet a clear move', 'Early against recent, and quarter by quarter.', ch2),
+                  ('plate', 'The plate and the venues', 'The plate around the steak', 'The venues guests name for beef, and what goes beside it.', ch3)],
         recs=recs,
         watch=[('Beef prices', 'If wholesale beef prices rise, the shift to braises and pies may speed up; a commission would pair this read with price data.'),
                ('The beef group', f'Beef mains are up {pts(sb["move"])} points without a clear move yet (p = {sb["p"]}). One more strong quarter would confirm it.'),
                ('Fillet', 'A continued fall would make fillet a special-occasion cut rather than a menu staple.'),
-               ('Plant-based mains', 'Vegetable sides are rising. Watch whether that reaches the main course and takes share from beef.')],
+               ('Plant-based mains', 'Vegetable sides lean up, not yet a clear move. Watch whether that reaches the main course and takes share from beef.')],
         method_stats=[(f0(m_t['n']), 'dream mains'), (f0(sb['n']), 'beef and steak mains'), (f0(sum(cat_count(v, 'Steak / beef') for v in DM['venues'])), 'beef venue mentions'), ('6', 'quarters tracked')],
         method='<p>Main and side shares use interviews with a codable answer for that course. Steak is one dish whatever the cut, so no answer is counted twice; the cut charts split those answers by the cut guests named, with "cut not named" for steak without a cut.</p>',
         card=(f'{f1(sb["pct"])}%', 'of dream mains are steak or beef'),
@@ -1280,7 +1285,7 @@ def r_forces():
         (6, 'Vegetables move to the middle', f'{pts(veg["move"])} pts', 'vegetable and salad sides' + (', a clear move' if veg['sig'] else ', rising'), f'Vegetable sides rose and potato sides fell {abs(pot["move"]):.0f} points. Mediterranean sides are up too. This is guests choosing vegetables, not being told to.', 'Now', 'up'),
         (7, 'Provenance becomes the point', f'{PT["Local, seasonal and Scottish produce"]}', f'of {POS["answers"]} guests want more local and seasonal food, the top answer', f'Asked which trend they want more of, guests name local, seasonal and Scottish produce more than anything else. White fish mains rose from {f1(fish["early"])}% to {f1(fish["late"])}%{", a clear move" if fish["sig"] else ", not yet beyond chance"}.', 'Now to 2031', 'up'),
         (8, 'Hype burns out faster', '113', 'guests want matcha gone; 105 want Dubai chocolate gone', 'Viral trends now reach the "bin it" list within a year of peaking. Novelty still sells for a season, but it no longer builds a reputation.', 'Now', 'mixed'),
-        (9, 'Asia keeps arriving', f'{pts(asd["move"])} pts', 'Asian sides, a clear move', f'Korean, Japanese and South-East Asian flavours move from specialists to mainstream menus: hojicha, pandan, buldak and koji are all on 2027 trend lists ({S("datassential")}).', '2027 to 2030', 'up'),
+        (9, 'Asia keeps arriving', f'{pts(asd["move"])} pts', 'Asian sides, ' + clear(asd, 'a clear move', 'rising, not yet a clear move'), f'Korean, Japanese and South-East Asian flavours move from specialists to mainstream menus: hojicha, pandan, buldak and koji are all on 2027 trend lists ({S("datassential")}).', '2027 to 2030', 'up'),
         (10, 'The format gets rethought', f'{PT["Small plates and sharing"]}', f'guests want more small plates, while 35 want them gone', 'Small plates are the only trend that is both loved and loathed. Set menus, solo-friendly portions, chef\'s counters and short menus are the formats that follow.', '2026 to 2029', 'mixed'),
     ]
     imp = {1: .82, 2: .78, 3: .68, 4: .92, 5: .6, 6: .42, 7: .68, 8: .28, 9: .38, 10: .58}
@@ -1365,7 +1370,7 @@ def r_niche():
         ('Crispy rice', 1, 'Low', '2028', 2026.75, 2028.3, 'Pressed, fried rice squares topped with tuna or salmon', '1 guest named it; widespread in US Japanese-fusion menus.', 'Asian concepts'),
         ('Luxury bites', 1, 'Low', '2028', 2026.5, 2028.5, 'A caviar bump, one piece of bluefin: luxury by the bite', f'{PT["Luxury made accessible (caviar, bluefin)"]} guests asked for luxury made accessible.', 'Cocktail bars, seafood'),
         ('Ferments and pickles', 2, 'High', '2027', 2025.5, 2027.5, 'Kimchi, miso, house pickles, wild beer and natural wine', f'{PT["Ferments, pickles and miso"]} guests asked for more; "Function and Ferment" is a Bidfood 2027 trend ({S("bidfood")}).', 'Suppliers, all menus'),
-        ('Korean, beyond fried chicken', 2, 'Medium', '2027', 2025.75, 2027.75, 'Buldak heat, makgeolli, Korean barbecue', f'{PT["Korean"]} guests asked for Korean; buldak and makgeolli are on 2027 lists ({S("datassential")}). Asian sides are a clear riser.', 'Operators, suppliers'),
+        ('Korean, beyond fried chicken', 2, 'Medium', '2027', 2025.75, 2027.75, 'Buldak heat, makgeolli, Korean barbecue', f'{PT["Korean"]} guests asked for Korean; buldak and makgeolli are on 2027 lists ({S("datassential")}). Asian sides are ' + clear(item('d', 'Asian', 'groups'), 'a clear riser', 'edging up, not yet a clear move') + '.', 'Operators, suppliers'),
         ('Retro revival', 2, 'High', '2027', 2025.75, 2027.5, 'Prawn cocktail, Black Forest gâteau, school-dinner puddings', f'{PT["Retro and nostalgia dishes"]} guests asked for it, the third-biggest theme.', 'Pubs, dessert suppliers'),
         ('Single-dessert specialists', 2, 'Medium', '2027', 2025.75, 2027.5, 'Shops that do one thing: tiramisu, cheesecake, gelato', f'{PT["Tiramisu and single-dessert specialists"]} guests named them; tiramisu is Glasgow\'s favourite dessert.', 'Landlords, dessert brands'),
         ('Smaller portions and protein', 2, 'High', '2027', 2026.25, 2027.75, 'Half portions, protein-led plates, calorie clarity', f'{PT["Health, protein and lighter options"]} guests asked for it; weight-loss drugs will cut spend by almost £1bn ({S("glp1")}).', 'All'),
@@ -1376,7 +1381,7 @@ def r_niche():
         ('Dubai chocolate', 4, 'High', 'Fading now', 2025, 2026.75, 'Pistachio, kataifi and chocolate', f'{BN.get("Dubai chocolate", 0)} want it gone; nobody asked for more.', 'Dessert suppliers'),
         ('Hot honey', 4, 'High', 'Fading by 2027', 2024, 2027.25, 'Chilli honey on pizza, chicken and halloumi', f'{BN.get("Hot honey", 0)} want it gone; {PT["Hot honey and flavoured honey"]} still want more.', 'Pizza, chicken concepts'),
         ('Pistachio everything', 4, 'Medium', 'Fading by 2027', 2024.5, 2027.25, 'Pistachio cream in croissants, lattes, desserts', f'{BN.get("Pistachio (everything)", 0)} want it gone; {PT["Pistachio"]} want more. Expect it to settle in gelato.', 'Bakery, coffee'),
-        ('Loaded fries', 4, 'High', 'Fading now', 2023, 2026.5, 'Fries buried under toppings', f'Down from {f1(item("d", "Loaded fries")["early"])}% to {f1(item("d", "Loaded fries")["late"])}% of dream sides, a clear fall; {BN.get("Loaded and dirty food", 0)} want loaded food gone.', 'Operators'),
+        ('Loaded fries', 4, 'High', 'Fading now', 2023, 2026.5, 'Fries buried under toppings', f'Down from {f1(item("d", "Loaded fries")["early"])}% to {f1(item("d", "Loaded fries")["late"])}% of dream sides, {clear(item("d", "Loaded fries"), "a clear fall", "not yet a clear move")}; {BN.get("Loaded and dirty food", 0)} want loaded food gone.', 'Operators'),
     ]
     nW = len(W)
     up = [w for w in W if w[1] <= 2]
@@ -1594,7 +1599,7 @@ def r_festive():
                 stack([('Festive menu style', 'Premier Foods, October 2025', trad)], [('Traditional', 'k1'), ('Classics with a twist', 'k3'), ('Modern', 'k2'), ('Other or unsure', 'k0')]),
                 f'{L(PREM2, "Premier Foods and OnePoll via Restaurant Online")}, 2,000 adults; "other or unsure" is the remainder', (['Style', 'Share'], [[a, f'{b}%'] for a, b, _ in trad]))
            + ex('Nobody names turkey as a dream main, and the roast is fading', 'Dream main courses: share of answers.',
-                hbar([('Steak', steak_m['pct']), ('Sunday roast, all of 2025 and 2026', roast['pct'], f'{f1(roast["early"])}% to {f1(roast["late"])}%, a clear fall'), ('Turkey', turkey_n * 100 / max(m_t['n'], 1), f'{turkey_n} of {f0(m_t["n"])} mains')],
+                hbar([('Steak', steak_m['pct']), ('Sunday roast, all of 2025 and 2026', roast['pct'], f'{f1(roast["early"])}% to {f1(roast["late"])}%, ' + clear(roast, 'a clear fall', 'falling, not yet a clear move')), ('Turkey', turkey_n * 100 / max(m_t['n'], 1), f'{turkey_n} of {f0(m_t["n"])} mains')],
                      on={'Turkey'}, alt={'Sunday roast, all of 2025 and 2026'}, unit='%', dec=1),
                 f'{DM_SRC}; {f0(m_t["n"])} dream mains. Clear move: p < 0.05',
                 (['Main', 'Share', EARLY, RECENT], [['Steak', f'{f1(steak_m["pct"])}%', f'{f1(steak_m["early"])}%', f'{f1(steak_m["late"])}%'], ['Sunday roast', f'{f1(roast["pct"])}%', f'{f1(roast["early"])}%', f'{f1(roast["late"])}%'], ['Turkey', f'{turkey_n} answers', '', '']]))

@@ -19,13 +19,6 @@
    "p": 0.003
   },
   {
-   "course": "Side",
-   "level": "Group",
-   "l": "Vegetables and salad",
-   "move": 6.5,
-   "p": 0.016
-  },
-  {
    "course": "Alcoholic drink",
    "level": "Dish",
    "l": "Lager and beer",
@@ -40,116 +33,53 @@
    "p": 0.047
   },
   {
-   "course": "Dessert",
-   "level": "Dish",
-   "l": "Ice cream, gelato and sorbet",
-   "move": 4.3,
-   "p": 0.046
-  },
-  {
    "course": "Starter",
    "level": "Group",
    "l": "Soup",
-   "move": 4.2,
-   "p": 0.013
-  },
-  {
-   "course": "Starter",
-   "level": "Dish",
-   "l": "Soup",
-   "move": 4.2,
-   "p": 0.013
-  },
-  {
-   "course": "Main",
-   "level": "Group",
-   "l": "Fish",
    "move": 4.1,
-   "p": 0.035
+   "p": 0.031
+  },
+  {
+   "course": "Starter",
+   "level": "Dish",
+   "l": "Soup",
+   "move": 4.1,
+   "p": 0.031
   },
   {
    "course": "Dessert",
    "level": "Group",
    "l": "Fruit and meringue",
-   "move": 3.3,
-   "p": 0.024
-  },
-  {
-   "course": "Main",
-   "level": "Dish",
-   "l": "Steak pie",
-   "move": 2.0,
-   "p": 0.035
-  },
-  {
-   "course": "Dessert",
-   "level": "Group",
-   "l": "Asian",
-   "move": 1.7,
-   "p": 0.048
+   "move": 3.2,
+   "p": 0.042
   },
   {
    "course": "Main",
    "level": "Dish",
    "l": "Kebab and souvlaki",
-   "move": -2.4,
+   "move": -2.5,
+   "p": 0.024
+  },
+  {
+   "course": "Starter",
+   "level": "Group",
+   "l": "Chicken",
+   "move": -3.8,
    "p": 0.018
   },
   {
    "course": "Side",
    "level": "Group",
    "l": "Mexican and Latin",
-   "move": -2.6,
-   "p": 0.031
-  },
-  {
-   "course": "Side",
-   "level": "Group",
-   "l": "Cheese",
-   "move": -2.8,
-   "p": 0.034
-  },
-  {
-   "course": "Dessert",
-   "level": "Dish",
-   "l": "Chocolate, any style",
-   "move": -2.9,
-   "p": 0.013
-  },
-  {
-   "course": "Main",
-   "level": "Group",
-   "l": "Scottish and British classics",
-   "move": -3.3,
-   "p": 0.016
-  },
-  {
-   "course": "Starter",
-   "level": "Group",
-   "l": "Chicken",
-   "move": -4.6,
-   "p": 0.003
-  },
-  {
-   "course": "Dessert",
-   "level": "Group",
-   "l": "Chocolate desserts",
-   "move": -4.8,
-   "p": 0.024
-  },
-  {
-   "course": "Side",
-   "level": "Group",
-   "l": "Potatoes and fries",
-   "move": -7.5,
-   "p": 0.025
+   "move": -3.9,
+   "p": 0.005
   },
   {
    "course": "Side",
    "level": "Dish",
    "l": "Chips and fries",
-   "move": -9.1,
-   "p": 0.002
+   "move": -7.0,
+   "p": 0.026
   },
   {
    "course": "Alcoholic drink",
