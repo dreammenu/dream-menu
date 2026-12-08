@@ -1,0 +1,23 @@
+#url https://alstonglasgow.co.uk/wp-content/uploads/ALG_SetMenu.pdf
+s|Alston's beef jerky|6
+s|Focaccia, confit garlic butter|5
+s|Mixed olives|5
+s|Haggis tweeds, neep remoulade|
+s|Maple roast sunchokes, beetroot hummus|
+s|Soup of the day, grilled focaccia|
+m|Flat iron steak frites, peppercorn sauce|
+m|D-rump steak frites, peppercorn sauce|
+m|Chicken schnitzel, whipped potatoes, stem broccoli|
+m|Fennel and spinach open lasagne, Strathdon Blue|
+d|Double cooked chips|6.5
+d|House salad, Dijon vinaigrette|6.5
+d|Isle of Mull mac and cheese|6.5
+d|Stem broccoli, walnut dressing|6.5
+d|Garlic and chilli mushrooms|6.5
+d|Grilled paprika corn cob, garlic butter|6.5
+d|Curry spiced battered onions|6.5
+d|Creamed spinach, nutmeg|6.5
+d|Cajun waffle fries|6.5
+p|Sticky ginger pudding|
+p|Dark chocolate brownie|
+p|Vanilla poached pear|

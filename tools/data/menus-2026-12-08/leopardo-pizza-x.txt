@@ -1,0 +1,38 @@
+#url https://leopardopizza.com/wp-content/uploads/Leopardo_Main_Menu_Jan25.pdf
+s|Buffalo mozzarella salad|6
+s|Burrata|7.5
+s|Fresh olives|4
+s|Antipasti salumi board|9.5
+s|Bruschetta|7
+s|Mozzarella sticks|6.5
+d|Garlic pizza bread|4.5
+d|Chips|3.5
+d|Garlic and parmesan fries|5.5
+d|Truffle chips|5.5
+d|Rocket, parmesan and tomato salad|4.5
+m|Pizza Cheetah (vegan margherita)|9.9
+m|Pizza Marinara|8.4
+m|Pizza Def Leopardo (vegan pepperoni)|12.4
+m|Pizza Ortovega (vegan vegetable)|12.9
+m|Pizza Margherita|9.9
+m|Pizza Buffala Margherita DOP|12.4
+m|Pizza Pepperoni|12.4
+m|Pizza Double Pepperoni|13.9
+m|Pizza Arrabbiata (pepperoni, nduja, chilli)|13.9
+m|Pizza Italian Sausage Fest|12.9
+m|Pizza Ham and Mushroom|11.9
+m|Pizza Funghi|11.9
+m|Pizza Salami|12.4
+m|Pizza Leopardo da Vinci|15.4
+m|Pizza Parmarama (Parma ham, rocket)|13.4
+m|Pizza Ortolana (vegetable)|12.9
+m|Pizza Chicken Arrabbiata|13.9
+m|Pizza Godfather|14.9
+m|Pizza Spicy Leopollo (spiced chicken)|12.9
+m|Pizza BBQ Pollo Granturco (BBQ chicken, sweetcorn)|12.9
+m|Penne pomodoro|10.5
+m|Spaghetti polpette (meatballs)|12.9
+m|Chicken pesto Alfredo|13.9
+m|Fusilli pesto Genovese|12.5
+m|Gnocchi pizza bread bowl|12.9
+m|Spaghetti carbonara|12.5

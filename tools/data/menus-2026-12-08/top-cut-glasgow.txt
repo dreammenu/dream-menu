@@ -1,0 +1,20 @@
+#url https://www.topcutsteak.co.uk/s/2026-09-11-Top-Cut-GLA-Main-Menu-July-2026.pdf
+s|Gordal olives|4.5
+s|Sourdough baguette, homemade butter|5
+s|Beef dripping popcorn|1.5
+m|Picanha steak|18
+m|British Wagyu rump steak|25
+m|Triple cheeseburger|15
+m|Wagyu triple cheeseburger|18
+m|Flat iron steak|15
+m|Truffled mac and cheese|11
+m|Sunday roast|25
+d|Beef dripping fries|4.75
+d|Buttered mash|4.75
+d|Truffled mac and cheese side|5.75
+d|Sautéed mixed mushrooms|5.25
+d|Grilled asparagus, crispy pancetta|5.5
+d|Padron peppers|4.75
+d|Garlic tenderstem broccoli|5.25
+d|Mixed salad|4
+d|Caesar salad|5.5

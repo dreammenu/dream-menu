@@ -1,0 +1,37 @@
+#url https://eljefes.co.uk/wp-content/uploads/2025/07/El-Jefe_s-Food-Menu.pdf
+s|Guacamole and tortilla chips|7
+s|Patatas bravas|8.5
+s|Elote style corn ribs|7.5
+s|Chipotle BBQ wings|8.5
+s|Jalapeno poppers|8.5
+s|Watermelon, avocado and feta salad|7.5
+s|Padron peppers|6
+s|Chipotle and honey chicken tenders|9.5
+s|Beef birria mac and cheese|10
+m|Loaded nachos or dirty fries|10
+m|Chicken asado tacos|14
+m|Crispy chicken tacos|14
+m|Chipotle pulled pork tacos|14
+m|Baja fish tacos|14
+m|Crispy cauliflower tacos|14
+m|Beef birria tacos|15
+m|Carne asada tacos|15
+m|Barbacoa lamb tacos|15
+m|Beef birria quesadilla|18
+m|Sweet potato and black bean quesadilla|18
+m|Barbacoa lamb burrito|16
+m|BBQ chipotle pulled pork burrito|16
+m|Pollo asado burrito|16
+m|Beef birria burrito|16
+m|Sweet potato and black bean burrito|16
+m|Crispy chicken burrito|16
+d|Fries|4.5
+d|Guacamole|5
+d|Sweet potato fries|5.5
+d|Spicy mac and cheese|6.5
+d|Mexican rice|4.5
+d|House salad|4.5
+d|Queso|5
+p|Churros with Nutella|9
+p|Chocolate chilli brownie|10
+p|Ice cream (3 scoops)|7

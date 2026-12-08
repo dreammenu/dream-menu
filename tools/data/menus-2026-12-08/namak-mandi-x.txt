@@ -1,0 +1,34 @@
+#url https://namakmandi.co.uk/menu/
+s|Peshawari chapli kebab|7.99
+s|Lamb chops (1/4kg)|16.49
+s|Lamb tikka (1/4kg)|14.99
+s|Chicken tikka (1/4kg)|9.99
+s|Chicken malai boti (1/4kg)|9.99
+s|Lamb ribs|15.99
+s|Mixed tikka|12.99
+s|Chicken wings (10)|9.99
+s|Lamb seekh kebab (3)|7.49
+s|Chicken seekh kebab (3)|7.49
+m|Mixed grill (medium)|21.99
+m|Seekh kebab wrap|6.49
+m|Chapli kebab wrap|10.49
+m|Chicken tikka wrap|11.49
+m|Namak Mandi lamb karahi (1/4kg)|18.99
+m|Charsi chicken karahi (1/4kg)|11.99
+m|Lamb seekh kebab karahi (1/4kg)|9.99
+m|Dumpukht (slow-cooked lamb)|16.99
+m|Classic platter (serves 2)|29.99
+m|Grand platter (serves 3-4)|59.99
+m|Whole sea bass|16.99
+m|Lamb leg (serves 4-5)|89.99
+m|Tarka daal|7.99
+m|Chana masala|7.99
+m|Saag|7.99
+m|Lamb ribs pulao (medium)|12.99
+m|Kabuli pulao (medium)|14.99
+d|Plain naan|1.75
+d|Roti|1.75
+d|Fries|2.99
+d|Kabuli rice (medium)|5.99
+d|Zeera rice (cumin rice)|4.99
+p|Firni (rice pudding)|1.49

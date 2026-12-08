@@ -1,0 +1,40 @@
+#url https://saltsushi.co.uk/salt-menus/
+s|Rainbow roll|
+s|Spider roll (soft shell crab)|
+s|SALT tempura fried futomaki|
+s|Marinated salmon roll|
+s|Blossom roll|
+s|Spicy salmon crunch roll|
+s|Spicy tuna roll|
+s|Katsu curry roll|
+s|Karaage no-chicken roll (vegan)|
+s|Pork belly bao|
+s|Karaage chicken bao|
+s|Soft shell crab tempura bao|
+s|Crispy duck bao|
+s|Kimchi grilled salmon bao|
+s|Prawn katsu bao|
+s|Burger bao|
+s|Korean chicken katsu bao|
+s|Karaage no-chicken bao (vegan)|
+s|Pumpkin korokke (croquette)|
+s|SALT sushi board|
+s|SALT crispy fried wings|
+s|Chicken karaage|
+s|Gyoza|
+m|Chicken katsu curry|
+m|Chicken teriyaki bowl|
+m|Pork belly rice bowl|
+m|Karaage chicken rice bowl|
+m|Beef brisket Tokyo red curry|
+m|Pork belly ramen|
+m|Chicken karaage curry|
+m|Seafood ramen|
+m|Duck ramen|
+m|Korean spicy chicken|
+m|Karaage no-chicken ramen (vegan)|
+m|No-chicken Tokyo red curry (vegan)|
+d|Edamame|
+d|Miso soup|
+d|Kimchi fries|
+d|Parmesan fries|

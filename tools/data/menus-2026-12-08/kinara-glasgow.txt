@@ -1,0 +1,77 @@
+#url https://www.kinara.co.uk/menus?menu=a-la-carte
+s|Papadam and chutneys|4.95
+s|Pani puri|6.95
+s|Bhalla papdi (chaat)|6.95
+s|Samosa chaat|6.95
+s|Hariyali chaat (spinach and potato fritters)|6.95
+s|Raj kachori|7.95
+s|Zaffrani nisha|12.95
+s|Coconut prawns|10.95
+s|Tandoori monkfish|11.95
+s|Lamb burra kabab|12.95
+s|Tez chicken wings|6.95
+s|Nawabi chicken tikka|8.95
+s|Chicken porichathu (spicy fried chicken)|7.95
+s|Chicken pakora|6.95
+s|Hara bara tikki (vegetable patties)|6.95
+s|Seasonal vegetable pakora|5.95
+s|Spicy Symphony tandoori platter|29.95
+s|Regal Selection tandoori platter|39.95
+s|Tandoori Temptation platter|49.95
+m|Lobster-e-Kinara|29.95
+m|Tandoori sea bass|23.95
+m|Grilled pomfret|23.95
+m|Salmon anjuthengu|23.95
+m|Kanthari lamb chops|24.95
+m|Chandni chicken tikka|19.95
+m|Punjabi paneer tikka|17.95
+m|Seafood khazana|25.95
+m|Monkfish dum, mustard sauce|24.95
+m|Kundan koh-e-awad (Mughlai lamb, saffron)|19.95
+m|Chicken khusk purdah|17.95
+m|Brinjal salan (aubergine, coconut)|16.95
+m|Dum biryani, goat on the bone|19.95
+m|Dum biryani, lamb shank|24.95
+m|Dum biryani, chicken|16.95
+m|Dum biryani, seasonal vegetables|16.95
+m|Chicken makhni (butter chicken)|17.95
+m|Garlic chilli chicken|16.95
+m|Seyal chicken|16.95
+m|Nadan chicken kari|16.95
+m|Chicken chettiyar|17.95
+m|Kashmiri lamb shank rogan josh|24.95
+m|Lamb daal saag|17.95
+m|Lamb kala bhuna|17.95
+m|Mangalore goat kari|18.95
+m|Yellowtail kingfish kari|24.95
+m|Jheengha maharani (king prawn curry)|22.95
+m|Naga naga salmon|22.95
+m|Sea bass kaccha mango|21.95
+m|King prawn chettinad|23.95
+m|Chole masala (chickpea curry)|11.95
+m|Dal sultani|11.95
+m|Dal bukhara|12.95
+m|Madrasi vegetable kari|15.95
+m|Bhindi dopiaza (okra)|15.95
+m|Subzi kofta|15.95
+m|Paneer maharajah|15.95
+m|Lazeez mirch paneer|15.95
+m|Achari paneer|15.95
+d|Netholi (fried anchovies)|7.95
+d|Poshto aloo|6.95
+d|Channa saag|7.95
+d|Laal pyazz (red onion salad)|3.95
+d|Lachha salaad|4.95
+d|Pahadi raita|3.95
+d|Beetroot pachadi|4.95
+d|Chicken tikka salad|8.95
+d|Mushroom rice|4.95
+d|Jeera chawal (cumin rice)|4.95
+d|Saadam (plain rice)|3.95
+d|Alphonso peshawari naan|5.95
+d|Garlic cheese naan|5.95
+d|Garlic coriander naan|4.95
+d|Tandoori naan|3.95
+d|Malabar paratha|2.95
+d|Vegetable paratha|2.95
+d|Tandoori roti|2.75

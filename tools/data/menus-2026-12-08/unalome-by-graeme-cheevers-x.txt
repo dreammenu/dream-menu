@@ -1,0 +1,10 @@
+#url https://www.unalomebygc.com/s/A-La-Carte-Menu-151026.pdf
+s|Roasted Orkney scallop|
+s|Miso glazed Tarbert lobster|
+s|Torchon of ethical foie gras|
+m|Royal sea bream|
+m|Breast and leg of St Brides Farm duck|
+m|Saddle of Borders roe deer|
+p|Amazake set cream and Guyot pear|
+p|Michel Cluizel milk chocolate mousse|
+p|Farmhouse cheeses from the trolley|20

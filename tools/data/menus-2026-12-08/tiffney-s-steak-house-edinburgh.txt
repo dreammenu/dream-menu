@@ -1,0 +1,27 @@
+#url https://tiffneys.com/wp-content/uploads/2024/02/Tiffneys-A-La-Carte-feb-24_compressed-1.pdf
+s|Hand-dived Kintyre scallops, crushed peas|16
+s|Chicken and leek terrine|12
+s|Soup of the day|7
+s|Cured Scottish salmon|14
+s|Braised ox cheek|13
+s|Jerusalem artichoke risotto|12
+s|Cumbrae oysters (each)|3
+s|Mixed olives|4
+s|Balsamic baby onions|4
+d|Warm bread loaf|4
+m|Extra matured fillet steak|
+m|Tomahawk steak 500g|48
+m|Cote de boeuf 500g|48
+m|T-bone steak 500g|44
+m|Sirloin steak 300g|38
+m|Ribeye steak 300g|38
+m|Chateaubriand (per 100g)|20
+m|Extra dry-aged ribeye|
+d|Beer-battered onion rings|5
+d|Tenderstem broccoli, lemon|6
+d|Honey-glazed Chantenay carrots|5
+d|Truffle cauliflower cheese|5
+d|Sautéed garlic mushrooms|5
+d|Baked mac 'n' cheese|5
+d|King prawns (steak add-on)|6
+d|Haggis (steak add-on)|4

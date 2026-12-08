@@ -1,0 +1,46 @@
+#url https://pepes.co.uk/menu/
+s|Pepe's piri piri chicken wings|
+s|Piri piri chicken tender strips|
+s|Mozzarella sticks|
+s|Chilli cheese nuggets|
+s|Chicken nuggets|
+m|Pepe's Original flame-grilled piri piri chicken|
+m|Chick'n'Rice (piri piri chicken strips and rice)|
+m|Fajita wrap|
+m|Hot and spicy quesadilla|
+m|BBQ quesadilla|
+m|BBQ wrap|
+m|Chicken and cheese quesadilla|
+m|Chicken burrito|
+m|Chicken XL (chicken breast bap)|
+m|Chicken burger|
+m|Korean burger|
+m|Gourmet beef burger|
+m|Gourmet lamb burger|
+m|Texan beef burger|
+m|Texan lamb burger|
+m|Veggie burger|
+m|The Wrap|
+m|Prime pitta|
+m|Chicken tasca|
+m|Pepe's chicken box|
+m|Chicken nachos|
+m|Chicken salad|
+m|Feta salad|
+m|Paneer salad|
+m|Paneer nachos|
+m|Paneer wrap|
+m|Paneer burrito|
+m|Paneer rice|
+d|Loaded fries|
+d|Chicken loaded fries|
+d|Paneer loaded fries|
+d|Pepe's fries|
+d|Pepe's wedges|
+d|Spicy rice|
+d|Side salad|
+d|Steamed mixed veg|
+d|Corn on the cob|
+d|Crispy onion rings|
+p|Pepe's cakes|
+p|Ben & Jerry's ice cream|

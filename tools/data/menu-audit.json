@@ -16251,6 +16251,159 @@
    ]
   },
   {
+   "id": "alston-bar-beef-x",
+   "name": "Alston Bar & Beef",
+   "city": "Glasgow",
+   "url": "https://alstonglasgow.co.uk/wp-content/uploads/ALG_SetMenu.pdf",
+   "date": "2026-12-08",
+   "dishes": [
+    {
+     "course": "s",
+     "name": "Alston's beef jerky",
+     "dish": null,
+     "group": null,
+     "price": 6.0
+    },
+    {
+     "course": "s",
+     "name": "Focaccia, confit garlic butter",
+     "dish": "Focaccia",
+     "group": "Bread",
+     "price": 5.0
+    },
+    {
+     "course": "s",
+     "name": "Mixed olives",
+     "dish": null,
+     "group": null,
+     "price": 5.0
+    },
+    {
+     "course": "s",
+     "name": "Haggis tweeds, neep remoulade",
+     "dish": null,
+     "group": null
+    },
+    {
+     "course": "s",
+     "name": "Maple roast sunchokes, beetroot hummus",
+     "dish": "Hummus and dips",
+     "group": "Mediterranean and Middle Eastern"
+    },
+    {
+     "course": "s",
+     "name": "Soup of the day, grilled focaccia",
+     "dish": "Soup",
+     "group": "Soup"
+    },
+    {
+     "course": "m",
+     "name": "Flat iron steak frites, peppercorn sauce",
+     "dish": "Steak",
+     "group": "Steak and beef"
+    },
+    {
+     "course": "m",
+     "name": "D-rump steak frites, peppercorn sauce",
+     "dish": "Steak",
+     "group": "Steak and beef"
+    },
+    {
+     "course": "m",
+     "name": "Chicken schnitzel, whipped potatoes, stem broccoli",
+     "dish": "Chicken parmigiana and schnitzel",
+     "group": "Chicken"
+    },
+    {
+     "course": "m",
+     "name": "Fennel and spinach open lasagne, Strathdon Blue",
+     "dish": "Pasta",
+     "group": "Pasta and Italian"
+    },
+    {
+     "course": "d",
+     "name": "Double cooked chips",
+     "dish": "Chips and fries",
+     "group": "Potatoes and fries",
+     "price": 6.5
+    },
+    {
+     "course": "d",
+     "name": "House salad, Dijon vinaigrette",
+     "dish": "House salad",
+     "group": "Vegetables and salad",
+     "price": 6.5
+    },
+    {
+     "course": "d",
+     "name": "Isle of Mull mac and cheese",
+     "dish": "Mac and cheese",
+     "group": "Pasta and Italian",
+     "price": 6.5
+    },
+    {
+     "course": "d",
+     "name": "Stem broccoli, walnut dressing",
+     "dish": "Green vegetables",
+     "group": "Vegetables and salad",
+     "price": 6.5
+    },
+    {
+     "course": "d",
+     "name": "Garlic and chilli mushrooms",
+     "dish": null,
+     "group": null,
+     "price": 6.5
+    },
+    {
+     "course": "d",
+     "name": "Grilled paprika corn cob, garlic butter",
+     "dish": "Corn ribs and elote",
+     "group": "Mexican and Latin",
+     "price": 6.5
+    },
+    {
+     "course": "d",
+     "name": "Curry spiced battered onions",
+     "dish": null,
+     "group": null,
+     "price": 6.5
+    },
+    {
+     "course": "d",
+     "name": "Creamed spinach, nutmeg",
+     "dish": "Green vegetables",
+     "group": "Vegetables and salad",
+     "price": 6.5
+    },
+    {
+     "course": "d",
+     "name": "Cajun waffle fries",
+     "dish": "Chips and fries",
+     "group": "Potatoes and fries",
+     "price": 6.5
+    },
+    {
+     "course": "p",
+     "name": "Sticky ginger pudding",
+     "dish": "Sponge and other cakes",
+     "group": "Cakes and bakes"
+    },
+    {
+     "course": "p",
+     "name": "Dark chocolate brownie",
+     "dish": "Brownie",
+     "group": "Cakes and bakes"
+    },
+    {
+     "course": "p",
+     "name": "Vanilla poached pear",
+     "dish": "Fruit and berries",
+     "group": "Fruit and meringue"
+    }
+   ]
+  },
+  {
    "id": "ardnamurchan-scottish-restaurant-bar-x",
    "name": "Ardnamurchan Scottish Restaurant & Bar",
    "city": "Glasgow",
@@ -16622,6 +16775,203 @@
      "dish": "Ice cream, gelato and sorbet",
      "group": "Ice cream and frozen",
      "price": 6.5
+    }
+   ]
+  },
+  {
+   "id": "bothy-glasgow-x",
+   "name": "Bothy Glasgow",
+   "city": "Glasgow",
+   "url": "https://bothyglasgow.co.uk/menu/bothy-glasgow-main-menu.pdf",
+   "date": "2026-12-08",
+   "dishes": [
+    {
+     "course": "s",
+     "name": "Goats cheese panna cotta",
+     "dish": null,
+     "group": null,
+     "price": 6.5
+    },
+    {
+     "course": "s",
+     "name": "Gordal and manzanilla olives",
+     "dish": null,
+     "group": null,
+     "price": 6.5
+    },
+    {
+     "course": "s",
+     "name": "Labneh and scallop roe",
+     "dish": "Scallops",
+     "group": "Shellfish and squid",
+     "price": 6.5
+    },
+    {
+     "course": "s",
+     "name": "Diver scallop",
+     "dish": "Scallops",
+     "group": "Shellfish and squid",
+     "price": 14.5
+    },
+    {
+     "course": "s",
+     "name": "Chicken liver parfait",
+     "dish": "Pâté and parfait",
+     "group": "Pâté and charcuterie",
+     "price": 11.0
+    },
+    {
+     "course": "s",
+     "name": "Baked beetroots",
+     "dish": null,
+     "group": null,
+     "price": 9.5
+    },
+    {
+     "course": "s",
+     "name": "Smoked mackerel",
+     "dish": null,
+     "group": null,
+     "price": 13.0
+    },
+    {
+     "course": "s",
+     "name": "Surf clams",
+     "dish": "Mussels and clams",
+     "group": "Shellfish and squid",
+     "price": 13.0
+    },
+    {
+     "course": "s",
+     "name": "Cauliflower textures",
+     "dish": null,
+     "group": null,
+     "price": 9.0
+    },
+    {
+     "course": "s",
+     "name": "Lamb shoulder",
+     "dish": null,
+     "group": null,
+     "price": 19.0
+    },
+    {
+     "course": "s",
+     "name": "Seabass fillet",
+     "dish": null,
+     "group": null,
+     "price": 18.0
+    },
+    {
+     "course": "s",
+     "name": "Beef tartare",
+     "dish": "Steak tartare and carpaccio",
+     "group": "Steak and beef",
+     "price": 19.0
+    },
+    {
+     "course": "s",
+     "name": "Roasted hispi cabbage",
+     "dish": null,
+     "group": null,
+     "price": 14.0
+    },
+    {
+     "course": "s",
+     "name": "Haggis, neeps and skirlie",
+     "dish": null,
+     "group": null,
+     "price": 11.0
+    },
+    {
+     "course": "s",
+     "name": "Salt baked celeriac",
+     "dish": null,
+     "group": null,
+     "price": 14.0
+    },
+    {
+     "course": "m",
+     "name": "Rolled cod loin",
+     "dish": "Cod, hake and white fish",
+     "group": "Fish",
+     "price": 29.0
+    },
+    {
+     "course": "m",
+     "name": "Roast wild grouse",
+     "dish": null,
+     "group": null,
+     "price": 29.0
+    },
+    {
+     "course": "m",
+     "name": "Red deer venison",
+     "dish": "Venison",
+     "group": "Game and duck",
+     "price": 30.0
+    },
+    {
+     "course": "m",
+     "name": "Scotch sirloin",
+     "dish": "Steak",
+     "group": "Steak and beef",
+     "price": 37.0
+    },
+    {
+     "course": "m",
+     "name": "Pork tomahawk",
+     "dish": null,
+     "group": null,
+     "price": 49.0
+    },
+    {
+     "course": "m",
+     "name": "Sirloin club steak",
+     "dish": "Steak",
+     "group": "Steak and beef",
+     "price": 65.0
+    },
+    {
+     "course": "m",
+     "name": "Monkfish tail",
+     "dish": "Cod, hake and white fish",
+     "group": "Fish"
+    },
+    {
+     "course": "d",
+     "name": "House pickle salad",
+     "dish": "House salad",
+     "group": "Vegetables and salad",
+     "price": 6.0
+    },
+    {
+     "course": "d",
+     "name": "Grilled broccoli",
+     "dish": "Green vegetables",
+     "group": "Vegetables and salad",
+     "price": 6.0
+    },
+    {
+     "course": "d",
+     "name": "Chips",
+     "dish": "Chips and fries",
+     "group": "Potatoes and fries",
+     "price": 6.0
+    },
+    {
+     "course": "d",
+     "name": "Manchego polenta chips",
+     "dish": "Chips and fries",
+     "group": "Potatoes and fries",
+     "price": 6.0
+    },
+    {
+     "course": "d",
+     "name": "Green beans",
+     "dish": "Green vegetables",
+     "group": "Vegetables and salad",
+     "price": 6.0
     }
    ]
   },
@@ -18413,6 +18763,267 @@
    ]
   },
   {
+   "id": "el-jefes-x",
+   "name": "El Jefe’s",
+   "city": "Glasgow",
+   "url": "https://eljefes.co.uk/wp-content/uploads/2025/07/El-Jefe_s-Food-Menu.pdf",
+   "date": "2026-12-08",
+   "dishes": [
+    {
+     "course": "s",
+     "name": "Guacamole and tortilla chips",
+     "dish": null,
+     "group": null,
+     "price": 7.0
+    },
+    {
+     "course": "s",
+     "name": "Patatas bravas",
+     "dish": null,
+     "group": null,
+     "price": 8.5
+    },
+    {
+     "course": "s",
+     "name": "Elote style corn ribs",
+     "dish": null,
+     "group": null,
+     "price": 7.5
+    },
+    {
+     "course": "s",
+     "name": "Chipotle BBQ wings",
+     "dish": "Chicken wings",
+     "group": "Chicken",
+     "price": 8.5
+    },
+    {
+     "course": "s",
+     "name": "Jalapeno poppers",
+     "dish": null,
+     "group": null,
+     "price": 8.5
+    },
+    {
+     "course": "s",
+     "name": "Watermelon, avocado and feta salad",
+     "dish": null,
+     "group": null,
+     "price": 7.5
+    },
+    {
+     "course": "s",
+     "name": "Padron peppers",
+     "dish": null,
+     "group": null,
+     "price": 6.0
+    },
+    {
+     "course": "s",
+     "name": "Chipotle and honey chicken tenders",
+     "dish": "Fried chicken and tenders",
+     "group": "Chicken",
+     "price": 9.5
+    },
+    {
+     "course": "s",
+     "name": "Beef birria mac and cheese",
+     "dish": null,
+     "group": null,
+     "price": 10.0
+    },
+    {
+     "course": "m",
+     "name": "Loaded nachos or dirty fries",
+     "dish": null,
+     "group": null,
+     "price": 10.0
+    },
+    {
+     "course": "m",
+     "name": "Chicken asado tacos",
+     "dish": "Tacos",
+     "group": "Mexican and Latin",
+     "price": 14.0
+    },
+    {
+     "course": "m",
+     "name": "Crispy chicken tacos",
+     "dish": "Tacos",
+     "group": "Mexican and Latin",
+     "price": 14.0
+    },
+    {
+     "course": "m",
+     "name": "Chipotle pulled pork tacos",
+     "dish": "Tacos",
+     "group": "Mexican and Latin",
+     "price": 14.0
+    },
+    {
+     "course": "m",
+     "name": "Baja fish tacos",
+     "dish": "Tacos",
+     "group": "Mexican and Latin",
+     "price": 14.0
+    },
+    {
+     "course": "m",
+     "name": "Crispy cauliflower tacos",
+     "dish": "Tacos",
+     "group": "Mexican and Latin",
+     "price": 14.0
+    },
+    {
+     "course": "m",
+     "name": "Beef birria tacos",
+     "dish": "Tacos",
+     "group": "Mexican and Latin",
+     "price": 15.0
+    },
+    {
+     "course": "m",
+     "name": "Carne asada tacos",
+     "dish": "Tacos",
+     "group": "Mexican and Latin",
+     "price": 15.0
+    },
+    {
+     "course": "m",
+     "name": "Barbacoa lamb tacos",
+     "dish": "Tacos",
+     "group": "Mexican and Latin",
+     "price": 15.0
+    },
+    {
+     "course": "m",
+     "name": "Beef birria quesadilla",
+     "dish": "Burrito, fajitas and enchiladas",
+     "group": "Mexican and Latin",
+     "price": 18.0
+    },
+    {
+     "course": "m",
+     "name": "Sweet potato and black bean quesadilla",
+     "dish": "Burrito, fajitas and enchiladas",
+     "group": "Mexican and Latin",
+     "price": 18.0
+    },
+    {
+     "course": "m",
+     "name": "Barbacoa lamb burrito",
+     "dish": "Burrito, fajitas and enchiladas",
+     "group": "Mexican and Latin",
+     "price": 16.0
+    },
+    {
+     "course": "m",
+     "name": "BBQ chipotle pulled pork burrito",
+     "dish": "Burrito, fajitas and enchiladas",
+     "group": "Mexican and Latin",
+     "price": 16.0
+    },
+    {
+     "course": "m",
+     "name": "Pollo asado burrito",
+     "dish": "Burrito, fajitas and enchiladas",
+     "group": "Mexican and Latin",
+     "price": 16.0
+    },
+    {
+     "course": "m",
+     "name": "Beef birria burrito",
+     "dish": "Burrito, fajitas and enchiladas",
+     "group": "Mexican and Latin",
+     "price": 16.0
+    },
+    {
+     "course": "m",
+     "name": "Sweet potato and black bean burrito",
+     "dish": "Burrito, fajitas and enchiladas",
+     "group": "Mexican and Latin",
+     "price": 16.0
+    },
+    {
+     "course": "m",
+     "name": "Crispy chicken burrito",
+     "dish": "Burrito, fajitas and enchiladas",
+     "group": "Mexican and Latin",
+     "price": 16.0
+    },
+    {
+     "course": "d",
+     "name": "Fries",
+     "dish": "Chips and fries",
+     "group": "Potatoes and fries",
+     "price": 4.5
+    },
+    {
+     "course": "d",
+     "name": "Guacamole",
+     "dish": null,
+     "group": null,
+     "price": 5.0
+    },
+    {
+     "course": "d",
+     "name": "Sweet potato fries",
+     "dish": "Chips and fries",
+     "group": "Potatoes and fries",
+     "price": 5.5
+    },
+    {
+     "course": "d",
+     "name": "Spicy mac and cheese",
+     "dish": "Mac and cheese",
+     "group": "Pasta and Italian",
+     "price": 6.5
+    },
+    {
+     "course": "d",
+     "name": "Mexican rice",
+     "dish": null,
+     "group": null,
+     "price": 4.5
+    },
+    {
+     "course": "d",
+     "name": "House salad",
+     "dish": "House salad",
+     "group": "Vegetables and salad",
+     "price": 4.5
+    },
+    {
+     "course": "d",
+     "name": "Queso",
+     "dish": null,
+     "group": null,
+     "price": 5.0
+    },
+    {
+     "course": "p",
+     "name": "Churros with Nutella",
+     "dish": null,
+     "group": null,
+     "price": 9.0
+    },
+    {
+     "course": "p",
+     "name": "Chocolate chilli brownie",
+     "dish": "Brownie",
+     "group": "Cakes and bakes",
+     "price": 10.0
+    },
+    {
+     "course": "p",
+     "name": "Ice cream (3 scoops)",
+     "dish": "Ice cream, gelato and sorbet",
+     "group": "Ice cream and frozen",
+     "price": 7.0
+    }
+   ]
+  },
+  {
    "id": "eleven-fifty-five-glasgow",
    "name": "Eleven Fifty Five",
    "city": "Glasgow",
@@ -18613,8 +19224,8 @@
     {
      "course": "s",
      "name": "Corn ribs, smoked chilli butter, parmesan",
-     "dish": "Ribs",
-     "group": "Pork",
+     "dish": null,
+     "group": null,
      "price": 5.9
     },
     {
@@ -19071,6 +19682,218 @@
    ]
   },
   {
+   "id": "gamba-x",
+   "name": "Gamba",
+   "city": "Glasgow",
+   "url": "https://www.gamba.co.uk/december-a-la-carte",
+   "date": "2026-12-08",
+   "dishes": [
+    {
+     "course": "s",
+     "name": "Lindisfarne rock oysters (6)",
+     "dish": "Oysters",
+     "group": "Shellfish and squid",
+     "price": 25.0
+    },
+    {
+     "course": "s",
+     "name": "Fish soup, crabmeat, stem ginger, prawn dumplings",
+     "dish": "Prawns and langoustines",
+     "group": "Shellfish and squid",
+     "price": 15.0
+    },
+    {
+     "course": "s",
+     "name": "Tuna tartare",
+     "dish": "Steak tartare and carpaccio",
+     "group": "Steak and beef",
+     "price": 18.0
+    },
+    {
+     "course": "s",
+     "name": "Trio of prawn cocktail",
+     "dish": "Prawn cocktail",
+     "group": "Shellfish and squid",
+     "price": 18.0
+    },
+    {
+     "course": "s",
+     "name": "Scallop sashimi",
+     "dish": "Scallops",
+     "group": "Shellfish and squid",
+     "price": 19.0
+    },
+    {
+     "course": "s",
+     "name": "Portland white crab tian",
+     "dish": "Crab",
+     "group": "Shellfish and squid",
+     "price": 23.0
+    },
+    {
+     "course": "s",
+     "name": "Talisker whisky cured salmon gravlax",
+     "dish": "Smoked salmon",
+     "group": "Fish",
+     "price": 16.0
+    },
+    {
+     "course": "s",
+     "name": "Smoked duck, fennel and orange salad",
+     "dish": null,
+     "group": null,
+     "price": 18.0
+    },
+    {
+     "course": "s",
+     "name": "Mussels, half kilo",
+     "dish": "Mussels and clams",
+     "group": "Shellfish and squid",
+     "price": 18.0
+    },
+    {
+     "course": "m",
+     "name": "Pan-roasted wild halibut",
+     "dish": "Cod, hake and white fish",
+     "group": "Fish",
+     "price": 36.0
+    },
+    {
+     "course": "m",
+     "name": "Half Scottish lobster, garlic butter or thermidor, chips",
+     "dish": "Lobster",
+     "group": "Shellfish and squid",
+     "price": 40.0
+    },
+    {
+     "course": "m",
+     "name": "Scotch fillet surf and turf, king prawns, scallops",
+     "dish": "Scallops",
+     "group": "Shellfish and squid",
+     "price": 52.0
+    },
+    {
+     "course": "m",
+     "name": "Grilled lemon sole",
+     "dish": "Cod, hake and white fish",
+     "group": "Fish",
+     "price": 36.0
+    },
+    {
+     "course": "m",
+     "name": "Lemon sole meunière",
+     "dish": "Cod, hake and white fish",
+     "group": "Fish",
+     "price": 40.0
+    },
+    {
+     "course": "m",
+     "name": "Risotto nero (squid ink), scallops, squid, king prawns",
+     "dish": "Scallops",
+     "group": "Shellfish and squid",
+     "price": 40.0
+    },
+    {
+     "course": "m",
+     "name": "Monkfish and king scallops en papillote",
+     "dish": "Scallops",
+     "group": "Shellfish and squid",
+     "price": 38.0
+    },
+    {
+     "course": "m",
+     "name": "Prosciutto-wrapped cod",
+     "dish": "Cod, hake and white fish",
+     "group": "Fish",
+     "price": 40.0
+    },
+    {
+     "course": "m",
+     "name": "Whole roasted sea bass",
+     "dish": "Cod, hake and white fish",
+     "group": "Fish",
+     "price": 38.0
+    },
+    {
+     "course": "m",
+     "name": "Kilo pot of mussels, chips",
+     "dish": null,
+     "group": null,
+     "price": 32.0
+    },
+    {
+     "course": "d",
+     "name": "Gamba chips",
+     "dish": "Chips and fries",
+     "group": "Potatoes and fries",
+     "price": 6.0
+    },
+    {
+     "course": "d",
+     "name": "Roast potatoes in duck fat",
+     "dish": "Roast potatoes",
+     "group": "Potatoes and fries",
+     "price": 6.0
+    },
+    {
+     "course": "d",
+     "name": "Chantenay carrots and Brussels sprouts",
+     "dish": "Green vegetables",
+     "group": "Vegetables and salad",
+     "price": 6.0
+    },
+    {
+     "course": "d",
+     "name": "Pear, walnut and rocket salad",
+     "dish": "House salad",
+     "group": "Vegetables and salad",
+     "price": 6.0
+    },
+    {
+     "course": "p",
+     "name": "Sticky toffee pudding",
+     "dish": "Sticky toffee pudding",
+     "group": "Puddings",
+     "price": 11.0
+    },
+    {
+     "course": "p",
+     "name": "Chocolate orange lava cake",
+     "dish": "Chocolate fondant and lava cake",
+     "group": "Chocolate desserts",
+     "price": 11.0
+    },
+    {
+     "course": "p",
+     "name": "Christmas pudding cheesecake",
+     "dish": "Cheesecake",
+     "group": "Cheesecake",
+     "price": 11.0
+    },
+    {
+     "course": "p",
+     "name": "Winter berry crumble",
+     "dish": "Crumble and cobbler",
+     "group": "Puddings",
+     "price": 11.0
+    },
+    {
+     "course": "p",
+     "name": "Affogato",
+     "dish": "Affogato",
+     "group": "Ice cream and frozen",
+     "price": 11.0
+    },
+    {
+     "course": "p",
+     "name": "Scottish cheese selection",
+     "dish": "Cheese board",
+     "group": "Cheese",
+     "price": 16.0
+    }
+   ]
+  },
+  {
    "id": "halloumi-glasgow-x",
    "name": "Halloumi Glasgow",
    "city": "Glasgow",
@@ -19398,6 +20221,729 @@
      "dish": null,
      "group": null,
      "price": 4.5
+    }
+   ]
+  },
+  {
+   "id": "himalayan-dine-glasgow",
+   "name": "Himalayan Dine",
+   "city": "Glasgow",
+   "url": "https://takeaway.himalayandineshawlands.co.uk/menu",
+   "date": "2026-12-08",
+   "dishes": [
+    {
+     "course": "s",
+     "name": "Vegetable pakora",
+     "dish": "Pakora, bhaji and samosa",
+     "group": "Indian",
+     "price": 4.95
+    },
+    {
+     "course": "s",
+     "name": "Chicken pakora",
+     "dish": "Pakora, bhaji and samosa",
+     "group": "Indian",
+     "price": 5.95
+    },
+    {
+     "course": "s",
+     "name": "Fish pakora",
+     "dish": "Pakora, bhaji and samosa",
+     "group": "Indian",
+     "price": 6.45
+    },
+    {
+     "course": "s",
+     "name": "Mushroom pakora",
+     "dish": "Pakora, bhaji and samosa",
+     "group": "Indian",
+     "price": 5.45
+    },
+    {
+     "course": "s",
+     "name": "Onion bhaji",
+     "dish": "Pakora, bhaji and samosa",
+     "group": "Indian",
+     "price": 4.95
+    },
+    {
+     "course": "s",
+     "name": "Haggis pakora",
+     "dish": "Haggis bon bons",
+     "group": "Scottish and British classics",
+     "price": 5.95
+    },
+    {
+     "course": "s",
+     "name": "Vegetable samosa",
+     "dish": "Pakora, bhaji and samosa",
+     "group": "Indian",
+     "price": 5.45
+    },
+    {
+     "course": "s",
+     "name": "Meat samosa",
+     "dish": "Pakora, bhaji and samosa",
+     "group": "Indian",
+     "price": 5.95
+    },
+    {
+     "course": "s",
+     "name": "Mixed pakora",
+     "dish": "Pakora, bhaji and samosa",
+     "group": "Indian",
+     "price": 6.45
+    },
+    {
+     "course": "s",
+     "name": "Nepalese chilli chicken",
+     "dish": null,
+     "group": null,
+     "price": 6.45
+    },
+    {
+     "course": "s",
+     "name": "Momo veg (Nepalese dumplings)",
+     "dish": "Dumplings and dim sum",
+     "group": "Asian",
+     "price": 5.95
+    },
+    {
+     "course": "s",
+     "name": "Momo chicken (Nepalese dumplings)",
+     "dish": "Dumplings and dim sum",
+     "group": "Asian",
+     "price": 6.45
+    },
+    {
+     "course": "s",
+     "name": "Garlic mushroom",
+     "dish": "Mushrooms",
+     "group": "Vegetables and salad",
+     "price": 6.45
+    },
+    {
+     "course": "s",
+     "name": "Veg spring roll",
+     "dish": null,
+     "group": null,
+     "price": 4.95
+    },
+    {
+     "course": "s",
+     "name": "Chicken spring roll",
+     "dish": null,
+     "group": null,
+     "price": 5.45
+    },
+    {
+     "course": "s",
+     "name": "Chicken 65",
+     "dish": "Chaat and Indian street food",
+     "group": "Indian",
+     "price": 5.95
+    },
+    {
+     "course": "s",
+     "name": "Sharing platter for 2",
+     "dish": null,
+     "group": null,
+     "price": 9.95
+    },
+    {
+     "course": "s",
+     "name": "Chana poori",
+     "dish": null,
+     "group": null,
+     "price": 4.95
+    },
+    {
+     "course": "s",
+     "name": "Chicken poori",
+     "dish": null,
+     "group": null,
+     "price": 5.95
+    },
+    {
+     "course": "s",
+     "name": "Prawn poori",
+     "dish": "Prawns and langoustines",
+     "group": "Shellfish and squid",
+     "price": 6.45
+    },
+    {
+     "course": "s",
+     "name": "Chicken tikka starter",
+     "dish": "Chaat and Indian street food",
+     "group": "Indian",
+     "price": 5.95
+    },
+    {
+     "course": "s",
+     "name": "Chicken chaat",
+     "dish": "Chaat and Indian street food",
+     "group": "Indian",
+     "price": 5.45
+    },
+    {
+     "course": "s",
+     "name": "Lamb tikka starter",
+     "dish": "Chaat and Indian street food",
+     "group": "Indian",
+     "price": 6.95
+    },
+    {
+     "course": "s",
+     "name": "Tandoori chicken starter",
+     "dish": null,
+     "group": null,
+     "price": 5.95
+    },
+    {
+     "course": "s",
+     "name": "Tandoori king prawns",
+     "dish": "Prawns and langoustines",
+     "group": "Shellfish and squid",
+     "price": 7.95
+    },
+    {
+     "course": "s",
+     "name": "Monkfish tikka starter",
+     "dish": "Chaat and Indian street food",
+     "group": "Indian",
+     "price": 7.45
+    },
+    {
+     "course": "s",
+     "name": "Paneer tikka starter",
+     "dish": "Chaat and Indian street food",
+     "group": "Indian",
+     "price": 5.95
+    },
+    {
+     "course": "s",
+     "name": "Lamb chops starter",
+     "dish": null,
+     "group": null,
+     "price": 6.95
+    },
+    {
+     "course": "s",
+     "name": "Chicken sekuwa (Nepalese grilled chicken)",
+     "dish": null,
+     "group": null,
+     "price": 5.95
+    },
+    {
+     "course": "s",
+     "name": "Lamb sekuwa (Nepalese grilled lamb)",
+     "dish": null,
+     "group": null,
+     "price": 6.95
+    },
+    {
+     "course": "d",
+     "name": "Mixed dips for 2",
+     "dish": "Hummus and dips",
+     "group": "Mediterranean and Middle Eastern",
+     "price": 5.45
+    },
+    {
+     "course": "d",
+     "name": "Poppadoms",
+     "dish": null,
+     "group": null,
+     "price": 1.0
+    },
+    {
+     "course": "d",
+     "name": "Spiced onion",
+     "dish": null,
+     "group": null,
+     "price": 1.75
+    },
+    {
+     "course": "d",
+     "name": "Raita",
+     "dish": null,
+     "group": null,
+     "price": 1.95
+    },
+    {
+     "course": "d",
+     "name": "Mango chutney",
+     "dish": null,
+     "group": null,
+     "price": 1.95
+    },
+    {
+     "course": "m",
+     "name": "Chicken tikka main",
+     "dish": null,
+     "group": null,
+     "price": 13.95
+    },
+    {
+     "course": "m",
+     "name": "Lamb tikka main",
+     "dish": "Lamb",
+     "group": "Lamb",
+     "price": 14.95
+    },
+    {
+     "course": "m",
+     "name": "Chicken tikka shashlik",
+     "dish": null,
+     "group": null,
+     "price": 14.45
+    },
+    {
+     "course": "m",
+     "name": "Paneer tikka main",
+     "dish": "Vegetarian or vegan main",
+     "group": "Vegetables and salad",
+     "price": 13.45
+    },
+    {
+     "course": "m",
+     "name": "Monkfish tikka main",
+     "dish": "Cod, hake and white fish",
+     "group": "Fish",
+     "price": 15.95
+    },
+    {
+     "course": "m",
+     "name": "King prawn tikka",
+     "dish": "Prawns and langoustines",
+     "group": "Shellfish and squid",
+     "price": 15.95
+    },
+    {
+     "course": "m",
+     "name": "Lamb chops main",
+     "dish": "Lamb",
+     "group": "Lamb",
+     "price": 14.95
+    },
+    {
+     "course": "m",
+     "name": "Tandoori chicken main",
+     "dish": null,
+     "group": null,
+     "price": 14.95
+    },
+    {
+     "course": "m",
+     "name": "Tandoori mixed grill",
+     "dish": null,
+     "group": null,
+     "price": 21.95
+    },
+    {
+     "course": "m",
+     "name": "Chicken tikka masala",
+     "dish": "Curry",
+     "group": "Indian",
+     "price": 10.95
+    },
+    {
+     "course": "m",
+     "name": "Butter chicken",
+     "dish": null,
+     "group": null,
+     "price": 10.95
+    },
+    {
+     "course": "m",
+     "name": "Kashmiri chicken korma",
+     "dish": "Curry",
+     "group": "Indian",
+     "price": 10.95
+    },
+    {
+     "course": "m",
+     "name": "Kashmiri lamb korma",
+     "dish": "Curry",
+     "group": "Indian",
+     "price": 11.95
+    },
+    {
+     "course": "m",
+     "name": "Himalayan ghost (lamb curry)",
+     "dish": "Curry",
+     "group": "Indian",
+     "price": 11.95
+    },
+    {
+     "course": "m",
+     "name": "Basil coriander lamb",
+     "dish": "Lamb",
+     "group": "Lamb",
+     "price": 11.95
+    },
+    {
+     "course": "m",
+     "name": "Bhindi ghost (lamb with okra)",
+     "dish": "Lamb",
+     "group": "Lamb",
+     "price": 11.95
+    },
+    {
+     "course": "m",
+     "name": "Jhinga masala (king prawn curry)",
+     "dish": "Prawns and langoustines",
+     "group": "Shellfish and squid",
+     "price": 14.95
+    },
+    {
+     "course": "m",
+     "name": "Monkfish garlic chilli",
+     "dish": "Cod, hake and white fish",
+     "group": "Fish",
+     "price": 14.95
+    },
+    {
+     "course": "m",
+     "name": "Goan fish curry",
+     "dish": "Curry",
+     "group": "Indian",
+     "price": 13.95
+    },
+    {
+     "course": "m",
+     "name": "Dal makhni",
+     "dish": "Curry",
+     "group": "Indian",
+     "price": 10.95
+    },
+    {
+     "course": "m",
+     "name": "Paneer tikka masala",
+     "dish": "Curry",
+     "group": "Indian",
+     "price": 11.45
+    },
+    {
+     "course": "m",
+     "name": "Korma",
+     "dish": "Curry",
+     "group": "Indian",
+     "price": 9.95
+    },
+    {
+     "course": "m",
+     "name": "Chasni",
+     "dish": null,
+     "group": null,
+     "price": 9.95
+    },
+    {
+     "course": "m",
+     "name": "Patia",
+     "dish": null,
+     "group": null,
+     "price": 9.95
+    },
+    {
+     "course": "m",
+     "name": "Bhuna",
+     "dish": "Curry",
+     "group": "Indian",
+     "price": 9.95
+    },
+    {
+     "course": "m",
+     "name": "Dopiaza",
+     "dish": null,
+     "group": null,
+     "price": 9.95
+    },
+    {
+     "course": "m",
+     "name": "Karahi",
+     "dish": "Curry",
+     "group": "Indian",
+     "price": 9.95
+    },
+    {
+     "course": "m",
+     "name": "Garlic chilli",
+     "dish": null,
+     "group": null,
+     "price": 9.95
+    },
+    {
+     "course": "m",
+     "name": "Jalfrezi",
+     "dish": "Curry",
+     "group": "Indian",
+     "price": 9.95
+    },
+    {
+     "course": "m",
+     "name": "Rogan josh",
+     "dish": "Curry",
+     "group": "Indian",
+     "price": 9.95
+    },
+    {
+     "course": "m",
+     "name": "Madras",
+     "dish": null,
+     "group": null,
+     "price": 9.95
+    },
+    {
+     "course": "m",
+     "name": "Saag",
+     "dish": "Curry",
+     "group": "Indian",
+     "price": 9.95
+    },
+    {
+     "course": "m",
+     "name": "Jaipuri",
+     "dish": null,
+     "group": null,
+     "price": 9.95
+    },
+    {
+     "course": "m",
+     "name": "Dhansak",
+     "dish": null,
+     "group": null,
+     "price": 9.95
+    },
+    {
+     "course": "m",
+     "name": "Momo chicken main",
+     "dish": null,
+     "group": null,
+     "price": 10.95
+    },
+    {
+     "course": "m",
+     "name": "Everest special lamb chops",
+     "dish": "Lamb",
+     "group": "Lamb",
+     "price": 14.45
+    },
+    {
+     "course": "m",
+     "name": "Nepalese chilli chicken main",
+     "dish": null,
+     "group": null,
+     "price": 11.95
+    },
+    {
+     "course": "m",
+     "name": "Sweet and sour chicken",
+     "dish": null,
+     "group": null,
+     "price": 11.95
+    },
+    {
+     "course": "m",
+     "name": "Chicken Manchurian",
+     "dish": null,
+     "group": null,
+     "price": 11.95
+    },
+    {
+     "course": "m",
+     "name": "Veg Manchurian",
+     "dish": null,
+     "group": null,
+     "price": 10.95
+    },
+    {
+     "course": "m",
+     "name": "Malekhu fish curry",
+     "dish": "Curry",
+     "group": "Indian",
+     "price": 14.45
+    },
+    {
+     "course": "m",
+     "name": "Lakeside chicken",
+     "dish": null,
+     "group": null,
+     "price": 11.95
+    },
+    {
+     "course": "m",
+     "name": "Chicken chow mein",
+     "dish": "Noodles and ramen",
+     "group": "Asian",
+     "price": 11.45
+    },
+    {
+     "course": "m",
+     "name": "Chicken fried rice",
+     "dish": null,
+     "group": null,
+     "price": 10.95
+    },
+    {
+     "course": "m",
+     "name": "Tadka dal",
+     "dish": "Curry",
+     "group": "Indian",
+     "price": 9.45
+    },
+    {
+     "course": "m",
+     "name": "Aloo gobi",
+     "dish": null,
+     "group": null,
+     "price": 9.45
+    },
+    {
+     "course": "m",
+     "name": "Mutter paneer",
+     "dish": "Vegetarian or vegan main",
+     "group": "Vegetables and salad",
+     "price": 9.95
+    },
+    {
+     "course": "m",
+     "name": "Saag paneer",
+     "dish": "Curry",
+     "group": "Indian",
+     "price": 9.95
+    },
+    {
+     "course": "m",
+     "name": "Bhindi masala",
+     "dish": "Curry",
+     "group": "Indian",
+     "price": 10.45
+    },
+    {
+     "course": "m",
+     "name": "Chana masala",
+     "dish": "Curry",
+     "group": "Indian",
+     "price": 9.95
+    },
+    {
+     "course": "m",
+     "name": "Chicken biryani",
+     "dish": "Curry",
+     "group": "Indian",
+     "price": 11.95
+    },
+    {
+     "course": "m",
+     "name": "Lamb biryani",
+     "dish": "Curry",
+     "group": "Indian",
+     "price": 12.95
+    },
+    {
+     "course": "m",
+     "name": "Vegetable biryani",
+     "dish": "Curry",
+     "group": "Indian",
+     "price": 10.95
+    },
+    {
+     "course": "m",
+     "name": "King prawn biryani",
+     "dish": "Prawns and langoustines",
+     "group": "Shellfish and squid",
+     "price": 15.95
+    },
+    {
+     "course": "d",
+     "name": "Pilau rice",
+     "dish": null,
+     "group": null,
+     "price": 3.25
+    },
+    {
+     "course": "d",
+     "name": "Boiled rice",
+     "dish": null,
+     "group": null,
+     "price": 2.95
+    },
+    {
+     "course": "d",
+     "name": "Mushroom rice",
+     "dish": null,
+     "group": null,
+     "price": 3.95
+    },
+    {
+     "course": "d",
+     "name": "Lemon cashew nut rice",
+     "dish": null,
+     "group": null,
+     "price": 4.45
+    },
+    {
+     "course": "d",
+     "name": "Chips",
+     "dish": "Chips and fries",
+     "group": "Potatoes and fries",
+     "price": 3.25
+    },
+    {
+     "course": "d",
+     "name": "Spiced chips",
+     "dish": "Chips and fries",
+     "group": "Potatoes and fries",
+     "price": 3.95
+    },
+    {
+     "course": "d",
+     "name": "Plain naan",
+     "dish": "Naan, roti and paratha",
+     "group": "Indian",
+     "price": 3.25
+    },
+    {
+     "course": "d",
+     "name": "Garlic naan",
+     "dish": "Naan, roti and paratha",
+     "group": "Indian",
+     "price": 3.65
+    },
+    {
+     "course": "d",
+     "name": "Peshwari naan",
+     "dish": "Naan, roti and paratha",
+     "group": "Indian",
+     "price": 4.45
+    },
+    {
+     "course": "d",
+     "name": "Cheese naan",
+     "dish": "Naan, roti and paratha",
+     "group": "Indian",
+     "price": 4.45
+    },
+    {
+     "course": "d",
+     "name": "Chapati",
+     "dish": "Naan, roti and paratha",
+     "group": "Indian",
+     "price": 1.85
+    },
+    {
+     "course": "d",
+     "name": "Plain paratha",
+     "dish": "Naan, roti and paratha",
+     "group": "Indian",
+     "price": 3.45
+    },
+    {
+     "course": "d",
+     "name": "Stuffed paratha",
+     "dish": "Naan, roti and paratha",
+     "group": "Indian",
+     "price": 3.95
     }
    ]
   },
@@ -19792,6 +21338,547 @@
      "name": "Blood orange, brandy butter ice cream",
      "dish": "Ice cream, gelato and sorbet",
      "group": "Ice cream and frozen"
+    }
+   ]
+  },
+  {
+   "id": "kinara-glasgow",
+   "name": "Kinara",
+   "city": "Glasgow",
+   "url": "https://www.kinara.co.uk/menus?menu=a-la-carte",
+   "date": "2026-12-08",
+   "dishes": [
+    {
+     "course": "s",
+     "name": "Papadam and chutneys",
+     "dish": null,
+     "group": null,
+     "price": 4.95
+    },
+    {
+     "course": "s",
+     "name": "Pani puri",
+     "dish": null,
+     "group": null,
+     "price": 6.95
+    },
+    {
+     "course": "s",
+     "name": "Bhalla papdi (chaat)",
+     "dish": "Chaat and Indian street food",
+     "group": "Indian",
+     "price": 6.95
+    },
+    {
+     "course": "s",
+     "name": "Samosa chaat",
+     "dish": "Pakora, bhaji and samosa",
+     "group": "Indian",
+     "price": 6.95
+    },
+    {
+     "course": "s",
+     "name": "Hariyali chaat (spinach and potato fritters)",
+     "dish": "Chaat and Indian street food",
+     "group": "Indian",
+     "price": 6.95
+    },
+    {
+     "course": "s",
+     "name": "Raj kachori",
+     "dish": null,
+     "group": null,
+     "price": 7.95
+    },
+    {
+     "course": "s",
+     "name": "Zaffrani nisha",
+     "dish": null,
+     "group": null,
+     "price": 12.95
+    },
+    {
+     "course": "s",
+     "name": "Coconut prawns",
+     "dish": "Prawns and langoustines",
+     "group": "Shellfish and squid",
+     "price": 10.95
+    },
+    {
+     "course": "s",
+     "name": "Tandoori monkfish",
+     "dish": null,
+     "group": null,
+     "price": 11.95
+    },
+    {
+     "course": "s",
+     "name": "Lamb burra kabab",
+     "dish": null,
+     "group": null,
+     "price": 12.95
+    },
+    {
+     "course": "s",
+     "name": "Tez chicken wings",
+     "dish": "Chicken wings",
+     "group": "Chicken",
+     "price": 6.95
+    },
+    {
+     "course": "s",
+     "name": "Nawabi chicken tikka",
+     "dish": "Chaat and Indian street food",
+     "group": "Indian",
+     "price": 8.95
+    },
+    {
+     "course": "s",
+     "name": "Chicken porichathu (spicy fried chicken)",
+     "dish": "Fried chicken and tenders",
+     "group": "Chicken",
+     "price": 7.95
+    },
+    {
+     "course": "s",
+     "name": "Chicken pakora",
+     "dish": "Pakora, bhaji and samosa",
+     "group": "Indian",
+     "price": 6.95
+    },
+    {
+     "course": "s",
+     "name": "Hara bara tikki (vegetable patties)",
+     "dish": null,
+     "group": null,
+     "price": 6.95
+    },
+    {
+     "course": "s",
+     "name": "Seasonal vegetable pakora",
+     "dish": "Pakora, bhaji and samosa",
+     "group": "Indian",
+     "price": 5.95
+    },
+    {
+     "course": "s",
+     "name": "Spicy Symphony tandoori platter",
+     "dish": null,
+     "group": null,
+     "price": 29.95
+    },
+    {
+     "course": "s",
+     "name": "Regal Selection tandoori platter",
+     "dish": null,
+     "group": null,
+     "price": 39.95
+    },
+    {
+     "course": "s",
+     "name": "Tandoori Temptation platter",
+     "dish": null,
+     "group": null,
+     "price": 49.95
+    },
+    {
+     "course": "m",
+     "name": "Lobster-e-Kinara",
+     "dish": "Lobster",
+     "group": "Shellfish and squid",
+     "price": 29.95
+    },
+    {
+     "course": "m",
+     "name": "Tandoori sea bass",
+     "dish": "Cod, hake and white fish",
+     "group": "Fish",
+     "price": 23.95
+    },
+    {
+     "course": "m",
+     "name": "Grilled pomfret",
+     "dish": null,
+     "group": null,
+     "price": 23.95
+    },
+    {
+     "course": "m",
+     "name": "Salmon anjuthengu",
+     "dish": null,
+     "group": null,
+     "price": 23.95
+    },
+    {
+     "course": "m",
+     "name": "Kanthari lamb chops",
+     "dish": "Lamb",
+     "group": "Lamb",
+     "price": 24.95
+    },
+    {
+     "course": "m",
+     "name": "Chandni chicken tikka",
+     "dish": null,
+     "group": null,
+     "price": 19.95
+    },
+    {
+     "course": "m",
+     "name": "Punjabi paneer tikka",
+     "dish": "Vegetarian or vegan main",
+     "group": "Vegetables and salad",
+     "price": 17.95
+    },
+    {
+     "course": "m",
+     "name": "Seafood khazana",
+     "dish": null,
+     "group": null,
+     "price": 25.95
+    },
+    {
+     "course": "m",
+     "name": "Monkfish dum, mustard sauce",
+     "dish": "Cod, hake and white fish",
+     "group": "Fish",
+     "price": 24.95
+    },
+    {
+     "course": "m",
+     "name": "Kundan koh-e-awad (Mughlai lamb, saffron)",
+     "dish": "Lamb",
+     "group": "Lamb",
+     "price": 19.95
+    },
+    {
+     "course": "m",
+     "name": "Chicken khusk purdah",
+     "dish": null,
+     "group": null,
+     "price": 17.95
+    },
+    {
+     "course": "m",
+     "name": "Brinjal salan (aubergine, coconut)",
+     "dish": "Vegetarian or vegan main",
+     "group": "Vegetables and salad",
+     "price": 16.95
+    },
+    {
+     "course": "m",
+     "name": "Dum biryani, goat on the bone",
+     "dish": "Curry",
+     "group": "Indian",
+     "price": 19.95
+    },
+    {
+     "course": "m",
+     "name": "Dum biryani, lamb shank",
+     "dish": "Curry",
+     "group": "Indian",
+     "price": 24.95
+    },
+    {
+     "course": "m",
+     "name": "Dum biryani, chicken",
+     "dish": "Curry",
+     "group": "Indian",
+     "price": 16.95
+    },
+    {
+     "course": "m",
+     "name": "Dum biryani, seasonal vegetables",
+     "dish": "Curry",
+     "group": "Indian",
+     "price": 16.95
+    },
+    {
+     "course": "m",
+     "name": "Chicken makhni (butter chicken)",
+     "dish": null,
+     "group": null,
+     "price": 17.95
+    },
+    {
+     "course": "m",
+     "name": "Garlic chilli chicken",
+     "dish": null,
+     "group": null,
+     "price": 16.95
+    },
+    {
+     "course": "m",
+     "name": "Seyal chicken",
+     "dish": null,
+     "group": null,
+     "price": 16.95
+    },
+    {
+     "course": "m",
+     "name": "Nadan chicken kari",
+     "dish": null,
+     "group": null,
+     "price": 16.95
+    },
+    {
+     "course": "m",
+     "name": "Chicken chettiyar",
+     "dish": null,
+     "group": null,
+     "price": 17.95
+    },
+    {
+     "course": "m",
+     "name": "Kashmiri lamb shank rogan josh",
+     "dish": "Curry",
+     "group": "Indian",
+     "price": 24.95
+    },
+    {
+     "course": "m",
+     "name": "Lamb daal saag",
+     "dish": "Curry",
+     "group": "Indian",
+     "price": 17.95
+    },
+    {
+     "course": "m",
+     "name": "Lamb kala bhuna",
+     "dish": "Curry",
+     "group": "Indian",
+     "price": 17.95
+    },
+    {
+     "course": "m",
+     "name": "Mangalore goat kari",
+     "dish": null,
+     "group": null,
+     "price": 18.95
+    },
+    {
+     "course": "m",
+     "name": "Yellowtail kingfish kari",
+     "dish": "Cod, hake and white fish",
+     "group": "Fish",
+     "price": 24.95
+    },
+    {
+     "course": "m",
+     "name": "Jheengha maharani (king prawn curry)",
+     "dish": "Prawns and langoustines",
+     "group": "Shellfish and squid",
+     "price": 22.95
+    },
+    {
+     "course": "m",
+     "name": "Naga naga salmon",
+     "dish": null,
+     "group": null,
+     "price": 22.95
+    },
+    {
+     "course": "m",
+     "name": "Sea bass kaccha mango",
+     "dish": "Cod, hake and white fish",
+     "group": "Fish",
+     "price": 21.95
+    },
+    {
+     "course": "m",
+     "name": "King prawn chettinad",
+     "dish": "Prawns and langoustines",
+     "group": "Shellfish and squid",
+     "price": 23.95
+    },
+    {
+     "course": "m",
+     "name": "Chole masala (chickpea curry)",
+     "dish": "Curry",
+     "group": "Indian",
+     "price": 11.95
+    },
+    {
+     "course": "m",
+     "name": "Dal sultani",
+     "dish": "Curry",
+     "group": "Indian",
+     "price": 11.95
+    },
+    {
+     "course": "m",
+     "name": "Dal bukhara",
+     "dish": "Curry",
+     "group": "Indian",
+     "price": 12.95
+    },
+    {
+     "course": "m",
+     "name": "Madrasi vegetable kari",
+     "dish": "Vegetarian or vegan main",
+     "group": "Vegetables and salad",
+     "price": 15.95
+    },
+    {
+     "course": "m",
+     "name": "Bhindi dopiaza (okra)",
+     "dish": null,
+     "group": null,
+     "price": 15.95
+    },
+    {
+     "course": "m",
+     "name": "Subzi kofta",
+     "dish": "Kebab and souvlaki",
+     "group": "Mediterranean and Middle Eastern",
+     "price": 15.95
+    },
+    {
+     "course": "m",
+     "name": "Paneer maharajah",
+     "dish": "Vegetarian or vegan main",
+     "group": "Vegetables and salad",
+     "price": 15.95
+    },
+    {
+     "course": "m",
+     "name": "Lazeez mirch paneer",
+     "dish": "Vegetarian or vegan main",
+     "group": "Vegetables and salad",
+     "price": 15.95
+    },
+    {
+     "course": "m",
+     "name": "Achari paneer",
+     "dish": "Vegetarian or vegan main",
+     "group": "Vegetables and salad",
+     "price": 15.95
+    },
+    {
+     "course": "d",
+     "name": "Netholi (fried anchovies)",
+     "dish": null,
+     "group": null,
+     "price": 7.95
+    },
+    {
+     "course": "d",
+     "name": "Poshto aloo",
+     "dish": null,
+     "group": null,
+     "price": 6.95
+    },
+    {
+     "course": "d",
+     "name": "Channa saag",
+     "dish": null,
+     "group": null,
+     "price": 7.95
+    },
+    {
+     "course": "d",
+     "name": "Laal pyazz (red onion salad)",
+     "dish": "House salad",
+     "group": "Vegetables and salad",
+     "price": 3.95
+    },
+    {
+     "course": "d",
+     "name": "Lachha salaad",
+     "dish": null,
+     "group": null,
+     "price": 4.95
+    },
+    {
+     "course": "d",
+     "name": "Pahadi raita",
+     "dish": null,
+     "group": null,
+     "price": 3.95
+    },
+    {
+     "course": "d",
+     "name": "Beetroot pachadi",
+     "dish": "Roasted carrots and veg",
+     "group": "Vegetables and salad",
+     "price": 4.95
+    },
+    {
+     "course": "d",
+     "name": "Chicken tikka salad",
+     "dish": "House salad",
+     "group": "Vegetables and salad",
+     "price": 8.95
+    },
+    {
+     "course": "d",
+     "name": "Mushroom rice",
+     "dish": null,
+     "group": null,
+     "price": 4.95
+    },
+    {
+     "course": "d",
+     "name": "Jeera chawal (cumin rice)",
+     "dish": null,
+     "group": null,
+     "price": 4.95
+    },
+    {
+     "course": "d",
+     "name": "Saadam (plain rice)",
+     "dish": null,
+     "group": null,
+     "price": 3.95
+    },
+    {
+     "course": "d",
+     "name": "Alphonso peshawari naan",
+     "dish": "Naan, roti and paratha",
+     "group": "Indian",
+     "price": 5.95
+    },
+    {
+     "course": "d",
+     "name": "Garlic cheese naan",
+     "dish": "Naan, roti and paratha",
+     "group": "Indian",
+     "price": 5.95
+    },
+    {
+     "course": "d",
+     "name": "Garlic coriander naan",
+     "dish": "Naan, roti and paratha",
+     "group": "Indian",
+     "price": 4.95
+    },
+    {
+     "course": "d",
+     "name": "Tandoori naan",
+     "dish": "Naan, roti and paratha",
+     "group": "Indian",
+     "price": 3.95
+    },
+    {
+     "course": "d",
+     "name": "Malabar paratha",
+     "dish": "Naan, roti and paratha",
+     "group": "Indian",
+     "price": 2.95
+    },
+    {
+     "course": "d",
+     "name": "Vegetable paratha",
+     "dish": "Naan, roti and paratha",
+     "group": "Indian",
+     "price": 2.95
+    },
+    {
+     "course": "d",
+     "name": "Tandoori roti",
+     "dish": "Naan, roti and paratha",
+     "group": "Indian",
+     "price": 2.75
     }
    ]
   },
@@ -20378,8 +22465,8 @@
     {
      "course": "s",
      "name": "Carrot and corn ribs",
-     "dish": "Ribs",
-     "group": "Pork"
+     "dish": null,
+     "group": null
     },
     {
      "course": "s",
@@ -20615,6 +22702,274 @@
      "dish": "House salad",
      "group": "Vegetables and salad",
      "price": 5.0
+    }
+   ]
+  },
+  {
+   "id": "leopardo-pizza-x",
+   "name": "Leopardo Pizza",
+   "city": "Glasgow",
+   "url": "https://leopardopizza.com/wp-content/uploads/Leopardo_Main_Menu_Jan25.pdf",
+   "date": "2026-12-08",
+   "dishes": [
+    {
+     "course": "s",
+     "name": "Buffalo mozzarella salad",
+     "dish": null,
+     "group": null,
+     "price": 6.0
+    },
+    {
+     "course": "s",
+     "name": "Burrata",
+     "dish": "Burrata and stracciatella",
+     "group": "Cheese",
+     "price": 7.5
+    },
+    {
+     "course": "s",
+     "name": "Fresh olives",
+     "dish": null,
+     "group": null,
+     "price": 4.0
+    },
+    {
+     "course": "s",
+     "name": "Antipasti salumi board",
+     "dish": "Charcuterie board",
+     "group": "Pâté and charcuterie",
+     "price": 9.5
+    },
+    {
+     "course": "s",
+     "name": "Bruschetta",
+     "dish": "Bruschetta",
+     "group": "Pasta and Italian",
+     "price": 7.0
+    },
+    {
+     "course": "s",
+     "name": "Mozzarella sticks",
+     "dish": "Mozzarella sticks",
+     "group": "Cheese",
+     "price": 6.5
+    },
+    {
+     "course": "d",
+     "name": "Garlic pizza bread",
+     "dish": "Sourdough and butter",
+     "group": "Bread",
+     "price": 4.5
+    },
+    {
+     "course": "d",
+     "name": "Chips",
+     "dish": "Chips and fries",
+     "group": "Potatoes and fries",
+     "price": 3.5
+    },
+    {
+     "course": "d",
+     "name": "Garlic and parmesan fries",
+     "dish": "Chips and fries",
+     "group": "Potatoes and fries",
+     "price": 5.5
+    },
+    {
+     "course": "d",
+     "name": "Truffle chips",
+     "dish": "Chips and fries",
+     "group": "Potatoes and fries",
+     "price": 5.5
+    },
+    {
+     "course": "d",
+     "name": "Rocket, parmesan and tomato salad",
+     "dish": "Tomatoes and Greek salad",
+     "group": "Mediterranean and Middle Eastern",
+     "price": 4.5
+    },
+    {
+     "course": "m",
+     "name": "Pizza Cheetah (vegan margherita)",
+     "dish": "Pizza",
+     "group": "Pizza",
+     "price": 9.9
+    },
+    {
+     "course": "m",
+     "name": "Pizza Marinara",
+     "dish": "Pizza",
+     "group": "Pizza",
+     "price": 8.4
+    },
+    {
+     "course": "m",
+     "name": "Pizza Def Leopardo (vegan pepperoni)",
+     "dish": "Pizza",
+     "group": "Pizza",
+     "price": 12.4
+    },
+    {
+     "course": "m",
+     "name": "Pizza Ortovega (vegan vegetable)",
+     "dish": "Pizza",
+     "group": "Pizza",
+     "price": 12.9
+    },
+    {
+     "course": "m",
+     "name": "Pizza Margherita",
+     "dish": "Pizza",
+     "group": "Pizza",
+     "price": 9.9
+    },
+    {
+     "course": "m",
+     "name": "Pizza Buffala Margherita DOP",
+     "dish": "Pizza",
+     "group": "Pizza",
+     "price": 12.4
+    },
+    {
+     "course": "m",
+     "name": "Pizza Pepperoni",
+     "dish": "Pizza",
+     "group": "Pizza",
+     "price": 12.4
+    },
+    {
+     "course": "m",
+     "name": "Pizza Double Pepperoni",
+     "dish": "Pizza",
+     "group": "Pizza",
+     "price": 13.9
+    },
+    {
+     "course": "m",
+     "name": "Pizza Arrabbiata (pepperoni, nduja, chilli)",
+     "dish": "Pizza",
+     "group": "Pizza",
+     "price": 13.9
+    },
+    {
+     "course": "m",
+     "name": "Pizza Italian Sausage Fest",
+     "dish": "Pizza",
+     "group": "Pizza",
+     "price": 12.9
+    },
+    {
+     "course": "m",
+     "name": "Pizza Ham and Mushroom",
+     "dish": "Pizza",
+     "group": "Pizza",
+     "price": 11.9
+    },
+    {
+     "course": "m",
+     "name": "Pizza Funghi",
+     "dish": "Pizza",
+     "group": "Pizza",
+     "price": 11.9
+    },
+    {
+     "course": "m",
+     "name": "Pizza Salami",
+     "dish": "Pizza",
+     "group": "Pizza",
+     "price": 12.4
+    },
+    {
+     "course": "m",
+     "name": "Pizza Leopardo da Vinci",
+     "dish": "Pizza",
+     "group": "Pizza",
+     "price": 15.4
+    },
+    {
+     "course": "m",
+     "name": "Pizza Parmarama (Parma ham, rocket)",
+     "dish": "Pizza",
+     "group": "Pizza",
+     "price": 13.4
+    },
+    {
+     "course": "m",
+     "name": "Pizza Ortolana (vegetable)",
+     "dish": "Pizza",
+     "group": "Pizza",
+     "price": 12.9
+    },
+    {
+     "course": "m",
+     "name": "Pizza Chicken Arrabbiata",
+     "dish": "Pizza",
+     "group": "Pizza",
+     "price": 13.9
+    },
+    {
+     "course": "m",
+     "name": "Pizza Godfather",
+     "dish": "Pizza",
+     "group": "Pizza",
+     "price": 14.9
+    },
+    {
+     "course": "m",
+     "name": "Pizza Spicy Leopollo (spiced chicken)",
+     "dish": "Pizza",
+     "group": "Pizza",
+     "price": 12.9
+    },
+    {
+     "course": "m",
+     "name": "Pizza BBQ Pollo Granturco (BBQ chicken, sweetcorn)",
+     "dish": "Pizza",
+     "group": "Pizza",
+     "price": 12.9
+    },
+    {
+     "course": "m",
+     "name": "Penne pomodoro",
+     "dish": "Pasta",
+     "group": "Pasta and Italian",
+     "price": 10.5
+    },
+    {
+     "course": "m",
+     "name": "Spaghetti polpette (meatballs)",
+     "dish": "Pasta",
+     "group": "Pasta and Italian",
+     "price": 12.9
+    },
+    {
+     "course": "m",
+     "name": "Chicken pesto Alfredo",
+     "dish": null,
+     "group": null,
+     "price": 13.9
+    },
+    {
+     "course": "m",
+     "name": "Fusilli pesto Genovese",
+     "dish": "Pasta",
+     "group": "Pasta and Italian",
+     "price": 12.5
+    },
+    {
+     "course": "m",
+     "name": "Gnocchi pizza bread bowl",
+     "dish": "Pasta",
+     "group": "Pasta and Italian",
+     "price": 12.9
+    },
+    {
+     "course": "m",
+     "name": "Spaghetti carbonara",
+     "dish": "Pasta",
+     "group": "Pasta and Italian",
+     "price": 12.5
     }
    ]
   },
@@ -21095,6 +23450,337 @@
      "dish": "House salad",
      "group": "Vegetables and salad",
      "price": 6.0
+    }
+   ]
+  },
+  {
+   "id": "loch-fyne-oyster-bar-glasgow",
+   "name": "Loch Fyne Oyster Bar",
+   "city": "Glasgow",
+   "url": "https://www.lochfyne.com/oyster-bar/menus",
+   "date": "2026-12-08",
+   "dishes": [
+    {
+     "course": "s",
+     "name": "Gordal olives",
+     "dish": null,
+     "group": null,
+     "price": 8.0
+    },
+    {
+     "course": "d",
+     "name": "Focaccia style bread basket",
+     "dish": "Focaccia",
+     "group": "Bread",
+     "price": 5.0
+    },
+    {
+     "course": "s",
+     "name": "Loch Fyne chowder",
+     "dish": "Soup",
+     "group": "Soup",
+     "price": 10.5
+    },
+    {
+     "course": "s",
+     "name": "Nduja flat bread, smoked mussels",
+     "dish": "Mussels and clams",
+     "group": "Shellfish and squid",
+     "price": 10.5
+    },
+    {
+     "course": "s",
+     "name": "Anchovy flat bread",
+     "dish": null,
+     "group": null,
+     "price": 10.0
+    },
+    {
+     "course": "s",
+     "name": "Hand dived scallop, black pudding",
+     "dish": "Scallops",
+     "group": "Shellfish and squid",
+     "price": 6.5
+    },
+    {
+     "course": "s",
+     "name": "Hand dived scallop and nduja sausage",
+     "dish": "Scallops",
+     "group": "Shellfish and squid",
+     "price": 6.5
+    },
+    {
+     "course": "s",
+     "name": "Padron peppers",
+     "dish": null,
+     "group": null,
+     "price": 8.0
+    },
+    {
+     "course": "s",
+     "name": "Bradan rost roll (hot smoked salmon)",
+     "dish": "Smoked salmon",
+     "group": "Fish",
+     "price": 9.0
+    },
+    {
+     "course": "s",
+     "name": "Kedgeree Scotch egg",
+     "dish": null,
+     "group": null,
+     "price": 9.0
+    },
+    {
+     "course": "s",
+     "name": "Venison croquette",
+     "dish": "Croquettes and croquetas",
+     "group": "Mediterranean and Middle Eastern",
+     "price": 7.0
+    },
+    {
+     "course": "s",
+     "name": "Smoked haddock and potato omelette",
+     "dish": null,
+     "group": null,
+     "price": 12.5
+    },
+    {
+     "course": "s",
+     "name": "Isle of Mull cheddar and potato omelette",
+     "dish": null,
+     "group": null,
+     "price": 12.5
+    },
+    {
+     "course": "s",
+     "name": "Classic smoked salmon",
+     "dish": "Smoked salmon",
+     "group": "Fish",
+     "price": 18.5
+    },
+    {
+     "course": "s",
+     "name": "Bradan rost (hot smoked salmon)",
+     "dish": "Smoked salmon",
+     "group": "Fish",
+     "price": 18.5
+    },
+    {
+     "course": "s",
+     "name": "Bradan orach (smoked salmon)",
+     "dish": "Smoked salmon",
+     "group": "Fish",
+     "price": 19.5
+    },
+    {
+     "course": "s",
+     "name": "Kinglas fillet (smoked salmon)",
+     "dish": "Smoked salmon",
+     "group": "Fish",
+     "price": 19.5
+    },
+    {
+     "course": "s",
+     "name": "Fresh oysters (6)",
+     "dish": "Oysters",
+     "group": "Shellfish and squid",
+     "price": 20.0
+    },
+    {
+     "course": "s",
+     "name": "Oysters Rockefeller (each)",
+     "dish": "Oysters",
+     "group": "Shellfish and squid",
+     "price": 4.5
+    },
+    {
+     "course": "s",
+     "name": "Crispy oysters (each)",
+     "dish": "Oysters",
+     "group": "Shellfish and squid",
+     "price": 4.5
+    },
+    {
+     "course": "s",
+     "name": "Orkney mussels",
+     "dish": "Mussels and clams",
+     "group": "Shellfish and squid",
+     "price": 14.0
+    },
+    {
+     "course": "s",
+     "name": "Langoustines, garlic butter",
+     "dish": "Prawns and langoustines",
+     "group": "Shellfish and squid",
+     "price": 14.0
+    },
+    {
+     "course": "s",
+     "name": "Deli platter",
+     "dish": null,
+     "group": null,
+     "price": 35.0
+    },
+    {
+     "course": "s",
+     "name": "Smoked salmon platter",
+     "dish": "Smoked salmon",
+     "group": "Fish",
+     "price": 26.0
+    },
+    {
+     "course": "s",
+     "name": "Shellfish platter",
+     "dish": null,
+     "group": null,
+     "price": 110.0
+    },
+    {
+     "course": "m",
+     "name": "Scallops",
+     "dish": "Scallops",
+     "group": "Shellfish and squid",
+     "price": 28.0
+    },
+    {
+     "course": "m",
+     "name": "Peterhead haddock and chips",
+     "dish": "Cod, hake and white fish",
+     "group": "Fish",
+     "price": 21.0
+    },
+    {
+     "course": "m",
+     "name": "Soft shell crab burger",
+     "dish": "Burger",
+     "group": "Burgers and fried food",
+     "price": 18.0
+    },
+    {
+     "course": "m",
+     "name": "Loch Fyne trout",
+     "dish": null,
+     "group": null,
+     "price": 30.0
+    },
+    {
+     "course": "m",
+     "name": "Surf and turf",
+     "dish": null,
+     "group": null,
+     "price": 27.0
+    },
+    {
+     "course": "m",
+     "name": "Chilli squid plancha",
+     "dish": null,
+     "group": null,
+     "price": 22.0
+    },
+    {
+     "course": "m",
+     "name": "Roasted coley",
+     "dish": "Cod, hake and white fish",
+     "group": "Fish",
+     "price": 21.0
+    },
+    {
+     "course": "m",
+     "name": "Venison haunch steak",
+     "dish": "Venison",
+     "group": "Game and duck",
+     "price": 23.0
+    },
+    {
+     "course": "m",
+     "name": "Braised lentils",
+     "dish": null,
+     "group": null,
+     "price": 19.0
+    },
+    {
+     "course": "m",
+     "name": "Roasted Tarbert lobster (whole)",
+     "dish": "Lobster",
+     "group": "Shellfish and squid",
+     "price": 55.0
+    },
+    {
+     "course": "d",
+     "name": "Hand cut chips and aioli",
+     "dish": "Chips and fries",
+     "group": "Potatoes and fries",
+     "price": 6.5
+    },
+    {
+     "course": "d",
+     "name": "Fries and aioli",
+     "dish": "Chips and fries",
+     "group": "Potatoes and fries",
+     "price": 6.5
+    },
+    {
+     "course": "d",
+     "name": "Seasonal vegetables",
+     "dish": null,
+     "group": null,
+     "price": 7.0
+    },
+    {
+     "course": "d",
+     "name": "Patatas bravas",
+     "dish": "Crispy potatoes",
+     "group": "Potatoes and fries",
+     "price": 7.0
+    },
+    {
+     "course": "d",
+     "name": "Caesar salad",
+     "dish": "Caesar salad",
+     "group": "Vegetables and salad",
+     "price": 7.0
+    },
+    {
+     "course": "d",
+     "name": "Rocket, pickles and cheddar salad",
+     "dish": "House salad",
+     "group": "Vegetables and salad",
+     "price": 7.0
+    },
+    {
+     "course": "p",
+     "name": "Sticky toffee pudding",
+     "dish": "Sticky toffee pudding",
+     "group": "Puddings",
+     "price": 9.0
+    },
+    {
+     "course": "p",
+     "name": "Chocolate brownie",
+     "dish": "Brownie",
+     "group": "Cakes and bakes",
+     "price": 9.0
+    },
+    {
+     "course": "p",
+     "name": "Baked cheesecake",
+     "dish": "Cheesecake",
+     "group": "Cheesecake",
+     "price": 9.0
+    },
+    {
+     "course": "p",
+     "name": "Ice cream (per scoop)",
+     "dish": "Ice cream, gelato and sorbet",
+     "group": "Ice cream and frozen",
+     "price": 2.5
+    },
+    {
+     "course": "p",
+     "name": "Deli cheese board",
+     "dish": "Cheese board",
+     "group": "Cheese",
+     "price": 9.0
     }
    ]
   },
@@ -21622,6 +24308,1038 @@
      "name": "Chilli 'n' salt fries",
      "dish": "Chips and fries",
      "group": "Potatoes and fries",
+     "price": 4.5
+    }
+   ]
+  },
+  {
+   "id": "mactassos-x",
+   "name": "MacTassos",
+   "city": "Glasgow",
+   "url": "https://mactassos.co.uk/menu",
+   "date": "2026-12-08",
+   "dishes": [
+    {
+     "course": "m",
+     "name": "Pork gyros wrap",
+     "dish": null,
+     "group": null,
+     "price": 7.9
+    },
+    {
+     "course": "m",
+     "name": "Chicken gyros wrap",
+     "dish": null,
+     "group": null,
+     "price": 7.9
+    },
+    {
+     "course": "m",
+     "name": "Mixed chicken and pork gyros wrap",
+     "dish": null,
+     "group": null,
+     "price": 7.9
+    },
+    {
+     "course": "m",
+     "name": "Halloumi gyros wrap",
+     "dish": null,
+     "group": null,
+     "price": 7.9
+    },
+    {
+     "course": "m",
+     "name": "Falafel gyros wrap",
+     "dish": "Tagine, Middle Eastern and Greek",
+     "group": "Mediterranean and Middle Eastern",
+     "price": 7.9
+    },
+    {
+     "course": "m",
+     "name": "Pork gyros plate",
+     "dish": null,
+     "group": null,
+     "price": 12.8
+    },
+    {
+     "course": "m",
+     "name": "Chicken gyros plate",
+     "dish": null,
+     "group": null,
+     "price": 12.8
+    },
+    {
+     "course": "m",
+     "name": "Mixed gyros plate",
+     "dish": null,
+     "group": null,
+     "price": 12.8
+    },
+    {
+     "course": "d",
+     "name": "Halloumi fries",
+     "dish": "Chips and fries",
+     "group": "Potatoes and fries",
+     "price": 4.9
+    },
+    {
+     "course": "d",
+     "name": "Chips",
+     "dish": "Chips and fries",
+     "group": "Potatoes and fries",
+     "price": 2.9
+    },
+    {
+     "course": "d",
+     "name": "Tzatziki",
+     "dish": null,
+     "group": null,
+     "price": 1.5
+    },
+    {
+     "course": "d",
+     "name": "Greek salad",
+     "dish": "Tomatoes and Greek salad",
+     "group": "Mediterranean and Middle Eastern",
+     "price": 4.9
+    },
+    {
+     "course": "p",
+     "name": "Baklava",
+     "dish": null,
+     "group": null,
+     "price": 3.9
+    }
+   ]
+  },
+  {
+   "id": "meat-joint-scottish-steakhouse-x",
+   "name": "Meat Joint Scottish Steakhouse",
+   "city": "Glasgow",
+   "url": "https://meatjointglasgow.com/wp-content/uploads/2016/12/mjALC2026-1.pdf",
+   "date": "2026-12-08",
+   "dishes": [
+    {
+     "course": "s",
+     "name": "Brie and beetroot",
+     "dish": "Baked camembert and brie",
+     "group": "Cheese",
+     "price": 9.5
+    },
+    {
+     "course": "s",
+     "name": "Barra scallops",
+     "dish": "Scallops",
+     "group": "Shellfish and squid",
+     "price": 16.0
+    },
+    {
+     "course": "s",
+     "name": "Haggis, neeps and tatties",
+     "dish": null,
+     "group": null,
+     "price": 10.5
+    },
+    {
+     "course": "s",
+     "name": "Scotch duck egg",
+     "dish": null,
+     "group": null,
+     "price": 12.5
+    },
+    {
+     "course": "s",
+     "name": "Chef's soup",
+     "dish": "Soup",
+     "group": "Soup",
+     "price": 7.5
+    },
+    {
+     "course": "m",
+     "name": "Tomahawk steak",
+     "dish": "Steak",
+     "group": "Steak and beef",
+     "price": 94.0
+    },
+    {
+     "course": "m",
+     "name": "Spiced cauliflower",
+     "dish": "Vegetarian or vegan main",
+     "group": "Vegetables and salad",
+     "price": 20.0
+    },
+    {
+     "course": "m",
+     "name": "Wild red venison",
+     "dish": "Venison",
+     "group": "Game and duck",
+     "price": 28.0
+    },
+    {
+     "course": "m",
+     "name": "Rack of Ayrshire lamb",
+     "dish": "Lamb",
+     "group": "Lamb",
+     "price": 28.0
+    },
+    {
+     "course": "m",
+     "name": "Peterhead haddock",
+     "dish": "Cod, hake and white fish",
+     "group": "Fish",
+     "price": 26.0
+    },
+    {
+     "course": "m",
+     "name": "Cote de boeuf",
+     "dish": null,
+     "group": null,
+     "price": 46.0
+    },
+    {
+     "course": "m",
+     "name": "Sirloin steak",
+     "dish": "Steak",
+     "group": "Steak and beef",
+     "price": 44.0
+    },
+    {
+     "course": "m",
+     "name": "Fillet steak",
+     "dish": "Steak",
+     "group": "Steak and beef",
+     "price": 44.0
+    },
+    {
+     "course": "m",
+     "name": "Chateaubriand",
+     "dish": "Steak",
+     "group": "Steak and beef",
+     "price": 88.0
+    },
+    {
+     "course": "d",
+     "name": "Skin-on sea salted chips",
+     "dish": "Chips and fries",
+     "group": "Potatoes and fries",
+     "price": 5.0
+    },
+    {
+     "course": "d",
+     "name": "Beer battered onion rings",
+     "dish": "Onion rings",
+     "group": "Burgers and fried food",
+     "price": 5.5
+    },
+    {
+     "course": "d",
+     "name": "Seasonal veg or house salad",
+     "dish": "House salad",
+     "group": "Vegetables and salad",
+     "price": 5.5
+    },
+    {
+     "course": "d",
+     "name": "Garlic and herb roasted potatoes",
+     "dish": "Potatoes, any style",
+     "group": "Potatoes and fries",
+     "price": 5.5
+    },
+    {
+     "course": "d",
+     "name": "Baked mac and cheese",
+     "dish": "Mac and cheese",
+     "group": "Pasta and Italian",
+     "price": 7.0
+    },
+    {
+     "course": "d",
+     "name": "King scallops over romesco",
+     "dish": null,
+     "group": null,
+     "price": 14.0
+    },
+    {
+     "course": "d",
+     "name": "Truffled parmesan chips",
+     "dish": "Chips and fries",
+     "group": "Potatoes and fries",
+     "price": 7.5
+    },
+    {
+     "course": "d",
+     "name": "Red wine jus",
+     "dish": null,
+     "group": null,
+     "price": 5.0
+    },
+    {
+     "course": "d",
+     "name": "Chimichurri",
+     "dish": "Steak sauces",
+     "group": "Steak and beef",
+     "price": 4.0
+    },
+    {
+     "course": "d",
+     "name": "Peppercorn sauce",
+     "dish": "Steak sauces",
+     "group": "Steak and beef",
+     "price": 4.0
+    },
+    {
+     "course": "d",
+     "name": "Truffled Diane sauce",
+     "dish": "Steak sauces",
+     "group": "Steak and beef",
+     "price": 5.0
+    },
+    {
+     "course": "d",
+     "name": "Garlic butter",
+     "dish": null,
+     "group": null,
+     "price": 4.0
+    }
+   ]
+  },
+  {
+   "id": "momo-hub-mother-nepal-x",
+   "name": "Momo Hub Mother Nepal",
+   "city": "Glasgow",
+   "url": "https://mothernepal.co.uk/menu/",
+   "date": "2026-12-08",
+   "dishes": [
+    {
+     "course": "s",
+     "name": "Soup of the day",
+     "dish": "Soup",
+     "group": "Soup",
+     "price": 5.95
+    },
+    {
+     "course": "s",
+     "name": "Poppadom",
+     "dish": null,
+     "group": null,
+     "price": 1.95
+    },
+    {
+     "course": "s",
+     "name": "Spicy roasted poppadom",
+     "dish": null,
+     "group": null,
+     "price": 2.95
+    },
+    {
+     "course": "d",
+     "name": "Chutney tray",
+     "dish": null,
+     "group": null,
+     "price": 4.95
+    },
+    {
+     "course": "s",
+     "name": "Vegetable combo platter for 2",
+     "dish": null,
+     "group": null,
+     "price": 13.95
+    },
+    {
+     "course": "s",
+     "name": "Aloo tareko (spiced fried potato)",
+     "dish": null,
+     "group": null,
+     "price": 6.95
+    },
+    {
+     "course": "s",
+     "name": "Mushroom pakora",
+     "dish": "Pakora, bhaji and samosa",
+     "group": "Indian",
+     "price": 6.95
+    },
+    {
+     "course": "s",
+     "name": "Vegetable pakora",
+     "dish": "Pakora, bhaji and samosa",
+     "group": "Indian",
+     "price": 5.95
+    },
+    {
+     "course": "s",
+     "name": "Onion bhaji",
+     "dish": "Pakora, bhaji and samosa",
+     "group": "Indian",
+     "price": 6.95
+    },
+    {
+     "course": "s",
+     "name": "Garlic mushroom",
+     "dish": "Mushrooms",
+     "group": "Vegetables and salad",
+     "price": 6.95
+    },
+    {
+     "course": "s",
+     "name": "Vegetable samosa",
+     "dish": "Pakora, bhaji and samosa",
+     "group": "Indian",
+     "price": 6.95
+    },
+    {
+     "course": "s",
+     "name": "Pero paneer (spicy paneer)",
+     "dish": null,
+     "group": null,
+     "price": 7.95
+    },
+    {
+     "course": "s",
+     "name": "Paneer shashlik",
+     "dish": null,
+     "group": null,
+     "price": 7.95
+    },
+    {
+     "course": "s",
+     "name": "Vegetable samosa chaat",
+     "dish": "Pakora, bhaji and samosa",
+     "group": "Indian",
+     "price": 7.95
+    },
+    {
+     "course": "s",
+     "name": "Gobi Manchurian (cauliflower)",
+     "dish": null,
+     "group": null,
+     "price": 7.45
+    },
+    {
+     "course": "s",
+     "name": "Malai soya chaap",
+     "dish": null,
+     "group": null,
+     "price": 7.5
+    },
+    {
+     "course": "s",
+     "name": "Chicken momo (5)",
+     "dish": null,
+     "group": null,
+     "price": 7.95
+    },
+    {
+     "course": "s",
+     "name": "Sweet chilli momo (5)",
+     "dish": null,
+     "group": null,
+     "price": 8.95
+    },
+    {
+     "course": "s",
+     "name": "Sizzler momo (5)",
+     "dish": null,
+     "group": null,
+     "price": 10.95
+    },
+    {
+     "course": "s",
+     "name": "Jhol momo (dumplings in soup) (5)",
+     "dish": "Soup",
+     "group": "Soup",
+     "price": 8.95
+    },
+    {
+     "course": "s",
+     "name": "Fried momo (5)",
+     "dish": null,
+     "group": null,
+     "price": 7.95
+    },
+    {
+     "course": "s",
+     "name": "Schezwan momo (5)",
+     "dish": null,
+     "group": null,
+     "price": 8.95
+    },
+    {
+     "course": "s",
+     "name": "Vegetable momo (5)",
+     "dish": null,
+     "group": null,
+     "price": 6.95
+    },
+    {
+     "course": "s",
+     "name": "Chicken pakora",
+     "dish": "Pakora, bhaji and samosa",
+     "group": "Indian",
+     "price": 7.95
+    },
+    {
+     "course": "s",
+     "name": "Mixed pakora",
+     "dish": "Pakora, bhaji and samosa",
+     "group": "Indian",
+     "price": 7.95
+    },
+    {
+     "course": "s",
+     "name": "Chicken tikka",
+     "dish": "Chaat and Indian street food",
+     "group": "Indian",
+     "price": 7.95
+    },
+    {
+     "course": "s",
+     "name": "Chicken 65",
+     "dish": "Chaat and Indian street food",
+     "group": "Indian",
+     "price": 7.95
+    },
+    {
+     "course": "s",
+     "name": "Chilli chicken",
+     "dish": null,
+     "group": null,
+     "price": 7.95
+    },
+    {
+     "course": "s",
+     "name": "Chicken sekuwa (grilled chicken skewers)",
+     "dish": null,
+     "group": null,
+     "price": 7.95
+    },
+    {
+     "course": "s",
+     "name": "Chicken lollipop",
+     "dish": null,
+     "group": null,
+     "price": 7.95
+    },
+    {
+     "course": "s",
+     "name": "Rasilo lamb kebab",
+     "dish": null,
+     "group": null,
+     "price": 7.95
+    },
+    {
+     "course": "s",
+     "name": "Lamb chhoila (spiced grilled lamb)",
+     "dish": null,
+     "group": null,
+     "price": 9.95
+    },
+    {
+     "course": "s",
+     "name": "Lamb chops",
+     "dish": null,
+     "group": null,
+     "price": 9.95
+    },
+    {
+     "course": "s",
+     "name": "Mixed grill platter for 2",
+     "dish": null,
+     "group": null,
+     "price": 17.95
+    },
+    {
+     "course": "s",
+     "name": "Fish pakora",
+     "dish": "Pakora, bhaji and samosa",
+     "group": "Indian",
+     "price": 7.95
+    },
+    {
+     "course": "s",
+     "name": "Chilli calamari",
+     "dish": "Squid and octopus",
+     "group": "Shellfish and squid",
+     "price": 8.95
+    },
+    {
+     "course": "s",
+     "name": "King prawn tempura",
+     "dish": "Prawns and langoustines",
+     "group": "Shellfish and squid",
+     "price": 9.95
+    },
+    {
+     "course": "s",
+     "name": "Salmon tikka",
+     "dish": "Chaat and Indian street food",
+     "group": "Indian",
+     "price": 9.95
+    },
+    {
+     "course": "s",
+     "name": "Chicken puree",
+     "dish": null,
+     "group": null,
+     "price": 7.95
+    },
+    {
+     "course": "m",
+     "name": "Chicken momo (10)",
+     "dish": null,
+     "group": null,
+     "price": 14.95
+    },
+    {
+     "course": "m",
+     "name": "Sweet chilli momo (10)",
+     "dish": null,
+     "group": null,
+     "price": 16.95
+    },
+    {
+     "course": "m",
+     "name": "Sizzler momo (10)",
+     "dish": null,
+     "group": null,
+     "price": 19.95
+    },
+    {
+     "course": "m",
+     "name": "Jhol momo (dumplings in soup) (10)",
+     "dish": null,
+     "group": null,
+     "price": 16.95
+    },
+    {
+     "course": "m",
+     "name": "Fried momo (10)",
+     "dish": null,
+     "group": null,
+     "price": 14.95
+    },
+    {
+     "course": "m",
+     "name": "Schezwan momo (10)",
+     "dish": null,
+     "group": null,
+     "price": 16.95
+    },
+    {
+     "course": "m",
+     "name": "Vegetable momo (10)",
+     "dish": "Vegetarian or vegan main",
+     "group": "Vegetables and salad",
+     "price": 12.95
+    },
+    {
+     "course": "m",
+     "name": "Bhojpuri chicken",
+     "dish": null,
+     "group": null,
+     "price": 15.95
+    },
+    {
+     "course": "m",
+     "name": "Nilgiri lamb curry",
+     "dish": "Curry",
+     "group": "Indian",
+     "price": 17.95
+    },
+    {
+     "course": "m",
+     "name": "Nepali chicken curry",
+     "dish": "Curry",
+     "group": "Indian",
+     "price": 15.95
+    },
+    {
+     "course": "m",
+     "name": "Khasi ko masu (Nepali goat curry)",
+     "dish": "Curry",
+     "group": "Indian",
+     "price": 17.95
+    },
+    {
+     "course": "m",
+     "name": "Sherpa curry",
+     "dish": "Curry",
+     "group": "Indian",
+     "price": 15.95
+    },
+    {
+     "course": "m",
+     "name": "Jire khursani (cumin and chilli curry)",
+     "dish": "Curry",
+     "group": "Indian",
+     "price": 15.95
+    },
+    {
+     "course": "m",
+     "name": "Chettinad curry",
+     "dish": "Curry",
+     "group": "Indian",
+     "price": 15.95
+    },
+    {
+     "course": "m",
+     "name": "Kathmandu chicken",
+     "dish": null,
+     "group": null,
+     "price": 17.95
+    },
+    {
+     "course": "m",
+     "name": "Gurkha rifle curry",
+     "dish": "Curry",
+     "group": "Indian",
+     "price": 17.95
+    },
+    {
+     "course": "m",
+     "name": "Railway lamb curry",
+     "dish": "Curry",
+     "group": "Indian",
+     "price": 17.95
+    },
+    {
+     "course": "m",
+     "name": "Lamb shank",
+     "dish": "Lamb",
+     "group": "Lamb",
+     "price": 19.95
+    },
+    {
+     "course": "m",
+     "name": "King prawn masala",
+     "dish": "Prawns and langoustines",
+     "group": "Shellfish and squid",
+     "price": 19.95
+    },
+    {
+     "course": "m",
+     "name": "Mixed seafood curry",
+     "dish": "Curry",
+     "group": "Indian",
+     "price": 18.95
+    },
+    {
+     "course": "m",
+     "name": "Jholilo machha (Nepali fish curry)",
+     "dish": "Curry",
+     "group": "Indian",
+     "price": 15.95
+    },
+    {
+     "course": "m",
+     "name": "Akabare kukhuro (chilli chicken curry)",
+     "dish": "Curry",
+     "group": "Indian",
+     "price": 17.95
+    },
+    {
+     "course": "m",
+     "name": "Tandoori chicken tikka",
+     "dish": null,
+     "group": null,
+     "price": 16.95
+    },
+    {
+     "course": "m",
+     "name": "Tandoori lamb chops",
+     "dish": "Lamb",
+     "group": "Lamb",
+     "price": 20.95
+    },
+    {
+     "course": "m",
+     "name": "Salmon tikka (main)",
+     "dish": null,
+     "group": null,
+     "price": 20.95
+    },
+    {
+     "course": "m",
+     "name": "Tandoori king prawn",
+     "dish": "Prawns and langoustines",
+     "group": "Shellfish and squid",
+     "price": 21.95
+    },
+    {
+     "course": "m",
+     "name": "Mixed grill",
+     "dish": null,
+     "group": null,
+     "price": 22.95
+    },
+    {
+     "course": "m",
+     "name": "Palak paneer",
+     "dish": "Vegetarian or vegan main",
+     "group": "Vegetables and salad",
+     "price": 12.95
+    },
+    {
+     "course": "m",
+     "name": "Butter paneer",
+     "dish": "Vegetarian or vegan main",
+     "group": "Vegetables and salad",
+     "price": 13.95
+    },
+    {
+     "course": "m",
+     "name": "Chicken tikka masala",
+     "dish": "Curry",
+     "group": "Indian",
+     "price": 15.5
+    },
+    {
+     "course": "m",
+     "name": "Butter chicken",
+     "dish": null,
+     "group": null,
+     "price": 15.5
+    },
+    {
+     "course": "m",
+     "name": "Chicken korma",
+     "dish": "Curry",
+     "group": "Indian",
+     "price": 15.5
+    },
+    {
+     "course": "m",
+     "name": "Lamb korma",
+     "dish": "Curry",
+     "group": "Indian",
+     "price": 16.5
+    },
+    {
+     "course": "m",
+     "name": "Keema mutter",
+     "dish": null,
+     "group": null,
+     "price": 17.95
+    },
+    {
+     "course": "m",
+     "name": "Chicken biryani",
+     "dish": "Curry",
+     "group": "Indian",
+     "price": 16.95
+    },
+    {
+     "course": "m",
+     "name": "Lamb biryani",
+     "dish": "Curry",
+     "group": "Indian",
+     "price": 18.95
+    },
+    {
+     "course": "m",
+     "name": "Vegetable biryani",
+     "dish": "Curry",
+     "group": "Indian",
+     "price": 13.95
+    },
+    {
+     "course": "m",
+     "name": "King prawn biryani",
+     "dish": "Prawns and langoustines",
+     "group": "Shellfish and squid",
+     "price": 19.95
+    },
+    {
+     "course": "m",
+     "name": "Chicken fried rice",
+     "dish": null,
+     "group": null
+    },
+    {
+     "course": "m",
+     "name": "Chicken noodles",
+     "dish": "Noodles and ramen",
+     "group": "Asian"
+    },
+    {
+     "course": "m",
+     "name": "Chicken Manchurian",
+     "dish": null,
+     "group": null
+    },
+    {
+     "course": "m",
+     "name": "Battered fish and chips",
+     "dish": "Fish and chips",
+     "group": "Fish",
+     "price": 15.95
+    },
+    {
+     "course": "m",
+     "name": "Scampi and chips",
+     "dish": null,
+     "group": null,
+     "price": 15.95
+    },
+    {
+     "course": "d",
+     "name": "Dal makhani (side)",
+     "dish": null,
+     "group": null,
+     "price": 8.95
+    },
+    {
+     "course": "d",
+     "name": "Tarka daal (side)",
+     "dish": null,
+     "group": null,
+     "price": 8.95
+    },
+    {
+     "course": "d",
+     "name": "Bombay aloo (side)",
+     "dish": null,
+     "group": null,
+     "price": 8.95
+    },
+    {
+     "course": "d",
+     "name": "Saag aloo (side)",
+     "dish": null,
+     "group": null,
+     "price": 8.95
+    },
+    {
+     "course": "d",
+     "name": "Bhindi masala (side)",
+     "dish": null,
+     "group": null,
+     "price": 8.95
+    },
+    {
+     "course": "d",
+     "name": "Steamed rice",
+     "dish": null,
+     "group": null,
+     "price": 3.95
+    },
+    {
+     "course": "d",
+     "name": "Pilau rice",
+     "dish": null,
+     "group": null,
+     "price": 4.45
+    },
+    {
+     "course": "d",
+     "name": "Coconut rice",
+     "dish": null,
+     "group": null,
+     "price": 5.95
+    },
+    {
+     "course": "d",
+     "name": "Plain naan",
+     "dish": "Naan, roti and paratha",
+     "group": "Indian",
+     "price": 3.5
+    },
+    {
+     "course": "d",
+     "name": "Garlic naan",
+     "dish": "Naan, roti and paratha",
+     "group": "Indian",
+     "price": 4.25
+    },
+    {
+     "course": "d",
+     "name": "Cheese naan",
+     "dish": "Naan, roti and paratha",
+     "group": "Indian",
+     "price": 5.95
+    },
+    {
+     "course": "d",
+     "name": "Peshwari naan",
+     "dish": "Naan, roti and paratha",
+     "group": "Indian",
+     "price": 5.95
+    },
+    {
+     "course": "d",
+     "name": "Keema naan",
+     "dish": "Naan, roti and paratha",
+     "group": "Indian",
+     "price": 5.95
+    },
+    {
+     "course": "d",
+     "name": "Lachha paratha",
+     "dish": "Naan, roti and paratha",
+     "group": "Indian",
+     "price": 3.95
+    },
+    {
+     "course": "d",
+     "name": "Chapatti",
+     "dish": null,
+     "group": null,
+     "price": 1.5
+    },
+    {
+     "course": "d",
+     "name": "Chips",
+     "dish": "Chips and fries",
+     "group": "Potatoes and fries",
+     "price": 3.95
+    },
+    {
+     "course": "d",
+     "name": "Masala chips",
+     "dish": "Chips and fries",
+     "group": "Potatoes and fries",
+     "price": 4.95
+    },
+    {
+     "course": "d",
+     "name": "Raita",
+     "dish": null,
+     "group": null,
+     "price": 3.95
+    },
+    {
+     "course": "p",
+     "name": "Sticky toffee pudding",
+     "dish": "Sticky toffee pudding",
+     "group": "Puddings",
+     "price": 5.5
+    },
+    {
+     "course": "p",
+     "name": "Cheesecake",
+     "dish": "Cheesecake",
+     "group": "Cheesecake",
+     "price": 5.95
+    },
+    {
+     "course": "p",
+     "name": "Gulab jamun with ice cream",
+     "dish": "Bingsu and other Asian desserts",
+     "group": "Asian",
+     "price": 4.95
+    },
+    {
+     "course": "p",
+     "name": "Mango and pista kulfi",
+     "dish": "Bingsu and other Asian desserts",
+     "group": "Asian",
+     "price": 4.5
+    },
+    {
+     "course": "p",
+     "name": "Chocolate gateau",
+     "dish": "Chocolate, any style",
+     "group": "Chocolate desserts",
      "price": 4.5
     }
    ]
@@ -22895,6 +26613,246 @@
      "dish": null,
      "group": null,
      "price": 5.0
+    }
+   ]
+  },
+  {
+   "id": "namak-mandi-x",
+   "name": "Namak Mandi",
+   "city": "Glasgow",
+   "url": "https://namakmandi.co.uk/menu/",
+   "date": "2026-12-08",
+   "dishes": [
+    {
+     "course": "s",
+     "name": "Peshawari chapli kebab",
+     "dish": null,
+     "group": null,
+     "price": 7.99
+    },
+    {
+     "course": "s",
+     "name": "Lamb chops (1/4kg)",
+     "dish": null,
+     "group": null,
+     "price": 16.49
+    },
+    {
+     "course": "s",
+     "name": "Lamb tikka (1/4kg)",
+     "dish": "Chaat and Indian street food",
+     "group": "Indian",
+     "price": 14.99
+    },
+    {
+     "course": "s",
+     "name": "Chicken tikka (1/4kg)",
+     "dish": "Chaat and Indian street food",
+     "group": "Indian",
+     "price": 9.99
+    },
+    {
+     "course": "s",
+     "name": "Chicken malai boti (1/4kg)",
+     "dish": null,
+     "group": null,
+     "price": 9.99
+    },
+    {
+     "course": "s",
+     "name": "Lamb ribs",
+     "dish": "Ribs",
+     "group": "Pork",
+     "price": 15.99
+    },
+    {
+     "course": "s",
+     "name": "Mixed tikka",
+     "dish": "Chaat and Indian street food",
+     "group": "Indian",
+     "price": 12.99
+    },
+    {
+     "course": "s",
+     "name": "Chicken wings (10)",
+     "dish": "Chicken wings",
+     "group": "Chicken",
+     "price": 9.99
+    },
+    {
+     "course": "s",
+     "name": "Lamb seekh kebab (3)",
+     "dish": null,
+     "group": null,
+     "price": 7.49
+    },
+    {
+     "course": "s",
+     "name": "Chicken seekh kebab (3)",
+     "dish": null,
+     "group": null,
+     "price": 7.49
+    },
+    {
+     "course": "m",
+     "name": "Mixed grill (medium)",
+     "dish": null,
+     "group": null,
+     "price": 21.99
+    },
+    {
+     "course": "m",
+     "name": "Seekh kebab wrap",
+     "dish": "Kebab and souvlaki",
+     "group": "Mediterranean and Middle Eastern",
+     "price": 6.49
+    },
+    {
+     "course": "m",
+     "name": "Chapli kebab wrap",
+     "dish": "Kebab and souvlaki",
+     "group": "Mediterranean and Middle Eastern",
+     "price": 10.49
+    },
+    {
+     "course": "m",
+     "name": "Chicken tikka wrap",
+     "dish": null,
+     "group": null,
+     "price": 11.49
+    },
+    {
+     "course": "m",
+     "name": "Namak Mandi lamb karahi (1/4kg)",
+     "dish": "Curry",
+     "group": "Indian",
+     "price": 18.99
+    },
+    {
+     "course": "m",
+     "name": "Charsi chicken karahi (1/4kg)",
+     "dish": "Curry",
+     "group": "Indian",
+     "price": 11.99
+    },
+    {
+     "course": "m",
+     "name": "Lamb seekh kebab karahi (1/4kg)",
+     "dish": "Curry",
+     "group": "Indian",
+     "price": 9.99
+    },
+    {
+     "course": "m",
+     "name": "Dumpukht (slow-cooked lamb)",
+     "dish": "Lamb",
+     "group": "Lamb",
+     "price": 16.99
+    },
+    {
+     "course": "m",
+     "name": "Classic platter (serves 2)",
+     "dish": null,
+     "group": null,
+     "price": 29.99
+    },
+    {
+     "course": "m",
+     "name": "Grand platter (serves 3-4)",
+     "dish": null,
+     "group": null,
+     "price": 59.99
+    },
+    {
+     "course": "m",
+     "name": "Whole sea bass",
+     "dish": "Cod, hake and white fish",
+     "group": "Fish",
+     "price": 16.99
+    },
+    {
+     "course": "m",
+     "name": "Lamb leg (serves 4-5)",
+     "dish": "Lamb",
+     "group": "Lamb",
+     "price": 89.99
+    },
+    {
+     "course": "m",
+     "name": "Tarka daal",
+     "dish": null,
+     "group": null,
+     "price": 7.99
+    },
+    {
+     "course": "m",
+     "name": "Chana masala",
+     "dish": "Curry",
+     "group": "Indian",
+     "price": 7.99
+    },
+    {
+     "course": "m",
+     "name": "Saag",
+     "dish": "Curry",
+     "group": "Indian",
+     "price": 7.99
+    },
+    {
+     "course": "m",
+     "name": "Lamb ribs pulao (medium)",
+     "dish": "Pulled pork and BBQ ribs",
+     "group": "Pork",
+     "price": 12.99
+    },
+    {
+     "course": "m",
+     "name": "Kabuli pulao (medium)",
+     "dish": null,
+     "group": null,
+     "price": 14.99
+    },
+    {
+     "course": "d",
+     "name": "Plain naan",
+     "dish": "Naan, roti and paratha",
+     "group": "Indian",
+     "price": 1.75
+    },
+    {
+     "course": "d",
+     "name": "Roti",
+     "dish": "Naan, roti and paratha",
+     "group": "Indian",
+     "price": 1.75
+    },
+    {
+     "course": "d",
+     "name": "Fries",
+     "dish": "Chips and fries",
+     "group": "Potatoes and fries",
+     "price": 2.99
+    },
+    {
+     "course": "d",
+     "name": "Kabuli rice (medium)",
+     "dish": null,
+     "group": null,
+     "price": 5.99
+    },
+    {
+     "course": "d",
+     "name": "Zeera rice (cumin rice)",
+     "dish": null,
+     "group": null,
+     "price": 4.99
+    },
+    {
+     "course": "p",
+     "name": "Firni (rice pudding)",
+     "dish": "Sponge and other cakes",
+     "group": "Cakes and bakes",
+     "price": 1.49
     }
    ]
   },
@@ -24739,6 +28697,285 @@
    ]
   },
   {
+   "id": "pepe-s-x",
+   "name": "Pepe's",
+   "city": "Glasgow",
+   "url": "https://pepes.co.uk/menu/",
+   "date": "2026-12-08",
+   "dishes": [
+    {
+     "course": "s",
+     "name": "Pepe's piri piri chicken wings",
+     "dish": "Chicken wings",
+     "group": "Chicken"
+    },
+    {
+     "course": "s",
+     "name": "Piri piri chicken tender strips",
+     "dish": null,
+     "group": null
+    },
+    {
+     "course": "s",
+     "name": "Mozzarella sticks",
+     "dish": "Mozzarella sticks",
+     "group": "Cheese"
+    },
+    {
+     "course": "s",
+     "name": "Chilli cheese nuggets",
+     "dish": null,
+     "group": null
+    },
+    {
+     "course": "s",
+     "name": "Chicken nuggets",
+     "dish": null,
+     "group": null
+    },
+    {
+     "course": "m",
+     "name": "Pepe's Original flame-grilled piri piri chicken",
+     "dish": null,
+     "group": null
+    },
+    {
+     "course": "m",
+     "name": "Chick'n'Rice (piri piri chicken strips and rice)",
+     "dish": null,
+     "group": null
+    },
+    {
+     "course": "m",
+     "name": "Fajita wrap",
+     "dish": "Burrito, fajitas and enchiladas",
+     "group": "Mexican and Latin"
+    },
+    {
+     "course": "m",
+     "name": "Hot and spicy quesadilla",
+     "dish": "Burrito, fajitas and enchiladas",
+     "group": "Mexican and Latin"
+    },
+    {
+     "course": "m",
+     "name": "BBQ quesadilla",
+     "dish": "Burrito, fajitas and enchiladas",
+     "group": "Mexican and Latin"
+    },
+    {
+     "course": "m",
+     "name": "BBQ wrap",
+     "dish": "Pulled pork and BBQ ribs",
+     "group": "Pork"
+    },
+    {
+     "course": "m",
+     "name": "Chicken and cheese quesadilla",
+     "dish": "Burrito, fajitas and enchiladas",
+     "group": "Mexican and Latin"
+    },
+    {
+     "course": "m",
+     "name": "Chicken burrito",
+     "dish": "Burrito, fajitas and enchiladas",
+     "group": "Mexican and Latin"
+    },
+    {
+     "course": "m",
+     "name": "Chicken XL (chicken breast bap)",
+     "dish": "Roast chicken",
+     "group": "Chicken"
+    },
+    {
+     "course": "m",
+     "name": "Chicken burger",
+     "dish": "Burger",
+     "group": "Burgers and fried food"
+    },
+    {
+     "course": "m",
+     "name": "Korean burger",
+     "dish": "Burger",
+     "group": "Burgers and fried food"
+    },
+    {
+     "course": "m",
+     "name": "Gourmet beef burger",
+     "dish": "Burger",
+     "group": "Burgers and fried food"
+    },
+    {
+     "course": "m",
+     "name": "Gourmet lamb burger",
+     "dish": "Burger",
+     "group": "Burgers and fried food"
+    },
+    {
+     "course": "m",
+     "name": "Texan beef burger",
+     "dish": "Burger",
+     "group": "Burgers and fried food"
+    },
+    {
+     "course": "m",
+     "name": "Texan lamb burger",
+     "dish": "Burger",
+     "group": "Burgers and fried food"
+    },
+    {
+     "course": "m",
+     "name": "Veggie burger",
+     "dish": "Burger",
+     "group": "Burgers and fried food"
+    },
+    {
+     "course": "m",
+     "name": "The Wrap",
+     "dish": null,
+     "group": null
+    },
+    {
+     "course": "m",
+     "name": "Prime pitta",
+     "dish": null,
+     "group": null
+    },
+    {
+     "course": "m",
+     "name": "Chicken tasca",
+     "dish": null,
+     "group": null
+    },
+    {
+     "course": "m",
+     "name": "Pepe's chicken box",
+     "dish": null,
+     "group": null
+    },
+    {
+     "course": "m",
+     "name": "Chicken nachos",
+     "dish": null,
+     "group": null
+    },
+    {
+     "course": "m",
+     "name": "Chicken salad",
+     "dish": null,
+     "group": null
+    },
+    {
+     "course": "m",
+     "name": "Feta salad",
+     "dish": null,
+     "group": null
+    },
+    {
+     "course": "m",
+     "name": "Paneer salad",
+     "dish": "Vegetarian or vegan main",
+     "group": "Vegetables and salad"
+    },
+    {
+     "course": "m",
+     "name": "Paneer nachos",
+     "dish": "Vegetarian or vegan main",
+     "group": "Vegetables and salad"
+    },
+    {
+     "course": "m",
+     "name": "Paneer wrap",
+     "dish": "Vegetarian or vegan main",
+     "group": "Vegetables and salad"
+    },
+    {
+     "course": "m",
+     "name": "Paneer burrito",
+     "dish": "Burrito, fajitas and enchiladas",
+     "group": "Mexican and Latin"
+    },
+    {
+     "course": "m",
+     "name": "Paneer rice",
+     "dish": "Vegetarian or vegan main",
+     "group": "Vegetables and salad"
+    },
+    {
+     "course": "d",
+     "name": "Loaded fries",
+     "dish": "Chips and fries",
+     "group": "Potatoes and fries"
+    },
+    {
+     "course": "d",
+     "name": "Chicken loaded fries",
+     "dish": "Chips and fries",
+     "group": "Potatoes and fries"
+    },
+    {
+     "course": "d",
+     "name": "Paneer loaded fries",
+     "dish": "Chips and fries",
+     "group": "Potatoes and fries"
+    },
+    {
+     "course": "d",
+     "name": "Pepe's fries",
+     "dish": "Chips and fries",
+     "group": "Potatoes and fries"
+    },
+    {
+     "course": "d",
+     "name": "Pepe's wedges",
+     "dish": null,
+     "group": null
+    },
+    {
+     "course": "d",
+     "name": "Spicy rice",
+     "dish": null,
+     "group": null
+    },
+    {
+     "course": "d",
+     "name": "Side salad",
+     "dish": "House salad",
+     "group": "Vegetables and salad"
+    },
+    {
+     "course": "d",
+     "name": "Steamed mixed veg",
+     "dish": null,
+     "group": null
+    },
+    {
+     "course": "d",
+     "name": "Corn on the cob",
+     "dish": "Corn ribs and elote",
+     "group": "Mexican and Latin"
+    },
+    {
+     "course": "d",
+     "name": "Crispy onion rings",
+     "dish": "Onion rings",
+     "group": "Burgers and fried food"
+    },
+    {
+     "course": "p",
+     "name": "Pepe's cakes",
+     "dish": "Sponge and other cakes",
+     "group": "Cakes and bakes"
+    },
+    {
+     "course": "p",
+     "name": "Ben & Jerry's ice cream",
+     "dish": "Ice cream, gelato and sorbet",
+     "group": "Ice cream and frozen"
+    }
+   ]
+  },
+  {
    "id": "raja-rani-restaurant-x",
    "name": "Raja Rani Restaurant",
    "city": "Glasgow",
@@ -25038,8 +29275,8 @@
     {
      "course": "s",
      "name": "Corn ribs, habanero mayo",
-     "dish": "Ribs",
-     "group": "Pork",
+     "dish": null,
+     "group": null,
      "price": 6.75
     },
     {
@@ -25314,6 +29551,1396 @@
      "dish": "Ice cream, gelato and sorbet",
      "group": "Ice cream and frozen",
      "price": 4.0
+    }
+   ]
+  },
+  {
+   "id": "rickshaw-co-x",
+   "name": "Rickshaw & Co",
+   "city": "Glasgow",
+   "url": "https://rickshawandco.com/menus/main-menu.pdf",
+   "date": "2026-12-08",
+   "dishes": [
+    {
+     "course": "s",
+     "name": "Grilled bhutta (grilled corn ribs)",
+     "dish": null,
+     "group": null,
+     "price": 4.75
+    },
+    {
+     "course": "s",
+     "name": "Paneer shashlik tikka",
+     "dish": "Chaat and Indian street food",
+     "group": "Indian",
+     "price": 7.25
+    },
+    {
+     "course": "s",
+     "name": "Tandoori broccoli",
+     "dish": null,
+     "group": null,
+     "price": 6.5
+    },
+    {
+     "course": "s",
+     "name": "Garlic chicken tikka",
+     "dish": "Chaat and Indian street food",
+     "group": "Indian",
+     "price": 7.5
+    },
+    {
+     "course": "s",
+     "name": "Aachari lamb chops (2)",
+     "dish": null,
+     "group": null,
+     "price": 8.95
+    },
+    {
+     "course": "s",
+     "name": "Vada pav (potato dumpling bun)",
+     "dish": "Dumplings and dim sum",
+     "group": "Asian",
+     "price": 5.25
+    },
+    {
+     "course": "s",
+     "name": "Pav bhaji (vegetable curry with bread)",
+     "dish": "Pakora, bhaji and samosa",
+     "group": "Indian",
+     "price": 5.25
+    },
+    {
+     "course": "s",
+     "name": "Samosa",
+     "dish": "Pakora, bhaji and samosa",
+     "group": "Indian",
+     "price": 4.95
+    },
+    {
+     "course": "s",
+     "name": "Keema pav (spiced mince with bread)",
+     "dish": null,
+     "group": null,
+     "price": 5.75
+    },
+    {
+     "course": "s",
+     "name": "Beetroot chole bhature (puri with chickpeas)",
+     "dish": null,
+     "group": null,
+     "price": 5.5
+    },
+    {
+     "course": "s",
+     "name": "Chilli wings",
+     "dish": "Chicken wings",
+     "group": "Chicken",
+     "price": 5.75
+    },
+    {
+     "course": "s",
+     "name": "Papdi chaat (street snack)",
+     "dish": "Chaat and Indian street food",
+     "group": "Indian",
+     "price": 5.25
+    },
+    {
+     "course": "s",
+     "name": "Bhel puri (puffed rice snack)",
+     "dish": null,
+     "group": null,
+     "price": 4.95
+    },
+    {
+     "course": "s",
+     "name": "Golgappa (puri with tamarind water)",
+     "dish": null,
+     "group": null,
+     "price": 5.25
+    },
+    {
+     "course": "s",
+     "name": "Vegetable pakora",
+     "dish": "Pakora, bhaji and samosa",
+     "group": "Indian",
+     "price": 4.95
+    },
+    {
+     "course": "s",
+     "name": "Chicken pakora",
+     "dish": "Pakora, bhaji and samosa",
+     "group": "Indian",
+     "price": 5.5
+    },
+    {
+     "course": "s",
+     "name": "Fish pakora",
+     "dish": "Pakora, bhaji and samosa",
+     "group": "Indian",
+     "price": 5.95
+    },
+    {
+     "course": "s",
+     "name": "Okra fries",
+     "dish": null,
+     "group": null,
+     "price": 5.95
+    },
+    {
+     "course": "s",
+     "name": "Chilli chicken",
+     "dish": null,
+     "group": null,
+     "price": 5.25
+    },
+    {
+     "course": "s",
+     "name": "Chilli paneer",
+     "dish": null,
+     "group": null,
+     "price": 5.25
+    },
+    {
+     "course": "s",
+     "name": "Prawn koliwada (crispy prawns)",
+     "dish": "Prawns and langoustines",
+     "group": "Shellfish and squid",
+     "price": 6.5
+    },
+    {
+     "course": "m",
+     "name": "Tandoori salmon",
+     "dish": null,
+     "group": null,
+     "price": 10.5
+    },
+    {
+     "course": "m",
+     "name": "Tandoori jumbo prawns (2)",
+     "dish": "Prawns and langoustines",
+     "group": "Shellfish and squid",
+     "price": 9.5
+    },
+    {
+     "course": "m",
+     "name": "Lamb handi",
+     "dish": "Lamb",
+     "group": "Lamb",
+     "price": 8.75
+    },
+    {
+     "course": "m",
+     "name": "Delhi style chicken curry",
+     "dish": "Curry",
+     "group": "Indian",
+     "price": 7.95
+    },
+    {
+     "course": "m",
+     "name": "Old school malaidar (spinach curry)",
+     "dish": "Curry",
+     "group": "Indian",
+     "price": 7.95
+    },
+    {
+     "course": "m",
+     "name": "Chicken korma",
+     "dish": "Curry",
+     "group": "Indian",
+     "price": 7.95
+    },
+    {
+     "course": "m",
+     "name": "Bengali king prawn curry",
+     "dish": "Prawns and langoustines",
+     "group": "Shellfish and squid",
+     "price": 10.95
+    },
+    {
+     "course": "m",
+     "name": "Goan king prawn curry",
+     "dish": "Prawns and langoustines",
+     "group": "Shellfish and squid",
+     "price": 10.95
+    },
+    {
+     "course": "m",
+     "name": "Vegetable dum biryani",
+     "dish": "Curry",
+     "group": "Indian",
+     "price": 9.5
+    },
+    {
+     "course": "m",
+     "name": "Matar paneer (peas and cottage cheese)",
+     "dish": "Vegetarian or vegan main",
+     "group": "Vegetables and salad",
+     "price": 7.95
+    },
+    {
+     "course": "m",
+     "name": "Chana masala",
+     "dish": "Curry",
+     "group": "Indian",
+     "price": 7.5
+    },
+    {
+     "course": "m",
+     "name": "House special black daal",
+     "dish": null,
+     "group": null,
+     "price": 7.5
+    },
+    {
+     "course": "m",
+     "name": "Tadka daal",
+     "dish": null,
+     "group": null,
+     "price": 7.5
+    },
+    {
+     "course": "m",
+     "name": "Bombay aloo",
+     "dish": null,
+     "group": null,
+     "price": 7.5
+    },
+    {
+     "course": "m",
+     "name": "Cauliflower dhansak",
+     "dish": "Vegetarian or vegan main",
+     "group": "Vegetables and salad",
+     "price": 7.5
+    },
+    {
+     "course": "m",
+     "name": "Mixed veg kadai",
+     "dish": null,
+     "group": null,
+     "price": 7.5
+    },
+    {
+     "course": "m",
+     "name": "Okra masala",
+     "dish": "Curry",
+     "group": "Indian",
+     "price": 7.95
+    },
+    {
+     "course": "m",
+     "name": "Chicken tikka roll (wrap)",
+     "dish": null,
+     "group": null,
+     "price": 8.25
+    },
+    {
+     "course": "m",
+     "name": "Lamb lajawab (slow-cooked lamb)",
+     "dish": "Lamb",
+     "group": "Lamb",
+     "price": 9.5
+    },
+    {
+     "course": "m",
+     "name": "Chatpata chicken",
+     "dish": null,
+     "group": null,
+     "price": 9.25
+    },
+    {
+     "course": "m",
+     "name": "Indian green curry (chicken)",
+     "dish": "Thai curry",
+     "group": "Asian",
+     "price": 8.75
+    },
+    {
+     "course": "m",
+     "name": "Paneer makhani",
+     "dish": "Vegetarian or vegan main",
+     "group": "Vegetables and salad",
+     "price": 9.5
+    },
+    {
+     "course": "m",
+     "name": "Bomb butter chicken",
+     "dish": null,
+     "group": null,
+     "price": 10.5
+    },
+    {
+     "course": "d",
+     "name": "House quinoa salad",
+     "dish": "House salad",
+     "group": "Vegetables and salad",
+     "price": 4.75
+    },
+    {
+     "course": "d",
+     "name": "Kachumber salad",
+     "dish": "House salad",
+     "group": "Vegetables and salad",
+     "price": 4.75
+    },
+    {
+     "course": "d",
+     "name": "Chickpea salad",
+     "dish": "House salad",
+     "group": "Vegetables and salad",
+     "price": 4.75
+    },
+    {
+     "course": "d",
+     "name": "Classic naan",
+     "dish": "Naan, roti and paratha",
+     "group": "Indian",
+     "price": 2.95
+    },
+    {
+     "course": "d",
+     "name": "Garlic naan",
+     "dish": "Naan, roti and paratha",
+     "group": "Indian",
+     "price": 3.5
+    },
+    {
+     "course": "d",
+     "name": "Roghani naan (coconut, cherries, sultanas)",
+     "dish": "Naan, roti and paratha",
+     "group": "Indian",
+     "price": 4.25
+    },
+    {
+     "course": "d",
+     "name": "Tandoori roti",
+     "dish": "Naan, roti and paratha",
+     "group": "Indian",
+     "price": 2.25
+    },
+    {
+     "course": "d",
+     "name": "Chapati",
+     "dish": "Naan, roti and paratha",
+     "group": "Indian",
+     "price": 1.75
+    },
+    {
+     "course": "d",
+     "name": "Paratha",
+     "dish": "Naan, roti and paratha",
+     "group": "Indian",
+     "price": 3.25
+    },
+    {
+     "course": "d",
+     "name": "Methi paratha (fenugreek bread)",
+     "dish": "Naan, roti and paratha",
+     "group": "Indian",
+     "price": 3.5
+    },
+    {
+     "course": "d",
+     "name": "Steamed basmati rice",
+     "dish": null,
+     "group": null,
+     "price": 2.95
+    },
+    {
+     "course": "d",
+     "name": "Pilau rice",
+     "dish": null,
+     "group": null,
+     "price": 3.25
+    },
+    {
+     "course": "d",
+     "name": "Coconut rice",
+     "dish": null,
+     "group": null,
+     "price": 3.5
+    },
+    {
+     "course": "d",
+     "name": "Lemon rice",
+     "dish": null,
+     "group": null,
+     "price": 3.5
+    },
+    {
+     "course": "d",
+     "name": "Papadam and onion platter",
+     "dish": null,
+     "group": null,
+     "price": 3.5
+    },
+    {
+     "course": "d",
+     "name": "Chips",
+     "dish": "Chips and fries",
+     "group": "Potatoes and fries",
+     "price": 2.5
+    }
+   ]
+  },
+  {
+   "id": "riva-x",
+   "name": "Riva",
+   "city": "Glasgow",
+   "url": "https://www.rivarestaurants.com/riva/menus.html",
+   "date": "2026-12-08",
+   "dishes": [
+    {
+     "course": "s",
+     "name": "Zuppa del giorno (soup of the day)",
+     "dish": "Soup",
+     "group": "Soup",
+     "price": 8.0
+    },
+    {
+     "course": "s",
+     "name": "Minestrone",
+     "dish": "Soup",
+     "group": "Soup",
+     "price": 8.0
+    },
+    {
+     "course": "s",
+     "name": "Mozzarella e haggis fritti (fried mozzarella and haggis)",
+     "dish": null,
+     "group": null,
+     "price": 9.5
+    },
+    {
+     "course": "s",
+     "name": "Bruschetta pomodoro",
+     "dish": "Bruschetta",
+     "group": "Pasta and Italian",
+     "price": 8.5
+    },
+    {
+     "course": "s",
+     "name": "Pâté della casa (chicken liver pâté)",
+     "dish": "Pâté and parfait",
+     "group": "Pâté and charcuterie",
+     "price": 9.0
+    },
+    {
+     "course": "s",
+     "name": "Vitello tonnato (veal in tuna sauce)",
+     "dish": null,
+     "group": null,
+     "price": 9.5
+    },
+    {
+     "course": "s",
+     "name": "Involtini di Parma (goat's cheese in Parma ham)",
+     "dish": null,
+     "group": null,
+     "price": 9.5
+    },
+    {
+     "course": "s",
+     "name": "Carpaccio di bresaola (cured beef, burrata)",
+     "dish": "Steak tartare and carpaccio",
+     "group": "Steak and beef",
+     "price": 12.45
+    },
+    {
+     "course": "s",
+     "name": "Cozze (mussels) starter",
+     "dish": "Mussels and clams",
+     "group": "Shellfish and squid",
+     "price": 13.45
+    },
+    {
+     "course": "s",
+     "name": "Gamberoni (king prawns, garlic chilli oil)",
+     "dish": "Prawns and langoustines",
+     "group": "Shellfish and squid",
+     "price": 14.95
+    },
+    {
+     "course": "s",
+     "name": "Arancini",
+     "dish": "Arancini",
+     "group": "Pasta and Italian",
+     "price": 6.0
+    },
+    {
+     "course": "s",
+     "name": "Polpette (meatballs)",
+     "dish": null,
+     "group": null,
+     "price": 6.0
+    },
+    {
+     "course": "s",
+     "name": "Funghi fritti (fried mushrooms)",
+     "dish": "Mushrooms",
+     "group": "Vegetables and salad",
+     "price": 6.0
+    },
+    {
+     "course": "s",
+     "name": "Olive ascolane (stuffed fried olives)",
+     "dish": null,
+     "group": null,
+     "price": 6.0
+    },
+    {
+     "course": "s",
+     "name": "Prawns piccante",
+     "dish": "Prawns and langoustines",
+     "group": "Shellfish and squid",
+     "price": 6.0
+    },
+    {
+     "course": "m",
+     "name": "Lasagne",
+     "dish": "Pasta",
+     "group": "Pasta and Italian",
+     "price": 16.5
+    },
+    {
+     "course": "m",
+     "name": "Penne arrabbiata",
+     "dish": "Pasta",
+     "group": "Pasta and Italian",
+     "price": 13.95
+    },
+    {
+     "course": "m",
+     "name": "Tagliatelle bolognese",
+     "dish": "Pasta",
+     "group": "Pasta and Italian",
+     "price": 16.5
+    },
+    {
+     "course": "m",
+     "name": "Spaghetti carbonara",
+     "dish": "Pasta",
+     "group": "Pasta and Italian",
+     "price": 15.95
+    },
+    {
+     "course": "m",
+     "name": "Penne Indianapoli (chicken, mushroom, curry cream)",
+     "dish": "Pasta",
+     "group": "Pasta and Italian",
+     "price": 17.45
+    },
+    {
+     "course": "m",
+     "name": "Penne Tropea (spicy sausage)",
+     "dish": "Pasta",
+     "group": "Pasta and Italian",
+     "price": 16.45
+    },
+    {
+     "course": "m",
+     "name": "Pasta alla Sorrentina (prawns, burrata)",
+     "dish": "Pasta",
+     "group": "Pasta and Italian",
+     "price": 21.0
+    },
+    {
+     "course": "m",
+     "name": "Spaghetti al pistacchio (smoked salmon, pistachio)",
+     "dish": "Pasta",
+     "group": "Pasta and Italian",
+     "price": 20.95
+    },
+    {
+     "course": "m",
+     "name": "Tagliatelle manzo (beef, mushroom cream)",
+     "dish": "Pasta",
+     "group": "Pasta and Italian",
+     "price": 19.95
+    },
+    {
+     "course": "m",
+     "name": "Linguine ai gamberoni (tiger prawns, cajun cream)",
+     "dish": "Pasta",
+     "group": "Pasta and Italian",
+     "price": 22.0
+    },
+    {
+     "course": "m",
+     "name": "Linguine marinara (seafood)",
+     "dish": "Pasta",
+     "group": "Pasta and Italian",
+     "price": 22.0
+    },
+    {
+     "course": "m",
+     "name": "Ravioli vodka",
+     "dish": "Pasta",
+     "group": "Pasta and Italian",
+     "price": 17.45
+    },
+    {
+     "course": "m",
+     "name": "Ravioli salsiccia (sausage)",
+     "dish": "Pasta",
+     "group": "Pasta and Italian",
+     "price": 17.45
+    },
+    {
+     "course": "m",
+     "name": "Risotto zucchine e pancetta",
+     "dish": null,
+     "group": null,
+     "price": 16.95
+    },
+    {
+     "course": "m",
+     "name": "Risotto Indianapoli (chicken, mushroom)",
+     "dish": "Vegetarian or vegan main",
+     "group": "Vegetables and salad",
+     "price": 16.95
+    },
+    {
+     "course": "m",
+     "name": "Pizza Margherita",
+     "dish": "Pizza",
+     "group": "Pizza",
+     "price": 15.95
+    },
+    {
+     "course": "m",
+     "name": "Pizza Pepperoni",
+     "dish": "Pizza",
+     "group": "Pizza",
+     "price": 17.95
+    },
+    {
+     "course": "m",
+     "name": "Pizza alla Diavola (spicy salami, burrata)",
+     "dish": "Pizza",
+     "group": "Pizza",
+     "price": 18.95
+    },
+    {
+     "course": "m",
+     "name": "Pizza Prosciutto e funghi",
+     "dish": "Pizza",
+     "group": "Pizza",
+     "price": 18.95
+    },
+    {
+     "course": "m",
+     "name": "Pizza Ortolana (vegetable)",
+     "dish": "Pizza",
+     "group": "Pizza",
+     "price": 17.95
+    },
+    {
+     "course": "m",
+     "name": "Pizza Capra (goat's cheese, onion)",
+     "dish": "Pizza",
+     "group": "Pizza",
+     "price": 17.95
+    },
+    {
+     "course": "m",
+     "name": "Pizza Calabrese (sausage, pancetta, truffle)",
+     "dish": "Pizza",
+     "group": "Pizza",
+     "price": 21.0
+    },
+    {
+     "course": "m",
+     "name": "Pizza Toscana (sausage, chilli)",
+     "dish": "Pizza",
+     "group": "Pizza",
+     "price": 18.95
+    },
+    {
+     "course": "m",
+     "name": "Pizza Scozzese (haggis, chicken)",
+     "dish": "Pizza",
+     "group": "Pizza",
+     "price": 21.45
+    },
+    {
+     "course": "m",
+     "name": "Pizza Parma (Parma ham, rocket)",
+     "dish": "Pizza",
+     "group": "Pizza",
+     "price": 21.0
+    },
+    {
+     "course": "m",
+     "name": "Pizza Carne (mixed meats)",
+     "dish": "Pizza",
+     "group": "Pizza",
+     "price": 22.45
+    },
+    {
+     "course": "m",
+     "name": "Pizza Piccante (nduja)",
+     "dish": "Pizza",
+     "group": "Pizza",
+     "price": 21.95
+    },
+    {
+     "course": "m",
+     "name": "Filetto alla griglia (fillet steak 10oz)",
+     "dish": "Steak",
+     "group": "Steak and beef",
+     "price": 42.0
+    },
+    {
+     "course": "m",
+     "name": "Entrecote alla griglia (sirloin steak 10oz)",
+     "dish": "Steak",
+     "group": "Steak and beef",
+     "price": 35.0
+    },
+    {
+     "course": "m",
+     "name": "Vitello Milanese (breaded veal)",
+     "dish": "Chicken parmigiana and schnitzel",
+     "group": "Chicken",
+     "price": 29.95
+    },
+    {
+     "course": "m",
+     "name": "Vitello Marsala (veal, Marsala sauce)",
+     "dish": null,
+     "group": null,
+     "price": 29.95
+    },
+    {
+     "course": "m",
+     "name": "Vitello alla griglia (grilled veal)",
+     "dish": null,
+     "group": null,
+     "price": 28.95
+    },
+    {
+     "course": "m",
+     "name": "Pollo haggis (chicken topped with haggis)",
+     "dish": null,
+     "group": null,
+     "price": 28.95
+    },
+    {
+     "course": "m",
+     "name": "Pollo Milanese (breaded chicken)",
+     "dish": "Chicken parmigiana and schnitzel",
+     "group": "Chicken",
+     "price": 24.95
+    },
+    {
+     "course": "m",
+     "name": "Pollo nduja e pomodoro",
+     "dish": null,
+     "group": null,
+     "price": 24.95
+    },
+    {
+     "course": "m",
+     "name": "Branzino alla griglia (grilled sea bass)",
+     "dish": "Cod, hake and white fish",
+     "group": "Fish",
+     "price": 28.45
+    },
+    {
+     "course": "m",
+     "name": "Cozze (mussels) main",
+     "dish": null,
+     "group": null,
+     "price": 20.95
+    },
+    {
+     "course": "m",
+     "name": "Grigliata di capesante e gamberoni (scallops and prawns)",
+     "dish": "Scallops",
+     "group": "Shellfish and squid",
+     "price": 34.0
+    },
+    {
+     "course": "m",
+     "name": "Involtini di sogliola (rolled sole, scallops)",
+     "dish": "Scallops",
+     "group": "Shellfish and squid",
+     "price": 34.0
+    },
+    {
+     "course": "m",
+     "name": "Sogliola alla griglia (grilled sole, caper butter)",
+     "dish": "Cod, hake and white fish",
+     "group": "Fish",
+     "price": 29.95
+    },
+    {
+     "course": "m",
+     "name": "Pollo e capra salad (chicken, goat's cheese)",
+     "dish": null,
+     "group": null,
+     "price": 21.95
+    },
+    {
+     "course": "m",
+     "name": "Manzo salad (beef, ham, burrata)",
+     "dish": null,
+     "group": null,
+     "price": 22.95
+    },
+    {
+     "course": "d",
+     "name": "Mixed salad",
+     "dish": "House salad",
+     "group": "Vegetables and salad",
+     "price": 5.95
+    },
+    {
+     "course": "d",
+     "name": "Tomato and onion salad",
+     "dish": "Tomatoes and Greek salad",
+     "group": "Mediterranean and Middle Eastern",
+     "price": 5.95
+    },
+    {
+     "course": "d",
+     "name": "Rocket and parmesan salad",
+     "dish": "House salad",
+     "group": "Vegetables and salad",
+     "price": 5.95
+    },
+    {
+     "course": "d",
+     "name": "Onion rings",
+     "dish": "Onion rings",
+     "group": "Burgers and fried food",
+     "price": 5.95
+    },
+    {
+     "course": "d",
+     "name": "Burrata, cherry tomatoes and pesto",
+     "dish": "Tomatoes and Greek salad",
+     "group": "Mediterranean and Middle Eastern",
+     "price": 6.95
+    },
+    {
+     "course": "d",
+     "name": "Skinny fries",
+     "dish": "Chips and fries",
+     "group": "Potatoes and fries",
+     "price": 5.95
+    },
+    {
+     "course": "d",
+     "name": "Parmesan, black pepper and truffle oil fries",
+     "dish": "Chips and fries",
+     "group": "Potatoes and fries",
+     "price": 6.0
+    },
+    {
+     "course": "d",
+     "name": "Curry and garlic seasoned fries",
+     "dish": "Chips and fries",
+     "group": "Potatoes and fries",
+     "price": 6.0
+    },
+    {
+     "course": "d",
+     "name": "Salt and chilli fries",
+     "dish": "Chips and fries",
+     "group": "Potatoes and fries",
+     "price": 6.0
+    },
+    {
+     "course": "d",
+     "name": "Garlic bread",
+     "dish": "Garlic bread",
+     "group": "Bread",
+     "price": 6.0
+    },
+    {
+     "course": "d",
+     "name": "Garlic bread with cheese",
+     "dish": "Garlic bread",
+     "group": "Bread",
+     "price": 6.5
+    },
+    {
+     "course": "d",
+     "name": "Seasonal vegetables",
+     "dish": null,
+     "group": null,
+     "price": 5.95
+    },
+    {
+     "course": "d",
+     "name": "Italian bread",
+     "dish": "Sourdough and butter",
+     "group": "Bread",
+     "price": 4.95
+    },
+    {
+     "course": "d",
+     "name": "House marinated olives",
+     "dish": "Olives",
+     "group": "Mediterranean and Middle Eastern",
+     "price": 4.95
+    },
+    {
+     "course": "d",
+     "name": "Focaccia rosmarino",
+     "dish": "Focaccia",
+     "group": "Bread",
+     "price": 10.5
+    },
+    {
+     "course": "d",
+     "name": "Focaccia bianca (mozzarella)",
+     "dish": "Focaccia",
+     "group": "Bread",
+     "price": 11.0
+    }
+   ]
+  },
+  {
+   "id": "salt-hamilton-x",
+   "name": "Salt",
+   "city": "Glasgow",
+   "url": "https://saltsushi.co.uk/salt-menus/",
+   "date": "2026-12-08",
+   "dishes": [
+    {
+     "course": "s",
+     "name": "Rainbow roll",
+     "dish": null,
+     "group": null
+    },
+    {
+     "course": "s",
+     "name": "Spider roll (soft shell crab)",
+     "dish": "Crab",
+     "group": "Shellfish and squid"
+    },
+    {
+     "course": "s",
+     "name": "SALT tempura fried futomaki",
+     "dish": "Sushi and sashimi",
+     "group": "Fish"
+    },
+    {
+     "course": "s",
+     "name": "Marinated salmon roll",
+     "dish": null,
+     "group": null
+    },
+    {
+     "course": "s",
+     "name": "Blossom roll",
+     "dish": null,
+     "group": null
+    },
+    {
+     "course": "s",
+     "name": "Spicy salmon crunch roll",
+     "dish": null,
+     "group": null
+    },
+    {
+     "course": "s",
+     "name": "Spicy tuna roll",
+     "dish": null,
+     "group": null
+    },
+    {
+     "course": "s",
+     "name": "Katsu curry roll",
+     "dish": null,
+     "group": null
+    },
+    {
+     "course": "s",
+     "name": "Karaage no-chicken roll (vegan)",
+     "dish": "Fried chicken and tenders",
+     "group": "Chicken"
+    },
+    {
+     "course": "s",
+     "name": "Pork belly bao",
+     "dish": "Dumplings and dim sum",
+     "group": "Asian"
+    },
+    {
+     "course": "s",
+     "name": "Karaage chicken bao",
+     "dish": "Dumplings and dim sum",
+     "group": "Asian"
+    },
+    {
+     "course": "s",
+     "name": "Soft shell crab tempura bao",
+     "dish": "Crab",
+     "group": "Shellfish and squid"
+    },
+    {
+     "course": "s",
+     "name": "Crispy duck bao",
+     "dish": "Dumplings and dim sum",
+     "group": "Asian"
+    },
+    {
+     "course": "s",
+     "name": "Kimchi grilled salmon bao",
+     "dish": "Dumplings and dim sum",
+     "group": "Asian"
+    },
+    {
+     "course": "s",
+     "name": "Prawn katsu bao",
+     "dish": "Prawns and langoustines",
+     "group": "Shellfish and squid"
+    },
+    {
+     "course": "s",
+     "name": "Burger bao",
+     "dish": "Dumplings and dim sum",
+     "group": "Asian"
+    },
+    {
+     "course": "s",
+     "name": "Korean chicken katsu bao",
+     "dish": "Dumplings and dim sum",
+     "group": "Asian"
+    },
+    {
+     "course": "s",
+     "name": "Karaage no-chicken bao (vegan)",
+     "dish": "Dumplings and dim sum",
+     "group": "Asian"
+    },
+    {
+     "course": "s",
+     "name": "Pumpkin korokke (croquette)",
+     "dish": "Croquettes and croquetas",
+     "group": "Mediterranean and Middle Eastern"
+    },
+    {
+     "course": "s",
+     "name": "SALT sushi board",
+     "dish": "Sushi and sashimi",
+     "group": "Fish"
+    },
+    {
+     "course": "s",
+     "name": "SALT crispy fried wings",
+     "dish": "Chicken wings",
+     "group": "Chicken"
+    },
+    {
+     "course": "s",
+     "name": "Chicken karaage",
+     "dish": "Fried chicken and tenders",
+     "group": "Chicken"
+    },
+    {
+     "course": "s",
+     "name": "Gyoza",
+     "dish": "Dumplings and dim sum",
+     "group": "Asian"
+    },
+    {
+     "course": "m",
+     "name": "Chicken katsu curry",
+     "dish": "Curry",
+     "group": "Indian"
+    },
+    {
+     "course": "m",
+     "name": "Chicken teriyaki bowl",
+     "dish": "Donburi, teriyaki and Japanese",
+     "group": "Asian"
+    },
+    {
+     "course": "m",
+     "name": "Pork belly rice bowl",
+     "dish": "Pork belly",
+     "group": "Pork"
+    },
+    {
+     "course": "m",
+     "name": "Karaage chicken rice bowl",
+     "dish": null,
+     "group": null
+    },
+    {
+     "course": "m",
+     "name": "Beef brisket Tokyo red curry",
+     "dish": "Thai curry",
+     "group": "Asian"
+    },
+    {
+     "course": "m",
+     "name": "Pork belly ramen",
+     "dish": "Noodles and ramen",
+     "group": "Asian"
+    },
+    {
+     "course": "m",
+     "name": "Chicken karaage curry",
+     "dish": "Curry",
+     "group": "Indian"
+    },
+    {
+     "course": "m",
+     "name": "Seafood ramen",
+     "dish": "Noodles and ramen",
+     "group": "Asian"
+    },
+    {
+     "course": "m",
+     "name": "Duck ramen",
+     "dish": "Duck",
+     "group": "Game and duck"
+    },
+    {
+     "course": "m",
+     "name": "Korean spicy chicken",
+     "dish": null,
+     "group": null
+    },
+    {
+     "course": "m",
+     "name": "Karaage no-chicken ramen (vegan)",
+     "dish": "Noodles and ramen",
+     "group": "Asian"
+    },
+    {
+     "course": "m",
+     "name": "No-chicken Tokyo red curry (vegan)",
+     "dish": "Thai curry",
+     "group": "Asian"
+    },
+    {
+     "course": "d",
+     "name": "Edamame",
+     "dish": null,
+     "group": null
+    },
+    {
+     "course": "d",
+     "name": "Miso soup",
+     "dish": null,
+     "group": null
+    },
+    {
+     "course": "d",
+     "name": "Kimchi fries",
+     "dish": "Chips and fries",
+     "group": "Potatoes and fries"
+    },
+    {
+     "course": "d",
+     "name": "Parmesan fries",
+     "dish": "Chips and fries",
+     "group": "Potatoes and fries"
+    }
+   ]
+  },
+  {
+   "id": "sandro-s-glasgow",
+   "name": "Sandro's",
+   "city": "Glasgow",
+   "url": "https://cdn.prod.website-files.com/6328390e6ed4e534878ed7c9/6782ac413b156ee6bbe27d1f_Sandro's%20Menu%20(1).pdf",
+   "date": "2026-12-08",
+   "dishes": [
+    {
+     "course": "s",
+     "name": "Stracciatella caprese (soft cheese, tomato, basil)",
+     "dish": "Burrata and stracciatella",
+     "group": "Cheese",
+     "price": 7.5
+    },
+    {
+     "course": "s",
+     "name": "Bruschetta classica (tomato)",
+     "dish": "Bruschetta",
+     "group": "Pasta and Italian",
+     "price": 7.5
+    },
+    {
+     "course": "s",
+     "name": "Bruschetta miste (mixed toppings)",
+     "dish": "Bruschetta",
+     "group": "Pasta and Italian",
+     "price": 7.5
+    },
+    {
+     "course": "s",
+     "name": "Arancini (fried rice balls, ragù)",
+     "dish": "Arancini",
+     "group": "Pasta and Italian",
+     "price": 7.0
+    },
+    {
+     "course": "s",
+     "name": "Taleggio fritto (fried taleggio cheese)",
+     "dish": null,
+     "group": null,
+     "price": 7.5
+    },
+    {
+     "course": "s",
+     "name": "Bufala (buffalo mozzarella)",
+     "dish": null,
+     "group": null,
+     "price": 7.5
+    },
+    {
+     "course": "s",
+     "name": "Tagliere misto (cured meats, cheese, vegetables board)",
+     "dish": null,
+     "group": null,
+     "price": 14.5
+    },
+    {
+     "course": "m",
+     "name": "Penne alla Norma (aubergine, ricotta)",
+     "dish": "Pasta",
+     "group": "Pasta and Italian",
+     "price": 10.5
+    },
+    {
+     "course": "m",
+     "name": "Penne puttanesca (olives, anchovies, capers)",
+     "dish": "Pasta",
+     "group": "Pasta and Italian",
+     "price": 12.5
+    },
+    {
+     "course": "m",
+     "name": "Rigatoni beef ragù",
+     "dish": "Pasta",
+     "group": "Pasta and Italian",
+     "price": 12.5
+    },
+    {
+     "course": "m",
+     "name": "Rigatoni carbonara",
+     "dish": "Pasta",
+     "group": "Pasta and Italian",
+     "price": 12.0
+    },
+    {
+     "course": "m",
+     "name": "Rigatoni funghi e salsiccia (mushroom, sausage)",
+     "dish": "Pasta",
+     "group": "Pasta and Italian",
+     "price": 12.5
+    },
+    {
+     "course": "m",
+     "name": "Pizza Bella Patata (potato)",
+     "dish": "Pizza",
+     "group": "Pizza"
+    },
+    {
+     "course": "m",
+     "name": "Pizza Vegetarian",
+     "dish": "Pizza",
+     "group": "Pizza"
+    },
+    {
+     "course": "m",
+     "name": "Pizza 4 cheese",
+     "dish": "Pizza",
+     "group": "Pizza"
+    },
+    {
+     "course": "m",
+     "name": "Pizza Hot and spicy",
+     "dish": "Pizza",
+     "group": "Pizza"
+    },
+    {
+     "course": "m",
+     "name": "Pizza Napoli (anchovies, capers, olives)",
+     "dish": "Pizza",
+     "group": "Pizza"
+    },
+    {
+     "course": "m",
+     "name": "Pizza Marinara",
+     "dish": "Pizza",
+     "group": "Pizza"
+    },
+    {
+     "course": "m",
+     "name": "Pizza Margherita",
+     "dish": "Pizza",
+     "group": "Pizza"
+    },
+    {
+     "course": "m",
+     "name": "Pizza Margherita di bufala",
+     "dish": "Pizza",
+     "group": "Pizza"
+    },
+    {
+     "course": "m",
+     "name": "Pizza Diavola (spicy salami)",
+     "dish": "Pizza",
+     "group": "Pizza"
+    },
+    {
+     "course": "m",
+     "name": "Pizza Ham and mushroom",
+     "dish": "Pizza",
+     "group": "Pizza"
+    },
+    {
+     "course": "m",
+     "name": "Pizza Capricciosa (ham, artichoke, olives)",
+     "dish": "Pizza",
+     "group": "Pizza"
+    },
+    {
+     "course": "d",
+     "name": "Homemade bread, olive oil and balsamic",
+     "dish": "Sourdough and butter",
+     "group": "Bread",
+     "price": 3.5
+    },
+    {
+     "course": "d",
+     "name": "Chips",
+     "dish": "Chips and fries",
+     "group": "Potatoes and fries"
+    },
+    {
+     "course": "d",
+     "name": "Truffle and parmesan chips",
+     "dish": "Chips and fries",
+     "group": "Potatoes and fries"
+    },
+    {
+     "course": "d",
+     "name": "Chips with scamorza cheese",
+     "dish": "Chips and fries",
+     "group": "Potatoes and fries"
+    },
+    {
+     "course": "d",
+     "name": "Rocket and parmesan salad",
+     "dish": "House salad",
+     "group": "Vegetables and salad",
+     "price": 4.95
+    },
+    {
+     "course": "d",
+     "name": "Friggitelli (fried sweet peppers) and tomato",
+     "dish": "Tomatoes and Greek salad",
+     "group": "Mediterranean and Middle Eastern",
+     "price": 5.5
     }
    ]
   },
@@ -25991,6 +31618,63 @@
    ]
   },
   {
+   "id": "sub-rosa-pizza-x",
+   "name": "Sub Rosa Pizza",
+   "city": "Glasgow",
+   "url": "https://subrosapizza.com/",
+   "date": "2026-12-08",
+   "dishes": [
+    {
+     "course": "m",
+     "name": "Pizza, pepperoni, candied jalapeño and scotch bonnet honey",
+     "dish": "Pizza",
+     "group": "Pizza"
+    },
+    {
+     "course": "m",
+     "name": "Pizza, fennel salami, crispy onion and garlic sauce",
+     "dish": "Pizza",
+     "group": "Pizza"
+    },
+    {
+     "course": "m",
+     "name": "Pizza, ham and sriracha caramel hot sauce",
+     "dish": "Pizza",
+     "group": "Pizza"
+    },
+    {
+     "course": "m",
+     "name": "Pizza, plain cheese",
+     "dish": "Pizza",
+     "group": "Pizza"
+    },
+    {
+     "course": "m",
+     "name": "Tomato pie (pizza)",
+     "dish": "Pizza",
+     "group": "Pizza"
+    },
+    {
+     "course": "s",
+     "name": "Gochujang honey butter chicken tenders",
+     "dish": "Fried chicken and tenders",
+     "group": "Chicken"
+    },
+    {
+     "course": "d",
+     "name": "Beef fat fries, garlic and pecorino",
+     "dish": "Chips and fries",
+     "group": "Potatoes and fries"
+    },
+    {
+     "course": "p",
+     "name": "Cannoli",
+     "dish": "Cannoli and Italian pastries",
+     "group": "Cakes and bakes"
+    }
+   ]
+  },
+  {
    "id": "sub126-x",
    "name": "Sub126",
    "city": "Glasgow",
@@ -26115,6 +31799,612 @@
      "dish": null,
      "group": null,
      "price": 8.5
+    }
+   ]
+  },
+  {
+   "id": "table-twenty-eight-x",
+   "name": "Table Twenty Eight",
+   "city": "Glasgow",
+   "url": "https://www.table28.co.uk/menus/main.pdf",
+   "date": "2026-12-08",
+   "dishes": [
+    {
+     "course": "s",
+     "name": "Freedom Bakery sourdough, cultured butter",
+     "dish": null,
+     "group": null,
+     "price": 5.0
+    },
+    {
+     "course": "s",
+     "name": "Gordal olives",
+     "dish": null,
+     "group": null,
+     "price": 5.0
+    },
+    {
+     "course": "s",
+     "name": "Tempura guindilla peppers",
+     "dish": "Tempura",
+     "group": "Asian",
+     "price": 5.0
+    },
+    {
+     "course": "s",
+     "name": "Tuna tartare rosti",
+     "dish": "Steak tartare and carpaccio",
+     "group": "Steak and beef",
+     "price": 8.0
+    },
+    {
+     "course": "s",
+     "name": "Crispy cauliflower bites",
+     "dish": null,
+     "group": null,
+     "price": 6.0
+    },
+    {
+     "course": "s",
+     "name": "Cumbrae oysters (3)",
+     "dish": "Oysters",
+     "group": "Shellfish and squid",
+     "price": 10.0
+    },
+    {
+     "course": "s",
+     "name": "Pork chettinad croquettes",
+     "dish": "Croquettes and croquetas",
+     "group": "Mediterranean and Middle Eastern",
+     "price": 10.0
+    },
+    {
+     "course": "s",
+     "name": "Haggis Scotch egg",
+     "dish": null,
+     "group": null,
+     "price": 12.0
+    },
+    {
+     "course": "s",
+     "name": "Scallops a la plancha",
+     "dish": "Scallops",
+     "group": "Shellfish and squid",
+     "price": 14.0
+    },
+    {
+     "course": "s",
+     "name": "Barbecued hispi cabbage",
+     "dish": null,
+     "group": null,
+     "price": 8.0
+    },
+    {
+     "course": "s",
+     "name": "Sweet and sour pork belly skewer",
+     "dish": "Pork belly",
+     "group": "Pork",
+     "price": 10.0
+    },
+    {
+     "course": "s",
+     "name": "Kentucky fried calamari",
+     "dish": "Squid and octopus",
+     "group": "Shellfish and squid",
+     "price": 10.0
+    },
+    {
+     "course": "m",
+     "name": "Skillet roasted half deboned chicken",
+     "dish": null,
+     "group": null,
+     "price": 22.0
+    },
+    {
+     "course": "m",
+     "name": "Braised lamb shoulder",
+     "dish": "Lamb",
+     "group": "Lamb",
+     "price": 20.0
+    },
+    {
+     "course": "m",
+     "name": "Pan fried cod",
+     "dish": "Cod, hake and white fish",
+     "group": "Fish",
+     "price": 21.0
+    },
+    {
+     "course": "m",
+     "name": "Sriracha butter mussels",
+     "dish": null,
+     "group": null,
+     "price": 18.0
+    },
+    {
+     "course": "m",
+     "name": "Smash burger",
+     "dish": "Burger",
+     "group": "Burgers and fried food",
+     "price": 18.0
+    },
+    {
+     "course": "m",
+     "name": "Pan fried duck breast",
+     "dish": "Duck",
+     "group": "Game and duck",
+     "price": 28.0
+    },
+    {
+     "course": "m",
+     "name": "Vegetable Thai green curry",
+     "dish": "Thai curry",
+     "group": "Asian",
+     "price": 18.0
+    },
+    {
+     "course": "m",
+     "name": "Pumpkin, truffle and ricotta agnolotti",
+     "dish": null,
+     "group": null,
+     "price": 20.0
+    },
+    {
+     "course": "m",
+     "name": "Rump steak 250g",
+     "dish": "Steak",
+     "group": "Steak and beef",
+     "price": 28.0
+    },
+    {
+     "course": "m",
+     "name": "Sirloin steak 300g",
+     "dish": "Steak",
+     "group": "Steak and beef",
+     "price": 38.0
+    },
+    {
+     "course": "m",
+     "name": "Ribeye steak 300g",
+     "dish": "Steak",
+     "group": "Steak and beef",
+     "price": 38.0
+    },
+    {
+     "course": "m",
+     "name": "Fillet steak 250g",
+     "dish": "Steak",
+     "group": "Steak and beef",
+     "price": 42.0
+    },
+    {
+     "course": "d",
+     "name": "Skinny fries",
+     "dish": "Chips and fries",
+     "group": "Potatoes and fries",
+     "price": 5.5
+    },
+    {
+     "course": "d",
+     "name": "Parmesan fries",
+     "dish": "Chips and fries",
+     "group": "Potatoes and fries",
+     "price": 6.5
+    },
+    {
+     "course": "d",
+     "name": "Leek and blue cheese gratin",
+     "dish": "Dauphinoise",
+     "group": "Potatoes and fries",
+     "price": 7.0
+    },
+    {
+     "course": "d",
+     "name": "Crispy Brussels sprouts",
+     "dish": "Green vegetables",
+     "group": "Vegetables and salad",
+     "price": 6.0
+    },
+    {
+     "course": "d",
+     "name": "Green salad",
+     "dish": "House salad",
+     "group": "Vegetables and salad",
+     "price": 5.0
+    }
+   ]
+  },
+  {
+   "id": "the-anchor-line-x",
+   "name": "The Anchor Line",
+   "city": "Glasgow",
+   "url": "https://www.theanchorline.co.uk/s/AL-A3-ALC-MENU-AW2026-Web-Copy.pdf",
+   "date": "2026-12-08",
+   "dishes": [
+    {
+     "course": "s",
+     "name": "Warm Anchor Line bread",
+     "dish": null,
+     "group": null,
+     "price": 6.95
+    },
+    {
+     "course": "s",
+     "name": "Haggis bon bons",
+     "dish": "Haggis bon bons",
+     "group": "Scottish and British classics",
+     "price": 7.95
+    },
+    {
+     "course": "s",
+     "name": "Bloody Mary oyster shot",
+     "dish": "Oysters",
+     "group": "Shellfish and squid",
+     "price": 7.95
+    },
+    {
+     "course": "s",
+     "name": "Perelló olives",
+     "dish": null,
+     "group": null,
+     "price": 5.95
+    },
+    {
+     "course": "s",
+     "name": "Smoked nuts",
+     "dish": null,
+     "group": null,
+     "price": 4.95
+    },
+    {
+     "course": "s",
+     "name": "Kilpatrick oysters (3)",
+     "dish": "Oysters",
+     "group": "Shellfish and squid",
+     "price": 14.95
+    },
+    {
+     "course": "s",
+     "name": "Cumbrae oysters (3)",
+     "dish": "Oysters",
+     "group": "Shellfish and squid",
+     "price": 12.95
+    },
+    {
+     "course": "s",
+     "name": "Rockefeller oysters (3)",
+     "dish": "Oysters",
+     "group": "Shellfish and squid",
+     "price": 14.95
+    },
+    {
+     "course": "s",
+     "name": "Winter salad",
+     "dish": null,
+     "group": null,
+     "price": 9.95
+    },
+    {
+     "course": "s",
+     "name": "King prawn cocktail",
+     "dish": "Prawn cocktail",
+     "group": "Shellfish and squid",
+     "price": 12.95
+    },
+    {
+     "course": "s",
+     "name": "Thai chilli mussels",
+     "dish": "Mussels and clams",
+     "group": "Shellfish and squid",
+     "price": 10.95
+    },
+    {
+     "course": "s",
+     "name": "Wild mushroom gratin",
+     "dish": "Mushrooms",
+     "group": "Vegetables and salad",
+     "price": 10.95
+    },
+    {
+     "course": "s",
+     "name": "Fire roasted scallops",
+     "dish": "Scallops",
+     "group": "Shellfish and squid",
+     "price": 20.95
+    },
+    {
+     "course": "s",
+     "name": "Baked goats' cheese",
+     "dish": null,
+     "group": null,
+     "price": 12.95
+    },
+    {
+     "course": "s",
+     "name": "Chicken liver pâté",
+     "dish": "Pâté and parfait",
+     "group": "Pâté and charcuterie",
+     "price": 10.95
+    },
+    {
+     "course": "s",
+     "name": "Oscietra caviar",
+     "dish": null,
+     "group": null,
+     "price": 95.0
+    },
+    {
+     "course": "s",
+     "name": "Soup of the day",
+     "dish": "Soup",
+     "group": "Soup",
+     "price": 8.95
+    },
+    {
+     "course": "s",
+     "name": "Lobster and prawn bisque",
+     "dish": "Prawns and langoustines",
+     "group": "Shellfish and squid",
+     "price": 12.95
+    },
+    {
+     "course": "s",
+     "name": "Porterhouse steak 1kg (sharing)",
+     "dish": null,
+     "group": null,
+     "price": 120.0
+    },
+    {
+     "course": "s",
+     "name": "Chateaubriand 650g (sharing)",
+     "dish": null,
+     "group": null,
+     "price": 89.95
+    },
+    {
+     "course": "m",
+     "name": "Winter salad",
+     "dish": null,
+     "group": null,
+     "price": 17.95
+    },
+    {
+     "course": "m",
+     "name": "Caesar salad",
+     "dish": null,
+     "group": null,
+     "price": 17.95
+    },
+    {
+     "course": "m",
+     "name": "Angel cut haddock",
+     "dish": "Cod, hake and white fish",
+     "group": "Fish",
+     "price": 19.95
+    },
+    {
+     "course": "m",
+     "name": "Thai red chilli mussels",
+     "dish": null,
+     "group": null,
+     "price": 21.95
+    },
+    {
+     "course": "m",
+     "name": "Miso North Atlantic cod",
+     "dish": "Cod, hake and white fish",
+     "group": "Fish",
+     "price": 27.95
+    },
+    {
+     "course": "m",
+     "name": "Roasted halibut",
+     "dish": "Cod, hake and white fish",
+     "group": "Fish",
+     "price": 36.95
+    },
+    {
+     "course": "m",
+     "name": "Grilled half lobster frites",
+     "dish": "Lobster",
+     "group": "Shellfish and squid",
+     "price": 39.95
+    },
+    {
+     "course": "m",
+     "name": "Smoked chicken breast",
+     "dish": "Roast chicken",
+     "group": "Chicken",
+     "price": 24.95
+    },
+    {
+     "course": "m",
+     "name": "Beef stroganoff",
+     "dish": "Curry",
+     "group": "Indian",
+     "price": 26.95
+    },
+    {
+     "course": "m",
+     "name": "Roasted Gressingham duck",
+     "dish": "Duck",
+     "group": "Game and duck",
+     "price": 32.95
+    },
+    {
+     "course": "m",
+     "name": "Anchor Line burger",
+     "dish": "Burger",
+     "group": "Burgers and fried food",
+     "price": 21.95
+    },
+    {
+     "course": "m",
+     "name": "Masala curry",
+     "dish": "Curry",
+     "group": "Indian",
+     "price": 19.95
+    },
+    {
+     "course": "m",
+     "name": "Sirloin steak 284g",
+     "dish": "Steak",
+     "group": "Steak and beef",
+     "price": 38.95
+    },
+    {
+     "course": "m",
+     "name": "Rib-eye steak 284g",
+     "dish": "Steak",
+     "group": "Steak and beef",
+     "price": 39.95
+    },
+    {
+     "course": "m",
+     "name": "Fillet steak 227g",
+     "dish": "Steak",
+     "group": "Steak and beef",
+     "price": 42.95
+    },
+    {
+     "course": "m",
+     "name": "Sunday roast beef",
+     "dish": "Sunday roast",
+     "group": "Scottish and British classics",
+     "price": 26.95
+    },
+    {
+     "course": "m",
+     "name": "King prawn smoked mac and cheese",
+     "dish": "Prawns and langoustines",
+     "group": "Shellfish and squid",
+     "price": 13.95
+    },
+    {
+     "course": "d",
+     "name": "Smoked mac and cheese",
+     "dish": "Mac and cheese",
+     "group": "Pasta and Italian",
+     "price": 5.95
+    },
+    {
+     "course": "d",
+     "name": "Seasoned fries",
+     "dish": "Chips and fries",
+     "group": "Potatoes and fries",
+     "price": 5.95
+    },
+    {
+     "course": "d",
+     "name": "Hand cut chips",
+     "dish": "Chips and fries",
+     "group": "Potatoes and fries",
+     "price": 5.95
+    },
+    {
+     "course": "d",
+     "name": "Creamy mash",
+     "dish": "Mash and pomme puree",
+     "group": "Potatoes and fries",
+     "price": 5.95
+    },
+    {
+     "course": "d",
+     "name": "Roast baby hasselback potatoes",
+     "dish": "Potatoes, any style",
+     "group": "Potatoes and fries",
+     "price": 5.95
+    },
+    {
+     "course": "d",
+     "name": "Fire roasted greens",
+     "dish": "Green vegetables",
+     "group": "Vegetables and salad",
+     "price": 7.95
+    },
+    {
+     "course": "d",
+     "name": "Beer battered onion rings",
+     "dish": "Onion rings",
+     "group": "Burgers and fried food",
+     "price": 5.95
+    },
+    {
+     "course": "d",
+     "name": "Honey roast root vegetables",
+     "dish": "Roasted carrots and veg",
+     "group": "Vegetables and salad",
+     "price": 5.95
+    },
+    {
+     "course": "d",
+     "name": "Garlic mushrooms",
+     "dish": null,
+     "group": null,
+     "price": 5.95
+    },
+    {
+     "course": "d",
+     "name": "House salad",
+     "dish": "House salad",
+     "group": "Vegetables and salad",
+     "price": 5.95
+    },
+    {
+     "course": "p",
+     "name": "White chocolate and Baileys cheesecake",
+     "dish": "Cheesecake",
+     "group": "Cheesecake",
+     "price": 9.95
+    },
+    {
+     "course": "p",
+     "name": "What a melon",
+     "dish": null,
+     "group": null,
+     "price": 9.95
+    },
+    {
+     "course": "p",
+     "name": "Lemon posset",
+     "dish": "Key lime pie and lemon posset",
+     "group": "Tiramisu and creamy desserts",
+     "price": 9.95
+    },
+    {
+     "course": "p",
+     "name": "Chocolate fondant",
+     "dish": "Chocolate fondant and lava cake",
+     "group": "Chocolate desserts",
+     "price": 9.95
+    },
+    {
+     "course": "p",
+     "name": "Panna cotta",
+     "dish": "Panna cotta",
+     "group": "Tiramisu and creamy desserts",
+     "price": 9.95
+    },
+    {
+     "course": "p",
+     "name": "Duo of sorbet",
+     "dish": "Ice cream, gelato and sorbet",
+     "group": "Ice cream and frozen",
+     "price": 6.95
+    },
+    {
+     "course": "p",
+     "name": "Affogato",
+     "dish": "Affogato",
+     "group": "Ice cream and frozen",
+     "price": 7.95
+    },
+    {
+     "course": "p",
+     "name": "Anchor Line cheeseboard",
+     "dish": "Cheese board",
+     "group": "Cheese",
+     "price": 13.95
     }
    ]
   },
@@ -26780,6 +33070,190 @@
    ]
   },
   {
+   "id": "the-burnside-hotel-x",
+   "name": "The Burnside Hotel",
+   "city": "Glasgow",
+   "url": "https://www.theburnsidehotel.co.uk/wp-content/uploads/2025/10/The-Sidings-Sept-2025.pdf",
+   "date": "2026-12-08",
+   "dishes": [
+    {
+     "course": "s",
+     "name": "Soup of the day",
+     "dish": "Soup",
+     "group": "Soup",
+     "price": 6.45
+    },
+    {
+     "course": "s",
+     "name": "Pan fried scallops, black pudding",
+     "dish": "Scallops",
+     "group": "Shellfish and squid",
+     "price": 12.55
+    },
+    {
+     "course": "s",
+     "name": "Chicken liver parfait, brioche",
+     "dish": "Pâté and parfait",
+     "group": "Pâté and charcuterie",
+     "price": 8.95
+    },
+    {
+     "course": "s",
+     "name": "Roasted beetroot, raspberry vinaigrette",
+     "dish": null,
+     "group": null,
+     "price": 8.45
+    },
+    {
+     "course": "s",
+     "name": "Vegetable samosa, tamarind chutney",
+     "dish": "Pakora, bhaji and samosa",
+     "group": "Indian",
+     "price": 7.95
+    },
+    {
+     "course": "s",
+     "name": "Cold smoked salmon, goats cheese mousse",
+     "dish": "Smoked salmon",
+     "group": "Fish",
+     "price": 10.95
+    },
+    {
+     "course": "s",
+     "name": "Haggis, neeps and tatties",
+     "dish": null,
+     "group": null,
+     "price": 8.95
+    },
+    {
+     "course": "m",
+     "name": "Braised featherblade of beef",
+     "dish": null,
+     "group": null,
+     "price": 18.95
+    },
+    {
+     "course": "m",
+     "name": "Steak pie, truffle mash",
+     "dish": "Steak pie",
+     "group": "Steak and beef",
+     "price": 17.95
+    },
+    {
+     "course": "m",
+     "name": "Breaded haddock and chips",
+     "dish": "Cod, hake and white fish",
+     "group": "Fish",
+     "price": 17.95
+    },
+    {
+     "course": "m",
+     "name": "Spinach and ricotta tortellini",
+     "dish": "Pasta",
+     "group": "Pasta and Italian",
+     "price": 14.95
+    },
+    {
+     "course": "m",
+     "name": "Pan-roasted chicken",
+     "dish": "Roast chicken",
+     "group": "Chicken",
+     "price": 17.95
+    },
+    {
+     "course": "m",
+     "name": "Roasted cod",
+     "dish": "Cod, hake and white fish",
+     "group": "Fish",
+     "price": 19.95
+    },
+    {
+     "course": "m",
+     "name": "Crispy aubergine",
+     "dish": "Vegetarian or vegan main",
+     "group": "Vegetables and salad",
+     "price": 14.95
+    },
+    {
+     "course": "m",
+     "name": "8oz sirloin steak",
+     "dish": "Steak",
+     "group": "Steak and beef",
+     "price": 24.95
+    },
+    {
+     "course": "m",
+     "name": "8oz fillet steak",
+     "dish": "Steak",
+     "group": "Steak and beef",
+     "price": 34.95
+    },
+    {
+     "course": "m",
+     "name": "Chicken breast",
+     "dish": "Roast chicken",
+     "group": "Chicken",
+     "price": 16.95
+    },
+    {
+     "course": "m",
+     "name": "Beef burger",
+     "dish": "Burger",
+     "group": "Burgers and fried food",
+     "price": 17.95
+    },
+    {
+     "course": "m",
+     "name": "Grilled chicken burger",
+     "dish": "Burger",
+     "group": "Burgers and fried food",
+     "price": 17.95
+    },
+    {
+     "course": "d",
+     "name": "Parmesan fries",
+     "dish": "Chips and fries",
+     "group": "Potatoes and fries",
+     "price": 3.95
+    },
+    {
+     "course": "d",
+     "name": "Hand cut chips",
+     "dish": "Chips and fries",
+     "group": "Potatoes and fries",
+     "price": 3.95
+    },
+    {
+     "course": "d",
+     "name": "Buttered green vegetables",
+     "dish": null,
+     "group": null,
+     "price": 4.95
+    },
+    {
+     "course": "d",
+     "name": "Grilled tenderstem broccoli",
+     "dish": "Green vegetables",
+     "group": "Vegetables and salad",
+     "price": 4.95
+    },
+    {
+     "course": "d",
+     "name": "Mashed potato",
+     "dish": "Mash and pomme puree",
+     "group": "Potatoes and fries",
+     "price": 3.95
+    },
+    {
+     "course": "d",
+     "name": "Onion rings",
+     "dish": "Onion rings",
+     "group": "Burgers and fried food",
+     "price": 4.95
+    }
+   ]
+  },
+  {
    "id": "the-buttery-x",
    "name": "The Buttery",
    "city": "Glasgow",
@@ -27274,6 +33748,379 @@
    ]
   },
   {
+   "id": "thundercat-pub-diner-x",
+   "name": "Thundercat Pub + Diner",
+   "city": "Glasgow",
+   "url": "https://thundercatpubdiner.co.uk/menu.html",
+   "date": "2026-12-08",
+   "dishes": [
+    {
+     "course": "s",
+     "name": "BBQ beef brisket burnt ends",
+     "dish": null,
+     "group": null,
+     "price": 8.0
+    },
+    {
+     "course": "s",
+     "name": "Street corn ribs",
+     "dish": null,
+     "group": null,
+     "price": 5.5
+    },
+    {
+     "course": "s",
+     "name": "Classic Caesar salad",
+     "dish": null,
+     "group": null,
+     "price": 5.5
+    },
+    {
+     "course": "s",
+     "name": "Deep fried pickles",
+     "dish": null,
+     "group": null,
+     "price": 6.0
+    },
+    {
+     "course": "d",
+     "name": "Creamy coleslaw",
+     "dish": null,
+     "group": null,
+     "price": 4.5
+    },
+    {
+     "course": "s",
+     "name": "Mini garlic pizza bread",
+     "dish": null,
+     "group": null,
+     "price": 6.0
+    },
+    {
+     "course": "s",
+     "name": "Halloumi nuggets",
+     "dish": null,
+     "group": null,
+     "price": 7.5
+    },
+    {
+     "course": "s",
+     "name": "Nashville hot honey mozzarella",
+     "dish": null,
+     "group": null,
+     "price": 8.0
+    },
+    {
+     "course": "s",
+     "name": "Southern fried chicken tenders (5)",
+     "dish": "Fried chicken and tenders",
+     "group": "Chicken",
+     "price": 9.0
+    },
+    {
+     "course": "s",
+     "name": "Southern fried cauliflower bites",
+     "dish": null,
+     "group": null,
+     "price": 6.0
+    },
+    {
+     "course": "d",
+     "name": "Seasoned fries, salt",
+     "dish": "Chips and fries",
+     "group": "Potatoes and fries",
+     "price": 4.5
+    },
+    {
+     "course": "d",
+     "name": "Seasoned fries, salt'n'chilli",
+     "dish": "Chips and fries",
+     "group": "Potatoes and fries",
+     "price": 6.0
+    },
+    {
+     "course": "d",
+     "name": "Seasoned fries, garlic herb butter and pecorino",
+     "dish": "Chips and fries",
+     "group": "Potatoes and fries",
+     "price": 6.0
+    },
+    {
+     "course": "d",
+     "name": "Loaded fries, Buffalo chicken",
+     "dish": "Chips and fries",
+     "group": "Potatoes and fries",
+     "price": 11.0
+    },
+    {
+     "course": "d",
+     "name": "Loaded fries, mac'n'cheese",
+     "dish": "Chips and fries",
+     "group": "Potatoes and fries",
+     "price": 11.0
+    },
+    {
+     "course": "d",
+     "name": "Loaded fries, Texan chilli",
+     "dish": "Chips and fries",
+     "group": "Potatoes and fries",
+     "price": 11.0
+    },
+    {
+     "course": "d",
+     "name": "Loaded fries, hot haggis",
+     "dish": "Chips and fries",
+     "group": "Potatoes and fries",
+     "price": 10.0
+    },
+    {
+     "course": "m",
+     "name": "Deep dish pizza, salt'n'chilli chicken",
+     "dish": "Pizza",
+     "group": "Pizza",
+     "price": 18.0
+    },
+    {
+     "course": "m",
+     "name": "Deep dish pizza, Italian sausage",
+     "dish": "Pizza",
+     "group": "Pizza",
+     "price": 18.0
+    },
+    {
+     "course": "m",
+     "name": "Deep dish pizza, Cheesus Crust (three cheese)",
+     "dish": "Pizza",
+     "group": "Pizza",
+     "price": 17.0
+    },
+    {
+     "course": "m",
+     "name": "Deep dish pizza, pepperoni",
+     "dish": "Pizza",
+     "group": "Pizza",
+     "price": 17.0
+    },
+    {
+     "course": "m",
+     "name": "Deep dish pizza, Buffalo chicken",
+     "dish": "Pizza",
+     "group": "Pizza",
+     "price": 18.0
+    },
+    {
+     "course": "m",
+     "name": "Deep dish pizza, BBQ",
+     "dish": "Pizza",
+     "group": "Pizza",
+     "price": 18.0
+    },
+    {
+     "course": "m",
+     "name": "Deep dish pizza, Mexico City",
+     "dish": "Pizza",
+     "group": "Pizza",
+     "price": 18.0
+    },
+    {
+     "course": "m",
+     "name": "Deep dish pizza, chorizo and black pudding",
+     "dish": "Pizza",
+     "group": "Pizza",
+     "price": 18.0
+    },
+    {
+     "course": "m",
+     "name": "Plain burger",
+     "dish": "Burger",
+     "group": "Burgers and fried food",
+     "price": 9.0
+    },
+    {
+     "course": "m",
+     "name": "Classic cheeseburger",
+     "dish": "Burger",
+     "group": "Burgers and fried food",
+     "price": 11.0
+    },
+    {
+     "course": "m",
+     "name": "Thundermac burger (mac'n'cheese)",
+     "dish": "Burger",
+     "group": "Burgers and fried food",
+     "price": 14.5
+    },
+    {
+     "course": "m",
+     "name": "Smashed bacon cheeseburger",
+     "dish": "Burger",
+     "group": "Burgers and fried food",
+     "price": 13.0
+    },
+    {
+     "course": "m",
+     "name": "Smashed chilli cheeseburger",
+     "dish": "Burger",
+     "group": "Burgers and fried food",
+     "price": 15.0
+    },
+    {
+     "course": "m",
+     "name": "Vegan burger",
+     "dish": "Burger",
+     "group": "Burgers and fried food",
+     "price": 11.0
+    },
+    {
+     "course": "m",
+     "name": "Buttermilk fried chicken sandwich",
+     "dish": "Fried chicken and tenders",
+     "group": "Chicken",
+     "price": 13.0
+    },
+    {
+     "course": "m",
+     "name": "Pulled pork sandwich",
+     "dish": "Pulled pork and BBQ ribs",
+     "group": "Pork",
+     "price": 13.0
+    },
+    {
+     "course": "m",
+     "name": "Hot Texan beef chilli",
+     "dish": null,
+     "group": null,
+     "price": 11.5
+    },
+    {
+     "course": "m",
+     "name": "Michigan hot dog",
+     "dish": null,
+     "group": null,
+     "price": 11.0
+    },
+    {
+     "course": "m",
+     "name": "New York hot dog",
+     "dish": null,
+     "group": null,
+     "price": 11.0
+    },
+    {
+     "course": "m",
+     "name": "Chicago hot dog",
+     "dish": null,
+     "group": null,
+     "price": 11.0
+    },
+    {
+     "course": "m",
+     "name": "Thunderdog (mac'n'cheese, black pudding, chorizo)",
+     "dish": null,
+     "group": null,
+     "price": 11.0
+    },
+    {
+     "course": "m",
+     "name": "Classic mac'n'cheese",
+     "dish": null,
+     "group": null,
+     "price": 11.0
+    },
+    {
+     "course": "m",
+     "name": "Buffalo chicken mac'n'cheese",
+     "dish": null,
+     "group": null,
+     "price": 13.0
+    },
+    {
+     "course": "m",
+     "name": "BBQ meats mac'n'cheese",
+     "dish": "Pulled pork and BBQ ribs",
+     "group": "Pork",
+     "price": 13.0
+    },
+    {
+     "course": "m",
+     "name": "Chorizo and black pudding mac'n'cheese",
+     "dish": null,
+     "group": null,
+     "price": 13.0
+    },
+    {
+     "course": "m",
+     "name": "Sriracha and crispy onion mac'n'cheese",
+     "dish": null,
+     "group": null,
+     "price": 11.0
+    },
+    {
+     "course": "m",
+     "name": "Fried chicken waffle with maple syrup",
+     "dish": "Fried chicken and tenders",
+     "group": "Chicken",
+     "price": 16.0
+    },
+    {
+     "course": "m",
+     "name": "Fried chicken mac'n'cheese waffle",
+     "dish": "Fried chicken and tenders",
+     "group": "Chicken",
+     "price": 17.0
+    },
+    {
+     "course": "m",
+     "name": "Mac'n'cheese waffle",
+     "dish": null,
+     "group": null,
+     "price": 14.0
+    },
+    {
+     "course": "p",
+     "name": "Banana Nutella waffle",
+     "dish": "Pancakes and crepes",
+     "group": "Cakes and bakes",
+     "price": 10.0
+    },
+    {
+     "course": "p",
+     "name": "Biscoff waffle",
+     "dish": "Pancakes and crepes",
+     "group": "Cakes and bakes",
+     "price": 10.0
+    },
+    {
+     "course": "p",
+     "name": "Chocolate pudding cake",
+     "dish": "Sponge and other cakes",
+     "group": "Cakes and bakes",
+     "price": 6.5
+    },
+    {
+     "course": "p",
+     "name": "Vanilla cheesecake",
+     "dish": "Cheesecake",
+     "group": "Cheesecake",
+     "price": 6.5
+    },
+    {
+     "course": "p",
+     "name": "Choc chip cookie ice cream sandwich",
+     "dish": "Cookies and cookie dough",
+     "group": "Cakes and bakes",
+     "price": 5.5
+    },
+    {
+     "course": "p",
+     "name": "99 cone",
+     "dish": null,
+     "group": null,
+     "price": 2.0
+    }
+   ]
+  },
+  {
    "id": "thunderdog-x",
    "name": "Thunderdog",
    "city": "Glasgow",
@@ -27290,8 +34137,8 @@
     {
      "course": "s",
      "name": "Street corn ribs",
-     "dish": "Ribs",
-     "group": "Pork",
+     "dish": null,
+     "group": null,
      "price": 5.5
     },
     {
@@ -27647,6 +34494,337 @@
    ]
   },
   {
+   "id": "tiffney-s-steak-house-edinburgh",
+   "name": "Tiffney's Steak House",
+   "city": "Glasgow",
+   "url": "https://tiffneys.com/wp-content/uploads/2024/02/Tiffneys-A-La-Carte-feb-24_compressed-1.pdf",
+   "date": "2026-12-08",
+   "dishes": [
+    {
+     "course": "s",
+     "name": "Hand-dived Kintyre scallops, crushed peas",
+     "dish": "Scallops",
+     "group": "Shellfish and squid",
+     "price": 16.0
+    },
+    {
+     "course": "s",
+     "name": "Chicken and leek terrine",
+     "dish": "Pâté and parfait",
+     "group": "Pâté and charcuterie",
+     "price": 12.0
+    },
+    {
+     "course": "s",
+     "name": "Soup of the day",
+     "dish": "Soup",
+     "group": "Soup",
+     "price": 7.0
+    },
+    {
+     "course": "s",
+     "name": "Cured Scottish salmon",
+     "dish": null,
+     "group": null,
+     "price": 14.0
+    },
+    {
+     "course": "s",
+     "name": "Braised ox cheek",
+     "dish": null,
+     "group": null,
+     "price": 13.0
+    },
+    {
+     "course": "s",
+     "name": "Jerusalem artichoke risotto",
+     "dish": null,
+     "group": null,
+     "price": 12.0
+    },
+    {
+     "course": "s",
+     "name": "Cumbrae oysters (each)",
+     "dish": "Oysters",
+     "group": "Shellfish and squid",
+     "price": 3.0
+    },
+    {
+     "course": "s",
+     "name": "Mixed olives",
+     "dish": null,
+     "group": null,
+     "price": 4.0
+    },
+    {
+     "course": "s",
+     "name": "Balsamic baby onions",
+     "dish": null,
+     "group": null,
+     "price": 4.0
+    },
+    {
+     "course": "d",
+     "name": "Warm bread loaf",
+     "dish": "Sourdough and butter",
+     "group": "Bread",
+     "price": 4.0
+    },
+    {
+     "course": "m",
+     "name": "Extra matured fillet steak",
+     "dish": "Steak",
+     "group": "Steak and beef"
+    },
+    {
+     "course": "m",
+     "name": "Tomahawk steak 500g",
+     "dish": "Steak",
+     "group": "Steak and beef",
+     "price": 48.0
+    },
+    {
+     "course": "m",
+     "name": "Cote de boeuf 500g",
+     "dish": null,
+     "group": null,
+     "price": 48.0
+    },
+    {
+     "course": "m",
+     "name": "T-bone steak 500g",
+     "dish": "Steak",
+     "group": "Steak and beef",
+     "price": 44.0
+    },
+    {
+     "course": "m",
+     "name": "Sirloin steak 300g",
+     "dish": "Steak",
+     "group": "Steak and beef",
+     "price": 38.0
+    },
+    {
+     "course": "m",
+     "name": "Ribeye steak 300g",
+     "dish": "Steak",
+     "group": "Steak and beef",
+     "price": 38.0
+    },
+    {
+     "course": "m",
+     "name": "Chateaubriand (per 100g)",
+     "dish": "Steak",
+     "group": "Steak and beef",
+     "price": 20.0
+    },
+    {
+     "course": "m",
+     "name": "Extra dry-aged ribeye",
+     "dish": "Steak",
+     "group": "Steak and beef"
+    },
+    {
+     "course": "d",
+     "name": "Beer-battered onion rings",
+     "dish": "Onion rings",
+     "group": "Burgers and fried food",
+     "price": 5.0
+    },
+    {
+     "course": "d",
+     "name": "Tenderstem broccoli, lemon",
+     "dish": "Green vegetables",
+     "group": "Vegetables and salad",
+     "price": 6.0
+    },
+    {
+     "course": "d",
+     "name": "Honey-glazed Chantenay carrots",
+     "dish": "Roasted carrots and veg",
+     "group": "Vegetables and salad",
+     "price": 5.0
+    },
+    {
+     "course": "d",
+     "name": "Truffle cauliflower cheese",
+     "dish": "Cauliflower cheese",
+     "group": "Vegetables and salad",
+     "price": 5.0
+    },
+    {
+     "course": "d",
+     "name": "Sautéed garlic mushrooms",
+     "dish": null,
+     "group": null,
+     "price": 5.0
+    },
+    {
+     "course": "d",
+     "name": "Baked mac 'n' cheese",
+     "dish": "Mac and cheese",
+     "group": "Pasta and Italian",
+     "price": 5.0
+    },
+    {
+     "course": "d",
+     "name": "King prawns (steak add-on)",
+     "dish": null,
+     "group": null,
+     "price": 6.0
+    },
+    {
+     "course": "d",
+     "name": "Haggis (steak add-on)",
+     "dish": null,
+     "group": null,
+     "price": 4.0
+    }
+   ]
+  },
+  {
+   "id": "top-cut-glasgow",
+   "name": "Top Cut",
+   "city": "Glasgow",
+   "url": "https://www.topcutsteak.co.uk/s/2026-09-11-Top-Cut-GLA-Main-Menu-July-2026.pdf",
+   "date": "2026-12-08",
+   "dishes": [
+    {
+     "course": "s",
+     "name": "Gordal olives",
+     "dish": null,
+     "group": null,
+     "price": 4.5
+    },
+    {
+     "course": "s",
+     "name": "Sourdough baguette, homemade butter",
+     "dish": "Sourdough and butter",
+     "group": "Bread",
+     "price": 5.0
+    },
+    {
+     "course": "s",
+     "name": "Beef dripping popcorn",
+     "dish": null,
+     "group": null,
+     "price": 1.5
+    },
+    {
+     "course": "m",
+     "name": "Picanha steak",
+     "dish": "Steak",
+     "group": "Steak and beef",
+     "price": 18.0
+    },
+    {
+     "course": "m",
+     "name": "British Wagyu rump steak",
+     "dish": "Steak",
+     "group": "Steak and beef",
+     "price": 25.0
+    },
+    {
+     "course": "m",
+     "name": "Triple cheeseburger",
+     "dish": "Burger",
+     "group": "Burgers and fried food",
+     "price": 15.0
+    },
+    {
+     "course": "m",
+     "name": "Wagyu triple cheeseburger",
+     "dish": "Burger",
+     "group": "Burgers and fried food",
+     "price": 18.0
+    },
+    {
+     "course": "m",
+     "name": "Flat iron steak",
+     "dish": "Steak",
+     "group": "Steak and beef",
+     "price": 15.0
+    },
+    {
+     "course": "m",
+     "name": "Truffled mac and cheese",
+     "dish": null,
+     "group": null,
+     "price": 11.0
+    },
+    {
+     "course": "m",
+     "name": "Sunday roast",
+     "dish": "Sunday roast",
+     "group": "Scottish and British classics",
+     "price": 25.0
+    },
+    {
+     "course": "d",
+     "name": "Beef dripping fries",
+     "dish": "Chips and fries",
+     "group": "Potatoes and fries",
+     "price": 4.75
+    },
+    {
+     "course": "d",
+     "name": "Buttered mash",
+     "dish": "Mash and pomme puree",
+     "group": "Potatoes and fries",
+     "price": 4.75
+    },
+    {
+     "course": "d",
+     "name": "Truffled mac and cheese side",
+     "dish": "Mac and cheese",
+     "group": "Pasta and Italian",
+     "price": 5.75
+    },
+    {
+     "course": "d",
+     "name": "Sautéed mixed mushrooms",
+     "dish": null,
+     "group": null,
+     "price": 5.25
+    },
+    {
+     "course": "d",
+     "name": "Grilled asparagus, crispy pancetta",
+     "dish": "Green vegetables",
+     "group": "Vegetables and salad",
+     "price": 5.5
+    },
+    {
+     "course": "d",
+     "name": "Padron peppers",
+     "dish": "Padron and other peppers",
+     "group": "Mediterranean and Middle Eastern",
+     "price": 4.75
+    },
+    {
+     "course": "d",
+     "name": "Garlic tenderstem broccoli",
+     "dish": "Green vegetables",
+     "group": "Vegetables and salad",
+     "price": 5.25
+    },
+    {
+     "course": "d",
+     "name": "Mixed salad",
+     "dish": "House salad",
+     "group": "Vegetables and salad",
+     "price": 4.0
+    },
+    {
+     "course": "d",
+     "name": "Caesar salad",
+     "dish": "Caesar salad",
+     "group": "Vegetables and salad",
+     "price": 5.5
+    }
+   ]
+  },
+  {
    "id": "two-fat-ladies-at-the-buttery-glasgow",
    "name": "Two Fat Ladies at The Buttery",
    "city": "Glasgow",
@@ -27777,6 +34955,70 @@
      "name": "IJ Mellis cheeses",
      "dish": "Cheese board",
      "group": "Cheese"
+    }
+   ]
+  },
+  {
+   "id": "unalome-by-graeme-cheevers-x",
+   "name": "UNALOME by Graeme Cheevers",
+   "city": "Glasgow",
+   "url": "https://www.unalomebygc.com/s/A-La-Carte-Menu-151026.pdf",
+   "date": "2026-12-08",
+   "dishes": [
+    {
+     "course": "s",
+     "name": "Roasted Orkney scallop",
+     "dish": "Scallops",
+     "group": "Shellfish and squid"
+    },
+    {
+     "course": "s",
+     "name": "Miso glazed Tarbert lobster",
+     "dish": null,
+     "group": null
+    },
+    {
+     "course": "s",
+     "name": "Torchon of ethical foie gras",
+     "dish": null,
+     "group": null
+    },
+    {
+     "course": "m",
+     "name": "Royal sea bream",
+     "dish": "Cod, hake and white fish",
+     "group": "Fish"
+    },
+    {
+     "course": "m",
+     "name": "Breast and leg of St Brides Farm duck",
+     "dish": "Duck",
+     "group": "Game and duck"
+    },
+    {
+     "course": "m",
+     "name": "Saddle of Borders roe deer",
+     "dish": "Venison",
+     "group": "Game and duck"
+    },
+    {
+     "course": "p",
+     "name": "Amazake set cream and Guyot pear",
+     "dish": "Fruit and berries",
+     "group": "Fruit and meringue"
+    },
+    {
+     "course": "p",
+     "name": "Michel Cluizel milk chocolate mousse",
+     "dish": "Chocolate mousse and pot",
+     "group": "Chocolate desserts"
+    },
+    {
+     "course": "p",
+     "name": "Farmhouse cheeses from the trolley",
+     "dish": "Cheese board",
+     "group": "Cheese",
+     "price": 20.0
     }
    ]
   },

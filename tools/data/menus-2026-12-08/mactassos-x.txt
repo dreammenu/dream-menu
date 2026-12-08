@@ -1,0 +1,14 @@
+#url https://mactassos.co.uk/menu
+m|Pork gyros wrap|7.9
+m|Chicken gyros wrap|7.9
+m|Mixed chicken and pork gyros wrap|7.9
+m|Halloumi gyros wrap|7.9
+m|Falafel gyros wrap|7.9
+m|Pork gyros plate|12.8
+m|Chicken gyros plate|12.8
+m|Mixed gyros plate|12.8
+d|Halloumi fries|4.9
+d|Chips|2.9
+d|Tzatziki|1.5
+d|Greek salad|4.9
+p|Baklava|3.9

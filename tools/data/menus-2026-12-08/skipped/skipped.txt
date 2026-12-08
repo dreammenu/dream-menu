@@ -173,3 +173,54 @@ top-cut-glasgow|Top Cut|not attempted: web search budget used up
 eighty-eight-glasgow|Eighty Eight|not attempted: web search budget used up
 piada-x|Piada|not attempted: web search budget used up
 chinaskis-x|Chinaskis|not attempted: web search budget used up
+roots-and-fruits-glasgow|Roots and Fruits|cafe menu is a JPG image only; page text lists breakfast dishes without prices
+curious-liquids-x|Curious Liquids|bar menu only via Google Docs/Drive link, not readable
+stereo-glasgow|Stereo|food menu not in page text on stereocafebar.com, no readable menu link
+kahawa-mzuri-specialty-coffee-x|Kahawa Mzuri Specialty Coffee|no own website or menu found
+dakota-glasgow-glasgow|Dakota Glasgow|grill menu is image; online tenkites menu fetch refused (permission)
+crazy-wok-x|Crazy Wok|no own website found, only listing/ordering sites
+peacock-s-ice-cream-x|Peacock's Ice Cream|no scoop shop menu on own site, only retail tubs; flavours page errored
+ssamm-korean-bbq-x|Ssamm Korean BBQ|online menu at ssamm.uk/glasgow is a JS app, no items readable
+the-jolly-tamil-x|The Jolly Tamil|no own website found in search
+st-luke-s-glasgow|St Luke's|call budget used; main menu is image https://www.stlukesglasgow.com/wp-content/uploads/2024/11/St-Lukes_New-Menu-2024_4-11-24_PRINT-V2.pdf.png, GF text PDF https://www.stlukesglasgow.com/wp-content/uploads/2024/12/St-Lukes_New-Menu-2024_GF-PROOF.pdf
+the-butchershop-x|The Butchershop|call budget used; a la carte PDF redirects to squarespace CDN https://static1.squarespace.com/static/6213607b33696849e7190dfb/t/6b03cc1ad6bf3c6e9dcfe44b/1795410970720/1.+BS+A+la+carte+Sept+2026+Nov+2026.pdf
+glaschu-restaurant-bar-x|Glaschu Restaurant & Bar|main menu PDF on elfsightcdn.com refused (permission): https://files.elfsightcdn.com/eafe4a4d-3436-495d-b748-5bdce62d911d/01e10daf-0781-4842-bc65-06e30cad7c2e/4026-Glaschu-Menu-Feb26-04-Online-.pdf
+sub-rosa-pizza-x|Sub Rosa Pizza|NOTE written from own homepage, no prices; order page subrosapizza.co.uk/order refused (permission)
+the-noble-glasgow|The Noble|own website not found in 2 searches
+gloriosa-x|Gloriosa|own site gloriosaglasgow.com not returned as a fetchable result; only listing sites found
+salandini-s-x|Salandini's|no own website found; daily-changing pasta menu
+the-italian-kitchen-x|The Italian Kitchen|call budget used; a la carte only as PDF https://italian-kitchen.co.uk/wp-content/uploads/2026/06/4.-ForMichelle-A-LA-CARTE-1.pdf
+sword-sushi-x|Sword Sushi|own site swordsushi.co.uk is a Square Online JS shop, no items readable
+sprigg-x|Sprigg|order.sprigg.co.uk is a JS shop, no items readable; sprigg.co.uk menu pages list names only
+the-finnieston-x|The Finnieston|a la carte PDF refused (permission): https://thefinniestonbar.com/files/A-La-Carte-Menu-Nov-2026.pdf
+naked-soup-glasgow|Naked Soup|no own website found in search
+eighty-eight-glasgow|Eighty Eight|no own website found in search; daily-changing menu
+panang-x|Panang|menu PDFs on panang.co.uk redirect off-domain, fetch blocked
+vietfresh-restaurant-x|Vietfresh Restaurant|no own website found, only listings
+brett-x|Brett|only own menu is old 2024 set-menu PDF on squarespace path (blocked); current set-price menu
+the-parlour-x|The Parlour|parlourbar.co.uk is a Belfast venue; no Glasgow own-site menu found
+basta-glasgow|Basta|bastapizza.com unreachable (robots.txt error)
+toast-tea-x|Toast Tea|no own website, only ordering platform and mall listing
+white-cart-chip-shop-glasgow|White Cart Chip Shop|no own website, only takeaway listings
+the-clarence-glasgow-x|The Clarence Glasgow|own menu PDF blocked previously; search found no own-site menu page
+corner-shop-x|Corner Shop|own site shows no menu or prices (per first attempt)
+the-iron-duke-glasgow|The Iron Duke|theironduke.co.uk menus page and PDF both failed (client error)
+porter-rye-x|Porter & Rye|porterandrye.com/menus is image-only
+the-pakora-bar-x|The Pakora Bar|no own site found; unclear if same as Murphy's Pakora Bar, not used
+kochchi-glasgow-x|KOCHCHI Glasgow|a la carte PDF redirects to filesusr.com CDN (https://8fc4a66e-adff-4cac-b6e6-9ecc7da88ce5.filesusr.com/ugd/408cdf_5b06c91bbf2e47238012e93546b213e0.pdf), call cap reached
+the-riverside-1901-x|The Riverside 1901|no own website found
+gost-bar-restaurant-x|Gost Bar & Restaurant|no own-site menu URL in search results
+rude-cookies-x|Rude Cookies|custom cookie and cake bakery, no dish menu
+piada-x|Piada|own Square site has no dishes or prices on home page
+the-loveable-rogue-x|The Loveable Rogue|a la carte PDF redirects to squarespace CDN, call cap reached
+zhima-x|Zhima|menu page found (zhima.co.uk/menu) but call cap reached; earlier PDF on squarespace CDN
+cardosi-s-x|Cardosi's|call cap reached; dinner PDF at https://www.cardosisrestaurant.co.uk/wp-content/uploads/Cardosis-NEW-Dinner-A3-Jan-26-1.pdf
+mondo-coatbridge|Mondo|a la carte page (mondocoatbridge.com/a-la-carte-menu/) stuck in http/https redirect loop
+dunya-restaurant-glasgow-x|Dunya Restaurant Glasgow|own ordering site dunya-restaurant.co.uk returns client error on fetch
+mharsanta-scottish-restaurant-bar-x|Mharsanta|call cap reached; dinner PDF at https://www.mharsanta.co.uk/s/2026-07-10-0410-Mharsanta-Main-Menu_folded_June-2026_WEB.pdf (squarespace, likely CDN redirect)
+malo-glasgow|Malo|wine and negroni bar, snacks/boards only; no own-site food menu found
+trust-by-modou-x|Trust by Modou|surprise tasting menu with no published dishes (5 courses, 30pp)
+the-caravan-shop-x|The Caravan Shop|menu PDF redirects to squarespace CDN, call cap reached
+yummy-roast-glasgow-x|Yummy Roast Glasgow|no own website (Facebook and delivery apps only)
+cafe-andaluz-glasgow|Cafe Andaluz, St Vincent Place|call cap reached; /glasgow page client error; try https://www.cafeandaluz.com/glasgow-city-centre or /menu
+chinaskis-x|Chinaskis|own site http://www.chinaskis.com fetch blocked (permission prompt not answered)

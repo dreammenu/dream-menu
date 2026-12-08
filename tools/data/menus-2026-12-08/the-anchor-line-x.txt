@@ -1,0 +1,56 @@
+#url https://www.theanchorline.co.uk/s/AL-A3-ALC-MENU-AW2026-Web-Copy.pdf
+s|Warm Anchor Line bread|6.95
+s|Haggis bon bons|7.95
+s|Bloody Mary oyster shot|7.95
+s|Perelló olives|5.95
+s|Smoked nuts|4.95
+s|Kilpatrick oysters (3)|14.95
+s|Cumbrae oysters (3)|12.95
+s|Rockefeller oysters (3)|14.95
+s|Winter salad|9.95
+s|King prawn cocktail|12.95
+s|Thai chilli mussels|10.95
+s|Wild mushroom gratin|10.95
+s|Fire roasted scallops|20.95
+s|Baked goats' cheese|12.95
+s|Chicken liver pâté|10.95
+s|Oscietra caviar|95
+s|Soup of the day|8.95
+s|Lobster and prawn bisque|12.95
+s|Porterhouse steak 1kg (sharing)|120
+s|Chateaubriand 650g (sharing)|89.95
+m|Winter salad|17.95
+m|Caesar salad|17.95
+m|Angel cut haddock|19.95
+m|Thai red chilli mussels|21.95
+m|Miso North Atlantic cod|27.95
+m|Roasted halibut|36.95
+m|Grilled half lobster frites|39.95
+m|Smoked chicken breast|24.95
+m|Beef stroganoff|26.95
+m|Roasted Gressingham duck|32.95
+m|Anchor Line burger|21.95
+m|Masala curry|19.95
+m|Sirloin steak 284g|38.95
+m|Rib-eye steak 284g|39.95
+m|Fillet steak 227g|42.95
+m|Sunday roast beef|26.95
+m|King prawn smoked mac and cheese|13.95
+d|Smoked mac and cheese|5.95
+d|Seasoned fries|5.95
+d|Hand cut chips|5.95
+d|Creamy mash|5.95
+d|Roast baby hasselback potatoes|5.95
+d|Fire roasted greens|7.95
+d|Beer battered onion rings|5.95
+d|Honey roast root vegetables|5.95
+d|Garlic mushrooms|5.95
+d|House salad|5.95
+p|White chocolate and Baileys cheesecake|9.95
+p|What a melon|9.95
+p|Lemon posset|9.95
+p|Chocolate fondant|9.95
+p|Panna cotta|9.95
+p|Duo of sorbet|6.95
+p|Affogato|7.95
+p|Anchor Line cheeseboard|13.95

@@ -1,0 +1,30 @@
+#url https://cdn.prod.website-files.com/6328390e6ed4e534878ed7c9/6782ac413b156ee6bbe27d1f_Sandro's%20Menu%20(1).pdf
+s|Stracciatella caprese (soft cheese, tomato, basil)|7.5
+s|Bruschetta classica (tomato)|7.5
+s|Bruschetta miste (mixed toppings)|7.5
+s|Arancini (fried rice balls, ragù)|7
+s|Taleggio fritto (fried taleggio cheese)|7.5
+s|Bufala (buffalo mozzarella)|7.5
+s|Tagliere misto (cured meats, cheese, vegetables board)|14.5
+m|Penne alla Norma (aubergine, ricotta)|10.5
+m|Penne puttanesca (olives, anchovies, capers)|12.5
+m|Rigatoni beef ragù|12.5
+m|Rigatoni carbonara|12
+m|Rigatoni funghi e salsiccia (mushroom, sausage)|12.5
+m|Pizza Bella Patata (potato)|
+m|Pizza Vegetarian|
+m|Pizza 4 cheese|
+m|Pizza Hot and spicy|
+m|Pizza Napoli (anchovies, capers, olives)|
+m|Pizza Marinara|
+m|Pizza Margherita|
+m|Pizza Margherita di bufala|
+m|Pizza Diavola (spicy salami)|
+m|Pizza Ham and mushroom|
+m|Pizza Capricciosa (ham, artichoke, olives)|
+d|Homemade bread, olive oil and balsamic|3.5
+d|Chips|
+d|Truffle and parmesan chips|
+d|Chips with scamorza cheese|
+d|Rocket and parmesan salad|4.95
+d|Friggitelli (fried sweet peppers) and tomato|5.5

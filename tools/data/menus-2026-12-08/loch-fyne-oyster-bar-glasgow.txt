@@ -1,0 +1,47 @@
+#url https://www.lochfyne.com/oyster-bar/menus
+s|Gordal olives|8
+d|Focaccia style bread basket|5
+s|Loch Fyne chowder|10.5
+s|Nduja flat bread, smoked mussels|10.5
+s|Anchovy flat bread|10
+s|Hand dived scallop, black pudding|6.5
+s|Hand dived scallop and nduja sausage|6.5
+s|Padron peppers|8
+s|Bradan rost roll (hot smoked salmon)|9
+s|Kedgeree Scotch egg|9
+s|Venison croquette|7
+s|Smoked haddock and potato omelette|12.5
+s|Isle of Mull cheddar and potato omelette|12.5
+s|Classic smoked salmon|18.5
+s|Bradan rost (hot smoked salmon)|18.5
+s|Bradan orach (smoked salmon)|19.5
+s|Kinglas fillet (smoked salmon)|19.5
+s|Fresh oysters (6)|20
+s|Oysters Rockefeller (each)|4.5
+s|Crispy oysters (each)|4.5
+s|Orkney mussels|14
+s|Langoustines, garlic butter|14
+s|Deli platter|35
+s|Smoked salmon platter|26
+s|Shellfish platter|110
+m|Scallops|28
+m|Peterhead haddock and chips|21
+m|Soft shell crab burger|18
+m|Loch Fyne trout|30
+m|Surf and turf|27
+m|Chilli squid plancha|22
+m|Roasted coley|21
+m|Venison haunch steak|23
+m|Braised lentils|19
+m|Roasted Tarbert lobster (whole)|55
+d|Hand cut chips and aioli|6.5
+d|Fries and aioli|6.5
+d|Seasonal vegetables|7
+d|Patatas bravas|7
+d|Caesar salad|7
+d|Rocket, pickles and cheddar salad|7
+p|Sticky toffee pudding|9
+p|Chocolate brownie|9
+p|Baked cheesecake|9
+p|Ice cream (per scoop)|2.5
+p|Deli cheese board|9

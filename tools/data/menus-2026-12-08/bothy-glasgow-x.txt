@@ -1,0 +1,28 @@
+#url https://bothyglasgow.co.uk/menu/bothy-glasgow-main-menu.pdf
+s|Goats cheese panna cotta|6.5
+s|Gordal and manzanilla olives|6.5
+s|Labneh and scallop roe|6.5
+s|Diver scallop|14.5
+s|Chicken liver parfait|11
+s|Baked beetroots|9.5
+s|Smoked mackerel|13
+s|Surf clams|13
+s|Cauliflower textures|9
+s|Lamb shoulder|19
+s|Seabass fillet|18
+s|Beef tartare|19
+s|Roasted hispi cabbage|14
+s|Haggis, neeps and skirlie|11
+s|Salt baked celeriac|14
+m|Rolled cod loin|29
+m|Roast wild grouse|29
+m|Red deer venison|30
+m|Scotch sirloin|37
+m|Pork tomahawk|49
+m|Sirloin club steak|65
+m|Monkfish tail|
+d|House pickle salad|6
+d|Grilled broccoli|6
+d|Chips|6
+d|Manchego polenta chips|6
+d|Green beans|6

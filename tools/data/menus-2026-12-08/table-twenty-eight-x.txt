@@ -1,0 +1,30 @@
+#url https://www.table28.co.uk/menus/main.pdf
+s|Freedom Bakery sourdough, cultured butter|5
+s|Gordal olives|5
+s|Tempura guindilla peppers|5
+s|Tuna tartare rosti|8
+s|Crispy cauliflower bites|6
+s|Cumbrae oysters (3)|10
+s|Pork chettinad croquettes|10
+s|Haggis Scotch egg|12
+s|Scallops a la plancha|14
+s|Barbecued hispi cabbage|8
+s|Sweet and sour pork belly skewer|10
+s|Kentucky fried calamari|10
+m|Skillet roasted half deboned chicken|22
+m|Braised lamb shoulder|20
+m|Pan fried cod|21
+m|Sriracha butter mussels|18
+m|Smash burger|18
+m|Pan fried duck breast|28
+m|Vegetable Thai green curry|18
+m|Pumpkin, truffle and ricotta agnolotti|20
+m|Rump steak 250g|28
+m|Sirloin steak 300g|38
+m|Ribeye steak 300g|38
+m|Fillet steak 250g|42
+d|Skinny fries|5.5
+d|Parmesan fries|6.5
+d|Leek and blue cheese gratin|7
+d|Crispy Brussels sprouts|6
+d|Green salad|5

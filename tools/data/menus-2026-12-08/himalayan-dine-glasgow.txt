@@ -1,0 +1,103 @@
+#url https://takeaway.himalayandineshawlands.co.uk/menu
+s|Vegetable pakora|4.95
+s|Chicken pakora|5.95
+s|Fish pakora|6.45
+s|Mushroom pakora|5.45
+s|Onion bhaji|4.95
+s|Haggis pakora|5.95
+s|Vegetable samosa|5.45
+s|Meat samosa|5.95
+s|Mixed pakora|6.45
+s|Nepalese chilli chicken|6.45
+s|Momo veg (Nepalese dumplings)|5.95
+s|Momo chicken (Nepalese dumplings)|6.45
+s|Garlic mushroom|6.45
+s|Veg spring roll|4.95
+s|Chicken spring roll|5.45
+s|Chicken 65|5.95
+s|Sharing platter for 2|9.95
+s|Chana poori|4.95
+s|Chicken poori|5.95
+s|Prawn poori|6.45
+s|Chicken tikka starter|5.95
+s|Chicken chaat|5.45
+s|Lamb tikka starter|6.95
+s|Tandoori chicken starter|5.95
+s|Tandoori king prawns|7.95
+s|Monkfish tikka starter|7.45
+s|Paneer tikka starter|5.95
+s|Lamb chops starter|6.95
+s|Chicken sekuwa (Nepalese grilled chicken)|5.95
+s|Lamb sekuwa (Nepalese grilled lamb)|6.95
+d|Mixed dips for 2|5.45
+d|Poppadoms|1
+d|Spiced onion|1.75
+d|Raita|1.95
+d|Mango chutney|1.95
+m|Chicken tikka main|13.95
+m|Lamb tikka main|14.95
+m|Chicken tikka shashlik|14.45
+m|Paneer tikka main|13.45
+m|Monkfish tikka main|15.95
+m|King prawn tikka|15.95
+m|Lamb chops main|14.95
+m|Tandoori chicken main|14.95
+m|Tandoori mixed grill|21.95
+m|Chicken tikka masala|10.95
+m|Butter chicken|10.95
+m|Kashmiri chicken korma|10.95
+m|Kashmiri lamb korma|11.95
+m|Himalayan ghost (lamb curry)|11.95
+m|Basil coriander lamb|11.95
+m|Bhindi ghost (lamb with okra)|11.95
+m|Jhinga masala (king prawn curry)|14.95
+m|Monkfish garlic chilli|14.95
+m|Goan fish curry|13.95
+m|Dal makhni|10.95
+m|Paneer tikka masala|11.45
+m|Korma|9.95
+m|Chasni|9.95
+m|Patia|9.95
+m|Bhuna|9.95
+m|Dopiaza|9.95
+m|Karahi|9.95
+m|Garlic chilli|9.95
+m|Jalfrezi|9.95
+m|Rogan josh|9.95
+m|Madras|9.95
+m|Saag|9.95
+m|Jaipuri|9.95
+m|Dhansak|9.95
+m|Momo chicken main|10.95
+m|Everest special lamb chops|14.45
+m|Nepalese chilli chicken main|11.95
+m|Sweet and sour chicken|11.95
+m|Chicken Manchurian|11.95
+m|Veg Manchurian|10.95
+m|Malekhu fish curry|14.45
+m|Lakeside chicken|11.95
+m|Chicken chow mein|11.45
+m|Chicken fried rice|10.95
+m|Tadka dal|9.45
+m|Aloo gobi|9.45
+m|Mutter paneer|9.95
+m|Saag paneer|9.95
+m|Bhindi masala|10.45
+m|Chana masala|9.95
+m|Chicken biryani|11.95
+m|Lamb biryani|12.95
+m|Vegetable biryani|10.95
+m|King prawn biryani|15.95
+d|Pilau rice|3.25
+d|Boiled rice|2.95
+d|Mushroom rice|3.95
+d|Lemon cashew nut rice|4.45
+d|Chips|3.25
+d|Spiced chips|3.95
+d|Plain naan|3.25
+d|Garlic naan|3.65
+d|Peshwari naan|4.45
+d|Cheese naan|4.45
+d|Chapati|1.85
+d|Plain paratha|3.45
+d|Stuffed paratha|3.95

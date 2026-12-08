@@ -1,0 +1,27 @@
+#url https://meatjointglasgow.com/wp-content/uploads/2016/12/mjALC2026-1.pdf
+s|Brie and beetroot|9.5
+s|Barra scallops|16
+s|Haggis, neeps and tatties|10.5
+s|Scotch duck egg|12.5
+s|Chef's soup|7.5
+m|Tomahawk steak|94
+m|Spiced cauliflower|20
+m|Wild red venison|28
+m|Rack of Ayrshire lamb|28
+m|Peterhead haddock|26
+m|Cote de boeuf|46
+m|Sirloin steak|44
+m|Fillet steak|44
+m|Chateaubriand|88
+d|Skin-on sea salted chips|5
+d|Beer battered onion rings|5.5
+d|Seasonal veg or house salad|5.5
+d|Garlic and herb roasted potatoes|5.5
+d|Baked mac and cheese|7
+d|King scallops over romesco|14
+d|Truffled parmesan chips|7.5
+d|Red wine jus|5
+d|Chimichurri|4
+d|Peppercorn sauce|4
+d|Truffled Diane sauce|5
+d|Garlic butter|4

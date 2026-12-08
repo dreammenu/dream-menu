@@ -22,7 +22,7 @@ R = {
        ('Charcuterie board', r'charcuterie|antipast|salumi|prosciutto|coppa|piattone'),
        ('Hummus and dips', r'hummus|humous|houmous|taramasalata|baba ?ganoush|muhammara|cods? roe dip'),
        ('Dumplings and dim sum', r'dumpling|dim sum|gyoza|bao\b|siu mai|wonton'), ('Pakora, bhaji and samosa', r'pakora|bhaji|samosa'),
-       ('Chaat and Indian street food', r'chaat|65\b|tikka'), ('Chicken wings', r'wing'), ('Ribs', r'\bribs?\b'),
+       ('Chaat and Indian street food', r'chaat|65\b|tikka'), ('Chicken wings', r'wing'), ('Ribs', r'^(?!.*corn).*\bribs?\b'),
        ('Fried chicken and tenders', r'fried chicken|tenders\b|popcorn chicken|karaage|goujon'), ('Sushi and sashimi', r'sushi|sashimi|maki|nigiri'),
        ('Tempura', r'tempura'), ('Pork belly', r'pork belly'), ('Mushrooms', r'mushroom|funghi'),
        ('Baked camembert and brie', r'camembert|brie\b'), ('Game', r'^(?!.*chicken).*(venison|pigeon|partridge|pheasant|grouse|rabbit|\bhare\b)'),

@@ -1,0 +1,106 @@
+#url https://mothernepal.co.uk/menu/
+s|Soup of the day|5.95
+s|Poppadom|1.95
+s|Spicy roasted poppadom|2.95
+d|Chutney tray|4.95
+s|Vegetable combo platter for 2|13.95
+s|Aloo tareko (spiced fried potato)|6.95
+s|Mushroom pakora|6.95
+s|Vegetable pakora|5.95
+s|Onion bhaji|6.95
+s|Garlic mushroom|6.95
+s|Vegetable samosa|6.95
+s|Pero paneer (spicy paneer)|7.95
+s|Paneer shashlik|7.95
+s|Vegetable samosa chaat|7.95
+s|Gobi Manchurian (cauliflower)|7.45
+s|Malai soya chaap|7.5
+s|Chicken momo (5)|7.95
+s|Sweet chilli momo (5)|8.95
+s|Sizzler momo (5)|10.95
+s|Jhol momo (dumplings in soup) (5)|8.95
+s|Fried momo (5)|7.95
+s|Schezwan momo (5)|8.95
+s|Vegetable momo (5)|6.95
+s|Chicken pakora|7.95
+s|Mixed pakora|7.95
+s|Chicken tikka|7.95
+s|Chicken 65|7.95
+s|Chilli chicken|7.95
+s|Chicken sekuwa (grilled chicken skewers)|7.95
+s|Chicken lollipop|7.95
+s|Rasilo lamb kebab|7.95
+s|Lamb chhoila (spiced grilled lamb)|9.95
+s|Lamb chops|9.95
+s|Mixed grill platter for 2|17.95
+s|Fish pakora|7.95
+s|Chilli calamari|8.95
+s|King prawn tempura|9.95
+s|Salmon tikka|9.95
+s|Chicken puree|7.95
+m|Chicken momo (10)|14.95
+m|Sweet chilli momo (10)|16.95
+m|Sizzler momo (10)|19.95
+m|Jhol momo (dumplings in soup) (10)|16.95
+m|Fried momo (10)|14.95
+m|Schezwan momo (10)|16.95
+m|Vegetable momo (10)|12.95
+m|Bhojpuri chicken|15.95
+m|Nilgiri lamb curry|17.95
+m|Nepali chicken curry|15.95
+m|Khasi ko masu (Nepali goat curry)|17.95
+m|Sherpa curry|15.95
+m|Jire khursani (cumin and chilli curry)|15.95
+m|Chettinad curry|15.95
+m|Kathmandu chicken|17.95
+m|Gurkha rifle curry|17.95
+m|Railway lamb curry|17.95
+m|Lamb shank|19.95
+m|King prawn masala|19.95
+m|Mixed seafood curry|18.95
+m|Jholilo machha (Nepali fish curry)|15.95
+m|Akabare kukhuro (chilli chicken curry)|17.95
+m|Tandoori chicken tikka|16.95
+m|Tandoori lamb chops|20.95
+m|Salmon tikka (main)|20.95
+m|Tandoori king prawn|21.95
+m|Mixed grill|22.95
+m|Palak paneer|12.95
+m|Butter paneer|13.95
+m|Chicken tikka masala|15.5
+m|Butter chicken|15.5
+m|Chicken korma|15.5
+m|Lamb korma|16.5
+m|Keema mutter|17.95
+m|Chicken biryani|16.95
+m|Lamb biryani|18.95
+m|Vegetable biryani|13.95
+m|King prawn biryani|19.95
+m|Chicken fried rice|
+m|Chicken noodles|
+m|Chicken Manchurian|
+m|Battered fish and chips|15.95
+m|Scampi and chips|15.95
+d|Dal makhani (side)|8.95
+d|Tarka daal (side)|8.95
+d|Bombay aloo (side)|8.95
+d|Saag aloo (side)|8.95
+d|Bhindi masala (side)|8.95
+d|Steamed rice|3.95
+d|Pilau rice|4.45
+d|Coconut rice|5.95
+d|Plain naan|3.5
+d|Garlic naan|4.25
+d|Cheese naan|5.95
+d|Peshwari naan|5.95
+d|Keema naan|5.95
+d|Lachha paratha|3.95
+d|Chapatti|1.5
+d|Chips|3.95
+d|Masala chips|4.95
+d|Raita|3.95
+p|Sticky toffee pudding|5.5
+p|Cheesecake|5.95
+p|Gulab jamun with ice cream|4.95
+p|Mango and pista kulfi|4.5
+p|Chocolate gateau|4.5

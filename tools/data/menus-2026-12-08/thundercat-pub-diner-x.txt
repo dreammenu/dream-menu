@@ -1,0 +1,53 @@
+#url https://thundercatpubdiner.co.uk/menu.html
+s|BBQ beef brisket burnt ends|8
+s|Street corn ribs|5.5
+s|Classic Caesar salad|5.5
+s|Deep fried pickles|6
+d|Creamy coleslaw|4.5
+s|Mini garlic pizza bread|6
+s|Halloumi nuggets|7.5
+s|Nashville hot honey mozzarella|8
+s|Southern fried chicken tenders (5)|9
+s|Southern fried cauliflower bites|6
+d|Seasoned fries, salt|4.5
+d|Seasoned fries, salt'n'chilli|6
+d|Seasoned fries, garlic herb butter and pecorino|6
+d|Loaded fries, Buffalo chicken|11
+d|Loaded fries, mac'n'cheese|11
+d|Loaded fries, Texan chilli|11
+d|Loaded fries, hot haggis|10
+m|Deep dish pizza, salt'n'chilli chicken|18
+m|Deep dish pizza, Italian sausage|18
+m|Deep dish pizza, Cheesus Crust (three cheese)|17
+m|Deep dish pizza, pepperoni|17
+m|Deep dish pizza, Buffalo chicken|18
+m|Deep dish pizza, BBQ|18
+m|Deep dish pizza, Mexico City|18
+m|Deep dish pizza, chorizo and black pudding|18
+m|Plain burger|9
+m|Classic cheeseburger|11
+m|Thundermac burger (mac'n'cheese)|14.5
+m|Smashed bacon cheeseburger|13
+m|Smashed chilli cheeseburger|15
+m|Vegan burger|11
+m|Buttermilk fried chicken sandwich|13
+m|Pulled pork sandwich|13
+m|Hot Texan beef chilli|11.5
+m|Michigan hot dog|11
+m|New York hot dog|11
+m|Chicago hot dog|11
+m|Thunderdog (mac'n'cheese, black pudding, chorizo)|11
+m|Classic mac'n'cheese|11
+m|Buffalo chicken mac'n'cheese|13
+m|BBQ meats mac'n'cheese|13
+m|Chorizo and black pudding mac'n'cheese|13
+m|Sriracha and crispy onion mac'n'cheese|11
+m|Fried chicken waffle with maple syrup|16
+m|Fried chicken mac'n'cheese waffle|17
+m|Mac'n'cheese waffle|14
+p|Banana Nutella waffle|10
+p|Biscoff waffle|10
+p|Chocolate pudding cake|6.5
+p|Vanilla cheesecake|6.5
+p|Choc chip cookie ice cream sandwich|5.5
+p|99 cone|2

@@ -1,0 +1,30 @@
+#url https://www.gamba.co.uk/december-a-la-carte
+s|Lindisfarne rock oysters (6)|25
+s|Fish soup, crabmeat, stem ginger, prawn dumplings|15
+s|Tuna tartare|18
+s|Trio of prawn cocktail|18
+s|Scallop sashimi|19
+s|Portland white crab tian|23
+s|Talisker whisky cured salmon gravlax|16
+s|Smoked duck, fennel and orange salad|18
+s|Mussels, half kilo|18
+m|Pan-roasted wild halibut|36
+m|Half Scottish lobster, garlic butter or thermidor, chips|40
+m|Scotch fillet surf and turf, king prawns, scallops|52
+m|Grilled lemon sole|36
+m|Lemon sole meunière|40
+m|Risotto nero (squid ink), scallops, squid, king prawns|40
+m|Monkfish and king scallops en papillote|38
+m|Prosciutto-wrapped cod|40
+m|Whole roasted sea bass|38
+m|Kilo pot of mussels, chips|32
+d|Gamba chips|6
+d|Roast potatoes in duck fat|6
+d|Chantenay carrots and Brussels sprouts|6
+d|Pear, walnut and rocket salad|6
+p|Sticky toffee pudding|11
+p|Chocolate orange lava cake|11
+p|Christmas pudding cheesecake|11
+p|Winter berry crumble|11
+p|Affogato|11
+p|Scottish cheese selection|16

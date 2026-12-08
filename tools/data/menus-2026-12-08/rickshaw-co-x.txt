@@ -1,0 +1,61 @@
+#url https://rickshawandco.com/menus/main-menu.pdf
+s|Grilled bhutta (grilled corn ribs)|4.75
+s|Paneer shashlik tikka|7.25
+s|Tandoori broccoli|6.5
+s|Garlic chicken tikka|7.5
+s|Aachari lamb chops (2)|8.95
+s|Vada pav (potato dumpling bun)|5.25
+s|Pav bhaji (vegetable curry with bread)|5.25
+s|Samosa|4.95
+s|Keema pav (spiced mince with bread)|5.75
+s|Beetroot chole bhature (puri with chickpeas)|5.5
+s|Chilli wings|5.75
+s|Papdi chaat (street snack)|5.25
+s|Bhel puri (puffed rice snack)|4.95
+s|Golgappa (puri with tamarind water)|5.25
+s|Vegetable pakora|4.95
+s|Chicken pakora|5.5
+s|Fish pakora|5.95
+s|Okra fries|5.95
+s|Chilli chicken|5.25
+s|Chilli paneer|5.25
+s|Prawn koliwada (crispy prawns)|6.5
+m|Tandoori salmon|10.5
+m|Tandoori jumbo prawns (2)|9.5
+m|Lamb handi|8.75
+m|Delhi style chicken curry|7.95
+m|Old school malaidar (spinach curry)|7.95
+m|Chicken korma|7.95
+m|Bengali king prawn curry|10.95
+m|Goan king prawn curry|10.95
+m|Vegetable dum biryani|9.5
+m|Matar paneer (peas and cottage cheese)|7.95
+m|Chana masala|7.5
+m|House special black daal|7.5
+m|Tadka daal|7.5
+m|Bombay aloo|7.5
+m|Cauliflower dhansak|7.5
+m|Mixed veg kadai|7.5
+m|Okra masala|7.95
+m|Chicken tikka roll (wrap)|8.25
+m|Lamb lajawab (slow-cooked lamb)|9.5
+m|Chatpata chicken|9.25
+m|Indian green curry (chicken)|8.75
+m|Paneer makhani|9.5
+m|Bomb butter chicken|10.5
+d|House quinoa salad|4.75
+d|Kachumber salad|4.75
+d|Chickpea salad|4.75
+d|Classic naan|2.95
+d|Garlic naan|3.5
+d|Roghani naan (coconut, cherries, sultanas)|4.25
+d|Tandoori roti|2.25
+d|Chapati|1.75
+d|Paratha|3.25
+d|Methi paratha (fenugreek bread)|3.5
+d|Steamed basmati rice|2.95
+d|Pilau rice|3.25
+d|Coconut rice|3.5
+d|Lemon rice|3.5
+d|Papadam and onion platter|3.5
+d|Chips|2.5

@@ -1,0 +1,74 @@
+#url https://www.rivarestaurants.com/riva/menus.html
+s|Zuppa del giorno (soup of the day)|8
+s|Minestrone|8
+s|Mozzarella e haggis fritti (fried mozzarella and haggis)|9.5
+s|Bruschetta pomodoro|8.5
+s|Pâté della casa (chicken liver pâté)|9
+s|Vitello tonnato (veal in tuna sauce)|9.5
+s|Involtini di Parma (goat's cheese in Parma ham)|9.5
+s|Carpaccio di bresaola (cured beef, burrata)|12.45
+s|Cozze (mussels) starter|13.45
+s|Gamberoni (king prawns, garlic chilli oil)|14.95
+s|Arancini|6
+s|Polpette (meatballs)|6
+s|Funghi fritti (fried mushrooms)|6
+s|Olive ascolane (stuffed fried olives)|6
+s|Prawns piccante|6
+m|Lasagne|16.5
+m|Penne arrabbiata|13.95
+m|Tagliatelle bolognese|16.5
+m|Spaghetti carbonara|15.95
+m|Penne Indianapoli (chicken, mushroom, curry cream)|17.45
+m|Penne Tropea (spicy sausage)|16.45
+m|Pasta alla Sorrentina (prawns, burrata)|21
+m|Spaghetti al pistacchio (smoked salmon, pistachio)|20.95
+m|Tagliatelle manzo (beef, mushroom cream)|19.95
+m|Linguine ai gamberoni (tiger prawns, cajun cream)|22
+m|Linguine marinara (seafood)|22
+m|Ravioli vodka|17.45
+m|Ravioli salsiccia (sausage)|17.45
+m|Risotto zucchine e pancetta|16.95
+m|Risotto Indianapoli (chicken, mushroom)|16.95
+m|Pizza Margherita|15.95
+m|Pizza Pepperoni|17.95
+m|Pizza alla Diavola (spicy salami, burrata)|18.95
+m|Pizza Prosciutto e funghi|18.95
+m|Pizza Ortolana (vegetable)|17.95
+m|Pizza Capra (goat's cheese, onion)|17.95
+m|Pizza Calabrese (sausage, pancetta, truffle)|21
+m|Pizza Toscana (sausage, chilli)|18.95
+m|Pizza Scozzese (haggis, chicken)|21.45
+m|Pizza Parma (Parma ham, rocket)|21
+m|Pizza Carne (mixed meats)|22.45
+m|Pizza Piccante (nduja)|21.95
+m|Filetto alla griglia (fillet steak 10oz)|42
+m|Entrecote alla griglia (sirloin steak 10oz)|35
+m|Vitello Milanese (breaded veal)|29.95
+m|Vitello Marsala (veal, Marsala sauce)|29.95
+m|Vitello alla griglia (grilled veal)|28.95
+m|Pollo haggis (chicken topped with haggis)|28.95
+m|Pollo Milanese (breaded chicken)|24.95
+m|Pollo nduja e pomodoro|24.95
+m|Branzino alla griglia (grilled sea bass)|28.45
+m|Cozze (mussels) main|20.95
+m|Grigliata di capesante e gamberoni (scallops and prawns)|34
+m|Involtini di sogliola (rolled sole, scallops)|34
+m|Sogliola alla griglia (grilled sole, caper butter)|29.95
+m|Pollo e capra salad (chicken, goat's cheese)|21.95
+m|Manzo salad (beef, ham, burrata)|22.95
+d|Mixed salad|5.95
+d|Tomato and onion salad|5.95
+d|Rocket and parmesan salad|5.95
+d|Onion rings|5.95
+d|Burrata, cherry tomatoes and pesto|6.95
+d|Skinny fries|5.95
+d|Parmesan, black pepper and truffle oil fries|6
+d|Curry and garlic seasoned fries|6
+d|Salt and chilli fries|6
+d|Garlic bread|6
+d|Garlic bread with cheese|6.5
+d|Seasonal vegetables|5.95
+d|Italian bread|4.95
+d|House marinated olives|4.95
+d|Focaccia rosmarino|10.5
+d|Focaccia bianca (mozzarella)|11

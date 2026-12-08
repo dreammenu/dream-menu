@@ -215,3 +215,8 @@ Left out: two bakeries (shop listings, not menus), and menus older than 2024 (La
 Some menus are takeaway or festive editions where that was the only food menu online (Mister Singh's, Kelp). Skipped venues and reasons:
 tools/data/menus-2026-12-08/skipped/skipped.txt. About 54 venues were not searched because the shared web search allowance ran out; retry them first.
 Squarespace-hosted PDFs (static1.squarespace.com) were refused by the fetch tool; allowing that host would recover several venues.
+
+# Fourth round, 8 December 2026 (helpers, second wave)
+
+Four helpers retried 76 Glasgow venues (never searched, refused or cut short in round three): 26 menus written, 25 used (125 in the audit, 111 in Glasgow).
+Left out: Pure Sweet (a dessert shop; it would tilt the dessert shares). Alston's file is its set menu (no à la carte online).
