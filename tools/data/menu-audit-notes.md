@@ -220,3 +220,8 @@ Squarespace-hosted PDFs (static1.squarespace.com) were refused by the fetch tool
 
 Four helpers retried 76 Glasgow venues (never searched, refused or cut short in round three): 26 menus written, 25 used (125 in the audit, 111 in Glasgow).
 Left out: Pure Sweet (a dessert shop; it would tilt the dessert shares). Alston's file is its set menu (no à la carte online).
+
+# Fifth round, 8 December 2026 (Edinburgh helpers)
+
+Four helpers worked through the 83 Edinburgh venues guests name at least twice: 38 menus written, 36 used (159 in the audit: 111 Glasgow, 44 Edinburgh).
+Left out as too old: Makars Mash Bar (2021), Kampong Ah Lee (2022 delivery menu). /analysis/menus gains a Glasgow against Edinburgh section.

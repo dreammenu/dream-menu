@@ -1,0 +1,44 @@
+#url https://www.yamatoedinburgh.co.uk/menu
+s|Miso soup|3.9
+s|Dobinmushi (teapot seafood broth)|9.5
+s|Chawanmushi (savoury egg custard), prawns, truffle|6.9
+s|Crispy nori|5.5
+s|Karaage (Japanese fried chicken)|8.9
+s|Crispy Brussels sprouts, yuzu, pine nuts|7.2
+s|Edamame|5.5
+s|Agedashi tofu|8.5
+s|Takoyaki (octopus balls)|6.7
+s|Grilled aubergine, sweet miso|9.2
+s|Gyoza, chicken and vegetable|6.2
+s|Snow crab Vulcan|10.9
+s|Salmon and avocado cream|10.5
+s|Seared tuna, chilli ponzu|11.95
+s|Scallop tempura|13.9
+s|King prawn tempura|13.9
+s|Squid tempura|12.9
+s|Vegetable tempura|11.9
+s|Grilled wagyu nigiri|14.5
+s|Scottish salmon sashimi|9.2
+s|O-toro (fatty tuna) sashimi|15.8
+s|Scottish salmon nigiri|6.6
+s|Bluefin tuna nigiri|7.9
+s|Grilled salmon nigiri|7.1
+s|Salmon and avocado maki|6.2
+s|Spicy tuna temaki (hand roll)|6.9
+s|California roll|13.5
+s|Dragon roll|15.9
+s|Rainbow roll|15.5
+s|Soft shell crab roll|15.5
+s|Tokyo roll|13.9
+s|Futomaki|13.5
+m|BBQ eel rice|13.9
+m|Kaisen donburi (seafood rice bowl)|19.9
+m|Black cod saikyo miso|31.5
+m|Hamachi kama (yellowtail collar)|17.9
+m|Hoba miso sirloin beef 8oz|25.5
+m|Teppan teriyaki salmon|17.9
+m|Tempura platter|32.5
+m|Yamato sashimi platter 20pcs|42.9
+m|Omakase grilled nigiri 7pcs|37.5
+d|Wakame seaweed salad|5
+d|Sashimi salad|9.9

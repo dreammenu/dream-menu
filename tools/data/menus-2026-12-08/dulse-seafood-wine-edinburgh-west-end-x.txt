@@ -1,0 +1,22 @@
+#url https://www.dulse.co.uk/food
+s|Market oysters, daily dressings|4.5
+s|Homemade focaccia, butter|7
+s|Gordal picante olives, lemon thyme, garlic|6
+s|BBQ new potatoes, crème fraîche, Oscietra caviar|42
+s|Trout pastrami, rye bread, crème fraîche|17
+s|Arbroath Smokie croquettes, brown crab emulsion|15
+s|Dayboat squid, nduja chilli crisp, charred lime|18
+s|Shetland mussels marinière, buttered crumpet|18
+s|Skye langoustines, roasted garlic, smoked butter|
+s|Orkney scallop in half shell, truffled peppercorn sauce|16
+s|Premium shellfish platter, garlic herb butter, focaccia|
+m|BBQ octopus, lobster bisque, merguez, orzo|32
+m|Shetland cod, butternut squash, brown butter, sage|38
+m|Steelhead trout, Puy lentil cassoulet, chermoula|35
+m|Roasted cauliflower, romesco, salsa verde, sesame|30
+m|Braised beef cheek, Jerusalem artichoke, cavolo nero|38
+m|Champagne baked market fish, chive velouté|
+m|St Abbs lobster, garlic herb butter|
+d|Bitter leaf salad, honey mustard, croutons|8
+d|Dulse seaweed potatoes|8
+d|Tenderstem broccoli, bagna càuda, pangrattato|8.5

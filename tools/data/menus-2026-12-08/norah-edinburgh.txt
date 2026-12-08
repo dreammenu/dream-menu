@@ -1,0 +1,18 @@
+#url https://www.norahnewhaven.co.uk/menu
+s|Manzanilla olives|3.5
+s|Coolea cheese and pickles|4
+s|Fried panisse, lemon, pickled chilli|4
+s|Chickpea and dill broth|6
+s|Grilled purple sprouting broccoli, ricotta, chilli oil|8
+s|Smoked mackerel on toast, mustard, pickled red onions|9
+s|Denhead asparagus, caesar dressing, boiled egg|12
+m|Wild garlic gnudi, tomato, parmesan|12
+m|Sausage, egg and chips|14
+m|Pork, beef and raisin meatballs, puy lentils, salsa verde|15
+m|Roast cod, potatoes, Kalamata olives, aioli|16
+d|Soda bread and butter|3.5
+d|Chips|4
+d|Green salad with Parmesan|5
+p|Soda bread ice cream|5
+p|Blood orange sorbet and Campari|6.5
+p|Bay rice pudding, poached rhubarb|7

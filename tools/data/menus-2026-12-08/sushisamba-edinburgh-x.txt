@@ -1,0 +1,56 @@
+#url https://www.sushisamba.com/wp-content/uploads/2026/01/SUSHISAMBA-Edinburgh-Winter-All-Day-Dining-Menu-2025.pdf
+s|Edamame, sea salt, lime|5
+s|Padrón peppers|6
+s|Plantain chips, aji amarillo|6
+s|Miso soup|5
+s|Green bean tempura, truffle aioli|10
+s|Salt and pepper squid|15
+s|A5 wagyu gyoza|22
+s|Shrimp tempura|21
+s|Crispy yellowtail taquitos|17
+s|Crispy crab taquitos|22
+s|Crispy vegetable taquitos|9
+s|Seaweed salad|14
+s|Baby gem salad|14
+s|Samba salad|10
+s|Heritage tomato salad|10
+s|Tuna seviche|17
+s|Salmon seviche|15
+s|Lobster seviche|26
+s|Kanpachi tiradito (sliced raw fish)|18
+s|Toro tiradito|18
+s|Yellowtail tiradito|13
+s|Sea bass tiradito|14
+m|Robata black cod miso|26
+m|Robata pork belly, butterscotch miso|18
+m|Robata lamb chop, red miso|26
+m|Chicken a la brasa, aji amarillo aioli|24
+m|Robata pork rib, charred pineapple salsa|22
+m|Robata eggplant|9
+m|Robata asparagus|11
+m|Robata mushroom jalapeño|12
+m|A5 Kagoshima wagyu ishiyaki|90
+m|A5 wagyu filet|80
+m|Moqueca mista (Brazilian seafood stew)|35
+m|Churrasco Rio Grande (mixed grill)|55
+m|Mushroom tobanyaki|18
+m|Black cod with asparagus|40
+m|Short ribs|32
+m|Mar & Terra (surf and turf)|120
+m|Samba Edinburgh roll|24
+m|Carioca roll|22
+m|Matsuri roll|16
+m|Neo Tokyo roll|16
+m|Sasa roll|15
+m|Tiger maki|17
+m|California roll|17
+m|Wagyu tetsu roll|22
+m|Veggie roll|11
+m|Sashimi omakase, 5 pcs|40
+m|Nigiri omakase, 7 pcs|32
+m|Vegetarian omakase|15
+d|Japanese steamed rice|4
+d|Peruvian corn|6
+d|Coconut rice|4
+d|Black truffle rice|18
+d|Grilled tenderstem broccoli|6

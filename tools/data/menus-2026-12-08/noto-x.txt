@@ -1,0 +1,15 @@
+#url https://notoedinburgh.co.uk/
+s|Bing bread, miso brown butter, whipped tofu, chilli|10
+s|North Sea crab, warm butter, focaccia|15
+s|Kingfish sashimi, nashi pear, kumquat|15
+s|Beef tartare, oyster, nori crumpet|17
+s|Mushroom & truffle chawanmushi (savoury egg custard), parmesan|14
+s|Beetroot salad, smoked creme fraiche, pak choi|12
+s|Kimchi beignet, apple & ginger syrup, chives|12
+s|Lobster & prawn toast, fennel salad, sesame|18
+s|Katsu chicken kyiv, cucumber, kohlrabi|18
+m|Udon, chestnut XO, miso cauliflower|20
+m|BBQ monkfish, clams, wakame, beurre blanc|28
+m|Lamb rump, aubergine XO, broad bean|32
+p|Chocolate mousse, sesame praline, shio koji ice cream|12
+p|Spiced pumpkin tart, kinako, miso ice cream|12

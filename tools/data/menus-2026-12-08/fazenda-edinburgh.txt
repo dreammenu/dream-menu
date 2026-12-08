@@ -1,0 +1,41 @@
+#url https://fogodechao.uk/menu-detail/?location=4605&type=menu-food
+s|Wagyu empanadas|8.5
+s|Croquetas de asado (beef rib croquettes)|8.5
+s|Lobster mac & cheese|16.5
+s|Snow crab cluster|18
+s|Grilled cheese, Malagueta honey|6.5
+s|Butter-bathed lobster tail|19.5
+s|Jumbo prawn cocktail|16.5
+s|Seafood platter|41
+s|Roasted bone marrow|8.5
+s|Bolinho de bacalhau (salt cod fritters)|8.5
+s|Seafood tower|85
+s|Pao de queijo (cheese bread)|5.5
+s|Queen scallops|19
+s|Burrata & chorizo|8.5
+s|Beef skewer|16
+s|Lamb skewer|14
+s|Pork skewer|13
+m|Picanha burger|
+m|Lobster roll|22
+m|Dry-aged tomahawk steak|95
+m|Wagyu New York strip|105
+m|Full churrasco (grilled meats carved at table)|41
+m|Indulgent churrasco|61
+m|Single cut churrasco|35
+m|Market table and feijoada (black bean stew)|22
+m|Lobster moqueca (coconut stew)|39
+m|Vegetable moqueca (coconut stew)|28
+m|Tuna steak|39
+m|Branzino (sea bass)|39
+m|Beetroot & goat's cheese pasta|27
+m|Truffle risotto|28
+p|Brazilian sweet treats|8.6
+p|Doce de leite coulant|9.1
+p|Chocolate marquise|9.1
+p|Brulee cheesecake|8.8
+p|Churros|6.6
+p|Key lime pie|9.5
+p|Tres leches cake|9.1
+p|Brigadeiros (chocolate truffles)|8.1
+p|Sorbet & ice cream selection|8.1

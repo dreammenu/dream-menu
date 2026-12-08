@@ -1,0 +1,24 @@
+#url https://www.vinette.co.uk/s/Online-Dinner-n8ps.pdf
+s|Gilda (anchovy, olives, guindilla peppers)|6
+s|Pig's head croquette, espelette|7
+s|Potato chips, cream cheese, trout roe|8
+s|Cured sea bream, blood orange, dill|16
+s|Beetroot carpaccio, chèvre, hazelnuts|14
+s|Duck liver parfait, pear chutney, brioche|14
+s|Beef tartare, cured egg yolk, tarragon|16
+s|Duck hearts au poivre, brioche|15
+s|Parmesan custard, quince, lavosh mille-feuille|13
+m|Glazed beef short rib, heritage carrots, shallots|27
+m|Corn fed chicken, squash, pumpkin seeds, sage|25
+m|Vinette burger, bacon jam, mornay sauce|18
+m|Cod, clams, beurre blanc, samphire|28
+m|Leek and onion tarte tatin, goats curd, pine nuts|18
+d|Fries|6
+d|Braised baby leek, apple, parmesan|6
+d|Green salad|6
+d|Potato and celeriac tartiflette|7
+d|Charred hispi cabbage, dijon, lardons|7
+p|Chèvre, honey and walnut|7
+p|Marjolaine cake, praline, salted milk|10
+p|Vanilla custard slice, strawberry|8
+p|Paris-brest, white chocolate, sour cherry|10

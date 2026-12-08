@@ -1,0 +1,46 @@
+#url https://soulvegan.uk/wp-content/uploads/2026/08/Soul-Vegan-Menu-August-2026.pdf
+s|Potato crackers, mango sauce|
+s|Aromatic pancakes (sharing)|
+s|Sweet corn soup|
+s|Tom yum soup|
+s|Hot & sour soup|
+s|Deep fried wonton|
+s|Deep fried cabbage ball|
+s|Crispy spring roll|
+s|Deep fried sweetcorn fritter|
+s|Gyoza|
+s|Salt & pepper lotus root|
+s|Crispy mixed mushroom|
+s|Satay tofu|
+s|Archar (pickled vegetables)|
+s|Corn ribs, Guinness sauce|
+m|Pak choi, mushroom sauce|
+m|Soul's special deep fried tofu|
+m|Rendang lion's mane mushroom (dry coconut curry)|
+m|King oyster mushrooms, lemon sauce|
+m|Mushroom in ginger & wine broth|
+m|Sweet & sour lion's mane mushroom|
+m|Monk's mixed vegetables|
+m|Green curry tofu, mixed vegetables|
+m|Kung pao homemade yam abacus (taro dumplings)|
+m|Ma po tofu|
+m|Soft tofu, black bean sauce|
+m|Laksa noodles (spicy coconut noodle soup)|
+m|Singapore rice noodles|
+m|Wonton soup noodles|
+m|Mixed vegetable fried udon|
+m|Pineapple fried rice|
+m|Katsu curry, king oyster mushroom|
+m|Nasi lemak (coconut rice plate)|
+m|Gan lau mee (dry tossed noodles)|
+m|Tom yum rice noodles|
+m|Two BBQ combination rice|
+d|Fried rice|
+d|Fried noodles|
+d|Salt & pepper chips|
+d|Boiled rice|
+d|Coconut rice|
+d|Crispy chips|
+p|Deep fried sweet potatoes, ice cream|
+p|Banana fritters, ice cream|
+p|Ice cream scoop|

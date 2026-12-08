@@ -1,0 +1,12 @@
+#url https://stockbridgeeatinghouse.co.uk/menu/
+s|Bread and butter|2.5
+s|Olives|3.5
+s|Monkfish cheeks, tartare sauce|9.5
+s|Devilled lamb kidneys on toast|8.5
+s|Roast bone marrow|
+m|Venison mince on dripping toast|15.5
+m|Beef and marrow burger au poivre|17.5
+m|Roast chicken, morels, sherry and mustard|22.9
+m|Smoked eel, mash and bacon|19.9
+m|Bavette, Café de Paris butter, dripping chips|29.5
+p|Chocolate mousse|5.5

@@ -133,6 +133,29 @@ shape = [(C, *per_menu(k)) for k, C, _ in COURSES]
 veg = sum(1 for v in V if any(d.get('dish') == 'Vegetarian or vegan main' for d in v['dishes']))
 no_dess = N - sum(1 for v in V if any(d['course'] == 'p' for d in v['dishes']))
 
+# ---------------------------------------------------------------- Glasgow against Edinburgh (8 Dec 2026, once Edinburgh passed 40 menus)
+def city_share(city):
+    out = {}
+    for k, C, _ in COURSES:
+        mv = [v for v in V if v['city'] == city and any(d['course'] == k for d in v['dishes'])]
+        if not mv:
+            continue
+        cnt = collections.Counter(l for v in mv for l in {d['dish'] for d in v['dishes'] if d['course'] == k and d.get('dish')})
+        out[C] = (len(mv), {l: 100 * n / len(mv) for l, n in cnt.items()})
+    return out
+GS, ES = city_share('Glasgow'), city_share('Edinburgh')
+city_rows = []
+for k, C, _ in COURSES:
+    if C in GS and C in ES and ES[C][0] >= 15:
+        for l in set(GS[C][1]) | set(ES[C][1]):
+            g, e = GS[C][1].get(l, 0), ES[C][1].get(l, 0)
+            if max(g, e) >= 15:
+                city_rows.append((C, l, g, e, e - g, GS[C][0], ES[C][0]))
+city_rows.sort(key=lambda r: -abs(r[4]))
+city_tbl = table(['Course', 'Dish', 'Glasgow menus', 'Edinburgh menus', 'Difference'],
+                 [[C, f'<b>{esc(l)}</b>', f'{g:.0f}%', f'{e:.0f}%', ('+' if d > 0 else '\u2212') + f'{abs(d):.0f} pts'] for C, l, g, e, d, ng, ne in city_rows[:14]], num_cols=(2, 3, 4))
+n_gla, n_edi = cities.get('Glasgow', 0), cities.get('Edinburgh', 0)
+
 # ---------------------------------------------------------------- the page
 kp = lambda b, s: f'<div class=cs-kpi><b>{b}</b><span>{s}</span></div>'
 top_gap = gap_rows[0] if gap_rows else None
@@ -148,7 +171,7 @@ cover = (f'<section class="cs-cover"><div class="wrap"><div class="cs-series"><s
          + (kp("£" + format(CP["Main"]["median"], ".2f"), "median main") if "Main" in CP else '') + kp(no_dess, "menus with no desserts online") + '</div></div></section>')
 
 secs = [('brief', 'In brief'), ('courses', 'Course by course'), ('gaps', 'The gaps'), ('groups', 'Food groups'), ('prices', 'Prices'),
-        ('shape', 'The shape of a menu'), ('venues', 'The menus read'), ('method', 'How it is built')]
+        ('shape', 'The shape of a menu'), ('cities', 'Glasgow and Edinburgh'), ('venues', 'The menus read'), ('method', 'How it is built')]
 toc = '<nav class="cs-toc" aria-label="Contents"><b>Contents</b><ol>' + ''.join(f'<li><a href="#{i}"><span>{n + 1:02d}</span>{esc(t)}</a></li>' for n, (i, t) in enumerate(secs)) + '</ol></nav>'
 sec = lambda i, n, kick, h2, lede, body: f'<section id="{i}"><p class="cs-kicker">{n:02d} · {kick}</p><h2>{h2}</h2><p class="cs-lede">{lede}</p>{body}</section>'
 stakes_all = [r for r in rows if r['read'] == 'Table stakes']
@@ -176,8 +199,9 @@ body = (sec('brief', 1, 'In brief', 'What the menus say', f'From {N} published m
         + sec('shape', 6, 'The shape of a menu', 'How many dishes a menu offers, course by course',
               'The median number of dishes on menus that list the course.',
               table(['Course', 'Median dishes listed', 'Menus listing the course'], [[C, f'{m:g}', str(n)] for C, m, n in shape], num_cols=(1, 2)))
-        + sec('venues', 7, 'The menus read', f'{N} venues guests name', 'Each menu was read from the venue’s own website or its own PDF on the date shown. Menus change; Dream Menu reads them again as it grows the audit.', venues_tbl)
-        + sec('method', 8, 'How it is built', 'The method',
+        + (sec('cities', 7, 'Glasgow and Edinburgh', 'Where the two cities\u2019 menus differ', f'Share of menus listing each dish in each city ({n_gla} Glasgow menus, {n_edi} Edinburgh), largest differences first. Dishes on fewer than 15% of menus in both cities are left out.', city_tbl) if city_rows else '')
+        + sec('venues', 8, 'The menus read', f'{N} venues guests name', 'Each menu was read from the venue’s own website or its own PDF on the date shown. Menus change; Dream Menu reads them again as it grows the audit.', venues_tbl)
+        + sec('method', 9, 'How it is built', 'The method',
               '<span>Venues are chosen by how often guests name them. Each dish on a menu is matched to one of the dishes Dream Menu tracks (or left unmatched); a dish counts once per menu. '
               'Shares are worked out per course over the menus where that course was read, so a menu that keeps desserts on a separate card does not count as &ldquo;no tiramisu&rdquo;. '
               f'Guest shares come from {fmt(P["n_all"])} interviews. {n_map:,} of {n_dish:,} dishes matched a tracked dish. Delivery apps, listings and photos of menus are not used.</span>', ''))

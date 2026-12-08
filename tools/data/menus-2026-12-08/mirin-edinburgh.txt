@@ -1,0 +1,19 @@
+#url https://www.mirin.uk/menu?menu=menu
+s|Roe deer & pork shoulder dumplings, chilli & kaffir lime broth|9
+s|Smoked mackerel & pea dumplings, laksa broth|9
+s|Courgette, edamame & green bean dumplings, shiitake broth|8.5
+s|BBQ monkfish cheek, smoked bacon, passionfruit, seaweed|17.5
+s|Sika deer venison tartare, togarashi potato crisps|18
+s|Kimchi crust wagyu smash burger|16
+s|Speyside ox cheek, Xacuti curry, kohlrabi raita|18.5
+s|Mushroom & garlic|15
+s|Grouse|16.5
+s|Oyster|4
+s|Sesame salad|5
+s|Courgette|14
+s|Langoustine|18
+s|Bo'ness lamb|15
+s|Larb|15
+s|Hot chicken|16
+p|Pineapple cheesecake|10
+p|Chilled coconut rice pudding, sake cherries|10

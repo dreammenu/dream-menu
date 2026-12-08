@@ -1,0 +1,24 @@
+#url https://www.thepalmerstonedinburgh.co.uk/s/June-Sample.pdf
+s|Spiced lentil soup, coriander, yoghurt, almonds|9
+s|Roast hispi cabbage, tahini dressing, dukkah|11
+s|Runner bean salad, peas, lemon, walnuts|13
+s|Pickled herring, soda bread, kohlrabi, buttermilk dressing|13
+s|Veal shin, tongue and parsley terrine, cornichons|13
+s|Potted venison, pickled chilli, mint, dripping toast|
+s|Roast carrots, bulgur wheat, pickled raisins, harissa yoghurt|
+m|Braised green beans, tomatoes, polenta, goat's curd, salmoriglio|
+m|Pappardelle, Borders venison ragu, parmesan|
+m|Fish stew, hake, gurnard, mussels, aioli|
+m|Plaice, smoked bacon, baby gem, peas, creme fraiche|
+m|Fried Wagyu beef liver, chips, spinach, red wine figs|
+m|Braised venison shoulder, white beans, green sauce|
+m|Grilled Shetland lamb chops, freekeh, runner beans, anchoiade|
+d|New potatoes|
+d|Green salad|
+p|Apricot and almond tart, creme fraiche|
+p|Buttermilk panna cotta, strawberries, pistachios|
+p|Piedmontese bonet (chocolate custard), brandy cherries|
+p|Coffee ice cream, chocolate sauce|
+p|Strawberry and orange sorbet|
+p|Cold rice pudding, rhubarb jam|
+p|Isle of Mull cheddar, apple, walnuts, honey|

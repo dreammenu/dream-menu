@@ -1,0 +1,18 @@
+#url https://pomelocafe.co.uk/sample-menus/
+m|Hand-ripped noodles, pork or roast vegetables, chilli sauce|
+m|Fried chicken sandwich, pineapple bun|
+m|Vegan Buddha bowl|
+d|Garlic and chilli hash browns|
+s|Banchan (Korean small side dishes)|
+s|Burrata|
+s|Venison tartare|
+s|Roasted squash|
+s|Kaki fruit (persimmon)|
+s|Pork and wood ear mushroom larb|
+s|Squid|
+d|Cabbage, beans, miso|
+s|Tenderstem, hot honey, roasted peppers|
+m|Pomelo noodles, mapo mushrooms, whipped sesame tofu|
+m|Strip loin, black bean, pepper salad|
+m|Chicken, sweetcorn, barley|
+m|Braised vegetables, tofu|

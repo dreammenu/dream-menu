@@ -1,0 +1,9 @@
+#url https://www.albysleith.co.uk/s/order
+m|Salt and chilli chicken sandwich, chiu chow mayo|14
+m|Sweet potato and whipped ricotta sandwich, chilli crisp|13
+m|Spiced roasted cauliflower sandwich, lemon tahini, zhug|12.5
+m|Sardine melt toastie, cheddar, mozzarella|11
+s|Pork and prawn wontons, dipping sauce|8
+d|Collard greens, pangrattato|6
+d|Butterbean and herb salad, tahini orange dressing|6
+d|Fries with oregano|4.5

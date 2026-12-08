@@ -1,0 +1,28 @@
+#url https://thegildedsaloon.co.uk/
+s|Oysters, tomato oil, pickled celery & espelette|3
+s|Smoked almonds|4.5
+s|Company sourdough bread, cultured butter|4.5
+s|Deviled eggs, buckwheat chilli crisp|3.5
+s|Pork skewer, black garlic, cured egg yolk|4.5
+s|Isle of Mull Welsh rarebit, red onion chutney|8
+s|Selection of pickles|5
+s|Shetland mussel parfait, seaweed crumpet|6
+s|Celeriac & leek dumplings, burnt onion broth|8
+s|Cured sea trout, pickled squash, pine nut dressing|9
+s|Venison mince on toast, prune ketchup|10
+m|Sunday roast|24
+m|Half roast chicken & chips|24
+m|Beef burger & chips|17
+m|Wild mushroom pie|15
+m|Beef shin & suet pie|15
+m|Roasted maitake mushroom|17
+m|Braised duck leg, red cabbage, spiced plum jus|19
+m|Baked cod bourguignon|21
+d|Hand cut chips|6
+d|Phantassie salad|5
+d|Brown butter sprouts, lardo|5
+d|Maple roasted parsnips|5
+d|Confit Pink Fir potatoes|5
+p|Sticky toffee pudding, ginger, miso|7.5
+p|Seasonal sorbet, olive oil shortbread|7
+p|Treacle tart, orange crème fraîche|6

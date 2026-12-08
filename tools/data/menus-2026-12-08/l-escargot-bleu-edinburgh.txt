@@ -1,0 +1,20 @@
+#url https://www.lescargotbleu.co.uk/s/Sample-ALC-3-course.pdf
+s|Velvet crab bisque, rouille, cheese and croutons|
+s|Pigeon and duck terrine, cognac, cornichons|
+s|Shetland mussels marinière, smoked haddock, leeks|
+s|Goat cheese en croûte (in pastry), tapenade, walnut vinaigrette|
+s|Steak tartare (raw chopped beef)|
+s|Grilled snails, garlic parsley butter, chorizo|
+m|Ribeye steak, roast shallots, peppercorn sauce|
+m|Lemon sole fillet, cockles, lobster bisque|
+m|Duck egg and Comté omelette, sautéed potatoes, salad|
+m|Plaice fillet, smoked haddock, mussels, squid, saffron|
+m|Beef bourguignon (braised in red wine)|
+d|Garlic winter vegetables|7
+d|Garden salad|7
+p|Duck egg vanilla crème brûlée|
+p|Praliné flan pâtissier (nut custard tart)|
+p|Île flottante (meringue on custard)|
+p|Griottines in kirsch (sour cherries in brandy)|
+p|Armagnac prunes|
+p|Chocolate Némesis (flourless chocolate cake)|

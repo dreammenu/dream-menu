@@ -1,0 +1,43 @@
+#url https://scranoldtown.com/menu/
+m|Scottish breakfast|18.5
+m|Vegetarian breakfast|17.5
+m|Biscoff banana pancakes|16
+m|Hangover cure pancakes (bacon, egg, maple)|16
+m|Veggie stack|17.5
+m|Scran stack|18.5
+m|Avocado, egg & cheese flatbread|15.5
+m|Eggs Royale / Eggs Benedict|14.5
+m|Hot honey halloumi on toast|13.95
+m|Smoked salmon on toast|13.95
+m|BBC on toast|12
+m|Avocado & mushroom on toast|11
+s|Beef nachos|15.95
+s|Haggis bon bons|7
+s|Mozzarella sticks, chilli jam|6.5
+s|Hummus & pitta|6.5
+d|Halloumi fries & chorizo, aioli|7.45
+d|Onion rings|4.95
+d|Mac & cheese|5.95
+d|Sweet potato fries|5.95
+d|Loaded fries, cajun & garlic mayo|4.95
+d|Loaded fries, cheese & bacon|6.5
+d|Loaded fries, buffalo blue cheese|5.5
+d|Loaded fries, cheese & haggis|6.5
+d|Loaded fries, truffle parmesan|5.95
+m|Buffalo chicken|17.5
+m|Scran fries|17.5
+m|Chicken tenders|16.5
+m|Americana burger|18.95
+m|Highlander burger (haggis)|19.95
+m|Brie melt burger|19.95
+m|Bacon & cheese burger|19.95
+m|Oink oink burger|20.95
+m|Fish & chips|17.5
+m|Chicken Caesar salad|16
+m|Goats cheese & fig salad|15
+m|BBQ chicken wrap|16.95
+m|Chipotle chicken wrap|16.95
+m|Breakfast wrap|17.5
+m|Slow cooked beef wrap|17.5
+m|Goats cheese & falafel wrap|16.95
+m|Honey halloumi wrap|16.95

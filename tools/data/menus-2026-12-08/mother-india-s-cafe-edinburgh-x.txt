@@ -1,0 +1,47 @@
+#url https://motherindia.co.uk/menus/mother-india-cafe-edinburgh-takeaway-20260923.pdf
+s|Vegetable pakora|6.5
+s|Aubergine fritters|6.5
+s|Masala dosa|6.5
+s|Vegetable samosa|6.95
+s|Fish pakora|8.75
+s|Chilli king prawns|11.75
+s|Chicken pakora|6.95
+s|Chilli chicken dosa|7.5
+s|Spicy keema dosa (minced lamb)|7.75
+s|Spiced haddock|9.75
+s|Keema samosa (minced lamb)|7.5
+m|Pindi chana (Punjabi chickpeas)|10.75
+m|Aloo gobi with green peas|10.75
+m|Chana daal (yellow lentils)|10.75
+m|Daal makhni (black lentils)|10.75
+m|Mutter paneer (cheese and peas)|10.75
+m|Aubergine and baby potatoes|10.75
+m|Kadhai mushroom|10.75
+m|Spinach, broccoli and almond|10.75
+m|Saag paneer|10.75
+m|Paneer corn masala|10.75
+m|Butter chicken|11.75
+m|Railway lamb curry|13.5
+m|Patiala lamb|11.5
+m|Chicken on the bone karahi|11.5
+m|Ginger chicken and spinach|11.5
+m|Methi keema mutter (minced lamb, peas)|9.95
+m|Tawa salmon|11.5
+m|Coconut and mango chicken|11.75
+m|Chicken tikka masala|11.75
+m|Chilli garlic chicken|14.95
+m|King prawn saag|12.95
+m|Lamb kebab jalfrezi|14.95
+m|Chicken karahi|11.75
+m|Lamb karahi|13.5
+d|Basmati rice|4
+d|Pilau rice|4.25
+d|Mushroom rice|4.95
+d|Pitta bread|3.95
+d|Garlic pitta|4.5
+d|Peshwari pitta|4.95
+d|Paratha|4.5
+d|Wholemeal chapati|2
+d|Raita|1.5
+d|Popadom|0.95
+d|Garlic potatoes|3.75

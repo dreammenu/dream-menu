@@ -1,0 +1,11 @@
+#url https://restaurantmartinwishart.co.uk/menus/
+s|Langoustine cappuccino, Finnan haddock & parsnip|
+s|Ceviche of halibut, mango & passion fruit|
+s|Tartlet of braised hare & Puy lentils, pumpkin|
+s|Loch Fyne crab "Marie Rose" and veal tartare|
+m|Risotto of spelt grain, salt baked celeriac, black truffle|
+m|Steamed sole "à la Joinville", langoustine, truffle|
+m|Braised pork cheek, boudin noir, glazed apple|
+p|Chocolate marquise|
+p|Passion fruit soufflé|
+p|Selection of cheese|

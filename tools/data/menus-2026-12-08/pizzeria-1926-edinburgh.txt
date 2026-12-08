@@ -1,0 +1,48 @@
+#url https://pizzeria1926.co.uk/wp-content/uploads/2024/09/pizzeria-1926-pizza-and-pasta-authentic-neapolitan-edinburgh-food-Menu-aug-2024-0.8.pdf
+s|Basket of bread|2.5
+s|Garlic bread|4.5
+s|Bruschetta|5.5
+s|Focaccia, rosemary & garlic|9.95
+s|Focaccia 1926, cherry tomatoes, rocket, Parmesan|11.95
+s|Tagliere di salumi (cured meat platter)|12.95
+s|Tagliere di formaggi (Italian cheese platter)|12.95
+s|Arancino, meat|6.25
+s|Arancino, veg|6.25
+s|Antipasto vegetariano|9.5
+s|Calamari fritti|10.5
+s|Polpette (meatballs)|10.5
+s|Parmigiana (aubergine)|10.5
+s|Mozzarella in carrozza (fried mozzarella sandwich)|8.95
+s|Insalatona di tonno (tuna salad)|7.5
+s|Caprese salad|8.5
+d|Patatine fritte (chips)|4.5
+d|Patatine Parmigiano (Parmesan chips)|4.95
+d|Mixed salad|4.25
+m|Pizza San Paolo (margherita)|10.95
+m|Pizza Meret 1, Parma ham & burrata|13.95
+m|Pizza Zerbin 23, 'nduja, spicy sausage, pepperoni|13.5
+m|Pizza Rui 6, garlic, anchovies, olives, capers|11.5
+m|Pizza Oliveira 17 (marinara)|9.95
+m|Pizza Mazzocchi 30, sausage, ricotta, provola, friarielli|13.95
+m|Pizza Maradona 10, salami, meatballs, pork sausage|14.95
+m|Pizza Gaetano 70, porcini cream, burrata, truffle oil|14.5
+m|Pizza Rrahmani 13, mushroom, ham, artichokes, olives|13.95
+m|Pizza Buongiorno 4, provola, fried aubergine|13.95
+m|Calzone Politano 21, provola, ricotta, ciccioli|11.95
+m|Pizza Di Lorenzo 22, mortadella, pistachio, ricotta|14.5
+m|Pizza Anguissa 99, cherry tomato, onion, peppers, mushroom|13.95
+m|Calzone Simeone 18, ricotta, mushroom, ham|13.95
+m|Pizza Raspadori 81, four cheese|13.95
+m|Pizza Natan 3, rocket, Parma ham, Parmesan|14.5
+m|Pizza Lobotka 68, meatballs, ricotta stuffed crust|14.5
+m|Pizza Kvara 77, basil pesto, pine nuts|12.95
+m|Pizza Marin 16, buffalo mozzarella, cherry tomato|13.5
+m|Pizza Spinazzola 13, four cheese, honey, hazelnuts|13.95
+m|Lasagna al forno|11.95
+m|Ravioli del giorno|12.95
+m|Rigatoni burrata e 'nduja|12.95
+p|Tiramisu|6
+p|Doughnuts, Nutella dip|6
+p|Affogato|5.5
+p|Gelato|5.5
+p|Dessert of the day|6

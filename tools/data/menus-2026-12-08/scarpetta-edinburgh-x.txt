@@ -1,0 +1,36 @@
+#url https://scarpettaedinburgh.co.uk/wp-content/uploads/2025/09/Scarpetta-Main-Menu-A3.pdf
+s|Burrata San Marzano, pappa (tomato bread soup)|11
+s|Insalata di polipo (octopus salad)|10.5
+s|Arancione (large arancino rice ball)|9.95
+s|Nonna's polpette (meatballs), focaccia|10.5
+s|Melanzane parmigiana (aubergine bake)|10.5
+s|Bruschetta|8.5
+s|Pan fried king prawns, tomato cream|12.95
+s|Scarpetta board (Italian meats and cheeses)|22.5
+s|Olives|4.95
+d|Panzanella salad (bread salad)|6
+d|Rocket parmesan salad|5.5
+d|Tenderstem broccoli|5
+d|Fries|5
+d|Zucchini fries|5
+d|Truffle and parmesan fries|6.5
+d|Focaccia|4.5
+m|Spaghetti carbonara|15.95
+m|Scarpetta ragu pasta|16.95
+m|Gnocchi alla sorrentina (tomato, mozzarella)|13.95
+m|Spaghetti vongole (clams)|15
+m|Truffle and wild mushroom risotto|15
+m|Mezze maniche pugliese (short pasta, nduja)|14.5
+m|Nonna's lasagne|15
+m|Pizza Margherita|11.95
+m|Pizza Capo|15
+m|Pizza Emiliana|16.5
+m|Calzone|15.5
+m|Pizza Calabrese|15.95
+m|Pizza truffle Parma|16.95
+m|Vegan pizza|13.95
+m|Pollo Milanese (breaded chicken)|16
+m|Frittura mista (fried seafood)|23.95
+m|Zuppa di pesce (seafood stew)|24.95
+m|Tagliata di manzo (sliced steak)|26.95
+m|8oz ribeye steak|25

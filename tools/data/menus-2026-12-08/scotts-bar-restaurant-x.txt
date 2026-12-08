@@ -1,0 +1,55 @@
+#url https://www.scotts-southqueensferry.co.uk/wp-content/uploads/sites/8/2023/06/Scotts-SQ-All-Day-Menu-August-2025.pdf?v=1758106279
+s|Chickpea houmous, flatbread|7.45
+s|Gordal picante olives|7.45
+s|Artisan bread, black truffle butter|7.45
+s|Padron peppers|6.95
+s|From the Sea sharing platter|24.95
+s|Scotts grand sharing platter|24.95
+s|Bloody Mary prawn cocktail|10.95
+s|Chicken liver parfait|8.95
+s|Chorizo & Manchego croquettes|8.95
+s|Whipped parmesan bruschetta|9.45
+s|Seared scallop & chorizo|15.45
+s|BBQ Korean pork|9.45
+s|Coconut crispy calamari, spiced mango|8.95
+s|Haggis, neeps & tatties tian|9.25
+s|Gambas pil pil (garlic chilli prawns)|10.75
+s|Crispy chicken tempura|9.45
+s|Smoked salmon tartare|10.95
+s|Goats cheese & beetroot chutney|9.95
+m|Caesar salad|12.45
+m|Cajun spiced salmon|19.95
+m|Ribeye steak|34.95
+m|Fillet steak|35.95
+m|Sirloin steak|33.95
+m|Chateaubriand (to share)|75.95
+m|Tuscan breast of chicken|19.95
+m|Asparagus ricotta tortellini|19.95
+m|Rigatoni Beyond Meat ball arrabbiata|19.95
+m|Roast rump of lamb|26.95
+m|Coconut chilli chicken|19.45
+m|Classic mac & cheese|16.75
+m|Fish & chips|18.45
+m|Scotts prime beef burger|18.45
+m|Beyond Meat burger|18.45
+m|Sweet potato Goan curry|17.95
+m|Pork carnitas tacos|18.95
+m|Chicken tinga tacos|19.95
+m|Lobster & king prawn open lasagne|25.95
+m|Chilli & lime salmon Goan curry|23.45
+m|Nduja fillet of cod|23.95
+m|Grilled fillet of seabass|22.95
+m|Herb crusted fillet of salmon|23.45
+m|Honey glazed Gressingham duck breast|24.95
+m|Half lobster thermidor (surf & turf topper)|29.95
+d|Fries|4.65
+d|Cajun fries|4.65
+d|Thick cut chips|4.95
+d|Chilli & parmesan fries|5.65
+d|Truffle & parmesan fries|5.65
+d|House green salad|5.45
+d|Tenderstem broccoli|5.95
+d|Onion rings|4.95
+d|Garlic bread|4.95
+d|Mash potato|4.95
+d|Mini mac & cheese|6.95

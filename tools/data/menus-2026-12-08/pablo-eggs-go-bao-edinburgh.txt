@@ -1,0 +1,7 @@
+#url https://www.eggsgobao.com/uploads/b/77979760-085d-11eb-87d2-3b7cda10467b/bea46590-cc11-11ef-9fb8-8deb6a474cf3.pdf
+m|Breakfast bao (sausage patty, hash brown, cheese, egg)|6.5
+m|OG veggie bao (hash brown, cheese, egg)|5
+m|Vegan bao (vegan sausage, hash brown)|6.66
+s|Hash box|5
+d|Extra sausage patty|1
+p|Cornflake ice cream|4

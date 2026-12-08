@@ -1,0 +1,13 @@
+#url https://www.simplygreekedinburgh.com/menus
+s|Tzatziki (yogurt and cucumber dip)|
+s|Saganaki (pan-fried cheese)|
+s|Prawns|
+m|Grilled souvlaki skewers|
+m|Moussaka (aubergine and mince bake)|
+m|Lamb kleftiko (slow-cooked lamb)|
+p|Baklava|
+p|Loukoumades (honey doughnuts)|
+p|Portokalopita (orange cake)|
+p|Ekmek kataifi (shredded pastry, custard cream)|
+p|Sokolatopita (chocolate cake)|
+p|Greek yogurt|

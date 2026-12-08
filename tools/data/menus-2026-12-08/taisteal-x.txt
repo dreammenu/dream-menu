@@ -1,0 +1,17 @@
+#url https://www.taisteal.co.uk/menu
+s|Duck spring roll, plum sauce|
+s|Cured & charred seabass, yuzu ponzu, mooli, cashew cream|
+s|Pork cheek, black pudding, celeriac, apple|
+s|Tikka soft shell crab, mango chutney|
+s|Jerusalem artichoke chips & foam, pickled pears|
+m|Teriyaki venison, Asian pithivier, miso squash|
+m|Thai green coley, sticky coconut rice|
+m|60 hour pork belly, roast cauliflower, chorizo jus|
+m|Pan-fried sole, parmesan dauphinoise, scallop sauce|
+m|Ricotta and egg yolk ravioli, veggie haggis, wild mushrooms|
+p|Peanut butter & jelly mille feuille|
+p|Chocolate brownie, pistachio ice cream, sour cherries|
+p|Burnt marshmallow baked Alaska|
+p|Pink Lady apple tarte tatin, cinnamon ice cream|
+p|Ice cream selection with brownie bits|
+p|Cheese selection from IJ Mellis|

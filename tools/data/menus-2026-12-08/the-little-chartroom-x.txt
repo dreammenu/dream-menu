@@ -1,0 +1,10 @@
+#url https://www.thelittlechartroom.com/dinner
+s|Hopes Estate hare loin & black pudding, Jerusalem artichoke, pickled walnut|
+s|Chalk Stream trout, smoked cod's roe, cucumber, baby turnip, seaweed|
+s|Beetroot carpaccio, pear, sunflower & pumpkin seed|
+m|Logiealmond Estate partridge, truffle, maitake, celeriac, quince|
+m|BBQ coley, brown shrimp, lentils, cauliflower, beurre blanc|
+m|Ricotta gnudi, delica squash, girolles, shiitake, chestnut|
+p|Dark chocolate & coffee mousse, orange, toasted hay ice cream|
+p|Caramel panna cotta, bramble, pecan|
+p|Lanark Blue cheese, almond frangipane mince pie|

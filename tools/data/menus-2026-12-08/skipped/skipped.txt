@@ -173,6 +173,53 @@ top-cut-glasgow|Top Cut|not attempted: web search budget used up
 eighty-eight-glasgow|Eighty Eight|not attempted: web search budget used up
 piada-x|Piada|not attempted: web search budget used up
 chinaskis-x|Chinaskis|not attempted: web search budget used up
+fin-grape-x|FIN & GRAPE|3-call limit hit before reading menu PDF; dinner PDF is https://www.finandgrape.com/s/New-dinner-menudocx-4-yfer.pdf
+the-kitchin-x|The Kitchin|no menu page on own site found in search (a la carte/tasting not published)
+dakota-hotel-edinburgh-x|Dakota Hotel Edinburgh|Grill menu is image only; tenkites menu page shows breakfast only
+kome-izakaya-edinburgh|KOME Izakaya|3-call limit hit; menu PDF is https://www.komeizakaya.co.uk/s/KomeWeb-menu-2026-27.pdf (redirects to squarespace CDN)
+moss-edinburgh|Moss|own site menu page lists drinks only
+paz-taqueria-x|Paz Taqueria|own website (paztacos.com) not in search results
+castle-terrace-edinburgh|Castle Terrace|reported closed; own site shows only a seasonal set menu
+kawaneko-katsu-coffee-edinburgh|Kawaneko Katsu & Coffee|no own website (Facebook only)
+the-scran-and-scallie-x|The Scran and Scallie|only staging site found (stg.scranandscallie.com), fetch failed robots unreachable
+lannan-bakery-pantry-x|Lannan Bakery & Pantry|menu redirects to https://lannan.co.uk/pages/our-menu, fetch refused (permission not answered)
+barry-fish-x|Barry Fish|no own website found in search (press articles only)
+lyla-x|LYLA|tasting menu only, no own menu page in results
+mary-s-milk-bar-x|Mary's Milk Bar|gelato shop, daily changing flavours, no priced menu
+sweet-october-edinburgh|Sweet October|own menu page lists categories only, no items or prices
+shrimpwreck-x|Shrimpwreck|own menu page has no readable items (image/JS)
+ciao-roma-edinburgh|Ciao Roma|ciaoroma.co.uk/menu fetch blocked (permission not granted)
+lucky-yu-x|Lucky Yu|menu is PDF (luckyyu.co.uk/s/Food-Cocktails.pdf), ran out of per-venue calls
+the-bonnie-badger-pub-x|The Bonnie Badger|closed for refurbishment and renaming (Golf Inn) since Sep 2026, no current menu
+moo-pie-edinburgh|Moo Pie|gelato shop, rotating flavours, no priced menu
+sabzi-edinburgh|Sabzi|no own website found; weekly-changing pop-up menu on socials only
+bramble-x|Bramble|cocktail bar; menu PDF has no machine-readable text, no food menu found
+sotto-edinburgh|Sotto|no own website menu found in search (only listings/reviews)
+heron-x|Heron|menu page only links to sample tasting menus; dishes not reachable within call limit
+montrose-edinburgh|Montrose|a la carte PDF on own site refused (robots unreachable) twice
+gleneagles-townhouse-x|Gleneagles Townhouse|Spence page links only a festive a la carte PDF; call limit reached
+bonnar-s-at-the-scott-edinburgh|Bonnar's at The Scott|bonnars.co.uk/menu refused (robots unreachable) twice
+leith-depot-edinburgh|Leith Depot|menu page links a PDF (Food_Leith_Depot_2026.pdf) with no URL given; other menus image-only
+muna-s-ethiopian-cuisine-edinburgh|Muna's Ethiopian Cuisine|no own website found (Instagram only)
+tattu-edinburgh-x|Tattu Edinburgh|current a la carte PDF not reached; drinks PDF had only 5 food items
+ottolenghi-edinburgh|Ottolenghi|a la carte is a Shopify CDN PDF (A_la_carte_main_03.10.pdf) not fetched within call limit
+spry-edinburgh|Spry|sprywines.co.uk fetch blocked (permission request unanswered)
+the-bridge-inn-x|The Bridge Inn|own menu PDF (2024 Sunday menu) failed with site error
+radicibus-x|radiCibus|closed: own site says stopped trading 29/08/2026
+nishiki-edinburgh|Nishiki|nishikiedinburgh.co.uk fetch blocked (permission request unanswered)
+hey-palu-x|Hey Palu|cocktail bar; menu page drinks only (images), no food text
+nauticus-x|Nauticus|cocktail bar; menu PDF drinks only
+little-capo-edinburgh|Little Capo|sample menu PDF is image-only (no text)
+the-pastry-section-x|The Pastry Section|bakery; no food menu found on own site (rotating cake counter)
+cardinal-edinburgh|Cardinal|tasting menu only, no à la carte dishes listed
+macau-kitchen-progressive-macanese-cuisine-x|Macau Kitchen|own site menu is a download PDF, link not readable
+nok-s-kitchen-on-stockbridge-x|Nok's Kitchen on Stockbridge|own site nokskitchen.co.uk has no readable menu
+joelato-x|Joelato|gelato shop; flavours list only, no dishes or prices
+puffin-rooms-edinburgh|Puffin Rooms|cocktail/cigar bar; food menu not found within 3 calls (redirects to lacasadelhabanoedinburgh.com)
+timberyard-x|TIMBERYARD|tasting menu only, no à la carte dishes listed
+the-canmore-dunfermline|The Canmore|fetch of canmorehouse.co.uk blocked (permission request unanswered)
+juniper-edinburgh-x|Juniper Edinburgh|menus page juniperedinburgh.co.uk/menus/ site error
+nobles-edinburgh|Nobles|fetch of noblesbarleith.co.uk blocked (permission request unanswered)
 roots-and-fruits-glasgow|Roots and Fruits|cafe menu is a JPG image only; page text lists breakfast dishes without prices
 curious-liquids-x|Curious Liquids|bar menu only via Google Docs/Drive link, not readable
 stereo-glasgow|Stereo|food menu not in page text on stereocafebar.com, no readable menu link

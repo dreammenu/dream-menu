@@ -1,0 +1,63 @@
+#url https://www.dusit.co.uk/_files/ugd/c4ce89_94a2e6a0ce4f488ea61774cca510baa3.pdf
+s|Yum goong yang (prawn salad, lemongrass chilli dressing)|9.5
+s|Seau rong hai (warm barbecued beef salad)|9.5
+s|Som tam (green papaya salad, peanuts)|11.95
+s|Nong nang bann na (warm duck salad, mango)|10.5
+s|Song pi nong (tempura and coriander prawns in filo)|9.5
+s|Gung yang ta-krai (chargrilled lemongrass king prawns)|9.5
+s|Koo saneha (prawns and scallops, garlic chilli lime dip)|11.95
+s|Hoi yang (chargrilled scallops, garlic and pepper)|11.95
+s|Kanom jeep (pork and prawn wontons)|8.95
+s|Pla long tang (sea bass salad, mango, cashews)|10.5
+s|Tord mun pla (haddock and prawn fishcakes)|9.5
+s|Satay gai (chicken satay skewers)|8.95
+s|Ped chom yong (chargrilled duck, mango, cashews)|10.5
+s|Popia ped (duck spring rolls, hoisin)|9.5
+s|Thung kam phoy (mushroom filo parcels)|7.95
+s|Popia (vegetable spring rolls)|7.5
+s|Song gleur juer gan (sweet potato fritters)|7.5
+s|Kanom bueng yuan (coconut and salted radish filo triangles)|7.5
+s|Tom yum (hot and sour soup)|7
+s|Tom kha (coconut soup)|7.25
+m|Keow wan pad haeng (sirloin green curry stir-fry)|20.5
+m|Kua kling (dry southern Thai chicken curry)|14.95
+m|Pad kraprao look-kae (lamb shank, holy basil)|20.5
+m|Pad prig king (sirloin red curry stir-fry)|20.5
+m|Bangkok duck (roast duck, steamed vegetables)|20.5
+m|Poo pad pong karee (soft shell crab in chilli sauce)|22
+m|Pla tod khamin (monkfish in turmeric coconut sauce)|24
+m|Hor mok (steamed monkfish curry soufflé)|24
+m|Gaeng phet (red curry, bamboo shoots)|15.5
+m|Gaeng keow wan (green curry)|15.5
+m|Panang curry|15.5
+m|Gaeng massaman (massaman curry)|15.5
+m|Dusit curry (red curry with sirloin steak)|20.5
+m|Pad kraprao (holy basil stir-fry)|14.5
+m|Pad med mamung himmapan (cashew and chilli jam stir-fry)|14.95
+m|Pad king (ginger stir-fry)|14.5
+m|Gai manow (crispy chicken, lime sauce)|14.5
+m|Gai Dusit (grilled chicken, mango, cashews)|14.95
+m|Pad benjapan (cashew and plum sauce stir-fry)|14.95
+m|Gratium prig tai (garlic and black pepper stir-fry)|14.5
+m|Nuer yang teriyaki (grilled sirloin, teriyaki)|20.5
+m|Pad cha pla (spicy monkfish stir-fry)|24
+m|Talay sam rod (seafood, sweet spicy sour sauce)|24
+m|Pla ka pong pad haeng (sea bass cashew stir-fry)|22
+m|Pad phet tom yum (seafood tom yum stir-fry)|24
+m|Choo chee pla (crispy sea bass in red curry)|22
+m|Panang tofu|13.5
+m|Tofu sam rod (crispy tofu, chilli garlic lime sauce)|13.5
+m|Pad kraprao hed (mushroom holy basil stir-fry)|13.5
+m|Tofu chao koh (tofu, satay sauce)|13.5
+m|Gaeng keow wan pak (vegetable green curry)|13.5
+m|Pad pak (vegetables in oyster sauce)|10.95
+m|Pad Thai|12.5
+d|Pad mee (egg noodles, bean sprouts)|5.95
+d|Kao prao (steamed fragrant rice)|3.5
+d|Kao mun kati (coconut rice)|4.2
+d|Kao pad kai (egg fried rice)|4.2
+d|Kao pad nam prig pao (roasted chilli fried rice)|4.2
+d|Kao neow (sticky rice)|4.3
+d|Roti (flatbread)|4.95
+d|Tom yum seasoned fries|4.2
+d|Kao greab (prawn crackers)|4.2

@@ -1,0 +1,26 @@
+#url https://www.thewitchery.com/menus/a-la-carte/
+s|Baerii caviar, blinis, creme fraiche|140
+s|Oscietra caviar, blinis, creme fraiche|190
+s|Cumbrae Scottish rock oysters (6)|27
+s|Lobster bisque, butter poached lobster|17
+s|Grilled hand-dived Isle of Skye scallops|36
+s|Baked goats cheesecake|17
+s|Pistachio parfait|16
+s|Seafood cocktail|24
+s|Aged Scotch beef tartare|23
+s|Grouse, mallard, venison & duck liver terrine|18
+s|Rillettes of Border rabbit|16
+m|Tournedos Rossini (beef fillet, foie gras)|75
+m|Roast monkfish|46
+m|Roast North Sea halibut|42
+m|Aged Scotch beef tartare, chips, salad|35
+m|Roast Perthshire pheasant, bread sauce|38
+m|Spiced grilled cauliflower|30
+m|Glenfeshie red deer Wellington (to share)|115
+m|28-day aged Scotch cote de boeuf 600g|115
+p|Kirsch baba|11
+p|Valrhona chocolate torte|12
+p|Plum & bramble crumble|11.5
+p|Christmas pudding parfait|11
+p|Pink Lady apple tarte tatin (to share)|24.5
+p|Witchery cheese selection|17.5

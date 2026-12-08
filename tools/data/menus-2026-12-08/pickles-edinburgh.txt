@@ -1,0 +1,16 @@
+#url https://www.getpickled.co.uk/food--pickles.html
+s|Scottish cheese selection platter (for two)|25
+s|Mediterranean meat platter (for two)|25
+s|Mixed meat & cheese platter (for two)|32
+s|Chicken liver with Armagnac pate|13
+s|Duck with porcini mushroom pate|13
+s|Farmhouse pate|13
+s|Venison pate|13
+s|Wild boar pate|13
+s|Bowl of olives|4.5
+s|Pickled eggs|2
+s|Torres crisps|3
+s|Cheesy puffs|2
+s|Peanuts|2
+d|Bread, olive oil & balsamic vinegar|4.5
+p|Small cheese platter (for one)|17

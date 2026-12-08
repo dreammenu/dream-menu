@@ -1,0 +1,11 @@
+#url https://basement-bar-edinburgh.co.uk/wp-content/uploads/sites/14/dlm_uploads/2025/03/BASEMENT_web-ALC-1.pdf
+s|Nachos, queso, guacamole, salsa roja|10
+s|Agave chipotle pork tacos|10
+s|Carne asada tacos (flank steak)|12
+s|Taco board, one of each taco|25
+s|Guacamole made at the table, tortilla chips|9
+s|Chilli con queso (cheese dip), flamed tequila|8.5
+s|Drunken beans (slow-cooked in beer)|
+m|Portobello mushroom fajitas|18
+m|Chicken fajitas|19
+m|Steak fajitas|21

@@ -1,0 +1,30 @@
+#url https://gleneagles.com/townhouse/wp-content/uploads/sites/8/2026/11/A-La-Carte-Festive.-16.11.26-WEB.pdf
+s|Company Bakery sourdough|9
+s|Spiced haggis and onion fritters|9
+s|Butterbean hummus|8
+s|Lobster and crayfish toast|14
+s|Jerusalem artichoke and potato soup|17
+s|Wild mushroom parfait|19
+s|Lanark Blue and celeriac Waldorf salad|18
+s|Beef tartare|19
+s|Cured duck breast|19
+s|Heritage carrots|18
+s|West Coast scallops|24
+s|Monkfish crudo|21
+s|Oak-smoked salmon|21
+m|Roast chicken|36
+m|Loch Melfort trout|36
+m|Halibut Cullen skink risotto|38
+m|Sage dumplings, butternut squash|26
+m|Shetland cod|36
+m|300g sirloin steak|55
+m|Harissa roasted cauliflower|26
+m|Grilled pork neck|36
+m|Highland venison|40
+m|500g chateaubriand to share|110
+d|Charlotte potatoes|8
+d|Fried Brussels sprouts|8
+d|Bitter leaf salad|8
+d|Skin-on fries|8
+d|Glazed carrots and parsnips|8
+d|Mulled wine red cabbage|8

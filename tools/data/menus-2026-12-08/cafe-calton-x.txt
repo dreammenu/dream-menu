@@ -1,0 +1,18 @@
+#url https://www.cafecalton.com/documents/view.php?documentID=3
+s|Focaccia|5
+s|Gordal olives|5
+s|Vegetable crisps|3
+s|Cumbrian prosciutto, charentais melon, basil|11
+s|Stone bass ceviche, pink grapefruit, Aperol|11
+s|Bruschetta, kimchi, cottage cheese, pistachio|11
+s|Burrata, romesco, almond, crackers|10
+s|Crispy chicken, hot honey, sesame|12
+s|Caprese, heritage tomato, burrata, pine nut|11
+s|Glazed pork, maple, crispy onions|12
+m|Scottish flat iron steak, chimichurri|16
+m|Fregola, brown butter shrimp, bonito|14
+m|Courgette rigatoni, lemon, parmesan, cured yolk|14
+d|Koffmann fries|6
+d|Green salad|8
+p|Tiramisu, coffee syrup|9
+p|Lemon posset, berries, strawberry consommé|9

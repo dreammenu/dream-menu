@@ -1,0 +1,22 @@
+#url https://tipoedinburgh.co.uk/welcome/
+s|Potato focaccia|8
+s|Nduja croquette|9
+s|Salumi plate|12
+s|Zeppole, pecorino (fried dough)|9
+s|Red pepper arancini|14
+s|Flatbread, leek, gorgonzola|14
+s|Burrata, romesco|15
+s|Beef carpaccio, pear|17
+s|Crab bun, chilli, lemon|17
+m|Paccheri, anchovy|19
+m|Pappardelle alla norma|18
+m|Strozzapreti, Calabria sausage|19
+m|Bigoli cacio e pepe|20
+m|Cod, bacon broth|25
+m|Pork chop, apple mostarda|26
+d|Broccolini, pesto|8
+d|Jersey Royal potatoes, guanciale|6
+d|Panzanella, mozzarella|7
+p|Bramble, vanilla soft serve|7
+p|Black cherry, amaretti|11
+p|Tiramisu|12

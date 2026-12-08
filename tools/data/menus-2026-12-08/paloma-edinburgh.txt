@@ -1,0 +1,18 @@
+#url https://palomatacos.co.uk/wp-content/uploads/2025/07/Paloma-Main-Menu-JULY-25.pdf
+s|Chipotle chicken wings|9.5
+s|Fried calamari|9.5
+s|Salmon ceviche|9
+s|Whipped feta tostada|9
+s|Fritos (corn snacks)|4.5
+s|Corn chips|4.5
+s|Charred padrón peppers|8.5
+s|Nachos|9.5
+m|Beef barbacoa tacos|9.5
+m|Roast guajillo chicken tacos|9
+m|Carne asada tacos|11
+m|Baja fish tacos|9.5
+m|Pork carnitas tacos|9.5
+m|Crispy tofu tacos|9
+d|Jalapeño slaw|4
+d|Street corn|4.5
+d|BBQ carrots|9

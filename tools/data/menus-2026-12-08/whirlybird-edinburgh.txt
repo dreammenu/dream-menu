@@ -1,0 +1,32 @@
+#url https://www.whirlybirdedinburgh.co.uk/menus
+s|Gordal picante olives|6
+s|Miniature gherkins|4.5
+s|Pickled veg|6
+s|Sea salt focaccia, herb and garlic butter|4
+s|East Coast seafood chowder|11.5
+s|Roasted beetroot, brûléed goat's cheese|12
+s|Scottish crab and custard tart|16
+s|Pork terrine, truffle mayo, pistachio|11.5
+s|Spiced heritage roasted pumpkin|8.5
+s|Haggis and ox cheek|12.5
+s|Whipped crowdie (Scottish soft cheese)|11
+m|Whirlybird salad|16
+m|Whole grilled fish|
+m|Confit duck leg|24
+m|Flat iron steak slices, rocket, parmesan|24.5
+m|Highland wagyu beef burger|20.5
+m|Garlic and rosemary roast chicken|23
+m|Salt-baked spiced celeriac|19
+m|Braised short ribs|26
+m|Pan-roasted cod|25
+d|Grilled hispi cabbage|6.5
+d|Honey roasted carrots|6.5
+d|Crispy new potatoes|6
+d|House salad|5.5
+d|Fries|5
+d|Chicken salt fries|6
+p|Dark chocolate torte|9.5
+p|Plum and frangipane tart|9.5
+p|Pumpkin panna cotta|9
+p|Scottish ice cream or sorbet|7
+p|Scottish cheese selection|9
