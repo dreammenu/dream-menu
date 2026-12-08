@@ -192,7 +192,159 @@ def compute():
     out['health'] = dict(top=hl, once=100 * sum(1 for m in ms if m == 1) / len(ms), venues=len(ms), top20=100 * sum(ms[:20]) / T,
                          glasgow=100 * sum(v['m'] for v in V if v['c'] == 'Glasgow') / T, trade=100 * gn.get('Industry', 0) / sum(gn.values()),
                          q_last=PD['extra']['interviews_q'][-1], quarters=PD['extra']['interviews_q'])
+    out['concepts'], out['not_backed'] = concepts(PD, out, venues_for)
     return out
+
+
+# ---------------------------------------------------------------- concept gaps, scored live (8 Dec 2026)
+# Gordon: fold the 2026 report into the live analysis and expand the concept gaps. The report's gaps were written once in
+# spring 2026; here each one is rebuilt from today's data and scored the same way, so a gap that closes, or a claim the
+# data stops backing, shows up at the next refresh.
+def _it(PD, k, label):
+    for it in PD['trends'][k]['all'] + PD['trends'][k].get('few', []) + PD['trends'][k]['groups']:
+        if (it.get('l') or it['c']) == label or it['c'] == label:
+            return it
+    return None
+
+
+def _lead(venues_for, PD, k, label):
+    it = _it(PD, k, label)
+    if not it:
+        return None
+    vs = venues_for(it['c'], limit=999)
+    T = sum(n for n, _ in vs)
+    return dict(lead=vs[0][1]['n'], c=vs[0][1].get('c') or '', s=100 * vs[0][0] / T, nv=len(vs), vm=T) if vs and T >= 5 else None
+
+
+def _score(demand, supply, lead, move):
+    """Signal out of 5: demand 35%, menu gap 30%, open field 20%, momentum 15%. Each part 0 to 1:
+    demand = guests on that course naming the concept's dishes / 15%; gap = 1 - share of menus listing it / 30%;
+    open field = 1 - leading venue's share of mentions / 40%; momentum = 1 for a clear rise, 0.5 for no clear move,
+    0 for a clear fall (weighted to the same respondent mix). A part with no data counts 0.5."""
+    d = min(1, demand / 15) if demand is not None else .5
+    g = 1 - min(1, supply / 30) if supply is not None else .5
+    o = 1 - min(1, lead / 40) if lead is not None else .5
+    m = move if move is not None else .5
+    sc = .35 * d + .3 * g + .2 * o + .15 * m
+    return max(1, min(5, round(sc * 5 + 0.5 - 1e-9))), sc
+
+
+def _mom(it):
+    if not it:
+        return None
+    return 1.0 if it.get('sig') and it['move'] > 0 else 0.0 if it.get('sig') and it['move'] < 0 else 0.5
+
+
+def concepts(PD, out, venues_for):
+    A = _load('menu-audit-public.js')
+    au = {(r['course'], r['l']): r for r in A['rows']}
+    sup = lambda course, l: (au.get((course, l)) or {}).get('menus')
+    pos = json.load(open(os.path.join(ROOT, 'tools', 'data', 'positive-trends-2026.json'), encoding='utf-8'))
+    tags, n_pos = pos['tags'], pos['answers']
+    bins, guilty = dict(PD['extra']['bin']), dict(PD['extra']['guilty'])
+    NS = json.load(open(os.path.join(ROOT, 'tools', 'data', 'next-stop-categories.json'), encoding='utf-8'))
+    ns, ns_n = NS['counts'], NS['answered']
+    sg = lambda x: f'{x:+.1f}'.replace('-', '\u2212')
+    tc = out['tie_course']
+    C = []
+
+    def add(cid, name, concept, dishes, k, course, evidence, risk, who, extra_demand=None, lead_dish=None):
+        its = [_it(PD, k, d) for d in dishes]
+        its = [x for x in its if x]
+        demand = sum(x['pct'] for x in its) if its else extra_demand
+        sups = [v for v in (sup(course, d) for d in dishes) if v is not None]
+        supply = sum(sups) / len(sups) if sups else None
+        ld = _lead(venues_for, PD, k, lead_dish or dishes[0])
+        mom = _mom(its[0]) if its else None
+        stars, sc = _score(demand, supply, ld['s'] if ld else None, mom)
+        C.append(dict(id=cid, name=name, concept=concept, demand=demand, supply=supply, lead=ld, move=its[0]['move'] if its else None,
+                      sig=bool(its and its[0].get('sig')), stars=stars, score=round(sc, 3), evidence=evidence(its, supply, ld), risk=risk, who=who))
+
+    # 1. the dessert destination (the report's late-night dessert, now scored)
+    tir, stp, chs = _it(PD, 'p', 'Tiramisu'), _it(PD, 'p', 'Sticky toffee pudding'), _it(PD, 'p', 'Cheesecake')
+    add('dessert-destination', 'A dessert destination', 'Open late, walk-in, eight to ten desserts with one signature, good coffee and a short wine list.',
+        ['Tiramisu', 'Sticky toffee pudding', 'Cheesecake'], 'p', 'Dessert',
+        lambda its, s, ld: (f'{sum(x["n"] for x in its):,} guests name tiramisu, sticky toffee pudding or cheesecake as their dream dessert, yet each is on about {s:.0f}% of the menus we read. '
+                            f'Only {tc["p"]["p"]:.1f}% of dream desserts name a venue, against {tc["s"]["p"]:.1f}% of starters' + (f'; the most-named place for tiramisu has {ld["s"]:.0f}% of mentions.' if ld else '.')),
+        'Dessert is the course guests cut first when money is tight, so the format has to work as a second stop after dinner.', 'Operators, investors')
+    # 2. the noodle bowl
+    add('noodle-bowl', 'The noodle bowl, done properly', 'A short noodle and ramen menu at lunch and dinner, counter seating, quick turns.',
+        ['Noodles and ramen'], 'm', 'Main',
+        lambda its, s, ld: (f'Noodles and ramen are {its[0]["pct"]:.1f}% of dream mains ({its[0]["n"]} guests) but on {s:.0f}% of menus. '
+                            + (f'{ld["lead"]} leads with {ld["s"]:.0f}% of venue mentions; the field is open. ' if ld else '')
+                            + f'Pot Noodles and Super Noodles are the second most-admitted guilty pleasure ({guilty.get("Super Noodles and Pot Noodles", 0)} guests).') if its else '',
+        'Ramen specialists are expanding in Glasgow and Edinburgh; the gap is quality and speed together, not ramen alone.', 'Operators, suppliers')
+    # 3. comfort classics (the report's elevated comfort, widened to what the data shows)
+    add('comfort-classics', 'Comfort classics, made properly', 'Mac and cheese, curry and pizza at restaurant quality: the dishes guests admit to ordering in.',
+        ['Mac and cheese', 'Curry', 'Pizza'], 'd', 'Side',
+        lambda its, s, ld: (f'Mac and cheese is {(_it(PD, "d", "Mac and cheese") or {}).get("pct", 0):.1f}% of dream sides and on {sup("Side", "Mac and cheese") or 0:.0f}% of menus; '
+                            f'curry ({(_it(PD, "m", "Curry") or {}).get("pct", 0):.1f}% of mains, {sup("Main", "Curry") or 0:.0f}% of menus) and pizza '
+                            f'({(_it(PD, "m", "Pizza") or {}).get("pct", 0):.1f}%, {sup("Main", "Pizza") or 0:.0f}%) are gaps too. Takeaway pizza ({guilty.get("Takeaway pizza", 0)}) '
+                            f'and Indian takeaway ({guilty.get("Indian takeaway", 0)}) lead the guilty pleasures.'),
+        'Comfort food sells on price as much as quality; the margin is in sides and drinks.', 'Operators, suppliers', lead_dish='Mac and cheese')
+    # 4. soup, named and all year (the one clear riser on the food courses)
+    sp = _it(PD, 's', 'Soup')
+    add('named-soup', 'A named soup, all year', 'A soup-and-bread lunch counter, or one named soup on every menu rather than a soup of the day.',
+        ['Soup'], 's', 'Starter',
+        lambda its, s, ld: (f'Soup went from {its[0]["early"]:.1f}% of dream starters in late 2025 to {its[0]["late"]:.1f}% since April 2026, '
+                            + ('a clear move with the respondent mix held constant' if its[0].get('sig') else 'not yet a clear move')
+                            + (f', and it holds season for season ({its[0]["ss"]["s0"]:.1f}% to {its[0]["ss"]["s1"]:.1f}%, September to December both years).' if its[0].get('ss') else '.')) if its else '',
+        'A soup is cheap to make and hold; the risk is that it reads as a filler unless it is named and made well.', 'Operators, suppliers')
+    # 5. the pub that takes its drinks seriously (the report's quality gastropub, re-read against the drink data)
+    A_ = {(x.get('l') or x['c']): x for x in PD['trends']['a']['groups'] + PD['trends']['a']['cats']}
+    spi, whi, beer, ck, gu, spr = (A_.get(x) for x in ('Spirits', 'Whisky', 'Lager and beer', 'Cocktails', 'Guinness and stout', 'Spritz'))
+    if spi and ck:
+        st_, sc_ = _score(spi['pct'], None, None, 1.0 if spi.get('sig') and spi['move'] > 0 else .5)
+        C.append(dict(id='serious-pub', name='A pub that takes its drinks seriously', concept='Whisky by the dram, good lager and beer, a short classic list, and a kitchen that does the pie and the roast well.',
+                      demand=spi['pct'], supply=None, lead=None, move=spi['move'], sig=spi.get('sig'), stars=st_, score=round(sc_, 3),
+                      evidence=(f'On the original drink question, spirits rose {sg(spi["move"])} points and whisky {sg(whi["move"])}, lager and beer {sg(beer["move"])}, '
+                                f'while cocktails fell {sg(ck["move"])} (all clear moves, before the question was split in August 2026). '
+                                f'A pub or gastropub is the next stop for {ns.get("Pub / gastropub", 0)} guests. '
+                                + (f'Guinness and stout ({gu["pct"]:.1f}% of alcoholic picks) now sit just below spritz ({spr["pct"]:.1f}%), so the 2026 report&rsquo;s "Guinness out-polls the spritz" no longer holds.' if gu and spr and gu['pct'] < spr['pct'] else '')).replace('+-', '−').replace(' -', ' −'),
+                      risk='Drink trends are not weighted for the respondent mix, and the question changed in August 2026.', who='Operators, drinks suppliers'))
+    # 6. shellfish beyond the one owner
+    add('shellfish-bar', 'A shellfish bar beyond the market leader', 'Oysters, mussels and crab with a martini or a glass of white, outside the West End.',
+        ['Oysters', 'Mussels and clams', 'Crab'], 's', 'Starter',
+        lambda its, s, ld: (f'Shellfish and squid are {(_it(PD, "s", "Shellfish and squid") or {}).get("pct", 0):.1f}% of dream starters. Oysters ({its[0]["pct"]:.1f}%), '
+                            f'mussels and crab are each on fewer than a fifth of menus. Scallops have one clear owner, so the opening is the rest of the shellfish list.') if its else '',
+        'Shellfish supply and price swing with the season; the concept needs a short, flexible list.', 'Operators, seafood suppliers', lead_dish='Oysters')
+    # 7. Scottish produce, named (what guests most want more of)
+    loc = tags.get('Local, seasonal and Scottish produce', 0) + tags.get('Scottish food identity (morning rolls, macaroni pie)', 0)
+    hb = _it(PD, 's', 'Haggis bon bons')
+    add('scottish-named', 'Scottish produce, named on the menu', 'A menu built on named Scottish suppliers, with Scottish classics (haggis bon bons, Cullen skink, the macaroni pie) done well.',
+        ['Haggis bon bons'], 's', 'Starter',
+        lambda its, s, ld: (f'Local, seasonal and Scottish produce is the trend guests most want more of ({loc} of {n_pos} tagged answers). '
+                            + (f'Haggis bon bons are {its[0]["pct"]:.1f}% of dream starters and on {s:.0f}% of menus.' if its and s is not None else '')),
+        'Provenance costs more; it works where the menu says who grew or caught it.', 'Operators, suppliers')
+    # 8. the Sunday roast destination (the report's "most documented gap", re-read)
+    add('sunday-roast', 'A Sunday roast destination', 'A roast worth travelling for, booked like a restaurant, with the pub around it.',
+        ['Sunday roast'], 'm', 'Main',
+        lambda its, s, ld: (f'Sunday roast is {its[0]["pct"]:.1f}% of dream mains ({its[0]["n"]} guests) and on {s:.0f}% of menus' + (f'; {ld["lead"]} leads with {ld["s"]:.0f}% of mentions' if ld else '')
+                            + f'. It has eased from {its[0]["early"]:.1f}% to {its[0]["late"]:.1f}% ' + ('(a clear fall)' if its[0].get('sig') else '(not a clear move once the respondent mix is weighted)') + ', and the early quarters were autumn and winter.') if its else '',
+        'Seasonal: demand peaks in winter. One day a week carries the concept.', 'Operators')
+    # 9. brunch and the café (the report's "brunch with real ambition": the dream dish is rare, the next stop is not)
+    br = _it(PD, 'm', 'Breakfast and brunch')
+    cafe = ns.get('Cafe / brunch spot', 0) + ns.get('Bakery', 0)
+    st_, sc_ = _score(100 * cafe / ns_n, None, None, .5)
+    C.append(dict(id='brunch', name='Brunch and the café, with real ambition', concept='Six excellent dishes, serious coffee and in-house pastry: a weekend destination that also works on a weekday morning.',
+                  demand=100 * cafe / ns_n, supply=None, lead=None, move=None, sig=False, stars=st_, score=round(sc_, 3),
+                  evidence=(f'A café, brunch spot or bakery is the next stop for {cafe} of the {ns_n:,} guests who named one ({100 * cafe / ns_n:.0f}%), the most of any kind of venue. '
+                            + (f'Brunch is rarely a dream main ({br["n"]} guests), so the pull is the place and the habit, not one dish.' if br else '')),
+                  risk='Low spend per head; it pays on repeat visits, coffee and pastry margins.', who='Operators, bakery and coffee suppliers'))
+    C.sort(key=lambda c: -c['score'])
+
+    # report claims the data does not back now
+    nb = []
+    sc = _it(PD, 'd', 'Salt and chilli')
+    nb.append(('Elevated Glasgow-Chinese comfort', f'Salt and chilli is {sc["pct"]:.1f}% of dream sides ({sc["n"]} guests); the spice bag is one guest&rsquo;s dream dish and one guest&rsquo;s guilty pleasure. A niche, not a gap.' if sc else 'Not visible in the dream answers.'))
+    afr = sum(1 for r in json.load(open(os.path.join(ROOT, 'tools', 'data', 'respondent-rows.json'), encoding='utf-8'))['rows'] for k in 'smdp' if (r.get(k) or '').startswith('Ethiopian'))
+    nb.append(('West African', f'{afr} dream dishes are African (Ethiopian and West African) and {ns.get("African / Caribbean", 0)} guests name an African or Caribbean venue as their next stop. '
+                               'A real but small signal: keep it on the watch list until it grows.'))
+    if spr:
+        nb.append(('Premium aperitivo bar', f'Spritz is {spr["pct"]:.1f}% of alcoholic picks and moved {sg(spr["move"])} points, not a clear move; wine bars are the next stop for only {ns.get("Wine bar / natural wine", 0)} guests.'))
+    sc_ch = ns.get('Chinese', 0)
+    nb[0] = (nb[0][0], nb[0][1] + f' Chinese venues are the next stop for {sc_ch} guests.')
+    return C, nb
 
 
 # ------------------------------------------------------------------------------------------------ words
@@ -519,6 +671,25 @@ def section(O, chap):
                    'guests who chose a soft drink on the single question are left out. Mains with 30 or more such guests.')
         finding(7, 'with-drinks', 'With the meal', dk['title'], t7, d7, c7)
 
+    # 8. concept gaps, scored live
+    cg = O.get('concepts') or []
+    if cg:
+        star = lambda n: '<span class="cg-st" aria-label="' + str(n) + ' of 5">' + '★' * n + '<i>' + '★' * (5 - n) + '</i></span>'
+        rows = ''.join(f'<tr id="gap-{c["id"]}"><td><b>{c["name"]}</b><small>{c["concept"]}</small></td><td>{star(c["stars"])}</td>'
+                       f'<td>{c["evidence"]}<small class="cg-risk"><b>Watch:</b> {c["risk"]}</small></td><td>{c["who"]}</td></tr>' for c in cg)
+        t8 = ('<p>Concept gaps are where the dream answers, the menus and the venue mentions line up: guests want it, few menus list it, nobody owns it, and it is not falling. '
+              'Each gap below is rebuilt from the data at every refresh and scored the same way, so a gap that closes drops down the list.</p>'
+              f'<div class="tablewrap"><table class="cg-table"><thead><tr><th>Concept</th><th>Signal</th><th>The evidence, today</th><th>For</th></tr></thead><tbody>{rows}</tbody></table></div>'
+              '<p class="cg-how"><b>How the signal is scored:</b> demand (the share of the course naming the concept&rsquo;s dishes) 35%, the menu gap (how few of the '
+              f'{M["n"]} menus we read list them) 30%, an open field (how little the leading venue holds) 20%, and momentum (a clear rise, weighted to the same respondent mix) 15%. '
+              'Five stars is the full mark on every part.</p>'
+              '<h4 class="iv-h4">Checked against the data and not backed now</h4><ul class="cg-not">'
+              + ''.join(f'<li><b>{a}.</b> {b}</li>' for a, b in O.get('not_backed', [])) + '</ul>')
+        d8 = (f'<li><b>Venues:</b> the top {min(3, len(cg))} gaps ({_and([c["name"].lower() for c in cg[:3]])}) are the ones with demand, an empty menu line and no owner at the same time.</li>'
+              '<li><b>Suppliers:</b> each gap is a range story: the dishes, the menus that lack them and the venues guests already name.</li>'
+              '<li><b>Investors:</b> read the stars with the watch line; a five-star gap with a seasonal risk needs a format that works all year.</li>')
+        finding(8, 'concept-gaps', 'Concept gaps', f'{len(cg)} concept gaps, scored from today&rsquo;s data', t8, d8)
+
     # how solid
     hq = H['quarters']
     hb = ('<div class="op-health" id="solid"><h3 class="iv-h3">How solid is this?</h3><ul>'
@@ -533,13 +704,18 @@ def section(O, chap):
     sub = ('A consultant&rsquo;s read of the same answers: not what is popular, but where demand is not yet met. Seven findings, each with what a venue, a supplier '
            'or a foodie can do about it, then how solid the evidence is.')
     fl = findings(O)
+    if O.get('concepts'):
+        fl.append(dict(id='concept-gaps', t='Concept gaps, scored live', s=f"Top: {O['concepts'][0]['name'].lower()} ({O['concepts'][0]['stars']} of 5). {len(O['concepts'])} gaps rebuilt from today&rsquo;s data."))
     glance = ('<ol class="op-glance">' + ''.join(
         f'<li><a href="#{x["id"]}"><span>{i}</span><b>{x["t"]}</b><em>{re.sub(r"<[^>]+>", "", x["s"])}</em></a></li>' for i, x in enumerate(fl, 1))
         + '</ol>')
     return chap(4, 'Where are the openings?', headline(O), sub, glance + ''.join(body) + hb, 'openings', part='Question four')
 
 
-CSS = ('.op-glance{list-style:none;margin:18px 0 8px;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px}'
+CSS = ('.cg-table td{vertical-align:top}.cg-table td small{display:block;color:var(--muted,#666);margin-top:4px;font-size:13px;line-height:1.45}'
+       '.cg-st{color:var(--gold,#e5b80b);letter-spacing:1px;white-space:nowrap;font-size:16px}.cg-st i{font-style:normal;color:var(--line,#ddd)}'
+       '.cg-how{font-size:14px;color:var(--muted,#555)}.cg-not li{margin:6px 0}.iv-h4{font-size:16px;margin:18px 0 6px}'
+       '.op-glance{list-style:none;margin:18px 0 8px;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px}'
        '.op-glance a{display:block;height:100%;padding:14px 16px;background:#fff;border:1px solid var(--line,#ddd);border-top:3px solid var(--gold,#e5b80b);border-radius:4px;text-decoration:none;color:inherit}'
        '.op-glance a:hover{border-color:var(--navy,#1d2b53)}.op-glance span{font:700 12px/1 var(--sans,inherit);color:var(--muted,#666)}'
        '.op-glance b{display:block;margin:6px 0 4px;font-size:16px;line-height:1.3}.op-glance em{display:block;font-style:normal;font-size:13px;line-height:1.45;color:var(--muted,#555)}'

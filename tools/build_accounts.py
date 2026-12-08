@@ -179,7 +179,7 @@ BODY = f'''<main class="pg">
 <h1>Every venue to call, <em>and why</em></h1>
 <p class="lede">The Scottish venues guests name for dishes in Dunns ranges, scored by proven demand and tiered for the sales team. Pick a range and a market, find each venue on the map, see where its demand sits, and open any account for the dish to lead with, the play and what guests say.</p>
 <div class="rp-kpis">{"".join(f'<div class="rp-kpi"><b>{v:,}</b><span>{E_(l)}</span></div>' for v, l in _kp)}</div>
-<p class="rp-act acct-noprint"><a class="pri" href="/partner/playbook">The account playbook</a><a href="#new-openings">New openings</a><button type="button" onclick="window.print()">Print this list</button><a href="/analysis/partner#sell-sec">Partner briefing</a></p>
+<p class="rp-act acct-noprint"><a class="pri" href="/partner/playbook">The account playbook</a><a href="#new-openings">New openings</a><button type="button" onclick="window.print()">Print this list</button><a href="/quarterly#sell-sec">Partner briefing</a></p>
 </div></section>
 <section><div class="wrap">
 <h2 class="rp-h" style="margin-top:28px">Choose a range</h2><p class="rp-sub">Each card is a Dunns range: how many venues guests name for it, the strongest three and the cost watch. Tap one to filter everything below.</p>

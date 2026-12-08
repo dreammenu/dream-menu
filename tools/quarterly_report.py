@@ -182,7 +182,8 @@ def build(G):
     e_lines = ex('Each food course&rsquo;s leading category, quarter by quarter',
                  'Share of each course&rsquo;s answers taken by its leading category in each quarter, on one scale. Partner view.',
                  small_multiples(panels, QL, faded=low_set('s'), ymax=50), SRC,
-                 data=(['Category'] + QL, [[t] + [('' if v is None else f'{v:.1f}%') for v in vs] for t, vs, _ in panels]))
+                 data=(['Category'] + QL, [[t] + [('' if v is None else f'{v:.1f}%') for v in vs] for t, vs, _ in panels]),
+                 act=False)   # 8 Dec 2026: first-to-last reads started from the 53-answer opening quarter and misread the lines
     _seen, mv = set(), []
     for m in sorted(P['movers'], key=lambda m: (m['level'] != 'Group')):   # soup is both a group and its one dish: list it once
         if (m['l'], m['course'], m['move']) not in _seen:
@@ -202,9 +203,12 @@ def build(G):
                'Most of the dream menu is stable from quarter to quarter. Two moves are big enough, and public, to report here.',
                f'<div class="prose"><p><b>Soup has more than doubled.</b> Counted as one dish, soup went from {pct1(soup["early"])} of starters in late 2025 to {pct1(soup["late"])} since April 2026, and is now the number 2 starter. It was lowest last winter, so this is not the season.</p>'
                f'<p><b>The drink is moving away from the cocktail.</b> {drx} Cocktails still lead every kind of main, but the gap to wine, beer and spirits is narrowing.</p>'
-               f'<p>In all, {len(mv)} dishes and categories pass the significance test, {n_up} chosen more often and {n_dn} less.{__import__("season_check").sentence(__import__("season_check").compute(P))} They are named in the two partner exhibits below, with the quarter-by-quarter line for each course&rsquo;s leader.</p></div>'
+               f'<p>In all, {len(mv)} dishes and categories pass the significance test, {n_up} chosen more often and {n_dn} less.{__import__("season_check").sentence(__import__("season_check").compute(P))} Partners see each one below with its 95% range and a three-quarter projection, after the quarter-by-quarter line for each course&rsquo;s leader.</p></div>'
                if soup and soup.get('sig') else '<div class="prose"><p>The full list of clear moves is in the partner exhibits below.</p></div>')
-    ch_move = ch_move[:4] + (ch_move[4] + e_lines + e_mv
+    # 8 Dec 2026: the partner briefing's confidence ranges and projections live here now (drawn live by partner/intel.js
+    # and trend-charts.js); they replace the static list of clear moves, which showed the same moves without their ranges
+    live_mv = ('<div class="qr-live" data-live="partner"><div id="c-forest"></div><span id="next-q"></span><div id="th-fan"></div></div>')
+    ch_move = ch_move[:4] + (ch_move[4] + e_lines + live_mv
                              + sowhat('suppliers', 'Plan range changes on clear moves only. A dish that moves a point in one quarter is usually noise; the partner view marks which moves have held for two periods and passed the test.'),)
 
     # ------------------------------------------------------------ 06 demand against supply
@@ -378,7 +382,8 @@ def build(G):
               f'The responses are on the menu: {acts.get("Price changes", 0)} have changed prices, {acts.get("Supplier changes / renegotiation", 0)} have changed or renegotiated suppliers and {acts.get("Menu engineering / reduced SKUs", 0)} have cut or re-engineered their menus.</p>'
               '<p>That is why the demand evidence matters now. A shorter menu is safer when it keeps the dishes guests dream of and drops the ones they do not, and a supplier is more useful when it can show which lines carry demand. '
               'A small sample, so read it as direction, not a measurement. <a href="/case-studies/operator-confidence">The confidence gap</a> has the full survey.</p></div>'
-              f'<div class="ex-pair"><div>{e_pr}</div><div>{e_sp}</div></div>'
+              f'{e_sp}'
+              '<div class="qr-live" data-live="partner"><div id="c-ops"></div></div>'
               + sowhat('suppliers', 'Bring the demand evidence to the price conversation. An operator cutting lines needs to know which to keep; the gap and table-stakes lists in this report are that answer.'))
 
     # ------------------------------------------------------------ recommendations, watch list, method
@@ -455,7 +460,7 @@ def build(G):
                 f'<p><a href="/analysis/trust">How the numbers are made</a> · <a href="/press">Press kit</a> · <a href="/analysis/openings">Where the openings are</a> · <a href="/analysis/demand">Demand against menus</a></p>'
                 f'<p class="pg-mut">Editions: {G["editions"]}</p></div></section>')
     nxt = ('<section id="next"><div class="cs-next"><h2>The partner edition</h2><p>Partners see every chart and table in this report, every dish that is clearly rising or falling by course and market, '
-           'and a quarterly briefing for their own range or venue.</p><a class="cs-btn" href="/analysis/partner">Partner briefing</a> <a class="cs-btn" href="/for-business#work">Become a partner</a></div></section>')
+           'and a quarterly briefing for their own range or venue.</p><a class="cs-btn" href="#partner">Partner briefing</a> <a class="cs-btn" href="/for-business#work">Become a partner</a></div></section>')
 
     kpis = [(fmt(P['n_all']), 'interviews'), (fmt(D['meta']['venues']), 'venues named'), (str(D['meta']['countries']), 'countries'),
             (str(AU['n']), 'menus read against demand')] + ([(dream_cost, 'the dream menu, priced where guests eat')] if dream_cost else [])
@@ -465,5 +470,5 @@ def build(G):
              f'<dl class="cs-meta"><div><dt>Written for</dt><dd>Operators, suppliers, the press and foodies across Scotland</dd></div><div><dt>The question</dt><dd>What do guests want on the menu, and where are menus missing it?</dd></div>'
              f'<div><dt>Evidence</dt><dd>{fmt(P["n_all"])} interviews, {AU["n"]} menus, {LK["n"]} operators</dd></div><div><dt>Sponsor</dt><dd class="qr-spon"><img src="/dunns.png" alt="" width="28" height="28"> Dunns Food &amp; Drinks</dd></div></dl>'
              f'<div class="cs-kpis">{"".join(f"<div class=cs-kpi><b>{esc(v)}</b><span>{esc(l)}</span></div>" for v, l in kpis)}</div>'
-             f'<div class="cs-actions"><button class="cs-btn" type="button" data-print>Save as PDF</button><a class="cs-btn" href="/analysis/partner">Partner briefing</a></div></div></section>')
+             f'<div class="cs-actions"><button class="cs-btn" type="button" data-print>Save as PDF</button><a class="cs-btn" href="#partner">Partner briefing</a></div></div></section>')
     return cover + f'<div class="wrap cs-body">{toc}<article class="cs-art">{summary}{chap}{recs_s}{watch_s}{method_s}{nxt}</article></div>'

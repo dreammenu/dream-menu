@@ -3,7 +3,7 @@
 
 tools/build_pages.py writes the four reader cards (rewritten from the live numbers at every refresh) to
 tools/data/evidence-roles.json and puts two of them on its own pages (opening or investing on /analysis/cities,
-suppliers on /analysis/partner). This script puts the other two on static pages:
+suppliers on /quarterly#partner). This script puts the other two on static pages:
   role 0, running a venue or a kitchen  -> /operators (the operator toolkit)
   role 3, marketing, press and guides   -> /press (the press kit)
 Run it after build_pages.py, build_press.py and refresh_static.py, before build_info.py and build_nav.py.

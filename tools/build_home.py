@@ -348,7 +348,7 @@ secs['paths'] = ('<section class="h-sec alt" id="paths"><div class="wrap">\n'
     + _li('/forecasts', 'Forecasts to 2031', 'Dish projections, Glasgow and Edinburgh to 2030, the next wave')
     + _li('/analysis/trust', 'Benchmarks: can we trust it?', 'Checked against polls, menu trackers and sales')
     + _li('/case-studies', 'Reports and the Insight Series', 'Dated editions to read and share')
-    + _li('/analysis/partner', 'Partner briefing', 'Buying calls, dish scores and venues to call')
+    + _li('/quarterly#partner', 'Partner briefing', 'Buying calls, dish scores and venues to call')
     + '</ul><a class="btn gold" href="/findings">Start here</a></article>'
     '<article class="hp hp-food"><a class="hp-pic" href="/map" tabindex="-1" aria-hidden="true"><img src="/map-card.webp" alt="" width="640" height="431" loading="lazy"></a>'
     '<div class="hp-tag">For foodies</div><h3>Where to eat</h3>'

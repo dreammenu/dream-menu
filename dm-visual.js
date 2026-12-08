@@ -49,7 +49,7 @@ function pick(t,map){t=(t||'').toLowerCase();for(var i=0;i<map.length;i++)if(map
 var COURSE=[[/starter/,'starter'],[/main/,'main'],[/side/,'side'],[/dessert/,'dessert'],[/drink|cocktail|soft|alcohol/,'drink']];
 var STAT=[[/interview|guest/,'talk'],[/mention/,'pin'],[/venue|place/,'shop'],[/cit/,'city'],[/countr/,'globe'],[/answer|share|%/,'pie'],[/#|rank|dish$/,'trophy'],[/quarter|updated|data to/,'calendar']];
 var TAG=[[/outside|check|benchmark/,'shield'],[/starter/,'starter'],[/\bmains?\b/,'main'],[/\bsides?\b/,'side'],[/dessert/,'dessert'],[/christmas|festive|season/,'calendar'],[/drink/,'drink'],[/menu/,'list'],[/venue/,'shop'],[/who|orders/,'people'],[/debate/,'scale'],[/outside|check|benchmark/,'shield'],[/supplier|sponsor|business/,'briefcase'],[/foodie|eat/,'pin']];
-var PAGE={'/analysis/demand':'target','/analysis/change':'trend','/analysis/cities':'map','/analysis/trust':'shield','/analysis/partner':'briefcase'};
+var PAGE={'/analysis/demand':'target','/analysis/change':'trend','/analysis/cities':'map','/analysis/trust':'shield','/quarterly':'briefcase'};
 
 function decorate(){
   // home: the figures band and the dream menu card

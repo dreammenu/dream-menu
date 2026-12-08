@@ -68,7 +68,7 @@
 
   // =================================================================== B. guests vs critics
   (function critics() {
-    var K = A.critics, host = $('#c-critics'); if (!host) return;
+    var K = A.critics, host = $('#c-critics') || ($('[data-card="concentration"],[data-card="agreement"]') ? document.createElement('div') : null); if (!host) return;   // 8 Dec 2026: a page can hold just one of these charts in a slot
     var grid = h('div', 'iv-grid2 even'); host.appendChild(grid);
     var a = h('div'), b = h('div'); grid.appendChild(a); grid.appendChild(b);
     var steps = [['10', 'Top 10'], ['25', 'Top 25'], ['50', 'Top 50'], ['100', 'Top 100'], [String(K.venues), 'All ' + fmt(K.venues)]];

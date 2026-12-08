@@ -234,7 +234,7 @@ def findings():
     main = hero('For the hospitality trade', 'Trends and insights, <em>straight from the table</em>',
                 f'What {N_ALL} chefs, creators and foodies want to eat and drink, where they go for it, and how it moves quarter by quarter. '
                 'Changes are tested against chance and checked against outside research. Every finding ends with what to do about it.',
-                '<a class="btn gold" href="/analysis/demand">Read the findings</a><a class="btn ghost" href="/analysis/partner">Partner briefing</a>')
+                '<a class="btn gold" href="/analysis/demand">Read the findings</a><a class="btn ghost" href="/quarterly#partner">Partner briefing</a>')
     if now:
         main += sec('brief', 'This quarter', 'This quarter <em>in brief</em>',
                     'The headline findings right now. Grey is an outside source, kept apart as a challenge to our own data.',
@@ -268,7 +268,7 @@ def findings():
                 + card('doc', 'Every quarter', 'State of the Menu', 'The quarter in food and drink, with an email edition four times a year.', '/' + latest, 'Latest edition')
                 + card('doc', 'Annual', 'Report 2026', 'Seven key findings, the operator pulse, Glasgow&rsquo;s dining landscape and the opportunities, produced with Dunns Food &amp; Drinks.', '/report', 'Read the report')
                 + card('doc', f'{n_rep} reports', 'Insight Series', 'Deep dives on seafood, steak, dessert, drinks, neighbourhoods and the forecasts to 2031. Free to read; partners see the charts.', '/case-studies', 'Browse the series')
-                + card('lock', 'Partners', 'Partner briefing', 'Clear movers, a call for every category, the venues to call and a score for every dish. Charts unlock at sign-in.', '/analysis/partner', 'Open the briefing')
+                + card('lock', 'Partners', 'Partner briefing', 'Clear movers, a call for every category, the venues to call and a score for every dish. Charts unlock at sign-in.', '/quarterly#partner', 'Open the briefing')
                 + '</div>', alt=True)
     main += sec('need', 'By what you need', 'Start from <em>your question</em>',
                 'Pick a topic and we&rsquo;ll list the pages that answer it, best first.', '<div data-interest="home"></div>')
@@ -313,7 +313,7 @@ def forecasts():
     main += sec('dishes', 'Dish forecasts', 'Which dishes are <em>heading up or down</em>',
         'Built from the quarterly interviews. A dish only counts as rising or falling when its move passes a test against chance; the projection then runs the recent trend forward three quarters, damped, with a planning range that widens the further out it looks.',
         '<div class="hb-grid hb-3">'
-        + card('up', 'Partners &middot; projections', 'Dish projections, three quarters ahead', 'Where each clear mover is heading, with its planning range, and which moves are real (the 95% range for every dish). Text free to read; the charts unlock at sign-in.', '/analysis/partner#confidence-sec', 'Open the projections')
+        + card('up', 'Partners &middot; projections', 'Dish projections, three quarters ahead', 'Where each clear mover is heading, with its planning range, and which moves are real (the 95% range for every dish). Text free to read; the charts unlock at sign-in.', '/quarterly#momentum', 'Open the projections')
         + card('chart', 'Free &middot; life cycle', 'Dish life cycle: emerging to fading', 'Every course&rsquo;s top dishes sorted into emerging, growing, established and fading, plus the staples that hold their share every quarter.', '/analysis/demand#life', 'See the life cycle')
         + card('menu', 'Free &middot; one page per dish', 'Is it rising? Dish by dish', 'Every dish and drink has its own page: its share, where guests go for it and which markets name it most. Partners also see its quarterly trend and score.', '/trends', 'Look up a dish')
         + '</div>')
@@ -328,7 +328,7 @@ def forecasts():
     if rcols:
         main += sec('report', 'Report 2026', 'Trend forecasts: <em>now, next and later</em>',
             'From the 2026 report: the trends already here, the ones expected between 2027 and 2030, and the longer shifts. The first six of each list are shown.',
-            f'<div class="hb-grid hb-3">{rcols}</div><p class="hb-foot"><a class="btn dark" href="/report/opportunities#forecasts">The full forecast lists</a></p>', alt=True)
+            f'<div class="hb-grid hb-3">{rcols}</div><p class="hb-foot"><a class="btn dark" href="/forecasts">The full forecast lists</a></p>', alt=True)
     main += sec('method', 'How we forecast', 'How the forecasts <em>are made</em>', '',
         '<div class="fc-method"><p><b>Dish projections</b> use a recency-weighted trend on each dish&rsquo;s quarterly share, damped so it flattens over time, with a planning range that widens each quarter. They are for sizing orders and planning menus, not promises.</p>'
         '<p><b>City and long-range forecasts</b> combine the interview trend with dated outside events (levies, licensing, costs, new openings) and set out three scenarios. Each report ends with &ldquo;What would change our view&rdquo;.</p>'

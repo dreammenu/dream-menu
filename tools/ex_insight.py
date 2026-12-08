@@ -304,11 +304,19 @@ def analyse(title, sub, head, rows):
     return reads[:4], recs[:5], lens
 
 
-def block(title, sub, data, extra=None):
+def block(title, sub, data, extra=None, seen=None):
+    """seen: a set shared across one report, so a recommendation or playbook lens appears once, under its first exhibit (8 Dec 2026)."""
     head, rows = data if data else ([], [])
     reads, recs, lens = analyse(title, sub, head, rows)
     if extra:
         recs = list(extra) + recs[:max(0, 5 - len(extra))]
+    if seen is not None:
+        recs = [r for r in recs if (r[0], re.sub('<[^>]+>', '', r[1])) not in seen]
+        seen.update((r[0], re.sub('<[^>]+>', '', r[1])) for r in recs)
+        if lens:
+            k = re.sub('<[^>]+>', '', lens)[:80]
+            lens = '' if k in seen else lens
+            seen.add(k)
     if not (reads or recs):
         return ''
     out = '<div class="ex-act">'

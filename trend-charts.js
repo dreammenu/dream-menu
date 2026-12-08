@@ -613,6 +613,10 @@
     if (P && g('th-churn')) { churn(g('th-churn'), P); if (X) { flows(g('th-churn'), X); season(g('th-churn'), X); } }
     if (P && g('th-conc')) { conc(g('th-conc'), P); if (X) mix(g('th-conc'), X); }
     if (P && g('th-life')) { stageBar(g('th-life'), P); staples(g('th-life'), P); if (X) { board(g('th-life'), X); slope(g('th-life'), X); } }
+    // 8 Dec 2026: pages without the life-cycle section can still hold the board or then-and-now in a slot (reference drop-downs)
+    else if (X) { var slot = document.createElement('div');
+      if (document.querySelector('[data-card="tr-board"]')) board(slot, X);
+      if (document.querySelector('[data-card="tr-slope"]')) slope(slot, X); }
     if (X && g('th-fan')) fans(g('th-fan'), X);
     if (window.DM_DRINKS && g('th-drinks')) drinks(g('th-drinks'), window.DM_DRINKS);
     var BX = window.DM_BENCHX, BP = window.DM_BENCHP;

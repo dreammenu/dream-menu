@@ -19,7 +19,7 @@
     },
     {
       "source": "/intelligence",
-      "destination": "/analysis/partner",
+      "destination": "/quarterly",
       "permanent": false
     },
     {
@@ -34,7 +34,7 @@
     },
     {
       "source": "/intelligence.html",
-      "destination": "/analysis/partner",
+      "destination": "/quarterly",
       "permanent": false
     },
     {
@@ -44,12 +44,12 @@
     },
     {
       "source": "/briefing",
-      "destination": "/analysis/partner",
+      "destination": "/quarterly",
       "permanent": false
     },
     {
       "source": "/partner",
-      "destination": "/analysis/partner",
+      "destination": "/quarterly",
       "permanent": false
     },
     {
@@ -615,6 +615,11 @@
     {
       "source": "/venue/wings-edinburgh",
       "destination": "/map#venue-wings-edinburgh",
+      "permanent": false
+    },
+    {
+      "source": "/analysis/partner",
+      "destination": "/quarterly",
       "permanent": false
     }
   ],

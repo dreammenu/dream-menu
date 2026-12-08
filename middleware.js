@@ -12,7 +12,12 @@ export const config = { matcher: [
   '/insights', '/insights.html', '/case-studies', '/case-studies.html', '/case-studies/:path*', '/partner', '/partner.html', '/partner/:path*',
   '/login', '/logout',
   // charts for partners on otherwise public pages (28 Nov 2026): home, dish pages, State of the Menu, Specials
-  '/', '/index', '/index.html', '/trends/:path+', '/quarterly', '/quarterly.html', '/quarterly/:path*', '/specials', '/specials.html'] };
+  '/', '/index', '/index.html', '/trends/:path+', '/quarterly', '/quarterly.html', '/quarterly/:path*', '/specials', '/specials.html',
+  // 8 Dec 2026: every page with findings is a teaser when signed out (words and scale open, figures greyed); the map and the overview stay open
+  '/trends', '/trends.html', '/cities', '/cities.html', '/eat', '/eat.html', '/findings', '/findings.html', '/rankings', '/rankings.html',
+  '/forecasts', '/forecasts.html', '/press', '/press.html', '/analysis/:path+', '/city/:path+', '/area/:path+',
+  '/analysis-data.js', '/analysis.js', '/mix-public.js', '/sublayers.js', '/menu-audit-public.js', '/trend-public.js', '/drinks-new.js',
+  '/bench-public.js', '/rank-data.js', '/trend-charts.js', '/best-for.js'] };
 
 const COOKIE = 'dm_partner';
 // Open-text pages: everyone can read them. Signed-out visitors are served the copy in /open/ (tools/build_gate.py),
@@ -21,7 +26,12 @@ const OPENTEXT = p => /^\/report\/[a-z0-9-]+$/.test(p) || p === '/operators' || 
 // Pages that were always public but whose charts and data tables are now for partners: signed-out visitors get the
 // /open/ copy (words, grey chart placeholders). Both versions are kept off shared caches; the open copy may be kept
 // on a visitor's own phone for the app's offline mode, the partner version never.
-const CHARTPAGE = p => p === '/' || p === '/index' || /^\/trends\/[a-z0-9-]+$/.test(p) || p === '/quarterly' || /^\/quarterly\/[a-z0-9-]+$/.test(p) || p === '/specials';
+const CHARTPAGE = p => p === '/' || p === '/index' || /^\/trends\/[a-z0-9-]+$/.test(p) || p === '/quarterly' || /^\/quarterly\/[a-z0-9-]+$/.test(p) || p === '/specials'
+  || ['/trends', '/cities', '/eat', '/findings', '/rankings', '/forecasts', '/press'].includes(p)
+  || /^\/analysis\/(demand|change|cities|openings|trust)$/.test(p) || /^\/(city|area)\/[a-z0-9-]+$/.test(p);
+// the data behind the findings: only signed-in browsers may load it (the open copies never ask for it)
+const LOCKJS = new Set(['/analysis-data.js', '/analysis.js', '/mix-public.js', '/sublayers.js', '/menu-audit-public.js', '/trend-public.js',
+  '/drinks-new.js', '/bench-public.js', '/rank-data.js', '/trend-charts.js', '/best-for.js']);
 const softRewrite = (request, to) => new Response(null, { headers: { 'x-middleware-rewrite': new URL(to, request.url).toString(), 'Cache-Control': 'private, no-cache', 'Vary': 'Cookie' } });
 const nextPrivate = () => new Response(null, { headers: { 'x-middleware-next': '1', 'Cache-Control': 'private, no-store', 'Vary': 'Cookie' } });
 const rewrite = (request, to) => new Response(null, { headers: { 'x-middleware-rewrite': new URL(to, request.url).toString(), 'Cache-Control': 'private, no-store' } });
@@ -91,6 +101,8 @@ export default async function middleware(request) {
   const got = have ? have.slice(COOKIE.length + 1) : '';
   const signedIn = !!got && ((want && got === want) || KEYS.has(got));   // a revoked key stops working at once
   const clean = path.replace(/\.html$/, '');
+  if (clean === '/analysis/partner') return go('/quarterly' + (url.hash || ''));   // merged into State of the Menu (8 Dec 2026)
+  if (LOCKJS.has(path)) return signedIn ? nextPrivate() : new Response('Sign in required', { status: 401, headers: { 'Cache-Control': 'no-store' } });
   if (CHARTPAGE(clean)) return signedIn ? nextPrivate() : softRewrite(request, '/open' + (clean === '/' ? '/index' : clean));
   if (OPENTEXT(clean)) return signedIn ? next() : rewrite(request, '/open' + clean);
   if (signedIn) return next();

@@ -31,6 +31,66 @@ def chart_pages():
         ps += sorted(os.path.relpath(p, ROOT) for p in glob.glob(os.path.join(ROOT, d, '*.html')))
     return ps
 
+# 8 Dec 2026 (Gordon: "all valuable findings locked and greyed out if not logged in across the full site; only the map
+# and overview open, with the narrative and the scale of data visible as a teaser"). These pages were fully open; their
+# open copies keep the words and the counts (scale), and grey out every finding: charts, tables, and each share, point
+# move, multiple and price written in the text.
+def teaser_pages():
+    ps = ['cities.html', 'eat.html', 'findings.html', 'rankings.html', 'trends.html', 'forecasts.html', 'press.html']
+    ps += [f'analysis/{x}.html' for x in ('demand', 'change', 'cities', 'openings', 'trust')]
+    for d in ('city', 'area'):
+        ps += sorted(os.path.relpath(p, ROOT) for p in glob.glob(os.path.join(ROOT, d, '*.html')))
+    return [p for p in ps if os.path.exists(os.path.join(ROOT, p))]
+
+OVERVIEW = {'index.html'}   # the overview keeps its figures in the text (charts stay for partners)
+# data files only the gated pages read: never loaded by an open copy (middleware.js also refuses them signed out)
+LOCKED_JS = ('/analysis-data.js', '/analysis.js', '/mix-public.js', '/sublayers.js', '/menu-audit-public.js', '/trend-public.js',
+             '/drinks-new.js', '/bench-public.js', '/rank-data.js', '/trend-charts.js', '/partner-data.js', '/partner/', '/best-for.js')
+HOST = re.compile(r'^(?:c|th|x)-|^(?:stats)$')
+FIG = re.compile(r'(?<![\w£])(?:[+\-−]?\d+(?:\.\d+)?\s?(?:%|pts?\b|points\b|per cent\b)|£\d{1,3}(?:,\d{3})*(?:\.\d+)?|\d+(?:\.\d+)?\s?(?:×|&times;|times\b))')
+MASK = '<span class="pmask" title="Partners only: sign in to see the figure">{}</span>'
+
+def mask_text(s):
+    """Grey out every share, point move, multiple and price in the text of <main>; counts (the scale) stay."""
+    a, b = s.find('<main'), s.rfind('</main>')
+    if a < 0 or b < 0:
+        return s, 0
+    body, n = s[a:b], 0
+    out, i = [], 0
+    for m in re.finditer(r'<(script|style)\b.*?</\1>|<[^>]+>', body, re.S):
+        txt = body[i:m.start()]
+        txt, k = FIG.subn(lambda x: MASK.format('▮' * max(2, min(5, len(x.group(0)) - 1))), txt)
+        n += k
+        tag = m.group(0)
+        if not m.group(1):   # figures inside labels a screen reader or tooltip would read out
+            tag = re.sub(r'((?:aria-label|title|data-tip)=")([^"]*)', lambda x: x.group(1) + FIG.sub('…', x.group(2)), tag)
+            # a bar drawn with an inline width shows the figure by its length: every bar gets the same grey length
+            if re.match(r'<(?:i|span|b|em|div)\b', tag) and re.search(r'style="[^"]*\bwidth:\s*[\d.]+%', tag) and not re.search(r'class="[^"]*(?:pgate|xl-ghost)', tag):
+                tag = re.sub(r'(\bwidth:\s*)[\d.]+%', r'\g<1>55%', tag)
+                tag = re.sub(r'class="', 'class="pm-bar ', tag, count=1) if 'class="' in tag else tag.replace(' ', ' class="pm-bar" ', 1)
+                n += 1
+        out.append(txt); out.append(tag)
+        i = m.end()
+    out.append(FIG.sub(lambda x: MASK.format('▮▮'), body[i:]))
+    return s[:a] + ''.join(out) + s[b:], n
+
+def strip_live(s, nxt):
+    """Open copies draw nothing from data: drop the data scripts and put a placeholder in each chart slot."""
+    s = re.sub(r'<script[^>]*src="(' + '|'.join(re.escape(x) for x in LOCKED_JS) + r')[^"]*"[^>]*>\s*</script>', '', s)
+    n = 0
+    def slot(m):
+        nonlocal n
+        n += 1
+        return m.group(1) + placeholder('chart', nxt) + m.group(2)
+    s = re.sub(r'(<div\b[^>]*\bid="(?:c|th|x)-[^"]*"[^>]*>)(</div>)', slot, s)
+    s = re.sub(r'(<div\b[^>]*\bdata-card="[^"]*"[^>]*>)(</div>)', slot, s)
+    s = re.sub(r'(<tbody id="rows">)(</tbody>)', lambda m: m.group(1) + '<tr><td colspan="9">' + placeholder('data', nxt) + '</td></tr>' + m.group(2), s)
+    return s, n
+
+PMASK_CSS = ('<style id="pmask">.pm-bar{background:var(--line,#d9d6cf)!important;opacity:.7}.pmask{display:inline-block;min-width:2.2em;border-radius:4px;background:var(--line,#d9d6cf)!important;color:transparent!important;-webkit-text-fill-color:transparent;'
+             'user-select:none;filter:blur(.4px);vertical-align:-1px;line-height:1.05}.pm-note{margin:0 0 14px;padding:10px 14px;border-radius:10px;'
+             'background:var(--panel,#f3f1ec);font-size:14px}.pm-note a{font-weight:700}</style>')
+
 def url_of(path):
     u = '/' + re.sub(r'\.html$', '', path)
     return '/' if u == '/index' else u
@@ -161,6 +221,13 @@ def gate(s, path):
     s = re.sub(r'<link rel="canonical"[^>]*>\s*', '', s)
     s = s.replace('Partner access only.', 'Free to read; the charts and data tables are for partners.')
     s = s.replace('<head>', f'<head>\n<meta name="dm-view" content="open">\n<link rel="canonical" href="{SITE}{url}">', 1)
+    s, k = strip_live(s, url)
+    n += k
+    if path not in OVERVIEW:
+        s, k = mask_text(s)
+        n += k
+        if k:
+            s = s.replace('</head>', PMASK_CSS + '</head>', 1)
     return s, n
 
 def sitemap(urls):
@@ -173,7 +240,7 @@ def sitemap(urls):
 
 def main():
     total = 0
-    for p in pages() + chart_pages():
+    for p in pages() + chart_pages() + teaser_pages():
         src = os.path.join(ROOT, p)
         s = open(src, encoding='utf-8').read()
         g, n = gate(s, p)
@@ -182,7 +249,7 @@ def main():
         open(dst, 'w', encoding='utf-8').write(g)
         total += n
         print(f'{p}: {n} charts and tables kept for partners')
-    print(f'{len(pages()) + len(chart_pages())} open pages written to /{OUT}/, {total} visuals gated')
+    print(f'{len(pages()) + len(chart_pages()) + len(teaser_pages())} open pages written to /{OUT}/, {total} visuals gated')
     print(f'{sitemap("/" + re.sub(r"\.html$", "", p) for p in pages())} pages added to sitemap.xml')
 
 if __name__ == '__main__':

@@ -65,7 +65,8 @@ ITAGS = {
  'b2': 'about menu sales', 'b6': 'about sales', 'b7': 'sales places about', 'b8': 'sales about', 'b26': 'menu sales about', 'a0': 'about', 'a1': 'about', 'a3': 'about', 'a2': 'about', 'a4': 'about',
 }
 # Pages that are not destinations (sign-in, errors, internal tools, redirects); everything else on disk must be in ITEMS.
-NOT_PAGES = {'/analysis', '/index', '/404', '/login', '/geocoder', '/review', '/insights', '/intelligence', '/partner', '/briefing', '/awards', '/', '/offline'}
+NOT_PAGES = {'/analysis', '/index', '/404', '/login', '/geocoder', '/review', '/insights', '/intelligence', '/partner', '/briefing', '/awards', '/', '/offline',
+             '/report/glasgow', '/report/operator-pulse', '/report/opportunities', '/report/whats-on-the-menu'}   # forwarders to live sections (8 Dec 2026)
 AUD_SHORT = {'food': 'food lovers', 'venue': 'operators', 'new': 'new venues', 'chef': 'chefs', 'supplier': 'suppliers', 'investor': 'investors', 'press': 'press'}
 # extra search words, so people find things by the words they use
 KEYWORDS = {
@@ -124,7 +125,7 @@ HMENU = {g: SEC[g] for g in SEC}
 FOOT = [(lab, SEC[g]) for g, lab, *_ in GROUPS if g in SEC]
 NO_SECNAV = {'/', '/map', '/eat', '/findings', '/forecasts', '/explore'}   # the home page and the full-screen map carry no tab bar
 # Page labels (the small line above each headline) use the same name as the page's tab
-EYEBROW = {'/report': 'Reports · Report 2026, edition 6', '/cities': 'City guides',
+EYEBROW = {'/report': 'Reports and briefings', '/cities': 'City guides',
            '/rankings': 'Rankings', '/my-dream-menu': 'Build your dream menu', '/menu-check': 'Check my menu · Free tool',
            '/operators': 'Operator toolkit', '/badge': 'Venue badge', '/for-business': 'Ways to work with us', '/press': 'Press kit',
            '/privacy': 'Privacy'}
@@ -139,7 +140,7 @@ PLACE = {'b7': 'analysis', 'f1': 'trends', 'f19': 'analysis', 'f9': 'trends', 'f
 MENU = [i for g in SEC.values() for i in g]
 RETITLE = {'h1': 'Overview', 'h2': 'Overview', 'f22': 'Benchmarks: can we trust it?', 'b7': 'Rep sheet: venues to call', 'f24': 'Demand by course',
            'f21': 'Rising and falling dishes', 'f17': 'City by city differences', 'f33': 'Openings for venues and suppliers', 'h6': 'Forecasts to 2031',
-           'o13': 'Venue badge', 'r0': 'All reports', 'f1': 'The dream menu', 'r1': 'Report 2026 (annual)', 'b2': 'Partner briefing',
+           'o13': 'Venue badge', 'r0': 'All reports', 'f1': 'The dream menu', 'r1': 'Reports and briefings', 'b2': 'Partner briefing',
            'b1': 'Ways to work with us', 'f16': 'The analysis', 'b9': 'Insight Series (17 reports)', 'f19': 'Dish-by-dish trends',
            'f20': 'State of the Menu (quarterly)', 'f7': 'Rankings by dish and venue', 'f30': 'City and neighbourhood guides',
            'f9': 'Specials: Fringe, Cocktail, Sandwich', 'o1': 'Operator toolkit and calculators', 'o12': 'Restaurant MOT (diagnostic)'}
@@ -164,9 +165,9 @@ ITEMS = [
  ('f24', 'What guests want', '/analysis/demand', 'Each course ranked by food group, with seafood split into shellfish, fish and mixed, the dish life cycle, the staples, and demand against what menus list', 'food', 'food chef supplier venue', 0, 'f16'),
  ('f25', 'Drinks baseline', '/analysis/change#drinks', 'Soft and alcoholic drinks since August 2026, including the alcohol-free share', 'food', 'venue supplier', 0, 'f16'),
  ('f26', 'What should I do?', '/operators#evidence', 'The evidence read for venues, investors, suppliers and press', 'food', 'venue new supplier investor press', 0, 'f16'),
- ('f27', 'Category scorecard', '/analysis/partner#category-sec', 'Partners: a grow, defend, trim, core or niche call for every food group', 'food', 'supplier', 0, 'f16'),
- ('f28', 'Dish and drink scores', '/analysis/partner#opportunity-sec', 'Partners: back, watch or review, with a score out of 10 for every dish and drink', 'food', 'supplier', 0, 'f16'),
- ('f29', 'Operator pulse', '/analysis/partner#segments-sec', 'Partners: what operators say about costs, prices and confidence', 'food', 'supplier investor', 0, 'f16'),
+ ('f27', 'Category scorecard', '/quarterly#category-sec', 'Partners: a grow, defend, trim, core or niche call for every food group', 'food', 'supplier', 0, 'f16'),
+ ('f28', 'Dish and drink scores', '/quarterly#opportunity-sec', 'Partners: back, watch or review, with a score out of 10 for every dish and drink', 'food', 'supplier', 0, 'f16'),
+ ('f29', 'Operator pulse', '/quarterly#operators', 'Partners: what operators say about costs, prices and confidence', 'food', 'supplier investor', 0, 'f16'),
  ('f2', 'The dishes people choose', '/#courses', 'The top dishes for every course and their share of guests', 'food', 'food chef supplier', 0, 'f1'),
  ('f4', 'The great debates', '/eat#fun', 'Irn-Bru or Coke, coffee or tea, pineapple on pizza, tap or sparkling', 'food', 'food press', 1, 'h3'),
  ('f5', 'Guilty pleasures and Bin it', '/eat#fun', 'The comfort food guests admit to, and the trends they want gone', 'food', 'food chef venue', 1, 'h3'),
@@ -185,26 +186,25 @@ ITEMS = [
  ('f15', 'Take part', '/take-part', 'Share your own dream menu: five courses and the venue that does it best', 'food', 'food', 0, None),
 
  ('r0', 'All reports', '/report#library', 'Every dated publication in one place: the 2026 report, seventeen Insight Series reports and State of the Menu', 'report', 'venue new investor supplier press chef', 1, 'r1'),
- ('r1', 'Report overview', '/report', 'Report 2026 and every other publication: findings, operators, Glasgow, opportunities', 'report', 'venue new investor supplier press chef', 0, None),
+ ('r1', 'Report overview', '/report', 'Every publication in one place: State of the Menu, the Insight Series, and where each 2026 report chapter now lives', 'report', 'venue new investor supplier press chef', 0, None),
  ('r2', 'Seven key findings', '/report#findings', 'The headline findings, with the top five opportunities and risks', 'report', 'investor press supplier venue', 1, 'r1'),
  ('r3', 'Five questions before you invest', '/report#questions', 'A quick test for any concept, site or menu', 'report', 'new investor', 0, 'r1'),
- ('r4', 'Operator pulse', '/report/operator-pulse', 'What 54 operators said about trading, costs and confidence', 'report', 'venue supplier investor press', 0, None),
- ('r5', 'Early-warning signals', '/report/operator-pulse#warning', 'The signs operators watch before trading turns', 'report', 'venue investor', 0, 'r4'),
- ('r6', 'What would help most', '/report/operator-pulse#help', 'The support operators say they need', 'report', 'press supplier', 0, 'r4'),
- ('r7', "Glasgow's dining landscape", '/report/glasgow', 'Neighbourhoods, food corridors, case studies and the Michelin picture', 'report', 'new investor venue press', 0, None),
- ('r8', 'Neighbourhoods and food corridors', '/report/glasgow#neighbourhoods', 'Six corridors from Finnieston to the Barras, and where rents still make sense', 'report', 'new investor', 0, 'r7'),
- ('r9', 'What high-advocacy venues share', '/report/glasgow#characteristics', 'Seven traits of the venues guests recommend most', 'report', 'venue new chef', 1, 'r7'),
- ('r10', 'Five case studies', '/report/glasgow#case-studies', "Crabshakk, Margo, Gloriosa, Sebb's and Trust by Modou", 'report', 'venue new chef', 0, 'r7'),
- ('r11', 'The Michelin landscape', '/report/glasgow#michelin', 'Where Glasgow sits in the guides', 'report', 'press food', 0, 'r7'),
- ('r12', "What's on the menu", '/report/whats-on-the-menu', 'What Scotland dreams of eating, course by course, and what is moving', 'report', 'chef supplier venue', 0, None),
- ('r13', 'Demand tracker', '/report/whats-on-the-menu#tracker', 'Dishes rising and falling across five quarters', 'report', 'supplier chef', 1, 'r12'),
- ('r14', 'Trend fatigue', '/report/whats-on-the-menu#fatigue', 'What to stop doing: the trends guests are tired of', 'report', 'chef venue', 1, 'r12'),
- ('r15', 'Opportunities', '/report/opportunities', 'Concept gaps, dining occasions, investable theses and forecasts', 'report', 'new investor', 0, None),
- ('r16', 'Concept gaps', '/report/opportunities#gaps', "What Glasgow wants and can't easily find", 'report', 'new investor', 1, 'r15'),
- ('r17', 'The seven dining occasions', '/report/opportunities#occasions', 'From brunch to late-night dessert: what each occasion needs', 'report', 'venue new', 0, 'r15'),
- ('r18', 'Five investable theses', '/report/opportunities#theses', 'Where the evidence points for capital', 'report', 'investor', 1, 'r15'),
- ('r19', 'Trend forecasts', '/report/opportunities#forecasts', 'What is likely to move next', 'report', 'supplier chef investor', 0, 'r15'),
-
+ ('r4', 'Operator pulse', '/quarterly#operators', 'What operators say about trading, costs and confidence, in State of the Menu', 'report', 'venue supplier investor press', 0, None),
+ ('r5', 'Early-warning signals', '/case-studies/operator-confidence', 'The signs operators watch before trading turns', 'report', 'venue investor', 0, 'r4'),
+ ('r6', 'What would help most', '/case-studies/operator-confidence', 'The support operators say they need', 'report', 'press supplier', 0, 'r4'),
+ ('r7', "Glasgow's dining landscape", '/city/glasgow', 'Glasgow from the live data: neighbourhoods, the venues guests name and what the city orders', 'report', 'new investor venue press', 0, None),
+ ('r8', 'Neighbourhoods', '/city/glasgow', 'Each Glasgow neighbourhood guide, from the West End to the Southside', 'report', 'new investor', 0, 'r7'),
+ ('r9', 'What recommended venues share', '/analysis/openings#owners', 'Which favourites have an owner, and what it takes to be the answer for a dish', 'report', 'venue new chef', 1, 'r7'),
+ ('r10', 'Venue stories', '/case-studies', 'The Insight Series: commissioned reports with venue case studies', 'report', 'venue new chef', 0, 'r7'),
+ ('r11', 'Guests and the guides', '/analysis/cities#critics', 'Where guests and the award guides agree, and where they part ways', 'report', 'press food', 0, 'r7'),
+ ('r12', "What's on the menu", '/analysis/demand', 'What guests dream of eating, course by course, live', 'report', 'chef supplier venue', 0, None),
+ ('r13', 'Demand tracker', '/analysis/change', 'Dishes rising and falling, weighted and checked season for season', 'report', 'supplier chef', 1, 'r12'),
+ ('r14', 'Trend fatigue', '/case-studies/trend-fatigue', 'What to stop doing: the trends guests are tired of', 'report', 'chef venue', 1, 'r12'),
+ ('r15', 'Opportunities', '/analysis/openings', 'Where demand is not yet met, scored from today\'s data', 'report', 'new investor', 0, None),
+ ('r16', 'Concept gaps', '/analysis/openings#concept-gaps', 'Nine concept gaps, each scored live on demand, menu gap, ownership and momentum', 'report', 'new investor', 1, 'r15'),
+ ('r17', 'Who is asking', '/analysis/openings#trade', 'The trade against everyone else, and how guests build the meal', 'report', 'venue new', 0, 'r15'),
+ ('r18', 'Where capital fits', '/analysis/openings#concept-gaps', 'The concept gaps read for investors: signal, evidence and the watch line', 'report', 'investor', 1, 'r15'),
+ ('r19', 'Trend forecasts', '/forecasts', 'What is likely to move next, to 2031', 'report', 'supplier chef investor', 0, 'r15'),
  ('o1', 'Operator toolkit', '/operators', 'Actions, calculators, a menu matrix and checklists', 'ops', 'venue new chef', 0, None),
  ('o2', 'The top 20 actions', '/operators#actions', 'What to do first, from identity to strategy', 'ops', 'venue new', 0, 'o1'),
  ('o3', 'Calculators', '/operators#numbers', 'RevPASH, dish pricing, price rises, no-shows, waste, delivery and more', 'ops', 'venue new', 1, 'o1'),
@@ -239,7 +239,7 @@ ITEMS = [
  ('b24', 'The edge of the menu', '/case-studies/edge-of-the-menu', '26 niche items on an adoption curve, with timing and confidence', 'biz', 'venue supplier press new', 0, 'b9'),
  ('b25', 'The festive night out', '/case-studies/festive', 'December question: going out more, food and drink together, friends or office, turkey on a set menu', 'biz', 'supplier venue press food', 0, 'b9'),
  ('b26', 'The hospitality playbooks, tested', '/case-studies/playbooks', 'Danny Meyer, Will Guidara, the Ritz-Carlton, Four Seasons, Chip Conley, Marriott and Disney, benchmarked against Scottish guests', 'biz', 'venue supplier press chef', 0, 'b9'),
- ('b2', 'Partner briefing', '/analysis/partner', 'Clear movers, buying calls, dish scores and partnership dates, read on the site. Charts unlock at sign-in', 'biz', 'supplier', 0, None),
+ ('b2', 'Partner briefing', '/quarterly#partner', 'Clear movers, buying calls, dish scores and partnership dates, read on the site. Charts unlock at sign-in', 'biz', 'supplier', 0, None),
  ('b6', 'Partner one-pager', '/onepager', 'One page to share with your team', 'biz', 'supplier', 0, 'b2'),
  ('b7', 'Rep sheet: venues to call', '/partner/accounts', 'Every Scottish venue to call for Dunns ranges: tiers, a map, the dish to open with and the play for each account', 'biz', 'supplier', 0, None),
  ('b8', 'Account playbook', '/partner/playbook', 'Who to call and what to say: six sales plays, new openings, accounts to protect and actions for every team', 'biz', 'supplier', 0, 'b7'),
@@ -300,10 +300,10 @@ def header(cur_group):
                 out.append(f'<div class="mp-page"><a class="mp-p" href="{it["u"]}"><b>{E(it["t"])}{lk(it)}</b><span>{E(it["d"])}</span></a></div>')
             out.append('</div></div>')
         out.append('</div></div></div></li>')
-    out.append('</ul><a class="mnav-all" href="/login?next=/analysis/partner">Partner sign-in ' + ARROW + '</a></nav>')   # shown in the phone menu only
+    out.append('</ul><a class="mnav-all" href="/login?next=/quarterly">Partner sign-in ' + ARROW + '</a></nav>')   # shown in the phone menu only
     out.append('<button type="button" class="msearch" data-search aria-label="Search the site">' + SEARCH + '<span>Search</span><kbd>/</kbd></button>')
     out.append('<a class="htake" href="/take-part">Take part</a>')
-    out.append('<a class="signin" href="/login?next=/analysis/partner">Partner sign-in</a>')
+    out.append('<a class="signin" href="/login?next=/quarterly">Partner sign-in</a>')
     out.append('<button type="button" class="mburger" aria-expanded="false" aria-controls="mnav"><span class="bars" aria-hidden="true"><i></i><i></i><i></i></span><span class="sr">Menu</span></button>')
     out.append('</div></header>')
     return ''.join(out)
@@ -462,7 +462,7 @@ def main():
         # footer logo sits beside the words "Dream Menu", so it is decorative (screen readers would read the name twice)
         s = s.replace('<div class="footband"><img src="/logo-128.png" alt="Dream Menu"', '<div class="footband"><img src="/logo-128.png" alt=""')
         # bottom line: no repeats of links already in the columns above (audit, 16 Nov 2026)
-        s = s.replace('<a href="/privacy">Privacy</a> · <a href="/login?next=/analysis/partner">Partner sign-in</a> · <a href="/how-it-works">How it works</a> · <a href="https://www.instagram.com/dream.menu/"',
+        s = s.replace('<a href="/privacy">Privacy</a> · <a href="/login?next=/quarterly">Partner sign-in</a> · <a href="/how-it-works">How it works</a> · <a href="https://www.instagram.com/dream.menu/"',
                       '<a href="mailto:contact.dreammenu@gmail.com">contact.dreammenu@gmail.com</a> · <a href="https://www.instagram.com/dream.menu/"')
         if 'src="/nav.js"' in s and 'src="/dm-fresh.js"' not in s:
             s = s.replace('<script src="/nav.js" defer></script>', '<script src="/nav.js" defer></script><script src="/dm-fresh.js" defer></script>', 1)

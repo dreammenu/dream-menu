@@ -377,7 +377,7 @@ body = (summary
               f'<div class="prose"><p>{esc(S["how"])} Tiers rank venues by the total across ranges. Plays group ranges into the six conversations above. '
               f'The dessert gap list compares each venue&rsquo;s published dessert list, read in November 2026, with the three desserts guests name most. New openings come from the Food Standards Agency food hygiene register; status lines add the latest hygiene result and, for Glasgow, licensed capacity. '
               f'Cost watch lines are outside sources, named where they appear. Source: {SRC}; {AU["n"]} published menus; {LK["n"]} operators in the 2026 Look Ahead survey.</p>'
-              f'<p>Confidential: licensed to Dunns Food &amp; Drinks for internal use under the partnership terms. Please do not share outside Dunns. <a href="/partner/accounts">Rep sheet</a> · <a href="/analysis/partner">Partner briefing</a> · <a href="/quarterly">State of the Menu</a></p></div>'))
+              f'<p>Confidential: licensed to Dunns Food &amp; Drinks for internal use under the partnership terms. Please do not share outside Dunns. <a href="/partner/accounts">Rep sheet</a> · <a href="/quarterly#partner">Partner briefing</a> · <a href="/quarterly">State of the Menu</a></p></div>'))
 
 cover = (f'<div class="cs-strip"><div class="wrap"><b>Confidential.</b> Licensed to Dunns Food &amp; Drinks for internal sales, buying, marketing and strategic use under the partnership terms. Data to {LAST_H}; venue lists refresh every Monday. <a href="/logout">Sign out</a></div></div>'
          f'<section class="cs-cover"><div class="wrap"><div class="cs-series"><span class="no">Partner</span><span>Dream Menu · Account playbook · Dunns Food &amp; Drinks</span></div>'
@@ -386,7 +386,7 @@ cover = (f'<div class="cs-strip"><div class="wrap"><b>Confidential.</b> Licensed
          f'<div><dt>Evidence</dt><dd>{len(V)} venues scored, {len(leads)} openings, {AU["n"]} menus</dd></div><div><dt>Updated</dt><dd>{dt.date.today().strftime("%-d %B %Y")}</dd></div></dl>'
          f'<div class="cs-kpis"><div class=cs-kpi><b>{len(V)}</b><span>venues scored</span></div><div class=cs-kpi><b>{TIER_N["A"]}</b><span>Tier A accounts</span></div><div class=cs-kpi><b>6</b><span>sales plays</span></div>'
          f'<div class=cs-kpi><b>{len(leads)}</b><span>openings to prospect</span></div><div class=cs-kpi><b>{len(prot)}</b><span>accounts to protect</span></div></div>'
-         f'<div class="cs-actions"><a class="cs-btn" href="/partner/accounts">Open the rep sheet</a><a class="cs-btn" href="/analysis/partner">Partner briefing</a></div></div></section>')
+         f'<div class="cs-actions"><a class="cs-btn" href="/partner/accounts">Open the rep sheet</a><a class="cs-btn" href="/quarterly#partner">Partner briefing</a></div></div></section>')
 
 CSS = '''<style>
 .pb .pb-play{border:1px solid var(--rule);border-top:4px solid var(--gold);border-radius:6px 6px 12px 12px;padding:18px 20px 8px;margin:0 0 28px;background:var(--card)}

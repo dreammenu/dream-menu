@@ -208,8 +208,20 @@ G = dict(P=P, D=D, SC=SC, AU=AU, OPJ=OPJ, MP=MP, AN=AN, fmt=fmt, pct1=pct1, dish
          one_dish=[re.sub(r'^<li>|</li>$', '', r) for r in _rows], season=_season, deb=deb, pc=pc, tap=tap,
          gl_rows=_toprows('city:Glasgow|United Kingdom'), ed_rows=_toprows('city:Edinburgh|United Kingdom'), summary=summary, editions=_eds)
 from rep_teaser import teaser as _rep_teaser   # the rep sheet, locked: counts only (6 Dec 2026)
-body = quarterly_report.build(G) + _rep_teaser() + '\n<!--signup--><!--/signup-->'
-RHEAD = HEAD.replace('<link rel="stylesheet" href="/pages.css">', '<link rel="stylesheet" href="/pages.css">\n<link rel="stylesheet" href="/case.css"><script src="/case.js" defer></script>', 1)
+# 8 Dec 2026 (Gordon: the partner briefing was too close to State of the Menu): one quarterly product. The report's
+# chapters come first; the briefing's live sections (category calls, venues to call, dish scores, every dish in detail)
+# follow as its partner part, drawn by the same scripts as the analysis pages. They replace the locked rep-sheet teaser,
+# which the "venues to call" section covers.
+_PB = json.load(open('tools/data/partner-block.json', encoding='utf-8'))
+_live = ('<section class="qr-part" id="partner-part"><div class="wrap"><p class="cs-kicker">Part two · For partners</p><h2>The partner briefing</h2>'
+         '<p class="cs-lede">The report above says what changed. This part turns it into calls: a buying call for every food group, the venues to call range by range, '
+         'and a score for every dish. Every figure is live, weighted to the same respondent mix as the trends, and refreshed with each batch of interviews.</p></div></section>'
+         + '<div class="iv-page qr-live-part">' + _PB['html'] + '</div>')
+body = quarterly_report.build(G) + _live + '\n<!--signup--><!--/signup-->'
+RHEAD = HEAD.replace('<link rel="stylesheet" href="/pages.css">', '<link rel="stylesheet" href="/pages.css">\n<link rel="stylesheet" href="/case.css"><link rel="stylesheet" href="/dmviz.css"><script src="/case.js" defer></script>', 1)
+_ad_html = open('analysis/demand.html', encoding='utf-8').read()
+_i, _j = _ad_html.index('<script src="/dmviz.js"></script>'), _ad_html.index('<script src="/fold.js" defer></script>') + len('<script src="/fold.js" defer></script>')
+LIVE_JS = _ad_html[_i:_j]
 
 
 def report_page(path, title, desc, body):
@@ -220,7 +232,8 @@ def report_page(path, title, desc, body):
     h = re.sub(r'(<link rel="canonical" href=")[^"]*', lambda m: m.group(1) + SITE + path, h)
     fn = path.strip('/') + '.html'
     os.makedirs(os.path.dirname(fn) or '.', exist_ok=True)
-    open(fn, 'w', encoding='utf-8').write(h + '<main class="qr">\n' + body + '\n</main>' + FOOT)
+    foot = FOOT.replace('</body>', LIVE_JS + '\n</body>', 1) if 'id="partner"' in body else FOOT
+    open(fn, 'w', encoding='utf-8').write(h + '<main class="qr">\n' + body + '\n</main>' + foot)
     return fn
 
 

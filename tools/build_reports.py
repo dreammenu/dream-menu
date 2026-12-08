@@ -8,7 +8,7 @@ Run from the repository root after build_case_studies.py and build_quarterly.py,
 The page shell (head, header, footer) is copied from privacy.html; build_nav.py then refreshes the
 header and footer. Dates are read from the pages themselves, so they stay true after a rebuild.
 """
-import glob, html, os, re
+import glob, html, json, os, re
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 os.chdir(ROOT)
@@ -40,12 +40,28 @@ HEADER = T[T.index('<body'):T.index('<main')]
 FOOTER = T[T.index('</main>') + len('</main>'):]
 
 # ---- the three collections
-rep_date = data_to('report.html') or '9 October 2026'
-REPORT = [('#findings', 'Overview and seven key findings', 'On this page', False),
-          ('/report/operator-pulse', 'Operator pulse: what 54 operators said about costs and confidence', 'Charts for partners', False),
-          ('/report/glasgow', "Glasgow's dining landscape: neighbourhoods, corridors and case studies", 'Charts for partners', False),
-          ('/report/whats-on-the-menu', "What's on the menu: demand course by course, and trend fatigue", 'Charts for partners', False),
-          ('/report/opportunities', 'Opportunities: concept gaps, occasions, investable theses', 'Charts for partners', False)]
+# 8 Dec 2026 (Gordon: "rather than the report 2026, incorporate analysis into the best sections for the data"): the
+# 2026 report's chapters were fixed at a spring data date. Each now forwards to the live section that carries the same
+# analysis, refreshed with every batch of interviews.
+REPORT = [('/findings', 'Key findings', 'The headline findings, rewritten at every refresh', False),
+          ('/quarterly#operators', 'Operator pulse', 'Now in State of the Menu: the operator view', False),
+          ('/city/glasgow', "Glasgow's dining landscape", 'Now the live Glasgow guide and its neighbourhoods', False),
+          ('/analysis/demand', "What's on the menu", 'Now live: demand course by course', False),
+          ('/analysis/openings#concept-gaps', 'Opportunities and concept gaps', 'Now live: nine gaps, scored on today&rsquo;s data', False),
+          ('/forecasts', 'Trend forecasts', 'Now the forecasts to 2031', False)]
+MOVED = {'operator-pulse': '/quarterly#operators', 'glasgow': '/city/glasgow', 'whats-on-the-menu': '/analysis/demand',
+         'opportunities': '/analysis/openings#concept-gaps'}
+for slug, to in MOVED.items():   # the old chapter addresses forward to the live sections
+    open(f'report/{slug}.html', 'w', encoding='utf-8').write(
+        f'<!doctype html><html lang="en-GB"><head><meta charset="utf-8"><title>Moved | Dream Menu</title><meta name="robots" content="noindex">'
+        f'<link rel="canonical" href="https://www.dream-menu.com{to.split("#")[0]}"><meta http-equiv="refresh" content="0; url={to}">'
+        f'<script>location.replace({json.dumps(to)});</script></head><body><p>This chapter of the 2026 report now lives, with current data, at '
+        f'<a href="{to}">{to}</a>.</p></body></html>\n')
+def _load(fn, var):
+    t = open(fn, encoding='utf-8').read()
+    m = re.search(r'window\.' + var + r'\s*=\s*', t)
+    return json.JSONDecoder().raw_decode(t[m.end():])[0]
+_P, _D = _load('partner-data.js', 'DM_PARTNER'), _load('dm-data.js', 'DM')
 
 cs = text('case-studies.html')
 cs_date = data_to('case-studies.html')
@@ -77,9 +93,9 @@ def row(u, t, note='', lock=False):
 
 body = f'''<!--library--><section class="rp-sec" id="library" aria-label="All reports"><div class="wrap">
 <article class="rp-col">
-<p class="rp-kick">Hospitality Intelligence Report · Edition 6 · Data to {E(rep_date)}</p>
-<h2>Report 2026</h2>
-<p>The community view, a survey of 54 operators and five quarters of tracked demand, produced in partnership with Dunns Food &amp; Drinks. Every chapter is free to read; the charts and data tables are for partners.</p>
+<p class="rp-kick">The 2026 report, now live</p>
+<h2>Where each chapter went</h2>
+<p>The Hospitality Intelligence Report 2026 was written once, at a spring data date. Its analysis now sits in the live sections below, rebuilt from every interview and weighted for who was asked, so nothing is out of date. Produced in partnership with Dunns Food &amp; Drinks.</p>
 <ul class="rp-list">{''.join(row(u, t, n, l) for u, t, n, l in REPORT)}</ul>
 </article>
 <article class="rp-col">
@@ -120,7 +136,16 @@ rp = re.sub(r'<!--library-->.*?<!--/library-->\s*', '', rp, flags=re.S)
 rp = re.sub(r'<section><div class="wrap"><div class="callout signin">.*?</section>\s*', '', rp, count=1, flags=re.S)   # old "chapters need the password" note
 rp = re.sub(r'<style id="rp-css">.*?</style>\s*', '', rp, flags=re.S)
 rp = rp.replace('</head>', CSS.replace('<style>', '<style id="rp-css">', 1) + '</head>', 1)
+# the page: a live hero, the library and the sponsor note; the 2026 report's static findings and chapters are retired
 m = re.search(r'<section class="navyband">.*?</section>\s*', rp, re.S)
-rp = rp[:m.end()] + body + '\n' + rp[m.end():]
+sp = re.search(r'<section id="sponsor">.*?</section>\s*', rp, re.S)
+_q = len([x for x in _P['extra']['interviews_q'] if x])
+hero = ('<section class="navyband"><div class="wrap">\n  <div class="eyebrow">Reports and briefings</div>\n  <h1>Every Dream Menu publication, <em>kept current</em></h1>\n'
+        '  <p class="lede">State of the Menu each quarter, the Insight Series of commissioned reports, and the 2026 report&rsquo;s analysis, now living in the sections that refresh with every interview. Produced in partnership with Dunns Food &amp; Drinks.</p>'
+        f'<div class="facts"><div><b>{_P["n_all"]:,}</b><span>interviews</span></div><div><b>{len(_D["venues"]):,}</b><span>venues named</span></div>'
+        f'<div><b>{_q}</b><span>quarters tracked</span></div><div><b>{len(cs_items)}</b><span>Insight Series reports</span></div></div>\n</div></section>\n')
+main_a, main_b = rp.index('<main'), rp.index('</main>')
+main_open = rp[main_a:rp.index('>', main_a) + 1]
+rp = rp[:main_a] + main_open + '\n' + hero + body + '\n' + (sp.group(0) if sp else '') + rp[main_b:]
 open('report.html', 'w', encoding='utf-8').write(rp)
 print('library written into report.html |', len(REPORT), 'report pages,', len(q_items), 'quarterly editions,', len(cs_items), 'Insight Series reports')

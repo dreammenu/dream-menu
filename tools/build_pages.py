@@ -318,7 +318,7 @@ main = f"""<main class="iv-page">
 {ACTIONS}
 </div></section>
 <div id="partner">
-<section class="iv-pteaser"><div class="iv-wrap"><p><b>The partner briefing.</b> Below is everything partners get each quarter: the clear movers, a buying call for every category, the venues to call, a score for every dish, confidence ranges, who buys and partnership dates. The charts and figures unlock when you sign in. <a href="/for-business">Become a partner</a>.</p><a href="/login?next=/analysis/partner">Partner sign-in</a></div></section>
+<section class="iv-pteaser"><div class="iv-wrap"><p><b>For partners.</b> Below: a buying call for every food group, the venues to call range by range and a score for every dish. The charts and figures unlock when you sign in. <a href="/for-business">Become a partner</a>.</p><a href="/login?next=/quarterly">Partner sign-in</a></div></section>
 <div class="iv-pzone">
 <div class="iv-part"><div class="iv-wrap"><span>Partner briefing</span></div></div>
 <div id="p-hub-top"></div>
@@ -374,7 +374,7 @@ open('analysis.html', 'w', encoding='utf-8').write(an)
 # the old partner page now lives inside /analysis
 open('intelligence.html', 'w', encoding='utf-8').write('<!doctype html><html lang="en"><head><meta charset="utf-8"><title>The analysis | Dream Menu</title>'
     '<meta name="robots" content="noindex"><link rel="canonical" href="https://www.dream-menu.com/analysis">'
-    '<meta http-equiv="refresh" content="0; url=/analysis/partner#matrix-sec"></head><body><p>Partner intelligence is now part of <a href="/analysis">the analysis</a>.</p></body></html>\n')
+    '<meta http-equiv="refresh" content="0; url=/quarterly#opportunity-sec"></head><body><p>Partner intelligence is now part of <a href="/analysis">the analysis</a>.</p></body></html>\n')
 print('wrote analysis.html', len(an), '(intelligence.html is a redirect)')
 
 # ---------------------------------------------------------------- the analysis, spread across the site (24 Nov 2026)
@@ -428,7 +428,8 @@ for sl, kick, title, ids, line in PARTS:
         for x in re.findall(r'\bid="([^"]+)"', _block(_body, sid)):
             _where.setdefault(x, _url(sl))
         _where[sid] = _url(sl)
-_where.update({'matrix-sec': '/analysis/partner', 'data': '/analysis/partner', 'term': '/analysis/partner', 'partner': '/analysis/partner'})
+_where = {k: ('/quarterly' if v == '/analysis/partner' else v) for k, v in _where.items()}
+_where.update({'matrix-sec': '/quarterly', 'data': '/quarterly', 'term': '/quarterly', 'partner': '/quarterly'})
 
 _CSS = ('<style id="an-split">.iv-hero.an-sub{padding-top:28px;padding-bottom:26px}.iv-hero.an-sub h1{font-size:clamp(28px,4vw,44px)}'
         '.ev-box .iv-wrap{border-left:4px solid var(--gold);padding-left:18px}.ev-box .iv-sub{max-width:80ch;color:var(--ink)}</style>\n')
@@ -474,8 +475,29 @@ for sl, kick, title, ids, line in PARTS:
     pre = re.sub(r'(<link rel="canonical" href=")[^"]*', r'\g<1>https://www.dream-menu.com' + _url(sl), pre, count=1)
     pre = re.sub(r'(<meta property="og:title" content=")[^"]*', r'\g<1>' + title + ' | Dream Menu', pre, count=1)
     pre = re.sub(r'(<meta (?:name|property)="(?:og:)?description" content=")[^"]*', lambda m: m.group(1) + line + '.', pre)
+    if sl == 'partner':   # 8 Dec 2026: merged into /quarterly (State of the Menu); old links forward there
+        open('analysis/partner.html', 'w', encoding='utf-8').write(
+            '<!doctype html><html lang="en-GB"><head><meta charset="utf-8"><title>The partner briefing | Dream Menu</title><meta name="robots" content="noindex">'
+            '<link rel="canonical" href="https://www.dream-menu.com/quarterly"><script>location.replace("/quarterly"+(location.hash||"#partner"));</script></head>'
+            '<body><p>The partner briefing is now part of <a href="/quarterly#partner">State of the Menu</a>.</p></body></html>\n')
+        written.append('analysis/partner.html (forwards)')
+        continue
     open(f'analysis/{sl}.html', 'w', encoding='utf-8').write(pre + f'<main class="iv-page">\n{hero}\n{content}' + _post)
     written.append(f'analysis/{sl}.html')
+
+# 8 Dec 2026 (Gordon: the partner briefing was too close to State of the Menu): the briefing now lives inside
+# /quarterly. Save its live sections for build_quarterly.py. Confidence ranges and projections move into the report's
+# "What is moving" chapter, the operator charts into "The operator view", and the guest-group chart is dropped as the
+# report's "Who is asking" chapter covers it.
+_pb = _block(_body, 'partner')
+for _sid in ('confidence-sec', 'segments-sec'):
+    _pb = _pb.replace(_block(_body, _sid), '')
+_k2 = iter(range(1, 100))
+_pb = re.sub(r'<span class="iv-num">\d+</span>', lambda m: f'<span class="iv-num">{next(_k2)}</span>', _pb)
+if len(_roles) > 2:
+    _pb = _pb.replace('<div class="iv-pzone">', _role_box(2) + '<div class="iv-pzone">', 1)
+_heads = re.findall(r'<(?:script|link)\b[^>]*(?:src|href)="(/(?:partner/|dmviz|analysis|trend|menu-audit|mix-public|bench-public|drinks-new|sublayers|fold|interest)[^"]*)"[^>]*>(?:</script>)?', _pre + _post)
+json.dump({'html': _pb, 'assets': list(dict.fromkeys(_heads))}, open('tools/data/partner-block.json', 'w', encoding='utf-8'), ensure_ascii=False)
 
 # /analysis: a stub that sends old links to where each part now lives
 _stub = ('<!doctype html><html lang="en-GB"><head><meta charset="utf-8"><title>Findings | Dream Menu</title>'
@@ -483,7 +505,7 @@ _stub = ('<!doctype html><html lang="en-GB"><head><meta charset="utf-8"><title>F
          '<script>(function(){var W=' + json.dumps(_where, separators=(',', ':')) + ';var h=location.hash.slice(1);'
          'location.replace(W[h]?(W[h].indexOf("#")>0?W[h]:W[h]+"#"+h):"/analysis/demand");})();</script></head>'
          '<body><p>The analysis now lives across the site: <a href="/analysis/demand">What guests want</a>, <a href="/analysis/change">What is changing</a>, '
-         '<a href="/analysis/cities">Where it differs</a>, <a href="/analysis/partner">the partner briefing</a> and <a href="/analysis/trust">Can we trust it?</a></p></body></html>\n')
+         '<a href="/analysis/cities">Where it differs</a>, <a href="/quarterly#partner">State of the Menu</a> and <a href="/analysis/trust">Can we trust it?</a></p></body></html>\n')
 open('analysis.html', 'w', encoding='utf-8').write(_stub)
 _sm = open('sitemap.xml', encoding='utf-8').read()
 _sm = _sm.replace('<url><loc>https://www.dream-menu.com/analysis</loc>', '<url><loc>https://www.dream-menu.com/analysis/demand</loc>') if '<loc>https://www.dream-menu.com/analysis/demand</loc>' not in _sm else re.sub(r'<url><loc>https://www\.dream-menu\.com/analysis</loc>.*?</url>\n?', '', _sm)

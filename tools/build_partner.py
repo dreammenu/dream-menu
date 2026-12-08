@@ -11,7 +11,7 @@ fills two slots on /analysis:
   bottom: the partnership this term, terms of use and sponsorship (folded)
 The scorecard, scores, confidence and segments in between are drawn by partner/intel.js and trend-charts.js.
 Source blocks (download table, terms, confidential line) live in tools/data/partner-static.html.
-partner.html is a redirect to /analysis/partner.
+partner.html is a redirect to /quarterly#partner.
 /for-business gets one block that routes each kind of visitor to the offer that fits them.
 """
 import datetime as dt, html, json, os, re
@@ -146,19 +146,19 @@ def _stub(fn, title, to, msg):
     open(fn, 'w', encoding='utf-8').write(f'<!doctype html><html lang="en"><head><meta charset="utf-8"><title>{title} | Dream Menu</title>'
         f'<meta name="robots" content="noindex"><meta http-equiv="refresh" content="0; url={to}"><script>location.replace("{to}")</script></head>'
         f'<body><p>{msg} <a href="{to}">Continue</a>.</p></body></html>\n')
-_stub('briefing.html', 'Partner briefing', '/analysis/partner', 'The partner briefing is now part of the analysis.')
+_stub('briefing.html', 'Partner briefing', '/quarterly#partner', 'The partner briefing is now part of the analysis.')
 # /explore is the site index again (tools/build_hubs.py, 2 Dec 2026)
 _stub('awards.html', 'Award winners', '/map', 'Award winners are a layer on the venue map.')
 # the old partner area now lives inside /analysis
 open('partner.html', 'w', encoding='utf-8').write('<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Partner briefing | Dream Menu</title>'
-    '<meta name="robots" content="noindex"><link rel="canonical" href="https://www.dream-menu.com/analysis/partner">'
-    '<meta http-equiv="refresh" content="0; url=/analysis/partner"><script>location.replace("/analysis/partner"+(location.hash||""))</script></head>'
-    '<body><p>The partner area is now <a href="/analysis/partner">the partner briefing</a>.</p></body></html>\n')
+    '<meta name="robots" content="noindex"><link rel="canonical" href="https://www.dream-menu.com/quarterly#partner">'
+    '<meta http-equiv="refresh" content="0; url=/quarterly#partner"><script>location.replace("/quarterly"+(location.hash||"#partner"))</script></head>'
+    '<body><p>The partner area is now <a href="/quarterly#partner">the partner briefing</a>.</p></body></html>\n')
 
 # ---------------------------------------------------------------- /for-business: route each visitor to the right offer
 ROUTES = [
     ('Suppliers, distributors and brands', 'A partnership', 'The partner briefing each quarter: the clear movers, a buying call for every category, the venues to call and a score for every dish, plus the map with trend lines and questions you put to the panel. All read on the site; the charts unlock when you sign in.',
-     [('/analysis/partner', 'See the partner briefing'), ('#work', 'Talk about a partnership')]),
+     [('/quarterly#partner', 'See the partner briefing'), ('#work', 'Talk about a partnership')]),
     ('Investors, developers and consultants', 'Commissioned reports', 'Seventeen Insight Series reports on demand, sites, neighbourhoods and concepts, or a report built around your own question.',
      [('/case-studies/guests-and-critics', 'Read the free sample'), ('/case-studies', 'See the reports')]),
     ('Restaurants, bars and cafés', 'Tools and a check-up', 'The free operator toolkit and badge, and the Restaurant MOT: a data check of one venue against what guests want, with changes ranked.',

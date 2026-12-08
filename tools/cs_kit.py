@@ -57,6 +57,7 @@ class Ex:
 
     def __init__(self):
         self.n = 0
+        self.seen = set()   # recommendations already shown in this report
 
     def __call__(self, title, sub, chart, src, data=None, legend=None, info=None, recs=None, act=True):
         """recs: extra (audience, text) recommendations written for this exhibit; act=False leaves out the insight block."""
@@ -70,7 +71,7 @@ class Ex:
             th = ''.join(f'<th>{esc(h)}</th>' for h in head)
             tr = ''.join('<tr>' + ''.join(f'<td>{esc(c)}</td>' for c in r) + '</tr>' for r in rows)
             tb = f'<details class="ex-data"><summary>Show the data</summary><div class="cs-table-wrap"><table><thead><tr>{th}</tr></thead><tbody>{tr}</tbody></table></div></details>'
-        ab = ex_insight.block(re.sub('<[^>]+>', '', title), re.sub('<[^>]+>', '', sub), data, recs) if act else ''
+        ab = ex_insight.block(re.sub('<[^>]+>', '', title), re.sub('<[^>]+>', '', sub), data, recs, self.seen) if act else ''
         kind = next((k for k, c in (('bars', 'class="hb"'), ('heat', 'class="heat'), ('matrix', 'class="mx"'), ('map', 'Map of'), ('columns', 'class="cols'),
                                      ('stack', 'class="sb"'), ('lines', 'svgc')) if c in chart), 'chart')
         return (f'<figure class="ex" id="exhibit-{self.n}" data-kind="{kind}"><figcaption class="ex-cap"><span class="ex-n">Exhibit {self.n}</span>'
