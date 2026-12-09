@@ -41,7 +41,7 @@
     if (loading) return;
     loading = true;
     var s = document.createElement('script');
-    s.src = '/transit-london.js';
+    s.src = '/transit-london.js?v=20261209b'; /* change v whenever the line data changes, so cached copies are skipped */
     s.onload = function () { loading = false; cb(); };
     s.onerror = function () { loading = false; box.checked = false; note('The transport lines could not load. Try again in a moment.'); };
     document.head.appendChild(s);
