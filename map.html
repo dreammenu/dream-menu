@@ -776,6 +776,20 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 .crumbs .sep{color:var(--rule-strong)}
 .tools{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-left:auto}
 .search{position:relative}
+.q-row{display:flex;gap:6px;align-items:center}
+.near-btn{display:inline-flex;align-items:center;gap:5px;white-space:nowrap;padding:8px 11px;border:1px solid var(--rule-strong);border-radius:6px;background:var(--card);color:var(--ink);font:inherit;font-size:14px;font-weight:600;cursor:pointer}
+.near-btn:hover{border-color:var(--ink)}.near-btn[aria-busy="true"]{opacity:.6;cursor:progress}
+.near{position:absolute;right:12px;top:12px;z-index:900;width:min(330px,calc(100% - 80px));max-height:min(52vh,430px);overflow:auto;background:var(--card);color:var(--ink);border:1px solid var(--rule);border-radius:10px;box-shadow:0 8px 26px rgba(0,0,0,.22);padding:12px 14px}
+.near-h{display:flex;justify-content:space-between;align-items:center;gap:8px}.near-h b{font-size:15px}
+.near-h button{border:0;background:none;color:var(--muted);font-size:22px;line-height:1;cursor:pointer;padding:0 2px}
+.near-s{margin:4px 0 8px;font-size:12.5px;color:var(--muted)}
+.near ol{list-style:none;margin:0;padding:0}.near li button{display:flex;width:100%;justify-content:space-between;gap:10px;text-align:left;border:0;border-top:1px solid var(--rule);background:none;color:inherit;font:inherit;padding:8px 0;cursor:pointer}
+.near li button:hover .nn{text-decoration:underline}.near .nn{font-weight:600;font-size:14px}.near .nd{font-size:12.5px;color:var(--muted);white-space:nowrap}
+.near .ns{display:block;font-size:12px;color:var(--muted);font-weight:400}
+.dm-you i{display:block;width:16px;height:16px;border-radius:50%;background:#2f6fe4;border:3px solid #fff;box-shadow:0 0 0 2px rgba(47,111,228,.35),0 1px 4px rgba(0,0,0,.4)}
+.dm-place i{display:block;width:14px;height:14px;transform:rotate(45deg);background:var(--ink,#1c1c2b);border:2px solid #fff;box-shadow:0 1px 4px rgba(0,0,0,.4)}
+.near ol{counter-reset:none}
+@media (max-width:700px){.near{position:fixed;left:8px;right:8px;top:auto;bottom:calc(8px + env(safe-area-inset-bottom,0px));width:auto;max-height:42vh;padding:10px 12px;z-index:1200}.near-btn span{display:none}}
 .tools .fl{display:grid;gap:2px;font-size:11px;font-weight:600;letter-spacing:.04em;text-transform:uppercase;color:var(--muted)}
 .tools .fl select{max-width:none;min-width:0}
 .tools .fl-dish select{border-color:var(--accent);font-weight:600}
@@ -785,7 +799,7 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
   .tools .fl select,.tools .search input{width:100%}
   .tools .search{grid-column:1/-1}
 }
-.search input{width:min(300px,78vw);padding:8px 12px;border:1px solid var(--rule-strong);border-radius:6px;background:var(--card);color:var(--ink);font:inherit;font-size:14px}
+.search input{width:min(300px,64vw);padding:8px 12px;border:1px solid var(--rule-strong);border-radius:6px;background:var(--card);color:var(--ink);font:inherit;font-size:14px}
 .results{position:absolute;right:0;top:calc(100% + 4px);width:min(360px,90vw);background:var(--card);border:1px solid var(--rule-strong);border-radius:8px;box-shadow:0 10px 30px rgba(0,0,0,.12);padding:4px;z-index:1000;max-height:60vh;overflow:auto}
 .results button{display:flex;justify-content:space-between;gap:10px;width:100%;text-align:left;background:none;border:0;padding:8px 10px;border-radius:6px;cursor:pointer;font-size:14px}
 .results button:hover,.results button:focus-visible{background:var(--panel)}
@@ -994,7 +1008,8 @@ section.blk h3 small{font-weight:500;letter-spacing:.04em;text-transform:none}
     </div>
     <div class="search">
       <label for="q" class="eyebrow" style="position:absolute;left:-9999px">Search venues and places</label>
-      <input id="q" type="search" placeholder="Search a venue, city or country" autocomplete="off">
+      <div class="q-row"><input id="q" type="search" placeholder="Search a venue, place or postcode" autocomplete="off">
+      <button type="button" class="near-btn" id="nearMe" title="Show venues near me" aria-label="Show venues near me"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><circle cx="12" cy="12" r="4" fill="currentColor"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><circle cx="12" cy="12" r="7.5" fill="none" stroke="currentColor" stroke-width="1.6"/></svg><span>Near me</span></button></div>
       <div class="results" id="results" hidden></div>
     </div>
   </div>
@@ -1003,6 +1018,7 @@ section.blk h3 small{font-weight:500;letter-spacing:.04em;text-transform:none}
 <main class="app"><div class="wrap">
   <div class="mapbox"><div class="mapstick">
     <div id="map" role="region" aria-label="Map of venues named by guests"></div>
+    <section class="near" id="near" hidden aria-live="polite"><div class="near-h"><b id="nearT">Near you</b><button type="button" id="nearX" aria-label="Close">&times;</button></div><p class="near-s" id="nearS"></p><ol id="nearL"></ol></section>
     <div class="legend">
       <span><i class="key l"></i> Address confirmed</span>
       <label><input type="checkbox" id="fApprox" checked> <i class="key a"></i> Approximate pin</label>
@@ -1458,16 +1474,55 @@ function search(){
   var as=[]; if(AWD&&s.length>=3){for(var i=0;i<AW.length&&as.length<40;i++){var nm=AW[i].n.toLowerCase();if(nm.indexOf(s)>=0)as.push(AW[i])}
     as.sort(function(a,b){return (a.n.toLowerCase().indexOf(s)===0?0:1)-(b.n.toLowerCase().indexOf(s)===0?0:1)||a.t-b.t});as=as.slice(0,6)}
   var os=[]; if(OMD&&s.length>=3){OM.forEach(function(o){if(os.length<30&&o.n.toLowerCase().indexOf(s)>=0)os.push(o)});os=os.slice(0,5)}
-  if(!ms.length&&!vs.length&&!as.length&&!os.length){res.innerHTML='<div style="padding:10px;font-size:13px;color:var(--muted)">No venue or place matches "'+esc(q.value)+'".</div>';res.hidden=false;return}
+  var GEO=q.value.trim().length>=3?'<button type="button" data-geo="1"><span>Find &ldquo;'+esc(q.value.trim())+'&rdquo; on the map</span><small>street, area or postcode</small></button>':'';
+  if(!ms.length&&!vs.length&&!as.length&&!os.length){res.innerHTML=(GEO||'<div style="padding:10px;font-size:13px;color:var(--muted)">No venue or place matches "'+esc(q.value)+'".</div>');res.hidden=false;return}
   res.innerHTML=ms.map(function(m){return '<button type="button" data-m="'+esc(m.id)+'"><span>'+esc(m.n)+(m.k==='city'?', '+esc(m.co):'')+'</span><small>'+KIND[m.k]+'</small></button>'}).join('')+
     vs.map(function(v){var r=DIET[v.i],b=r?[0,1,2,3].filter(function(d){return r[d]>0&&!(d===1&&r[0]===2)}).map(function(d){return '<i class="dmini'+(r[d]===2?' ded':'')+'">'+['VG','V','GF','H'][d]+'</i>'}).join(''):'';return '<button type="button" data-v="'+esc(v.i)+'"><span>'+esc(v.n)+b+'</span><small>'+esc(v.c||v.co||'Venue')+'</small></button>'}).join('')+
     as.map(function(a){return '<button type="button" data-a="'+esc(a.i)+'"><span><i class="mk '+a.g+'"></i> '+esc(a.n)+'</span><small>'+esc(a.c)+' · award</small></button>'}).join('')+
-    os.map(function(o){return '<button type="button" data-om="'+esc(o.i)+'"><span><i class="mk om"></i> '+esc(o.n)+'</span><small>'+esc(o.c)+' · Off Menu</small></button>'}).join('');
+    os.map(function(o){return '<button type="button" data-om="'+esc(o.i)+'"><span><i class="mk om"></i> '+esc(o.n)+'</span><small>'+esc(o.c)+' · Off Menu</small></button>'}).join('')+GEO;
   res.hidden=false;
+}
+/* Near me and find a place (9 Dec 2026). Your position stays in your browser; a typed place or postcode is looked up
+   with OpenStreetMap's Nominatim service only when you ask for it. */
+var nearBox=document.getElementById('near'),nearL=document.getElementById('nearL'),nearT=document.getElementById('nearT'),nearS=document.getElementById('nearS'),nearBtn=document.getElementById('nearMe'),youLayer=null;
+function km(a1,o1,a2,o2){var r=Math.PI/180,d1=(a2-a1)*r,d2=(o2-o1)*r,x=Math.sin(d1/2)*Math.sin(d1/2)+Math.cos(a1*r)*Math.cos(a2*r)*Math.sin(d2/2)*Math.sin(d2/2);return 12742*Math.atan2(Math.sqrt(x),Math.sqrt(1-x))}
+function far(k){return k<1?Math.round(k*1000/10)*10+' m':k<10?k.toFixed(1)+' km':Math.round(k)+' km'}
+function nearby(la,lo,title,kind,acc){
+  if(youLayer){map.removeLayer(youLayer)}
+  youLayer=L.layerGroup().addTo(map);
+  if(acc&&acc<2000)L.circle([la,lo],{radius:acc,color:'#2f6fe4',weight:1,fillOpacity:.08,interactive:false}).addTo(youLayer);
+  L.marker([la,lo],{icon:L.divIcon({className:kind==='you'?'dm-you':'dm-place',html:'<i></i>',iconSize:[16,16]}),keyboard:false,zIndexOffset:2000,title:title}).addTo(youLayer);
+  var near=D.venues.filter(function(v){return v.la!=null&&v.lo!=null}).map(function(v){return [km(la,lo,v.la,v.lo),v]}).sort(function(a,b){return a[0]-b[0]}).slice(0,15);
+  nearT.textContent=title;
+  if(!near.length||near[0][0]>150){nearS.textContent='No venue guests have named is within 150 km of here yet.';nearL.innerHTML='';map.setView([la,lo],12);nearBox.hidden=false;return}
+  var r=near[Math.min(near.length-1,6)][0];
+  nearS.textContent='The '+near.length+' closest places guests have named, nearest first. Distances are as the crow flies.';
+  nearL.innerHTML=near.map(function(p){var v=p[1];return '<li><button type="button" data-v="'+esc(v.i)+'"><span class="nn">'+esc(v.n)+'<span class="ns">'+esc(v.os==='om'?'Off Menu pick':v.m?v.m+' mention'+(v.m===1?'':'s'):'On the map')+(v.t!=='L'?' · approximate pin':'')+'</span></span><span class="nd">'+far(p[0])+'</span></button></li>'}).join('');
+  nearBox.hidden=false;
+  var z=r<0.6?16:r<1.5?15:r<4?14:r<10?13:r<25?12:10;map.setView([la,lo],z);
+  var bar=document.querySelector('.bar'),bh=bar?bar.getBoundingClientRect().height:0,mb=document.querySelector('.mapbox').getBoundingClientRect();if(Math.abs(mb.top-bh)>40)window.scrollBy({top:mb.top-bh,behavior:'smooth'});
+}
+nearL.addEventListener('click',function(e){var b=e.target.closest('button[data-v]');if(b)showVenue(b.getAttribute('data-v'),true)});
+document.getElementById('nearX').addEventListener('click',function(){nearBox.hidden=true;if(youLayer){map.removeLayer(youLayer);youLayer=null}});
+nearBtn.addEventListener('click',function(){
+  if(!navigator.geolocation){nearT.textContent='Near me';nearS.textContent='Your browser cannot share its location. Type a place or postcode in the search box instead.';nearL.innerHTML='';nearBox.hidden=false;return}
+  nearBtn.setAttribute('aria-busy','true');
+  navigator.geolocation.getCurrentPosition(function(p){nearBtn.removeAttribute('aria-busy');nearby(p.coords.latitude,p.coords.longitude,'Near you','you',p.coords.accuracy)},
+    function(err){nearBtn.removeAttribute('aria-busy');nearT.textContent='Near me';nearS.textContent=err.code===1?'Location is turned off for this site. Allow it in your browser settings, or type a place or postcode in the search box.':'Your location could not be found just now. Try again, or type a place or postcode in the search box.';nearL.innerHTML='';nearBox.hidden=false},
+    {enableHighAccuracy:false,timeout:12000,maximumAge:300000});
+});
+var geoBusy=false;
+function findPlace(txt){
+  if(geoBusy||!txt)return;geoBusy=true;res.hidden=true;
+  fetch('https://nominatim.openstreetmap.org/search?format=jsonv2&limit=1&addressdetails=0&q='+encodeURIComponent(txt),{headers:{'Accept-Language':'en-GB'}})
+    .then(function(r){return r.json()}).then(function(j){geoBusy=false;
+      if(!j||!j.length){nearT.textContent='Place not found';nearS.textContent='Nothing matched "'+txt+'". Try a street, area, town or full postcode.';nearL.innerHTML='';nearBox.hidden=false;return}
+      var nm=(j[0].display_name||txt).split(',').slice(0,2).join(',');nearby(+j[0].lat,+j[0].lon,'Near '+nm,'place')})
+    .catch(function(){geoBusy=false;nearT.textContent='Place search unavailable';nearS.textContent='The place lookup could not be reached. Try again shortly.';nearL.innerHTML='';nearBox.hidden=false});
 }
 q.addEventListener('input',search);
 q.addEventListener('keydown',function(e){if(e.key==='Enter'){var f=res.querySelector('button');if(f){f.click();e.preventDefault()}}if(e.key==='Escape'){res.hidden=true}});
-res.addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;res.hidden=true;q.value='';
+res.addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;if(b.hasAttribute('data-geo')){findPlace(q.value.trim());return}res.hidden=true;q.value='';
   if(b.dataset.m)showMarket(b.dataset.m,true);else if(b.dataset.om)showOm(b.dataset.om,true);else if(b.dataset.a)showAward(b.dataset.a,true);else if(b.dataset.v){showVenue(b.dataset.v,true)}});
 document.addEventListener('click',function(e){if(!e.target.closest('.search'))res.hidden=true});
 
