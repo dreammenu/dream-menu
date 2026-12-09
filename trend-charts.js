@@ -510,12 +510,12 @@
   function supplyGap(host, A) {
     // 8 Dec 2026: was a 20-row table where every row read "Gap", with two hair-thin bars. Demand against supply is a
     // correlation question, so it is now a quadrant scatter (FT Visual Vocabulary: "correlation"), with the gaps named.
-    var COL = { 'Gap': 'var(--v-up)', 'Table stakes': 'var(--v-s3)', 'Over-supplied': 'var(--v-down)', 'Niche': 'var(--v-ns)', 'Not comparable': 'var(--v-ns)' };
-    var gaps = A.rows.filter(function (r) { return r.read === 'Gap'; }).sort(function (a, b) { return b.demand - a.demand; }), cur = 'All';
+    var COL = { 'Opportunity': 'var(--v-up)', 'Expected': 'var(--v-s3)', 'Crowded': 'var(--v-down)', 'Specialist': 'var(--v-ns)', 'Not comparable': 'var(--v-ns)' };
+    var gaps = A.rows.filter(function (r) { return r.read === 'Opportunity'; }).sort(function (a, b) { return b.demand - a.demand; }), cur = 'All';
     var c = V.card(host, { id: 'menu-gap', claim: gaps.length ? esc(gaps[0].l) + ' leads ' + gaps.length + ' dishes guests want more than menus offer' : 'Menus cover what guests ask for',
       title: 'Each dish: share of guests naming it on its course, against the share of ' + A.n + ' audited menus that list it',
-      sub: 'Top left is the gap: wanted, rarely listed. Top right, table stakes. Bottom right, over-supplied: listed often, named by few. The dashed line is ' + (A.supply || 25) + '% of menus.',
-      legend: [['Gap', '--v-up'], ['Table stakes', '--v-s3'], ['Over-supplied', '--v-down'], ['Niche', '--v-ns']], filters: true,
+      sub: 'Top left are the opportunities: wanted, on few menus. Top right, the expected dishes. Bottom right, crowded: listed often, named by few. The dashed line is ' + (A.supply || 25) + '% of menus.',
+      legend: [['Opportunity: wanted, on few menus', '--v-up'], ['Expected: wanted, on most menus', '--v-s3'], ['Crowded: on many menus, wanted less', '--v-down'], ['Specialist', '--v-ns']], filters: true,
       src: 'Source: Dream Menu interviews, and the published menus of ' + A.n + ' of the most-named venues, read ' + String(A.collected || '').split('-').reverse().join('/') + (A.mapped ? ', dishes matched to the current dish list ' + String(A.mapped).split('-').reverse().join('/') : '') + '. A menu counts once however many versions of a dish it lists; each share is of the menus that print that course. A gap is a dish in the top quarter of demand on its course that fewer than a quarter of menus list.' });
     function draw() {
       var rows = A.rows.filter(function (r) { return r.read !== 'Not comparable' && (cur === 'All' || r.course === cur); });
@@ -533,17 +533,17 @@
         el('line', { x1: sx, x2: sx, y1: m.t, y2: H - m.b, stroke: 'var(--v-ink2)', 'stroke-dasharray': '4 4', 'stroke-width': 1.2 }, s2);
         el('text', { x: sx - 8, y: m.t + 12, 'text-anchor': 'end', fill: 'var(--v-up)', 'font-weight': 700 }, s2, '← Gaps');
         var narrow = W < 560;
-        el('text', { x: W - m.r - 4, y: m.t + 12, 'text-anchor': 'end', fill: 'var(--v-ink2)', 'font-weight': 700 }, s2, 'Table stakes');
-        if (!narrow) el('text', { x: W - m.r - 4, y: H - m.b - 8, 'text-anchor': 'end', fill: 'var(--v-down)', 'font-weight': 700 }, s2, 'Over-supplied');
-        var pts = rows.slice().sort(function (a, b) { return (a.read === 'Gap') - (b.read === 'Gap'); });
+        el('text', { x: W - m.r - 4, y: m.t + 12, 'text-anchor': 'end', fill: 'var(--v-ink2)', 'font-weight': 700 }, s2, 'Expected');
+        if (!narrow) el('text', { x: W - m.r - 4, y: H - m.b - 8, 'text-anchor': 'end', fill: 'var(--v-down)', 'font-weight': 700 }, s2, 'Crowded');
+        var pts = rows.slice().sort(function (a, b) { return (a.read === 'Opportunity') - (b.read === 'Opportunity'); });
         pts.forEach(function (r) {
-          var col = COL[r.read] || 'var(--v-ns)', big = r.read === 'Gap' || r.read === 'Over-supplied';
+          var col = COL[r.read] || 'var(--v-ns)', big = r.read === 'Opportunity' || r.read === 'Crowded';
           var dot = el('circle', { cx: x(r.menus), cy: y(r.demand), r: big ? 6 : 4.5, fill: col, 'fill-opacity': big ? 0.9 : 0.55, stroke: 'var(--v-ring)', 'stroke-width': 1.2 }, s2);
           V.tip.bind(dot, '<b>' + esc(r.l) + '</b> <span class="k">' + esc(r.course) + '</span><div class="row"><span class="k">Guests naming it</span><span>' + r.demand.toFixed(1) + '%</span></div><div class="row"><span class="k">On menus</span><span>' + r.menus.toFixed(0) + '%</span></div><div class="row"><span class="k">Read</span><span>' + esc(r.read) + '</span></div>' + (r.price ? '<div class="row"><span class="k">Typical price</span><span>£' + r.price.toFixed(2) + '</span></div>' : ''));
         });
         // name the biggest gaps and the most over-supplied, with simple collision avoidance
-        var lab = rows.filter(function (r) { return r.read === 'Gap'; }).sort(function (a, b) { return b.demand - a.demand; }).slice(0, narrow ? 3 : 6)
-          .concat(narrow ? [] : rows.filter(function (r) { return r.read === 'Over-supplied'; }).sort(function (a, b) { return b.menus - a.menus; }).slice(0, 2)), used = [];
+        var lab = rows.filter(function (r) { return r.read === 'Opportunity'; }).sort(function (a, b) { return b.demand - a.demand; }).slice(0, narrow ? 3 : 6)
+          .concat(narrow ? [] : rows.filter(function (r) { return r.read === 'Crowded'; }).sort(function (a, b) { return b.menus - a.menus; }).slice(0, 2)), used = [];
         lab.forEach(function (r) {
           var t = r.l + (cur === 'All' && !narrow ? ' (' + r.course.toLowerCase() + ')' : ''), tw = t.length * 6.2;
           var px = x(r.menus), left = px + 9 + tw > W - m.r, lx = left ? px - 9 : px + 9, ly = y(r.demand) + 4;
@@ -554,7 +554,7 @@
           el('text', { x: lx, y: ly, 'text-anchor': left ? 'end' : 'start', fill: 'var(--v-ink)', 'font-weight': 600, 'font-size': 11.5, class: 'dmv-halo' }, s2, t);
         });
       });
-      var top = rows.filter(function (r) { return r.read === 'Gap'; }).sort(function (a, b) { return b.demand - a.demand; }).slice(0, 5);
+      var top = rows.filter(function (r) { return r.read === 'Opportunity'; }).sort(function (a, b) { return b.demand - a.demand; }).slice(0, 5);
       if (top.length) box.insertAdjacentHTML('afterend', '<p class="au-list"><b>Biggest gaps:</b> ' + top.map(function (r) { return esc(r.l) + ' <span>(' + r.demand.toFixed(1) + '% of guests, on ' + r.menus.toFixed(0) + '% of menus)</span>'; }).join(' · ') + '</p>');
     }
     V.chips(c.filters, [['All', 'Every course'], ['Starter', 'Starters'], ['Main', 'Mains'], ['Side', 'Sides'], ['Dessert', 'Desserts']], cur, function (k) { cur = k; draw(); });

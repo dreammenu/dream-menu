@@ -47,8 +47,8 @@ def build(G):
     lead = {k: T[k]['cats'][0] for k in 'smdp'}
     g1 = {k: T[k]['groups'][0] for k in 'smdpa'}
     menu_of = lambda k, l: (aurow.get((CL[k], l)) or {}).get('menus')
-    gaps_p = sorted([r for r in AU['rows'] if r['read'] == 'Gap' and r['course'] == 'Dessert'], key=lambda r: -r['demand'])
-    gaps_all = sorted([r for r in AU['rows'] if r['read'] == 'Gap'], key=lambda r: -r['demand'])
+    gaps_p = sorted([r for r in AU['rows'] if r['read'] == 'Opportunity' and r['course'] == 'Dessert'], key=lambda r: -r['demand'])
+    gaps_all = sorted([r for r in AU['rows'] if r['read'] == 'Opportunity'], key=lambda r: -r['demand'])
     trade = [r for r in MP.get('trade', []) if r['p'] < 0.05]
     oy = next((r for r in trade if r['l'] == 'Oysters'), None)
     chips_t = next((r for r in trade if r['l'] == 'Chips and fries'), None)
@@ -174,7 +174,7 @@ def build(G):
                + sm('Desserts', f'Tiramisu ({pct1(lead["p"]["pct"])}) and sticky toffee pudding ({pct1(item("p", "Sticky toffee pudding")["pct"])}) are a close race, with ice cream third. Tiramisu is on only {pct1(menu_of("p", "Tiramisu"))} of the dessert lists we read, sticky toffee pudding on {pct1(menu_of("p", "Sticky toffee pudding"))} and cheesecake on {pct1(menu_of("p", "Cheesecake"))}. '
                     f'Guests name a venue for only {pct1(p_tie)} of their dream desserts, the lowest of any course.' if p_tie else '')
                + e_p
-               + sowhat('operators', 'Treat the leaders as table stakes and compete where the race is close: the starter and the dessert. A named starter and a named dessert are the two places a menu can still own a dish.'))
+               + sowhat('operators', 'Treat the leaders as expected dishes and compete where the race is close: the starter and the dessert. A named starter and a named dessert are the two places a menu can still own a dish.'))
 
     # ------------------------------------------------------------ 05 momentum (partner exhibits; public text names only the public moves)
     short = {'s': 'starters', 'm': 'mains', 'd': 'sides', 'p': 'desserts'}
@@ -222,10 +222,10 @@ def build(G):
         g = ''.join(f'<line class="grid" x1="{X(t):.1f}" x2="{X(t):.1f}" y1="{pt}" y2="{h - pb}"/><text x="{X(t):.1f}" y="{h - pb + 17}" text-anchor="middle">{t}%</text>' for t in (1, 2, 5, 10, 20) if t <= xmax)
         g += ''.join(f'<line class="grid" x1="{pl}" x2="{w - pr_}" y1="{Y(t):.1f}" y2="{Y(t):.1f}"/><text x="{pl - 6}" y="{Y(t) + 4:.1f}" text-anchor="end">{t}%</text>' for t in (0, 25, 50, 75))
         g += f'<line class="axis" x1="{pl}" x2="{w - pr_}" y1="{Y(25):.1f}" y2="{Y(25):.1f}" stroke-dasharray="4 4"/><text class="tv" x="{w - pr_}" y="{Y(25) - 6:.1f}" text-anchor="end">a quarter of menus</text>'
-        sty = {'Gap': ('k2', 6.5, 1), 'Table stakes': ('k1', 5.5, 1), 'Over-supplied': ('k3', 5.5, 1), 'Niche': ('k0', 3.6, .55)}
+        sty = {'Opportunity': ('k2', 6.5, 1), 'Expected': ('k1', 5.5, 1), 'Crowded': ('k3', 5.5, 1), 'Specialist': ('k0', 3.6, .55)}
         dots, labs = '', ''
         placed = [(X(r['demand']) - 7, X(r['demand']) + 7, Y(r['menus']) + 4) for r in rows if r['l'] in LABEL.get(r['course'], ())]   # labelled dots stay visible
-        for r in sorted(rows, key=lambda r: r['read'] != 'Niche', reverse=False):
+        for r in sorted(rows, key=lambda r: r['read'] != 'Specialist', reverse=False):
             k, rad, op = sty[r['read']]
             x, y = X(r['demand']), Y(r['menus'])
             tip = f'<b>{esc(r["l"])}</b> ({r["course"].lower()})<br>{r["demand"]:.1f}% of {r["course"].lower()} answers<br>on {r["menus"]:.1f}% of menus<br>{r["read"]}'
@@ -248,27 +248,27 @@ def build(G):
     pts_rows = [r for r in AU['rows'] if r['read'] != 'Not comparable']
     LABEL = {}
     for r in sorted(pts_rows, key=lambda r: -r['demand']):   # label the dishes the text names: the biggest gaps and the leaders
-        if (r['read'] == 'Gap' and r['demand'] >= 4) or (r['read'] == 'Table stakes' and r['demand'] >= 6.5) or r['read'] == 'Over-supplied':
+        if (r['read'] == 'Opportunity' and r['demand'] >= 4) or (r['read'] == 'Expected' and r['demand'] >= 6.5) or r['read'] == 'Crowded':
             LABEL.setdefault(r['course'], set()).add(r['l'])
     e_sc = ex('Demand and supply: what guests dream of against what menus list',
               f'Every dish in the audit, by its share of dream answers on its course and the share of menus that list it ({AU["n"]} menus).',
               scatter(pts_rows), f'{SRC}; {SRC_AU}',
-              legend=[('Gap: high demand, on few menus', '', 'background:var(--c2)'), ('Table stakes: high demand, widely listed', '', 'background:var(--c1)'),
-                      ('Over-supplied: widely listed, low demand', '', 'background:var(--c3)'), ('Niche', '', 'background:var(--cm)')],
-              data=(['Dish', 'Course', 'Demand', 'On menus', 'Read'], [[r['l'], r['course'], pct1(r['demand']), pct1(r['menus']), r['read']] for r in sorted(pts_rows, key=lambda r: -r['demand'])]),
+              legend=[('Opportunity: many guests want it, few menus list it', '', 'background:var(--c2)'), ('Expected: many want it, most menus have it', '', 'background:var(--c1)'),
+                      ('Crowded: on many menus, fewer guests want it', '', 'background:var(--c3)'), ('Specialist: few want it, few list it', '', 'background:var(--cm)')],
+              data=(['Dish', 'Course', 'Demand', 'On menus', 'Grade'], [[r['l'], r['course'], pct1(r['demand']), pct1(r['menus']), r['read']] for r in sorted(pts_rows, key=lambda r: -r['demand'])]),
               info='Each dot is one dish. Further right: more guests dream of it (square-root scale, so small dishes stay readable). Higher: more of the menus we read list it. The dashed line is a quarter of menus.\nAmber dots, low and right, are the gaps: dishes in the top quarter of demand on their course that fewer than a quarter of menus carry. Hover or tap a dot for its figures.')
     e_gap = ex('The biggest gaps on the menu',
                'Dishes in the top quarter of demand on their course that fewer than a quarter of menus list, by share of dream answers.',
                hbar([(f'{r["l"]} ({r["course"].lower()})', r['demand'], f'on {r["menus"]:.1f}% of menus') for r in gaps_all[:10]], on=None, unit='%', dec=1), f'{SRC}; {SRC_AU}',
                data=(['Dish', 'Course', 'Demand', 'On menus'], [[r['l'], r['course'], pct1(r['demand']), pct1(r['menus'])] for r in gaps_all[:10]]))
-    over = [r for r in AU['rows'] if r['read'] == 'Over-supplied']
+    over = [r for r in AU['rows'] if r['read'] == 'Crowded']
     pl_rows = [(f'{c}s', auprice[c]['median'], f'middle half £{auprice[c]["lo"]:.2f} to £{auprice[c]["hi"]:.2f}') for c in ('Starter', 'Main', 'Side', 'Dessert') if c in auprice]
     e_price = ex('What each course costs on the menus guests name',
                  'Median menu price by course, in pounds, with the range of the middle half of prices.',
                  hbar(pl_rows, unit='', dec=2, pre='£'), SRC_AU,
                  data=(['Course', 'Median', 'Lower quarter', 'Upper quarter', 'Prices read'], [[c, f'£{auprice[c]["median"]:.2f}', f'£{auprice[c]["lo"]:.2f}', f'£{auprice[c]["hi"]:.2f}', auprice[c]['n']] for c in ('Starter', 'Main', 'Side', 'Dessert') if c in auprice]))
     ch_supply = ('supply', 'Demand against supply', 'The menu gaps are in dessert, comfort sides and the noodle bowl',
-                 f'We read {AU["n"]} published menus of the venues guests name most and checked every tracked dish against them. Four reads come out: table stakes, gaps, over-supply and niche.',
+                 f'We read {AU["n"]} published menus of the venues guests name most and checked every tracked dish against them. Four grades come out: expected dishes, opportunities, over-supply and niche.',
                  f'<div class="prose"><p>The gaps cluster. Three of the four most-wanted desserts are gaps: {_and([g["l"].lower() for g in gaps_p[:3]])}, each on only {pct1(max(g["menus"] for g in gaps_p[:3]))} or fewer of the dessert lists we read. '
                  f'On the main, noodles and ramen ({pct1(noodle["pct"])} of dream mains) are on {pct1(menu_of("m", "Noodles and ramen"))} of menus, and the Sunday roast on {pct1(menu_of("m", "Sunday roast"))}. '
                  f'On the side, mac and cheese and crispy potatoes are both wanted far more than they are listed.</p>'
@@ -415,7 +415,7 @@ def build(G):
     # ------------------------------------------------------------ executive summary
     msgs = [
         (pct1(lead['m']['pct']), 'of dream mains', 'Steak and chips anchor the plate',
-         f'Steak leads the mains and chips and fries ({pct1(lead["d"]["pct"])}) the sides. Both are on most menus: table stakes that must be right but will not set a venue apart.'),
+         f'Steak leads the mains and chips and fries ({pct1(lead["d"]["pct"])}) the sides. Both are on most menus: expected dishes that must be right but will not set a venue apart.'),
         (str(NEED['s']), 'starters cover half the answers', 'The starter is the most open course',
          f'No starter reaches a tenth of answers, but shellfish and squid hold {pct1(seafood_s["pct"])} of them. Guests name a venue for {pct1(tie["s"]["p"])} of starters: reputations are made here.'),
         (num(LIST['p'], 1), 'desserts on the average list', 'Dessert is the under-served course',
@@ -425,7 +425,7 @@ def build(G):
         (pct1(ck['late']) if ck else '', f'of drinks are cocktails, from {pct1(ck["early"])}' if ck else '', 'The drink is chosen for itself',
          'Cocktails lead with every kind of main but are losing ground on the original drink question, as wine, beer and spirits gain.'),
         (f'{rising} of {sup_n}', 'operators see supplier prices rising', 'The menu has to earn every line',
-         'Operators are cutting and re-pricing. The demand evidence shows which lines to keep: the gaps and table stakes in this report.'),
+         'Operators are cutting and re-pricing. The demand evidence shows which lines to keep: the gaps and expected dishes in this report.'),
     ]
     msgs_html = ''.join(f'<li><span class="n">{esc(n)}<small>{esc(u)}</small></span><h3>{h}</h3><p>{t}</p></li>' for n, u, h, t in msgs if n)
     answer = (f'The dream menu is settled where it is easiest to supply, steak and chips, and open where menus are thinnest, the starter and the dessert. '

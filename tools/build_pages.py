@@ -105,8 +105,8 @@ def _audit():
 AU = _audit() if os.path.exists('menu-audit-public.js') else None
 AU_SUB = AU_V = AU_I = AU_S = AU_M = ''
 if AU and AU.get('rows'):
-    _gaps = sorted([r for r in AU['rows'] if r['read'] == 'Gap'], key=lambda r: -r['demand'])
-    _over = sorted([r for r in AU['rows'] if r['read'] == 'Over-supplied'], key=lambda r: -r['menus'])
+    _gaps = sorted([r for r in AU['rows'] if r['read'] == 'Opportunity'], key=lambda r: -r['demand'])
+    _over = sorted([r for r in AU['rows'] if r['read'] == 'Crowded'], key=lambda r: -r['menus'])
     _apr = {x['course']: x for x in AU.get('prices', [])}
     _acn = AU.get('cn', {})
     if _gaps:

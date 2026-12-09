@@ -72,7 +72,7 @@ SC = json.load(open('tools/data/static-counts.json', encoding='utf-8'))
 AU = None
 if os.path.exists('menu-audit-public.js'):
     AU = json.loads(open('menu-audit-public.js', encoding='utf-8').read().split('window.DM_AUDIT=', 1)[1].strip().rstrip(';'))
-_gaps = sorted([r for r in (AU or {}).get('rows', []) if r['read'] == 'Gap'], key=lambda r: -r['demand'])
+_gaps = sorted([r for r in (AU or {}).get('rows', []) if r['read'] == 'Opportunity'], key=lambda r: -r['demand'])
 def one_in(p):
     return f'1 in {round(100 / p)}' if p else ''
 

@@ -72,7 +72,7 @@ AUD_SHORT = {'food': 'food lovers', 'venue': 'operators', 'new': 'new venues', '
 KEYWORDS = {
  'f1': 'dishes trends starters mains desserts drinks sides course', 'f4': 'irn-bru coke coffee tea pineapple pizza water', 'f5': 'comfort food matcha dubai chocolate tired',
  'f20': 'quarterly edition newsletter email state of the menu headlines', 'f19': 'dish trends tiramisu scallops steak negroni margarita dessert starter page',
- 'f16': 'analysis index city glasgow edinburgh critics michelin awards concentration data', 'f34': 'menus audit supply gaps prices price table stakes', 'f23': 'partner intelligence dashboard momentum matrix opportunity score confidence segments forecast projection operator pulse', 'f22': 'benchmark compare yougov poll market data sources challenge',
+ 'f16': 'analysis index city glasgow edinburgh critics michelin awards concentration data', 'f34': 'menus audit supply gaps opportunities expected crowded prices price', 'f23': 'partner intelligence dashboard momentum matrix opportunity score confidence segments forecast projection operator pulse', 'f22': 'benchmark compare yougov poll market data sources challenge',
  'f6': 'map restaurants bars cafes venues near me city country', 'f7': 'best restaurants top venues most named', 'f30': 'city guide glasgow edinburgh london best restaurants where to eat', 'f8': 'michelin stars 50 best bib gourmand guides',
  'f9': 'fringe cocktail sandwich edinburgh festival', 'f11': 'cocktails drinks bar bartender', 'f15': 'interview submit share my menu',
  'r2': 'headline summary key findings opportunities risks', 'r4': 'survey operators costs confidence trading energy labour', 'r8': 'finnieston southside shawlands barras west end rents sites location',
@@ -158,7 +158,7 @@ ITEMS = [
  ('x1', 'Site index', '/explore', 'Every page on Dream Menu, grouped by section', 'about', 'food venue new chef supplier investor press', 0, None),
  ('f1', 'Food trends', '/', f'What {N_ALL} guests dream of eating, course by course and city by city', 'food', 'food chef supplier press', 1, None),
  ('f16', 'The findings', '/analysis/demand', 'What guests want, what is changing, how cities differ, where the openings are, how it compares, and what to do', 'food', 'food investor press supplier', 1, None),
- ('f34', 'What is on the menu', '/analysis/menus', 'Published menus read line by line against what guests want: the gaps, the table stakes and what dishes cost', 'food', 'venue new chef supplier investor press', 1, 'f16'),
+ ('f34', 'What is on the menu', '/analysis/menus', 'Published menus read line by line against what guests want: the opportunities, the expected dishes and what dishes cost', 'food', 'venue new chef supplier investor press', 1, 'f16'),
  ('f32', 'The short version', '/#now', 'What the data says this quarter, in a few lines', 'food', 'food venue new chef supplier investor press', 0, 'f16'),
  ('f17', "Every city's appetite", '/analysis/cities', 'Which dishes take a bigger share in each market than everywhere else', 'food', 'investor new supplier', 0, 'f16'),
  ('f33', 'Where the openings are', '/analysis/openings', 'The dessert gap, dishes nobody owns, comfort against dream, the price of a dream, trade against public, course pairings and drinks with the meal', 'food', 'venue new chef supplier investor', 1, 'f16'),

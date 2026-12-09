@@ -1727,9 +1727,9 @@ def r_playbooks():
     sup = dict(LK['supplier']); sup_n = sum(sup.values()); rising = sum(v for k, v in sup.items() if k.startswith('Rising'))
     staff = dict(LK['staffing']); st_n = sum(staff.values())
     acts = dict(LK['actions'])
-    over = [r['l'].lower() for r in AU['rows'] if r['read'] == 'Over-supplied']
-    gaps_p = sorted([r for r in AU['rows'] if r['read'] == 'Gap' and r['course'] == 'Dessert'], key=lambda r: -r['demand'])[:3]
-    stake = [r for r in AU['rows'] if r['read'] == 'Table stakes']
+    over = [r['l'].lower() for r in AU['rows'] if r['read'] == 'Crowded']
+    gaps_p = sorted([r for r in AU['rows'] if r['read'] == 'Opportunity' and r['course'] == 'Dessert'], key=lambda r: -r['demand'])[:3]
+    stake = [r for r in AU['rows'] if r['read'] == 'Expected']
     BIN = P['extra']['bin']
     guilty = dict(P['extra']['guilty'])
     pizza_d = item('m', 'Pizza')['pct']
@@ -1808,15 +1808,15 @@ def r_playbooks():
     ch4 = (f'<div class="prose"><p><b>The playbooks.</b> Meyer&rsquo;s 2026 book warns that growth pressure adds locations and menu items, and asks leaders to keep only what is essential: &ldquo;Scale the essential, not the footprint&rdquo; ({L_("meyer_26")}). '
            f'Schulze builds excellence on standards that are never compromised ({L_("schulze")}); Disney calls process the engine of service.</p>'
            f'<p><b>The test.</b> The essentials are clear in the data. Steak is {f1(item("m", "Steak")["pct"])}% of dream mains and on {f1(menus("Main", "Steak"))}% of menus; chips and fries {f1(item("d", "Chips and fries")["pct"])}% of sides and on {f1(menus("Side", "Chips and fries"))}%. '
-           f'Those are the table stakes, done widely. The footprint is the main list: {cnt["Main"]["count"]:.1f} dishes where {NEED["m"]} cover half of what guests want. '
+           f'Those are the expected dishes, done widely. The footprint is the main list: {cnt["Main"]["count"]:.1f} dishes where {NEED["m"]} cover half of what guests want. '
            f'A few lines are listed widely but dreamed of rarely ({", ".join(over)}), and guests are clear about the trends they want gone: {", ".join(f"{esc(t[0].lower() + t[1:] if t.split()[0] not in ('Dubai',) else t)} ({n})" for t, n in BIN[:3])} lead the bin list.</p>'
-           '<p><b>The reading.</b> Menus do the essentials and then keep adding. The playbooks would cut the main list and put the effort into getting the table stakes right every time.</p></div>'
+           '<p><b>The reading.</b> Menus do the essentials and then keep adding. The playbooks would cut the main list and put the effort into getting the expected dishes right every time.</p></div>'
            + e_ess
-           + sowhat('operators', 'Run the essential test on the main list: keep the dishes guests dream of and the table stakes, cut what is listed widely and dreamed of rarely, and spend the saving on consistency.'))
+           + sowhat('operators', 'Run the essential test on the main list: keep the dishes guests dream of and the expected dishes, cut what is listed widely and dreamed of rarely, and spend the saving on consistency.'))
 
     # ---------------------------------------------------------------- 06 collect the dots, meet the unrecognised need
-    pyr = [('Expectations: the table stakes', f'{len(stake)} dishes guests want and most menus list', 'Steak, chips and fries, scallops, ice cream, green vegetables, soup', 'k1'),
-           ('Desires: named but not listed', f'{sum(1 for r in AU["rows"] if r["read"] == "Gap")} gap dishes in the top quarter of demand on fewer than a quarter of menus', 'Tiramisu, sticky toffee pudding, noodles and ramen, mac and cheese, oysters', 'k2'),
+    pyr = [('Expectations: the expected dishes', f'{len(stake)} dishes guests want and most menus list', 'Steak, chips and fries, scallops, ice cream, green vegetables, soup', 'k1'),
+           ('Desires: named but not listed', f'{sum(1 for r in AU["rows"] if r["read"] == "Opportunity")} opportunity dishes in the top quarter of demand on fewer than a quarter of menus', 'Tiramisu, sticky toffee pudding, noodles and ramen, mac and cheese, oysters', 'k2'),
            ('Unrecognised needs: moving before menus', 'Clear moves the market has not caught up with', f'Soup up from {f1(soup["early"])}% to {f1(soup["late"])}% of starters; {nolo["pct"]:.1f}% of soft drinks are alcohol-free; {" and ".join(gain)} gaining on the cocktail', 'k3')]
     pyr_html = '<div class="pb-pyr">' + ''.join(f'<div class="pb-lv {k}" style="width:{w}%"><b>{esc(h)}</b><span>{esc(s)}</span><small>{esc(e)}</small></div>' for (h, s, e, k), w in zip(reversed(pyr), (62, 81, 100))) + '</div>'
     e_pyr = ex('Conley&rsquo;s pyramid, filled in with guests&rsquo; answers', 'Three levels of guest need, read from the menu audit and the clear moves in the interviews.',
@@ -1825,12 +1825,12 @@ def r_playbooks():
                info='The base is what guests expect and most menus already give. The middle is what guests name that few menus list. The top is what is moving in guests&rsquo; answers before menus have caught up.\nConley argues that the top level is where evangelists are made.')
     ch5 = (f'<div class="prose"><p><b>The playbooks.</b> Meyer&rsquo;s staff are taught to always be collecting the dots about each guest, so they can connect them ({L_("meyer_abcd")}). '
            'Conley&rsquo;s pyramid runs from meeting expectations to meeting desires to meeting needs the guest has not yet put into words.</p>'
-           f'<p><b>The test.</b> Dream Menu collects the dots at market scale. It shows the expectations (the table stakes), the desires guests name that menus miss, and the needs that are moving before menus react: '
+           f'<p><b>The test.</b> Dream Menu collects the dots at market scale. It shows the expectations (the expected dishes), the desires guests name that menus miss, and the needs that are moving before menus react: '
            f'soup has more than doubled as a starter, from {f1(soup["early"])}% to {f1(soup["late"])}%, and on the original drink question cocktails fell from {f1(ck["early"])}% to {f1(ck["late"])}% while {" and ".join(gain)} gained. '
            f'The dots connect across the meal, too: a steak guest is predictable from starter to pudding. And guests separate comfort from dream: {re.sub("<[^>]+>", "", next(x["s"] for x in OPJ["findings"] if x["id"] == "comfort"))}</p>'
            '<p><b>The reading.</b> Most menus meet expectations. Fewer meet the desires. Almost none are yet acting on the needs at the top of the pyramid, which is where Conley says loyalty is made.</p></div>'
            + e_pyr
-           + sowhat('suppliers', 'Sell up the pyramid: the table stakes keep the account, the gap dishes grow it, and the moving needs (soup, alcohol-free, a dram or a lager) make the supplier the one who saw it first.'))
+           + sowhat('suppliers', 'Sell up the pyramid: the expected dishes keep the account, the gap dishes grow it, and the moving needs (soup, alcohol-free, a dram or a lager) make the supplier the one who saw it first.'))
 
     # ---------------------------------------------------------------- 07 your people are not your guests
     dv = sorted([r for r in MP['trade'] if r['p'] < 0.05], key=lambda r: r['trade'] - r['others'])
@@ -1854,7 +1854,7 @@ def r_playbooks():
     ch7 = (f'<div class="prose"><p><b>The playbooks.</b> Guidara&rsquo;s 95/5 is first a rule of discipline: the 5% is earned by managing the other 95% to the penny. Meyer&rsquo;s latest book warns that standards slip through small compromises, and asks leaders not to settle.</p>'
            f'<p><b>The test.</b> Operators are in the 95% now. {rising} of {sup_n} see supplier prices rising, {sup.get("Rising fast ⬆️⬆️", 0)} of them fast; {acts.get("Price changes", 0)} have changed prices, '
            f'{acts.get("Supplier changes / renegotiation", 0)} have changed or renegotiated suppliers and {acts.get("Menu engineering / reduced SKUs", 0)} have cut or re-engineered menus.</p>'
-           '<p><b>The reading.</b> The danger is cutting the 5%. The demand evidence says where the discipline belongs (the wide main list, the over-supplied lines) and where it does not (the named dessert, the dish the venue is known for).</p></div>'
+           '<p><b>The reading.</b> The danger is cutting the 5%. The demand evidence says where the discipline belongs (the wide main list, the crowded lines) and where it does not (the named dessert, the dish the venue is known for).</p></div>'
            + e_ac
            + sowhat('suppliers', 'Help accounts run the 95%: specs, yields and portions that hold the price on the essentials, so the money for the memorable 5% is still there.'))
 
@@ -1883,7 +1883,7 @@ def r_playbooks():
             + (f'Value is where guests and menus part: four median-priced courses on the menus we read come to £{four:.2f}; the dream menu at the places guests name costs {dream_cost}. Guests dream above the median and will pay for it when the dish is right.' if dream_cost else '')
             + '</p><p><b>The reading.</b> Dining passes Kroc&rsquo;s test on cleanliness and the basics. The value question is not price but whether the dish guests dream of is on the menu at all.</p></div>'
             + e_hy
-            + sowhat('operators', 'Treat the hygiene result and the table stakes as the floor, not the pitch: they keep guests, they do not make them name you. Check yours before a menu launch; one in ten named venues needs to.'))
+            + sowhat('operators', 'Treat the hygiene result and the expected dishes as the floor, not the pitch: they keep guests, they do not make them name you. Check yours before a menu launch; one in ten named venues needs to.'))
 
     # ---------------------------------------------------------------- 10 earn the recommendation (Reichheld, Pine and Gilmore)
     DM_ = load('dm-data.js', 'DM')
@@ -1956,7 +1956,7 @@ def r_playbooks():
            + sowhat('suppliers', 'The two clear gaps, the dessert and the over-long main list, are also the two clearest supplier conversations: a dessert range for short lists, and specs that make a shorter main list pay.'))
 
     recs = [('Make one dessert the 5%', f'The course guests least tie to a place ({f1(tie["p"]["p"])}%) gets the shortest list. Name it, photograph it, put it online.', 'High', 'Low', 'This quarter'),
-            ('Cut the main list to the essential', f'{cnt["Main"]["count"]:.1f} mains listed where {NEED["m"]} cover half of demand. Cut the over-supplied, keep the table stakes.', 'High', 'Medium', 'Next menu change'),
+            ('Cut the main list to the essential', f'{cnt["Main"]["count"]:.1f} mains listed where {NEED["m"]} cover half of demand. Cut the crowded, keep the expected dishes.', 'High', 'Medium', 'Next menu change'),
             ('Claim a favourite', f'Only {len(owned)} of {len(owners)} favourites has a clear owner. Pick the one you do well and make it the one guests name.', 'High', 'Medium', 'Two quarters'),
             ('Test the menu on guests', f'The trade and guests differ clearly on {sum(1 for r in MP["trade"] if r["p"] < 0.05)} dishes. A guest panel before print catches it.', 'Medium', 'Low', 'Next menu change'),
             ('Act on the moving needs', f'A named soup, an alcohol-free list and a dram or a lager worth naming: the top of Conley&rsquo;s pyramid.', 'Medium', 'Low', 'This quarter'),
@@ -1982,7 +1982,7 @@ def r_playbooks():
                   ('dots', 'Lesson 4: collect the dots', 'Meet the need guests have not put into words', 'Meyer&rsquo;s dots and Conley&rsquo;s pyramid, filled in from the interviews.', ch5),
                   ('people', 'Lesson 5: your people are not your guests', 'Staff first, but test the menu on guests', 'Meyer, the Marriotts and Sharp on staff, set against where the trade and guests disagree.', ch6),
                   ('discipline', 'Lesson 6: earn the 5%', 'Under cost pressure, protect what guests remember', 'Guidara&rsquo;s discipline and Meyer&rsquo;s refusal to settle, set against the operator survey.', ch7),
-                  ('value', 'Lesson 7: hold the basics everywhere', 'The floor is solid: clean, consistent, the table stakes in place', 'Kroc&rsquo;s Quality, Service, Cleanliness and Value, set against the hygiene register and the price of a dream.', ch_v),
+                  ('value', 'Lesson 7: hold the basics everywhere', 'The floor is solid: clean, consistent, the expected dishes in place', 'Kroc&rsquo;s Quality, Service, Cleanliness and Value, set against the hygiene register and the price of a dream.', ch_v),
                   ('recommend', 'Lesson 8: earn the recommendation', 'Guests remember many places and recommend few', 'Reichheld&rsquo;s ultimate question and Pine and Gilmore&rsquo;s experience economy, set against how venue mentions are spread.', ch_r),
                   ('scorecard', 'The scorecard', 'Dining against the playbooks', 'Nine principles, one measure each, and a verdict.', ch8)],
         recs=recs, recs_lede='Eight actions drawn from the books and the data, ranked by impact.',

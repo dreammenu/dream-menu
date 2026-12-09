@@ -11,7 +11,7 @@ Input   tools/data/menu-audit.json   written by hand or by Claude from venues' o
 Shares are worked out per course over the menus where that course was read (many menus print no desserts,
 or keep them on a separate card), so a missing dessert list does not count as "does not list tiramisu".
 
-Reads: Gap, Table stakes, Over-supplied, Niche, Not comparable (see the thresholds below the imports).
+Reads (renamed 9 Dec 2026 for plain English): Opportunity (was Gap), Expected (was Table stakes), Crowded (was Over-supplied), Specialist (was Niche), Not comparable (see the thresholds below the imports).
 
 Output  menu-audit-public.js   window.DM_AUDIT (or null when there is no audit yet). Public: menus are public and so are demand shares.
 Run after build_venue_pages.py (it needs pick-data.js):  python3 tools/build_menu_audit.py
@@ -74,7 +74,7 @@ for c in PICK['courses']:
         pen = 100 * sum(1 for v in VC if any(has(v, 'dish', l) for l in labs)) / nc
         pr = [d['price'] for v in V for d in v['dishes'] if d.get('course') == k and d.get('dish') == i['l'] and d.get('price')]
         hi_d, top_d, hi_s = i['p'] >= med, i['p'] >= q3, pen >= SUPPLY
-        read = 'Not comparable' if (k, i['l']) in BROAD else 'Gap' if top_d and not hi_s else 'Table stakes' if hi_d and hi_s else 'Over-supplied' if hi_s else 'Niche'
+        read = 'Not comparable' if (k, i['l']) in BROAD else 'Opportunity' if top_d and not hi_s else 'Expected' if hi_d and hi_s else 'Crowded' if hi_s else 'Specialist'
         rows.append(dict(course=c['label'], l=i['l'], demand=i['p'], menus=round(pen, 1), read=read, price=round(st.median(pr), 2) if len(pr) >= 3 else None))
     for g in P['trends'][k]['groups']:
         groups.append(dict(course=c['label'], l=g['c'], demand=g['pct'], menus=round(100 * sum(1 for v in VC if has(v, 'group', g['c'])) / nc, 1)))
@@ -86,4 +86,4 @@ cities = {}
 for v in V:
     cities[v.get('city', '')] = cities.get(v.get('city', ''), 0) + 1
 write(dict(collected=A.get('collected'), mapped=A.get('mapped'), n=n, cn=cn, cities=cities, rows=rows, groups=groups, prices=prices))
-print(f'menu audit: {n} venues, {len(rows)} dishes compared, {sum(1 for r in rows if r["read"] == "Gap")} gaps')
+print(f'menu audit: {n} venues, {len(rows)} dishes compared, {sum(1 for r in rows if r["read"] == "Opportunity")} gaps')

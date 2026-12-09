@@ -7,7 +7,7 @@ Public: menus are public and so are demand shares. Run after build_menu_audit.py
 """
 import collections, datetime as dt, html, json, os, re, statistics as st, sys
 sys.path.insert(0, os.path.dirname(__file__))
-from cs_kit import Ex, hbar, sowhat, esc, table
+from cs_kit import Ex, hbar, sowhat, esc, table, heat
 
 def load(fn, var):
     s = open(fn, encoding='utf-8').read()
@@ -51,7 +51,7 @@ def scatter(course):
     X = lambda v: L + (W - L - RM) * v / xm
     Y = lambda v: H - B - (H - B - T) * v / ym
     med = st.median(r['demand'] for r in R)
-    col = {'Gap': 'var(--c2)', 'Table stakes': 'var(--c1)', 'Over-supplied': 'var(--c3)', 'Niche': 'var(--cm)'}
+    col = {'Opportunity': 'var(--c2)', 'Expected': 'var(--c1)', 'Crowded': 'var(--c3)', 'Specialist': 'var(--cm)'}
     g = [f'<line x1="{X(25):.1f}" x2="{X(25):.1f}" y1="{T}" y2="{H - B}" stroke="var(--rule)" stroke-dasharray="4 4"/>',
          f'<line x1="{L}" x2="{W - RM}" y1="{Y(med):.1f}" y2="{Y(med):.1f}" stroke="var(--rule)" stroke-dasharray="4 4"/>',
          f'<line x1="{L}" x2="{W - RM}" y1="{H - B}" y2="{H - B}" stroke="var(--rule-strong,#999)"/>']
@@ -63,12 +63,12 @@ def scatter(course):
     g.append(f'<text x="{(L + W) / 2:.0f}" y="{H - 6}" text-anchor="middle" class="sv-lab">Share of menus that list it</text>')
     g.append(f'<text transform="translate(12 {(T + H - B) / 2:.0f}) rotate(-90)" text-anchor="middle" class="sv-lab">Share of guests who name it</text>')
     g.append(f'<text x="{X(25) + 5:.1f}" y="{T + 10}" class="sv-ax">on a quarter of menus</text>')
-    lab = [r['l'] for r in sorted([r for r in R if r['read'] != 'Niche'], key=lambda r: -r['demand'])]
+    lab = [r['l'] for r in sorted([r for r in R if r['read'] != 'Specialist'], key=lambda r: -r['demand'])]
     placed = []
-    for r in sorted(R, key=lambda r: r['read'] == 'Niche', reverse=True):
+    for r in sorted(R, key=lambda r: r['read'] == 'Specialist', reverse=True):
         x, y = X(r['menus']), Y(r['demand'])
         tip = f'<b>{esc(r["l"])}</b><br>Named by {r["demand"]:.1f}% of guests<br>On {r["menus"]:.1f}% of menus<br>{r["read"]}'
-        g.append(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="{6 if r["read"] != "Niche" else 4}" fill="{col[r["read"]]}" fill-opacity="{0.9 if r["read"] != "Niche" else 0.55}" tabindex="0" data-tip="{esc(tip)}"/>')
+        g.append(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="{6 if r["read"] != "Specialist" else 4}" fill="{col[r["read"]]}" fill-opacity="{0.9 if r["read"] != "Specialist" else 0.55}" tabindex="0" data-tip="{esc(tip)}"/>')
         ok = False
         for anchor in (('end', 'start') if x > W * 0.6 else ('start', 'end')):
             wl = 7 * len(r['l'])
@@ -76,7 +76,7 @@ def scatter(course):
             if x0 < L or x0 + wl > W:
                 continue
             hit = any(abs(y - py) < 15 and x0 < px1 and px0 < x0 + wl for px0, px1, py in placed)
-            hit = hit or any(o is not r and o['read'] != 'Niche' and abs(Y(o['demand']) - y) < 10 and x0 - 6 < X(o['menus']) < x0 + wl + 6 for o in R)
+            hit = hit or any(o is not r and o['read'] != 'Specialist' and abs(Y(o['demand']) - y) < 10 and x0 - 6 < X(o['menus']) < x0 + wl + 6 for o in R)
             if not hit:
                 ok = True
                 break
@@ -86,20 +86,20 @@ def scatter(course):
     return (f'<svg class="svgc mn-sc" viewBox="0 0 {W} {H}" role="img" aria-label="{esc(course)}s: share of guests who name each dish against share of menus that list it">'
             + ''.join(g) + '</svg>')
 
-LEG = [('Gap: wanted, rarely listed', '', 'background:var(--c2)'), ('Table stakes', '', 'background:var(--c1)'),
-       ('Over-supplied', '', 'background:var(--c3)'), ('Niche', '', 'background:var(--cm)')]
+LEG = [('Opportunity: many guests want it, few menus list it', '', 'background:var(--c2)'), ('Expected: many want it, most menus have it', '', 'background:var(--c1)'),
+       ('Crowded: on many menus, fewer guests want it', '', 'background:var(--c3)'), ('Specialist: few want it, few list it', '', 'background:var(--cm)')]
 course_ex = []
 for k, C, pl in COURSES:
-    gaps, stakes, over = by(C, 'Gap'), by(C, 'Table stakes'), by(C, 'Over-supplied')
-    sub = (f'{CN.get(C, 0)} menus list {pl}. ' + (f'Gaps: {", ".join(r["l"].lower() for r in gaps[:4])}. ' if gaps else 'No clear gaps. ')
-           + (f'Table stakes: {", ".join(r["l"].lower() for r in stakes[:4])}.' if stakes else ''))
-    data = (['Dish', 'Share of guests %', 'Share of menus %', 'Read'],
+    gaps, stakes, over = by(C, 'Opportunity'), by(C, 'Expected'), by(C, 'Crowded')
+    sub = (f'{CN.get(C, 0)} menus list {pl}. ' + (f'Opportunities: {", ".join(r["l"].lower() for r in gaps[:4])}. ' if gaps else 'No clear opportunities. ')
+           + (f'Expected: {", ".join(r["l"].lower() for r in stakes[:4])}.' if stakes else ''))
+    data = (['Dish', 'Share of guests %', 'Share of menus %', 'Grade'],
             [[r['l'], f'{r["demand"]:.1f}', f'{r["menus"]:.1f}', r['read']] for r in sorted([r for r in rows if r['course'] == C], key=lambda r: -r['demand'])])
     course_ex.append(ex(f'{C}s: what guests want against what menus list', sub, scatter(C), SRC, data=data, legend=LEG, act=False))
 
 # ---------------------------------------------------------------- the gap list
-gap_rows = sorted([r for r in rows if r['read'] == 'Gap'], key=lambda r: -r['demand'])
-gap_tbl = table(['Course', 'Dish', 'Guests who name it', 'Menus that list it', 'Wanted per listing'],
+gap_rows = sorted([r for r in rows if r['read'] == 'Opportunity'], key=lambda r: -r['demand'])
+gap_tbl = table(['Course', 'Dish', 'Guests who name it', 'Menus that list it', 'Guests per listing'],
                 [[r['course'], f'<b>{esc(r["l"])}</b>', f'{r["demand"]:.1f}%', f'{r["menus"]:.1f}%', f'{r["demand"] / max(r["menus"], 0.5):.2f}'] for r in gap_rows], num_cols=(2, 3, 4))
 
 # ---------------------------------------------------------------- food groups: share of menus against share of guests
@@ -198,8 +198,8 @@ def _med(vs, k):
     return st.median(xs) if len(xs) >= 20 else None
 uk_kpi = table(['Region', 'Menus read', 'Median starter', 'Median main', 'Median dessert'],
                [[r, str(len(REG[r]))] + [(f'£{m:.2f}' if m else '–') for m in (_med(REG[r], 's'), _med(REG[r], 'm'), _med(REG[r], 'p'))] for r in REGS], num_cols=(1, 2, 3, 4))
-uk_tbl = table(['Course', 'Dish'] + [f'{r} menus' for r in REGS] + ['Spread'],
-               [[C, f'<b>{esc(l)}</b>'] + [f'{x:.0f}%' for x in vals] + [f'{d:.0f} pts'] for C, l, vals, d in uk_rows[:18]], num_cols=tuple(range(2, 3 + len(REGS))))
+uk_tbl = (heat(['Dish (course)'] + REGS, [(f'{l} ({C.lower()})', vals) for C, l, vals, d in uk_rows[:20]], fmt=lambda v: f'{v:.0f}%', key=('Fewer menus', 'More menus'))
+          + '<p class="mn-note">Share of menus in each region that list the dish, shaded from light (few) to dark (many). Rows are the dishes whose share differs most between regions, largest spread first.</p>') if uk_rows else ''
 lon_price = _med(REG.get('London', []), 'm')
 
 # ---------------------------------------------------------------- the page
@@ -213,33 +213,34 @@ cover = (f'<section class="cs-cover"><div class="wrap"><div class="cs-series"><s
          f'<dl class="cs-meta"><div><dt>The question</dt><dd>Where do menus give guests what they want, and where do they not?</dd></div>'
          f'<div><dt>Evidence</dt><dd>{N} menus ({", ".join(f"{c} {n}" for c, n in cities.most_common(3))}), {fmt(n_dish)} dishes, {fmt(P["n_all"])} interviews</dd></div>'
          f'<div><dt>Updated</dt><dd>{LAST}</dd></div></dl>'
-         f'<div class="cs-kpis">{kp(N, "menus read")}{kp(fmt(n_dish), "dishes recorded")}{kp(len(gap_rows), "gaps: wanted, rarely listed")}'
+         f'<div class="cs-kpis">{kp(N, "menus read")}{kp(fmt(n_dish), "dishes recorded")}{kp(len(gap_rows), "opportunities: wanted, on few menus")}'
          + (kp("£" + format(CP["Main"]["median"], ".2f"), "median main") if "Main" in CP else '') + kp(no_dess, "menus with no desserts online") + '</div></div></section>')
 
-secs = [('brief', 'In brief'), ('courses', 'Course by course'), ('gaps', 'The gaps'), ('groups', 'Food groups'), ('prices', 'Prices'),
+secs = [('brief', 'In brief'), ('courses', 'Course by course'), ('gaps', 'The opportunities'), ('groups', 'Food groups'), ('prices', 'Prices'),
         ('shape', 'The shape of a menu'), ('cities', 'Glasgow and Edinburgh'), ('uk', 'Across the UK'), ('venues', 'The menus read'), ('method', 'How it is built')]
 toc = '<nav class="cs-toc" aria-label="Contents"><b>Contents</b><ol>' + ''.join(f'<li><a href="#{i}"><span>{n + 1:02d}</span>{esc(t)}</a></li>' for n, (i, t) in enumerate(secs)) + '</ol></nav>'
 sec = lambda i, n, kick, h2, lede, body: f'<section id="{i}"><p class="cs-kicker">{n:02d} · {kick}</p><h2>{h2}</h2><p class="cs-lede">{lede}</p>{body}</section>'
-stakes_all = [r for r in rows if r['read'] == 'Table stakes']
+stakes_all = [r for r in rows if r['read'] == 'Expected']
 brief = ('<ul class="mn-brief">'
          + (f'<li><b>The biggest gap is {esc(top_gap["l"].lower())}.</b> {top_gap["demand"]:.1f}% of guests name it as their dream {top_gap["course"].lower()}, yet only {top_gap["menus"]:.1f}% of menus list it.</li>' if top_gap else '')
          + (f'<li><b>Desserts are where menus fall shortest.</b> {dess["demand"]:.1f}% of guests want tiramisu for dessert; {dess["menus"]:.1f}% of the menus that show desserts list it, and {no_dess} of {N} menus publish no desserts at all.</li>' if dess else '')
-         + f'<li><b>{len(stakes_all)} dishes are table stakes:</b> wanted and already widely listed, led by {", ".join(r["l"].lower() for r in sorted(stakes_all, key=lambda r: -r["demand"])[:3])}. A menu without them is the odd one out.</li>'
+         + f'<li><b>{len(stakes_all)} dishes are expected:</b> many guests want them and most menus already list them, led by {", ".join(r["l"].lower() for r in sorted(stakes_all, key=lambda r: -r["demand"])[:3])}. A menu without them is the odd one out.</li>'
          + (f'<li><b>A typical main costs £{CP["Main"]["median"]:.2f}</b> (middle half £{CP["Main"]["lo"]:.2f} to £{CP["Main"]["hi"]:.2f}); a starter £{CP["Starter"]["median"]:.2f} and a dessert £{CP["Dessert"]["median"]:.2f}.</li>' if 'Main' in CP and 'Starter' in CP and 'Dessert' in CP else '')
          + '</ul>')
-reads = ('<div class="mn-key"><p><b class="g">Gap</b> wanted by guests (top quarter of the course) but on fewer than a quarter of menus.</p>'
-         '<p><b class="t">Table stakes</b> wanted (above the course median) and on a quarter of menus or more.</p>'
-         '<p><b class="o">Over-supplied</b> on a quarter of menus or more, wanted less than most.</p>'
-         '<p><b class="n">Niche</b> wanted by few and listed by few: a point of difference, not a must.</p></div>')
-venues_tbl = table(['Venue', 'City', 'Dishes', 'Read'], [[vlink(v), esc(v['city']), str(len(v['dishes'])), esc(dt.date.fromisoformat(v['date']).strftime('%b %Y'))]
+reads = ('<div class="mn-key"><p class="mn-keyh">How to read the colours. Every dish is graded on two things: how many guests name it, and how many menus list it.</p>'
+         '<p><b class="g">Opportunity</b> Many guests want it (top quarter for the course) but fewer than one menu in four lists it. Adding it meets demand few rivals serve.</p>'
+         '<p><b class="t">Expected</b> Many guests want it (above the middle for the course) and one menu in four or more already lists it. Guests look for it; leaving it off stands out.</p>'
+         '<p><b class="o">Crowded</b> One menu in four or more lists it, but fewer guests want it than most dishes. Plenty of supply for the demand.</p>'
+         '<p><b class="n">Specialist</b> Few guests want it and few menus list it. A point of difference rather than a must.</p></div>')
+venues_tbl = table(['Venue', 'City', 'Dishes', 'Menu read'], [[vlink(v), esc(v['city']), str(len(v['dishes'])), esc(dt.date.fromisoformat(v['date']).strftime('%b %Y'))]
                                                        for v in sorted(ALLV, key=lambda v: (v['city'] != 'Glasgow', v['city'] == 'London', v['city'], v['name']))])
 body = (sec('brief', 1, 'In brief', 'What the menus say', f'From {N} published menus read line by line, set against what {fmt(P["n_all"])} guests name.', brief)
         + sec('courses', 2, 'Course by course', 'Where demand and supply meet, and where they do not',
-              'Each dot is a dish. Up means more guests name it; right means more menus list it. Top left is the gap: dishes guests want that few menus offer.', reads + ''.join(course_ex))
-        + sec('gaps', 3, 'The gaps', f'{len(gap_rows)} dishes guests want that few menus list',
-              'Ranked by how many guests want each dish. The last column is guests per menu listing: the higher it is, the less competition for that demand.',
-              gap_tbl + sowhat('venues', 'Add one gap dish to the course where it sits and name it on the menu and online. Guests already want it, and few venues nearby list it.')
-              + sowhat('suppliers', 'The gap dishes are the ones to lead with: a venue can add them without competing with every menu in town.'))
+              'Each dot is a dish. The higher it sits, the more guests name it; the further right, the more menus list it. Top left is where the opportunities are: dishes guests want that few menus offer.', reads + ''.join(course_ex))
+        + sec('gaps', 3, 'The opportunities', f'{len(gap_rows)} dishes guests want that few menus list',
+              'Ranked by how many guests want each dish. The last column divides the share of guests by the share of menus: above 1 means more demand than supply, so the higher it is, the less competition there is for that demand.',
+              gap_tbl + sowhat('venues', 'Add one opportunity dish to the course where it sits and name it on the menu and online. Guests already want it, and few venues nearby list it.')
+              + sowhat('suppliers', 'The opportunity dishes are the ones to lead with: a venue can add them without competing with every menu in town.'))
         + sec('groups', 4, 'Food groups', 'Which kinds of dish guests want, course by course', 'Bars show the share of guests; notes show the share of menus with at least one dish in the group. Highlighted groups are listed by fewer than twice as many menus as guests who want them.', ''.join(grp_ex))
         + sec('prices', 5, 'Prices', 'What the dishes guests want cost', 'Printed prices from the menus read; dishes with fewer than four priced lines are left out.', ''.join(pr_ex))
         + sec('shape', 6, 'The shape of a menu', 'How many dishes a menu offers, course by course',
@@ -256,15 +257,16 @@ body = (sec('brief', 1, 'In brief', 'What the menus say', f'From {N} published m
 CSS = '''<style>
 .mn .mn-brief{font-size:17px;line-height:1.5;padding-left:20px;max-width:72ch}.mn .mn-brief li{margin:0 0 12px}
 .mn .mn-key{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:8px 22px;margin:6px 0 22px;font-size:14.5px;line-height:1.45}
-.mn .mn-key p{margin:0}.mn .mn-key b{display:inline-block;padding:1px 8px;border-radius:999px;color:#fff;font-size:12px;margin-right:6px}
+.mn .mn-key p{margin:0}.mn .mn-key .mn-keyh{grid-column:1/-1;font-weight:600}.mn .mn-key b{display:inline-block;padding:1px 8px;border-radius:999px;color:#fff;font-size:12px;margin-right:6px}
 .mn .mn-key .g{background:var(--c2)}.mn .mn-key .t{background:var(--c1)}.mn .mn-key .o{background:var(--c3)}.mn .mn-key .n{background:var(--cm);color:var(--ink)}
 .mn .mn-sc{width:100%;height:auto;display:block}.mn .sv-ax{font-size:11px;fill:var(--muted)}.mn .sv-lab{font-size:12px;fill:var(--muted)}
+.mn .mn-note{font-size:13.5px;color:var(--muted);margin:8px 0 18px}
 .mn .sv-pt{font-size:12px;fill:var(--ink);paint-order:stroke;stroke:var(--card,#fff);stroke-width:3px}
 </style>'''
 TPL = open('tools/data/page-shell.html', encoding='utf-8').read()
 HEAD, FOOT = TPL[:TPL.find('<main>')], TPL[TPL.find('</main>') + len('</main>'):]
 TITLE = 'What is on the menu? Demand against supply | Dream Menu'
-DESC = f'{N} published menus read line by line and set against what guests want: the gaps, the table stakes and what dishes cost.'
+DESC = f'{N} published menus read line by line and set against what guests want: the opportunities, the expected dishes and what dishes cost.'
 h = re.sub(r'<title>[^<]*</title>', f'<title>{html.escape(TITLE)}</title>', HEAD).replace(' aria-current="true"', '')
 for prop in ('name="description"', 'property="og:description"'):
     h = re.sub(r'(<meta ' + prop + r' content=")[^"]*', lambda m: m.group(1) + html.escape(DESC), h)

@@ -413,3 +413,5 @@ window.addEventListener('load',function(){setTimeout(window.DM_ONPAGE,600)});   
 })();
 /* hand-drawn header doodles (tools/build_doodles.py), loaded after the page settles */
 (function(){var go=function(){var sc=document.createElement('script');sc.src='/doodles.js';sc.async=true;document.head.appendChild(sc)};if('requestIdleCallback' in window)requestIdleCallback(go,{timeout:1500});else setTimeout(go,400)})();
+/* heat maps, grading chips, alignment and sorting for every data table (9 Dec 2026, dm-heat.js) */
+(function(){if(!document.querySelector('table'))return;var sc=document.createElement('script');sc.src='/dm-heat.js';sc.async=true;document.head.appendChild(sc)})();
