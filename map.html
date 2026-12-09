@@ -946,6 +946,11 @@ section.blk h3 small{font-weight:500;letter-spacing:.04em;text-transform:none}
 .om-cluster{background:none}.om-cluster span{display:grid;place-items:center;width:100%;height:100%;border-radius:50%;background:var(--card);border:2px solid var(--om);box-shadow:0 0 0 3px color-mix(in srgb,var(--om) 18%,transparent)}
 .om-cluster b{font:600 11px/1 var(--mono);color:var(--om)}
 .ombar .omcredit{flex-basis:100%;font-size:11.5px}.ombar .omcredit a{color:inherit}
+.key.trk{background:linear-gradient(90deg,#E32017 0 25%,#003688 25% 50%,#EE7C0E 50% 75%,#00A4A7 75%);border-radius:2px;height:5px;width:16px}
+.awkey.trkey i{width:10px;height:4px;border-radius:2px;display:inline-block;transform:none}.trkey span i+i{margin-left:-3px}
+.trkey .trhint{flex-basis:100%;font-size:11.5px}
+.trnote{font-size:11.5px;color:var(--accent)}
+.tr-tip{font-size:12px;line-height:1.45}.tr-tip .tr-dot{display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:5px;vertical-align:0}
 .omsrc{font-size:12px;color:var(--muted);border-top:1px dashed var(--rule);margin-top:14px;padding-top:10px}.omsrc a{color:inherit}
 .ompick{display:grid;grid-template-columns:1fr auto;gap:2px 10px;padding:8px 0;border-top:1px solid var(--rule)}.ompick:first-child{border-top:0}
 .ompick b{font-weight:600}.ompick .ep{font:500 11px/1.6 var(--mono);color:var(--muted);text-align:right}.ompick .chips{grid-column:1/-1;margin:2px 0 0}
@@ -1060,6 +1065,11 @@ section.blk h3 small{font-weight:500;letter-spacing:.04em;text-transform:none}
       </select>
       <span class="omcredit">Venues from the <a href="https://www.offmenupodcast.co.uk/restaurants" target="_blank" rel="noopener">Off Menu podcast&rsquo;s list</a> (Plosive). Dishes from <a href="https://offmenurecs.com/" target="_blank" rel="noopener">Off Menu Recs</a>, a fan project.</span>
     </div>
+    <div class="awbar trbar" id="trbar">
+      <label><input type="checkbox" id="fTransit"> <i class="key trk"></i> Tube, rail and tram lines (London)</label>
+      <div class="awkey trkey" id="trKey" hidden><span><i style="background:#E32017"></i><i style="background:#003688"></i><i style="background:#00782A"></i>Underground</span><span><i style="background:#6950A1"></i>Elizabeth line</span><span><i style="background:#EE7C0E"></i>Overground</span><span><i style="background:#00A4A7"></i>DLR</span><span><i style="background:#84B817"></i>Trams</span><span><i style="background:#E21836"></i>Cable car</span><span class="trhint">Stations show from street level. Hover or tap a line or station for its name.</span></div>
+      <span class="trnote" id="trNote" hidden></span>
+    </div>
     <div class="map-fresh" data-fresh="venues awards"></div>
   </div></div>
   <div class="panel" id="panel" aria-live="polite"></div>
@@ -1076,7 +1086,7 @@ section.blk h3 small{font-weight:500;letter-spacing:.04em;text-transform:none}
 <script>if(window.DM_TRENDS){window.DM.markets.forEach(function(m){if(DM_TRENDS[m.id])m.qs=DM_TRENDS[m.id]})}</script>
 <script src="/lib/leaflet.js"></script>
 <script src="/lib/leaflet.markercluster.js"></script>
-<script src="/lib/topojson-client.min.js"></script>
+<script src="/lib/topojson-client.min.js"></script><script src="/transit.js" defer></script>
 <script>
 (function(){
 "use strict";
@@ -1788,6 +1798,7 @@ function showOm(id,fly,noHash){
 
 /* ---------- boot ---------- */
 buildPins(); buildAreas(); buildAwards();
+window.dmGoMarket=function(sl){if(!SLUG[sl])return false;showMarket(SLUG[sl],true);return true};
 var h=(location.hash||'').replace('#','');
 if(h.indexOf('award-')===0&&AWI[h.slice(6)]){showMarket('world:World',false,true);showAward(h.slice(6),true,true)}
 else if(h.indexOf('venue-')===0){
