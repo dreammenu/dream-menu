@@ -1,0 +1,71 @@
+#url https://www.kulturaaberdeen.com/menu/
+s|DLB pork BBQ skewers|8.8
+s|Pastil na baka (garlic shredded beef)|9.5
+s|Chicken adobo bites|8
+s|Lechon kawali (crispy pork belly)|8.8
+s|Calamares (fried squid)|9.5
+s|Okoy (shrimp fritters)|7.8
+s|Crispy chicken wings|8.5
+s|Salted egg chicken wings|8.8
+s|Dumpling sotanghon soup|7.5
+s|Battered chilli garlic prawns|9.5
+s|Calamansi soy glazed pork ribs|9
+s|Chicken sisig spring rolls|8.5
+s|Adobong tokwa't labong (tofu & bamboo shoot adobo)|8.5
+s|Chicken corn soup with pak choi|7.8
+s|All-you-can-eat Filipino tapas|38.5
+m|Beef bulalo (beef shank soup)|21.5
+m|Beef pares (braised beef stew)|21.5
+m|Goto lugaw (tripe rice porridge)|19.5
+m|Tinolang pusit at hipon (squid & prawn soup)|22.5
+m|Sinigang (sour tamarind soup)|16.5
+m|Sizzling sisig na baboy (pork)|19.5
+m|Crispy pata (pork shank)|27.5
+m|Calamansi soy glazed pata (pork shank)|27.5
+m|Crispy pork dinuguan (pork blood stew)|19.5
+m|Pork mechado (tomato braise)|19.5
+m|Spicy pork Bicol express (coconut chilli pork)|19.5
+m|Sizzling pork dinakdakan|20.5
+m|Honey chilli garlic pork|19.5
+m|Kare-kare (peanut stew)|21.5
+m|Spicy adobo pork ribs|20.5
+m|Beef broccoli|23.5
+m|Ginataang tinolang manok (chicken in coconut ginger broth)|19.5
+m|Garlic butter chicken|21.5
+m|Garlic butter prawns|21.5
+m|Pinoy sweet & sour fish|23.5
+m|Adobong bangus (milkfish adobo)|25
+m|Sizzling sisig na tokwa (tofu)|18.5
+m|Pancit canton (stir-fried egg noodles)|17.5
+m|Pancit bihon (rice noodles)|17.5
+m|Pancit batil patong (noodles with egg sauce)|19.8
+m|Loaded Batangenyo lomi (thick noodle soup)|21.5
+m|Pancit bam-i (mixed noodles)|21.5
+m|Adobong puso at sitaw (banana blossom & long bean adobo)|16.5
+m|Ginataang kalabasa at sitaw (squash & bean in coconut)|16.5
+m|Pinakbet (vegetable stew)|16.5
+m|Ginisang tokwa't kangkong (tofu & water spinach)|17.5
+m|Inihaw na liempo (grilled pork belly)|20.5
+m|Inihaw na BBQ ribs|20.5
+m|Inasal na manok (grilled chicken)|19.5
+m|Inihaw na sea bass (grilled)|23.5
+m|Inihaw na bangus (grilled milkfish)|25
+m|Inihaw na hipon (grilled prawns)|22.5
+d|Garlic fried rice|3.8
+d|Vegetable fried rice|3.8
+d|Steamed white rice|2.8
+d|Egg fried rice|4.3
+d|Binagoongan rice (shrimp paste rice)|3.8
+d|Stir-fried noodles|4.3
+d|Vegetable spring rolls|4.8
+d|Skin on fries|3.3
+d|Filipino style dirty fries|5.8
+d|Crispy fried kangkong (water spinach)|4.3
+d|Ginisang pak choi|3.8
+d|Chilli garlic onion rings|3.8
+p|Frozen mango float|8.5
+p|Sticky ube delight|9.3
+p|Dirty ube ice cream|8.5
+p|Halo-halo (shaved ice dessert)|9.5
+p|Ice cream trio|7.5
+p|Sorbet trio|8

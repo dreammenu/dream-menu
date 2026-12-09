@@ -1,0 +1,9 @@
+#url https://www.thetaybank.co.uk/restaurant-menu
+s|Olives|5
+p|Affogato, espresso, ice cream|6
+p|Chocolate souffle, hazelnut praline, blood orange|10
+p|Clementine panna cotta, almond and fennel biscotti|10
+p|Pumpkin tart, gingerbread, vanilla ice cream|10
+p|Taybank ice creams (vanilla, Drambuie, salted caramel)|6
+p|Taybank sorbets (lemon, mango)|6
+p|Local cheeseboard, crackers, apricot chutney|14

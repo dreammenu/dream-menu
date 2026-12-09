@@ -1,0 +1,64 @@
+#url https://www.ardlertavern.co.uk/food-menu/
+s|Homemade soup of the day|6.25
+s|Crispy salt and chilli squid|8.25
+s|Blaggis spring rolls (black pudding and haggis)|7.95
+s|Breaded wedge of brie|7.75
+s|Chicken buffalo wings|7.95
+s|Buffalo cauliflower|7.95
+s|Fried halloumi|7.75
+s|Prawn cocktail|8.5
+s|Crispy chicken fillets|7.95
+s|Welsh rarebit|10.25
+s|Vegetable spring rolls|7.5
+s|Cheese nachos|7.5
+s|Beef chilli nachos|9.25
+m|Steak pie|17.95
+m|Roast chicken with skirlie|17.95
+m|Roast silverside of beef|17.95
+m|Lambs liver|18.25
+m|Macaroni cheese|15.25
+m|Battered haddock and chips|17.95
+m|Scampi and chips|17.95
+m|Lasagne|16.95
+m|Hake|19.95
+m|Duck breast|19.95
+m|Chicken katsu curry|17.95
+m|Steak stroganoff|19.95
+m|Chicken stroganoff|18.95
+m|Mushroom stroganoff|17.95
+m|Mongolian lamb rump|19.95
+m|Mongolian cauliflower|17.95
+m|Vegetable chilli con carne|16.95
+m|Prawn Marie Rose salad|18.25
+m|Chicken Caesar salad|18.25
+m|Black pudding salad|18.25
+m|Goat cheese salad|18.25
+m|Beef burger|15.95
+m|Chicken burger|15.95
+m|Sirloin steak|27.95
+m|Mixed grill|20.95
+m|Chicken fajitas|17.95
+m|Rump steak fajitas|18.95
+m|King prawn fajitas|18.95
+m|Vegetable fajitas|16.95
+d|Chunky chips|4.75
+d|French fries|4.25
+d|Truffle fries|5.5
+d|Garlic mozzarella bread|4.25
+d|Garlic bread|3.25
+d|Onion rings|3.5
+d|Coleslaw|2.95
+d|Side salad|3.5
+d|Baked beans|2.5
+p|Sticky toffee pudding|8.5
+p|Meringues|8.5
+p|Cheesecake|8.5
+p|Creme brulee|8.5
+p|Cookie dough skillet|8.5
+p|Snowball sundae|8.5
+p|Biscoff sundae|8.5
+p|Chocolate fondant|8.5
+p|Cheese and biscuits|8.5
+p|Affogato|5
+p|Ice cream scoop|2.95
+p|Sorbet scoop|2.95

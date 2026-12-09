@@ -1,0 +1,29 @@
+#url https://www.theeastendfox.com/mainmenu
+s|Basket of mixed rolls, grissini and garlic bread|8
+s|Singapore vegetable spring rolls|8
+s|Vegetarian soup of the day|7
+s|Tomato and mozzarella bruschetta|8
+s|Thai beef fillet and noodle salad|9
+s|Korean spiced prawn cocktail|9
+s|Chicken or mushroom pakora|8
+s|Smooth duck pate, toasted sourdough|8
+s|Haggis bon bons, whisky peppercorn sauce|8
+m|Grilled Scottish wagyu cheeseburger|19
+m|Crispy panko chicken burger|18
+m|Chicken or vegetable fajitas|18
+m|Classic fish and chips|18
+m|Curry of the day|18
+m|Chicken parmigiana with fries|19
+m|Steak pie|17
+m|Roast Shetland salmon fillet in filo pastry|17
+m|Penne carbonara with mushrooms|15
+m|Aged 250g Scottish sirloin steak|29
+d|Mini mac & cheese|4.75
+d|Tempura vegetables|4.75
+d|Onion rings|4.75
+p|Strawberry tart|8
+p|Red fruit Eton mess|8
+p|Sticky toffee pudding|8
+p|Trio of ice cream or sorbet|7
+p|Cheesecake of the day with sorbet|8
+p|Selection of European cheese|9

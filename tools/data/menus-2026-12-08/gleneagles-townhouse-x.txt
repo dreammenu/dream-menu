@@ -1,0 +1,30 @@
+#url https://gleneagles.com/townhouse/wp-content/uploads/sites/8/2026/11/A-La-Carte-Festive.-16.11.26-WEB.pdf
+s|Company Bakery sourdough, cultured butter|9
+s|Spiced haggis and onion fritters, raita|9
+s|Butterbean hummus, seeded crackers|8
+s|Native lobster and crayfish toast, Thermidor|14
+s|West coast scallops, artichoke, samphire|24
+s|Peterhead monkfish crudo, ginger, pear|21
+s|Gleneagles oak-smoked salmon, fennel, dill|21
+s|Jerusalem artichoke and potato soup|17
+s|Wild mushroom parfait, forest fruit|19
+s|Lanark blue and celeriac Waldorf, walnut|18
+s|Tweed Valley beef tartare, pickled onion|19
+s|Cured duck breast, quince, kohlrabi|19
+s|Heritage carrots, sea buckthorn, labneh|18
+m|Roast chicken, malted barley, savoy cabbage|36
+m|Lochmelfort trout, partan bree, chard, crab|36
+m|Halibut Cullen skink risotto, smoked haddock|38
+m|Sage dumplings, butternut squash, crowdie|26
+m|Shetland cod, leek and potato, tartare, caviar|36
+m|300g Tweed Valley sirloin steak, fries|55
+m|Harissa cauliflower, caper gremolata, spinach|26
+m|Grilled pork neck, black pudding, white beans|36
+m|Highland venison, skirlie, parsnip, bramble|40
+m|500g Tweed Valley Chateaubriand, fries (to share)|110
+d|Charlotte potatoes, Mull cheddar, pickles|8
+d|Fried Brussels sprouts, roast chicken cream|8
+d|Crisp bitter leaf salad, piccalilli|8
+d|Skin-on fries, garlic and herb salt|8
+d|Glazed carrots and parsnips, malt butter|8
+d|Mulled wine red cabbage|8

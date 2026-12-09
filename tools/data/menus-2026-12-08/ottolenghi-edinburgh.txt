@@ -1,0 +1,21 @@
+#url https://cdn.shopify.com/s/files/1/0557/6651/5815/files/A_la_carte_main_03.10.pdf?v=1791037216
+s|Starter selection: peperonata, miso butter bean mash, fasolakia beans, cucumber achar, burnt aubergine, green bean kraut, flatbread (per person)|15
+s|Wildfarmed flatbread, black garlic butter|4
+s|Company Bakery sourdough, whipped butter|
+m|Lamb chops, burnt butter|48
+m|Chicken skewers, toum|27
+m|Beef kofta, yoghurt sauce|25
+m|Grilled langoustines, fermented chilli butter|38
+m|Megrim sole, fenugreek butter|41
+m|Steamed mussels, chickpeas, dill|21
+m|Grilled oyster mushroom, shoyu|28
+m|Aubergine, dill, capers, tahini|25
+m|Shawarma cauliflower, fermented tomato|26
+m|Smoked haddock, potato fennel bake (claypot)|45
+m|Lamb and aubergine rice pie (claypot)|48
+m|Nduja butter cod, flamingo peas (claypot)|50
+m|Caramelised shallot lasagne (claypot)|42
+m|Mixed shellfish grill, butter beans (sharer)|110
+d|Roasted cabbage, chilli, garlic chips|6
+d|Potato wedges, herb salt, sour cream|6
+d|East Lothian mixed leaf salad|6

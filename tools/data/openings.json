@@ -20,7 +20,7 @@
   {
    "id": "price",
    "t": "The dream menu costs £68.70 where guests eat",
-   "s": "Against £41.67 for four median-priced courses on the same menus. Steak is most of the gap."
+   "s": "Against £40.95 for four median-priced courses on the same menus. Steak is most of the gap."
   },
   {
    "id": "trade",
@@ -40,8 +40,8 @@
  ],
  "dessert_tie": 34.5,
  "starter_tie": 49.8,
- "no_dessert": 75,
- "menus": 203,
+ "no_dessert": 84,
+ "menus": 236,
  "owners": [
   {
    "l": "Chips and fries",

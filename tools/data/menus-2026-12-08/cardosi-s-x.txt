@@ -1,0 +1,49 @@
+#url https://www.cardosisrestaurant.co.uk/wp-content/uploads/Cardosis-NEW-Dinner-A3-Jan-26-1.pdf
+s|Funghi Brindisi (mushrooms on toast)|
+s|Calabrian chicken wings|
+s|Cozze marinara (mussels)|
+s|Arancini Abruzzo (rice balls)|
+s|Bruschetta rustica (tomato)|
+s|Bruschetta Cardosi (ham, mozzarella)|
+s|Tuscan pate|
+s|Mozzarella sticks|
+s|Gamberoni Vesuvio (king prawns)|
+s|Minestrone soup|
+m|Salmone Salerno (salmon)|
+m|Pollo pepe (peppercorn chicken)|
+m|Pollo Toscano (pesto chicken)|
+m|Tuscan shin of beef|
+m|Pollo parmigiana (breaded chicken)|
+m|10oz sirloin steak|
+m|Salmon fillet, spinach, sundried tomato|
+m|Gamberoni Siciliana (prawn risotto)|
+m|Pizza Diavolo piccante (pepperoni, nduja)|
+m|Pizza Pollo Calabrese (chicken)|
+m|Pizza Quattro stagioni|
+m|Pizza Verdure miste (vegetable)|
+m|Pizza Roma (bacon, chicken)|
+m|Pizza Margherita|
+m|Pizza Pepperoni passione|
+m|Calzone piccante|
+m|Rigatoni pollo Alfredo|
+m|Rigatoni pomodoro|
+m|Lasagne tradizionale|
+m|Linguine vegetariana|
+m|Linguine Francesco (prawn, chorizo)|
+m|Fettuccine carbonara|
+m|Fettuccine Sinatra (sausage, peppers)|
+m|Rigatoni Maria (chicken, broccoli)|
+m|Rigatoni ragu (beef brisket)|
+m|Rigatoni Toscano (sausage, porcini)|
+d|Skinny fries|
+d|Garlic bread|
+d|Garlic bread with mozzarella|
+d|Focaccia rosmarino (rosemary bread)|
+d|Rocket and Parmesan salad|
+p|Budino di caramello (toffee pudding)|
+p|Gelato affogato|
+p|Gelato Scozia|
+p|Cheesecake of the day|
+p|Nutella brioche burger|
+p|Tiramisu|
+p|Sorbet Italiano (orange or lemon)|

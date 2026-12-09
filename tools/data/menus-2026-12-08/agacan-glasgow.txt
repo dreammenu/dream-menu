@@ -1,0 +1,32 @@
+#url https://agacan.has.restaurant/menu/
+s|Humus (hummus)|6
+s|Cacik (yoghurt, cucumber, garlic)|5
+s|Dolma (stuffed vine leaves)|5
+s|Imam bayildi (stuffed aubergine)|6
+s|Fasulye pilaki (bean salad)|5
+s|Kizartma (fried vegetables)|6.5
+s|Tomato salad|5.5
+s|Cheese salad|7.5
+s|Coban salad (shepherd's salad)|4.5
+s|Meze platter|20
+m|Doner kebab|19
+m|Sis kofte (minced lamb skewer)|19.5
+m|Sis kebab (lamb)|23.5
+m|Pirzola (lamb cutlets)|23.5
+m|Pilic kebab (grilled chicken)|21
+m|Agacan special (chicken skewer)|22.5
+m|Karisik (mixed kebab)|23.5
+m|Iskender (kebab with yoghurt and butter)|23.5
+m|Kulbasti (lamb fillet)|25
+m|Half doner half pilic|20.5
+m|Half doner half sis kofte|20.5
+m|Half doner half sis|21
+m|Halep kebab|22
+m|Adana kebab|22
+m|Urfa kebab|22
+m|Yoghurtlu kebab|22
+m|Pilic special (chicken, yoghurt, chilli butter)|22
+d|Rice|4.5
+d|Pitta bread|0.7
+d|Olives|2.5
+p|Baklava|7

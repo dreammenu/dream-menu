@@ -1,0 +1,24 @@
+#url https://www.caravanshopglasgow.co.uk/s/The-Caravan-Shop-Menu_October2026.pdf
+s|Gordal olives|4
+s|Mixed smoked nuts|4
+s|Cantabrian anchovy gilda|3
+s|Oysters (3)|9
+s|Ham hough and trotter croquette|4
+s|Soup of the day|5
+s|Five cheese toastie|5
+s|Korean fried cauliflower|9
+s|Fried olives|9
+s|Isle of Wight tomatoes|10
+s|Smoked taramasalata|10
+s|Whipped feta|11
+s|BBQ leek|12
+s|Crispy lamb shoulder|12
+s|Home smoked salmon pate|12
+s|Beef tartare|14
+s|Charcuterie selection|15
+s|Tempura king prawns|16
+d|Company Bakery baguette|4
+d|Fries|5
+p|Cheese board (three cheeses)|13
+p|Soft serve ice cream|5
+p|Soft serve ice cream affogato|5

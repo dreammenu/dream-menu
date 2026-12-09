@@ -1,0 +1,50 @@
+#url https://donpadrino.co.uk/images/document/24849371/DonPadrinoFullMenuApril2026-SOSxMneZyGeOdapT2KmX2A.pdf
+s|Pane e burro (bread and butter)|3.5
+s|Gamberoni (garlic chilli prawns)|8.5
+s|Crispy olives, garlic aioli|4.5
+s|Bruschetta al pomodoro (tomato)|7
+s|Affettato misto (cured meats)|12.95
+s|Carne cruda (beef tartare)|9.25
+s|Haggis arancini|7.5
+s|Soup of the day|7.5
+s|Burrata caprese|8.95
+s|Fried chilli honey halloumi|8
+s|Crispy calamari|8
+s|Fresh oysters (each)|2.5
+s|Mussels, garlic white wine cream|9.25
+m|Tagliatelle carbonara|20.95
+m|Rigatoni ragu (slow-cooked red wine ragu)|22.95
+m|Rigatoni alla Norma (aubergine)|19.95
+m|Rigatoni alla Toscana (chicken, pancetta)|21.95
+m|Special ravioli (weekly)|23.95
+m|Lasagne della casa|23.95
+m|Langoustines alla busara (white wine tomato)|28
+m|Mussels with fries (main)|17.5
+m|Chicken supreme|22
+m|10oz flat iron steak|32
+m|8oz ribeye steak|35
+m|8oz fillet steak|38
+m|Chateaubriand for two|70
+m|T-bone for two|75
+m|Tomahawk for three|120
+m|Rack of lamb for two|75
+m|Don's mixed grill for two|130
+m|Lobster, half or whole|
+m|Scallops in the shell|
+d|Fries|4.5
+d|Dauphinoise potatoes|4.5
+d|Roasted new potatoes|4.5
+d|Truffle mac and cheese|
+d|Confit garlic broccoli|
+d|Honey thyme roasted carrots|
+d|Zucchini fries, tzatziki|
+d|Roasted bone marrow|
+d|Onion rings|
+d|Garlic focaccia|
+d|House salad|
+d|Creamy mash|
+p|Sticky toffee pudding|
+p|Tiramisu|
+p|Chocolate tart, cherry, coconut ice cream|
+p|Creme brulee|
+p|Ice cream selection|

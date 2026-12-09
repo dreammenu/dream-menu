@@ -1,0 +1,37 @@
+#url https://beirutstarglasgow.co.uk/
+s|Hummus (chickpea puree)|7.25
+s|Hummus Beiruti (with parsley, garlic, chilli)|7.75
+s|Hummus with pesto|
+s|Hummus with beetroot|
+s|Mutabbal (smoked aubergine, tahini)|
+s|Tabbouleh (parsley and bulgur salad)|8
+s|Warak enab (stuffed vine leaves)|
+s|Fattoush (mixed salad with toasted bread)|
+s|Batinjan bi laban (fried aubergine, garlic yoghurt)|
+s|Grilled aubergine salad, pomegranate sauce|
+s|Tomato salad with walnuts|
+s|Labneh (strained yoghurt with mint)|
+s|Kibbeh (bulgur and minced lamb, pine nuts)|
+s|Chicken wings in garlic sauce|
+s|Soujouk (Armenian lamb sausages)|
+s|Batata harra (spicy potatoes, garlic, peppers)|
+s|Grilled halloumi|
+s|Fatayer (spinach pastry)|
+s|Sambousek (fried lamb pastry)|
+s|Falafel with tahini|7
+m|Chicken shawarma, rice or chips, salad|14
+m|Lamb mashwi (lamb skewers)|
+m|Kafta (minced lamb skewers)|
+m|Shish tawouk (chicken skewers)|
+m|Mixed grill for two|
+m|Kharouf mahshi (stuffed lamb with rice)|
+m|Sabanekh bi lahm (spinach with lamb and rice)|
+m|Musakaa (baked aubergine, tomatoes, peppers)|
+m|Mujaddara (lentils, rice, onions)|
+d|Spicy rice with raisins|
+d|Chips|
+d|Basmati rice|
+d|Lebanese bread|
+d|Cucumber yoghurt salad|
+p|Muhallabia (milk pudding)|
+p|Ghazl banat (Lebanese candy floss) with ice cream|

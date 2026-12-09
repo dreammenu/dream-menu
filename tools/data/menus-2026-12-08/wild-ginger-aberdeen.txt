@@ -1,0 +1,124 @@
+#url http://www.wildgingeronline.co.uk/Menu/Menu.pdf
+s|Popadum|1.25
+s|Aloo brie (potato and brie)|6.5
+s|Veg Manchurian ball|6.5
+s|Tangra chilli paneer|6.95
+s|Onion bhaji|5.95
+s|Bharpur samosa (vegetable samosa)|6.5
+s|Chilli broccoli|6.5
+s|Vegetable pakora|5.95
+s|Chilli gobi (cauliflower)|6.5
+s|Gobi Manchurian (cauliflower)|6.5
+s|Honey potato tillwala (sesame potato)|6.5
+s|Mixed pakora|6.95
+s|Chicken pakora|6.95
+s|Congee crispy chicken|6.95
+s|Wings of fire (chicken wings)|6.95
+s|Honey murgh tillwala (sesame honey chicken)|6.95
+s|Tangra style chilli chicken|6.95
+s|Crispy chilli prawn|7.95
+s|Chicken tikka|7.25
+s|Lamb tikka|7.95
+s|Salmon tikka|8.95
+s|Mixed kebab|7.95
+m|Paneer tikka (saunfiani)|12.95
+m|Tandoori malai broccoli|11.95
+m|Murgh Peshawari tikka (chicken tikka)|13.5
+m|Chicken shish touk|14.5
+m|Lamb shish touk|15.5
+m|Murgh kali mirch kebab (black pepper chicken)|14.5
+m|Bhatti ka murgh (tandoori chicken)|14.5
+m|Kashmiri lamb tikka|15.5
+m|Seekh kebab (lamb)|14.5
+m|Burrah kebab (lamb)|15.95
+m|Sunhera jhinga (tandoori king prawns)|19.95
+m|Dill salmon tikka|19.5
+m|Tandoori monkfish tikka|19.5
+m|Tandoori mixed grill|20.95
+m|Mixed tashtari platter for two|13.95
+m|Seafood tashtari platter for two|15.95
+m|Akbari murgh (chicken)|16.95
+m|Duck chettinad|16.95
+m|Duck lababdar|16.95
+m|Kathmandu lamb special|16.95
+m|Chicken lababdar|16.95
+m|Hari mirchi bhoona (green chilli)|16.95
+m|Aatish e chaap (lamb chops)|16.95
+m|Malabar sea bass curry|16.95
+m|Grilled salmon claypot|17.95
+m|Monkfish claypot|18.95
+m|Malai king prawn curry|18.95
+m|Bengali jhinga jhol (prawn curry)|18.95
+m|Venison chettinad|17.95
+m|Venison madras|17.95
+m|Chicken tikka masala|13.95
+m|Chicken korma|13.95
+m|Chicken jalfrezi|13.95
+m|Ceylon garlic chilli chicken|13.95
+m|Chicken bhoona|13.95
+m|Chicken sagwalla (spinach)|13.95
+m|Chicken patiala|13.95
+m|Chicken madras|13.95
+m|Chicken pasanda|13.95
+m|Chicken rogan josh|13.95
+m|Chicken do-piaza|13.95
+m|Chicken dhansak|13.95
+m|Chicken kadai|13.95
+m|Chicken balti|13.95
+m|Mixed balti special|15.95
+m|Chicken vindaloo|13.95
+m|Chicken Iranian chasni|13.95
+m|Chicken chettinad|13.95
+m|Chicken joypuri|13.95
+m|Butter chicken|14.95
+m|Sizzling masala|14.95
+m|Goan tarkari curry|14.95
+m|King prawn garlic chilli|18.95
+m|Tandoori garlic chilli chicken|14.95
+m|Jaflongi satkora (citrus curry)|14.95
+m|Chicken 65|13.95
+m|Clay pot curry|14.95
+m|Bengal exotica|14.95
+m|Saag bhaji|10.95
+m|Bhindi bhaji (okra)|10.95
+m|Tadka dal|10.95
+m|Dal palak (lentils and spinach)|10.95
+m|Rajma (kidney bean curry)|10.95
+m|Mushroom bhaji|10.95
+m|Paneer makhani|10.95
+m|Mattar paneer (peas and paneer)|10.95
+m|Kadai vegetables|10.95
+m|Channa masala (chickpeas)|10.95
+m|Bombay potatoes|10.95
+m|Aloo gobi|10.95
+m|Vegetable biryani|10.95
+m|Paneer biryani|10.95
+m|Chicken biryani|13.95
+m|Lamb biryani|14.95
+m|King prawn biryani|16.95
+m|Mixed tikka biryani|17.95
+d|Plain rice|4.5
+d|Pilau rice|5.5
+d|Mushroom rice|5.7
+d|Lemon rice|5.7
+d|Keema rice|5.7
+d|Egg fried rice|5.7
+d|Garlic fried rice|5.7
+d|Plain naan|4.7
+d|Garlic naan|5.7
+d|Cheese naan|5.7
+d|Peshwari naan|5.7
+d|Keema naan|5.7
+d|Lachha paratha|5.7
+d|Tandoori roti|4.7
+d|Chapati|2.2
+d|Chips|2.95
+d|Masala chips|2.95
+d|Cucumber raita|1.95
+p|Gajar halwa (carrot pudding)|6.5
+p|Gulab jamun|6.5
+p|Mango kulfi|6.5
+p|Pistachio kulfi|6.5
+p|Chocolate mousse|6.5
+p|Ice cream|6.5
+p|Coconut ripieno|6.5

@@ -1,0 +1,16 @@
+#url https://thekeelsonleith.com/wp-content/uploads/2026/09/keelson-food-menu-september-26.pdf
+s|Carlingford oysters, hot sauce & mignonette|4
+s|Ham hock croquette, mustard|10
+s|Mackerel slider, green tomato relish|12
+s|Tempura broccoli & blue cheese dressing|8
+s|Chicken liver parfait & prune pickle|11
+m|Young leeks, romesco sauce|14
+m|Square sausage, fried egg & shoestring fries|15
+m|Lamb belly, yogurt & goat horn peppers|17
+m|Rotisserie herb-fed chicken (half)|25
+d|House salad|8
+d|Roast ratte potatoes|8
+d|Cauliflower cheese|9
+p|Chocolate ice cream|6
+p|Vanilla panna cotta & Victoria plums|10
+p|Sticky toffee pudding & brown butter ice cream|10

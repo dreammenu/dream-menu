@@ -1,0 +1,28 @@
+#url https://applecrossinn.co.uk/wp-content/uploads/2026/05/Menu-2026-1.pdf
+s|Homemade soup of the day|
+s|Applecross Bay prawns (langoustines) in garlic butter|
+s|Half dozen Highland oysters|
+s|Local smoked salmon|
+s|Crab & mango|
+s|Hand dived king scallops|
+s|Tomato, mozzarella & rocket salad|
+s|Haggis flambeed in Drambuie|
+m|Haddock in Applecross beer batter, chips|
+m|Monkfish in beer batter or pan roasted|
+m|Applecross Bay prawns (langoustines), salad & bread|
+m|Hand dived king scallops, haggis crumb, new potatoes|
+m|Local dressed crab salad|
+m|10oz Scottish sirloin steak|
+m|6oz Scottish beef burger|
+m|Chicken Caesar salad|
+m|Bean & beetroot burger (vegan)|
+m|Red pesto linguine|
+m|Highland venison salami ciabatta|
+m|Seafood ciabatta|
+m|Haggis & cheese melt|
+p|Scottish raspberry cranachan|
+p|Crumble of the day|
+p|Lemon tart|
+p|Sticky toffee pudding|
+p|Scottish cheese board|
+p|Applecross ices|

@@ -1,0 +1,29 @@
+#url https://whitehorseoysterbar.co.uk/storage/2025/05/Main-Menu-May-25-web.pdf
+s|Carlingford oyster (each)|3.5
+s|Lindisfarne oyster (each)|3.5
+s|Caledonian oyster (each)|3.5
+s|Charred sourdough, seaweed butter, smoked garlic|6
+s|Padron peppers, smoked salt, sherry caramel|5.5
+s|Crab straw fries, brown crab mayo|11.5
+s|Crab scotch egg, pickled samphire, wasabi mayo|13
+s|Buttermilk cod, smoked mussels, caviar|13.5
+s|Prawn and lobster toast, yuzu, green apple|14.5
+s|Charred octopus, padron peppers, romesco|14.5
+s|Hake ceviche, coconut, chilli, kaffir lime|13.5
+s|Sesame tuna|13.5
+s|Buffalo mozzarella and tomato|11.5
+s|Hand dived scallops|19.5
+s|Monkfish satay, toasted peanuts|13.5
+s|Beef and oysters|18.5
+s|Salmon tartare, pickled daikon, beetroot, avocado|14.5
+s|Mussels and clams, smoked garlic and sauvignon broth|13.5
+s|Tempura salt and pepper prawns|14.5
+s|Tempura oysters|16.5
+s|Tempura lobster|21.5
+m|Hot seafood platter (whole lobster, scallops, razor clams, mussels)|110
+m|House seafood platter (whole lobster, salmon, crab, oysters)|110
+d|Heritage tomato salad, pink pickled onion|6.5
+d|Straw fries, smoked salt, vinegar|5
+d|Tenderstem broccoli, chilli, garlic|6.5
+d|Seaweed slaw, toasted peanuts|6
+d|Hasselback potatoes, curried mayo|5.5

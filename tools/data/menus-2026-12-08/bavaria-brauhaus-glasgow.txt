@@ -1,0 +1,37 @@
+#url https://06f76735-833d-48a6-9b4a-94dc17702db3.filesusr.com/ugd/d70cfc_d8f9262c88634e4ea570d0b3ed6d638d.pdf
+s|Halloumi sticks|4.95
+s|Soup of the day|4.95
+s|Marktchampignons (garlic mushrooms)|5.95
+s|Glazed pork ribs|6.75
+s|Chicken wings|6.5
+s|Garlic, herb & cheese flatbread|6
+s|Taste of Bavaria platter|16.95
+s|Black Forest platter|16.95
+s|Haus breads & spreads|10.5
+s|Wurst platter (sausage)|16.95
+m|Classic bratwurst, sauerkraut, pretzel sub|8.95
+m|Classic currywurst, pretzel sub|8.95
+m|Battered bratwurst & chips|12.95
+m|Currywurst main, red cabbage, chips|12.95
+m|Flammkuchen wurst (flatbread)|9.5
+m|Flammkuchen wild mushroom|8.95
+m|Flammkuchen tomato & chilli|8.95
+m|Flammkuchen Black Forest ham|9.5
+m|Burger|12.5
+m|Rack of ribs|16.95
+m|Fish & chips|12.95
+m|Schweinshaxe (pork knuckle)|16.95
+m|Jagerschnitzel (mushroom sauce schnitzel)|15.95
+m|Hendl schnitzel (chicken)|14.95
+m|Kasespatzle (cheese noodles)|9.95
+m|10oz ribeye steak|24.95
+d|Bier battered onion rings|3.5
+d|Salted pretzel with obatzda|3.95
+d|Herb salted chips|3.5
+d|Sweet potato fries|3.75
+d|Jalapeno cheese fries|5.25
+d|Truffle and Gruyere fries|4.75
+d|Haus salad|4
+d|Warm potato salad|4
+p|Apple strudel|6.95
+p|Brauhaus sundae|5.95

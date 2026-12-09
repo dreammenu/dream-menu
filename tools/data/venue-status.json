@@ -1,21 +1,21 @@
 {
-"extract": "2026-12-08",
-"built": "2026-12-08",
+"extract": "2026-12-09",
+"built": "2026-12-09",
 "source": "Food Standards Agency, Food Hygiene Information Scheme open data (Open Government Licence v3.0)",
 "n_scot": 1386,
 "n_exact": 850,
 "n_listed": 803,
 "n_new": 28,
 "n_check": 149,
-"ir_named": 11.4,
+"ir_named": 11.5,
 "ir_all": 9.1,
 "lic": {
 "n": 1306,
 "matched": 173,
 "latest": "2026-05-27"
 },
-"n_rated": 747,
-"n_pool": 13122,
+"n_rated": 748,
+"n_pool": 13120,
 "v": {
 "crabshakk-finnieston-x": {
 "s": "listed",
@@ -431,8 +431,8 @@
 },
 "brett-x": {
 "s": "listed",
-"r": "Improvement Required",
-"d": "2026-11-04",
+"r": "Pass",
+"d": "2026-12-03",
 "t": "Restaurant/Cafe/Canteen",
 "f": "1231179",
 "q": "postcode",
@@ -2180,6 +2180,13 @@
 },
 "halloumi-glasgow-x": {
 "s": "listed",
+"r": "Improvement Required",
+"d": "2026-11-16",
+"t": "Restaurant/Cafe/Canteen",
+"f": "2022771",
+"q": "postcode",
+"c": 1.0,
+"rn": "Halloumi",
 "lic": {
 "no": "GC1943",
 "cap": 95,
@@ -4253,8 +4260,8 @@
 },
 "bar-napoli-edinburgh": {
 "s": "listed",
-"r": "Pass",
-"d": "2023-06-14",
+"r": "Improvement Required",
+"d": "2026-11-10",
 "t": "Restaurant/Cafe/Canteen",
 "f": "927558",
 "q": "postcode",
@@ -5609,7 +5616,7 @@
 "little-curry-house-x": {
 "s": "listed",
 "r": "Pass",
-"d": "2022-03-03",
+"d": "2026-12-03",
 "t": "Restaurant/Cafe/Canteen",
 "f": "629290",
 "q": "postcode",
@@ -7493,7 +7500,7 @@
 "111-by-modou-x": {
 "s": "listed",
 "r": "Pass",
-"d": "2025-08-11",
+"d": "2026-12-03",
 "t": "Restaurant/Cafe/Canteen",
 "f": "1521981",
 "q": "postcode",
@@ -9702,6 +9709,26 @@
 },
 "leads": [
 {
+"n": "Adrians Bar",
+"t": "Restaurant or café",
+"a": "441 Victoria Road, Glasgow",
+"pc": "G42 8RW",
+"mk": "Glasgow",
+"d": "2026-12-04",
+"f": "2022774",
+"dm": false
+},
+{
+"n": "Next Door",
+"t": "Restaurant or café",
+"a": "741 Pollokshaws Road, Glasgow",
+"pc": "G41 2AA",
+"mk": "Glasgow",
+"d": "2026-12-04",
+"f": "2022773",
+"dm": false
+},
+{
 "n": "Kumoe",
 "t": "Restaurant or café",
 "a": "176 Hope Street, Glasgow",
@@ -11689,16 +11716,6 @@
 "mk": "Edinburgh",
 "d": "2026-06-24",
 "f": "1962691",
-"dm": false
-},
-{
-"n": "Wheat Bakery and Kitchen",
-"t": "Restaurant or café",
-"a": "188 London Road, Glasgow",
-"pc": "G40 1PB",
-"mk": "Glasgow",
-"d": "2026-06-23",
-"f": "1962149",
 "dm": false
 },
 {

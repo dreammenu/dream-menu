@@ -19,7 +19,7 @@
     kitchen: { label: 'Venue interviews', size: '64 venues', from: '2025-09-03', to: '2026-07-31', updated: '2026-10-21', checked: '2026-11-11' },
     research: { label: 'Published research reviewed', size: '29 ideas scored', updated: '2026-12-08' },
     toolkit: { label: 'Operator toolkit', size: 'Benchmarks from the operator survey and interviews', to: '2026-10-09', updated: '2026-10-26' },
-    analysis: { label: 'Dream Menu analysis', size: 'Built from interviews and venues', to: '2026-12-06', updated: '2026-12-08' }
+    analysis: { label: 'Dream Menu analysis', size: 'Built from interviews and venues', to: '2026-12-06', updated: '2026-12-09' }
   };
   var M = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
   function fmt(d) { if (!d) return ''; var p = d.split('-'); return (+p[2]) + ' ' + M[+p[1] - 1] + ' ' + p[0]; }

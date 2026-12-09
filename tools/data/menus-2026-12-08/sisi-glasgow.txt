@@ -1,0 +1,28 @@
+#url https://www.sisirooftop.com/gb/menu
+s|Pimientos de Padron (padron peppers)|8
+s|Guacamole, corn totopos|8
+s|Frijol negro (black bean dip)|8
+s|Ensalada de papa (potato salad)|10
+s|Pollo frito (fried chicken)|10
+s|Tequenos (cheese sticks)|12
+s|Tostadas de betabel (beetroot tostadas)|9
+s|Ostra Cumbrae (Cumbrae oyster)|4.5
+s|Elote y pepino (corn and cucumber)|10
+s|Ceviche de lubina (sea bass ceviche)|13
+s|Filete tartaro (steak tartare tostada)|15
+s|Camarones (prawns)|19
+s|Pulpo (octopus)|19
+s|Lengua de res (beef tongue)|25
+s|Hongo al pastor (oyster mushroom al pastor)|19
+m|Cezar (Caesar salad)|26
+m|Half pollo a la brasa (roast chicken)|26
+m|Steak asado|
+m|Costillas de cerdo (pork ribs)|26
+m|Catch of the day a la plancha|
+d|Papa dorada (crispy potatoes)|8
+d|Tortilla caliente 4pcs|5
+d|Corn totopos|3
+d|Ensalada (side salad)|6
+p|Tarta de queso (cheesecake)|8
+p|Churros|6
+p|Crema de chocolate negro y espresso (dark chocolate cream)|7

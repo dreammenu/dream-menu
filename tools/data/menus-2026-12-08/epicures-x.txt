@@ -1,0 +1,52 @@
+#url https://www.epicures.co.uk/s/Epicures-Main-Menu-25th-Nov-2026.pdf
+s|Marinated steak tacos (2)|14.5
+s|Cajun chicken tacos (2)|12.5
+s|Chicken tenders|9.5
+s|Chargrilled chicken or prawn skewer|9.5
+s|Assorted steamed dumplings (6)|12.5
+s|Dynamite shrimp|11.5
+s|King prawn tacos (2)|14.5
+s|Stornoway scallops (3)|12.5
+s|Hummus & olives|8.5
+s|Crispy salt and chilli tofu|9.5
+s|Spinach and artichoke dip|8.5
+s|Goats cheese & caramelised onion tart|9.5
+s|Cheese croquettes (5)|9.5
+s|Baked Camembert|10.5
+s|Halloumi tacos (2)|10.5
+s|Soup of the day or French onion soup|7.5
+s|Gordal olives|5
+s|Corn ribs|10.5
+s|Crispy hispi cabbage|9.5
+s|Burrata|12.5
+m|Fried chicken & champagne|20
+m|Scottish steak pie|22.5
+m|Buttermilk fried chicken sandwich|18.5
+m|Fishcake|19.5
+m|Moules frites|19.5
+m|Pan seared halibut|24.5
+m|Wild mushroom & haggis Wellington|21.5
+m|Lamb shank|23.5
+m|Roast striploin of beef|24.5
+m|Chicken Caesar salad|19.5
+m|Beetroot & apple salad|12.5
+m|Greek salad|14.5
+m|Steak frites|24.5
+m|Fillet steak frites 6oz|29.5
+m|6oz British beef burger|18.5
+m|Smash burger|14.5
+m|Spicy bean burger|18.5
+m|Free range corn fed half chicken|24.5
+m|Chicken or prawn skewers (2)|19.5
+d|Sourdough|5
+d|Skinny or chunky fries|5.5
+d|Chopped house salad|5.5
+d|Creamed spinach|5.5
+d|Onion rings|5.5
+d|Cauliflower & broccoli cheese|5.5
+p|Creme brulee|8.5
+p|Chocolate & salt caramel delice|8.5
+p|Sticky toffee pudding|8.5
+p|Apple strudel|8.5
+p|Cranachan cheesecake|8.5
+p|Sharing cheese selection|14.5

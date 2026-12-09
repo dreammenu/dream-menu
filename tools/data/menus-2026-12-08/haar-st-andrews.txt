@@ -1,0 +1,30 @@
+#url https://www.haarrestaurant.com/menu
+s|Edamame beans|
+s|Rice crackers and nam jim gai|
+s|Wakame salad|
+s|Scottish oysters|
+s|Tuna nigiri or sashimi|
+s|Scallop nigiri or sashimi|
+s|Clams nam jim|
+s|BBQ hand-dived scallop|
+s|A5 seared wagyu|
+s|Tamarind pork belly|
+s|King prawn tempura|
+s|Spicy mango salad|
+s|Duck bao|
+s|Miso and kombu soup|
+s|Leek satay|
+s|House dumplings|
+s|Chicken yakitori|
+s|Crispy enoki mushroom|
+m|Half roast sharing duck|
+m|Miso and lime glazed cod|
+m|Smoked lobster|
+m|Korean fried baby chicken|
+m|Oban trout|
+m|Sticky aubergine|
+m|8oz sirloin, konro BBQ|
+d|Duck fat crispy potatoes|
+d|Fried seasonal greens|
+d|Asian herb salad|
+d|Kombu mushrooms, rice and butter|

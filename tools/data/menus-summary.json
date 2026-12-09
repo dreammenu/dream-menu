@@ -1,20 +1,27 @@
 {
- "n": 158,
- "dishes": 5786,
- "gaps": 20,
+ "n": 190,
+ "dishes": 6977,
+ "gaps": 21,
  "top_gap": {
   "l": "Tiramisu",
   "c": "Dessert",
   "d": 12.0,
-  "m": 12.4
+  "m": 14.0
  },
  "main": 16.95,
- "no_dessert": 61,
+ "no_dessert": 69,
  "cities": {
-  "Glasgow": 111,
-  "Edinburgh": 44,
-  "Auchterarder": 1,
-  "Aberdeen": 1,
-  "Dumfries": 1
+  "Glasgow": 121,
+  "Edinburgh": 51,
+  "Auchterarder": 2,
+  "Aberdeen": 5,
+  "Dumfries": 1,
+  "Dundee": 4,
+  "Portree": 1,
+  "Pitlochry": 1,
+  "Ardrishaig": 1,
+  "St Andrews": 1,
+  "Ayr": 1,
+  "Bankfoot": 1
  }
 }

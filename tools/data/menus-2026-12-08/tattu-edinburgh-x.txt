@@ -1,0 +1,47 @@
+#url https://tattu.co.uk/wp-content/uploads/2026/07/ALC_EDI_ONLINE-XMAS.pdf
+s|Salted edamame|5.9
+s|Szechuan edamame|5.9
+s|Prawn and sesame crackers|5.9
+s|Crispy squid|13.5
+s|Crispy pork belly|15.5
+s|Spicy sesame tuna tartare|17
+s|Torched salmon tataki|16
+s|Glazed beef short rib|21.5
+s|Szechuan rock shrimp|15
+s|Sesame salad|10
+s|Red lantern soft-shell crab|19
+s|Seven spiced seared tuna|16
+s|Salt and pepper tofu|13
+s|Wild mushroom truffle spring rolls|12
+s|Aromatic duck spring rolls|12.5
+s|Pan seared pork dumpling|13.5
+s|Surf and turf shumai|14
+s|Lobster and prawn toast|14
+s|Wagyu beef gyoza|14.5
+m|Wok fired angry bird (chilli chicken)|24.5
+m|Chinese BBQ chicken|26
+m|Honey glazed char siu pork|28
+m|Red pepper lamb cutlets|36
+m|Grass-fed ribeye|32
+m|Black pepper beef fillet|34
+m|Caramel soy aged beef fillet|38.5
+m|Salt grilled Japanese black wagyu 120g|60
+m|White miso salmon|29
+m|Kung po king prawns|32
+m|Steamed whole sea bass|39
+m|Shanghai black cod|39
+m|Drunken lobster|45
+m|Wok fired mock chicken|22
+m|Kung po tofu|21
+d|Spicy egg noodles|13
+d|Shredded duck fried rice|15
+d|Vegetable fried rice|12
+d|Steamed jasmine rice|7
+d|Black bean hispi cabbage|15
+d|Tenderstem broccoli|10
+d|Chinese green beans|10
+p|Yuzu lemon drop|12
+p|Asian pear sticky toffee pudding|12
+p|Winter cherry blossom|12.5
+p|Imperial Palace|13.5
+p|Fortune cookie (serves 2)|16

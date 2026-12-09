@@ -1,0 +1,35 @@
+#url https://tayvallichinn.com/images/Tayvallichmenudraft5.pdf
+s|Seafood soup|7
+s|Soup of the day|6
+s|Moules mariniere (mussels, white wine, cream)|8.5
+s|Tempura king prawns, pico de gallo|8.5
+s|Smoked mackerel pate, oatcakes|8.5
+s|House smoked chicken taco|8.5
+s|Deluxe macaroni cheese|8
+s|Thai fish cakes|8.5
+s|Butternut squash and beetroot risotto balls|8
+s|Mushroom taco|8.5
+m|Pan roasted coley fillet|19.5
+m|Moules mariniere main|15
+m|10oz Scottish ribeye steak|26
+m|Smoked haddock fillet|18.5
+m|Chicken Caesar salad|13
+m|Mushroom taco main|16
+m|Smoked chicken taco main|17
+m|Macaroni cheese main|12
+m|Fish and chips|14
+m|Open prawn sandwich|12
+m|Curry of the day|13
+m|Beef or chicken fillet burger|12
+m|Fish burger|12
+d|Rustic skin-on chips|3.7
+d|Mixed leaf salad|3.2
+d|Seasonal vegetables|3.2
+d|Onion rings|3.2
+d|Bread and butter|2.4
+d|Garlic bread|3.2
+p|Banoffee pie|6.5
+p|Warm chocolate brownie|6.5
+p|Cheesecake of the day|6.5
+p|Ice cream, one scoop|2
+p|Lemon sorbet|4

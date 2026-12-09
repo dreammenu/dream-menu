@@ -1,0 +1,8 @@
+#url https://www.bonnars.co.uk/menu
+d|Homemade bread with cultured butter|5.5
+s|Gordal olives|6
+s|Roast balsamic red onion tart, goat's cheese ice cream, beetroot caramel|10
+s|Salt and chilli king prawns, Bloody Mary salad|12
+s|House smoked duck breast, candied walnuts, chicory|12
+s|Arbroath smokie kedgeree, curried mayo, quail egg|12
+s|Pan fried Scottish scallops, Brussels sprout slaw, pancetta|16

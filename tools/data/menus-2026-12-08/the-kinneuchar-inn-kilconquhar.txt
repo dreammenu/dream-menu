@@ -1,0 +1,16 @@
+#url https://kinneucharinn.com/menu
+s|House sourdough bread and cultured butter|4
+s|Gordal olives|5.5
+s|Salted Marcona almonds|5.5
+s|Fried olives, Italian sausage and Parmesan|9
+s|Isle of Mull oysters, shallot vinegar (each)|4.5
+s|Camone tomato tonnata, Tropea onion, monk's beard, pangrattato|14
+s|Goats curd, Jerusalem artichoke, Tropea onion and mint flatbread|13.5
+s|East Neuk radicchio, Cara Cara orange, Shropshire Blue, walnuts|13.5
+s|Pittenweem surf clams, coco beans, smoked bacon and cider|17.5
+s|Rolled Tamworth ham, beetroot, watercress, soft boiled egg|13
+m|Pearl barley risotto, cavolo nero, chanterelles, ricotta salata|23.5
+m|Day boat brill, young leeks, chickpeas, romesco sauce|36.5
+m|Hare ragu, pappardelle, pecorino|26
+p|Cheese: Cornish Kern, Rachel, rye crackers|15
+p|Madeleines (half dozen, baked to order)|8.5

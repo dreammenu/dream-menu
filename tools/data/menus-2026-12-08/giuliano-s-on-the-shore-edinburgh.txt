@@ -1,0 +1,83 @@
+#url https://www.giulianos.co.uk/menus/giulianos_menu_.pdf
+s|Garlic bread|4.1
+s|Bruschetta|5.1
+s|Garlic bread & cheese|5.1
+s|Focaccia (for sharing)|7.1
+s|Focaccia rucola e parmigiano|8.6
+s|Marinated olives|4.2
+s|Antipasto Italiano|11.5
+s|Prosciutto e melone|9.7
+s|Gamberetti Maria Rosa (prawn cocktail)|10.5
+s|Caprese|9.3
+s|Avocado tre colori|9.1
+s|Salmone affumicato (smoked salmon)|10.5
+s|Pate della casa|9.1
+s|Arancini|8.5
+s|Melanzane alla parmigiana|9.2
+s|Calamari fritti|10.3
+s|Cozze alla marinara (mussels)|9.6
+s|Gamberoni Calabrese (king prawns)|11.1
+s|Fritto misto|10.5
+s|Trippa Marchigiana (tripe)|9.1
+s|Porchetta|9.9
+s|Minestrone|6.1
+m|Taglierini bolognese|13.5
+m|Spaghetti polpette pizzaiola (meatballs)|13.9
+m|Spaghetti carbonara|14.1
+m|Spaghetti Sofia Loren|13.9
+m|Penne vegetariana|12.65
+m|Penne pollo funghi crema|14.5
+m|Penne Norcina (sausage)|14.5
+m|Penne picante|11.8
+m|Taglierini della casa|15.1
+m|Gnocchi formaggio|13.2
+m|Risotto Giuliano's|16.5
+m|Seafood risotto or spaghetti|16.5
+m|Tortellini alla genovese|15.4
+m|Agnolotti ai porcini|15.4
+m|Agnolotti spinaci e ricotta|15.4
+m|Panzerotti lobster|16.5
+m|Traditional lasagne|13.5
+m|Pizza Margherita|11.2
+m|Pizza Boscaiola|14.5
+m|Pizza Caprino (goats cheese)|14.75
+m|Pizza Meat Feast|15.4
+m|Pizza Nduja|14.7
+m|Pizza Capricciosa|13.9
+m|Pizza Salsiccia|14.5
+m|Pizza Rucola e Parma|15.75
+m|Calzone|15.6
+m|Bistecca alla griglia (sirloin)|24.5
+m|Rib-eye steak|28.5
+m|Filetto alla griglia (fillet steak)|30.5
+m|Ham shank|18.5
+m|Costoletta di vitello (veal chop)|21.5
+m|Pollo funghi crema (chicken)|18.2
+m|Pollo diavola|18.2
+m|Pollo Milanese|18.2
+m|Salsiccia alla griglia (sausage)|13.8
+m|Seabass|20.25
+m|Classic fish & chips|16.6
+m|Salmone ai porri (salmon, leeks)|18.9
+m|Pollo Caesar salad|17.1
+m|Goats cheese salad|13.5
+d|French fries|4.6
+d|Sweet potato fries|6.2
+d|Caesar salad|7.1
+d|Panzanella salad|7.1
+d|Rocket salad|6.7
+d|Seasonal mixed salad|5.5
+p|Gelati assortiti|6
+p|Lemon sorbet|5.1
+p|Banana split|6.3
+p|Tiramisu|7.1
+p|Profiteroles con gelato|6.9
+p|Crepe|7.2
+p|Torta di mele (apple pie) con gelato|7.6
+p|Panna cotta|6.3
+p|Amaretto pot|8.1
+p|Tartufo|6.6
+p|Cheesecake|7.3
+p|Banoffee pie|7.3
+p|Sticky toffee pudding|7.3
+p|Formaggi misti (cheese)|8.5

@@ -1,0 +1,28 @@
+#url http://chinaseagla.com/appetisers.html
+s|Hors d'oeuvres platter (per person, for 2+)|10.5
+s|Aromatic duck, quarter|15
+s|Prawn cocktail|6
+s|Barbecued spare ribs|6.5
+s|Spiced and salted spare ribs|7.5
+s|King Do spare ribs|7
+s|Large mussels with black bean sauce|6.5
+s|Small spring rolls|5.5
+s|Garlic mushrooms|5.5
+s|Deep fried wan tun, sweet and sour sauce|6.5
+s|Mixed vegetable pancake rolls|6
+s|Egg rolls (pancake rolls)|6.5
+s|Sesame prawn toasts|6.5
+s|Deep fried chicken wings|6
+s|King Do chicken wings|6.5
+s|Spiced and salted chicken wings|7
+s|Chicken satay skewers|7
+s|Spiced and salted chicken|7
+m|Seafood combination|22
+m|Fried king prawn Sichuan|17.5
+m|Spiced and salted squid|17.5
+m|King prawn with garlic and chilli sauce|17.5
+m|King prawn with green pepper and black bean sauce|17.5
+m|Scallops with ginger and spring onion|23
+m|Scallops with broccoli|23
+m|Squid with green pepper and black bean sauce|17.5
+m|King prawn with sweet ginger and pineapple|17.5

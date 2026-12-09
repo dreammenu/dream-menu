@@ -1,0 +1,16 @@
+#url https://www.andrewfairlie.co.uk/menus/a-la-carte/
+s|Home smoked Scottish lobster, warm lime and herb butter|
+s|Salt baked beetroot, butternut squash, hazelnut|
+s|Wild mushroom and black truffle ravioli, cep veloute|
+s|Steamed crab claw, crab sabayon, caviar|
+s|Caramelised veal sweetbread, white onion puree|
+s|Fillet of halibut|
+s|Partridge agnolotti, Jerusalem artichoke, truffle|
+m|Borders roe deer venison, sweet potato, sauce poivrade|
+m|Pave of celeriac|
+m|Turbot|
+m|Lamb|
+p|Souffle|
+p|Bramble dessert|
+p|Chocolate dessert|
+p|Cheese|10

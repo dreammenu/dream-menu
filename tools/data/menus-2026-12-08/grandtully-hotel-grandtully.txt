@@ -1,0 +1,24 @@
+#url https://cdn.shopify.com/s/files/1/0940/5199/1887/files/A_la_Carte_menu_f8d9ea8c-f562-4210-a62b-bf3964ee1e74.pdf?v=1773659513
+s|Perello Gordal olives|3
+s|Carlingford oyster, shallot mignonette|4
+s|Carlingford oyster, ajo blanco, grape|4
+d|Ballintaggart sourdough, Marmite butter|5
+s|Tempura mushrooms, herb aioli|5
+s|Padron peppers, chimichurri|5
+s|Pig's head croquettes, lemon aioli|7
+s|BBQ purple sprouting broccoli, burrata, hot honey|10
+s|Citrus cured sea trout, fennel, yoghurt|12
+s|Nduja Scotch egg, rhubarb|12
+s|Smoked mackerel rillette, brioche|14
+s|Charcuterie plate to share|24
+m|Pork burger, fries|21
+m|Wild mushroom pappardelle, asparagus, truffle|22
+m|Peterhead brill, Shetland mussels|33
+m|Venison loin, cauliflower, plum|32
+d|Fries|5
+d|Green salad|4
+d|BBQ hispi cabbage, gochujang|6
+p|Date sponge, salted caramel|10
+p|Dark chocolate delice, nashi pear|10
+p|Ice cream and sorbet|5
+p|Cheese, any three|9

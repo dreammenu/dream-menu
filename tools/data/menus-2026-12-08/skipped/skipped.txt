@@ -313,3 +313,128 @@ the-caravan-shop-x|The Caravan Shop|menu PDF redirects to squarespace CDN, call 
 yummy-roast-glasgow-x|Yummy Roast Glasgow|no own website (Facebook and delivery apps only)
 cafe-andaluz-glasgow|Cafe Andaluz, St Vincent Place|call cap reached; /glasgow page client error; try https://www.cafeandaluz.com/glasgow-city-centre or /menu
 chinaskis-x|Chinaskis|own site http://www.chinaskis.com fetch blocked (permission prompt not answered)
+crabshakk-finnieston-x|Crabshakk Finnieston|menu only as PDF (https://www.crabshakk.co.uk/s/WEBSITE-MENU-AUGUST-2026-PDF.pdf), not fetched within call budget
+suissi-vegan-kitchen-x|Suissi Vegan Kitchen|own site homepage has no menu or menu link
+fallachan-kitchen-x|Fallachan Kitchen|tasting menu only (per earlier note), not searched to save budget
+battlefield-rest-x|Battlefield Rest|no own website in search results (only menu aggregators)
+the-kirkmichael-arms-x|The Kirkmichael Arms|kirkmichaelarms.co.uk/main-menu.php site error (client_error)
+cail-bruich-x|Cail Bruich|tasting menu only (per earlier note), not searched to save budget
+cafe-andaluz-x|Cafe Andaluz, West End|menu pages are PDFs (a la carte https://www.cafeandaluz.com/s/CA-ALC-Bi-fold-AW2026.pdf); /glasgow page client_error; out of call budget
+ssamm-korean-bbq-x|Ssamm Korean BBQ|own site only links to js online menu (ssamm.uk/glasgow), no items readable
+montrose-edinburgh|Montrose|own site not in search results; tasting/sharing menu focus
+rocco-s-glasgow|Rocco's|no own website in search results
+the-italian-kitchen-x|The Italian Kitchen|a la carte is PDF (https://italian-kitchen.co.uk/wp-content/uploads/2026/06/4.-ForMichelle-A-LA-CARTE-1.pdf), out of call budget
+inver-strachur|Inver|own site not in search results; dinner is tasting menu only
+eastfield-dundee|Eastfield|no own website menu; chalkboard menu changes daily
+macau-kitchen-progressive-macanese-cuisine-x|Macau Kitchen|own site menu page not in search results (only listings)
+ninety-nine-aberdeen|Ninety-Nine|own site (99.cameronduthie.com) kitchen menu sections empty, download link has no URL
+313-detroit-pizza-x|313 DETROIT PIZZA|threeonethree.co.uk menu page client_error, homepage empty
+baern-cafe-bowhouse-st-monans|Baern Cafe (Bowhouse)|blackboard menu only, changes daily; own menu page has no dishes
+bolt-burger-glasgow|Bolt Burger|no Glasgow own website found (results are US venues)
+curious-liquids-x|Curious Liquids|bottle shop/wine bar; no own food menu found (food via Phillies)
+focaccia-by-pulp-glasgow|Focaccia by Pulp|no own website in search results
+il-pastaio-by-otello-glasgow|Il Pastaio by Otello|no own website in search results
+mi-tierra-grill-cocktail-bar-helensburgh|Mi Tierra Grill & Cocktail Bar|no Scottish own website found (results are US venues)
+puffin-rooms-edinburgh|Puffin Rooms|puffinrooms.co.uk/public/edinburgh client_error; no food menu found
+salandini-s-x|Salandini's|no own website in search results
+the-iron-duke-glasgow|The Iron Duke|no own website in search results (earlier own-site fetches failed)
+the-wee-taqueria-glasgow|The Wee Taqueria|street food truck, no own website menu
+the-parlour-x|The Parlour|own site theparlourwestend.co.uk has no food menu (drinks PDF only)
+the-loveable-rogue-x|The Loveable Rogue|squarespace cdn pdf needs approval (skipped per note)
+celentano-s-x|Celentano's|own pdf fetch failed (client_error)
+brett-x|Brett|squarespace pdf blocked, set menu only (skipped per note)
+loop-scoop-x|Loop & Scoop|no own website menu in search
+alma-mexicana-glasgow|Alma Mexicana|Barras market stall, no own website
+maggie-s-grill-aberdeen|Maggie's Grill|own menu page failed (client_error)
+fin-grape-x|FIN & GRAPE|dinner pdf redirects to squarespace cdn (needs approval)
+the-dipping-lugger-ullapool|The Dipping Lugger|tasting menu only
+chaakoo-bombay-cafe-x|Chaakoo Bombay Cafe|a la carte is squarespace pdf, out of per-venue calls
+nowita-ice-cream-x|Nowita Ice Cream|ice cream flavours only, no dishes or prices
+the-merchant-steakhouse-glasgow|The Merchant Steakhouse|own site error (client_error)
+the-butchershop-x|The Butchershop|squarespace cdn pdf needs approval (skipped per note)
+tatties-x|Tatties|venue not identifiable (no address), search found other venues
+cardinal-edinburgh|Cardinal|tasting menu only (skipped per note)
+joia-italian-restaurant-and-bar-x|Joia Italian Restaurant and Bar|no own website in search
+mini-grill-steakhouse-glasgow-x|Mini Grill Steakhouse|own menus page failed (client_error)
+nok-s-kitchen-on-stockbridge-x|Nok's Kitchen on Stockbridge|own site has no readable menu; noks.co.uk is a different venue
+tempura-ayr-x|Tempura Ayr|no own website in search
+dakota-glasgow-glasgow|Dakota Glasgow|grill menu is image/tenkites widget, no readable dishes
+sweet-october-edinburgh|Sweet October|own menu lists categories only (skipped per note)
+basta-glasgow|Basta|bastapizza.com unreachable (skipped per note)
+cafe-andaluz-glasgow|Cafe Andaluz, St Vincent Place|own site fetch failed (client_error)
+ciao-roma-edinburgh|Ciao Roma|own menu fetch needs approval (skipped per note)
+damasqino-restaurant-cafe-x|Damasqino Restaurant & Cafe|own site error (client_error)
+gidi-grill-aberdeen|Gidi Grill|own site and pdf failed (client_error)
+grilled-by-ajay-kumar-glasgow|Grilled by Ajay Kumar|closed; no own website in search
+joelato-x|Joelato|gelato flavours only (skipped per note)
+lucky-yu-x|Lucky Yu|own site not in search; pdf is squarespace (needs approval)
+mondo-coatbridge|Mondo|own site redirect loop (http/https), could not fetch
+opo-glasgow|Opo|venue not identifiable, no own website found
+radio-buena-vida-glasgow|Radio Buena Vida|menu is images only
+scorrybreac-restaurant-x|Scorrybreac Restaurant|tasting menu only
+timberyard-x|TIMBERYARD|tasting menu only (skipped per note)
+the-boathouse-gigha-isle-of-gigha|The Boathouse (Gigha)|no own website in search (closed for winter)
+the-liquor-store-glasgow|The Liquor Store|no own website in search (2 searches)
+the-red-herring-tarbert|The Red Herring|own menu page robots-disallowed; dinner menu is pdf, out of per-venue calls
+three-little-pigs-falkirk|Three Little Pigs|own site is catering only, no regular menu found
+the-spanish-butcher-glasgow-x|The Spanish Butcher Glasgow|only festive and old pre-theatre set menus in results, no own a la carte
+barras-market-x|Barras Market|market with many traders, skipped
+the-gannet-x|The Gannet|own site homepage has no menu or menu links; no own menu url in results
+oro-x|ORO|own square site renders no menu text
+the-seafood-shack-ullapool|The Seafood Shack|no own-site menu (search hit was a different Seafood Shack in Southend); daily chalkboard menu
+nauticus-x|Nauticus|cocktail bar, drinks-only menu (not re-searched)
+heron-x|Heron|tasting menu only, no own a la carte reachable
+the-pig-s-wings-restaurant-and-cocktail-bar-x|The Pig's Wings|no own website found in results
+panang-x|Panang|group page lists no dishes; menu pdfs off-domain
+bamboleo-x|Bamboleo|only NYE set menu on own site
+coorie-inn-restaurant-rooms-x|Coorie Inn Restaurant & Rooms|tasting menus only, no own menu in results
+kome-izakaya-edinburgh|KOME Izakaya|menu pdf fetch client error
+monachyle-mhor-balquhidder|Monachyle Mhor|only old set lunch pdfs, daily changing set menus
+yummy-roast-glasgow-x|Yummy Roast Glasgow|no own website (menu on Facebook only)
+meze-meze-x|Meze Meze|menu pdf redirect loop; new own site has no prices or full menu
+sword-sushi-x|Sword Sushi|own Square Online site renders no menu text
+colpi-x|Colpi|ice cream shop, flavour list only (not searched)
+cairn-kilmacolm|Cairn|no own website found in results
+kochchi-glasgow-x|KOCHCHI Glasgow|no own-site menu url in results (earlier pdf redirects off-domain)
+macgochan-s-tobermory|MacGochan's|own menu page has no readable dish text
+naked-soup-glasgow|Naked Soup|own site fetch failed (robots unreachable)
+osteria-finestra-pop-up-glasgow|Osteria Finestra (pop-up)|no trace of pop-up or own site in results
+rocco-s-edinburgh|Rocco's|no Edinburgh Rocco's site in results (only US/other venues)
+sprigg-x|Sprigg|own site menu pages show no prices/dishes
+taal-carluke|Taal|own ordering site menu fetch client error
+the-bridge-inn-x|The Bridge Inn|own menu only on dev site, robots unreachable
+the-noble-glasgow|The Noble|no own website found in results
+the-scran-and-scallie-x|The Scran and Scallie|own menu is image-only (Google Drive image)
+trust-by-modou-x|Trust by Modou|surprise tasting menu, no dish menu by design
+gloriosa-x|Gloriosa|own site not in search results; earlier own-site fetch needed approval
+paesano-pizza-west-end-x|Paesano Pizza West End|own site shows only specials, no full menu
+la-gelatessa-gelato-coffee-x|La Gelatessa|no own website found, only listings
+nippon-kitchen-glasgow|Nippon Kitchen|menu pdf http/https redirect loop
+the-big-taquero-x|The Big Taquero|no own menu site found (only listings and demo mockups)
+pakistani-street-food-pollokshields-x|Pakistani Street Food Pollokshields|own site robots.txt unreachable
+sylvan-x|Sylvan|daily changing menu, no dishes on own site
+mary-s-milk-bar-x|Mary's Milk Bar|gelato shop, daily flavours, no priced dish menu
+pickled-ginger-x|Pickled Ginger|own menus page has dish types only, no dishes or prices
+the-duke-s-umbrella-x|The Duke's Umbrella|own site not in search results (2 searches)
+barolo-italian-bar-kitchen-x|Barolo Italian Bar & Kitchen|own website not in search results
+cuvee-glasgow-x|Cuvee Glasgow|own site menus pages list no dishes or prices
+little-vietnam-restaurant-x|Little Vietnam Restaurant|littlevietnam.uk has no prices and does not confirm venue
+moss-edinburgh|Moss|own website not in search results
+paz-taqueria-x|Paz Taqueria|own website (paztacos.com) not in search results as a link
+the-glenturret-lalique-restaurant-crieff|The Glenturret Lalique Restaurant|tasting menu only, own site not in search results
+zhima-x|Zhima|own site not in search results; earlier pdf on squarespace cdn refused
+namaste-inbhir-nis-inverness|Namaste Inbhir Nis|market food hall stall, no own website
+bibis-restaurant-x|Bibis Restaurant|own website not in search results
+crazy-wok-x|Crazy Wok|no own website, only listings and delivery sites
+evergreen-edinburgh|Evergreen|temporarily closed; own menu page robots.txt unreachable
+glaschu-restaurant-bar-x|Glaschu Restaurant & Bar|call limit reached; main menu pdf is https://files.elfsightcdn.com/eafe4a4d-3436-495d-b748-5bdce62d911d/01e10daf-0781-4842-bc65-06e30cad7c2e/4026-Glaschu-Menu-Feb26-04-Online-.pdf
+hou-hou-mei-inverness|Hou Hou Mei|own menu is a Google Drive pdf (call limit reached)
+kava-glasgow|Kava|venue not identifiable in search (no address)
+mharsanta-scottish-restaurant-bar-x|Mharsanta|skipped: own site needed approval before
+nanika-glasgow|Nanika|own menu is image only
+parveen-s-glasgow|Parveen's|daily changing menu, no own menu online
+rude-cookies-x|Rude Cookies|skipped: custom cookie and cake bakery, no dish menu
+spry-edinburgh|Spry|skipped: own site needed approval before
+taco-libre-glasgow|Taco Libre|own ordering site robots.txt unreachable
+the-canmore-dunfermline|The Canmore|skipped: own site needed approval before
+the-nook-abernethy|The Nook|own site has no menu or prices

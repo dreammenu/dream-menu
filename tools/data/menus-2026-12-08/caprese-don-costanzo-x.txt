@@ -1,0 +1,56 @@
+#url https://www.doncostanzo.co.uk/wp-content/uploads/2024/11/A-La-Carte-Menu-Nov24.pdf
+s|Bruschetta|10.5
+s|Prosciutto di Parma con melone (Parma ham and melon)|14.5
+s|Prosciutto con mozzarella (Parma ham and mozzarella)|14.5
+s|Pate casalingo (homemade chicken liver pate)|9.9
+s|Caprese salad (tomato, mozzarella, basil)|10.5
+s|Coppa di gamberetti (prawn cocktail)|11.9
+s|Mozzarella fritti (fried mozzarella)|10.9
+s|Calamari fritti (fried squid)|11.5
+s|Garlic prawns|13.9
+s|Arancini (fried rice balls)|10.9
+s|Minestrone della casa (vegetable soup)|7.5
+s|Pasta e fagioli alla Napoletana (pasta and bean soup)|7.9
+d|Bread basket|3.9
+d|Olive oil and balsamic vinegar|4.2
+m|Spaghetti carbonara|14.9
+m|Pasta amatriciana (tomato, bacon, chilli)|14.9
+m|Spaghetti bolognese|15.9
+m|Pasta Napoli (tomato sauce)|14.9
+m|Salsicce (spicy sausage in tomato sauce)|19.5
+m|Lasagne alla Caprese (sausage, aubergine)|16.5
+m|Penne arrabbiata|14.9
+m|Spaghetti meatballs|19.9
+m|Agnolotti Napoli (three-cheese ravioli, tomato)|15.9
+m|Agnolotti crema (three-cheese ravioli, cream)|15.9
+m|Risotto Milanese (bacon, mushroom, onion)|15.9
+m|Risotto funghi (mushroom)|14.9
+m|Spaghetti vongole (clams)|22.9
+m|Spaghetti tiger prawns|22.9
+m|Tiger prawns provencale with rice|22.9
+m|Haddock and tiger prawns|28.9
+m|Pollo cacciatora (hunter-style chicken)|20.9
+m|Pollo vino bianco (chicken in white wine)|20.9
+m|Pollo au poivre (peppercorn chicken)|20.9
+m|Pollo alla Milanese con pasta (breaded chicken, penne)|23.9
+m|Veal Milanese with penne|23.9
+m|Scaloppina pizzaiola (veal, tomato, garlic)|22.9
+m|Scaloppina al limone (lemon veal)|22.9
+m|Scaloppina al Marsala (veal, Marsala wine)|22.9
+m|Beef stroganoff|34
+m|Filetto di manzo (fillet steak)|36
+m|Fillet pizzaiola (fillet steak, tomato, garlic)|38.9
+m|Steak Diane|38.9
+m|Tournedos Rossini (fillet steak with pate)|38.9
+d|Broccoli|4.1
+d|Spinach|4.1
+d|Zucchini fritti (fried courgette)|4.8
+d|Mixed salad|5.8
+d|Tomato and onion salad|5.8
+d|Potatoes|4.1
+p|Tiramisu|8.9
+p|Hot apple pie|8.9
+p|Sticky toffee pudding|8.9
+p|Double nougat, raspberry ripple ice cream|8.9
+p|Ice cream|6.9
+p|Affogato|8.9

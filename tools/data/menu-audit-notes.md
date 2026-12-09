@@ -232,3 +232,9 @@ Four helpers worked through London's 89 listed venues: 47 menus written, 45 used
 London menus are kept out of the demand-against-supply shares (the guest panel is mostly Scottish) and compared on their own on /analysis/menus.
 From this round tools/build_menu_audit.py reads Scottish menus only; Sticks'n'Sushi (a UK chain) moves out of the main read.
 Some London files have no prices (Chez Bruce's set dinner, STK) or are partial (Sexy Fish).
+
+# Seventh round, 9 December 2026 (Scotland wave 3)
+
+Four helpers worked through the next 160 Scottish venues: 35 menus written, 32 used (190 Scottish menus; 236 in the file with London).
+Left out: Loon Fung (built from search snippets), Ondine (moved to St Andrews), Krepes n Kones (dessert shop). Mapper fixes: stroganoff no longer
+reads as curry, pizzaiola no longer as pizza, risotto Milanese no longer as schnitzel.

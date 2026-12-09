@@ -1,0 +1,12 @@
+#url https://www.sushiden.co.uk/
+m|Spicy salmon roll (8 pieces)|15
+m|Spicy tuna roll (8 pieces)|15
+s|Salmon maki (8 pieces)|12
+s|Salmon maki with crisps (8 pieces)|12
+s|Gravlax maki (8 pieces)|12
+s|Tuna maki, avocado, spicy sauce (8 pieces)|12
+s|Avocado maki (8 pieces)|8
+s|Cucumber maki (8 pieces)|8
+s|Salmon nigiri (each)|2.5
+m|Salmon lovers set (18 pieces)|28
+m|Tuna lovers set (18 pieces)|

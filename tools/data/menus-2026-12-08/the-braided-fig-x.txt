@@ -1,0 +1,41 @@
+#url https://thebraidedfig.co.uk/menus
+s|Bandit Bakery garlic focaccia|6
+s|Soup of the day|5.5
+s|Pan seared Shetland scallops|14
+s|Korean fried chicken|8.5
+s|Coronation crab crumpet|9
+s|Quartet of Scottish puddings|8
+s|Burrata caprese|12
+s|Korean cauliflower|8
+s|Antipasto bowl|8
+m|Chicken Caesar salad|8
+m|Warm confit duck leg salad|9
+m|Braided Fig guest steak cut|
+m|Pan seared duck breast|20
+m|Confit pork belly|18
+m|Market fish of the day|
+m|6oz flat iron steak|18
+m|Honey chilli chicken wontons|15
+m|Beer battered haddock|16
+m|Panko breaded langoustine scampi|17
+m|Stornoway black pudding & crispy bacon mac and cheese|15
+m|Truffled crab & charred corn mac and cheese|17
+m|Confit pork belly, grain mustard & thyme mac and cheese|16
+m|Pulled brisket chilli|15
+m|Braided Fig steak burger|15
+m|Chicken fajita burger|15
+m|Sun blushed tomato, pesto & feta mac and cheese|15
+m|Sweet chilli tofu wontons|15
+m|Puy lentil & vegetable cottage pie|15
+d|Parmesan chips|5
+d|Beer battered pickles|5
+d|Sweet potato fries|5
+d|Pulled brisket chilli potachos|5
+p|Sticky fig & ginger pudding|8
+p|Mint choc chip dessert|8
+p|Rhubarb & custard|8
+p|Strawberry Eton tidy|8
+p|Banana mille feuille|8
+p|Scottish cheese board|10
+p|Chocolate & cherries|8
+p|Sweet Belgian waffle|8

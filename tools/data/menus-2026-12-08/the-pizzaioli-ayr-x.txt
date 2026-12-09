@@ -1,0 +1,35 @@
+#url https://www.thepizzaioli.com/menu
+d|Focaccia|5.25
+s|Marinated olives|5.75
+s|Hand-cut San Daniele prosciutto|8.65
+s|Barbabietola (beetroot salad)|8.95
+s|Porpette (beef and pork meatballs)|9.35
+s|Granchio (crab)|11.95
+s|Fritto misto (fried mixed seafood)|9.75
+s|Insalata invernale (winter salad)|8.95
+s|Crostone (toasted sourdough)|10.25
+m|Pasta Barese|16.25
+m|Portocciolo (seafood tagliatelle)|20.45
+m|Pasta carbonara|16.45
+m|Pasta Maremma|16.45
+m|Mortacci (fettuccine, spicy nduja)|17.25
+m|Lasagne verdi (green lasagne)|16.95
+m|Ciuppin (Ligurian fish stew)|24.65
+m|Tirolese (leek and potato gratin)|19.25
+m|Guanciola (braised ox cheek)|23.45
+m|Pinsa Regina Margherita (tomato, mozzarella)|14.45
+m|Pinsa Ape 50 (ventricina salami, nduja, hot honey)|16.95
+m|Pinsa Pizzaioli|16.75
+m|Pinsa Tropea (red onion, sundried tomato)|15.75
+m|Pinsa Bolgheri|16.95
+m|Pinsa Trentina|16.75
+d|Fries|4.35
+d|Cesarina (Caesar-style salad)|5.95
+d|Patate (crispy potatoes)|5.75
+d|Scarola (sauteed escarole)|6.45
+d|Rapini (broccoli rabe)|6.45
+p|Torta Capri (chocolate almond cake)|9.75
+p|Tiramisu|9.45
+p|Affogato|8.25
+p|Vanilla creme brulee|9.45
+p|Coppa pistacchio (pistachio sundae)|9.95
