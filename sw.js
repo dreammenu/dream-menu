@@ -4,7 +4,7 @@
    - Partner and locked pages, sign-in, and partner data are never stored on the device (28 Nov 2026: also the
      signed-in versions of the home page, dish pages, State of the Menu and Specials, sent with no-store).
    Bump VERSION when this file changes so old caches are cleared. */
-var VERSION = 'dm-app-v5';
+var VERSION = 'dm-app-v6';
 var PAGES = VERSION + '-pages', ASSETS = VERSION + '-assets';
 var CORE = ['/', '/offline', '/site.css', '/brand.css', '/home.css', '/pages.css', '/app.css',
   '/nav-data.js', '/nav.js', '/dm-fresh.js', '/app.js', '/logo-128.png', '/app-icon-192.png',
