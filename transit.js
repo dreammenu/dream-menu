@@ -1,7 +1,8 @@
 /* Transport lines on the venue map (9 Dec 2026).
    A switchable layer with London's Underground, Elizabeth line, Overground, DLR, Tramlink and cable car,
+   plus the Glasgow Subway, Edinburgh Trams and Manchester Metrolink (these three drawn stop to stop),
    drawn in each line's own colour with stations shown from zoom 12. The line data (transit-london.js, about
-   115 KB) is only fetched the first time the layer is switched on. The choice is remembered on this device,
+   120 KB) is only fetched the first time the layer is switched on. The choice is remembered on this device,
    and /map?transit=1 opens the map with the layer on, centred on London.
    Where lines share track (Circle, District and Hammersmith & City, for example) the colours alternate in
    short dashes so every line stays visible. */
@@ -13,10 +14,14 @@
     'Bakerloo': '#B36305', 'Central': '#E32017', 'Circle': '#FFD300', 'District': '#00782A',
     'Hammersmith & City': '#F3A9BB', 'Jubilee': '#A0A5A9', 'Metropolitan': '#9B0056', 'Northern': '#000000',
     'Piccadilly': '#003688', 'Victoria': '#0098D4', 'Waterloo & City': '#95CDBA', 'Elizabeth line': '#6950A1',
-    'London Overground': '#EE7C0E', 'DLR': '#00A4A7', 'Tramlink': '#84B817', 'IFS Cloud Cable Car': '#E21836'
+    'London Overground': '#EE7C0E', 'DLR': '#00A4A7', 'Tramlink': '#84B817', 'IFS Cloud Cable Car': '#E21836',
+    'Glasgow Subway': '#FF6600', 'Edinburgh Trams': '#B5121B', 'Metrolink': '#E8A800'
   };
   var SHOW = { 'IFS Cloud Cable Car': 'Cable car' };
   var LONDON = L.latLngBounds([51.28, -0.52], [51.70, 0.34]);
+  /* Cities with lines on the layer: switching it on elsewhere opens London. */
+  var COVER = [LONDON, L.latLngBounds([55.80, -4.40], [55.92, -4.15]), L.latLngBounds([55.90, -3.40], [56.00, -3.10]), L.latLngBounds([53.33, -2.45], [53.65, -2.05])];
+  function covered(c) { return COVER.some(function (b) { return b.contains(c); }); }
   var KEY = 'dm-transit';
 
   map.createPane('transit').style.zIndex = 420;
@@ -88,7 +93,7 @@
     else if (group.hasLayer(stations)) group.removeLayer(stations);
   }
 
-  var ATTR = 'Transport lines: <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors';
+  var ATTR = 'Transport lines: <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors, NaPTAN (OGL), Wikipedia';
   function on(fly) {
     load(function () {
       if (!built) build();
@@ -96,7 +101,7 @@
       map.attributionControl.addAttribution(ATTR);
       restyle();
       document.getElementById('trKey').hidden = false;
-      if (fly && !LONDON.contains(map.getCenter())) goLondon();
+      if (fly && !covered(map.getCenter())) goLondon();
       else if (fly && map.getZoom() < 10) map.setView(map.getCenter(), 11);
     });
   }

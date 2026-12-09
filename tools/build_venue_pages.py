@@ -15,6 +15,7 @@ Also rewrites the venue, trend and badge entries in sitemap.xml.
 
 Run after refresh_static.py:  python3 tools/build_venue_pages.py && python3 tools/build_nav.py
 """
+TRANSIT_WORDS = {"London": "Tube and tram lines", "Manchester": "Metrolink lines", "Glasgow": "the Subway", "Edinburgh": "the tram line"}
 import math
 import datetime as dt, glob, html, json, os, re
 import benchlib
@@ -839,7 +840,7 @@ def city_page(c, co):
   <h1>Where {E(c)}&rsquo;s foodies <em>eat</em></h1>
   <p class="lede">{lede}</p>{early}
   <div class="pg-facts"><div><b>{fmt(M["g"])}</b><span>guests</span></div><div><b>{fmt(len(vs))}</b><span>venues named</span></div><div><b>{100 * tot / max(1, D["meta"]["mentions"]):.1f}%</b><span>of all mentions</span></div><div><b>{aw_n}</b><span>hold a guide award</span></div>{f'<div><b>{fmt(len(_ov))}</b><span><a href="#off-menu">Off Menu picks</a></span></div>' if _ov else ''}</div>
-  <p class="pg-mut"><a href="#best-for">Best for seafood, cocktails and more</a> · {('<a href="/map?transit=1#city-london-united-kingdom">Open London on the map, with Tube and tram lines</a>' if c == 'London' else f'<a href="/map">Open {E(c)} on the map</a>')} · <a href="/rankings?market={quote(M['id'])}">Rankings</a></p>
+  <p class="pg-mut"><a href="#best-for">Best for seafood, cocktails and more</a> · {(f'<a href="/map?transit=1#city-{c.lower()}-united-kingdom">Open {E(c)} on the map, with {TRANSIT_WORDS[c]}</a>' if c in TRANSIT_WORDS else f'<a href="/map">Open {E(c)} on the map</a>')} · <a href="/rankings?market={quote(M['id'])}">Rankings</a></p>
   {city_art(c, co)}
 </div></section>
 {('<section><div class="wrap"><h2 class="pg-h2">The ' + E(c) + ' dream menu</h2><p class="pg-mut" style="margin:-6px 0 12px">The venue guests name most for each course.</p><div class="ct-menu">' + ''.join(picks) + '</div></div></section>') if len(picks) >= 3 else ''}
@@ -949,7 +950,7 @@ def early_page(c, co):
   <p class="lede">{lede}</p>
   <p class="pg-early"><b>Early guide.</b> There aren&rsquo;t enough interviews here yet for shares or rankings, so this page lists places rather than ranking them. It fills in as more guests take part. <a href="/take-part">Add your dream menu</a>.</p>
   <div class="pg-facts"><div><b>{fmt(g)}</b><span>guest{"" if g == 1 else "s"}</span></div><div><b>{fmt(len(dm))}</b><span>named by guests</span></div><div><b>{fmt(len(om))}</b><span>Off Menu picks</span></div></div>
-  <p class="pg-mut">{('<a href="/map?transit=1#city-london-united-kingdom">Open London on the map, with Tube and tram lines</a>' if c == 'London' else f'<a href="/map">Open {E(c)} on the map</a>')}{(" · <a href=" + chr(34) + "/rankings?market=" + quote(M["id"]) + chr(34) + ">Rankings</a>") if M.get("id") else ""}</p>
+  <p class="pg-mut">{(f'<a href="/map?transit=1#city-{c.lower()}-united-kingdom">Open {E(c)} on the map, with {TRANSIT_WORDS[c]}</a>' if c in TRANSIT_WORDS else f'<a href="/map">Open {E(c)} on the map</a>')}{(" · <a href=" + chr(34) + "/rankings?market=" + quote(M["id"]) + chr(34) + ">Rankings</a>") if M.get("id") else ""}</p>
   {city_art(c, co)}
 </div></section>
 <section><div class="wrap pg-grid">

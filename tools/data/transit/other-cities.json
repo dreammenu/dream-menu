@@ -1,0 +1,20 @@
+{
+  "_note": "Stop coordinates for the Scottish and Manchester transport layers. Glasgow Subway and Edinburgh Trams from Wikipedia station pages and the Edinburgh Trams stop table (fetched 9 Dec 2026). Metrolink stops from NaPTAN (ingestor-metrolink npm, OGL) averaged per stop, with the Trafford Park line stops from Wikipedia. Barton Dock Road and EventCity have no published coordinates, so the line runs through without them.",
+  "glasgow": [["Partick",55.8698,-4.3092],["Kelvinhall",55.87111,-4.30056],["Hillhead",55.87583,-4.29222],["Kelvinbridge",55.87417,-4.28056],["St George's Cross",55.87194,-4.26972],["Cowcaddens",55.86833,-4.25917],["Buchanan Street",55.8624566,-4.2534051],["St Enoch",55.85694,-4.25583],["Bridge Street",55.85167,-4.25861],["West Street",55.85,-4.26528],["Shields Road",55.85028,-4.27444],["Kinning Park",55.85083,-4.28806],["Cessnock",55.8525,-4.29583],["Ibrox",55.85444,-4.30528],["Govan",55.86222,-4.31056]],
+  "edinburgh": [["Newhaven",55.98,-3.1889],["Ocean Terminal",55.9802,-3.1777],["Port of Leith",55.9781,-3.1664],["The Shore",55.975,-3.1669],["Foot of the Walk",55.9704,-3.1746],["Balfour Street",55.9653,-3.1764],["McDonald Road",55.9607,-3.1816],["Picardy Place",55.9569,-3.1869],["St Andrew Square",55.9543,-3.1921],["Princes Street",55.9518,-3.1978],["West End",55.9486,-3.2116],["Haymarket",55.9457,-3.2196],["Murrayfield Stadium",55.942,-3.2373],["Balgreen",55.9381,-3.2522],["Saughton",55.9323,-3.2755],["Bankhead",55.9289,-3.2938],["Edinburgh Park Station",55.9274,-3.307],["Edinburgh Park Central",55.9313,-3.3146],["Gyle Centre",55.9379,-3.3183],["Edinburgh Gateway",55.9405,-3.3218],["Gogarburn",55.938,-3.3322],["Ingliston Park & Ride",55.94,-3.3539],["Edinburgh Airport",55.9478,-3.3606]],
+  "metrolink_extra": {"Wharfside":[53.46631,-2.28778],"Imperial War Museum":[53.46864,-2.29682],"Village":[53.46741,-2.30914],"Parkway":[53.46822,-2.32392],"The Trafford Centre":[53.46789,-2.34772]},
+  "metrolink_routes": [
+    ["Bury Interchange","Radcliffe","Whitefield","Besses o'th'barn","Prestwich","Heaton Park","Bowker Vale","Crumpsall","Abraham Moss","Queens Road","Victoria"],
+    ["Victoria","Shudehill","Market Street","Piccadilly Gardens","St Peters Square","Deansgate-Castlefield","Cornbrook"],
+    ["Piccadilly Gardens","Piccadilly"],
+    ["Victoria","Exchange Square","St Peters Square"],
+    ["Victoria","Monsall","Central Park","Newton Heath & Moston","Failsworth","Hollinwood","South Chadderton","Freehold","Westwood","Oldham King St","Oldham Central","Oldham Mumps","Derker","Shaw and Crompton","Newhey","Milnrow","Kingsway","Newbold","Rochdale Railway","Rochdale Interchange"],
+    ["Piccadilly","New Islington","Holt Town","Etihad Campus","Velopark","Clayton Hall","Edge Lane","Cemetery Road","Droylsden","Audenshaw","Ashton Moss","Ashton","Ashton-Under-Lyne"],
+    ["Cornbrook","Trafford Bar","Old Trafford","Stretford","Dane Road","Sale","Brooklands","Timperley","Navigation Road","Altrincham"],
+    ["Trafford Bar","Firswood","Chorlton","St Werburgh's Rd","Withington","Burton Road","West Didsbury","Didsbury Village","East Didsbury"],
+    ["St Werburgh's Rd","Barlow Moor Road","Sale Water Park","Northern Moor","Wythenshawe Park","Moor Road","Baguley","Roundthorn","Martinscroft","Benchill","Crossacres","Wythenshawe Town Centre","Robinswood Rd","Peel Hall","Shadowmoss","Manchester Airport"],
+    ["Cornbrook","Pomona","Exchange Quay","Salford Quays","Anchorage","Harbour City","Broadway","Langworthy","Weaste","Ladywell","Eccles"],
+    ["Harbour City","MediaCityUK"],
+    ["Pomona","Wharfside","Imperial War Museum","Village","Parkway","The Trafford Centre"]
+  ]
+}
