@@ -1,0 +1,11 @@
+#url https://www.paradisodelcibo.uk/menu/
+s|Bruschetta alla Romana (garlic toast, tomato, basil)|7.95
+s|Pane e olive alla Sarda (bread & marinated olives)|8.5
+s|Funghi alla crema di gorgonzola (mushrooms in gorgonzola sauce)|8.5
+s|Caprese di bufala (buffalo mozzarella & tomato)|8.95
+m|Cannelloni di ricotta e spinaci|13.5
+m|Cannelloni di carne (meat cannelloni, ragu)|14
+m|Triglie al sugo (red mullet, black tagliolini)|19.95
+d|Truffle & parmesan chips|6.95
+d|Pancetta & parmesan chips|7.95
+d|Deep fried courgette sticks|6.95

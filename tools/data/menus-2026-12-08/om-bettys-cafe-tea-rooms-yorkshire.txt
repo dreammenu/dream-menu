@@ -1,0 +1,45 @@
+#url https://www.bettys.co.uk/media/pdf/bettys-winter-core-menu-2026.pdf
+s|Soup of the day|9.75
+s|Pear & pomegranate salad|5.5
+m|Swiss breakfast rösti|17.5
+m|Florentine rösti|16.95
+m|English breakfast|17.95
+m|Vegan English breakfast|14.95
+m|Avocado & poached eggs|14.25
+m|Kedgeree|16.25
+m|Eggs Benedict|14.5
+m|Eggs Royale|15.25
+m|Scrambled eggs with smoked salmon|14.25
+m|Bacon & raclette rösti|17.95
+m|Bettys burger|19.95
+m|Chicken schnitzel|20.95
+m|Alpine macaroni|19.95
+m|Haddock, salmon & prawn gratin|19.5
+m|Salmon salad|19.5
+m|Fried fillet of haddock|20.75
+m|Yorkshire rarebit|15.75
+m|Mushroom quiche|17.5
+m|Yorkshire chicken sandwich|9.75
+m|Salmon & prawn sandwich|10.5
+m|Ham & cheese sandwich|10.5
+m|Club sandwich|16.95
+m|Croque monsieur|19.75
+m|Croque madame|21.25
+d|Chips|5.25
+d|Pommes frites|5.25
+d|Mixed side salad|6.5
+p|Swiss chocolate torte & ice cream|9.75
+p|Engadine torte & ice cream|9.75
+p|Fruit tart & ice cream|9.75
+p|Seasonal cheesecake & berries|9.75
+p|Raspberry macaroon|6.5
+p|Carrot gugelhupf (bundt cake)|6.5
+p|Yorkshire curd tart|6.5
+p|Vanilla slice|5.5
+p|Chocolate éclair|5.5
+p|Fruit sundae|9.95
+p|Brown bread sundae|9.95
+p|Yorkshire Fat Rascal scone|6.95
+p|Sultana scone with clotted cream|5.95
+p|Yorkshire cream tea|13.5
+p|Traditional afternoon tea|29.95

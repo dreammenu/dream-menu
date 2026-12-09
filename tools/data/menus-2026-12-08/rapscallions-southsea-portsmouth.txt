@@ -1,0 +1,24 @@
+#url https://rapscallionssouthsea.co.uk/main-menu/
+s|Bread and olives, balsamic oil dip|3.95
+s|Smoked haddock & mozzarella fish cake, poached egg, hollandaise|6.25
+s|Fried squid, sweet chilli, garlic mayo|5.75
+s|Sausage and pork belly bites, mustard glaze|6.5
+s|Chicken or cauliflower wings, pineapple rum glaze|6
+s|Baked camembert sharing plank|11.95
+s|Pork sharing plank (pork belly, sausage rolls, pork pies)|20
+m|Steak, mushroom and ale pie, mash or chips|14.5
+m|Chicken, gammon and leek pie|14.5
+m|Red Thai sweet potato & butternut squash pie (vegan)|14.5
+m|Beef burger, cheddar, bacon, chips, slaw|13.5
+m|Plant-based burger (vegan)|12.5
+m|Buttermilk chicken stuffed with chorizo & mozzarella|13.5
+m|Beer-battered haddock and chips, mushy peas|12.5
+m|Scampi and chips|12.5
+m|Pork belly hog roast, apple puree, mash, crackling|15.5
+m|Vegetable Malaysian curry, coconut lime rice (vegan)|12.5
+p|Rum-soaked toffee waffle pudding, rum & raisin ice cream|6
+p|Cookies and cream cheesecake|6
+p|Rum passionfruit Eton mess|6
+p|Chocolate peanut butter pot|6
+p|Chocolate brownie (gluten free)|6
+p|Ice cream (3 scoops)|5

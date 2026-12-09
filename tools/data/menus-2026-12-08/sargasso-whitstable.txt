@@ -1,0 +1,18 @@
+#url https://www.sargasso.bar/menu/
+d|Sourdough & salted butter|5
+s|Valencian salted almonds|5
+s|Sicilian olives|5
+s|Panisse (chickpea fritters), crème fraîche & chives|8
+s|Olive oil crisps & taramasalata|8
+s|Salame campagnolo|10
+s|Cantabrian anchovies, Amalfi lemon, chilli, mint|15
+s|Chickpeas, spinach & paprika|9
+s|Buffalo mozzarella & braised cicoria|12
+s|Chicory, celery, pear, stilton & walnut salad|12
+s|Pumpkin, Ogleshield fonduta & hazelnuts|13
+m|Squid sandwich|14
+m|Octopus rice|17
+m|Grilled morcilla, braised radicchio & quince|21
+m|Wild seabass, duxelles, butter beans & rosemary cream|28
+p|Quince pavlova, vanilla custard|10
+p|Dark chocolate ganache, glazed prunes|11

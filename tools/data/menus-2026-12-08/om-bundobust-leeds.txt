@@ -1,0 +1,9 @@
+#url https://bundobust.com/wp-content/uploads/2025/04/Bundobust-Menu-MARCH-2025-3.pdf
+s|Bundo chaat (samosa pastry, chickpea, potato, sev)|6.5
+s|Mung bean chatpata|5.45
+s|Smacked khakri (cucumber quick-pickle)|3.6
+m|Raghda pethis (potato cake, spiced mushy peas)|7.25
+d|Puri (fried bread)|2.1
+d|Bhatura (fried flatbread)|2.1
+d|Basmati rice|2.1
+d|Paratha & thepla breads|4.9

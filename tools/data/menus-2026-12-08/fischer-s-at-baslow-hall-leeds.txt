@@ -1,0 +1,12 @@
+#url https://www.fischers-baslowhall.co.uk/dinner/
+s|Caramelised onion brioche, chicken fat, tarragon butter|
+s|Cured halibut, beetroot, citrus, buckwheat|
+s|Pancetta wrapped monkfish, melon, harissa, ajo blanco|
+s|Derbyshire partridge, chicken mousse, celeriac, prune|
+m|Cornish cod, prawn, nori, buttermilk, hazelnut|
+m|Turkey leg & breast, pommes Anna, brassicas, cranberry|
+m|Derbyshire picanha beef, truffle bread and butter, tandoori cauliflower|
+p|Plum clafoutis, pepper ice cream, hazelnut|
+p|Butternut sponge, salted caramel ice cream, milk chocolate|
+p|Garden apple charlotte, apple sorbet, streusel|
+p|British cheeses, grape chutney, caraway cracker|25

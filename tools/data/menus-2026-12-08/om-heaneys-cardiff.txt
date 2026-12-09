@@ -1,0 +1,21 @@
+#url https://www.heaneyscardiff.co.uk/uisce-menu-food
+s|Raw Carlingford oyster|4
+s|Oyster katsu|4
+s|Fried almonds|3.5
+s|Spiced corn|3
+s|Gordal olives|4
+s|Boquerones (marinated anchovies)|6
+s|Sourdough with marmite butter|4.5
+s|Chorizo Iberico Bellota|6
+s|Jamon de Cebo Iberico|12
+p|Cheese selection, crackers, pickled walnut|12
+s|Aged Comte and onion tarts|6
+s|Lamb belly croquetas|7
+s|Truffled fried chicken|8.5
+s|Crab on brioche toast, brown crab mayo|12
+s|IOW tomatoes, smoked ricotta|8
+s|Aged beef tartare|12
+s|Pembrokeshire chicken pate en croute|8
+s|Squid braised in cider, chorizo, fennel|10
+d|Hash browns, scallop roe and kombu|7
+p|Chocolate choux buns|8

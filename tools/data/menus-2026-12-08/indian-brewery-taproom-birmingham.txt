@@ -1,0 +1,27 @@
+#url https://static1.squarespace.com/static/60ae12f970d3ef04c1667bbf/t/692dca8b01e988024a773e6b/1764608651806/IndianBrewery_Taproom_Menu_A3_v18_SCREEN.pdf
+s|Poppadoms, onion and mango chutney|5.95
+s|Cheesy naan bites|6.95
+s|Indian fried chicken|8.95
+s|Popcorn chicken bites|6.95
+s|Pakora pops|7.95
+s|Cod bites|4.95
+d|Okra fries|3.95
+d|Masala fries|
+d|Loaded keema fries|
+d|Cheesy fries|
+d|Butter sauce fries|
+d|Salted fries|5.55
+d|Crispy orange fries|6.95
+m|Juicy keema pizza|16.45
+m|Butter chicken pizza|13.95
+m|Veggie supreme pizza|16.95
+m|Punjabi pepperoni pizza|14.45
+m|Naughty chicken pizza|15.95
+m|Pizza Margherita|17.45
+m|Butter paneer pizza|16.95
+m|Garlic kebab pizza|17.95
+m|Mixed grill pizza|18.95
+m|Naughty paneer pizza|17.45
+m|Classic pepperoni pizza|14.95
+p|Gulab jamun and ice cream|
+p|Chocolate brownie and ice cream|

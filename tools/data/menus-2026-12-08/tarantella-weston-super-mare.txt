@@ -1,0 +1,7 @@
+#url https://tarantella-ristorante.co.uk/
+m|Petto di pollo (chicken supreme, mushroom sauce)|22.95
+m|Chicken and mushroom risotto|16.5
+m|Spaghetti alla carbonara|15.95
+m|Pappardelle alla puttanesca, nduja|18.5
+m|Tagliatelle alla bolognese|16.95
+m|Lombata (10oz sirloin steak)|30.95

@@ -161,18 +161,46 @@ city_tbl = table(['Course', 'Dish', 'Glasgow menus', 'Edinburgh menus', 'Differe
 n_gla, n_edi = cities.get('Glasgow', 0), cities.get('Edinburgh', 0)
 
 # London against Scotland: what London's menus list that Scottish menus do not, and the reverse
-LS, SS = city_share(None, VL), city_share(None, V)
-lon_rows = []
-for k, C, _ in COURSES:
-    if C in LS and C in SS and LS[C][0] >= 12:
-        for l in set(LS[C][1]) | set(SS[C][1]):
-            a_, b_ = SS[C][1].get(l, 0), LS[C][1].get(l, 0)
-            if max(a_, b_) >= 15:
-                lon_rows.append((C, l, a_, b_, b_ - a_))
-lon_rows.sort(key=lambda r: -abs(r[4]))
-lon_tbl = table(['Course', 'Dish', 'Scottish menus', 'London menus', 'Difference'],
-                [[C, f'<b>{esc(l)}</b>', f'{a_:.0f}%', f'{b_:.0f}%', ('+' if d > 0 else '\u2212') + f'{abs(d):.0f} pts'] for C, l, a_, b_, d in lon_rows[:14]], num_cols=(2, 3, 4))
-lon_price = st.median([d['price'] for v in VL for d in v['dishes'] if d['course'] == 'm' and d.get('price') and 3 < d['price'] < 150]) if VL else None
+# Across the UK (9 Dec 2026, Gordon: "a rounded perspective of the UK for benchmarking"). Scotland stays the main read
+# because the guest panel is Scottish; every other UK region with enough menus is set beside it.
+_VI = {v['i']: v for v in json.JSONDecoder().raw_decode(_t[_t.index('{'):])[0]['venues']}
+def region(v):
+    dv = _VI.get(v['id'], {})
+    na = dv.get('na') or ''
+    if na == 'Scotland':
+        return 'Scotland'
+    if v['city'] == 'London':
+        return 'London'
+    if na in ('Wales', 'Northern Ireland'):
+        return 'Wales and NI'
+    if na == 'England' or dv.get('co') in ('United Kingdom', 'England'):
+        return 'England outside London'
+    return None
+REG = collections.defaultdict(list)
+for v in ALLV:
+    r = region(v)
+    if r:
+        REG[r].append(v)
+REGS = [r for r in ('Scotland', 'London', 'England outside London', 'Wales and NI') if len(REG[r]) >= 10]
+RS = {r: city_share(None, REG[r]) for r in REGS}
+uk_rows = []
+if len(REGS) >= 2:
+    for k, C, _ in COURSES:
+        if all(C in RS[r] and RS[r][C][0] >= 8 for r in REGS):
+            labs = set().union(*(RS[r][C][1] for r in REGS))
+            for l in labs:
+                vals = [RS[r][C][1].get(l, 0) for r in REGS]
+                if max(vals) >= 15:
+                    uk_rows.append((C, l, vals, max(vals) - min(vals)))
+uk_rows.sort(key=lambda r: -r[3])
+def _med(vs, k):
+    xs = [d['price'] for v in vs for d in v['dishes'] if d['course'] == k and d.get('price') and 2 < d['price'] < 150]
+    return st.median(xs) if len(xs) >= 20 else None
+uk_kpi = table(['Region', 'Menus read', 'Median starter', 'Median main', 'Median dessert'],
+               [[r, str(len(REG[r]))] + [(f'£{m:.2f}' if m else '–') for m in (_med(REG[r], 's'), _med(REG[r], 'm'), _med(REG[r], 'p'))] for r in REGS], num_cols=(1, 2, 3, 4))
+uk_tbl = table(['Course', 'Dish'] + [f'{r} menus' for r in REGS] + ['Spread'],
+               [[C, f'<b>{esc(l)}</b>'] + [f'{x:.0f}%' for x in vals] + [f'{d:.0f} pts'] for C, l, vals, d in uk_rows[:18]], num_cols=tuple(range(2, 3 + len(REGS))))
+lon_price = _med(REG.get('London', []), 'm')
 
 # ---------------------------------------------------------------- the page
 kp = lambda b, s: f'<div class=cs-kpi><b>{b}</b><span>{s}</span></div>'
@@ -181,7 +209,7 @@ dess = next((r for r in rows if r['course'] == 'Dessert' and r['l'] == 'Tiramisu
 cover = (f'<section class="cs-cover"><div class="wrap"><div class="cs-series"><span class="no">Analysis</span><span>Dream Menu &middot; The supply side</span></div>'
          f'<h1>What is on the menu, <em>and what is missing</em></h1>'
          f'<p class="cs-stand">Dream Menu reads the published menus of the venues guests name most and sets every dish against what guests say they want. '
-         f'{N} menus and {fmt(n_dish)} dishes so far, most of them in Glasgow, read line by line.</p>'
+         f'{N} Scottish menus and {fmt(n_dish)} dishes so far, plus {len(ALLV) - N} menus from the rest of the UK for benchmarking, read line by line.</p>'
          f'<dl class="cs-meta"><div><dt>The question</dt><dd>Where do menus give guests what they want, and where do they not?</dd></div>'
          f'<div><dt>Evidence</dt><dd>{N} menus ({", ".join(f"{c} {n}" for c, n in cities.most_common(3))}), {fmt(n_dish)} dishes, {fmt(P["n_all"])} interviews</dd></div>'
          f'<div><dt>Updated</dt><dd>{LAST}</dd></div></dl>'
@@ -189,7 +217,7 @@ cover = (f'<section class="cs-cover"><div class="wrap"><div class="cs-series"><s
          + (kp("£" + format(CP["Main"]["median"], ".2f"), "median main") if "Main" in CP else '') + kp(no_dess, "menus with no desserts online") + '</div></div></section>')
 
 secs = [('brief', 'In brief'), ('courses', 'Course by course'), ('gaps', 'The gaps'), ('groups', 'Food groups'), ('prices', 'Prices'),
-        ('shape', 'The shape of a menu'), ('cities', 'Glasgow and Edinburgh'), ('london', 'London'), ('venues', 'The menus read'), ('method', 'How it is built')]
+        ('shape', 'The shape of a menu'), ('cities', 'Glasgow and Edinburgh'), ('uk', 'Across the UK'), ('venues', 'The menus read'), ('method', 'How it is built')]
 toc = '<nav class="cs-toc" aria-label="Contents"><b>Contents</b><ol>' + ''.join(f'<li><a href="#{i}"><span>{n + 1:02d}</span>{esc(t)}</a></li>' for n, (i, t) in enumerate(secs)) + '</ol></nav>'
 sec = lambda i, n, kick, h2, lede, body: f'<section id="{i}"><p class="cs-kicker">{n:02d} · {kick}</p><h2>{h2}</h2><p class="cs-lede">{lede}</p>{body}</section>'
 stakes_all = [r for r in rows if r['read'] == 'Table stakes']
@@ -218,8 +246,7 @@ body = (sec('brief', 1, 'In brief', 'What the menus say', f'From {N} published m
               'The median number of dishes on menus that list the course.',
               table(['Course', 'Median dishes listed', 'Menus listing the course'], [[C, f'{m:g}', str(n)] for C, m, n in shape], num_cols=(1, 2)))
         + (sec('cities', 7, 'Glasgow and Edinburgh', 'Where the two cities\u2019 menus differ', f'Share of menus listing each dish in each city ({n_gla} Glasgow menus, {n_edi} Edinburgh), largest differences first. Dishes on fewer than 15% of menus in both cities are left out.', city_tbl) if city_rows else '')
-        + (sec('london', 8, 'London', 'How London\u2019s menus compare', f'{len(VL)} London menus of venues guests name, set beside the {N} Scottish menus. London is shown on its own: the guest panel is mostly Scottish, so London menus are not in the shares above.'
-               + (f' The median London main costs £{lon_price:.2f}, against £{CP["Main"]["median"]:.2f} in Scotland.' if lon_price and 'Main' in CP else ''), lon_tbl) if lon_rows else '')
+        + (sec('uk', 8, 'Across the UK', 'How menus compare across the UK', f'Menus read in each UK region, for benchmarking. The shares above use Scottish menus only, because the guest panel is Scottish; here every region with ten or more menus is set side by side. The second table lists the dishes whose share of menus differs most between regions.', uk_kpi + uk_tbl) if uk_rows else '')
         + sec('venues', 9, 'The menus read', f'{len(ALLV)} venues guests name', 'Each menu was read from the venue’s own website or its own PDF on the date shown. Menus change; Dream Menu reads them again as it grows the audit.', venues_tbl)
         + sec('method', 10, 'How it is built', 'The method',
               '<span>Venues are chosen by how often guests name them. Each dish on a menu is matched to one of the dishes Dream Menu tracks (or left unmatched); a dish counts once per menu. '

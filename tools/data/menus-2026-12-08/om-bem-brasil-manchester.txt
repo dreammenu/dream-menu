@@ -1,0 +1,18 @@
+#url https://www.bembrasilrestaurants.com/
+m|Picanha (cap of rump)|
+m|Picanha com alho (garlic cap of rump)|
+m|Leg of lamb|
+m|Chicken wrapped in bacon|
+m|Chilli chicken|
+m|Lemon chicken|
+m|Brazilian pork sausage|
+m|Rump steak|
+m|Chilli beef|
+m|Sirloin steak|
+m|Rib-eye steak|
+m|Maminha com queijo (rump tail stuffed with cheese)|
+m|Chicken hearts|
+m|Smoked gammon|
+m|Pork loin with parmesan|
+p|Grilled cinnamon pineapple|
+d|Garlic bread|

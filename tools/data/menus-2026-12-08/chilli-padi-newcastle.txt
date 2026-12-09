@@ -1,0 +1,71 @@
+#url https://www.chillipadi.co.uk/wp-content/uploads/go-x/u/d4ae1971-30e1-4641-94f2-e969fa4c3b3b/FULL-NCL-MENU.pdf
+s|King prawn youtiao (prawn-stuffed dough stick)|8.6
+s|Salt and chilli (chips to king prawns)|6.5
+s|Tom yum seafood soup|6.5
+s|Hot and sour soup|6.5
+s|Smoked chicken|8.8
+s|Chicken gyoza|8.25
+s|Spring rolls|5.25
+s|Roti canai with curry|8
+s|Fried chicken wings|8.5
+s|Salted crispy chicken bites|8.5
+s|Rojak (fruit and vegetable salad)|7.5
+s|Kung po chicken bites|8.5
+s|Radish cake, pan fried|11.5
+s|Thai style beancurd|8
+s|Golden buns with condensed milk|4.5
+s|Chicken satay skewers|8
+m|Nasi lemak (coconut rice, fried chicken)|14.9
+m|Beef rendang|17.5
+m|Penang prawn soup noodles|14.9
+m|Chong Qing spicy chicken|18
+m|Smoked chicken (large)|16.5
+m|Nasi goreng kampung (fried rice)|14.9
+m|Butter chicken, lemongrass and chilli|16.5
+m|Honey pepper beef or chicken|18
+m|Kueh teow goreng (fried flat noodles)|14.9
+m|Fire cracker beef or chicken|18
+m|Szechuan chicken hotpot|18.6
+m|Lemongrass chicken hotpot|18.6
+m|Lamb flank curry hotpot|17.5
+m|Braised enoki mushroom and egg tofu|18.6
+m|Beef in ginger and spring onion hotpot|17.5
+m|Olive and duck rice|14.9
+m|Hainan chicken rice|14.8
+m|Mapo tofu rice|14.8
+m|Seafood dry garlic fried rice|14.9
+m|Dry pan mee (noodles)|14.5
+m|Laksa curry soup noodle|14.9
+m|Hokkien mee|14.9
+m|Singapore vermicelli|14.9
+m|Indian style mee goreng|14.9
+m|Wonton soup vermicelli|12.9
+m|Seafood tom yum stir fried vermicelli|14.9
+m|Mixed seafood pan fried noodle|16.9
+m|King prawn and French beans in sambal belacan|18
+m|Kang kung prawn in belacan sauce|18
+m|Malaysian chicken curry|16.5
+m|Ayam masak merah (chicken in spicy tomato)|16.5
+m|Hot chilli garlic chicken|17
+m|Szechuan poached sliced fish|19.8
+m|Mango sauce chicken|17.5
+m|Salted egg yolk beancurd|14.8
+m|Golden floss butter chicken|17.8
+m|Sweet and sour chicken|16
+m|Oatmeal king prawns|18
+m|Malay satay sauce chicken|16
+m|Black pepper sauce chicken|16
+m|Black bean sauce chicken|16
+m|Vegetarian aubergine claypot|13.8
+m|Salt and chilli bean curd|13.6
+m|Malaysian mee goreng with tofu|14
+m|Aubergine and bean curd stick curry|14
+m|Vegetarian nasi goreng|13.5
+d|Jasmine rice|4.6
+d|Egg fried rice|5
+d|Coconut rice|5
+d|Stir fried soft noodles|5
+d|Plain chips|5
+d|Mixed vegetables|13.5
+d|Kang kung (morning glory)|14.5
+p|Ice cream (small)|3.5

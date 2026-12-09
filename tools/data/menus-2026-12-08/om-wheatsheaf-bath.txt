@@ -1,0 +1,31 @@
+#url https://wheatsheafcombehay.com/menus/main-menu/
+s|Focaccia, olive oil & balsamic|7.5
+s|Scotch egg, spiced tomato chutney|9
+s|Pigs in blankets, honey & mustard|9
+s|Leek & Barkham blue arancini, truffle aioli|12
+s|Fried pumpkin, burrata, salsa verde|12
+s|Girolles, English muffin, fried duck egg|14
+s|Game terrine, red onion chutney, toast|14
+s|Salt & pepper squid, chilli jam, aioli|12
+m|Hake, Cornish new potatoes, tartare sauce, greens|28
+m|Pork schnitzel, apple & rocket salad, sage butter|24
+m|Leek, pea & Barkham blue risotto, roast pumpkin|24
+m|Flat iron steak, cafe de Paris butter, chips|30
+m|Double beef burger, Monterey Jack, baconnaise, fries|19
+m|Beer battered fish & chips, tartare sauce, pea puree|21
+m|Steak & Barkham blue pie, mash, greens|26
+m|Pheasant sausages, mash, cavolo nero, cherry ketchup|25
+d|Chips|6
+d|Truffle & parmesan chips|7.5
+d|Butternut & pumpkin salad|7
+d|Cabbage, leeks & peas|7
+d|Charred lettuce, blue cheese|7
+d|Cornish new potatoes, salsa verde|7
+d|Carrots, ricotta & dill|7
+p|Dark chocolate & sea salt mousse, honeycomb|9
+p|Sticky toffee pudding, salted caramel ice cream|10
+p|Wheatsheaf sundae|15
+p|Glazed lemon tart, compote|10
+p|Affogato|8
+p|Purbeck ice creams & sorbets (per scoop)|3.5
+p|Cheese selection, chutney, crackers|15

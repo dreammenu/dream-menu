@@ -1,0 +1,98 @@
+#url https://kibou.co.uk/menu-location/clifton
+m|Black pork katsu|19.5
+m|Wagyu truffle nigiri|30.5
+m|Wagyu tataki|28.5
+m|Wagyu donburi|32
+m|Chirashizushi (sashimi over rice)|20.1
+m|Katsu curry|14
+m|Teriyaki|15.5
+m|Crispy chicken ramen|15.7
+m|Chashu tonkotsu ramen|15.7
+m|Yasai miso ramen (vegetable)|14.8
+m|Chashu mazedon (pork rice bowl)|15.7
+m|Roasted duck mazedon|15.2
+m|Oyster mushroom mazedon|13.6
+m|Tokujo moriawase (premium sushi platter)|54
+m|Jo moriawase (sushi platter)|43.9
+m|Yasai moriawase (vegetable sushi platter)|29.2
+m|Sashimi moriawase|29.8
+m|Wagyu zukushi platter|52
+m|Gunkan platter|18.1
+s|Kibou volcano roll|21.1
+s|Yasai volcano roll|18.1
+s|Beef tataki and truffle nigiri|25.2
+s|Spider roll (softshell crab)|21.7
+s|Lantern roll|23.7
+s|Surf and turf nigiri|24.8
+s|Wagyu gunkan|10.5
+s|Truffle teriyaki tofu|8.6
+s|Chicken karaage|11
+s|Takoyaki (octopus balls)|11
+s|Dynamite prawns|10.5
+s|Dynamite cauliflower|9
+s|Pork gyoza|10.3
+s|Kabocha korokke (pumpkin croquettes)|8.2
+s|Nasu dengaku (miso aubergine)|9
+s|Spicy chicken zangi|11
+s|Seared scallops|11.6
+s|Salmon crisp|11
+s|Prawn crackers|4.5
+s|Bao buns|7.8
+s|Tempura ebi (prawn)|12
+s|Tempura yasai (vegetable)|9
+s|Softshell crab tempura|10.6
+s|Uramaki snow crab|14.4
+s|Uramaki bluefin tuna chutoro|17.2
+s|Uramaki ebi yukari (prawn)|15.1
+s|Uramaki spicy tuna and cucumber|14.6
+s|Uramaki salmon and avocado|14.1
+s|Uramaki duck and cucumber|14.8
+s|Uramaki teriyaki eel and cucumber|15.1
+s|Uramaki yasai (vegetable)|11.6
+s|Temaki scallop (hand roll)|8.6
+s|Temaki salmon and avocado|6.8
+s|Temaki yasai|6
+s|Nigiri hamachi (yellowtail)|7
+s|Nigiri bluefin tuna chutoro|10.1
+s|Nigiri yellowfin tuna|7.1
+s|Nigiri scallop|7.8
+s|Nigiri salmon|5.6
+s|Nigiri sea bream|5.6
+s|Nigiri avocado|4
+s|Nigiri grilled red pepper|3.8
+s|Chef's selection nigiri (7 piece)|17.1
+s|Aburi nigiri (seared)|17.1
+s|Hosomaki sea bream with tobiko|8
+s|Hosomaki negitoro (tuna and spring onion)|9.6
+s|Hosomaki amaebi (sweet prawn)|9
+s|Hosomaki salmon|8.4
+s|Hosomaki oshinko (pickled radish)|7
+s|Hosomaki avocado|7
+s|Hosomaki cucumber|7
+s|Gunkan bluefin tuna chutoro|9.6
+s|Gunkan scallop|9.6
+s|Gunkan ikura (salmon roe)|11
+s|Gunkan tobiko (flying fish roe)|7.6
+s|Gunkan spicy tuna|8
+s|Gunkan salmon|6.6
+s|Sashimi bluefin tuna chutoro|15.2
+s|Sashimi yellowfin tuna|13.6
+s|Sashimi scallop|13
+s|Sashimi hamachi (yellowtail)|12
+s|Sashimi sea bream|9
+s|Sashimi salmon|9
+s|New style sashimi|15.1
+s|Tataki bluefin tuna chutoro|22.7
+s|Tataki scallop|13.1
+s|Tataki salmon|12.1
+s|Tataki hamachi|15.2
+d|Edamame|4.4
+d|Tataki kyuri salad with toasted aubergine|10.2
+d|Kani salad (crab)|13.2
+d|Kinoko and greens itame (stir-fried mushrooms)|8.1
+d|Cucumber goma wakame salad|6.6
+d|Miso soup|4.8
+d|Tsukemono (pickles)|4
+d|Kimchi|4
+d|Steamed rice|3.7
+d|Furikake seasoned rice|3.9

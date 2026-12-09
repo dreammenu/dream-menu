@@ -1,0 +1,18 @@
+#url https://www.thesportsmanseasalter.co.uk/tasting.php
+s|Poached rock oysters, pickled cucumber, Avruga caviar|4
+s|Salmagundi (mixed salad of cured meats & vegetables)|
+s|Cured salmon, cream cheese, sorrel on soda bread|
+s|Duck terrine, pickled walnut ketchup|
+m|Slip sole grilled in seaweed butter|
+m|Steamed seabass fillet, mussel pistou|
+m|Shiitake mushroom risotto|
+m|Braised halibut fillet, smoked Avruga caviar sauce|
+m|Roast lamb, black olive roasting juices, ratatouille|
+m|Cheese soufflé, rarebit sauce|
+m|Pork belly crackling, apple sauce|
+m|Roast Aylesbury duck breast, plum ketchup|
+p|Plum soufflé, cream cheese ice cream|
+p|Chilled chocolate mousse cake, raspberries|
+p|Pear almond tart, crème fraiche|
+p|Apple sorbet, burnt cream|
+p|Three unpasteurised cheeses|5

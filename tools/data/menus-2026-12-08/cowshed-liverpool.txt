@@ -1,0 +1,21 @@
+#url https://www.cowshedliverpool.co.uk/wp-content/uploads/2026/01/Cowshed-Jan-26-Menu.pdf
+s|Garlic, goats cheese & mozzarella bread|9.25
+s|Chilli & garlic panko fried tiger prawns|9.75
+s|Sesame halloumi bites|8.5
+s|Croquette special|9.75
+s|Bone marrow|3.5
+m|Spiced roasted cauliflower|14
+m|Flat iron steak 8oz|16
+m|Rump steak 8oz|17
+m|Ribeye steak 8oz|22.5
+m|Fillet steak 8oz|31
+m|The Greedy Cow (3 steaks to share, for 2)|68.5
+d|Fries|4.5
+d|Potato waffles & eggs|4
+d|Sweet potato mash|4.5
+d|Savoy cabbage & green beans in chorizo cream|5.25
+d|Garlic mushrooms, truffle butter|5
+d|Caramelised carrots & red onion, honey & thyme butter|5
+d|Steak sauce (pepper, blue cheese, bearnaise)|3.3
+p|Sticky toffee pudding|8.75
+p|Cinnamon roll panna cotta|8.75

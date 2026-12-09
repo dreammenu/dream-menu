@@ -1,0 +1,21 @@
+#url https://www.partisanuk.com/menu
+s|Eggs on toast|9
+s|Caramelised chorizo Iberico on toast|18.5
+m|French toast|17.5
+m|Persian eggs (spinach, dates, yoghurt, dukkah)|16
+m|Shakshuka|18.5
+m|Partisan breakfast|18.5
+m|Vegetarian Partisan breakfast|18.5
+m|Vegan Partisan breakfast|18.5
+m|Eggs Benedict|16.5
+m|Organic tempeh sandwich|10
+m|Ham and cheese toastie, home fries|17
+m|Smoked bacon sandwich|9
+m|Scallop and bacon roll|17
+d|Home fries|4
+d|Halloumi|4
+d|Smoked salmon|4
+d|Avocado|4
+d|M&K sausages|2
+p|Brownie|3.5
+p|Mini carrot cake|

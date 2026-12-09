@@ -1,0 +1,11 @@
+#url https://the-patricia.com/menus/
+m|Tagliatelle, roast pork, fennel, San Marzano tomato|14
+m|Pappardelle, cavolo nero, new season olive oil|14
+m|Chickpea gnocchi, milk, rosemary, lemon|13
+m|Sweet potato and fennel ravioli|14
+m|Chicken parmigiana|22
+m|Spicy sausage, Castelluccio lentils|22
+d|Roasted rosemary and garlic potatoes|4
+p|Tiramisu|9
+p|Fennel and honey panna cotta, Yorkshire rhubarb|9
+p|Ice cream|3

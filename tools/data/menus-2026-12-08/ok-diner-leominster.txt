@@ -1,0 +1,55 @@
+#url https://okdiners.com/ok-documents/main_menu_march2024.pdf
+s|Garlic bread|4.55
+s|Garlic bread with cheese|5.65
+s|OK poutine fries|6.95
+s|Loaded onion rings|8.3
+s|Onion ring tower|9.2
+s|Mozzarella sticks|8.3
+s|Jalapeno poppers|8.3
+s|Jumbo BBQ wings|9.95
+s|Korean spicy wings|10.4
+s|Cheesy nachos|7.9
+m|Super spicy chicken|13.05
+m|Double Korean BBQ chicken|14.7
+m|OK beanburger|9.95
+m|Scampi and chips|10.65
+m|Sausage & mash|8.85
+m|Crispy chicken platter|10.65
+m|Spicy beef chilli|11.95
+m|Veggie grill|13.05
+m|Hunters chicken|14.65
+m|Mixed grill|14.95
+m|American chicken grill|14.95
+m|Classic burger|9.95
+m|Ultimate cheeseburger|11.95
+m|Bacon cheeseburger|13.5
+m|Mushroom Swiss burger|13.5
+m|Black 'n' Blue burger|13.5
+m|Nacho burger|13.5
+m|Chilli cheese burger|13.9
+m|BBQ deluxe chicken burger|13.85
+m|Surf & turf burger|13.9
+m|Breakfast burger|13.95
+m|Big BBQ burger|14.25
+m|All the Way burger|15.1
+m|Cajun Philly beef|12.8
+m|OK club sandwich|13.35
+m|BLT|11.35
+m|Korean spicy pulled pork|12.8
+m|Cobb salad|12.05
+m|Crispy chicken salad|11.7
+m|All Day breakfast|9.95
+m|The Bigger One breakfast|11.6
+m|Yankee Doodle Dandy (eggs, bacon, pancakes)|10.55
+m|Chicken and bacon waffle|10.55
+d|French fries|2.7
+d|Cajun fries|2.85
+d|Cheesy fries|4.25
+d|Spicy twister fries|3.5
+d|Mashed potatoes|3.5
+d|Baked potato|3.5
+d|House coleslaw|1.65
+d|Hash browns|1.6
+p|Warm ring donut|1.85
+p|Giant cookie|3.65
+p|Toasted teacake|3.95

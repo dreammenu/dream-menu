@@ -1,0 +1,23 @@
+#url https://cdn.prod.website-files.com/67855b8a82fed819977b3b0b/69c560fcce343aae5ec996c2_XP%20Tavern%20ALC%20-%20DRINKS%2026.03.26.pdf
+s|Trio of bruschetta|13
+s|Mozzarella dough bites|6
+s|Crispy calamari, garlic aioli|9
+s|Panko chicken bites|11
+s|Loaded nachos|12
+s|Meat and cheese board|25
+s|Buffalo chicken wings|12
+s|Sticky teriyaki wings|12
+s|BBQ wings|12
+m|Greek salad|10
+m|Chicken Caesar salad|13
+m|Chicken sandwich|10
+m|Prosciutto sandwich|10
+m|Three meats pizza|16
+m|Pizza Diavola|15
+m|Prosciutto and rocket pizza|16
+m|Pizza Margherita|11
+m|Pear and Gorgonzola pizza|15
+m|Four cheese pizza|15
+d|Triple-cooked sea salt chips|9
+p|Tiramisu|6
+p|Nutella dough bites|8

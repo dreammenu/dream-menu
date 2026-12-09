@@ -1,0 +1,45 @@
+#url https://thehawksmoor.com/locations/manchester/food/menu/
+s|Jersey rock oysters (x3)|12
+s|Charcoal-roasted scallops, white port & garlic|20
+s|Hawksmoor smoked salmon, Guinness bread|17
+s|Dozen shell-on prawns, cocktail sauce|14
+s|Devon crab on toast|18
+s|Potted beef & bacon, Yorkshire puddings|12
+s|Fillet carpaccio, pickled mushrooms, parmesan|16
+s|Roasted bone marrow, slow-cooked onions|12
+s|Old Spot belly ribs, vinegar slaw|15
+s|Ash-baked beetroots, pickled fennel, horseradish|9.5
+s|Hawksmoor Caesar salad|13
+m|Cast-iron fillet steak, bone marrow & onions|38
+m|Charcoal-roasted hake, chilli, garlic, rosemary|21
+m|Monkfish (per 100g)|14.7
+m|Charcoal chicken Ana Mari|25
+m|Winslade Wellington (vegetarian)|26
+m|Surf & turf|70
+m|Charcoal-roasted cauliflower|19.5
+m|Rump steak 275g|28
+m|Rib-eye steak 350g|42
+m|Sirloin steak 350g|43
+m|Fillet steak 275g|45
+m|Chateaubriand (per 100g)|16.5
+m|Bone-in prime rib (per 100g)|14
+m|Porterhouse (per 100g)|14
+m|T-bone (per 100g)|13
+d|Bearnaise / peppercorn / bone marrow gravy|4
+d|Beef dripping chips|6.5
+d|Beef dripping fries|6.5
+d|Cows-in-blankets|7.5
+d|Buttered sprouts & chestnuts|7
+d|Mash & gravy|6.5
+d|Macaroni cheese|7.5
+d|Creamed spinach|7
+d|Garlic mushrooms|6.5
+d|English lettuce & herb salad|5.5
+d|Sourdough & butter|4
+p|Sticky toffee pudding, clotted cream|10
+p|Peanut butter shortbread, salted caramel ice cream|9
+p|Hot chocolate tart, sour cherry|10
+p|Spiced marmalade pudding, bourbon custard|9.5
+p|Lemon & yoghurt pavlova|9.5
+p|Blackcurrant whipped cheesecake|9.5
+p|Sticky toffee sundae|9

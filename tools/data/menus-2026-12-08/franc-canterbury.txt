@@ -1,0 +1,23 @@
+#url https://www.franc-canterbury.com/
+s|Asparagus and Bearnaise sauce|
+s|Bayonne ham croquettes and piperade|
+s|Gravadlax, cucumber, creme fraiche and dill|
+m|Roast rump of lamb, sauce soubise, artichokes|
+m|Pan fried hake, cherry tomato butter sauce, tapenade|
+m|Globe artichoke, peas a la Francaise, hollandaise|
+p|Raspberry and almond roulade|
+p|Chocolate marquise, ginger caramel|
+p|French cheeses|
+s|Maldon rock oysters, shallot vinegar|4
+s|Catalan almonds / Gordal olives|4.5
+s|Rosette de Lyon saucisson|8.5
+s|Bayonne ham|12.5
+s|Pork rillettes, toast and cornichons|10
+s|Celeriac remoulade|7.5
+s|Eggs mayonnaise, Avruga caviar|9.5
+s|Charcuterie board|16
+p|Cheese plate|15.5
+d|Chips|6
+d|Green salad|6
+p|Creme brulee|10
+p|Homemade ice cream (per scoop)|3

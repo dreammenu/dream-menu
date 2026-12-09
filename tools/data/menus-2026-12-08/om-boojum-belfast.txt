@@ -1,0 +1,11 @@
+#url https://boojummex.com/our-menu/boojum-signatures
+m|Burrito (rice, beans, choice of filling)|
+m|Burrito bowl|
+m|Hard shell tacos|
+m|Salad bowl|
+s|Nachos|
+m|Boojum OG Chicken (signature bowl/burrito)|
+m|California Birria (signature)|
+m|Pineapple Habanero Carnitas (signature)|
+m|Clean AF (signature)|
+m|Alt Pastor Crunch (signature)|

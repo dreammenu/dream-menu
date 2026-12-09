@@ -1,0 +1,13 @@
+#url https://www.andersonandhill.co.uk/lunch/
+m|Bavarian sandwich, German salami, smoked cheese, gherkins|6.95
+m|Iberian sandwich, serrano ham, manchego, roasted peppers|7.45
+m|Parisian sandwich, garlic sausage, camembert|6.95
+m|New Yorker sandwich, pastrami, salami, pickles|7.45
+m|Roman sandwich, Napoli & Milano salami, taleggio|7.45
+m|Veggie sandwich, artichokes, peppers, olives|7.45
+m|Englishman sandwich, mature cheddar, pickle|5.5
+m|La Fourme salad (blue cheese)|6.5
+m|Serrano ham salad|6.5
+m|Feta salad|6.5
+s|Half a sandwich|3.85
+s|Soup of the day|3.85

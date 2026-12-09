@@ -1,0 +1,16 @@
+#url https://www.blackbearburger.com/restaurant-menus
+m|Double miso bacon burger, dry aged beef|16.9
+m|Cheeseburger|11.9
+m|Miso bacon burger|12.9
+m|Brisket burger, 12hr braised brisket|14.9
+m|Hot honey fried chicken burger|13
+m|House fried chicken burger|12
+m|Vegan burger|11.5
+m|Black Bear burger, bacon, onion jam|12.9
+m|XL dry aged confit patty burger|16
+d|Fries|5.2
+d|Slaw|5.5
+s|Brisket spring roll|8.5
+s|Buffalo & blue cheese wings|8
+s|Maple sriracha wings|8
+s|Pork crumpet|8

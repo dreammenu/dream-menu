@@ -1,0 +1,16 @@
+#url https://www.lenclume.co.uk/sample-menu
+s|Chalk stream trout, fennel, celeriac wafer|
+s|Duroc pig and smoked eel fritter, lovage, fermented sweetcorn|
+s|Corra Linn pudding caramelised in birch sap|
+m|Red King Edward potatoes, buttermilk, smoked pike perch roe|
+m|Fuseau artichokes, chestnuts, crosnes, tarragon|
+m|Seasonal mushrooms in miso butter, soft yolk|
+m|Seaweed custard, sugar kelp, Mylor prawns|
+m|Red Baron onions and Cornish cuttlefish, summer savory broth|
+m|Fermented cabbage in juniper cream, lamb sweetbreads|
+m|Grilled Orkney scallop, Uchiki Kuri squash, preserved tomato|
+m|Aynhoe Park deer grilled over fig wood, Welsh truffle|
+p|Frozen Tunworth cheese, malt crumb, damson|
+p|Currants in rosehip syrup, meadowsweet, brown butter|
+p|Anvil: caramel mousse with miso, apple, spruce|
+p|Peach leaf, woodruff tart|

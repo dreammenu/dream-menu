@@ -1,0 +1,25 @@
+#url https://www.mildreds.com/menu/main-menu-covent-garden/
+s|Olives and guindillas|4.5
+s|Crisps, beetroot sour cream|7.5
+s|Sourdough schiacciata, roast garlic butter|5
+s|Delica pumpkin hummus, salsa macha|9
+s|Shiitake whipped silken tofu|9.5
+s|Glazed handmade dumplings, chilli miso|10
+s|Arancini alla vodka|10.5
+s|Crispy sambal mushrooms and seitan|12.5
+s|Cauliflower tostadas, orange romesco|11
+s|Pear and chicory Waldorf salad|11
+s|Sweet potato beetroot tortelloni|12
+m|Roast squash kiri hodi (Sri Lankan coconut curry)|18.5
+m|Oyster mushroom and hispi shawarma|19
+m|Gochujang tofu|17.5
+m|Aubergine Milanese|19.9
+m|Sausages and celeriac mash|19.9
+m|Caesar chick'n burger|18
+m|Beetroot tikki burger|17.5
+d|Lemon pepper fries|4.5
+d|Burnt tenderstem broccoli|7.5
+d|Rocket and pomegranate salad|6.5
+d|Sesame ginger cucumber|5
+d|Caramelised onion pilau|5.5
+d|Pita or paratha|3

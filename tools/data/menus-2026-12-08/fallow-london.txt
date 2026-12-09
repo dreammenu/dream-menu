@@ -1,0 +1,30 @@
+#url https://fallowrestaurant.com/wp-content/uploads/2026/12/ALC07.12pdf_01.pdf
+s|Mushroom parfait|18
+s|Burrata|15.5
+s|Beef tartare|16
+s|Bluefin tuna crudo|24
+s|Crown Prince pumpkin, hot honey|16
+s|Corn ribs|9.5
+s|Half dozen Carlingford oysters|30
+s|Smoked beef ribs|16
+s|Full English potato waffle|13
+s|Crab nachos|24
+s|Rye sourdough|6.5
+s|Focaccia, smoked mackerel nduja|12
+s|Focaccia, butter bean hummus|12
+d|Charred brassicas|9
+d|Hot honey Brussels sprouts|9
+d|Pickled pear, walnut and blue cheese salad|10
+d|Buttered mash|10
+d|Fries|7
+m|Confit smoked cabbage|24
+m|Crispy chilli aubergine|24
+m|Maitake mushroom burger|19
+m|Smoked cod's head, sriracha butter|31
+m|Flamed mussels|24
+m|Roasted market fish|
+m|Venison chop|54
+m|Crispy pig's head|62
+m|Fallow ultimate burger|24
+m|Ribeye or sirloin (per 100g)|13
+m|Chef's cut of the day|

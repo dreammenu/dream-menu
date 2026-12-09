@@ -238,3 +238,9 @@ Some London files have no prices (Chez Bruce's set dinner, STK) or are partial (
 Four helpers worked through the next 160 Scottish venues: 35 menus written, 32 used (190 Scottish menus; 236 in the file with London).
 Left out: Loon Fung (built from search snippets), Ondine (moved to St Andrews), Krepes n Kones (dessert shop). Mapper fixes: stroganoff no longer
 reads as curry, pizzaiola no longer as pizza, risotto Milanese no longer as schnitzel.
+
+# Eighth round, 9 December 2026 (UK wave: England, Wales, Northern Ireland)
+
+Five helpers worked through 244 venues outside Scotland (London capped at 40, other cities at 14): 65 menus written, 62 used.
+Left out: Cafe Kino (2017 menu), Medicine Bakery (bakery), Notarianni (ice cream). /analysis/menus "Across the UK" now compares
+Scotland, London and England outside London (Wales and Northern Ireland join once they pass ten menus). Scottish menus remain the main read.

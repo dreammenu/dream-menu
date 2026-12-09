@@ -1,0 +1,25 @@
+#url https://www.innatwhitewell.com/menus/menus
+s|Whitewell chicken liver pate|10.25
+s|Wellgate smoked salmon|13.5
+s|Ham hock salad|11
+s|Potted Cornish crab|12.5
+s|Home cured trout, Atlantic prawns|14
+s|Goats cheese salad, panko crottins|11.6
+s|Homemade black pudding salad|12.5
+s|Venison terrine|11.95
+m|Whitewell fish pie|21.5
+m|Fish and chips|22.5
+m|Roast breast of chicken|26.5
+m|Confit shoulder of lamb|29
+m|Roast breast of duck|32
+m|10oz rib eye steak|38.5
+m|Pan fried fillet of seabass|29
+m|Slow roast belly pork|26.5
+m|Spinach and ricotta tortelloni|23
+d|Hand made chips|6
+d|Sugar snap peas|5.5
+d|Buttered new potatoes|5.5
+d|Garden salad|6
+d|Tenderstem broccoli|5.5
+d|Red wine jus|3
+d|Cracked black pepper sauce|3

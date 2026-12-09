@@ -1,0 +1,30 @@
+#url https://www.craftworkskitchen.com/
+s|Salt and pepper squid|10
+m|Curbside cheese burger|12
+m|Dirty bacon cheese burger|13.95
+m|Ain't No Lonestar burger (beef, pulled pork)|15.5
+m|Korean fried chicken burger|12.75
+m|Chikin katsu burger|14.25
+m|Foghorn Leghorn burger (buttermilk chicken, bacon, BBQ)|13.95
+m|Le Hot Chick burger|14.5
+m|Fish po-boy burger|14.75
+m|The Pretender (vegetarian burger)|13.5
+m|Vegan Cop Out burger|13.5
+m|Chipotle and lime fish burrito|14.5
+m|Pork carnitas burrito|14.5
+m|Frijoles burrito (beans)|14
+m|Pork carnitas tacos|21
+m|Chipotle and lime fish tacos|22
+m|Frijoles tacos|18
+m|Chicken Caesar salad|16
+m|Thai pork salad|12
+d|Fries|4.25
+d|Sweet potato wedges|7.75
+d|Dirty fries|8.5
+d|Dirty swine fries|12
+d|Katsu fries|8
+d|Crispy buttermilk chicken|8.5
+d|Seasonal coleslaw|3.75
+p|Chocolate brownie|7.5
+p|Sticky toffee pudding|7.5
+p|Cheesecake of the week|7.5

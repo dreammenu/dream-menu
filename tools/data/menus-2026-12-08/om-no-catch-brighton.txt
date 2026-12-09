@@ -1,0 +1,18 @@
+#url https://www.nocatch.co/menu
+m|Vegan cod and chips|12.99
+m|Vegan haddock and chips|13.49
+m|Vegan battered saveloy and chips|12.99
+m|Vegan battered sausage and chips|12.99
+s|Vegan battered saveloy|8.5
+s|Vegan lemon shrimp|7
+s|Vegan battered sausages x3|8.5
+s|Vegan cod goujons|8
+s|Vegan tempura prawns|7
+s|Vegan calamari|7
+d|Triple cooked chips|4.5
+d|Mushy peas|2.5
+d|Curry sauce|2.5
+d|Homemade tartare|1.3
+p|Deep fried cookie bites|5.5
+p|Cookie ice cream sundae|6
+p|Biscoff ice cream sundae|6

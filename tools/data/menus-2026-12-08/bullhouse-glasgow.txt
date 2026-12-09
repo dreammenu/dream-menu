@@ -1,0 +1,17 @@
+#url https://cdn.shopify.com/s/files/1/0268/0556/7675/files/PIZZA_MENU_2.pdf?v=1778574320
+m|Pizza Bare Bones, tomato, oregano, garlic|14
+m|Pizza Margherita (No Bull Marg)|14.5
+m|Goathouse pizza, goats cheese, sun-dried tomato|14.5
+m|Rocket Fella pizza, salami, pepperoni, hot honey|14.5
+m|Red Alert pizza, salami, pepperoni, chilli|14.5
+m|Notorious P.I.G. pizza, ham, portobello mushroom|14.5
+m|Spicy Wan pizza, nduja|14.5
+m|Absolute Melter pizza, goats cheese, scamorza, blue cheese|14.5
+m|Smoke Show pizza, BBQ chicken, bacon|14.5
+m|Green Machine pizza, pesto, chorizo|14.5
+m|Meat My Mate pizza, pepperoni|14.5
+m|Only Plants pizza, portobello, red pepper|15
+d|Garlic bread pizza|14
+d|Garlic mayo|2
+d|Hot honey|2
+d|Pepperoni ranch dip|2

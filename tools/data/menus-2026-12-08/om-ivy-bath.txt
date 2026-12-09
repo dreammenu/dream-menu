@@ -1,0 +1,38 @@
+#url https://ivycollection.com/restaurants-near-me/the-ivy-south-west/the-ivy-bath-brasserie-and-garden/a-la-carte-menu/
+s|Truffle arancini rice balls|8.25
+d|Salt-crusted sourdough bread|7.5
+s|Zucchini fritti, lemon chilli mint yoghurt|8.25
+s|Rosemary glazed almonds|4.25
+s|Spiced Gordal olives|4.5
+s|Jackfruit bang bang salad, peanut|12.5
+s|Salt and pepper squid, miso wasabi mayo|13.25
+s|Severn and Wye smoked salmon, rye bread|16.25
+s|Gratinated scallop and prawns, truffle spinach|16.5
+s|Crispy duck salad, cashew, watermelon|13.75
+s|Burrata, roasted beetroot, pistachio|12.5
+s|Prawn and avocado cocktail|13.5
+s|Steak tartare with toast|15.5
+m|Chicken Milanese, truffle sauce, fried egg|23.5
+m|Fish and chips|23.5
+m|Crab, smoked haddock and salmon fishcake|21.25
+m|Shepherd's pie|21.25
+m|Teriyaki salmon, tenderstem broccoli|26.95
+m|Lobster linguine, cherry tomato, garlic|36.95
+m|Sweet potato and spinach curry|24.25
+m|Massaman duck curry|24.95
+m|Steak tartare with chips|28.95
+m|Truffle burger|22.5
+m|Roast half chicken, leek cream|24.25
+m|Sirloin steak 8oz|32.25
+m|Rib-eye on the bone 12oz|39.95
+d|Peppercorn sauce|4.5
+d|Creamed spinach, pangrattato|6.95
+d|Tenderstem broccoli, lemon oil|7.25
+d|Mashed potato|6.95
+d|Triple-cooked chips|6.75
+d|Garden peas, broad beans|5.75
+d|Green beans, tomato shallot dressing|6.75
+d|Aromatic rice, coconut, coriander|5.75
+d|Truffle and Parmesan chips|7.5
+d|Brussels sprouts, chestnuts, cranberries|5.5
+d|Pigs in blankets|6.95

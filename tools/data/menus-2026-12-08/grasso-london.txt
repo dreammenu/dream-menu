@@ -1,0 +1,27 @@
+#url https://grassosoho.com/food
+s|Smoked almonds|6
+s|Nocellara olives|6
+s|Rosemary garlic bread|8
+s|House salumi|15
+s|Cheese antipasto|14
+s|Seafood cocktail|17
+s|Mozzarella sticks, nduja and hot honey|11
+s|Italian burrata|11
+m|Mom's spaghetti (meatballs)|22
+m|Penne alla vodka|17
+m|Lamb ragu rigatoni|19
+m|Lobster linguine|39
+m|Chicken parm|24
+m|Big Caesar salad with chicken|22
+m|Big Caesar salad with artichoke|19
+m|Cheese pie pizza|16
+m|Meatball melt pizza|19
+m|Eggplant parm pizza|17
+m|Pepperoni passione pizza|18
+m|New New Yorker pizza|17
+m|VBR pizza (vodka sauce)|19
+d|Kale and parmesan salad|9
+d|Fried zucchini|9
+d|Rosemary fries|7
+p|Tiramisu|9.5
+p|New York cheesecake|9.5

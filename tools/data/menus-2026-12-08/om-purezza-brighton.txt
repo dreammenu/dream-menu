@@ -1,0 +1,31 @@
+#url https://purezza.co.uk/locations/brighton/
+s|Marinated olives|
+s|Crunchy corn|
+s|Pistachio mac & cheese|
+s|Cauliflower cheese|
+s|Pancetta sprouts (vegan)|
+s|Roasted carrots|
+s|Caesar salad (vegan)|
+s|Dough balls|
+s|Patate al forno (roast potatoes)|
+s|Meatballs (vegan)|
+s|Garlic flatbread|
+m|Viola Violetta pizza|
+m|Arrosto pizza|
+m|Pistachio pesto pizza|
+m|Pepperoni & agave pizza|
+m|Pizza Margherita|
+m|Marinara plus pizza|
+m|Parmigiana party pizza|
+m|Lasagne piccante pizza|
+m|Porcini & truffle pizza|
+m|Five cheese pizza|
+m|Steak & chimichurri pizza (vegan)|
+p|Salted caramel brownie|
+p|Tiramisu|
+p|Nutella & stracciatella dough balls|
+p|Panna cotta|
+p|Dirty affogato|
+p|Sticky toffee tiramisu|
+p|Forest berry panna cotta|
+p|Northern Bloc gelato|

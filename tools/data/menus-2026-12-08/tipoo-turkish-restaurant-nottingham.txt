@@ -1,0 +1,66 @@
+#url https://www.tipoorestaurant.co.uk/online-ordering
+s|Lentil soup (mercimek)|7
+s|Lamb soup (paca)|7
+s|Menemen (Turkish scrambled eggs)|8
+s|Olives|5
+s|Cacik (tzatziki)|5
+s|Saksuka (fried aubergine in tomato)|6
+s|Acili ezme (spicy tomato dip)|6
+s|Hummus|5
+s|Sarma (stuffed vine leaves)|5
+s|Mixed cold meze|16
+s|Fried mozzarella sticks|6
+s|Grilled halloumi|7
+s|Calamari|7.99
+s|Sucuk (Turkish garlic sausage)|7
+s|Sigara boregi (feta pastry rolls)|7
+s|Whitebait|7
+s|Falafel|7
+s|Lamb liver (ciger)|8
+m|Lamb doner wrap|10
+m|Lamb shish wrap|11
+m|Halloumi wrap|10
+m|Cheese pide (kasarli)|12
+m|Minced lamb pide (kiymali)|12
+m|Chicken pide (tavuklu)|12
+m|Lamb chunk pide (kusbasili)|13
+m|Sucuk and egg pide|13
+m|Lahmacun (Turkish flatbread pizza)|4.5
+m|Lamb doner|10
+m|Adana kofte kebab|12
+m|Chicken kofte kebab|12
+m|Lamb shish|13
+m|Chicken tikka|11
+m|Lamb shish and chicken tikka|16
+m|Lamb ribs (kaburga)|17
+m|Lamb chops|19
+m|Patlican kebab (aubergine and lamb skewers)|16
+m|Lamb steak|20
+m|Chicken wings|11
+m|Vegetarian moussaka|13
+m|Vegetarian grill kebab|13
+m|Adana kofte beyti|16
+m|Yogurtlu adana|17
+m|Lamb iskender|16
+m|Ali nazik (lamb on smoked aubergine yoghurt)|18
+m|Lamb meat kavurma|18
+m|Grilled sea bass (levrek)|17
+m|Grilled sea bream (cupra)|17
+m|Grilled salmon|17
+m|King prawns|17
+m|Tipoo platter for 1|23.5
+m|Tipoo mixed platter for 2|29.5
+m|Half pound cheeseburger|12
+d|Rice|3
+d|Chips|3
+d|Shepherd salad (coban)|6
+d|Turkish feta salad|7
+d|Halloumi salad|7
+d|Turkish bread|2
+p|Baklava|4.99
+p|Kunefe|6.99
+p|Sutlac (rice pudding)|5.99
+p|Cheesecake|5.99
+p|Chocolate fudge cake|5.99
+p|Katmer (pistachio pastry)|6.99
+p|Chocolate souffle|6.99

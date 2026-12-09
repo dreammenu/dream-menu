@@ -1,0 +1,24 @@
+#url https://thelounges.co.uk/whats-on/autumn-winter-2026-menu
+s|Crispy squid|
+s|Patatas bravas|
+m|Smokehouse smash burger|
+m|Lounge burger|
+m|Bacon cheese smash burger|
+m|Chicken, bacon & avocado burger|
+m|Vegan classic cheeseburger|
+m|French dip toastie|
+m|Grilled cheese toastie|
+m|Cheese and bacon toastie|
+m|Tuna melt|
+m|Chicken club sandwich|
+m|Marry me chicken|
+m|Louisiana fried chicken|
+m|Nasi goreng|
+m|Mezze bowl|
+m|Mediterranean grill|
+p|Double Biscoff cheesecake|
+p|Sticky toffee pudding|
+p|Apple & blackberry crumble|
+p|Baked cookie dough & ice cream|
+p|Warm chocolate brownie|
+p|Churros|

@@ -1,0 +1,10 @@
+#url https://www.freemasonsatwiswell.com/a-la-carte
+s|Quail, cranberries, raisins, liver parfait|16
+s|Hand dived scallop, cauliflower, oscietra caviar|22.5
+s|Partridge, barley, morteau sausage, black truffle|21
+m|Loin of venison, venison sausage, chanterelles|38
+m|Honey glazed duck, duck leg meatball, beetroot|36
+m|Fillet of John Dory, mussels, bouillabaisse sauce|28
+p|Salted white chocolate, almond sorbet|12
+p|Sable biscuit, caramel custard, banana ice cream|12
+p|Selection of British cheeses, quince|

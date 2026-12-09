@@ -1,0 +1,33 @@
+#url https://www.pizzaworkshop.co.uk/menu/
+m|Pizza marinara (tomato, garlic oil, oregano)|9.5
+m|Pizza Margherita (fior di latte, basil)|12
+m|Pizza anchovies, capers, black olives|13.5
+m|Pizza tuna, chilli, red onion, picante peppers|14.5
+m|Pizza pepperoni, hot chilli honey|16
+m|Pizza goat's cheese, roasted peppers, caramelised onion|15
+m|Pizza buffalo mozzarella, Parma ham, rocket|16
+m|Pizza wild mushroom, mascarpone, truffle oil|16
+m|Pizza Italian sausage, chorizo, nduja, ham|16.5
+m|Pizza Italian sausage, porcini, chilli|15.75
+m|Pizza pancetta, picante peppers, gorgonzola|15.75
+m|Vegan pizza Margherita|12
+m|Vegan pizza nduja, caramelised onion, olives|15.75
+m|Vegan pizza fennel sausage, porcini|15.75
+s|Nocellara olives|4.5
+s|Whole burrata|12
+s|Mozzarella in carrozza (fried mozzarella)|8
+m|Chicken Caesar salad|15
+m|Aubergine parmigiana|14
+d|Sourdough garlic bread|6.25
+d|Side salad|6.5
+d|Polenta chunky chips|7.5
+m|Caesar club sourdough sandwich|7.5
+m|Chipotle chicken sourdough sandwich|7.5
+m|Tuna sourdough sandwich|7.5
+m|Aubergine & brie sourdough sandwich|7.5
+m|Chorizo & rocket sourdough sandwich|7.5
+m|Caprese sourdough sandwich|7.5
+p|Chocolate brownie|8.5
+p|Tiramisu|8.5
+p|Nutella, custard & banana pizza|10.5
+p|Affogato|6.5

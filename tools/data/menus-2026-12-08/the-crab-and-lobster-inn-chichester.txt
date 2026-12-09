@@ -1,0 +1,26 @@
+#url https://www.crab-lobster.co.uk/bar-and-restaurant/a-la-carte-menu/
+s|Soup of the day, garlic croutons|11.25
+s|Selsey crab corn tostada, pico de gallo|17
+s|Traditional fish soup, poached langoustine|14.85
+s|Polenta fried squid, chorizo, butterbean|15.75
+s|Aloo gobi hasselback potatoes, coriander yoghurt|14
+m|Beer battered cod, hand cut chips, tartare sauce|24.5
+m|Halibut, braised beef shin, horseradish croquettes|37.5
+m|Selsey crab gratin, parmesan crumb, crab poached potatoes|36
+m|Pan fried fish of the day, seasonal greens|
+m|Roasted celeriac steak, wild mushroom bourguignon|25.5
+m|Roast rump of English lamb, parsnip puree|37.5
+d|House salad|6.5
+d|Hand cut chips|6.75
+d|Buttered new potatoes|5.5
+d|Homemade bread and butter|6.25
+d|Garden peas|5
+d|Roasted root vegetables|6.75
+d|Seasonal green vegetables|6
+p|Custard panna cotta, poached rhubarb|12
+p|Dark chocolate cremeux, salted blackberries|14.5
+p|Yoghurt & tonka bean semifreddo|11.5
+p|Peanut butter parfait, chocolate sponge, caramelised banana|12.5
+p|Ice creams and sorbets (2 scoops)|8
+p|Affogato|8.55
+p|Trio of south coast English cheese|15

@@ -1,0 +1,41 @@
+#url https://masonsrestaurant.co.uk/menus/
+s|Mixed olives & sun-blushed tomato|5.95
+s|Masons bread board|9.95
+s|Breaded whitebait, tartare sauce|6.5
+s|Charcuterie board, pate, prosciutto, chorizo|16.95
+s|Venison & onion Rioja bourguignon|9.95
+s|Pan fried king scallops, pancetta cream|16.95
+s|Hoisin duck leg arancini|7.95
+s|Smoked oil pan fried seabass, potato salad|7.95
+s|Curried pigeon breast, Madras sauce|9.5
+s|Masons salad, blue cheese, pancetta, pine nuts|7.95
+s|Roasted root vegetable & thyme soup|7.95
+s|Grilled king prawns, chorizo bruschetta|12.95
+s|Grilled goats cheese, apple, walnut|7.95
+m|10oz Australian ribeye steak|34.95
+m|8oz sirloin steak|27.95
+m|7oz fillet medallions|36.95
+m|Venison fillet Wellington|43.95
+m|Braised featherblade of beef|27
+m|Honey roast smoked gammon|27
+m|Oven roasted hake, parsley sauce|27
+m|Pan fried Barbary duck breast|28.95
+m|Grilled seabass fillets, white wine cream|27.95
+m|Grilled wing of skate, caper butter|28.95
+m|Nut roast vegan burger|27
+m|Butternut squash & pumpkin seed risotto|27
+m|Pesto penne pasta|24.95
+d|Thick hand cut chips|6.95
+d|Honey roasted parsnips|6.95
+d|Cauliflower cheese|6.95
+d|Macaroni cheese|6.95
+d|Grilled field mushrooms|6.95
+d|Mixed seasonal vegetables|2.5
+p|White chocolate & salted caramel tart|8.95
+p|Cinnamon sugar churros|7.5
+p|Kirsch cherry creme brulee|7.5
+p|Pear & Bramley apple crumble|7.5
+p|Warm chocolate brownie|8.95
+p|Trio of ice cream or sorbet|7.5
+p|Masons cheeseboard|15.95
+p|Strawberry & lemon sponge (vegan)|8.95

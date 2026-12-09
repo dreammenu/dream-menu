@@ -1,0 +1,35 @@
+#url https://estellemanor.com/wp-content/uploads/sites/3/2025/04/EM_The-Glasshouse_Main-Menu.pdf
+s|Chilled English pea soup|10
+s|Caesar salad|17
+s|British asparagus salad, brown crab mayonnaise|20
+s|Isle of Wight tomato salad|16
+s|Seekh kebab roll|14
+s|Chickpea chaat|8
+s|Chilli cheese toasts|12
+s|Dhaba salad, tandoor cauliflower|14
+m|Pizza Margherita|18
+m|Pepperoni pizza|20
+m|Anchovy, caper and olive pizza|21
+m|Primavera pizza, wild garlic, asparagus|22
+m|Bee sting pizza, nduja, hot honey|23
+m|Onglet steak frites|30
+m|Sirloin steak frites 300g|50
+m|Fish and chips|28
+m|Smashed double cheeseburger|24
+m|Chicken katsu club|24
+m|Rigatoni al forno|20
+m|Courgette and ricotta tortelloni|22
+m|Old Delhi butter chicken|26
+m|Wild mushroom matar|24
+m|Slow cooked lamb curry|28
+m|Black pepper chicken tandoor|18
+m|Lasooni paneer tandoor (garlic paneer)|18
+m|Ajwaini king prawns|28
+m|Amritsari lamb chops|38
+d|Dal makhani|8
+d|Saag aloo|9
+d|French fries|6
+d|Steamed spring vegetables|6
+d|Mixed leaf salad|6
+d|Garlic butter naan|7
+d|Basmati rice|5

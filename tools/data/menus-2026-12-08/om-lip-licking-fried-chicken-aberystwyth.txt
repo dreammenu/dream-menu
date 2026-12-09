@@ -1,0 +1,18 @@
+#url https://liplickingfriedchicken.co.uk/
+m|1pc fried chicken|2.2
+m|2pcs fried chicken|3.9
+m|4pcs fried chicken|6.3
+m|8pcs fried chicken|11.9
+m|12pcs fried chicken|16.8
+m|15pcs fried chicken|22
+s|Popcorn chicken|3.8
+s|5pcs chicken strips|5.5
+m|Chicken fillet burger|4.6
+m|Chicken fillet burger and cheese|4.85
+m|Spicy fillet burger|4.6
+m|Spicy fillet burger and cheese|4.85
+m|Vegetarian burger|4.6
+m|Vegetarian burger and cheese|4.85
+s|6pcs chicken nuggets|3.9
+s|10pcs chicken nuggets|
+s|4pcs spicy wings|

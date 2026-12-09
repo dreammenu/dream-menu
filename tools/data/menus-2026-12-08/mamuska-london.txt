@@ -1,0 +1,32 @@
+#url https://www.mamuska.net/mamuska-menu/
+s|Barszcz (beetroot soup)|3.2
+s|Barszcz z uszkami (beetroot soup with mushroom dumplings)|7.5
+s|Krokiet kapusta (cabbage crepe roll)|8
+s|Krokiet pork (pork crepe roll)|8
+s|Rosół (chicken broth)|3.7
+s|Sałatka jarzynowa (Polish vegetable salad)|6.8
+s|Smalec (lard spread on bread)|6.8
+s|Żurek (sour rye soup)|4.4
+m|Breaded ruskie pierogi (potato & cheese dumplings)|9.5
+m|Ruskie pierogi (potato & cheese dumplings)|9.5
+m|Pork pierogi|9.5
+m|Goat cheese & spinach pierogi|9.5
+m|Sauerkraut & mushroom pierogi|9.5
+m|Pierogi party platter|47.5
+m|Beef rolada (beef roll)|19.9
+m|Beer battered cod|19.9
+m|Bigos (hunter's stew)|16.9
+m|Breaded chicken breast|18.9
+m|Placki ziemniaczane (potato pancakes)|12.9
+m|Grilled kiełbasa (Polish sausage)|16.9
+m|Kotlety mielone (pork patties)|17.9
+m|Pork gołąbki (stuffed cabbage rolls)|16.9
+m|Pork gulasz (goulash)|16.9
+m|Roast turkey roll|20
+m|Schabowy (breaded pork cutlet)|18.9
+m|Vegan kotlet|16.9
+p|Sundae|6.3
+p|Naleśniki (Polish pancakes)|7.2
+p|Szarlotka (apple pie)|7.2
+p|Sernik (cheesecake)|7.2
+p|Ice cream|2.6

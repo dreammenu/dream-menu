@@ -1,0 +1,43 @@
+#url https://www.gordonramsayrestaurants.com/assets/1-Menus/Lucky-Cat/Mayfair/LUCKY-CAT-MAYFAIR-ALC-WINTER-2025.pdf
+s|Spicy edamame|7.5
+s|Salted edamame|6.5
+s|Kyoto cucumbers, sesame dressing|8.5
+s|Padron peppers, holy basil|9.5
+s|Pea guacamole, shrimp crackers|9.5
+s|Baby squid, salt & vinegar, shichimi|14
+s|Tomato salad, tofu cream|13
+s|Soft shell crab salad|18
+s|Duck salad, honey & soy, papaya|18
+s|Yellowtail tartare, caviar, yuzu|26.5
+s|Wagyu beef tataki, truffle ponzu|26
+s|Kombujime sea bass, yuzu kosho, caviar|21
+s|California maki roll (crab)|22.5
+s|Spicy tuna maki roll|22
+s|Vegetable maki roll|9.5
+s|Wagyu maki roll|24.5
+s|Salmon aburi maki roll|14
+s|Unagi maki roll (eel)|18
+s|Salmon nigiri (2pc)|9
+s|Toro nigiri (fatty tuna, 2pc)|14
+s|Sashimi selection (6pc)|32
+s|Mixed mushroom dumplings|13.5
+s|Pork & lobster gyoza|24
+s|Bonito fried duck leg bao|35
+s|Tofu & spicy avocado bao|15
+s|Sweet & sour prawns|17
+s|GFC (Korean fried chicken)|18
+s|Mushroom tempura, black garlic mayo|18
+m|Grilled miso salmon|28.5
+m|Scallops, yuzu, sweetcorn|29.5
+m|Thai baked stone bass, green curry, mussels|31
+m|Grilled Madagascan prawn, chilli lime miso|53
+m|Korean spiced black cod|46
+m|Teriyaki baby chicken, Japanese aubergine|31.5
+m|Spiced lamb chops|42
+m|Ribeye 300g, Thai chimichurri|58
+m|Short rib, Thai phat phet|40
+m|Japanese A5 wagyu sirloin|115
+d|Egg fried rice, XO sauce|20.5
+d|Smoked BBQ aubergine|19
+d|Tom kha udon noodles|20
+d|Wok fried tenderstem broccoli|15

@@ -1,0 +1,99 @@
+#url https://www.greenchillirestaurant.co.uk/order.aspx
+s|Chicken samosa|3.95
+s|Chicken chaat|4.95
+s|Chicken pakora|4.95
+s|Chicken tikka|4.95
+s|Chicken shashlik|4.5
+s|Tandoori chicken|4.95
+s|Sheek kebab|4.5
+s|Tandoori mixed starter|5.95
+s|Meat samosa|3.95
+s|Lamb tikka|5.5
+s|Shami kebab|3.95
+s|Tandoori king prawn|6.95
+s|King prawn sukka|5.95
+s|Prawn puri|4.95
+s|King prawn puri|5.95
+s|King prawn butterfly|6.95
+s|Prawn cocktail|3.95
+s|Onion bhaji|3.95
+s|Vegetable pakora|3.5
+s|Vegetable samosa|3.95
+s|Mulligatawny soup|2.95
+s|Paneer tikka|4.5
+s|Garlic mushrooms|3.25
+m|Chicken tikka (tandoori main)|10.95
+m|Tandoori mixed grill|13.95
+m|Paneer shashlik|9.49
+m|Sweet chicken jalfrezi|10.95
+m|Chicken tikka masala|10.95
+m|Green Chilli special masala|10.95
+m|Chicken Kashmir|10.95
+m|Chicken karahi|10.95
+m|Chicken jalfrezi|10.95
+m|Chicken makhani|10.95
+m|Chicken Darjeeling|11
+m|Chicken nagashor|11.45
+m|Butter chicken|10.95
+m|Chicken pasanda|10.95
+m|Chicken saag tikka special|10.95
+m|Chef special king prawn|14.5
+m|Murgh masala|10.95
+m|Chicken zeera (cumin)|10.95
+m|Chingri phool (king prawn)|14.45
+m|Pyazki chilli chicken|13
+m|Chilli tikka masala|13
+m|Chicken methi (fenugreek)|10.95
+m|Chicken korma|
+m|Chicken madras|
+m|Chicken vindaloo|
+m|Chicken bhuna|
+m|Chicken rogan josh|
+m|Chicken dopiaza|
+m|Chicken pathia|
+m|Chicken dansak|
+m|Chicken balti|9.95
+m|Chicken tikka balti|10.95
+m|Vegetable balti|8.95
+m|King prawn balti|13.5
+m|Chicken biryani|10.5
+m|Lamb biryani|11.95
+m|Vegetable biryani|9.95
+m|Green Chilli special biryani|12.95
+m|Chicken tikka kebab|9.5
+m|Doner kebab|9.25
+m|Mixed kebab|10.5
+m|Fish and chips|5.49
+m|Scampi|7.49
+m|Chicken deshi bhuna|14.95
+m|Chicken pomegranate|14.95
+m|Honey murgh|14.95
+d|Poppadom|0.7
+d|Chips|3.5
+d|Cucumber raita|1.25
+d|Pickle tray|2
+d|Bhindi bhaji (okra)|4.95
+d|Cauliflower bhaji|4.5
+d|Aloo gobi|4.5
+d|Saag aloo|4.5
+d|Bombay aloo|4.5
+d|Tarka dal|4.5
+d|Saag paneer|4.5
+d|Chana bhaji|4.5
+d|Mushroom bhaji|4.5
+d|Brinjal bhaji (aubergine)|4.5
+d|Boiled rice|2.95
+d|Pilau rice|2.95
+d|Mushroom rice|3.5
+d|Egg fried rice|3.5
+d|Keema fried rice|3.5
+d|Garlic fried rice|2.95
+d|Plain naan|2.7
+d|Keema naan|4.5
+d|Cheese naan|3.95
+d|Peshwari naan|3.95
+d|Garlic naan|2.95
+d|Paratha|4.5
+d|Stuffed paratha|4.95
+d|Chapati|1.95
+d|Puri|1.5

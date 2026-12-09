@@ -1,0 +1,36 @@
+#url https://www.fleshandbuns.com/menus/covent-garden/
+s|Chicken yaki (grilled skewer), yakitori sauce|7.4
+s|Piglet yaki (pork skewer), kochujang|8.8
+s|Padron yaki (pepper skewer)|6.4
+s|Edamame|5.5
+s|Chips & dips, rice crackers|6.9
+s|Korean fried wings|9.8
+s|Beef fat potato chips, cheese dip|6.2
+s|Corn tempura|5.9
+s|Grilled tenderstem broccoli, orange miso|6.2
+s|Tempura vegetables|9.5
+s|Fried squid, yuzu kosho mayo|9.9
+s|Grilled smashed cucumber, whipped tofu|5.5
+s|Soft shell crab, spicy citrus mayo|13.9
+s|Seared tuna sashimi, truffle ponzu|8.9
+s|Ebi dragon maki (prawn sushi roll)|9.9
+s|Spicy tuna maki|8.9
+s|Salmon + avocado maki|9.5
+s|Salmon + tuna ceviche|9.8
+s|Avocado miso maki|7.2
+s|Seared salmon nigiri|5.5
+s|Seared wagyu nigiri|6.8
+m|Japanese fried chicken with bao buns|14.4
+m|Confit shredded duck leg with bao buns|15.5
+m|Wagyu rump steak with bao buns|18.8
+m|Miso grilled aubergine with bao buns|10.9
+m|Braised beef short rib, chipotle miso|18.8
+m|Crispy piglet belly, mustard miso|15.2
+m|Salmon teriyaki with bao buns|15.9
+m|Braised toban djan lamb (chilli bean paste)|18.7
+m|Japanese fried oyster mushroom with bao buns|12.5
+p|Kinako doughnuts (roasted soybean flour)|9.8
+p|S'mores|9.9
+p|Cheesecake|9.9
+p|Taiyaki (fish-shaped waffle)|8.9
+p|House made sorbets|5

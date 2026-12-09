@@ -1,0 +1,23 @@
+#url https://babybao.co.uk/pages/the-pond-brighton
+s|Pork belly bao, cucumber, peanut, hoisin|7.5
+s|Tofu bao|7
+s|Fried chicken bao, gochujang glaze|7.5
+s|Panko prawn bao, sriracha mayo|7.5
+s|Braised mushroom bao, kimchi|7
+s|Crispy cauliflower bao|7
+s|Beef rendang bao|7.5
+s|Taiwanese fried chicken|8
+s|Karaage oyster mushrooms|7
+s|Sweet and sour tofu|7
+s|Grilled chicken skewers, satay|7.5
+s|Salt and pepper squid|8
+s|Roasted aubergine, spicy miso|6
+s|Sambal buttered corn|6
+s|Sesame rice crackers, whipped tofu|6
+d|Baby Bao loaded chips|7
+d|Salt and pepper chips|7
+d|Chips|4.5
+d|Prawn crackers|3.5
+d|Smacked cucumbers|3.5
+d|Kimchi and green bean salad|4
+p|Fried cinnamon bao, soy condensed milk|5

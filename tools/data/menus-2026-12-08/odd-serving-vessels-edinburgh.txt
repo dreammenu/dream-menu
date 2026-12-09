@@ -1,0 +1,31 @@
+#url https://static1.squarespace.com/static/5e6121a4b366407c88962a45/t/6afcc2a1b1c94d49416e49f2/1794949793568/MF_newmenu_26_A3fold_16_11.pdf
+s|Oysters, mignonette|18
+s|Langoustines|25
+s|Crab salad, fennel|28
+s|Raw scallops, citrus|24
+s|Pint of prawns|22
+s|Mussel flatbread, marinière|17
+s|Blue cheese and pear flatbread|17
+s|Gougères (Comté cheese puffs)|12
+s|Oeuf en meurette (egg in red wine sauce)|18
+s|Shallot tatin|18
+s|Celeriac remoulade|9.5
+s|Burrata, anchovy toast|19
+s|Beetroot salad, radicchio|16
+s|Courgette and ricotta salad|15
+s|Strasbourg sausage salad|20
+s|Chicken Caesar salad|24
+m|Cod, girolles, grapes|40
+m|Whole roast chicken for two|80
+m|Chateaubriand for two|98
+m|Pepper fillet steak|52
+m|Steak frites|38
+m|Roast duck, blackberries|35
+m|Half roast chicken|32
+m|Steak Diane, tableside|28
+m|Beef tartare, tableside|26
+d|Pain de campagne|6
+d|Mashed potato|7
+d|Frites|7
+d|Pommes paillasson (potato cake)|10
+d|Seasonal greens|11

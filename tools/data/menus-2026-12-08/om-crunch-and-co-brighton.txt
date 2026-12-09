@@ -1,0 +1,13 @@
+#url https://crunchandco.co.uk/
+m|Classic grilled cheese sandwich (béchamel)|5.5
+m|Blue cheese & caramelised onion grilled sandwich|6.8
+m|Sundried tomato & basil grilled sandwich|7.25
+m|Roasted pepper & red onion grilled sandwich|7.25
+m|Mushroom & oregano grilled sandwich|7.25
+m|Tuna grilled sandwich|7.85
+m|Gammon grilled sandwich|7.85
+m|Brie & Parma ham grilled sandwich|7.85
+m|Meatball grilled sandwich|7.85
+m|Chicken & chorizo grilled sandwich|7.95
+m|Beef brisket grilled sandwich|8.85
+s|Soup of the day|5.25

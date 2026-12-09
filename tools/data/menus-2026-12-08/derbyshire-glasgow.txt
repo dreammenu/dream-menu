@@ -1,0 +1,26 @@
+#url https://irp.cdn-website.com/49f8d3fb/files/uploaded/December+Main+Menu+26.pdf
+s|Roast parsnip soup|7.95
+s|Pork and chestnut terrine|11.95
+s|Cured salmon|11.95
+s|Salt baked celeriac|9.95
+s|Ox cheek croquette|12.95
+s|Fisherman's crumble|11.95
+s|Whole baked Camembert|11.95
+s|Honey roast chipolatas|6.95
+s|Pork pie|8.5
+d|Homemade bread|5.95
+m|Fish and chips|19.95
+m|Venison burger|18.5
+m|Chestnut, apricot and cranberry burger|17.5
+m|Hand raised steak pie|20.5
+m|Ocean pie|19.95
+m|Roast ham|19.95
+m|Pork tenderloin|23.95
+m|Roast turkey|19.95
+m|Dry aged fillet of beef|38
+m|Winter squash risotto|17.95
+m|Pan fried sea bass|22.95
+d|Koffmann fries|4.95
+d|Triple cooked chips|4.95
+d|Baked cauliflower cheese|4.95
+d|Roasted roots|4.95

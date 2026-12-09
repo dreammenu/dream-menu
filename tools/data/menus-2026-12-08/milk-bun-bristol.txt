@@ -1,0 +1,13 @@
+#url https://milkbun.co.uk/
+s|Buttermilk chicken wings, gochujang glaze|9.95
+s|Chicken strips, pickles, lemon & chive mayo|8.75
+s|Fried pickles, sriracha mayo|4.95
+m|Bronx Chicken, buttermilk fried chicken thigh burger|14
+m|Triad, fried chicken thigh, Asian slaw, hoisin|16
+m|Chicken El Chapo, fried chicken, chimichurri mayo, chilli cheese|16
+m|Bronx Vegan burger|14
+m|Vegan Pablo burger, chilli jam, peanut butter|15
+m|Vegan El Chapo burger|15
+d|Fries|4.5
+d|Bronx fries, cheese sauce, bacon, parmesan|8.95
+d|Slaw|4.25

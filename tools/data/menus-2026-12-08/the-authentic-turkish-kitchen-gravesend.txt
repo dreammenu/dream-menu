@@ -1,0 +1,15 @@
+#url https://turkishkitchengravesend.uk/category/menu/kebabs
+m|Lamb doner|9.9
+m|Chicken doner|9.9
+m|Mixed doner|9.9
+m|Lamb doner and chips|11.9
+m|Lamb shish|14.9
+m|Chicken shish|13.5
+m|Chicken kofte|13
+m|Chicken wings (grilled)|13
+m|Butterflied chicken|13.9
+m|Adana kofte (spiced minced lamb skewer)|13
+m|Lamb chops|20
+m|Lamb ribs|18
+m|Mixed grill|23
+m|Chops, ribs and wings|23

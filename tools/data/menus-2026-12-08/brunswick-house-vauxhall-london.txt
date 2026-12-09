@@ -1,0 +1,23 @@
+#url https://brunswickhouse.london/wp-content/uploads/2026/10/October-Sunday-Lunch.pdf
+s|Olives, orange, garlic and thyme|5
+d|Grilled potato bread, green garlic butter|6
+s|Pickles and ferments|7
+s|Crispy potato cake, chopped tuna|4
+s|Devilled egg, trout roe, sesame|4
+s|Spring leaves, Spenwood cheese|13
+s|Delica pumpkin, ricotta, zaatar|14
+s|Aubergine, plum, labneh, mint|14
+s|Cornish bluefin tuna, sea buckthorn|19
+s|Raw Dexter beef, smoked bone marrow|15
+s|Roast bone marrow, Yorkshire pudding|12
+m|Roasted cauliflower, ceps, sherry sauce|24
+m|Roast cod, saffron broth, charred broccoli|31
+m|Tamworth pork belly, pear, rocket|25
+m|Wood-fired brill, vadouvan, brown crab (to share)|82
+m|Beef shin lasagna, mushroom, bone marrow (to share)|45
+m|Roast chicken, fried thighs, salsify (to share)|60
+m|Wood-fired Hereford wing rib 800g (to share)|95
+d|Roast potatoes|6
+d|Yorkshire puddings x3|6
+d|Green salad|8
+d|Buttered carrots|8

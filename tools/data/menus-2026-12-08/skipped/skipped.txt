@@ -262,6 +262,185 @@ om-kricket-london|Kricket|own menu page has no dish list or PDF
 om-singburi-london|Singburi|own site singburi.london has no menu (daily changing)
 om-french-house-london|The French House|no menu on website (handwritten daily)
 om-tamil-prince-london|The Tamil Prince|call limit hit; menu at https://www.thetamilprince.com/menus
+ewings-belfast|Ewings|fishmonger, no restaurant menu
+bao-birmingham|Bao|venue not identifiable, no own-site menu found
+deathrow-pizza-birmingham|Deathrow Pizza|build-your-own pizza, no set menu published
+om-windmill-brighton|The Windmill|menu PDF is image-only
+om-boho-gelato-brighton|Boho Gelato|no menu on own site, listings only
+om-cor-bristol|COR|no own-site menu in search results
+om-bap-haus-mex-caerphilly|Bap Haus Mex|no own-site menu, listings/social only
+verdant-aberdeen|Verdant Brewing|food menu only in Google Drive folder
+om-raj-kettering|The Raj|menu PDFs stuck in redirect loop
+tada-leeds|Tada|menu PDF failed to load (client error)
+farsley-fire-and-smoke-x|Farsley Fire and Smoke|hot food menu loads dynamically, no text
+om-ox-club-leeds|Ox Club|listed as closed; menus only on visitleeds listing
+buyers-club-liverpool|Buyers Club|fetch of buyers-club.co.uk/menu needed approval (blocked)
+potarch-london|Potarch|actually Potarch Cafe Banchory; no own-site menu in results
+lisboeta-london|Lisboeta|closed; no own-site menu
+albert-schloss-manchester|Albert Schloss|no own-site food menu in results (aggregators only)
+tom-kerridges-the-coach-marlow|Tom Kerridge's The Coach|no own-site menu in results
+bar-iberico-nottingham|Bar Iberico|no own-site menu in results (aggregators only)
+flint-heaton-newcastle|Flint|flintpizza.co.uk fetch needed approval (blocked)
+sultan-kitchen-walthamstow-london|Sultan Kitchen|Turkish bakery, no own website menu
+om-heritage-thornbury|Heritage|venue not found in results
+swift-soho-london|Swift Soho|menu page redirect needed approval (blocked)
+om-mr-zengs-liverpool|Mr. Zeng's|not searched
+londons-chinatown-edinburgh|London's Chinatown|not searched
+cafe-continental-stalybridge|Cafe Continental|not searched
+newark-upon-trent-michelin-x|Taylor's|not searched
+fabio-s-durham|Fabio's|not searched
+pick-thai-grainger-market-newcastle|Pick Thai|not searched (market stall)
+om-haggit-chippy-oldham|Haggit Chippy|not searched
+om-ivor-dewdney-plymouth|Ivor Dewdney|not searched
+om-sitwell-fish-bar-spondon|Sitwell Fish Bar|not searched
+basil-co-whitstable|Basil & Co|not searched
+welbeck-estate-glasgow|Welbeck Estate|not searched
+butley-orford-oysterage-orford|Butley Orford Oysterage|no own-site menu in search results
+hudson-bar-belfast|Hudson Bar|own site fetch refused (approval)
+om-ampthill-tandoori-bedford|Ampthill Tandoori|own site has no menu content
+velvet-tide-bar-and-dining-birmingham|Velvet Tide Bar and Dining|venue is in Broughty Ferry, Dundee; no own site found
+habanero-s-birmingham|Habanero's|own site fetch failed (robots unreachable)
+ki-cchin-bournemouth|Ki-cchin|no own-site menu in search results
+mangosteen-bristol|Mangosteen|menu is image only
+om-hart-bakery-bristol|Hart Bakery|own site lists breads only, no menu
+om-wilsons-fish-and-chips-chingford|Wilson's Fish and Chips|own site menu fetch failed (client error)
+om-fiorentinis-derry|Fiorentini's|no own website
+om-everest-cash-and-carry-folkestone|Everest Cash and Carry|shop, not a restaurant
+om-franks-pizzeria-kettering|Frank's Pizzeria|no own website
+om-royal-bengal-kettering|The Royal Bengal|own site has no menu; menu URL refused (approval)
+om-oktopus-liverpool|Oktopus|closed; no own-site menu
+the-raglan-walthamstow-london|The Raglan|no own-site menu in search results
+the-northwic-london|The Northwic|venue is in Norwich; no own-site menu in search results
+bancone-covent-garden-london|Bancone Covent Garden|no own-site menu in search results
+bonheur-by-matt-abe-london|Bonheur by Matt Abé|no own-site menu in search results
+fat-pat-s-x|Fat Pat's|no own website (delivery listings only)
+redhouse-newcastle-upon-tyne|Redhouse|no own-site menu link in search results
+kushi-ya-nottingham|Kushi-ya|no own-site menu in search results
+bottega-caruso-margate|Bottega Caruso|only third-party PDF found
+packington-ashby-de-la-zouch|Packington|not searched
+om-imperial-teas-lincoln|Imperial Teas|not searched
+coupette-london|Coupette|not searched
+the-grange-ealing-london|The Grange|not searched
+pablos-x|Pablo's, Pilgrim Street|not searched
+shawarma-grill-house-newcastle|Shawarma Grill House|not searched
+om-bap-haus-mex-newport|Bap Haus Mex|not searched
+cafe-rojano-padstow|Cafe Rojano|not searched
+om-fission-chips-st-agnes|Fission Chips|not searched
+om-healeys-cornish-cyder-farm-truro|Healey's Cornish Cyder Farm|not searched
+lake-road-kitchen-ambleside|Lake Road Kitchen|menu page fetch refused (permission)
+om-bap-haus-mex-barry|Bap Haus Mex|own ordering page has no readable menu
+flout-belfast|Flout!|no own website menu found, rotating slices
+1887-restaurant-birmingham|1887 Restaurant|no Birmingham venue found in search
+alfred-works-birmingham|Alfred Works|food hall with many traders
+vieni-birmingham|Vieni|no own website menu found
+om-glazed-brighton|Glazed|no own website menu (listings only)
+om-shuffle-brighton|Shuffle|cocktail bar, drinks-only menu
+crave-bristol|Crave|own menu page has no readable dishes
+ernies-pizza-bristol|Ernie's Pizza|no own website menu found
+la-piola-italian-leeds-x|La Piola|menu PDF only on visitleeds listing, no own site
+dumpling-time-liverpool|Dumpling Time|own ordering site has no readable menu
+stile-chester|Stile|no own website menu found
+automat-mayfair-london|Automat|no own website menu found
+the-cow-westbourne-park-london|The Cow|own site only has private dining set menus
+10-tib-lane-manchester|10 Tib Lane|no own website menu URL in search
+circolo-popolare-manchester-manchester|Circolo Popolare Manchester|own menu site fetch failed (client error)
+kenji-manchester-arndale-x|KENJI Manchester Arndale|gift shop, not a restaurant
+om-chuchos-tacos-newcastle|Chucho's Tacos|no own website menu found
+dobson-and-parnell-newcastle|Dobson & Parnell|no own website menu found
+om-craftworks-newquay|Craftworks|Newquay pop-up closed (Padstow menu written separately)
+maria-sheffield-x|Maria|no own website menu URL in search
+loch-and-tyne-old-windsor|Loch & Tyne|no own website menu URL in search
+roots-york|Roots|tasting menu only, no own website menu URL in search
+om-dough-hut-leeds|Dough Hut|no own website menu found (donut shop, listings only)
+the-pursuit-of-hoppyness-portsmouth|The Pursuit of Hoppyness|no own website menu found
+om-italian-market-kitchen-kettering|Italian Market Kitchen|no own website menu found
+om-habibs-bradford|Habib's|not searched
+om-other-bristol|Other|not searched
+om-farmhouse-coventry|The Farmhouse|not searched
+om-elephant-devon|The Elephant|not searched
+harker-s-farm-shop-clipston-on-the-wolds|Harker's Farm Shop|not searched
+tooting-glasgow|Gourmet 2|not searched
+corrochio-s-glasgow|Corrochio's|not searched
+game-of-cones-fowey|Game of Cones|not searched
+om-flapjackery-wells|Flapjackery|not searched
+om-black-swan-yorkshire|The Black Swan|not searched
+the-lighthouse-ashbourne|The Lighthouse|no own-site menu in search (tasting menu only)
+hudsons-steakhouse-bath|Hudsons Steakhouse|fetch of own site refused (approval)
+belfast-and-i-x|A restaurant in Belfast|not an identifiable venue
+society-birmingham-birmingham|Society Birmingham|food hall, many traders
+hen-chickens-birmingham|Hen & Chickens|own-site PDF unreachable (robots.txt error)
+samo-bistro-birmingham|Samo Bistro|own site unreachable (robots.txt error)
+lomito-gerrards-cross|Lomito|a la carte is PDF only, call limit reached
+om-happy-maki-brighton|Happy Maki|image-only menu; order site needed approval
+om-terre-terre-brighton|Terre Terre|only outdated archived menus on own host
+om-purezza-bristol|Purezza|Bristol branch closed; no own-site menu link in search
+om-cloth-ear-belfast|The Cloth Ear|no own-site menu link in search
+om-kwong-yick-carmarthen|Kwong Yick|no own website (listings only)
+om-forest-side-cumbria|The Forest Side|tasting menu dishes only in PDFs, call limit reached
+rainey-s-chippy-donaghadee|Rainey's|own placeweb site needed approval
+om-i-am-doner-harrogate|I am Döner|no own-site menu link in search
+om-lee-garden-kettering|Lee Garden|no own website (listings only)
+om-bundobust-liverpool|Bundobust|own ordering page has no readable menu text, call limit reached
+hickory-s-smokehouse-chester|Hickory's Smokehouse|main menu page has no readable dishes
+om-bobbys-leicester|Bobby's|menu only as unlinked PDF
+om-20-stories-manchester|20 Stories|no own-site menu link in search
+om-hand-and-flowers-marlow|The Hand & Flowers|no own-site menu link in search
+21-newcastle|21|a la carte only as PDF, call limit reached (fixed-price menu only read)
+om-bragazzis-sheffield|Bragazzi's|café; no own-site menu link in search
+sloppy-s-york|Sloppy's|menu only as PDF, call limit reached
+smokestak-shoreditch-london|Smokestak|no own-site menu link in search
+om-get-baked-leeds|Get Baked|Headingley shop closed; site is mail-order cake shop only
+lirica-marble-arch-london|Lírica|no own-site menu link in search
+duration-london|Duration Brewing|no own food menu (rotating street food traders)
+om-scarlet-hotel-newquay|The Scarlet Hotel|no own-site menu link in search
+soku-newcastle|Soku|pop-up residency; no own-site menu link in search
+om-alchemilla-nottingham|Alchemilla|tasting menu; no own-site menu link in search
+louis-london|Louis|not searched
+auld-hag-london|Auld Hag|not searched
+green-lanes-bakeries-x|Green Lanes bakeries|not a single venue
+novelty-and-giant-versions-glasgow|Señor Ceviche|not searched
+yum-bun-london|Yum Bun|not searched
+innis-hackney-london|Innis|not searched
+aftertaste-manchester|Aftertaste|not searched
+mulligans-bar-manchester|Mulligans Bar|not searched
+the-lost-wanderer-portsmouth|The Lost Wanderer|not searched
+om-purbeck-house-hotel-swanage|Purbeck House Hotel|not searched
+om-robin-hood-inn-yorkshire|The Robin Hood Inn|not searched
+om-lovage-by-lee-smith-bakewell|Lovage by Lee Smith|no own-site menu in search results
+saint-pauls-market-birmingham|Saint Paul’s Market|market, skipped
+om-blackpool-pleasure-beach-blackpool|Blackpool Pleasure Beach|theme park, skipped
+cartmel-edinburgh|Cartmel Village Shop|shop, skipped
+welsh-venison-centre-x|Welsh Venison Centre|farm shop, skipped
+om-leeds-kirkgate-market-leeds|Leeds Kirkgate Market|market, skipped
+bimber-x|Bimber Distillery|distillery, no food menu, skipped
+cofradia-de-pescadores-newcastle-upon-tyne|Cofradia De Pescadores|in Spain not UK, skipped
+om-adventure-island-southend-on-sea|Adventure Island|theme park, skipped
+om-sagar-sweet-centre-west-bromwich|Sagar Sweet Centre|sweet shop, skipped to save searches
+om-tutto-brighton|Tutto|menu page renders no items (JS)
+om-reg-the-veg-bristol|Reg The Veg|greengrocer, no food menu
+om-hipping-hall-cumbria|Hipping Hall|no own-site menu in search results
+om-half-moon-hull|Half Moon|no own website found
+om-nicks-fish-and-chips-kettering|Nick’s Fish and Chips|no own website, listings only
+power-corruption-and-lies-leeds|Power Corruption and Lies|no own-site menu in search results
+om-owl-and-the-pussycat-leicester|The Owl & The Pussycat|no own-site menu in search results
+om-beaverbrook-hotel-leatherhead|Beaverbrook Hotel|a la carte PDF fetch refused (approval not answered)
+bar-glue-liverpool|Bar Glue|cocktail bar, no food served
+poor-boys-kingston-upon-thames|Poor Boys|no own-site menu in search results
+bricklayers-arms-putney-london|Bricklayer's Arms|Putney pub has no own food menu (results were other Bricklayers Arms)
+bangkok-diners-club-glasgow|Bangkok Diners Club|no own website; reported closed
+om-italian-fish-club-liverpool|Italian Fish Club|menu PDF fetch failed (robots unreachable)
+laphet-london|Laphet|own menu page fetch failed (site error)
+bao-borough-london|Bao Borough|own site lists only a few unpriced dishes, no full menu
+the-free-trade-inn-newcastle|The Free Trade Inn|not searched (search allowance)
+new-wave-glasgow|New Wave Ramen|no own-site menu in search results
+om-bar-san-juan-manchester|Bar San Juan|no own-site menu in search results
+sosban-old-butchers-menai-bridge|Sosban & The Old Butchers|surprise tasting menu, no published menu
+mouneh-kitchen-norwich|Mouneh Kitchen|no own website (market container trader)
+the-woodmans-arms-newcastle|The Woodmans Arms|own menu page renders section titles only
+mestizo-mexican-restaurant-tequila-bar-portsmouth|Mestizo Mexican Restaurant & Tequila Bar|search returned only the London Mestizo; no Portsmouth own-site menu
+brewstone-swansea|Brewstone|no own-site menu in search results
+clucking-oinks-york|Clucking Oinks|no own website, only food-hall and delivery listings
+om-rick-steins-the-seafood-padstow|Rick Stein’s The Seafood Restaurant|a la carte PDF fetch refused (approval not answered)
 roots-and-fruits-glasgow|Roots and Fruits|cafe menu is a JPG image only; page text lists breakfast dishes without prices
 curious-liquids-x|Curious Liquids|bar menu only via Google Docs/Drive link, not readable
 stereo-glasgow|Stereo|food menu not in page text on stereocafebar.com, no readable menu link

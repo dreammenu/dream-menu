@@ -1,0 +1,24 @@
+#url https://bun.house/pages/bun-house-chinatown
+s|Custard bun, salted egg yolk|
+s|Chicken bun, lemongrass coconut curry|
+s|Lamb bun, lamb belly, cumin, chilli|
+s|Pork bun, BBQ pork belly|
+s|Beef bun, beef flank, black pepper|
+s|Veg bun, mushrooms, water chestnut|
+s|Har gau (prawn dumplings)|
+s|Siu mai (prawn and pork dumplings)|
+s|Soy vinegar wontons, prawn or veg|
+s|Hot and sour wontons|
+s|Dan dan wontons|
+m|Wonton noodle soup|
+s|Suoyi cucumber, soy vinaigrette|
+s|Mala waffle fries, curry mayo|
+s|Salt and pepper squid|
+s|Hoisin sesame cheung fun (rice noodle rolls)|
+s|Kung pao fried chicken|
+s|Crispy tofu, five spice sticky sauce|
+s|Grumpy Grandma chilli green beans|
+m|Satay beef ragu noodles|
+m|Chilli-garlic beef fried rice|
+d|Steamed jasmine rice|
+p|Kaya French toast (coconut jam)|

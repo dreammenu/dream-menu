@@ -1,0 +1,27 @@
+#url https://www.hitchensbarn.co.uk/alacarte.html
+s|Marinated olives|
+s|Pickled cockles|7
+s|Fennel salami|7.5
+s|Roasted chorizo, honey and Dijon mustard|8
+s|Cauliflower soup, Welsh rarebit crouton|10
+s|Chicken liver parfait, fig chutney, brioche|13.5
+s|Scallops and crispy black pudding|16
+s|Twice baked Red Leicester and Lincolnshire Poacher souffle|13.5
+s|Pork and chorizo terrine|13
+s|Grilled wood pigeon salad|13.5
+s|Goats cheese and beetroot cheesecake|12.5
+m|Stonebass, Brixham crab risotto|28
+m|Grilled pork chop, black pudding, mash|28
+m|Cornish turbot on the bone, clams|32
+m|Rib eye steak|40
+m|Venison loin|30
+m|Potato gnocchi|25
+m|Smoked haddock souffle|26
+d|Hand cut chips|6
+d|Tenderstem broccoli|8
+d|Green beans|7.5
+p|Chocolate and peanut butter tart|12
+p|Plum cheesecake|10
+p|Sticky toffee pudding|10
+p|White chocolate rice pudding|10
+p|Affogato|10

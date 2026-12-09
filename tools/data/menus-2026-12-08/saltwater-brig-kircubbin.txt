@@ -1,0 +1,46 @@
+#url https://www.saltwaterbrig.com/menu
+s|Soup of the day, wheaten bread|7.5
+s|Hoisin pulled beef bao buns|9.5
+s|Crispy honey chilli chicken|8.95
+s|Seafood pot, Portavogie prawns, smoked salmon|12.95
+s|Panko crumbed French brie wedge|8.5
+s|Classic Caesar salad|8.95
+s|Korean BBQ chicken wings|9
+s|Chicken liver and brandy pate|9
+s|Falafel fritters|8
+m|Pan fried seabass|24.95
+m|Parmesan chicken|21.95
+m|Beer battered Portavogie scampi|19.95
+m|10oz Hereford sirloin steak|32.95
+m|Beer battered cod fillet|19.95
+m|Southern fried chicken goujons|18.95
+m|Slow roasted silverside of beef|19.95
+m|Chicken curry|19
+m|Lemon and black pepper plaice fillets|24.5
+m|Chicken and chorizo pasta|19.95
+m|Open Portavogie prawn and smoked salmon salad|24.95
+m|Bang bang chicken salad|18.95
+m|Bacon cheeseburger|19.5
+m|Southern fried chicken fillet burger|19.5
+m|Beef and bird burger|21.95
+m|Veggie combo|18.5
+m|Cauliflower and quinoa burger|16.95
+m|Spinach and ricotta tortellini|16.95
+m|Falafel fritters main|16.95
+d|Hand cut chips|5
+d|Skinny fries|5
+d|Garlic chips|5
+d|Champ|5
+d|Creamed garlic potatoes|5
+d|Chilli and mayo cubes|5
+d|French fried onion rings|5
+d|Chef's salad|5
+d|Seasonal vegetables|5
+p|Apple crumble|8.5
+p|Biscoff cheesecake|8.5
+p|Lemon tart|8.5
+p|Kinder cookie pie|8.5
+p|Chocolate fudge cake|8.5
+p|Vegan chocolate orange torte|8.5
+p|Pavlova|8.5
+p|Vegan ice cream|4.75

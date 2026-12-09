@@ -1,0 +1,39 @@
+#url https://olbyscreativehub.co.uk/food/menus/
+s|Mozzarella sticks, tomato salsa|7.95
+s|Carib hot wings|8.95
+s|Feta and portobello|8.5
+s|Jalapeno poppers|7.95
+s|Sweetcorn fritters|8.4
+s|Salt and pepper squid|8.75
+s|Blackened garlic prawns|9.75
+s|Chilli and mango prawns|8.95
+s|Jerk chicken|11.75
+s|Coconut chicken|11.4
+s|Loaded potato skins|9.95
+s|BBQ soaked ribs|10.45
+s|Antipasto platter|10.25
+m|Jerk chicken burger|15.95
+m|Soul stack burger|16.95
+m|Classic beef burger|15.5
+m|Falafel and spinach burger|14
+m|Spicy bean burger|13.5
+m|Hot dog, skin on fries|14
+m|Jerk BBQ rack of ribs|18.25
+m|Moving Mountains plant burger|14.95
+m|Moving Mountains plant hot dog|13.45
+m|Grilled jerk chicken salad|14.55
+m|Falafel and beetroot salad|14
+m|King prawn and mango salad|15.5
+d|Sweet potato fries|5.25
+d|Olby's slaw|3.75
+d|Cajun onion rings|4.95
+d|Skin on fries|4.25
+d|Grilled halloumi|4.5
+d|Corn on the cob|3.5
+p|Sticky toffee pudding|6.5
+p|Vanilla cheesecake|6.75
+p|Treacle tart|6.5
+p|Chocolate sponge|6.5
+p|Apple lattice|6.5
+p|Apple crumble|6.5
+p|Vanilla ice cream|4

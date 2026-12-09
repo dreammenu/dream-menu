@@ -1,0 +1,51 @@
+#url https://www.rocksaltbristol.co.uk/food-menu-new/
+s|Veg spring rolls|5
+s|Duck spring rolls|7
+s|Salt and pepper chicken|7
+s|Salt and pepper prawn|9
+s|Mongolian chicken|7
+s|Chilli chicken|7
+s|Crispy chilli beef|8
+s|Cauliflower Manchurian|6
+s|Chilli paneer|6
+s|Veg dim sum|6
+s|Pork dim sum|7
+s|Poppadoms|4
+s|Onion bhajis|5
+s|Malai broccoli|6
+s|Fish pakora|8
+s|Tandoori lamb chops|9
+s|Basil paneer tikka|6
+s|Achari chicken tikka|7
+s|Samosa chaat|
+m|Kung Pao tofu|10
+m|Sweet and sour chicken|12
+m|Beef in black bean sauce|12
+m|Szechuan pork|12
+m|Prawns in oyster sauce|13
+m|Chicken noodles|7
+m|Murg butter masala (butter chicken)|12
+m|Murg saagwala (chicken spinach)|12
+m|Chicken korma|12
+m|Kori gassi chicken curry|12
+m|Kashmiri lamb|13
+m|Railway lamb curry|13
+m|Chicken biryani|13
+m|Lamb biryani|14
+m|Baingan theeyal (aubergine curry)|12
+m|Khadai duck|15
+m|Pork vindaloo|15
+m|Lamb raan|15
+m|Kerala beef curry|15
+m|Fish coastal curry|16
+m|Prawn Chettinad|16
+m|Lahsooni dal (garlic lentils)|8
+m|Matar paneer|10
+m|Palak paneer|10
+m|Dal makhani|
+d|Egg fried rice|6
+d|Pilau rice|3.5
+d|Tandoori roti|3
+d|Lachha paratha|3.5
+d|Chilli cheese naan|3.5
+d|Garlic naan|3.5

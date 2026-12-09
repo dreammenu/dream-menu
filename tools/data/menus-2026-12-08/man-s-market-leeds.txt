@@ -1,0 +1,50 @@
+#url https://mansmarkets.com/wp-content/uploads/2025/09/Mans-Market-A-La-Carte-Menu.pdf
+s|Prawn crackers|3.5
+s|Edamame beans|3.95
+s|Crispy mock seaweed|3.95
+s|Chinese nachos, BBQ pulled chicken|9.95
+s|Sweetcorn soup|5.5
+s|Hot and sour soup|5.5
+s|Pork wonton soup|7.95
+s|Dim sum selection|19.5
+s|Peking duck pancakes (quarter)|12.5
+s|Chinese spare ribs|8.95
+s|Spring rolls|8.95
+s|Popcorn chicken|8.5
+s|Sticky belly pork bites|8.5
+s|Crispy pork parcels|7.75
+s|Gyozas|8.25
+s|Satay chicken|8.95
+s|Bang bang panko tofu|8.95
+s|Chicken wings|7.95
+s|Firecracker cauli wings|9.95
+s|Sesame prawn toast fingers|6.95
+s|Hot honey halloumi fries|8.95
+m|Salt and pepper platter|22.5
+m|Sweet and sour|15.75
+m|Crispy chilli beef|15.95
+m|Duck and pork char siu|15.5
+m|Kung pao|16.25
+m|Black bean and pepper|15.95
+m|Cantonese satay|16.5
+m|Mongolian beef|15.95
+m|Black truffle and honey chicken|15.5
+m|Typhoon salt and pepper|15.5
+m|Chinese curry|9.75
+m|Mans fried rice|12
+m|Chow mein|13
+m|Duck fried rice|15
+m|Singapore noodles|13
+m|Yakisoba noodles|13
+m|Black truffle and mushroom rice|13
+m|Hoisin duck|15.75
+m|Sweet chilli halloumi|16.25
+d|Egg fried rice|4.95
+d|Steamed rice|4.5
+d|Singapore rice|4.95
+d|Stir-fried noodles|6.5
+d|Chips|4
+d|Salt and pepper chips|5.5
+d|Broccoli, chilli and garlic|5.5
+d|Garlic Chinese greens|5.5
+d|Spice bag, crispy beef|10.95

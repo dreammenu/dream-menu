@@ -1,0 +1,65 @@
+#url https://app.laporchetta.uk/menu/index
+s|Antipasto misto (cured meats)|10.9
+s|Bruschetta|8.1
+s|Burrata, cherry tomatoes, rocket|10
+s|Mozzarella in carrozza (fried breaded mozzarella)|8.1
+s|Insalata tricolore, buffalo mozzarella, avocado|9.6
+s|Garlic pizza bread|7.7
+s|Rosemary focaccia|7.7
+s|Gamberetti alla diavola (spicy prawns)|8.5
+s|Prosciutto e bocconcini|10
+s|Cozze alla provinciale (mussels)|11.2
+s|Insalata di mare (seafood salad)|12.6
+s|Bresaola, rocket and parmesan|10.4
+m|Spaghetti bolognese|14.6
+m|Fusilli alla campagnola|14.6
+m|Penne arrabbiata|11.9
+m|Gnocchi gorgonzola|13.7
+m|Gnocchi sorrentina|13.7
+m|Penne amatriciana|14.2
+m|Tagliatelle carbonara|13.8
+m|Rigatoni alla puttanesca|13.8
+m|Spaghetti marinara (seafood)|17.1
+m|Spaghetti alle vongole (clams)|15.5
+m|Tagliatelle salmone|16.4
+m|Penne al pesto|17.5
+m|Tortellini aurora|16
+m|Risotto marinara (seafood)|17
+m|Linguine king prawns and mussels|16.5
+m|Linguine mushroom and truffle cream|14.9
+m|Lasagne della casa|13.3
+m|Melanzane parmigiana (aubergine)|13
+m|Pollo alla milanese (breaded chicken)|21.9
+m|Stinco di maiale (pork shank)|23.1
+m|Insalata di pollo (chicken salad)|18.8
+m|Pizza Margherita|11.5
+m|Pizza Diavola|13.2
+m|Pizza Fiorentina (spinach, egg)|13.8
+m|Pizza Quattro formaggi|14.3
+m|Pizza Funghi|12.6
+m|Calzone|15.5
+m|Pizza Porchetta|17
+m|Pizza Napoletana|14.4
+m|Pizza Tartufo (truffle)|14.4
+m|Pizza Vegano|14.3
+m|Pizza Quattro stagioni|15.5
+m|Pizza Capricciosa|14.8
+m|Pizza Lucio, bresaola, rocket|17
+m|Pizza Calabrese|17.1
+d|Insalata mista (mixed salad)|4.5
+d|Tomato and onion salad|4.5
+d|Rocket and parmesan salad|5
+d|Marinated olives|4
+d|Pan fried broccoli, chilli and garlic|4.5
+p|Cassata ice cream|7.1
+p|Coconut ice cream|7.1
+p|Lemon sorbet|7.1
+p|Tiramisu|7.5
+p|Panna cotta|6.5
+p|Creme caramel|6.5
+p|Ferrero Rocher semifreddo|7.5
+p|Tartufo nero|7.1
+p|Torta della nonna|7.1
+p|Profiteroles|6.5
+p|Chocolate souffle|7
+p|Ricotta e pera (ricotta and pear cake)|7.1

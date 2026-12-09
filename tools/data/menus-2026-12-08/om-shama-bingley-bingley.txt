@@ -1,0 +1,74 @@
+#url https://www.shamabingley.co.uk/menu/
+s|Seekh kebab sizzler|5.95
+s|Mixed tikka sizzler|6.95
+s|Liver tikka sizzler|6.10
+s|Lamb tikka sizzler|6.45
+s|Lamb chops sizzler|6.45
+s|Chicken tandoori sizzler|6.45
+s|Chicken nambli sizzler|6.99
+s|Chicken tikka sizzler|6.05
+s|Fish masala sizzler|6.99
+s|King prawn masala sizzler|7.95
+s|Shama mixed starter sizzler|7.50
+s|Paneer tikka sizzler|5.80
+s|Shama mixed platter for 2|14.95
+s|Fish pakora|6.99
+s|Meat samosa|5.45
+s|Shami kebab|5.70
+s|Mixed kebab|6.45
+s|Chicken chaat|5.45
+s|Chicken roll|5.80
+s|Chicken tikka pakora|5.75
+s|King prawn pakora|7.95
+s|Chana and aloo chaat|5.65
+s|Mushroom pakora|5.65
+s|Paneer pakora|5.65
+s|Veg samosa|5.35
+s|Onion bhaji|5.15
+s|Coconut dumplings|5.70
+m|Karahi chicken|12.35
+m|Handi saag aloo paneer|12.05
+m|Handi aloo matar paneer|12.05
+m|Handi lamb okra|12.75
+m|Handi keema matar|12.65
+m|Handi machli (fish)|13.15
+m|Handi chicken chilli garlic|12.35
+m|Handi butter chicken|12.35
+m|Handi lamb Bukhari|12.75
+m|Balti chicken special|11.40
+m|Balti chicken jalfrezi|11.25
+m|Balti chicken tikka masala|12.50
+m|Balti chicken rogan josh|11.75
+m|Balti chicken Hyderabadi|11.75
+m|Balti chicken saag|12.25
+m|Balti chicken achar|11.75
+m|Balti chicken Kashmiri|11.75
+m|Balti chicken makhani|11.75
+m|Balti chicken badami|11.75
+m|Balti veg daal special|10.95
+m|Balti veg paneer|11.60
+m|Chicken biryani|12.35
+m|Shama special biryani|15.95
+m|Chicken shashlik|11.35
+m|Chicken tikka|10.35
+d|Daal tarka|6.99
+d|Bombay potatoes|6.99
+d|Spinach paneer|6.99
+d|Garlic mushroom|6.99
+d|Aubergine|6.99
+d|Okra|6.99
+d|Pilau rice|3.95
+d|Boiled rice|3.85
+d|Keema rice|4.35
+d|Chips|3.50
+d|Raita|2.80
+d|Popadom|0.99
+d|Chapati|0.99
+d|Tandoori roti|2.05
+d|Aloo paratha|4.35
+d|Plain naan|4.05
+d|Garlic naan|4.40
+d|Garlic and coriander naan|4.50
+d|Cheese naan|4.90
+d|Keema naan|5.05
+d|Peshwari naan|5.05
