@@ -828,11 +828,11 @@ thead th{vertical-align:bottom;line-height:1.25}
 tbody td,tbody th{vertical-align:middle}
 .heat-wrap{width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch}
 table.heat{display:table!important;gap:0;font:inherit;font-size:13.5px;width:100%!important;min-width:0!important;table-layout:fixed;border-collapse:separate;border-spacing:3px}
-table.heat thead th{text-align:center!important;padding:9px 6px!important;font-size:11px;white-space:normal;word-break:normal;overflow-wrap:anywhere}
+table.heat thead th{text-align:center!important;padding:9px 6px!important;font-size:11px;white-space:normal;word-break:normal;overflow-wrap:normal;hyphens:manual}
 table.heat thead th:first-child,table.heat tbody td:first-child{text-align:left!important;width:36%}
 table.heat tbody td{text-align:center!important;padding:10px 6px!important;font-variant-numeric:tabular-nums;white-space:nowrap}
 table.heat tbody td:first-child{white-space:normal;padding-left:8px!important}
 .heat-key{margin-top:8px}
-@media (max-width:640px){table.heat thead th:first-child,table.heat tbody td:first-child{width:40%}table.heat tbody td{padding:9px 3px!important;font-size:12.5px}table.heat thead th{font-size:10px;letter-spacing:.04em;padding:8px 3px!important}}
+@media (max-width:640px){table.heat thead th:first-child,table.heat tbody td:first-child{width:40%}table.heat tbody td{padding:9px 3px!important;font-size:12.5px}table.heat thead th{font-size:9px;letter-spacing:0;padding:8px 2px!important}}
 .cs-table-wrap,.ex-data .cs-table-wrap{width:100%;overflow-x:auto}
 .cs-table,.ex-data table,.r26-t,.q-table,.cg-table{width:100%}
