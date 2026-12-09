@@ -95,7 +95,8 @@ AUD_ICON = {
 }
 
 GROUPS = [  # key, label, landing page, one-line summary. Two pillars first (2 Dec 2026 restructure): the trade, then foodies
- ('analysis', 'The analysis', '/findings', 'The core of Dream Menu: what guests want against what menus list, demand, rising and falling dishes, city differences, forecasts, and the reports and briefings'),
+ ('analysis', 'The analysis', '/findings', 'The core of Dream Menu: six questions answered from guest interviews and published menus, with forecasts and a page for every dish'),
+ ('reports', 'Reports', '/report', 'State of the Menu each quarter, the Insight Series deep dives, and the partner tools'),
  ('trends', 'Where to eat', '/eat', 'For foodies: the places guests name, city guides, rankings and the great debates'),
  ('venues', 'For venues', '/menu-check', 'Free tools and a diagnostic for people running a venue'),
  ('about', 'About', '/about', 'Our story, how the data works, and how to work with us'),
@@ -108,13 +109,15 @@ GROUPS = [  # key, label, landing page, one-line summary. Two pillars first (2 D
 # pages all list the same pages, with the same names, in the same order. Five sections.
 # Four sections (24 Nov 2026): no separate partner menu. The briefing sits with the findings, working with us and
 # the press kit with About; the rep sheet (venues to call) is reached from the briefing.
-SEC = {'analysis': ['h1', 'f24', 'f21', 'f17', 'f33', 'f22', 'f19', 'h6', 'f20', 'r1', 'b9', 'b2', 'b7', 'b8'],
+SEC = {'analysis': ['h1', 'f32', 'f24', 'f34', 'f21', 'f17', 'f33', 'f22', 'h6', 'f19'],
+       'reports': ['f20', 'b9', 'r1', 'b2', 'b7', 'b8'],
        'trends': ['h2', 'f6', 'f30', 'f7', 'h3', 'f31', 'f9', 'f13', 'f15'],
        'venues': ['o30', 'o1', 'o8'],
        'about': ['a0', 'a1', 'a4', 'a2', 'x1', 'b1', 'a3']}
 # Each section is split into short labelled groups: the dropdown shows them as titled columns, a short page's tab bar
 # shows only its own group, and the footer uses the same titles. Each pillar opens with its overview hub (2 Dec 2026).
-SUB = {'analysis': [('The findings', ['h1', 'f24', 'f21', 'f17', 'f33', 'f22', 'f19', 'h6']), ('Reports and briefings', ['f20', 'r1', 'b9', 'b2', 'b7', 'b8'])],
+SUB = {'analysis': [('Start here', ['h1', 'f32']), ('The questions', ['f24', 'f34', 'f21', 'f17', 'f33', 'f22']), ('Looking ahead', ['h6', 'f19'])],
+       'reports': [('Publications', ['f20', 'b9', 'r1']), ('For partners (sign in)', ['b2', 'b7', 'b8'])],
        'trends': [('Find a place', ['h2', 'f6', 'f30', 'f7']), ('Contribute', ['h3', 'f31', 'f9', 'f13', 'f15'])],
        'venues': [('Tools for your venue', ['o30', 'o1', 'o8'])],
        'about': [('About Dream Menu', ['a0', 'a1', 'a4', 'a2', 'x1']), ('Work with us', ['b1', 'a3'])]}
@@ -130,16 +133,16 @@ EYEBROW = {'/report': 'Reports and briefings', '/cities': 'City guides',
            '/privacy': 'Privacy'}
 # Where each top-level page sits (children follow their parent). MENU = the pages listed in the footer;
 # everything else is one click away on /explore and in search.
-PLACE = {'b7': 'analysis', 'f1': 'trends', 'f19': 'analysis', 'f9': 'trends', 'f31': 'trends', 'f13': 'trends',
+PLACE = {'b7': 'reports', 'f1': 'trends', 'f19': 'analysis', 'f9': 'trends', 'f31': 'trends', 'f13': 'trends',
          'f6': 'trends', 'f30': 'trends', 'f7': 'trends',
-         'f16': 'analysis', 'f34': 'analysis', 'r0': 'analysis', 'f20': 'analysis', 'r1': 'analysis', 'r4': 'analysis', 'r7': 'analysis', 'r12': 'analysis', 'r15': 'analysis', 'b9': 'analysis',
+         'f16': 'analysis', 'f34': 'analysis', 'r0': 'reports', 'f20': 'reports', 'r1': 'reports', 'r4': 'analysis', 'r7': 'analysis', 'r12': 'analysis', 'r15': 'analysis', 'b9': 'reports',
          'o1': 'venues', 'o30': 'venues', 'o8': 'venues',
-         'b1': 'about', 'b2': 'analysis', 'h1': 'analysis', 'h2': 'trends', 'h3': 'trends', 'h6': 'analysis', 'x1': 'about', 'f22': 'analysis',
+         'b1': 'about', 'b2': 'reports', 'h1': 'analysis', 'h2': 'trends', 'h3': 'trends', 'h6': 'analysis', 'x1': 'about', 'f22': 'analysis',
          'a0': 'about', 'a1': 'about', 'a3': 'about', 'a2': 'about', 'a4': 'about', 'f15': 'trends'}
 MENU = [i for g in SEC.values() for i in g]
-RETITLE = {'h1': 'Overview', 'h2': 'Overview', 'f22': 'Benchmarks: can we trust it?', 'b7': 'Rep sheet: venues to call', 'f24': 'Demand by course',
-           'f21': 'Rising and falling dishes', 'f17': 'City by city differences', 'f33': 'Openings for venues and suppliers', 'h6': 'Forecasts to 2031',
-           'r0': 'All reports', 'f1': 'The dream menu', 'r1': 'Reports and briefings', 'b2': 'Partner calls and scores',
+RETITLE = {'h1': 'Overview', 'h2': 'Overview', 'f22': 'Can we trust it?', 'f34': 'What is on the menu?', 'f32': 'This quarter in brief', 'b7': 'Rep sheet: venues to call', 'f24': 'What do guests want?',
+           'f21': 'What is changing?', 'f17': 'Where does it differ?', 'f33': 'Where are the openings?', 'h6': 'Forecasts to 2031',
+           'r0': 'All reports', 'f1': 'The dream menu', 'r1': 'All reports', 'b2': 'Partner calls and scores',
            'b1': 'Ways to work with us', 'f16': 'The analysis', 'b9': 'Insight Series (17 reports)', 'f19': 'Dish-by-dish trends',
            'f20': 'State of the Menu (quarterly)', 'f7': 'Rankings by dish and venue', 'f30': 'City and neighbourhood guides',
            'f9': 'Specials: Fringe, Cocktail, Sandwich', 'o1': 'Operator toolkit and calculators'}
@@ -374,8 +377,8 @@ def page_group(path):
         if it['u'] == path:
             return it['g']
     # child pages light up their section in the header too
-    for pre, g in (('/analysis/', 'analysis'), ('/partner/', 'analysis'), ('/city/', 'trends'), ('/area/', 'trends'), ('/venue/', 'trends'), ('/trends/', 'analysis'),
-                   ('/case-studies/', 'analysis'), ('/report/', 'analysis'), ('/quarterly/', 'analysis')):
+    for pre, g in (('/analysis/', 'analysis'), ('/partner/', 'reports'), ('/city/', 'trends'), ('/area/', 'trends'), ('/venue/', 'trends'), ('/trends/', 'analysis'),
+                   ('/case-studies/', 'reports'), ('/report/', 'reports'), ('/quarterly/', 'reports')):
         if path.startswith(pre):
             return g
     return None
