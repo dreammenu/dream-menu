@@ -2,9 +2,9 @@
 "extract": "2026-12-09",
 "built": "2026-12-09",
 "source": "Food Standards Agency, Food Hygiene Information Scheme open data (Open Government Licence v3.0)",
-"n_scot": 1386,
-"n_exact": 850,
-"n_listed": 803,
+"n_scot": 1385,
+"n_exact": 849,
+"n_listed": 802,
 "n_new": 28,
 "n_check": 149,
 "ir_named": 11.5,
@@ -5745,16 +5745,6 @@
 "q": "postcode",
 "c": 0.9,
 "rn": "Maria Hann"
-},
-"mary-glasgow": {
-"s": "listed",
-"r": "Pass",
-"d": "2024-06-12",
-"t": "Takeaway/sandwich shop",
-"f": "662711",
-"q": "postcode",
-"c": 1.0,
-"rn": "Mary's Milk Bar"
 },
 "massawa-x": {
 "s": "listed",
@@ -12738,6 +12728,215 @@
 "dm": false
 },
 {
+"n": "X2 lab",
+"t": "Restaurant or café",
+"a": "11, Dirty Lane, London",
+"pc": "SE1 9PA",
+"mk": "London",
+"d": "",
+"f": "2022960",
+"dm": false,
+"ar": "Southwark"
+},
+{
+"n": "Shah's halal food denmark hill",
+"t": "Restaurant or café",
+"a": "68a, Denmark Hill, London",
+"pc": "SE5 8RZ",
+"mk": "London",
+"d": "",
+"f": "2022959",
+"dm": false,
+"ar": "Southwark"
+},
+{
+"n": "Ayla's bakery ltd",
+"t": "Restaurant or café",
+"a": "887, Old Kent Road, London",
+"pc": "SE15 1NL",
+"mk": "London",
+"d": "",
+"f": "2022956",
+"dm": false,
+"ar": "Southwark"
+},
+{
+"n": "Elephant exchange food hall",
+"t": "Restaurant or café",
+"a": "12-18, Ragstone Street, London",
+"pc": "SE1 6GN",
+"mk": "London",
+"d": "",
+"f": "2022955",
+"dm": false,
+"ar": "Southwark"
+},
+{
+"n": "Feral",
+"t": "Restaurant or café",
+"a": "157-159, Rye Lane, London",
+"pc": "SE15 4TL",
+"mk": "London",
+"d": "",
+"f": "2022951",
+"dm": false,
+"ar": "Southwark"
+},
+{
+"n": "Malaysia boleh",
+"t": "Restaurant or café",
+"a": "201, Tooley Street, London",
+"pc": "SE1 2JX",
+"mk": "London",
+"d": "",
+"f": "2022948",
+"dm": false,
+"ar": "Southwark"
+},
+{
+"n": "Kennington b&b",
+"t": "Restaurant or café",
+"a": "103, Kennington Park Road, London",
+"pc": "SE11 4JJ",
+"mk": "London",
+"d": "",
+"f": "2022945",
+"dm": false,
+"ar": "Southwark"
+},
+{
+"n": "Bb.q chicken",
+"t": "Restaurant or café",
+"a": "107-109, Ormside Street, London",
+"pc": "SE15 1TF",
+"mk": "London",
+"d": "",
+"f": "2022942",
+"dm": false,
+"ar": "Southwark"
+},
+{
+"n": "Theo's",
+"t": "Restaurant or café",
+"a": "285-287, Rye Lane, London",
+"pc": "SE15 4UA",
+"mk": "London",
+"d": "",
+"f": "2022940",
+"dm": false,
+"ar": "Southwark"
+},
+{
+"n": "Five rivers rotisserie",
+"t": "Restaurant or café",
+"a": "Unit 10 The Aylesham Centre, Rye Lane, London",
+"pc": "SE15 5EW",
+"mk": "London",
+"d": "",
+"f": "2022939",
+"dm": false,
+"ar": "Southwark"
+},
+{
+"n": "Test of india",
+"t": "Restaurant or café",
+"a": "102, Dunton Road, London",
+"pc": "SE1 5UN",
+"mk": "London",
+"d": "",
+"f": "2022938",
+"dm": false,
+"ar": "Southwark"
+},
+{
+"n": "Ahenkan's kitchen",
+"t": "Restaurant or café",
+"a": "83, East Street, London",
+"pc": "SE17 2DH",
+"mk": "London",
+"d": "",
+"f": "2022936",
+"dm": false,
+"ar": "Southwark"
+},
+{
+"n": "Afrikbrits ltd",
+"t": "Restaurant or café",
+"a": "Unit 57 Rye Lane Market, 48, Rye Lane, London",
+"pc": "SE15 5BY",
+"mk": "London",
+"d": "",
+"f": "2022935",
+"dm": false,
+"ar": "Southwark"
+},
+{
+"n": "Chicken express",
+"t": "Restaurant or café",
+"a": "152, Lower Road, London",
+"pc": "SE16 2UG",
+"mk": "London",
+"d": "",
+"f": "2022933",
+"dm": false,
+"ar": "Southwark"
+},
+{
+"n": "The House Cafe & Bakery",
+"t": "Restaurant or café",
+"a": "2 The Concourse, LONDON",
+"pc": "N9 0TY",
+"mk": "London",
+"d": "",
+"f": "2022836",
+"dm": false,
+"ar": "Enfield"
+},
+{
+"n": "Greek taverna Yialos",
+"t": "Restaurant or café",
+"a": "Greek Taverna Yialos, 366 Green Lanes, LONDON",
+"pc": "N13 5PE",
+"mk": "London",
+"d": "",
+"f": "2022833",
+"dm": false,
+"ar": "Enfield"
+},
+{
+"n": "Guyana Community Connect UK (GCC-UK)",
+"t": "Restaurant or café",
+"a": "Community Centre, 117 Hertford Road, ENFIELD",
+"pc": "EN3 5JF",
+"mk": "London",
+"d": "",
+"f": "2022832",
+"dm": false,
+"ar": "Enfield"
+},
+{
+"n": "BR3WERY",
+"t": "Pub or bar",
+"a": "97 Moyser Road, London, Wandsworth",
+"pc": "SW16 6SJ",
+"mk": "London",
+"d": "",
+"f": "2022759",
+"dm": false,
+"ar": "Wandsworth"
+},
+{
+"n": "Bb.Q Chicken",
+"t": "Restaurant or café",
+"a": "76 - 82 Stewarts Road, London, Wandsworth",
+"pc": "SW8 4DE",
+"mk": "London",
+"d": "",
+"f": "2022756",
+"dm": false,
+"ar": "Wandsworth"
+},
+{
 "n": "Downtown",
 "t": "Restaurant or café",
 "a": "89 Kingsland High Street London, Hackney, London",
@@ -13438,17 +13637,6 @@
 "mk": "London",
 "d": "",
 "f": "2022196",
-"dm": false,
-"ar": "Barnet"
-},
-{
-"n": "Strawberry Patisserie",
-"t": "Restaurant or café",
-"a": "746 High Road London",
-"pc": "N12 9QG",
-"mk": "London",
-"d": "",
-"f": "2022192",
 "dm": false,
 "ar": "Barnet"
 },
@@ -19668,17 +19856,6 @@
 "ar": "Hillingdon"
 },
 {
-"n": "Tops Pizza (West Drayton)",
-"t": "Restaurant or café",
-"a": "91 High Street, West Drayton",
-"pc": "UB7 7QH",
-"mk": "London",
-"d": "",
-"f": "1992979",
-"dm": false,
-"ar": "Hillingdon"
-},
-{
 "n": "Flame N Frost - Love Desserts",
 "t": "Restaurant or café",
 "a": "11 Botwell Lane, Hayes",
@@ -20040,17 +20217,6 @@
 "f": "1990347",
 "dm": false,
 "ar": "Bexley"
-},
-{
-"n": "Gymbox elephant & castle",
-"t": "Pub or bar",
-"a": "Unit 7, 38, New Kent Road, London",
-"pc": "SE1 6TJ",
-"mk": "London",
-"d": "",
-"f": "1990320",
-"dm": false,
-"ar": "Southwark"
 },
 {
 "n": "Succulent café",
@@ -20680,17 +20846,6 @@
 "ar": "Lewisham"
 },
 {
-"n": "Cajun Corner",
-"t": "Restaurant or café",
-"a": "496 - 498 Brixton Road, London",
-"pc": "SW9 8EQ",
-"mk": "London",
-"d": "",
-"f": "1987320",
-"dm": false,
-"ar": "Lambeth"
-},
-{
 "n": "Common Pizza",
 "t": "Restaurant or café",
 "a": "55 - 57 Old Town, London",
@@ -20823,171 +20978,6 @@
 "ar": "Lambeth"
 },
 {
-"n": "See U Tomorrow",
-"t": "Restaurant or café",
-"a": "89 Streatham Hill, London",
-"pc": "SW2 4UD",
-"mk": "London",
-"d": "",
-"f": "1986512",
-"dm": false,
-"ar": "Lambeth"
-},
-{
-"n": "Italia Whisk",
-"t": "Restaurant or café",
-"a": "171 Ladbroke Grove, LONDON",
-"pc": "",
-"mk": "London",
-"d": "",
-"f": "1986327",
-"dm": false,
-"ar": "Kensington and Chelsea"
-},
-{
-"n": "Elior @ Design Museum",
-"t": "Restaurant or café",
-"a": "Design Museum, 224-238 Kensington High Street, LONDON",
-"pc": "W8 6AG",
-"mk": "London",
-"d": "",
-"f": "1986326",
-"dm": false,
-"ar": "Kensington and Chelsea"
-},
-{
-"n": "The Fix Collective Ltd",
-"t": "Restaurant or café",
-"a": "60 Sloane Avenue, LONDON",
-"pc": "SW3 3DD",
-"mk": "London",
-"d": "",
-"f": "1986324",
-"dm": false,
-"ar": "Kensington and Chelsea"
-},
-{
-"n": "Chelsea Counter",
-"t": "Restaurant or café",
-"a": "39 Cadogan Gardens, LONDON",
-"pc": "SW3 2TB",
-"mk": "London",
-"d": "",
-"f": "1986322",
-"dm": false,
-"ar": "Kensington and Chelsea"
-},
-{
-"n": "Heytea tealab",
-"t": "Restaurant or café",
-"a": "118-120 SHAFTESBURY AVENUE, LONDON",
-"pc": "W1D 5EP",
-"mk": "London",
-"d": "",
-"f": "1986214",
-"dm": false,
-"ar": "Westminster"
-},
-{
-"n": "Vitto Kitchens",
-"t": "Restaurant or café",
-"a": "The Vine Inn, 121 Hillingdon Hill, Uxbridge",
-"pc": "UB10 0JQ",
-"mk": "London",
-"d": "",
-"f": "1985970",
-"dm": false,
-"ar": "Hillingdon"
-},
-{
-"n": "H&W Catering Ltd",
-"t": "Restaurant or café",
-"a": "West Ruislip Portal Site, Ickenham Road",
-"pc": "HA4 7DL",
-"mk": "London",
-"d": "",
-"f": "1985962",
-"dm": false,
-"ar": "Hillingdon"
-},
-{
-"n": "Royal Restaurant & Catering",
-"t": "Restaurant or café",
-"a": "48 High Street, Northwood",
-"pc": "HA6 1BL",
-"mk": "London",
-"d": "",
-"f": "1985956",
-"dm": false,
-"ar": "Hillingdon"
-},
-{
-"n": "Ilford Shisha Lounge",
-"t": "Restaurant or café",
-"a": "Unit 1 Left, 60 Ilford Lane, Ilford",
-"pc": "IG1 2JZ",
-"mk": "London",
-"d": "",
-"f": "1985901",
-"dm": false,
-"ar": "Redbridge"
-},
-{
-"n": "Ayrah’s Burgers",
-"t": "Restaurant or café",
-"a": "413 Ilford Lane, Ilford",
-"pc": "IG1 2SN",
-"mk": "London",
-"d": "",
-"f": "1985899",
-"dm": false,
-"ar": "Redbridge"
-},
-{
-"n": "Du’aa Diner",
-"t": "Restaurant or café",
-"a": "60 Ilford Lane, Ilford",
-"pc": "IG1 2JZ",
-"mk": "London",
-"d": "",
-"f": "1985898",
-"dm": false,
-"ar": "Redbridge"
-},
-{
-"n": "Bean & Bento",
-"t": "Restaurant or café",
-"a": "42 Goodmayes Road, Goodmayes",
-"pc": "IG3 9UR",
-"mk": "London",
-"d": "",
-"f": "1985895",
-"dm": false,
-"ar": "Redbridge"
-},
-{
-"n": "Flames xxx",
-"t": "Restaurant or café",
-"a": "Beehive Lane, Ilford",
-"pc": "",
-"mk": "London",
-"d": "",
-"f": "1985892",
-"dm": false,
-"ar": "Redbridge"
-},
-{
-"n": "Pommy's Pronto",
-"t": "Restaurant or café",
-"a": "8 Clements Road, Ilford",
-"pc": "IG1 1BA",
-"mk": "London",
-"d": "",
-"f": "1985886",
-"dm": false,
-"ar": "Redbridge"
-},
-{
 "n": "Bath Community Kitchen",
 "t": "Restaurant or café",
 "a": "Crumbly Fudge, 21 - 22 Milsom Place, City Centre, Bath",
@@ -21105,17 +21095,6 @@
 "mk": "Belfast",
 "d": "",
 "f": "2008804",
-"dm": false,
-"ar": ""
-},
-{
-"n": "The Juice Jar",
-"t": "Restaurant or café",
-"a": "Physical Education Centre, Botanic Park, Belfast",
-"pc": "BT9 5EX",
-"mk": "Belfast",
-"d": "",
-"f": "2008801",
 "dm": false,
 "ar": ""
 },
@@ -23276,17 +23255,6 @@
 "ar": ""
 },
 {
-"n": "The Atlantic Cod",
-"t": "Restaurant or café",
-"a": "2266 Coventry Road, Sheldon, Birmingham",
-"pc": "B26 3JR",
-"mk": "Birmingham",
-"d": "",
-"f": "2005810",
-"dm": false,
-"ar": ""
-},
-{
 "n": "CITY KEBAB'S",
 "t": "Restaurant or café",
 "a": "88-89 Digbeth, Birmingham",
@@ -23998,6 +23966,17 @@
 "mk": "Birmingham",
 "d": "",
 "f": "1982522",
+"dm": false,
+"ar": ""
+},
+{
+"n": "Cafe raznur",
+"t": "Restaurant or café",
+"a": "553 Coventry Road, South Yardley, Birmingham",
+"pc": "B10 0LP",
+"mk": "Birmingham",
+"d": "",
+"f": "1982511",
 "dm": false,
 "ar": ""
 },
@@ -27291,6 +27270,50 @@
 "ar": ""
 },
 {
+"n": "Coffee House",
+"t": "Restaurant or café",
+"a": "3 St Johns Centre, 110 - 118 Albion Street, Leeds",
+"pc": "LS2 8LQ",
+"mk": "Leeds",
+"d": "",
+"f": "2022850",
+"dm": false,
+"ar": ""
+},
+{
+"n": "Queens Cafe",
+"t": "Restaurant or café",
+"a": "99 Queen Street, Morley, Leeds",
+"pc": "LS27 8DW",
+"mk": "Leeds",
+"d": "",
+"f": "2022844",
+"dm": false,
+"ar": ""
+},
+{
+"n": "The Commercial",
+"t": "Pub or bar",
+"a": "Commercial Inn, Elland Road, Churwell, Morley",
+"pc": "LS27 7QR",
+"mk": "Leeds",
+"d": "",
+"f": "2022842",
+"dm": false,
+"ar": ""
+},
+{
+"n": "Middleton Park Juniors FC Cafe Cabin",
+"t": "Restaurant or café",
+"a": "Middleton Park Juniors, Cafe Cabin, Middleton Leisure Centre, Ring Road Middleton",
+"pc": "LS10 4AX",
+"mk": "Leeds",
+"d": "",
+"f": "2022840",
+"dm": false,
+"ar": ""
+},
+{
 "n": "Hooleos Mexican Cafe Bar",
 "t": "Restaurant or café",
 "a": "73 Great George Street, Leeds",
@@ -29260,17 +29283,6 @@
 "ar": ""
 },
 {
-"n": "La Fiamma",
-"t": "Pub or bar",
-"a": "26 Queen Street, Morley, Leeds",
-"pc": "LS27 9BR",
-"mk": "Leeds",
-"d": "",
-"f": "1963263",
-"dm": false,
-"ar": ""
-},
-{
 "n": "The Really Wild Café",
 "t": "Restaurant or café",
 "a": "The Glasshouse, Pudsey Park, Church Lane, Pudsey",
@@ -29542,17 +29554,6 @@
 "mk": "Leeds",
 "d": "",
 "f": "1944091",
-"dm": false,
-"ar": ""
-},
-{
-"n": "Jahans Fusion",
-"t": "Restaurant or café",
-"a": "22 - 24 Whingate Road, Armley, Leeds",
-"pc": "LS12 3DS",
-"mk": "Leeds",
-"d": "",
-"f": "1944085",
 "dm": false,
 "ar": ""
 },
@@ -30015,28 +30016,6 @@
 "mk": "Leeds",
 "d": "",
 "f": "1917317",
-"dm": false,
-"ar": ""
-},
-{
-"n": "Pole Pole",
-"t": "Restaurant or café",
-"a": "60 North Street, Sheepscar, Leeds",
-"pc": "LS2 7PN",
-"mk": "Leeds",
-"d": "",
-"f": "1911612",
-"dm": false,
-"ar": ""
-},
-{
-"n": "Stump Cross Inn",
-"t": "Pub or bar",
-"a": "Britannia Road, Morley, Leeds",
-"pc": "LS27 0DD",
-"mk": "Leeds",
-"d": "",
-"f": "1909592",
 "dm": false,
 "ar": ""
 },
@@ -38082,17 +38061,6 @@
 "ar": ""
 },
 {
-"n": "KFC",
-"t": "Restaurant or café",
-"a": "Monks Cross Drive",
-"pc": "YO32 9GX",
-"mk": "York",
-"d": "",
-"f": "1976594",
-"dm": false,
-"ar": ""
-},
-{
 "n": "Flourish",
 "t": "Restaurant or café",
 "a": "White House, 10 Clifton, York",
@@ -38276,17 +38244,6 @@
 "mk": "York",
 "d": "",
 "f": "607154",
-"dm": false,
-"ar": ""
-},
-{
-"n": "Double Dutch Pancake House",
-"t": "Restaurant or café",
-"a": "7 Church Street, York",
-"pc": "YO1 8BG",
-"mk": "York",
-"d": "",
-"f": "576464",
 "dm": false,
 "ar": ""
 },

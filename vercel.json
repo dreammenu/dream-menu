@@ -801,6 +801,11 @@
       "source": "/venue/traditional-fish-chips",
       "destination": "/venue/bertie-s",
       "permanent": true
+    },
+    {
+      "source": "/venue/mary-glasgow",
+      "destination": "/venue/mary-s-milk-bar",
+      "permanent": true
     }
   ],
   "headers": [

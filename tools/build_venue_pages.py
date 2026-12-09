@@ -97,6 +97,34 @@ for _fam in list(_FAM.values()) + list(_DFAM.values()):
         FAM_MEMBERS.setdefault(_dst, {_dst}).add(_src)
 for (_k, _src), _dst in _MRG.items():
     FAM_MEMBERS.setdefault(_dst, {_dst}).add(_src)
+# 9 Dec 2026: one published dish can sit on several codes that LABEL2 names alike (skinny fries and chips are both
+# "Chips and fries"; gyoza/wontons and dim sum are both "Dumplings and dim sum"). The venue lists only read the family's
+# own codes, so 66 fries mentions, the chicken tenders and the wonton venues never reached a dish page. Count them all.
+from category_recodes_2026_11_26 import LABEL2 as _L2
+try:
+    from category_recodes_2026_11_26 import LABEL as _L1
+except ImportError:
+    _L1 = {}
+_up = {}
+for _fam in list(_FAM.values()) + list(_DFAM.values()):
+    _up.update(_fam)
+_up.update({_src: _dst for (_k, _src), _dst in _MRG.items()})
+def _pub(c):
+    for _ in range(5):
+        c2 = _up.get(c, c)
+        if c2 == c:
+            break
+        c = c2
+    return _L2.get(c, _L1.get(c, c))
+_bypub = {}
+for _c in set(C['c']) | set(FAM_MEMBERS):
+    _bypub.setdefault(_pub(_c), set()).add(_c)
+for _pl, _codes in _bypub.items():
+    if len(_codes) < 2:
+        continue
+    _all = set().union(*(FAM_MEMBERS.get(_c, {_c}) for _c in _codes))
+    for _c in _codes:
+        FAM_MEMBERS[_c] = set(_all)
 
 # ---------------------------------------------------------------- page shell (restaurant-mot.html header and footer)
 TPL = open('tools/data/page-shell.html', encoding='utf-8').read()
@@ -141,6 +169,12 @@ for k in P['order']:
         d.setdefault('mv', []).append(dict(course=T['label'], k=k, q=T['q'], n_q=T['n_q'], low=T['low'], share=it.get('share'),
                                            early=it.get('early'), late=it.get('late'), move=it.get('move'), p=it.get('p'), sig=it.get('sig'), note=T.get('note')))
 DISH_OF_CAT = {d['c']: s for s, d in DISHES.items()}
+# 9 Dec 2026: a code whose published name is the dish's own name belongs to that dish too (gyoza/wontons sit under
+# "Dumplings and dim sum" while the dish's own code is "Dumplings / gyoza / dim sum").
+for _d in DISHES.values():
+    _extra = {c for c in C['c'] if _pub(c) == _d['l']}
+    if _extra - FAM_MEMBERS.get(_d['c'], {_d['c']}):
+        FAM_MEMBERS[_d['c']] = FAM_MEMBERS.get(_d['c'], {_d['c']}) | _extra
 
 
 def venues_for(cat, limit=8):
