@@ -166,17 +166,6 @@ a.pg-chip:hover{border-color:var(--ink)}
 .ct-sky svg{display:block;width:100%;height:auto;max-height:190px}
 .ct-sky .sk-back{stroke-opacity:.3}
 @media (max-width:640px){.ct-fact{flex-direction:column;gap:4px}.ct-sky{margin-bottom:-31px}}
-/* Off Menu card on city guides (8 Dec 2026) */
-.om-card{border-top-color:#0f7c78}
-.om-list{list-style:none;margin:6px 0 4px;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:0 26px}
-.om-list li{padding:10px 0 11px;border-top:1px solid var(--rule)}
-.om-h{display:flex;justify-content:space-between;gap:10px;align-items:baseline;font-weight:600}
-.om-n{font:600 11px/1 var(--mono);letter-spacing:.06em;color:#0f7c78;white-space:nowrap}
-.om-list .pg-mut{font-size:13px;margin:2px 0 0}
-.om-d{display:flex;flex-wrap:wrap;gap:4px;margin-top:6px}
-.om-d span{font-size:12px;border:1px solid var(--rule);border-radius:99px;padding:1px 8px;color:var(--ink)}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .om-n{color:#4fd1c5}}
-:root[data-theme="dark"] .om-n{color:#4fd1c5}
 /* city */
 .ct-menu{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:0 22px}
 .ct-menu article{border-top:1px solid var(--ink);padding:12px 0 14px;position:relative}

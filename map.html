@@ -903,8 +903,6 @@ section.blk h3 small{font-weight:500;letter-spacing:.04em;text-transform:none}
 .dm-pin i{display:block;width:100%;height:100%;border-radius:50%}
 .dm-pin.is-located i{background:var(--pin);box-shadow:0 0 0 2px var(--pin-ring)}
 .dm-pin.is-approx i{background:var(--accent-soft);border:2px dashed var(--accent)}
-.dm-pin.is-om i{background:var(--om-ring);border:2.5px solid var(--om);box-shadow:none;box-sizing:border-box}
-.key.omk{background:var(--om-ring);border:2px solid var(--om);box-sizing:border-box}
 .dm-pin.is-sel i{box-shadow:0 0 0 3px var(--pin-ring),0 0 0 6px var(--accent)}
 .dm-cluster{background:none}
 .dm-cluster span{display:grid;place-items:center;width:100%;height:100%;border-radius:50%;background:var(--ink);color:var(--paper);font:600 12px/1 var(--mono);box-shadow:0 0 0 4px color-mix(in srgb,var(--ink) 22%,transparent)}
@@ -937,15 +935,6 @@ section.blk h3 small{font-weight:500;letter-spacing:.04em;text-transform:none}
 .aw-cluster{background:none}
 .aw-cluster span{display:grid;place-items:center;width:100%;height:100%;transform:rotate(45deg);border-radius:6px;background:var(--card);border:2px solid var(--aw-cluster);box-shadow:0 0 0 3px color-mix(in srgb,var(--aw-cluster) 18%,transparent)}
 .aw-cluster b{transform:rotate(-45deg);font:600 11px/1 var(--mono);color:var(--aw-cluster)}
-.key.om,.mk.om{background:var(--om)!important;border-radius:50%!important;transform:none!important}
-:root{--om:#0f7c78;--om-ring:#fafaf7}@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--om:#4fd1c5;--om-ring:#111511}}:root[data-theme="dark"]{--om:#4fd1c5;--om-ring:#111511}
-.om-pin i{display:block;width:100%;height:100%;border-radius:50%;background:var(--om);box-shadow:0 0 0 1.5px var(--om-ring)}
-.om-pin.is-city i{background:var(--om-ring);border:2px solid var(--om);box-sizing:border-box}
-.om-pin.is-closed i{opacity:.45}
-.om-pin.is-sel i{box-shadow:0 0 0 3px var(--om-ring),0 0 0 6px var(--accent)}
-.om-cluster{background:none}.om-cluster span{display:grid;place-items:center;width:100%;height:100%;border-radius:50%;background:var(--card);border:2px solid var(--om);box-shadow:0 0 0 3px color-mix(in srgb,var(--om) 18%,transparent)}
-.om-cluster b{font:600 11px/1 var(--mono);color:var(--om)}
-.ombar .omcredit{flex-basis:100%;font-size:11.5px}.ombar .omcredit a{color:inherit}
 /* Phone fix (9 Dec 2026): brand.css caps svg at max-width:100% under 640px; Leaflet only exempts its overlay pane, so the transit pane drew at 0 width on phones. */
 .leaflet-container .leaflet-pane svg{max-width:none!important;max-height:none!important}
 .key.trk{background:linear-gradient(90deg,#E32017 0 25%,#003688 25% 50%,#EE7C0E 50% 75%,#00A4A7 75%);border-radius:2px;height:5px;width:16px}
@@ -953,9 +942,6 @@ section.blk h3 small{font-weight:500;letter-spacing:.04em;text-transform:none}
 .trkey .trhint{flex-basis:100%;font-size:11.5px}
 .trnote{font-size:11.5px;color:var(--accent)}
 .tr-tip{font-size:12px;line-height:1.45}.tr-tip .tr-dot{display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:5px;vertical-align:0}
-.omsrc{font-size:12px;color:var(--muted);border-top:1px dashed var(--rule);margin-top:14px;padding-top:10px}.omsrc a{color:inherit}
-.ompick{display:grid;grid-template-columns:1fr auto;gap:2px 10px;padding:8px 0;border-top:1px solid var(--rule)}.ompick:first-child{border-top:0}
-.ompick b{font-weight:600}.ompick .ep{font:500 11px/1.6 var(--mono);color:var(--muted);text-align:right}.ompick .chips{grid-column:1/-1;margin:2px 0 0}
 .chip .crs{font:600 9.5px/1 var(--body);letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-left:5px}
 .key.aw{width:11px;height:11px;border-radius:2px;transform:rotate(45deg);background:var(--aw-star)}
 .awbar{display:flex;flex-wrap:wrap;gap:6px 14px;align-items:center;padding:0 0 10px;font-size:12.5px;color:var(--muted);border-top:1px dashed var(--rule);padding-top:10px}
@@ -990,7 +976,7 @@ section.blk h3 small{font-weight:500;letter-spacing:.04em;text-transform:none}
 <section class="hero"><div class="wrap">
   <div class="eyebrow">The venue map, worldwide</div>
   <h1 id="headline">Named by guests in <em id="hCountries">33</em> countries</h1>
-  <p id="hLede">Every venue Dream Menu guests have named for their dream menu, from Glasgow side streets to Singapore hawker centres, plus the places on Dream Menu&rsquo;s own list. Pick a dish or drink and a location to find where guests go for it, from seafood in Glasgow to cocktails in London, or pick a city to see what people order there and the venues they name most. Award winners from the MICHELIN Guide, the 50 Best lists and other guides sit on a secondary layer you can switch on, and so do the restaurants guests recommend on the Off Menu podcast.</p>
+  <p id="hLede">Every venue Dream Menu guests have named for their dream menu, from Glasgow side streets to Singapore hawker centres, plus the places on Dream Menu&rsquo;s own list. Pick a dish or drink and a location to find where guests go for it, from seafood in Glasgow to cocktails in London, or pick a city to see what people order there and the venues they name most. Award winners from the MICHELIN Guide, the 50 Best lists and other guides sit on a secondary layer you can switch on.</p>
   <div class="facts" id="facts"></div>
 </div></section>
 
@@ -1055,18 +1041,6 @@ section.blk h3 small{font-weight:500;letter-spacing:.04em;text-transform:none}
       </select>
       <div class="awkey"><span><i style="background:var(--aw-star)"></i>Stars</span><span><i style="background:var(--aw-fifty)"></i>50 Best</span><span><i style="background:var(--aw-bib)"></i>Bib</span><span><i style="background:var(--aw-green)"></i>Green Star</span><span><i style="background:var(--aw-guide)"></i>Other guides</span><span><i style="background:var(--aw-sel)"></i>Selected</span></div>
     </div>
-    <div class="awbar ombar" id="ombar">
-      <label><input type="checkbox" id="fOm" checked> <i class="key omk"></i> Off Menu podcast picks</label>
-      <label for="fOmKind" style="position:absolute;left:-9999px">Which Off Menu picks</label>
-      <select id="fOmKind">
-        <option value="all">Every venue on the show&rsquo;s list</option>
-        <option value="dishes">With the dishes guests picked on air</option>
-        <option value="dm">Also named by Dream Menu guests</option>
-        <option value="aw">Also in the awards and guides</option>
-        <option value="open">Still open</option>
-      </select>
-      <span class="omcredit">Venues from the <a href="https://www.offmenupodcast.co.uk/restaurants" target="_blank" rel="noopener">Off Menu podcast&rsquo;s list</a> (Plosive). Dishes from <a href="https://offmenurecs.com/" target="_blank" rel="noopener">Off Menu Recs</a>, a fan project.</span>
-    </div>
     <div class="awbar trbar" id="trbar">
       <label><input type="checkbox" id="fTransit"> <i class="key trk"></i> Tube, rail and tram lines (London, Manchester, Glasgow, Edinburgh)</label>
       <div class="awkey trkey" id="trKey" hidden><span><i style="background:#E32017"></i><i style="background:#003688"></i><i style="background:#00782A"></i>Underground</span><span><i style="background:#6950A1"></i>Elizabeth line</span><span><i style="background:#EE7C0E"></i>Overground</span><span><i style="background:#00A4A7"></i>DLR</span><span><i style="background:#84B817"></i>London Trams</span><span><i style="background:#E21836"></i>Cable car</span><span><i style="background:#E8A800"></i>Metrolink</span><span><i style="background:#FF6600"></i>Glasgow Subway</span><span><i style="background:#B5121B"></i>Edinburgh Trams</span><span class="trhint">Stations show from street level. Hover or tap a line or station for its name. Glasgow, Edinburgh and Manchester lines link stop to stop, so they follow each route rather than every curve.</span></div>
@@ -1130,7 +1104,7 @@ document.getElementById('hCountries').textContent=META.countries;
 document.getElementById('facts').innerHTML=[
   [fmt(META.venues),'venues named by guests'],[fmt(META.on_map_pinned||META.pinned),'places on the map'],[fmt(META.cities),'cities'],[fmt(META.interviews),'dream-menu interviews']
 ].concat([[fmt(META.mentions),'venue mentions']]).map(function(f){return '<div><b>'+f[0]+'</b> <span>'+f[1]+'</span></div>'}).join('');
-function setFoot(){document.getElementById('foot').innerHTML=(window.DM_OM?'<div>Off Menu layer: '+fmt(DM_OM.meta.venues)+' venues and '+DM_OM.meta.chains+' chains from the <a href="https://www.offmenupodcast.co.uk/restaurants" target="_blank" rel="noopener">Recommended Restaurants list</a> of the Off Menu podcast with Ed Gamble and James Acaster (&copy; Plosive), with dishes picked on air by episode from <a href="https://offmenurecs.com/" target="_blank" rel="noopener">Off Menu Recs</a>, an unofficial fan project. '+fmt(DM_OM.meta.exact)+' are at confirmed addresses; the rest are placed in the city or area the list names. An outside source, shown beside Dream Menu interviews and never counted in them. Dream Menu is not affiliated with the show.</div>':'')+(window.DM_AWARDS?'<div>Awards: '+Object.keys(window.DM_AWARDS.sources).map(function(k){var s=window.DM_AWARDS.sources[k];return s.n+'. '+s.note}).join(' ')+' Venues on a list but not in the guide are placed in their city until a street address is confirmed.</div>':'')+
+function setFoot(){document.getElementById('foot').innerHTML=(window.DM_AWARDS?'<div>Awards: '+Object.keys(window.DM_AWARDS.sources).map(function(k){var s=window.DM_AWARDS.sources[k];return s.n+'. '+s.note}).join(' ')+' Venues on a list but not in the guide are placed in their city until a street address is confirmed.</div>':'')+
   '<div>Data: '+fmt(META.interviews)+' dream-menu interviews to 6 December 2026. Venues mapped from every interview to 6 December 2026, the Dream Menu 2025/26 Google map list and venue research.</div>'+
   '<div>Locations: '+fmt(META.located)+' confirmed addresses, '+fmt(META.approximate)+' approximate pins (street, neighbourhood or town level), '+fmt(META.unpinned)+' venues counted by city or country until an address is confirmed.</div>'+
   '<div>Category shares appear once at least '+META.thresholds.min_guests_shares+' guests have named venues in a market; quarter-by-quarter lines need '+META.thresholds.min_mentions_trend+' mentions.</div>';}
@@ -1187,7 +1161,7 @@ map.addLayer(cluster);
 var areaLayer=L.layerGroup().addTo(map);
 var markers={}, selected=null;
 function size(v){return v.m>=8?20:v.m>=3?16:13}
-function pinIcon(v,sel){var s=size(v);return L.divIcon({className:'dm-pin '+(v.os==='om'?'is-om':v.t==='L'?'is-located':'is-approx')+(sel?' is-sel':''),html:'<i></i>',iconSize:[s,s]})}
+function pinIcon(v,sel){var s=size(v);return L.divIcon({className:'dm-pin '+(v.t==='L'?'is-located':'is-approx')+(sel?' is-sel':''),html:'<i></i>',iconSize:[s,s]})}
 /* Dietary toggles (28 Nov 2026): diet.js scores every venue 0, 1 (good options) or 2 (dedicated) for vegan, vegetarian,
    gluten free and halal, with sources. Several toggles together mean a venue must fit all of them. */
 var DIET=(window.DM_DIET&&window.DM_DIET.v)||{}, DNAME=['Vegan','Vegetarian','Gluten free','Halal'], DLONG=[['Fully vegan','Good vegan options'],['Fully vegetarian','Good vegetarian options'],['Gluten free kitchen or Coeliac UK accredited','Good gluten free options'],['Fully halal','Halal options']];
@@ -1199,11 +1173,11 @@ function passCourse(v){var f=filt();return (f.g?DG.count(v,f.g)>0:(!f.c||(v.cs&&
 function F0(){var F=filt();return !!F.label||dietOn()}
 function buildPins(){
   cluster.clearLayers(); markers={};
-  var showA=document.getElementById('fApprox').checked, showO=document.getElementById('fOm').checked, list=[];
+  var showA=document.getElementById('fApprox').checked, list=[];
   D.venues.forEach(function(v){
-    if(v.la==null)return; if(v.os==='om'){if(!showO||F0())return;if(typeof OMI!=='undefined'&&v.om&&OMI[v.om.i]&&!omPass(OMI[v.om.i]))return}else if(v.t==='A'&&!showA)return; if(!passCourse(v))return;
+    if(v.la==null)return; if(v.t==='A'&&!showA)return; if(!passCourse(v))return;
     var mk=L.marker([v.la,v.lo],{icon:pinIcon(v,v.i===selected),title:v.n,keyboard:false});
-    mk.bindTooltip(esc(v.n)+(v.os==='om'?' · Off Menu podcast pick':'')+(v.m&&CT[v.c+'|'+v.co]?' · '+pctS(v.m/CT[v.c+'|'+v.co]*100)+' of '+esc(v.c)+' mentions':''),{direction:'top',offset:[0,-8]});
+    mk.bindTooltip(esc(v.n)+(v.m&&CT[v.c+'|'+v.co]?' · '+pctS(v.m/CT[v.c+'|'+v.co]*100)+' of '+esc(v.c)+' mentions':''),{direction:'top',offset:[0,-8]});
     mk.on('click',function(){showVenue(v.i,false)});
     markers[v.i]=mk; list.push(mk);
   });
@@ -1295,7 +1269,7 @@ function focusMarket(m,animate){
 var reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
 
 /* ---------- panel ---------- */
-var panel=document.getElementById('panel'), state={market:'world:World',venue:null,award:null,om:null,showAllKids:false,showAllAw:false,showAllOm:false};
+var panel=document.getElementById('panel'), state={market:'world:World',venue:null,award:null,showAllKids:false,showAllAw:false};
 function crumbs(id,extra){
   var c=chain(id), h='';
   c.forEach(function(m,i){
@@ -1306,7 +1280,7 @@ function crumbs(id,extra){
   var el=document.getElementById('crumbs'); el.innerHTML=h;
 }
 document.getElementById('crumbs').addEventListener('click',function(e){var b=e.target.closest('button[data-m]');if(b)showMarket(b.dataset.m,true)});
-function tierCounts(m){var t={L:0,A:0,U:0};D.venues.forEach(function(v){if(v.os!=='om'&&inMarket(v,m)&&passCourse(v))t[v.t]++});return t}
+function tierCounts(m){var t={L:0,A:0,U:0};D.venues.forEach(function(v){if(inMarket(v,m)&&passCourse(v))t[v.t]++});return t}
 function sparkline(m){
   if(!m.qs)return '<section class="blk"><h3>Trend by quarter <small>partners</small></h3><p class="note">Quarter-by-quarter trends are part of the Dream Menu partner service. <a href="/login?next=/map">Partner sign-in</a></p></section>';
   var qs=META.quarters.filter(function(q){return (META.qtot[q]||0)>=200});
@@ -1334,14 +1308,12 @@ function marketHTML(m){
   var t=tierCounts(m), tot=t.L+t.A+t.U||1, deep=m.so, F=filt(), c=F.c;
   var kindLabel=KIND[m.k]+(m.k==='city'&&m.co?' · '+m.co:'');
   var lede=m.k==='world'
-    ? 'Guests have named '+fmt(META.venues)+' venues across '+META.countries+' countries'+(META.listed?', and '+fmt(META.listed)+' more places come from Dream Menu\'s own list':'')+(META.offmenu?'. A further '+fmt(META.offmenu)+' places come from the Off Menu podcast\'s recommended list':'')+'. '+fmt(META.on_map_pinned||META.pinned)+' places are on the map; the rest are counted by city or country until an address is confirmed.'
+    ? 'Guests have named '+fmt(META.venues)+' venues across '+META.countries+' countries'+(META.listed?', and '+fmt(META.listed)+' more places come from Dream Menu\'s own list':'')+'. '+fmt(META.on_map_pinned||META.pinned)+' places are on the map; the rest are counted by city or country until an address is confirmed.'
     : (deep?fmt(m.g)+' guests have named venues here, enough to read the mix with confidence.'
            :'Only '+fmt(m.g)+' guest'+(m.g===1?' has':'s have')+' named venues here so far. Treat this as an early signal, not a trend.');
   var h='<div class="kind"><span class="eyebrow">'+esc(kindLabel)+'</span>'+(m.k!=='world'?'<span class="badge '+(deep?'deep':'early')+'">'+(deep?'Deep market':'Early signal')+'</span>':'')+'</div>'+
     '<h2>'+esc(m.n)+'</h2><p class="lede">'+lede+'</p>'+
     '<div class="stats"><div><b>'+fmt(m.v)+'</b><span>places</span></div><div><b>'+fmt(m.pn)+'</b><span>on the map</span></div><div><b>'+fmt(m.mn)+'</b><span>mentions</span></div><div><b>'+fmt(m.g)+'</b><span>guests</span></div></div>';
-  var omN=D.venues.filter(function(v){return v.os==='om'&&inMk(v,m)}).length;
-  if(omN)h+='<p class="note" style="margin:0 0 10px"><i class="key omk" style="margin-right:6px"></i>'+fmt(omN)+' of these places come from the <a href="https://www.offmenupodcast.co.uk/restaurants" target="_blank" rel="noopener">Off Menu podcast&rsquo;s list</a>. They have no Dream Menu mentions and aren&rsquo;t counted in any share.</p>';
   h+='<section class="blk"><h3>Map coverage'+(F.label?' <small>'+esc(F.label)+' only</small>':'')+'</h3><div class="cov" role="img" aria-label="'+t.L+' confirmed, '+t.A+' approximate, '+t.U+' not yet pinned">'+
      '<i class="l" style="width:'+(100*t.L/tot)+'%"></i><i class="a" style="width:'+(100*t.A/tot)+'%"></i><i class="u" style="width:'+(100*t.U/tot)+'%"></i></div>'+
      '<div class="covkey"><span><i class="dot L"></i> '+fmt(t.L)+' confirmed</span><span><i class="dot A"></i> '+fmt(t.A)+' approximate</span><span><i class="dot U"></i> '+fmt(t.U)+' not yet pinned</span></div></section>';
@@ -1372,7 +1344,6 @@ function marketHTML(m){
       return '<li><button type="button" data-v="'+esc(v.i)+'"><i class="dot '+v.t+'" title="'+esc(PREC[v.p]||'')+'"></i><span class="nm">'+esc(v.n)+(sub?'<span class="sub">'+esc(sub)+(v.s==='closed'?' · closed':'')+'</span>':'')+'</span><span class="n"><span class="rkb" aria-hidden="true"><s style="width:'+(_top?Math.max(3,_sv(v)/_top*100):0).toFixed(0)+'%"></s></span>'+(_den?pctS(_sv(v)/_den*100):'')+'</span></button></li>'}).join('')+'</ol></section>';
   }
   h+=recognitionHTML(m);
-  if(typeof omMarketHTML==='function')h+=omMarketHTML(m);
   var kids=(KIDS[m.id]||[]).map(function(id){return MK[id]}).sort(function(a,b){return b.v-a.v||a.n.localeCompare(b.n)});
   if(kids.length){
     var lab={world:'Regions',region:'Countries',country:MK['nation:Scotland']&&m.n==='United Kingdom'?'Nations':'Cities',nation:'Cities and towns',city:''}[m.k];
@@ -1392,28 +1363,14 @@ function dietHTML(v){
   return '<section class="blk"><h3>Dietary</h3><div class="dtags">'+tags.map(function(d){return '<span class="dtag'+(r[d]===2?' ded':'')+'">'+esc(DLONG[d][r[d]===2?0:1])+'</span>'}).join('')+'</div>'+
     (r[5]?'<p class="note">'+esc(r[5])+'</p>':'')+(src?'<p class="dsrc">Sources: '+src+'</p>':'')+'<p class="dsrc">Always confirm allergies and dietary needs with the venue.</p></section>';
 }
-function omVenueHTML(v){
-  var m=MK[state.market], o=v.om||{g:[],p:[]};
-  var place=[v.c,v.na&&v.na!==v.c?v.na:'',v.co].filter(function(x,i,a){return x&&a.indexOf(x)===i}).join(', ');
-  return '<button type="button" class="back" data-m="'+esc(state.market)+'">Back to '+esc(m.n)+'</button>'+
-    '<div class="kind"><span class="eyebrow">Off Menu podcast pick'+(o.cu?' · '+esc(o.cu):'')+'</span>'+(v.s==='closed'?'<span class="badge closed">Closed</span>':'')+'<span class="badge early">Outside source</span></div>'+
-    '<h2>'+esc(v.n)+'</h2><p class="lede">'+esc(place)+'</p>'+
-    '<p class="note">Dream Menu guests haven&rsquo;t named this place yet. It&rsquo;s here because guests on the Off Menu podcast recommend it. It isn&rsquo;t counted in any Dream Menu figure.</p>'+
-    awardsForVenueHTML(v)+
-    '<section class="blk"><h3>Recommended on the show by <small>'+o.g.length+' guest'+(o.g.length===1?'':'s')+'</small></h3><div class="chips">'+o.g.map(function(g){return '<span class="chip">'+esc(g)+'</span>'}).join('')+'</div></section>'+
-    (o.p&&o.p.length?'<section class="blk"><h3>Picked on air</h3>'+o.p.map(function(p){return '<div class="ompick"><b>'+esc(p[0])+'</b><span class="ep">Episode '+p[1]+'</span><div class="chips">'+p[2].map(function(d){return '<span class="chip">'+esc(d)+'</span>'}).join('')+'</div></div>'}).join('')+'</section>':'')+
-    '<div class="where"><i class="dot '+v.t+'" style="margin-top:4px;flex:none"></i><div><b>'+esc(v.t==='L'?'Address confirmed':v.p==='region'?'Placed in the area the list names':'Placed in its city')+'</b>'+(v.t==='L'?'':'<br><span style="color:var(--muted)">The list gives '+(v.p==='region'?'the area':'the city')+' only, so the pin sits near its centre.</span>')+'</div></div>'+
-    '<p class="omsrc">From the <a href="https://www.offmenupodcast.co.uk/restaurants" target="_blank" rel="noopener">Recommended Restaurants list</a> of the Off Menu podcast with Ed Gamble and James Acaster, &copy; Plosive.'+(o.p&&o.p.length?' Dishes and episodes from <a href="https://offmenurecs.com/" target="_blank" rel="noopener">Off Menu Recs</a>, an unofficial fan project.':'')+' Dream Menu is not affiliated with the show.</p>';
-}
 function venueHTML(v){
-  if(v.os==='om')return omVenueHTML(v);
   var m=MK[state.market], where=PREC[v.p]||'';
   var place=[v.tw,v.c,v.na&&v.na!==v.c?v.na:'',v.co].filter(function(x,i,a){return x&&a.indexOf(x)===i}).join(', ');
   var h='<button type="button" class="back" data-m="'+esc(state.market)+'">Back to '+esc(m.n)+'</button>'+
     '<div class="kind"><span class="eyebrow">'+esc(v.y==='chain'?'Chain':v.y==='producer'?'Producer':v.y==='area'?'Area':'Venue')+'</span>'+(v.s==='closed'?'<span class="badge closed">Closed</span>':'')+(v.u?'<span class="badge early">Needs checking</span>':'')+'</div>'+
     '<h2>'+esc(v.n)+'</h2><p class="lede">'+esc(place||'Location not yet known')+'</p>'+
     '<div class="where"><i class="dot '+v.t+'" style="margin-top:4px;flex:none"></i><div><b>'+esc(where)+'</b>'+(v.ad?'<br>'+esc(v.ad):'')+(v.no?'<br><span style="color:var(--muted)">'+esc(v.no)+'</span>':'')+(v.su?'<br><a href="'+esc(v.su)+'" target="_blank" rel="noopener">Source for this location</a>':'')+'</div></div>'+
-    dietHTML(v)+awardsForVenueHTML(v)+(typeof omForVenueHTML==='function'?omForVenueHTML(v):'')+
+    dietHTML(v)+awardsForVenueHTML(v)+
     (v.m?venueShares(v)
         :'<p class="note"><b>On the Dream Menu list.</b> A place Dream Menu has saved; no guest has named it in an interview yet.</p>');
   if(v.cs&&Object.keys(v.cs).length){h+='<section class="blk"><h3>Named for</h3><ol class="menu">'+Object.keys(COURSE).filter(function(k){return v.cs[k]}).map(function(k){return '<li><span class="dish">'+COURSE[k]+'</span><span class="dots"></span><span class="price">'+pctS(v.cs[k]/(v.m||1)*100)+'</span></li>'}).join('')+'</ol></section>'}
@@ -1423,12 +1380,11 @@ function venueHTML(v){
   return h;
 }
 function setHash(s){try{history.replaceState(null,'','#'+s)}catch(e){}}
-function renderCurrent(){if(state.om&&typeof showOm==='function')showOm(state.om,false,true);else if(state.award)showAward(state.award,false,true);else if(state.venue)showVenue(state.venue,false,true);else showMarket(state.market,false,true)}
+function renderCurrent(){if(state.award)showAward(state.award,false,true);else if(state.venue)showVenue(state.venue,false,true);else showMarket(state.market,false,true)}
 function showMarket(id,move,noHash){
   var m=MK[id]; if(!m)return;
-  if(state.market!==id){state.showAllKids=false;state.showAllAw=false;state.showAllOm=false}
-  state.market=id; state.venue=null; state.award=null; state.om=null;
-  if(typeof omSelected!=='undefined'&&omSelected&&omMarkers[omSelected]){omMarkers[omSelected].setIcon(omIcon(OMI[omSelected],false));omSelected=null}
+  if(state.market!==id){state.showAllKids=false;state.showAllAw=false}
+  state.market=id; state.venue=null; state.award=null;
   if(typeof awSelected!=='undefined'&&awSelected&&awMarkers[awSelected]){awMarkers[awSelected].setIcon(awIcon(AWI[awSelected],false));awSelected=null}
   if(selected&&markers[selected])markers[selected].setIcon(pinIcon(VN[selected],false)); selected=null;
   crumbs(id); jump.value=id; panel.innerHTML=marketHTML(m);
@@ -1451,7 +1407,7 @@ function showVenue(vid,fly,noHash){
       if(MK[id]){best=id;return true} return false});
     if(best&&!inMarket(v,MK[state.market]))state.market=best;
   }
-  state.venue=vid; state.award=null; state.om=null;
+  state.venue=vid; state.award=null; 
   if(selected&&markers[selected])markers[selected].setIcon(pinIcon(VN[selected],false));
   selected=vid;
   if(markers[vid])markers[vid].setIcon(pinIcon(v,true));
@@ -1465,8 +1421,6 @@ function showVenue(vid,fly,noHash){
 }
 panel.addEventListener('click',function(e){
   var b=e.target.closest('button'); if(!b)return;
-  if(b.dataset.om){showOm(b.dataset.om,true);return}
-  if(b.dataset.moreom){state.showAllOm=true;renderCurrent();return}
   if(b.dataset.a){showAward(b.dataset.a,true);return}
   if(b.dataset.v){showVenue(b.dataset.v,true);return}
   if(b.dataset.more){state.showAllKids=true;renderCurrent();return}
@@ -1485,13 +1439,11 @@ function search(){
   vs.sort(function(a,b){return (a.n.toLowerCase().indexOf(s)===0?0:1)-(b.n.toLowerCase().indexOf(s)===0?0:1)||b.m-a.m});vs=vs.slice(0,8);
   var as=[]; if(AWD&&s.length>=3){for(var i=0;i<AW.length&&as.length<40;i++){var nm=AW[i].n.toLowerCase();if(nm.indexOf(s)>=0)as.push(AW[i])}
     as.sort(function(a,b){return (a.n.toLowerCase().indexOf(s)===0?0:1)-(b.n.toLowerCase().indexOf(s)===0?0:1)||a.t-b.t});as=as.slice(0,6)}
-  var os=[]; if(OMD&&s.length>=3){OM.forEach(function(o){if(os.length<30&&o.n.toLowerCase().indexOf(s)>=0)os.push(o)});os=os.slice(0,5)}
   var GEO=q.value.trim().length>=3?'<button type="button" data-geo="1"><span>Find &ldquo;'+esc(q.value.trim())+'&rdquo; on the map</span><small>street, area or postcode</small></button>':'';
-  if(!ms.length&&!vs.length&&!as.length&&!os.length){res.innerHTML=(GEO||'<div style="padding:10px;font-size:13px;color:var(--muted)">No venue or place matches "'+esc(q.value)+'".</div>');res.hidden=false;return}
+  if(!ms.length&&!vs.length&&!as.length){res.innerHTML=(GEO||'<div style="padding:10px;font-size:13px;color:var(--muted)">No venue or place matches "'+esc(q.value)+'".</div>');res.hidden=false;return}
   res.innerHTML=ms.map(function(m){return '<button type="button" data-m="'+esc(m.id)+'"><span>'+esc(m.n)+(m.k==='city'?', '+esc(m.co):'')+'</span><small>'+KIND[m.k]+'</small></button>'}).join('')+
     vs.map(function(v){var r=DIET[v.i],b=r?[0,1,2,3].filter(function(d){return r[d]>0&&!(d===1&&r[0]===2)}).map(function(d){return '<i class="dmini'+(r[d]===2?' ded':'')+'">'+['VG','V','GF','H'][d]+'</i>'}).join(''):'';return '<button type="button" data-v="'+esc(v.i)+'"><span>'+esc(v.n)+b+'</span><small>'+esc(v.c||v.co||'Venue')+'</small></button>'}).join('')+
-    as.map(function(a){return '<button type="button" data-a="'+esc(a.i)+'"><span><i class="mk '+a.g+'"></i> '+esc(a.n)+'</span><small>'+esc(a.c)+' · award</small></button>'}).join('')+
-    os.map(function(o){return '<button type="button" data-om="'+esc(o.i)+'"><span><i class="mk om"></i> '+esc(o.n)+'</span><small>'+esc(o.c)+' · Off Menu</small></button>'}).join('')+GEO;
+    as.map(function(a){return '<button type="button" data-a="'+esc(a.i)+'"><span><i class="mk '+a.g+'"></i> '+esc(a.n)+'</span><small>'+esc(a.c)+' · award</small></button>'}).join('')+GEO;
   res.hidden=false;
 }
 /* Near me and find a place (9 Dec 2026). Your position stays in your browser; a typed place or postcode is looked up
@@ -1509,7 +1461,7 @@ function nearby(la,lo,title,kind,acc){
   if(!near.length||near[0][0]>150){nearS.textContent='No venue guests have named is within 150 km of here yet.';nearL.innerHTML='';map.setView([la,lo],12);nearBox.hidden=false;return}
   var r=near[Math.min(near.length-1,6)][0];
   nearS.textContent='The '+near.length+' closest places guests have named, nearest first. Distances are as the crow flies.';
-  nearL.innerHTML=near.map(function(p){var v=p[1];return '<li><button type="button" data-v="'+esc(v.i)+'"><span class="nn">'+esc(v.n)+'<span class="ns">'+esc(v.os==='om'?'Off Menu pick':v.m?v.m+' mention'+(v.m===1?'':'s'):'On the map')+(v.t!=='L'?' · approximate pin':'')+'</span></span><span class="nd">'+far(p[0])+'</span></button></li>'}).join('');
+  nearL.innerHTML=near.map(function(p){var v=p[1];return '<li><button type="button" data-v="'+esc(v.i)+'"><span class="nn">'+esc(v.n)+'<span class="ns">'+esc(v.m?v.m+' mention'+(v.m===1?'':'s'):'On the map')+(v.t!=='L'?' · approximate pin':'')+'</span></span><span class="nd">'+far(p[0])+'</span></button></li>'}).join('');
   nearBox.hidden=false;
   var z=r<0.6?16:r<1.5?15:r<4?14:r<10?13:r<25?12:10;map.setView([la,lo],z);
   var bar=document.querySelector('.bar'),bh=bar?bar.getBoundingClientRect().height:0,mb=document.querySelector('.mapbox').getBoundingClientRect();if(Math.abs(mb.top-bh)>40)window.scrollBy({top:mb.top-bh,behavior:'smooth'});
@@ -1535,7 +1487,7 @@ function findPlace(txt){
 q.addEventListener('input',search);
 q.addEventListener('keydown',function(e){if(e.key==='Enter'){var f=res.querySelector('button');if(f){f.click();e.preventDefault()}}if(e.key==='Escape'){res.hidden=true}});
 res.addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;if(b.hasAttribute('data-geo')){findPlace(q.value.trim());return}res.hidden=true;q.value='';
-  if(b.dataset.m)showMarket(b.dataset.m,true);else if(b.dataset.om)showOm(b.dataset.om,true);else if(b.dataset.a)showAward(b.dataset.a,true);else if(b.dataset.v){showVenue(b.dataset.v,true)}});
+  if(b.dataset.m)showMarket(b.dataset.m,true);else if(b.dataset.a)showAward(b.dataset.a,true);else if(b.dataset.v){showVenue(b.dataset.v,true)}});
 document.addEventListener('click',function(e){if(!e.target.closest('.search'))res.hidden=true});
 
 
@@ -1649,7 +1601,6 @@ function awardHTML(a){
       (g==='fifty'&&x[0].slice(-1)==='x'?'Extended list, positions 51 to 100':x[2]?'Ranked list':'Listed')+', '+x[1]+' edition';
     return '<li><i class="mk '+g+'"></i><div><b>'+esc(lab.replace(' 51-100',''))+'</b><small>'+esc(src)+'. '+esc(note)+'</small></div><div style="text-align:right"><div class="yr">'+x[1]+'</div>'+(x[2]?'<div class="rk">No. '+x[2]+'</div>':'')+'</div></li>'}).join('')+'</ul></section>';
   h+='<div class="where"><i class="mk '+a.g+'" style="margin-top:5px"></i><div><b>'+(a.pc==='e'?'Address from the guide':'Placed in the city centre')+'</b>'+(a.ad?'<br>'+esc(a.ad):'')+(a.pc==='c'?'<br><span style="color:var(--muted)">The list gives the city only. The street address will be added once confirmed.</span>':'')+'</div></div>';
-  if(typeof omForAwardHTML==='function')h+=omForAwardHTML(a);
   var srcs={}; a.aw.forEach(function(x){var n=awSrc(x[0]);if(n!=='MICHELIN Guide'&&n!=='50 Best')srcs[n]=1});
   h+='<div class="linkrow">'+(a.u?'<a href="'+esc(awUrl(a.u))+'" target="_blank" rel="noopener">'+(a.u.indexOf('M:')===0?'MICHELIN Guide page':a.u.indexOf('F:')===0?'50 Best list page':'Source list')+'</a>':'')+
     Object.keys(srcs).map(function(n){return SRCURL[n]?'<a href="'+esc(SRCURL[n])+'" target="_blank" rel="noopener">'+esc(n)+'</a>':''}).join('')+'</div>';
@@ -1669,7 +1620,7 @@ function showAward(id,fly,noHash){
   if(awSelected&&awMarkers[awSelected])awMarkers[awSelected].setIcon(awIcon(AWI[awSelected],false));
   awSelected=id; if(awMarkers[id])awMarkers[id].setIcon(awIcon(a,true));
   if(!awInMarket(a,MK[state.market]||MK['world:World'])){var c=MK['country:'+a.co];state.market=c?c.id:'world:World'}
-  state.venue=null; state.award=id; state.om=null;
+  state.venue=null; state.award=id; 
   crumbs(state.market,a.n); panel.innerHTML=awardHTML(a);
   awDetail(id);
   if(fly){
@@ -1678,124 +1629,6 @@ function showAward(id,fly,noHash){
     if(window.innerWidth<980)document.getElementById('map').scrollIntoView({behavior:reduce?'auto':'smooth',block:'start'});
   }
   if(!noHash)setHash('award-'+a.i);
-}
-
-/* ---------- Off Menu podcast layer (outside source, kept apart from guest data) ----------
-   Venues: the Off Menu podcast's Recommended Restaurants list (Plosive). Dishes by episode: Off Menu Recs, a fan project.
-   Built by tools/build_offmenu.py into /off-menu.js, which loads after the map is usable. */
-var OMTWIN={}, OMD=null, OM=[], OMI={}, OMBYDM={}, OMBYAW={}, omMarkers={}, omSelected=null;
-var CRS={starter:'Starter',main:'Main',side:'Side',dessert:'Dessert',drink:'Drink'};
-function omInit(){
-  OMD=window.DM_OM||null; OM=[]; OMI={}; OMBYDM={}; OMBYAW={};
-  if(!OMD)return;
-  OMD.places.forEach(function(r){
-    var o={i:r[0],n:r[1],la:r[2],lo:r[3],pc:r[4],c:r[5],co:r[6],na:r[7],g:r[8],cl:r[9],dm:r[10],aw:r[11],rc:r[12],off:r[13],r:r[14]};
-    OM.push(o); OMI[o.i]=o; if(o.dm)OMBYDM[o.dm]=o.i; if(o.aw)OMBYAW[o.aw]=o.i;
-  });
-  OMTWIN={}; D.venues.forEach(function(v){if(v.os==='om'&&v.om)OMTWIN[v.om.i]=v.i});
-}
-var fOm=document.getElementById('fOm'), fOmKind=document.getElementById('fOmKind');
-function omPass(o){
-  var k=fOmKind.value;
-  return k==='dishes'?!!o.rc:k==='dm'?!!o.dm:k==='aw'?!!o.aw:k==='open'?!o.cl:true;
-}
-var omCluster=L.markerClusterGroup({showCoverageOnHover:false,removeOutsideVisibleBounds:false,maxClusterRadius:function(z){return z>=15?22:z>=12?34:46},spiderfyOnMaxZoom:true,chunkedLoading:true,
-  iconCreateFunction:function(c){var n=c.getChildCount(),s=n>=100?38:n>=20?32:28;return L.divIcon({html:'<span><b>'+fmt(n)+'</b></span>',className:'om-cluster',iconSize:[s,s]})}});
-map.addLayer(omCluster);
-var OMICON={};
-function omIcon(o,sel){
-  var key=o.pc+'|'+o.cl+'|'+(sel?1:0);
-  return OMICON[key]||(OMICON[key]=L.divIcon({className:'om-pin'+(o.pc!=='e'?' is-city':'')+(o.cl?' is-closed':'')+(sel?' is-sel':''),html:'<i></i>',iconSize:[11,11]}));
-}
-function omWho(o,max){var g=o.g.slice(0,max||3);return g.join(', ')+(o.g.length>g.length?' and '+(o.g.length-g.length)+' more':'')}
-function buildOm(){
-  omCluster.clearLayers(); omMarkers={};
-  buildPins();
-  return;  /* every Off Menu venue is now a venue in the main data (tools/add_offmenu_venues.py) */
-  if(!OMD||!fOm.checked)return;
-  var list=[];
-  OM.forEach(function(o){
-    if(!omPass(o))return;
-    if(OMTWIN[o.i])return;
-    var mk=L.marker([o.la,o.lo],{icon:omIcon(o,o.i===omSelected),title:o.n,keyboard:false});
-    mk.on('mouseover',function(){if(!mk.getTooltip())mk.bindTooltip(esc(o.n)+' · Off Menu: '+esc(omWho(o,2)),{direction:'top',offset:[0,-6]}).openTooltip()});
-    mk.on('click',function(){showOm(o.i,false)});
-    omMarkers[o.i]=mk; list.push(mk);
-  });
-  omCluster.addLayers(list);
-}
-fOm.addEventListener('change',function(){buildOm();renderCurrent()});
-fOmKind.addEventListener('change',function(){if(!fOm.checked)fOm.checked=true;buildOm();renderCurrent()});
-function omInMarket(o,m){
-  switch(m.k){case 'world':return true;case 'region':return o.r===m.n;case 'country':return o.co===m.n;case 'nation':return o.na===m.n;
-  case 'city':if(o.co!==m.co)return false;if(o.c===m.n)return true;var pt=CITYPT[m.id];return o.pc==='e'&&!!pt&&kmD(pt[0],pt[1],o.la,o.lo)<=12}
-  return false;
-}
-function omSrcHTML(rc){
-  return '<p class="omsrc">Venues and guests from the <a href="'+esc(OMD.meta.sources[0].url)+'" target="_blank" rel="noopener">Recommended Restaurants list</a> of the Off Menu podcast with Ed Gamble and James Acaster, &copy; Plosive.'+
-    (rc?' Dishes and episodes from <a href="https://offmenurecs.com/" target="_blank" rel="noopener">Off Menu Recs</a>, an unofficial fan project.':'')+' An outside source, shown beside Dream Menu&rsquo;s own interviews and never counted in them.</p>';
-}
-function omPicksHTML(rc){
-  if(!rc)return '';
-  return '<section class="blk"><h3>Picked on air <small>'+rc.p.length+' guest'+(rc.p.length===1?'':'s')+(rc.cu?' · '+esc(rc.cu):'')+'</small></h3>'+rc.p.map(function(p){
-    return '<div class="ompick"><b>'+esc(p[0])+'</b><span class="ep">Episode '+p[1]+'</span><div class="chips">'+p[2].map(function(d){return '<span class="chip">'+esc(d[0])+(d[1]?'<span class="crs">'+CRS[d[1]]+'</span>':'')+'</span>'}).join('')+'</div></div>'}).join('')+'</section>';
-}
-function omMarketHTML(m){
-  if(!OMD||!fOm.checked)return '';
-  var ps=OM.filter(function(o){return omInMarket(o,m)&&omPass(o)});
-  var ch=(m.k==='world'||m.n==='United Kingdom'||m.n==='United States')?OMD.chains:[];
-  if(!ps.length&&!ch.length)return '<section class="blk"><h3>Off Menu podcast picks <small>none here for this filter</small></h3><p class="note">No venue in '+esc(m.n)+' is on the show&rsquo;s list for this filter.</p></section>';
-  var gs={}; ps.forEach(function(o){o.g.forEach(function(g){gs[g]=1})});
-  var both=ps.filter(function(o){return o.dm}).length, dish=ps.filter(function(o){return o.rc}).length;
-  var top=ps.slice().sort(function(a,b){return (b.g.length-a.g.length)||(!!b.rc-!!a.rc)||a.n.localeCompare(b.n)}).slice(0,state.showAllOm?80:10);
-  var h='<section class="blk"><h3>Off Menu podcast picks <small>'+fmt(ps.length)+' venue'+(ps.length===1?'':'s')+'</small></h3>'+
-    '<div class="recog"><div><b>'+fmt(ps.length)+'</b><span><i class="mk om"></i>on the show&rsquo;s list</span></div><div><b>'+fmt(Object.keys(gs).length)+'</b><span>guests recommending</span></div>'+(both?'<div><b>'+fmt(both)+'</b><span>also named by Dream Menu guests</span></div>':'')+(dish?'<div><b>'+fmt(dish)+'</b><span>with dishes picked on air</span></div>':'')+'</div>'+
-    (ps.length?'<ol class="rank">'+top.map(function(o){
-      return '<li><button type="button" data-om="'+esc(o.i)+'"><i class="mk om"></i><span class="nm">'+esc(o.n)+'<span class="sub">'+esc(omWho(o,2))+' · '+esc(m.k==='city'?o.c:[o.c,o.co].join(', '))+(o.dm?' · named by Dream Menu guests':'')+(o.cl?' · closed':'')+'</span></span><span class="n">'+(o.g.length>1?o.g.length+' guests':'')+'</span></button></li>'}).join('')+'</ol>'+
-    (ps.length>10&&!state.showAllOm?'<button type="button" class="more" data-moreom="1">Show '+Math.min(80,ps.length)+'</button>':''):'');
-  if(ch.length)h+='<details class="vinfo" style="margin-top:12px"><summary>Chains on the list <small>('+ch.length+', not pinned: no single location)</small></summary><div class="vi-b"><ul class="omchains" style="margin:0;padding-left:18px">'+ch.map(function(c){
-    return '<li><b>'+esc(c[0])+'</b> · '+esc(c[1].slice(0,4).join(', ')+(c[1].length>4?' and '+(c[1].length-4)+' more':''))+
-      (c[2]?'<br><span style="color:var(--muted)">Picked on air: '+esc(c[2].p.map(function(p){return p[2].map(function(d){return d[0]}).slice(0,2).join(', ')}).slice(0,4).join('; '))+'</span>':'')+'</li>'}).join('')+'</ul></div></details>';
-  return h+omSrcHTML(false)+'</section>';
-}
-function omForVenueHTML(v){
-  var id=OMBYDM[v.i]; if(!OMD||!id)return '';
-  var o=OMI[id];
-  return '<button type="button" class="dmlink" data-om="'+esc(o.i)+'"><b>On the Off Menu podcast&rsquo;s list:</b> recommended by '+esc(omWho(o,4))+'.'+(o.rc?' Includes the dishes picked on air.':'')+'<br><span style="color:var(--muted)">An outside source. Open the Off Menu record for '+esc(o.n)+'</span></button>';
-}
-function omForAwardHTML(a){
-  var id=OMBYAW[a.i]; if(!OMD||!id)return '';
-  var o=OMI[id];
-  return '<button type="button" class="dmlink" data-om="'+esc(o.i)+'"><b>On the Off Menu podcast&rsquo;s list:</b> recommended by '+esc(omWho(o,4))+'.</button>';
-}
-function omHTML(o){
-  var m=MK[state.market]||MK['world:World'];
-  var h='<button type="button" class="back" data-m="'+esc(state.market)+'">Back to '+esc(m.n)+'</button>'+
-    '<div class="kind"><span class="eyebrow">Off Menu podcast pick'+(o.rc&&o.rc.cu?' · '+esc(o.rc.cu):'')+'</span>'+(o.cl?'<span class="badge closed">Closed</span>':'')+(o.off?'<span class="badge early">Named on air, not on the show&rsquo;s list</span>':'')+'</div>'+
-    '<h2>'+esc(o.n)+'</h2><p class="lede">'+esc([o.c,o.na&&o.na!==o.c?o.na:'',o.co].filter(Boolean).join(', '))+'</p>';
-  if(o.dm&&VN[o.dm]){var v=VN[o.dm];h+='<button type="button" class="dmlink" data-v="'+esc(v.i)+'"><b>Also named by Dream Menu guests</b> '+fmt(v.m||0)+' time'+(v.m===1?'':'s')+'. Open the guest record for '+esc(v.n)+'.</button>'}
-  if(o.aw&&AWI[o.aw]){var a=AWI[o.aw];h+='<button type="button" class="dmlink" data-a="'+esc(a.i)+'"><b>Also recognised:</b> '+esc(awText(a.aw.slice().sort(function(x,y){return AWD.meta.order.indexOf(x[0])-AWD.meta.order.indexOf(y[0])})[0]))+'. See the award record.</button>'}
-  h+='<section class="blk"><h3>Recommended on the show by <small>'+o.g.length+' guest'+(o.g.length===1?'':'s')+'</small></h3><div class="chips">'+o.g.map(function(g){return '<span class="chip">'+esc(g)+'</span>'}).join('')+'</div></section>';
-  h+=omPicksHTML(o.rc);
-  h+='<div class="where"><i class="mk om" style="margin-top:5px"></i><div><b>'+(o.pc==='e'?'Address confirmed':o.pc==='r'?'Placed in the area the list names':'Placed in its city')+'</b>'+
-    (o.pc==='e'?'<br><span style="color:var(--muted)">Matched to a confirmed address in Dream Menu&rsquo;s venue data or the awards layer.</span>':'<br><span style="color:var(--muted)">The list gives '+(o.pc==='r'?'the area':'the city')+' only, so the pin sits near its centre, not at the door.</span>')+'</div></div>';
-  return h+omSrcHTML(!!o.rc);
-}
-function showOm(id,fly,noHash){
-  var o=OMI[id]; if(!o)return;
-  var tw=OMTWIN[id]||(o.dm&&VN[o.dm]?o.dm:null); if(tw){if(!fOm.checked){fOm.checked=true;buildPins()}showVenue(tw,fly,noHash);return}
-  if(!fOm.checked){fOm.checked=true;buildOm()}
-  if(omSelected&&omMarkers[omSelected])omMarkers[omSelected].setIcon(omIcon(OMI[omSelected],false));
-  omSelected=id; if(omMarkers[id])omMarkers[id].setIcon(omIcon(o,true));
-  if(!omInMarket(o,MK[state.market]||MK['world:World'])){var c=MK['city:'+o.c+'|'+o.co]||MK['country:'+o.co];state.market=c?c.id:'world:World'}
-  state.venue=null; state.award=null; state.om=id;
-  crumbs(state.market,o.n); panel.innerHTML=omHTML(o);
-  if(fly){
-    var mk=omMarkers[id]; map.setView([o.la,o.lo],Math.max((map._loaded&&map.getZoom())||0,o.pc==='e'?15:12),{animate:!reduce&&!!map._loaded});
-    if(mk&&omCluster.hasLayer(mk)){try{omCluster.zoomToShowLayer(mk,function(){})}catch(err){}}
-    if(window.innerWidth<980)document.getElementById('map').scrollIntoView({behavior:reduce?'auto':'smooth',block:'start'});
-  }
-  if(!noHash)setHash('offmenu-'+o.i);
 }
 
 /* ---------- boot ---------- */
@@ -1826,23 +1659,6 @@ else{showMarket(MK['nation:Scotland']?'nation:Scotland':'world:World',true,true)
     document.head.appendChild(sc);
   }
   if('requestIdleCallback' in window)requestIdleCallback(go,{timeout:1500}); else setTimeout(go,300);
-})();
-(function(){
-  var bar=document.getElementById('ombar'); if(bar)bar.classList.add('aw-loading');
-  function go(){
-    var sc=document.createElement('script'); sc.src='/off-menu.js'; sc.async=true;
-    sc.onload=function(){
-      omInit(); if(bar)bar.classList.remove('aw-loading');
-      if(!OMD){if(bar)bar.hidden=true;return}
-      setFoot();
-      var h=(location.hash||'').replace('#','');
-      if(h.indexOf('offmenu-')===0&&OMI[h.slice(8)]){fOm.checked=true;buildOm();showOm(h.slice(8),true,true)}
-      else{buildOm();if(typeof renderCurrent==='function')renderCurrent()}
-    };
-    sc.onerror=function(){if(bar)bar.hidden=true};
-    document.head.appendChild(sc);
-  }
-  if('requestIdleCallback' in window)requestIdleCallback(go,{timeout:2000}); else setTimeout(go,400);
 })();
 window.addEventListener('hashchange',function(){var h=(location.hash||'').replace('#','');if(SLUG[h]&&SLUG[h]!==state.market)showMarket(SLUG[h],true,true)});
 setTimeout(function(){map.invalidateSize()},200);

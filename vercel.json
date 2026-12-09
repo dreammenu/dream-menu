@@ -806,6 +806,156 @@
       "source": "/venue/mary-glasgow",
       "destination": "/venue/mary-s-milk-bar",
       "permanent": true
+    },
+    {
+      "source": "/city/amsterdam-netherlands",
+      "destination": "/cities",
+      "permanent": false
+    },
+    {
+      "source": "/city/atlanta-united-states",
+      "destination": "/cities",
+      "permanent": false
+    },
+    {
+      "source": "/city/auchterarder",
+      "destination": "/cities",
+      "permanent": false
+    },
+    {
+      "source": "/city/austin-united-states",
+      "destination": "/cities",
+      "permanent": false
+    },
+    {
+      "source": "/city/bath",
+      "destination": "/cities",
+      "permanent": false
+    },
+    {
+      "source": "/city/birmingham",
+      "destination": "/cities",
+      "permanent": false
+    },
+    {
+      "source": "/city/brighton",
+      "destination": "/cities",
+      "permanent": false
+    },
+    {
+      "source": "/city/cumbria",
+      "destination": "/cities",
+      "permanent": false
+    },
+    {
+      "source": "/city/dublin-ireland",
+      "destination": "/cities",
+      "permanent": false
+    },
+    {
+      "source": "/city/hong-kong-hong-kong",
+      "destination": "/cities",
+      "permanent": false
+    },
+    {
+      "source": "/city/kettering",
+      "destination": "/cities",
+      "permanent": false
+    },
+    {
+      "source": "/city/kingston-canada",
+      "destination": "/cities",
+      "permanent": false
+    },
+    {
+      "source": "/city/leicester",
+      "destination": "/cities",
+      "permanent": false
+    },
+    {
+      "source": "/city/los-angeles-united-states",
+      "destination": "/cities",
+      "permanent": false
+    },
+    {
+      "source": "/city/margate",
+      "destination": "/cities",
+      "permanent": false
+    },
+    {
+      "source": "/city/melbourne-australia",
+      "destination": "/cities",
+      "permanent": false
+    },
+    {
+      "source": "/city/new-orleans-united-states",
+      "destination": "/cities",
+      "permanent": false
+    },
+    {
+      "source": "/city/nottingham",
+      "destination": "/cities",
+      "permanent": false
+    },
+    {
+      "source": "/city/padstow",
+      "destination": "/cities",
+      "permanent": false
+    },
+    {
+      "source": "/city/portland-united-states",
+      "destination": "/cities",
+      "permanent": false
+    },
+    {
+      "source": "/city/rome-italy",
+      "destination": "/cities",
+      "permanent": false
+    },
+    {
+      "source": "/city/san-francisco-united-states",
+      "destination": "/cities",
+      "permanent": false
+    },
+    {
+      "source": "/city/sicily-italy",
+      "destination": "/cities",
+      "permanent": false
+    },
+    {
+      "source": "/city/sydney-australia",
+      "destination": "/cities",
+      "permanent": false
+    },
+    {
+      "source": "/city/tampa-united-states",
+      "destination": "/cities",
+      "permanent": false
+    },
+    {
+      "source": "/city/tokyo-japan",
+      "destination": "/cities",
+      "permanent": false
+    },
+    {
+      "source": "/city/toronto-canada",
+      "destination": "/cities",
+      "permanent": false
+    },
+    {
+      "source": "/city/vancouver-canada",
+      "destination": "/cities",
+      "permanent": false
+    },
+    {
+      "source": "/city/yorkshire",
+      "destination": "/cities",
+      "permanent": false
+    },
+    {
+      "source": "/city/whitstable",
+      "destination": "/cities",
+      "permanent": false
     }
   ],
   "headers": [

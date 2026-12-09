@@ -373,10 +373,10 @@ copyable as text. No data downloads.
 - **Teaser copies site-wide**: `build_gate.py` also writes open copies of the analysis pages, cities, eat, findings, rankings, trends, forecasts, press, and every city and area guide. Open copies keep words and counts, grey every share, point move, multiple, price and bar length, and load no data files; `middleware.js` serves them to signed-out visitors and refuses the data files (`LOCKJS`). The map and the home overview stay open.
 - **Report 2026 retired**: its chapters forward to the live sections (`build_reports.py`, `MOVED`); concept gaps are rebuilt and scored at every build in `tools/openings.py` (`concepts()`), with `tools/data/next-stop-categories.json` from the Responses sheet.
 
-### Off Menu layer (8 December 2026)
-- `tools/build_offmenu.py` writes `/off-menu.js` from `tools/data/off-menu-list.json` (the Off Menu podcast's Recommended Restaurants list, (c) Plosive) and `tools/data/off-menu-recs.json` (Off Menu Recs, an unofficial fan project: guest, episode, dishes and course, no transcript quotes). City coordinates live in `tools/offmenu_places.py`.
-- The map loads it after the page is usable, as a second switchable layer beside awards. It covers 770 venues (131 at confirmed addresses matched to Dream Menu or the awards layer, the rest placed in their city or area and labelled as such) and 78 chains (listed, not pinned). The layer has filters, city and country panels, cross-links with Dream Menu venues and award records, search and `#offmenu-<id>` links.
-- It is an outside source, credited on every panel and in the footer, and is never counted in Dream Menu's interview figures. To refresh, replace the two JSON files and run the builder.
+### Off Menu removed (9 December 2026)
+- Gordon: no Off Menu data on the site; keep it to Dream Menu's own dataset. The Off Menu podcast layer, its 716 venues, the `om` tags on 52 Dream Menu venues, the "Off Menu guests" ranking, the city guide cards, the source column in the partner venue extract and the 43 Off Menu menus in `tools/data/menu-audit.json` are gone, with `off-menu.js`, `tools/build_offmenu.py`, `tools/add_offmenu_venues.py`, `tools/offmenu_places.py` and the two source JSON files.
+- Early city guides now need at least 3 open places named by Dream Menu guests (14 guides). The 30 that only existed because of the Off Menu list redirect to /cities (`vercel.json`).
+- Do not add outside venue lists to the venue data, map, rankings or guides.
 
 ### Unpinned venues and Off Menu in the datasets (8 December 2026)
 - `tools/place_unpinned.py tools/data/unpinned-placements-2026-12-08.json`, then `tools/clean_venues.py`:

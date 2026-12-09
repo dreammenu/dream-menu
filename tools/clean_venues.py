@@ -117,9 +117,8 @@ def main():
     meta = D['meta']
     named = [v for v in V if v['m'] > 0]
     real = [v for v in V if v.get('y') != 'not-venue']
-    own = [v for v in real if v.get('os') != 'om']
+    own = real
     meta.update(on_map=len(real), on_map_pinned=sum(1 for v in real if 'la' in v), listed=sum(1 for v in own if not v['m']),
-                offmenu=len(real) - len(own),
                 venues=len(named), pinned=sum(1 for v in named if 'la' in v),
                 located=sum(1 for v in own if v['t'] == 'L'), approximate=sum(1 for v in own if v['t'] == 'A'),
                 unpinned=sum(1 for v in own if v['t'] == 'U'), mentions=sum(v['m'] for v in V),

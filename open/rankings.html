@@ -77,7 +77,7 @@ table.rk td[colspan]{grid-column:1/-1}
     <label for="fMarket">Market<select id="fMarket"></select></label>
     <label for="fCourse">Course<select id="fCourse"><option value="">All courses</option></select></label>
     <label for="fDish">Dish or drink<select id="fDish"><option value="">Any dish or drink</option></select></label>
-    <label><span>Rank by</span><span class="seg" role="group" aria-label="Rank by"><button type="button" data-by="m" aria-pressed="true">Share of mentions</button><button type="button" data-by="g" aria-pressed="false">Share of guests</button><button type="button" data-by="o" aria-pressed="false">Off Menu guests</button></span></label>
+    <label><span>Rank by</span><span class="seg" role="group" aria-label="Rank by"><button type="button" data-by="m" aria-pressed="true">Share of mentions</button><button type="button" data-by="g" aria-pressed="false">Share of guests</button></span></label>
   </div>
   <div class="rk-stats" id="stats" aria-live="polite"></div>
   <div class="tablewrap"><table class="rk"><thead><tr><th class="num">#</th><th>Venue</th><th>What guests name</th><th class="num rk-h" id="hBy">Share of mentions</th></tr></thead><tbody id="rows"><tr><td colspan="9"><div class="pgate pgate-data"><a class="pgate-bar" href="/login?next=/rankings"><svg viewBox="0 0 16 16" width="13" height="13" aria-hidden="true"><path fill="currentColor" d="M4 7V5a4 4 0 1 1 8 0v2h1v8H3V7h1Zm2 0h4V5a2 2 0 1 0-4 0v2Z"/></svg><span>Partner data</span><b>Sign in to see it</b></a><div class="pgate-ghost" aria-hidden="true"><i class="pm-bar" style="width:55%"></i><i class="pm-bar" style="width:55%"></i><i class="pm-bar" style="width:55%"></i><i class="pm-bar" style="width:55%"></i><i class="pm-bar" style="width:55%"></i></div></div></td></tr></tbody></table></div>
@@ -114,30 +114,7 @@ function raw(v,c){return g?DG.count(v,g):c?dishes(v,c):(v.m||0)}
 function count(v,c){if(by==='g')return (g||c)?Math.min(v.g||0,raw(v,c)):(v.g||0);return raw(v,c)}
 function pct(x){return x>=99.95?'100%':x>=10?x.toFixed(1)+'%':x>=0.1?x.toFixed(1)+'%':x>0?'<0.1%':'0%'}
 function fmt(n){return Number(n).toLocaleString('en-GB')}
-/* Off Menu podcast picks: ranked by how many of the show's guests recommend each venue. An outside source with no
-   dish or course data, so the course and dish filters are set aside in this view and Dream Menu shares are never mixed in. */
-function renderOM(){
-  var m=MK[fM.value]||MK['world:World'];
-  fC.disabled=fG.disabled=true;
-  var all=(D.om||[]).filter(function(o){return inM({c:o[2],co:o[3],r:o[4],na:o[5]},m)});
-  var ranked=all.slice().sort(function(a,b){return b[6]-a[6]||b[7]-a[7]||a[1].localeCompare(b[1])}), list=ranked.slice(0,50), top=list.length?list[0][6]:0;
-  document.getElementById('hBy').textContent='Off Menu guests';
-  document.getElementById('rows').innerHTML=list.length?list.map(function(o,i){
-    var place=[o[2],m.k==='city'?'':(o[3]!=='United Kingdom'?o[3]:'')].filter(Boolean).join(', ');
-    var href=o[8]?'/venue/'+o[0].replace(/-x$/,''):'/map#venue-'+slug(o[0]);
-    var w=top?Math.max(2,o[6]/top*100):0;
-    return '<tr title="'+esc(o[6]+' Off Menu guest'+(o[6]===1?'':'s')+': '+o[11])+'"><td class="num">'+(i+1)+'</td><td><a href="'+href+'">'+esc(o[1])+'</a><small>'+esc(place)+(o[10]?' · closed':'')+'</small></td><td><div class="chips">'+(o[9]?'<span class="chip">'+esc(o[9])+'</span>':'')+'<span class="chip">'+esc(o[11])+'</span></div></td>'+
-      '<td class="num"><span class="rkbar"><i aria-hidden="true"><s style="width:'+w.toFixed(1)+'%"></s></i><b>'+o[6]+'</b></span></td></tr>'}).join('')
-    :'<tr><td colspan="4">No venue on the Off Menu list in this market. Try a wider market.</td></tr>';
-  var gs=0; all.forEach(function(o){gs+=o[6]});
-  var both=all.filter(function(o){return o[7]}).length;
-  document.getElementById('stats').innerHTML=list.length?[[fmt(all.length),'venues on the Off Menu list '+esc(inm(m))],[fmt(both),'also named by Dream Menu guests'],[esc(list[0][1]),'most recommended, by '+list[0][6]+' guest'+(list[0][6]===1?'':'s')]].map(function(x){return '<div><b>'+x[0]+'</b><span>'+x[1]+'</span></div>'}).join(''):'';
-  document.getElementById('note').innerHTML='Venues and guests from the <a href="https://www.offmenupodcast.co.uk/restaurants" target="_blank" rel="noopener">Recommended Restaurants list</a> of the Off Menu podcast with Ed Gamble and James Acaster, &copy; Plosive, with dishes from <a href="https://offmenurecs.com/" target="_blank" rel="noopener">Off Menu Recs</a>. An outside source, ranked on its own and never mixed into Dream Menu shares. Dream Menu is not affiliated with the show.';
-  try{localStorage.setItem('dm-rank-market',fM.value)}catch(e){}
-}
 function render(){
-  if(by==='o'){renderOM();return}
-  fC.disabled=fG.disabled=false;
   g=fG.value; var m=MK[fM.value]||MK['world:World'], c=g?'':fC.value, cn=g?DG.label(g).toLowerCase():c?COURSE[c].toLowerCase():'', cna=g?cn:c?'a '+cn:'';
   var all=D.venues.filter(function(v){return inM(v,m)&&v.y!=='area'});
   var tot=0; all.forEach(function(v){tot+=raw(v,c)});

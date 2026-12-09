@@ -2,9 +2,9 @@
 "extract": "2026-12-09",
 "built": "2026-12-09",
 "source": "Food Standards Agency, Food Hygiene Information Scheme open data (Open Government Licence v3.0)",
-"n_scot": 1385,
+"n_scot": 1372,
 "n_exact": 849,
-"n_listed": 802,
+"n_listed": 801,
 "n_new": 28,
 "n_check": 149,
 "ir_named": 11.5,
@@ -14,7 +14,7 @@
 "matched": 173,
 "latest": "2026-05-27"
 },
-"n_rated": 748,
+"n_rated": 747,
 "n_pool": 13120,
 "v": {
 "crabshakk-finnieston-x": {
@@ -9667,16 +9667,6 @@
 "q": "near",
 "c": 1.0,
 "rn": "Pho & Roll"
-},
-"om-city-edinburgh": {
-"s": "listed",
-"r": "Pass",
-"d": "2012-04-27",
-"t": "Retailers - other",
-"f": "95634",
-"q": "postcode",
-"c": 1.0,
-"rn": "City Deli"
 },
 "finsbay-flatiron-glasgow": {
 "s": "listed",
