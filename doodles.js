@@ -29,7 +29,7 @@ function dividers(){
   var order=K.slice();for(var i=order.length-1;i>0;i--){h=(h*1103515245+12345)>>>0;var j=h%(i+1),t=order[i];order[i]=order[j];order[j]=t}
   var cands=[];
   [].forEach.call(main.querySelectorAll(':scope > section, :scope > article, article > section, section.iv-sec, h2'),function(el){
-    if(el.matches('.pg-hero,.hero,.subnav,.secnav')||el.closest('header,footer,.top,.foot,.pg-hero,.hero,.card,.pg-grid,.ct-grid,table,figure,.dmv,.chart,details,nav,.kids,.h-grid,.grid,dialog,[hidden]'))return;
+    if(el.matches('.pg-hero,.hero,.subnav,.secnav,.h-stats,.pg-facts,.kpis')||el.closest('header,footer,.top,.foot,.pg-hero,.hero,.card,.pg-grid,.ct-grid,table,figure,.dmv,.chart,details,nav,.kids,.h-grid,.grid,dialog,[hidden]'))return;
     if(el.tagName==='H2'){var par=el.parentElement;if(!par||par.matches('.h-head,.card,li'))return}
     cands.push(el)});
   if(cands.length<4)[].forEach.call(main.querySelectorAll('h3'),function(el){   /* chart-led pages: use subheadings too */
@@ -42,7 +42,9 @@ function dividers(){
     if(y<700){last=y;return}          /* not right under the header */
     var d=document.createElement('div'); d.className='dm-div'; d.setAttribute('aria-hidden','true');
     d.innerHTML='<i></i>'+D[order[used++%order.length]]+'<i></i>';
-    if(el.tagName==='SECTION'||el.tagName==='ARTICLE'){var w=el.querySelector(':scope > .wrap, :scope > .iv-wrap')||el; w.insertBefore(d,w.firstChild)}
+    if(el.tagName==='SECTION'||el.tagName==='ARTICLE'){var w=el.querySelector(':scope > .wrap, :scope > .iv-wrap')||el;
+      if(/grid|flex/.test(getComputedStyle(w).display))return;   /* a divider inside a grid row takes a cell and pushes items out of line (9 Dec 2026) */
+      w.insertBefore(d,w.firstChild)}
     else el.parentElement.insertBefore(d,el);
     last=y; n++});
 }

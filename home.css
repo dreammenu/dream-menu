@@ -147,8 +147,9 @@
   .h-menu-in{transform:none}
   .mpane,.two,.h-partner .wrap,.mapcard{grid-template-columns:1fr}
   .mgrid{grid-template-columns:1fr 1fr}
-  .h-stats .wrap{grid-template-columns:repeat(3,1fr)}
-  .h-stats div:nth-child(4){border-left:0}
+  .h-stats .wrap{grid-template-columns:repeat(6,1fr)}
+  .h-stats div{grid-column:span 2}
+  .h-stats div:nth-child(4){border-left:0;grid-column:2/span 2}   /* second row of two sits centred under the first three */
   .h-stats div:nth-child(n+4){border-top:1px solid rgba(127,127,127,.35)}
   .h-sec .wrap{padding-top:52px;padding-bottom:52px}
   .mapcard img{min-height:220px;order:-1}
