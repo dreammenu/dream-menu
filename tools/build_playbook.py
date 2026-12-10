@@ -154,7 +154,7 @@ costline = lambda *ks: '; '.join(f'{k} {COST[k]["level"].lower()} ({esc(COST[k][
 
 EVID = {
     'seafood': dict(
-        why=f'Shellfish and squid are {pct1(sea_s["pct"])} of every dream starter, and scallops ({pct1(sc["pct"])}) are the most-named starter of all, yet scallops are on only {pct1(menus("Starter", "Scallops"))} of the menus we read. '
+        why=f'Shellfish and squid are {pct1(sea_s["pct"])} of every dream starter, and scallops ({pct1(sc["pct"])}) are the most-named starter across every interview, yet scallops are on only {pct1(menus("Starter", "Scallops"))} of the menus we read. '
             + (f'The trade picks oysters for {pct1(oy["trade"])} of starters, other guests for {pct1(oy["others"])}: oysters are a chef&rsquo;s dish, scallops and prawns are the guest&rsquo;s. ' if oy else '')
             + f'Guests name a venue for {pct1(tie["s"]["p"])} of their starters, the highest of any course, so a good seafood starter builds a venue&rsquo;s name.',
         talk='&ldquo;Scallops are the starter guests name most in all {n} interviews, and they remember where they had them: half of dream starters come with a venue. You already sell seafood here; let&rsquo;s make one starter the one they name, at a portion spec that holds your margin while seafood prices climb.&rdquo;'.format(n=fmt(P['n_all'])),
@@ -302,7 +302,7 @@ cat = who('Category and buying', 'Category managers, buyers and supply planning'
     ('Build a dessert range for short lists.', 'Ready-to-finish tiramisu, sticky toffee pudding and cheesecake answer the biggest gap on the menu. Dairy costs are rising, so quote a spec that uses less.'),
     ('Shift potato mix from skinny fries to proper chips.', (f'Skinny fries fell {pts(fries_mv["move"])}; ' if fries_mv else '') + 'triple-cooked and crispy potatoes, mac and cheese and greens are where sides are going. Potatoes are tight for 2026/27: secure volume early.'),
     ('Rebalance the bar.', f'Spirits rose from {pct1(sp["early"])} to {pct1(sp["late"])} of alcoholic picks, whisky and lager clearly. Widen whisky and lager; keep cocktail ingredients but do not grow them. Grow alcohol-free.'),
-    ('Add noodles and soup.', f'Noodles are on {pct1(menus("Main", "Noodles and ramen"))} of menus against {pct1(noodle["pct"])} of dream mains; soup is the number 2 starter since April. Both are simple to stock.'),
+    ('Add noodles and soup.', f'Noodles are on {pct1(menus("Main", "Noodles and ramen"))} of menus against {pct1(noodle["pct"])} of dream mains; soup is {__import__("starter_rank").since_april(P)} ({pct1(next(x for x in P["trends"]["s"]["cats"] if (x.get("l") or x["c"]) == "Soup")["late"])}). Both are simple to stock.'),
 ])
 mkt = who('Marketing and partnerships', 'Brand, trade marketing and customer events', [
     ('Put the sponsorship to work.', 'State of the Menu is published every quarter. Send it to every Tier A and B account with the rep&rsquo;s name on it.'),

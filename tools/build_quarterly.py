@@ -102,9 +102,13 @@ for k, l, what in (('s', 'Soup', 'starter'), ('m', 'Pasta', 'main'), ('m', 'Nood
     if not it:
         continue
     rk = 1 + sum(1 for x in P['trends'][k]['cats'] if x['n'] > it['n'])
-    mv = f' overall; {it["early"]:.1f}% in late 2025, {it["late"]:.1f}% since April 2026' if it.get('sig') and it['move'] > 0 else ''
     tie = sum(1 for x in P['trends'][k]['cats'] if x['n'] == it['n']) > 1
-    _rows.append(f'<li>{E(l)}: {"joint " if tie else ""}number {rk} {what}, {it["pct"]:.1f}%{mv}</li>')
+    # 10 Dec 2026: each figure names its period, and a riser's rank since April is shown beside its since-April share
+    mv = ''
+    if it.get('sig') and it['move'] > 0:
+        rl = 1 + sum(1 for x in P['trends'][k]['cats'] if (x.get('l') or x['c']) != l and (x.get('late') or 0) > it['late'])
+        mv = f'; {it["early"]:.1f}% in late 2025, {it["late"]:.1f}% and number {rl} since April 2026'
+    _rows.append(f'<li>{E(l)}: {it["pct"]:.1f}% of all {what} answers, {"joint " if tie else ""}number {rk}{mv}</li>')
 extra_cards = ('  <div class="card"><h2>Counted as one dish</h2><p class="pg-mut">This quarter every soup, every pasta shape and every noodle dish counts once, as guests think of them, and spritzes and fizz are counted together.</p>'
                f'<ul class="pg-list">{"".join(_rows)}</ul><p class="pg-mut"><a href="/trends">Every dish</a></p></div>')
 try:
@@ -182,7 +186,7 @@ stp = max((p for p in stk if p['n'] >= 20), key=lambda p: p['n'], default=None)
 
 summary = (f'{fmt(P["n_all"])} interviews in, the dream menu is settled at the main and the side and a close race at the '
            + (_and(close) if close else 'top') + '. '
-           + (f'The clearest new signal is soup, now the number 2 starter. ' if soup and soup.get('sig') else '')
+           + (f'The clearest new signal is soup, {__import__("starter_rank").since_april(P)}. ' if soup and soup.get('sig') else '')
            + ('Guests build the meal around steak and finish it on a pudding, but choose their drink on its own. ' if stp else '')
            + ('The opening is dessert: the course guests love most in general and can least tie to a place.' if FIND.get('dessert') else ''))
 

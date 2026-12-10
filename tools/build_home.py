@@ -179,20 +179,30 @@ _soup = _it('s', 'Soup')
 if _soup and _soup.get('sig') and _soup['move'] > 0:
     _sp = sorted(PD['trends']['s']['parts'].get('Soup (other)', []), key=lambda x: -x['n'])
     _named = [(x.get('l') or x['c']) for x in _sp if 'other' not in (x.get('l') or x['c']).lower()]
-    _rank = 1 + sum(1 for x in PD['trends']['s']['cats'] if x['n'] > _soup['n'])
-    _lead = PD['trends']['s']['cats'][0]
+    # 10 Dec 2026 (Gordon: soup showed 6.5% in some places and 7.6% in others). Two measures, always labelled:
+    # the share of all starter answers (pct) and the share in each period (early, late). Ranks and the scallops
+    # comparison use the same measure as the soup figure they sit beside.
+    _cats_s = PD['trends']['s']['cats']
+    _rank = 1 + sum(1 for x in _cats_s if x['n'] > _soup['n'])
+    _lead = max((x for x in _cats_s if x is not _soup and (x.get('l') or x['c']) != 'Soup'), key=lambda x: x['n'])
+    _rank_l = 1 + sum(1 for x in _cats_s if (x.get('late') or 0) > _soup['late'])
+    _lead_l = max((x for x in _cats_s if (x.get('l') or x['c']) != 'Soup'), key=lambda x: x.get('late') or 0)
+    _ll = (_lead_l.get('l') or _lead_l['c'])
     _sh = _soup.get('share') or []
     _q = PD['trends']['s']['q']
     _low = _q[_sh.index(min(v for v in _sh if v is not None))] if _sh else ''
     _new.append(('Starters', f'Soup has more than doubled as a dream starter' if _soup['late'] >= 2 * _soup['early'] else 'Soup is the starter on the rise',
-        f'Counted as one dish, soup went from {pct(_soup["early"])} of dream starters in {_EARLY} to {pct(_soup["late"])} {_LATE}, a move beyond chance with the respondent mix held constant, and is now number {_rank}'
-        + (f' behind {(_lead.get("l") or _lead["c"]).lower()}' if _rank > 1 else '') + '. '
+        f'Counted as one dish, soup went from {pct(_soup["early"])} of dream starters in {_EARLY} to {pct(_soup["late"])} {_LATE}, a move beyond chance with the respondent mix held constant. '
+        + (f'Since April it is the most-named starter, ahead of {_ll.lower()} ({pct(_lead_l["late"])}). ' if _rank_l == 1
+           else f'Since April it is number {_rank_l}, behind {_ll.lower()} ({pct(_lead_l["late"])}). ')
+        + f'Across all {PD.get("n_all", 0):,} interviews soup is {pct(_soup["pct"])} of starters, number {_rank}'
+        + (f' behind {(_lead.get("l") or _lead["c"]).lower()} ({pct(_lead["pct"])})' if _rank > 1 else '') + '. '
         f'It was hidden while every soup was counted on its own: {_named[0]} leads, then {_named[1].lower()} and {_named[2]}.'
         + (' It is not just a winter dish: last October to December it was at its lowest.' if _low == '2025-Q4' else ''),
         'Put a proper soup on the starter list all year, not only in winter, and make it a named soup (French onion, Cullen skink) rather than &ldquo;soup of the day&rdquo;.',
         '/trends/soup', 'The soup page',
         mini([(f'{_EARLY[0].upper()}{_EARLY[1:]}', _soup['early'], 'then'), (f'{_LATE[0].upper()}{_LATE[1:]}', _soup['late'], 'now')]
-             + ([(f'{(_lead.get("l") or _lead["c"])}, for scale', _lead['pct'], 'ext')] if _rank > 1 else []), 'Soup as a share of dream starters')))
+             + [(f'{_ll} {_LATE}, for scale', _lead_l['late'], 'ext')], 'Soup as a share of dream starters')))
 _pasta = _it('m', 'Pasta')
 if _pasta:
     _pp = sorted(PD['trends']['m']['parts'].get('Pasta (other)', []), key=lambda x: -x['n'])

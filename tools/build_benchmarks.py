@@ -270,7 +270,7 @@ add(id='smallplates', topic='Small plates', theme='Trends', tier='public', verdi
     read='Both point the same way: small-plate fatigue is real. Guests want a proper main they don’t have to share or order three of.')
 _sea, _sc = gp('s', 'Shellfish and squid'), dish('s', 'Scallops')
 add(id='scallops', topic='Scottish seafood', theme='Dishes', tier='public', verdict='agrees', kind='context',
-    dm=dict(text=f"Shellfish and squid are {_sea['pct']}% of dream starters; scallops are " + ('the most-named starter' if P['trends']['s']['cats'][0].get('l') == 'Scallops' else 'a leading starter') + f" ({_sc['pct']}%)", base='starter answers'),
+    dm=dict(text=f"Shellfish and squid are {_sea['pct']}% of dream starters; scallops are " + ('the most-named starter across every interview' if P['trends']['s']['cats'][0].get('l') == 'Scallops' else 'a leading starter') + f" ({_sc['pct']}%)", base='starter answers'),
     ext=dict(text='Scallops are the most favoured Scottish seafood species in UK Michelin-starred restaurants; 80% of starred restaurants use Scottish seafood', who='Seafood Scotland, Making Waves', date='April 2025',
              url='https://www.seafoodscotland.org/wp-content/uploads/2025/06/SFS-Making-Waves-Report-2025_Web.pdf'),
     read='Chefs at the top of the guides and guests choosing a dream starter land on the same thing: Scottish scallops. The strongest local story in the data.')

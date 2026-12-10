@@ -78,7 +78,8 @@ def _pi(k, l):
     return next((x for x in (P['trends'][k].get('all') or P['trends'][k]['cats']) if (x.get('l') or x['c']) == l), None)
 _soup, _pasta = _pi('s', 'Soup'), _pi('m', 'Pasta')
 if _soup and _soup.get('sig') and _soup['move'] > 0:
-    FACTS.insert(0, (f'{_soup["late"]:.1f}%', f'of dream starters are now soup, up from {_soup["early"]:.1f}%: more than double, and second only to scallops'))
+    import starter_rank as _SR   # 10 Dec 2026: rank on the same measure (since April) as the figure
+    FACTS.insert(0, (f'{_soup["late"]:.1f}%', f'of dream starters since April 2026 are soup, up from {_soup["early"]:.1f}% in late 2025: more than double, and {_SR.since_april(P)}'))
 if _pasta:
     FACTS.insert(1, (f'{_pasta["pct"]:.1f}%', 'of dream mains are pasta, second only to steak, once every shape is counted as one dish'))
 try:

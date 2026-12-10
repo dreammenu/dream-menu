@@ -53,6 +53,18 @@ _DM = js('dm-data.js')
 _NA = {v['i']: v.get('na') for v in _DM['venues']}
 V = [v for v in A['venues'] if v.get('dishes') and _NA.get(v['id']) == 'Scotland']
 PICK, P = js('pick-data.js'), js('partner-data.js')
+# 10 Dec 2026 (Gordon: soup was 6.5% of guests but on 41.1% of menus in one table and 31.9% in another). A menu line
+# coded to a tracked dish now sits in that dish's guest-side food group, so dish and group shares agree on both sides:
+# every soup counts as Soup (Cullen skink, miso, bisque were under Fish, Asian or Vegetables), pizza as Pizza, sushi as
+# Fish. Lines with no tracked dish keep the group they were coded with. 443 of 6,065 dish lines were moved this way.
+_GG = {(c['k'], i['l']): i.get('g') for c in PICK['courses'] for i in c['items'] if i.get('g')}
+_moved = 0
+for v in V:
+    for d in v['dishes']:
+        g = _GG.get((d.get('course'), d.get('dish')))
+        if g and d.get('group') != g:
+            d['group'] = g
+            _moved += 1
 if len(V) < 10:
     write(None)
     print(f'menu audit: {len(V)} venues, need 10 before publishing')
@@ -86,4 +98,4 @@ cities = {}
 for v in V:
     cities[v.get('city', '')] = cities.get(v.get('city', ''), 0) + 1
 write(dict(collected=A.get('collected'), mapped=A.get('mapped'), n=n, cn=cn, cities=cities, rows=rows, groups=groups, prices=prices))
-print(f'menu audit: {n} venues, {len(rows)} dishes compared, {sum(1 for r in rows if r["read"] == "Opportunity")} gaps')
+print(f'menu audit: {_moved} menu lines put in their dish\'s group |', f'{n} venues, {len(rows)} dishes compared, {sum(1 for r in rows if r["read"] == "Opportunity")} gaps')
