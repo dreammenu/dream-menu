@@ -973,6 +973,36 @@
       "permanent": false
     },
     {
+      "source": "/venue/amalfi",
+      "destination": "/map",
+      "permanent": false
+    },
+    {
+      "source": "/venue/choux",
+      "destination": "/map",
+      "permanent": false
+    },
+    {
+      "source": "/venue/sandro-s-glasgow",
+      "destination": "/map",
+      "permanent": false
+    },
+    {
+      "source": "/venue/scran-edinburgh",
+      "destination": "/map",
+      "permanent": false
+    },
+    {
+      "source": "/venue/white-cart-chip-shop-glasgow",
+      "destination": "/map",
+      "permanent": false
+    },
+    {
+      "source": "/venue/white-house-oyster-seafood-bar-edinburgh",
+      "destination": "/map",
+      "permanent": false
+    },
+    {
       "source": "/venue/the-pakora-bar",
       "destination": "/map",
       "permanent": false

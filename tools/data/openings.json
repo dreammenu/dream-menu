@@ -10,7 +10,7 @@
   {
    "id": "owners",
    "t": "Only one favourite has a clear owner",
-   "s": "Crabshakk Finnieston takes 40% of venue mentions for scallops. Steak is spread over 67 venues; the leader has 10%."
+   "s": "Crabshakk Finnieston takes 37% of venue mentions for scallops. Steak is spread over 63 venues; the leader has 10%."
   },
   {
    "id": "comfort",
@@ -47,7 +47,7 @@
    "l": "Chips and fries",
    "ans": 263,
    "tie": 30,
-   "nv": 80,
+   "nv": 83,
    "lead": "McDonald's",
    "lead_c": "",
    "lead_s": 7
@@ -56,7 +56,7 @@
    "l": "Steak",
    "ans": 231,
    "tie": 48,
-   "nv": 67,
+   "nv": 63,
    "lead": "Porter & Rye",
    "lead_c": "Glasgow",
    "lead_s": 10
@@ -65,73 +65,73 @@
    "l": "Tiramisu",
    "ans": 152,
    "tie": 43,
-   "nv": 42,
+   "nv": 44,
    "lead": "Sugo Pasta",
    "lead_c": "Glasgow",
-   "lead_s": 12
+   "lead_s": 13
   },
   {
    "l": "Pasta",
    "ans": 141,
    "tie": 48,
-   "nv": 43,
+   "nv": 45,
    "lead": "Sugo Pasta",
    "lead_c": "Glasgow",
-   "lead_s": 15
+   "lead_s": 16
   },
   {
    "l": "Sticky toffee pudding",
    "ans": 140,
    "tie": 24,
-   "nv": 30,
+   "nv": 28,
    "lead": "Hawksmoor Edinburgh",
    "lead_c": "Edinburgh",
-   "lead_s": 11
+   "lead_s": 17
   },
   {
    "l": "Ice cream, gelato and sorbet",
    "ans": 127,
    "tie": 46,
-   "nv": 48,
+   "nv": 53,
    "lead": "La Gelatessa",
    "lead_c": "Glasgow",
-   "lead_s": 14
+   "lead_s": 17
   },
   {
    "l": "Green vegetables",
    "ans": 101,
    "tie": 32,
-   "nv": 29,
+   "nv": 24,
    "lead": "The Loveable Rogue",
    "lead_c": "Glasgow",
-   "lead_s": 9
+   "lead_s": 10
   },
   {
    "l": "Scallops",
    "ans": 98,
    "tie": 54,
-   "nv": 31,
+   "nv": 38,
    "lead": "Crabshakk Finnieston",
    "lead_c": "Glasgow",
-   "lead_s": 40
+   "lead_s": 37
   },
   {
    "l": "Soup",
    "ans": 84,
    "tie": 37,
-   "nv": 24,
+   "nv": 32,
    "lead": "Maison by Glaschu",
    "lead_c": "Glasgow",
-   "lead_s": 8
+   "lead_s": 6
   },
   {
    "l": "Cheesecake",
    "ans": 80,
    "tie": 29,
-   "nv": 21,
-   "lead": "Sugo Pasta",
+   "nv": 22,
+   "lead": "Cheese Box Glasgow",
    "lead_c": "Glasgow",
-   "lead_s": 5
+   "lead_s": 9
   },
   {
    "l": "Prawns and langoustines",
@@ -149,7 +149,7 @@
    "nv": 31,
    "lead": "Ramen Dayo",
    "lead_c": "Glasgow",
-   "lead_s": 14
+   "lead_s": 15
   }
  ]
 }

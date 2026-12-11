@@ -114,21 +114,21 @@
   {
    "principle": "Hold the basics everywhere (Kroc)",
    "measure": "Rated venues guests name that pass their hygiene inspection",
-   "reading": "174 of 192 (90.6%)",
+   "reading": "201 of 221 (91.0%)",
    "verdict": "Strong"
   },
   {
    "principle": "Earn the recommendation (Reichheld, Pine and Gilmore)",
    "measure": "Share of venue mentions held by the ten most-named venues",
-   "reading": "9.7%; 30.9% go to venues named once",
+   "reading": "9.7%; 25.5% go to venues named once",
    "verdict": "Mixed"
   }
  ],
  "anchors": {
-  "hygiene_pass": 174,
-  "hygiene_rated": 192,
+  "hygiene_pass": 201,
+  "hygiene_rated": 221,
   "top10_share": 9.7,
-  "once_share": 30.9
+  "once_share": 25.5
  },
  "lens": {
   "dessert": "last",
