@@ -1,5 +1,5 @@
 {
-"note": "Checked venue ledger (12 Dec 2026): one record per sheet answer (MENU RESPONSES, columns H:Y) and venue it names. venue = site venue id; new_place = a place the guest named that is not on the map yet. source: auto (venue cell matched the answer), queue (read by hand), queue+ (a second place in the same answer), added (hand-checked extra). Duplicate submissions (rows 70, 971) excluded. source audit: added by the 13 Dec 2026 completeness check (a venue the answer names that the first read missed).",
+"note": "Checked venue ledger (12 Dec 2026): one record per sheet answer (MENU RESPONSES, columns H:Y) and venue it names. venue = site venue id; new_place = a place the guest named that is not on the map yet. source: auto (venue cell matched the answer), queue (read by hand), queue+ (a second place in the same answer), added (hand-checked extra). Duplicate submissions (rows 70, 971) excluded. source audit: added by the 13 Dec 2026 completeness check (a venue the answer names that the first read missed). Corner Shop check (11 Dec 2026): row 1067 (cream soda from 'your local Scottish corner shop') names no venue and is removed; rows 345 and 623 (chorizo toast) recoded Chorizo.",
 "records": [
 {
 "row": 2,
@@ -10494,8 +10494,8 @@
 {
 "row": 345,
 "course": "s",
-"dish": "Other",
-"dish_label": "Other",
+"dish": "Chorizo",
+"dish_label": "Chorizo",
 "venue": "corner-shop-x",
 "new_place": null,
 "source": "queue",
@@ -16224,8 +16224,8 @@
 {
 "row": 623,
 "course": "s",
-"dish": "Other",
-"dish_label": "Other",
+"dish": "Chorizo",
+"dish_label": "Chorizo",
 "venue": "corner-shop-x",
 "new_place": null,
 "source": "queue",
@@ -26320,16 +26320,6 @@
 "new_place": null,
 "source": "queue",
 "evidence": "Civerinos cinnamon dough balls with Nutella 👌 "
-},
-{
-"row": 1067,
-"course": "k",
-"dish": "Cream soda / root beer",
-"dish_label": "Cream soda / root beer",
-"venue": "corner-shop-x",
-"new_place": null,
-"source": "auto",
-"evidence": "Barr Cream soda from your local Scottish corner shop, you can’t beat it 🤣"
 },
 {
 "row": 1068,

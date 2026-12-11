@@ -112,6 +112,8 @@ function dishes(v,c){if(!v.cs)return 0;if(c)return v.cs[c]||0;var t=0;for(var k 
 var g='';
 function raw(v,c){return g?DG.count(v,g):c?dishes(v,c):(v.m||0)}
 function count(v,c){if(by==='g')return (g||c)?Math.min(v.g||0,raw(v,c)):(v.g||0);return raw(v,c)}
+/* no coded dish: say why rather than "No dish recorded" (most were named only as a place to try) */
+function noDish(v){var c=Object.keys(v.cs||{}).filter(function(k){return k!=='h'});return c.length?'Named for a '+c.map(function(k){return (COURSE[k]||k).toLowerCase()}).join(' and '):'Named as a place to try'}
 function pct(x){return x>=99.95?'100%':x>=10?x.toFixed(1)+'%':x>=0.1?x.toFixed(1)+'%':x>0?'<0.1%':'0%'}
 function fmt(n){return Number(n).toLocaleString('en-GB')}
 function render(){
@@ -131,7 +133,7 @@ function render(){
     var chips=gc+(v.d||[]).slice(0,g?2:3).map(function(d){return '<span class="chip">'+esc(d)+'</span>'}).join('')+(aw?'<span class="chip aw">'+esc(aw.a[0])+'</span>':'');
     var sh=share(v), w=top?Math.max(2,sh/top*100):0;
     var tip=pct(sh)+' '+what+' ('+fmt(count(v,c))+' of '+fmt(den)+')';
-    return '<tr title="'+esc(tip)+'"><td class="num">'+(i+1)+'</td><td><a href="'+(v.pg?'/venue/'+v.i.replace(/-x$/,''):'/map#venue-'+slug(v.i))+'">'+esc(v.n)+'</a><small>'+esc(place)+(v.s==='closed'?' · closed':'')+'</small></td><td><div class="chips">'+(chips||'<span class="note">No dish recorded</span>')+'</div></td><td class="num"><span class="rkbar"><i aria-hidden="true"><s style="width:'+w.toFixed(1)+'%"></s></i><b>'+pct(sh)+'</b></span><span class="sr">'+esc(tip)+'</span></td></tr>'}).join('')
+    return '<tr title="'+esc(tip)+'"><td class="num">'+(i+1)+'</td><td><a href="'+(v.pg?'/venue/'+v.i.replace(/-x$/,''):'/map#venue-'+slug(v.i))+'">'+esc(v.n)+'</a><small>'+esc(place)+(v.s==='closed'?' · closed':'')+'</small></td><td><div class="chips">'+(chips||'<span class="note">'+noDish(v)+'</span>')+'</div></td><td class="num"><span class="rkbar"><i aria-hidden="true"><s style="width:'+w.toFixed(1)+'%"></s></i><b>'+pct(sh)+'</b></span><span class="sr">'+esc(tip)+'</span></td></tr>'}).join('')
     :'<tr><td colspan="4">No venue in this market has been named for '+(g?esc(cn):'that course')+' yet. Try a wider market.</td></tr>';
   var t10=0; ranked.slice(0,10).forEach(function(v){t10+=raw(v,c)});
   var st=list.length?[
