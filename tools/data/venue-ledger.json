@@ -1,5 +1,5 @@
 {
-"note": "Checked venue ledger (12 Dec 2026): one record per sheet answer (MENU RESPONSES, columns H:Y) and venue it names. venue = site venue id; new_place = a place the guest named that is not on the map yet. source: auto (venue cell matched the answer), queue (read by hand), queue+ (a second place in the same answer), added (hand-checked extra). Duplicate submissions (rows 70, 971) excluded. source audit: added by the 13 Dec 2026 completeness check (a venue the answer names that the first read missed). Corner Shop check (11 Dec 2026): row 1067 (cream soda from 'your local Scottish corner shop') names no venue and is removed; rows 345 and 623 (chorizo toast) recoded Chorizo. Coding consistency audit (11 Dec 2026): every record's dish now uses the same code as the food or drink data for that answer (single-venue answers) or a code from the same course list (answers naming several venues); see tools/fix_coding_2026_12_14.py. Follow-up (11 Dec 2026): rows 1028 (Table 2) and 805 (a pastry section) name no venue; row 996 dish is Other (tools/fix_coding_2026_12_14b.py). Follow-up (11 Dec 2026): rows 181, 448, 1288 and 1149 credited with a code from their own course (tools/fix_coding_2026_12_14c.py).",
+"note": "Checked venue ledger (12 Dec 2026): one record per sheet answer (MENU RESPONSES, columns H:Y) and venue it names. venue = site venue id; new_place = a place the guest named that is not on the map yet. source: auto (venue cell matched the answer), queue (read by hand), queue+ (a second place in the same answer), added (hand-checked extra). Duplicate submissions (rows 70, 971) excluded. source audit: added by the 13 Dec 2026 completeness check (a venue the answer names that the first read missed). Corner Shop check (11 Dec 2026): row 1067 (cream soda from 'your local Scottish corner shop') names no venue and is removed; rows 345 and 623 (chorizo toast) recoded Chorizo. Coding consistency audit (11 Dec 2026): every record's dish now uses the same code as the food or drink data for that answer (single-venue answers) or a code from the same course list (answers naming several venues); see tools/fix_coding_2026_12_14.py. Follow-up (11 Dec 2026): rows 1028 (Table 2) and 805 (a pastry section) name no venue; row 996 dish is Other (tools/fix_coding_2026_12_14b.py). Follow-up (11 Dec 2026): rows 181, 448, 1288 and 1149 credited with a code from their own course (tools/fix_coding_2026_12_14c.py). 11 Dec 2026 sheet alignment: rows 280 (Spoon Me), 367 (Trees Restaurant) and 943 (Giovanni's) name places not on the map, recorded as new_place.",
 "records": [
 {
 "row": 2,
@@ -32680,6 +32680,36 @@
 "new_place": null,
 "source": "queue",
 "evidence": "Hmm. Can I have 3? Aperol all year round, Vodka soda fresh lime on the reg and nothing beats a negorni from Malo on Bothwell Street. Their sbagliato is particularly incredible!"
+},
+{
+"row": 280,
+"course": "p",
+"dish": "Other",
+"dish_label": "Other",
+"venue": null,
+"new_place": "Spoon Me (The Barras, Glasgow)",
+"source": "audit",
+"evidence": "I’ve not tried it yet but Spoon Me at the Barras is very high on my list and I’ve heard great things plus if it’s anything like the famous NYC version then I know I’ll love it"
+},
+{
+"row": 367,
+"course": "m",
+"dish": "Steak pie / pies",
+"dish_label": "Steak pie / pies",
+"venue": null,
+"new_place": "Trees Restaurant (Glasgow city centre)",
+"source": "audit",
+"evidence": "A really good steak or chicken pie. I think it’s a food memory from my childhood when my mum would take my sister and I to Trees Restaurant in the city centre and I would always have the steak pie. I recently tried Julius Robert’s chicken pie recipe and it was the best chicken pie I’ve tasted - even if I made it myself."
+},
+{
+"row": 943,
+"course": "m",
+"dish": "Carbonara",
+"dish_label": "Carbonara",
+"venue": null,
+"new_place": "Giovanni's (Royal Caribbean cruises)",
+"source": "audit",
+"evidence": "Spaghetti Carbonara from Giovanni's on Royal Caribbean Cruises"
 }
 ]
 }
