@@ -280,6 +280,10 @@
   [
    "mary-s-milk-bar-x",
    "mary-glasgow"
+  ],
+  [
+   "the-pierhouse-hotel-x",
+   "pier-house-hotel-glasgow"
   ]
  ],
  "rename": {
@@ -457,6 +461,49 @@
   "sargasso-whitstable": "Sargasso",
   "scotts-mount-glasgow": "Scott's",
   "tiffney-s-steak-house-edinburgh": "Tiffney's Steak House",
-  "hitchen-s-barn-oakham": "Hitchen's Barn"
+  "hitchen-s-barn-oakham": "Hitchen's Barn",
+  "haar-st-andrews": "Haar",
+  "balgove-larder-x": "Balgove Larder",
+  "18-at-the-rusacks-st-andrews": "18 at the Rusacks",
+  "fisher-donaldson-x": "Fisher & Donaldson",
+  "rusacks-st-andrews-x": "Rusacks St Andrews",
+  "the-cheesy-toast-shack-x": "The Cheesy Toast Shack",
+  "maisha-st-andrews": "Maisha",
+  "jannettas-gelateria-st-andrews": "Jannettas Gelateria",
+  "old-course-glasgow": "Old Course",
+  "the-grange-inn-glasgow": "The Grange Inn",
+  "ardshiel-glasgow": "Ardshiel",
+  "cafe-canna-glasgow": "Cafe Canna",
+  "craig-millar-glasgow": "Craig Millar",
+  "dory-bistro-gallery-glasgow": "Dory Bistro & Gallery",
+  "glenfinnan-house-hotel-glasgow": "Glenfinnan House Hotel",
+  "la-balena-glasgow": "La Balena",
+  "loch-melfort-hotel-edinburgh": "Loch Melfort Hotel",
+  "old-roslin-inn-glasgow": "Old Roslin Inn",
+  "potarch-london": "Potarch",
+  "sugar-daddy-s-bakery-glasgow": "Sugar Daddy's Bakery",
+  "the-red-lion-inn-x": "The Red Lion Inn",
+  "the-torridon-glasgow": "The Torridon",
+  "tobermory-bakery-glasgow": "Tobermory Bakery",
+  "boat-yard-x": "Boat Yard",
+  "bury-market-edinburgh": "Bury Market",
+  "fischer-s-at-baslow-hall-leeds": "Fischer's at Baslow Hall",
+  "packhorse-inn-edinburgh": "Packhorse Inn",
+  "pipe-and-glass-edinburgh": "Pipe and Glass",
+  "ricks-steins-padstow-edinburgh": "Ricks Steins Padstow",
+  "alain-edinburgh": "Alain",
+  "antica-porta-terra-glasgow": "Antica Porta Terra",
+  "cofradia-de-pescadores-newcastle-upon-tyne": "Cofradia De Pescadores",
+  "cremeria-santo-stefano-edinburgh": "Cremeria Santo Stefano",
+  "daiwa-sushi-glasgow": "Daiwa Sushi",
+  "el-cafe-de-la-casa-de-les-lletres-edinburgh": "El Cafè de la Casa de les Lletres",
+  "elli-beach-club-edinburgh": "Elli Beach Club",
+  "hugos-cellar-glasgow": "Hugo’s Cellar",
+  "quimet-glasgow": "Quimet",
+  "ramen-momo-glasgow": "Ramen Momo",
+  "restaurant-desacato-glasgow": "Restaurant Desacato",
+  "tandem-glasgow": "Tandem",
+  "teac-phil-ban-glasgow": "Teac Phil Ban",
+  "tides-glasgow": "Tides"
  }
 }

@@ -1,0 +1,239 @@
+{
+ "note": "Venues filed under the wrong city or country (usually the guest's home city) although their address and map pin are elsewhere; found by checking every named venue's pin against its city, 13 Dec 2026. city, nation, optional country and corrected name.",
+ "fix": {
+  "haar-st-andrews": {
+   "c": "St Andrews",
+   "na": "Scotland",
+   "n": null
+  },
+  "balgove-larder-x": {
+   "c": "St Andrews",
+   "na": "Scotland",
+   "n": null
+  },
+  "18-at-the-rusacks-st-andrews": {
+   "c": "St Andrews",
+   "na": "Scotland",
+   "n": null
+  },
+  "fisher-donaldson-x": {
+   "c": "St Andrews",
+   "na": "Scotland",
+   "n": null
+  },
+  "rusacks-st-andrews-x": {
+   "c": "St Andrews",
+   "na": "Scotland",
+   "n": null
+  },
+  "the-cheesy-toast-shack-x": {
+   "c": "St Andrews",
+   "na": "Scotland",
+   "n": null
+  },
+  "maisha-st-andrews": {
+   "c": "St Andrews",
+   "na": "Scotland",
+   "n": null
+  },
+  "jannettas-gelateria-st-andrews": {
+   "c": "St Andrews",
+   "na": "Scotland",
+   "n": null
+  },
+  "old-course-glasgow": {
+   "c": "St Andrews",
+   "na": "Scotland",
+   "n": null
+  },
+  "the-grange-inn-glasgow": {
+   "c": "St Andrews",
+   "na": "Scotland",
+   "n": null
+  },
+  "the-bonnie-badger-pub-x": {
+   "c": "Gullane",
+   "na": "Scotland",
+   "n": null
+  },
+  "ardshiel-glasgow": {
+   "c": "Campbeltown",
+   "na": "Scotland",
+   "n": null
+  },
+  "cafe-canna-glasgow": {
+   "c": "Isle of Canna",
+   "na": "Scotland",
+   "n": null
+  },
+  "craig-millar-glasgow": {
+   "c": "St Monans",
+   "na": "Scotland",
+   "n": null
+  },
+  "dory-bistro-gallery-glasgow": {
+   "c": "Pittenweem",
+   "na": "Scotland",
+   "n": null
+  },
+  "glenfinnan-house-hotel-glasgow": {
+   "c": "Glenfinnan",
+   "na": "Scotland",
+   "n": null
+  },
+  "la-balena-glasgow": {
+   "c": "Dunoon",
+   "na": "Scotland",
+   "n": null
+  },
+  "loch-melfort-hotel-edinburgh": {
+   "c": "Arduaine",
+   "na": "Scotland",
+   "n": null
+  },
+  "old-roslin-inn-glasgow": {
+   "c": "Roslin",
+   "na": "Scotland",
+   "n": null
+  },
+  "potarch-london": {
+   "c": "Banchory",
+   "na": "Scotland",
+   "n": null
+  },
+  "sugar-daddy-s-bakery-glasgow": {
+   "c": "Edinburgh",
+   "na": "Scotland",
+   "n": null
+  },
+  "the-red-lion-inn-x": {
+   "c": "Culross",
+   "na": "Scotland",
+   "n": null
+  },
+  "the-torridon-glasgow": {
+   "c": "Torridon",
+   "na": "Scotland",
+   "n": null
+  },
+  "tobermory-bakery-glasgow": {
+   "c": "Tobermory",
+   "na": "Scotland",
+   "n": null
+  },
+  "boat-yard-x": {
+   "c": "Lochwinnoch",
+   "na": "Scotland",
+   "n": null
+  },
+  "bury-market-edinburgh": {
+   "c": "Bury",
+   "na": "England",
+   "n": null
+  },
+  "fischer-s-at-baslow-hall-leeds": {
+   "c": "Baslow",
+   "na": "England",
+   "n": null
+  },
+  "packhorse-inn-edinburgh": {
+   "c": "Little Longstone",
+   "na": "England",
+   "n": null
+  },
+  "pipe-and-glass-edinburgh": {
+   "c": "South Dalton",
+   "na": "England",
+   "n": null
+  },
+  "ricks-steins-padstow-edinburgh": {
+   "c": "Padstow",
+   "na": "England",
+   "n": null
+  },
+  "alain-edinburgh": {
+   "c": "Paris",
+   "na": "",
+   "n": null,
+   "co": "France"
+  },
+  "antica-porta-terra-glasgow": {
+   "c": "Cefalù",
+   "na": "",
+   "n": null,
+   "co": "Italy"
+  },
+  "cofradia-de-pescadores-newcastle-upon-tyne": {
+   "c": "Arguineguín",
+   "na": "",
+   "n": null,
+   "co": "Spain"
+  },
+  "cremeria-santo-stefano-edinburgh": {
+   "c": "Bologna",
+   "na": "",
+   "n": null,
+   "co": "Italy"
+  },
+  "daiwa-sushi-glasgow": {
+   "c": "Tokyo",
+   "na": "",
+   "n": null,
+   "co": "Japan"
+  },
+  "el-cafe-de-la-casa-de-les-lletres-edinburgh": {
+   "c": "Barcelona",
+   "na": "",
+   "n": null,
+   "co": "Spain"
+  },
+  "elli-beach-club-edinburgh": {
+   "c": "Rhodes",
+   "na": "",
+   "n": null,
+   "co": "Greece"
+  },
+  "hugos-cellar-glasgow": {
+   "c": "Las Vegas",
+   "na": "",
+   "n": null,
+   "co": "United States"
+  },
+  "quimet-glasgow": {
+   "c": "Barcelona",
+   "na": "",
+   "n": null,
+   "co": "Spain"
+  },
+  "ramen-momo-glasgow": {
+   "c": "Reykjavik",
+   "na": "",
+   "n": null,
+   "co": "Iceland"
+  },
+  "restaurant-desacato-glasgow": {
+   "c": "Seville",
+   "na": "",
+   "n": null,
+   "co": "Spain"
+  },
+  "tandem-glasgow": {
+   "c": "Barcelona",
+   "na": "",
+   "n": null,
+   "co": "Spain"
+  },
+  "teac-phil-ban-glasgow": {
+   "c": "Donegal",
+   "na": "",
+   "n": null,
+   "co": "Ireland"
+  },
+  "tides-glasgow": {
+   "c": "Reykjavik",
+   "na": "",
+   "n": null,
+   "co": "Iceland"
+  }
+ }
+}

@@ -2,11 +2,11 @@
 "extract": "2026-12-11",
 "built": "2026-12-11",
 "source": "Food Standards Agency, Food Hygiene Information Scheme open data (Open Government Licence v3.0)",
-"n_scot": 1372,
-"n_exact": 849,
+"n_scot": 1355,
+"n_exact": 848,
 "n_listed": 801,
 "n_new": 28,
-"n_check": 149,
+"n_check": 147,
 "ir_named": 11.8,
 "ir_all": 9.2,
 "lic": {
@@ -4472,9 +4472,6 @@
 "bucksbar-glasgow": {
 "s": "check"
 },
-"bury-market-edinburgh": {
-"s": "check"
-},
 "cava-brasserie-glasgow": {
 "s": "check"
 },
@@ -6116,16 +6113,6 @@
 "c": 1.0,
 "rn": "The Piemaker"
 },
-"pier-house-hotel-glasgow": {
-"s": "listed",
-"r": "Pass",
-"d": "2025-07-01",
-"t": "Mobile caterer",
-"f": "1841844",
-"q": "postcode",
-"c": 1.0,
-"rn": "The Pier Cafe"
-},
 "pine-trees-hotel-x": {
 "s": "listed",
 "r": "Pass",
@@ -6164,6 +6151,16 @@
 "g": "2008-06-02",
 "h": "cce2c6031f"
 }
+},
+"potarch-london": {
+"s": "listed",
+"r": "Pass",
+"d": "2025-02-21",
+"t": "Restaurant/Cafe/Canteen",
+"f": "1798973",
+"q": "postcode",
+"c": 1.0,
+"rn": "Potarch Cafe"
 },
 "pure-sweet-x": {
 "s": "listed",
@@ -6269,9 +6266,6 @@
 "q": "postcode",
 "c": 1.0,
 "rn": "Rice and Noodle"
-},
-"ricks-steins-padstow-edinburgh": {
-"s": "check"
 },
 "rocpool-inverness": {
 "s": "new",

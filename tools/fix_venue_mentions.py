@@ -7,7 +7,7 @@ Run from the repository root, after clean_venues.py and before the page builds:
 Ops: move (same venue, another course and dish), remove (the guest did not name that venue for that dish),
 add (a venue the tagging missed), link (the mention is counted but its dish was never linked to the venue),
 unlink (the mention stands but the dish was miscoded, e.g. oyster mushrooms coded as oysters).
-A fix file may also carry quote_drops ({venue: [quote starts]}): venue-page quotes taken from answers that do not credit the venue. Updates dm-data.js (venue mentions, guests, course split, quotes, market
+A fix file may also carry set_guests ({venue: distinct guests naming it}, from the checked ledgers) and quote_drops ({venue: [quote starts]}): venue-page quotes taken from answers that do not credit the venue. Updates dm-data.js (venue mentions, guests, course split, quotes, market
 venue counts and course split, headline mention total) and dm-cat.js (refined dish counts per venue).
 Records listed under not_venues (dish words, brands, people, whole regions) have their mentions cleared and pins
 removed. Safe to rerun: a fix file already applied is recorded in DM.meta.fixes and skipped.
@@ -117,6 +117,17 @@ for vid, prefixes in spec.get('quote_drops', {}).items():
         continue
     v['q'] = [x for x in v.get('q', []) if not any(x[1].startswith(p) for p in prefixes)]
     touched.add(vid)
+
+# guest counts recomputed from the checked ledgers: distinct respondents naming the venue anywhere
+if 'set_guests' in spec:
+    for v in V:
+        if v['m'] <= 0:
+            continue
+        g = spec['set_guests'].get(v['i'])
+        if g is None:
+            print('  warn: no guest count for', v['i']); continue
+        if g != v.get('g'):
+            v['g'] = min(g, v['m']); touched.add(v['i'])
 
 for vid, fixes in spec.get('quote_fixes', {}).items():
     v = byid[vid]

@@ -978,6 +978,36 @@
       "permanent": false
     },
     {
+      "source": "/venue/bone-daddies-soho",
+      "destination": "/map",
+      "permanent": false
+    },
+    {
+      "source": "/venue/cairn-kilmacolm",
+      "destination": "/map",
+      "permanent": false
+    },
+    {
+      "source": "/venue/kava-glasgow",
+      "destination": "/map",
+      "permanent": false
+    },
+    {
+      "source": "/venue/the-boathouse-cameron-house-loch-lomond",
+      "destination": "/map",
+      "permanent": false
+    },
+    {
+      "source": "/venue/the-nook-abernethy",
+      "destination": "/map",
+      "permanent": false
+    },
+    {
+      "source": "/venue/the-raglan-walthamstow-london",
+      "destination": "/map",
+      "permanent": false
+    },
+    {
       "source": "/venue/choux",
       "destination": "/map",
       "permanent": false
@@ -1006,6 +1036,11 @@
       "source": "/venue/the-pakora-bar",
       "destination": "/map",
       "permanent": false
+    },
+    {
+      "source": "/venue/pier-house-hotel-glasgow",
+      "destination": "/venue/the-pierhouse-hotel",
+      "permanent": true
     }
   ],
   "headers": [
