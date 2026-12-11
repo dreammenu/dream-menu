@@ -1,5 +1,5 @@
 {
-"note": "Checked venue ledger (12 Dec 2026): one record per sheet answer (MENU RESPONSES, columns H:Y) and venue it names. venue = site venue id; new_place = a place the guest named that is not on the map yet. source: auto (venue cell matched the answer), queue (read by hand), queue+ (a second place in the same answer), added (hand-checked extra). Duplicate submissions (rows 70, 971) excluded.",
+"note": "Checked venue ledger (12 Dec 2026): one record per sheet answer (MENU RESPONSES, columns H:Y) and venue it names. venue = site venue id; new_place = a place the guest named that is not on the map yet. source: auto (venue cell matched the answer), queue (read by hand), queue+ (a second place in the same answer), added (hand-checked extra). Duplicate submissions (rows 70, 971) excluded. source audit: added by the 13 Dec 2026 completeness check (a venue the answer names that the first read missed).",
 "records": [
 {
 "row": 2,
@@ -29,6 +29,26 @@
 "venue": "boat-yard-x",
 "new_place": null,
 "source": "queue",
+"evidence": "Ohh tough choice any menu from six by nico’s, a Sunday roast from el jefe’s, chicken liver parfait from the boat yard, and sticky toffee pudding"
+},
+{
+"row": 3,
+"course": "s",
+"dish": "Other",
+"dish_label": "Other",
+"venue": "six-by-nico-x",
+"new_place": null,
+"source": "audit",
+"evidence": "Ohh tough choice any menu from six by nico’s, a Sunday roast from el jefe’s, chicken liver parfait from the boat yard, and sticky toffee pudding"
+},
+{
+"row": 3,
+"course": "s",
+"dish": "Sunday roast / roast dinner",
+"dish_label": "Sunday roast / roast dinner",
+"venue": "el-jefes-x",
+"new_place": null,
+"source": "audit",
 "evidence": "Ohh tough choice any menu from six by nico’s, a Sunday roast from el jefe’s, chicken liver parfait from the boat yard, and sticky toffee pudding"
 },
 {
@@ -123,6 +143,16 @@
 },
 {
 "row": 5,
+"course": "p",
+"dish": "Tart (other)",
+"dish_label": "Tart (other)",
+"venue": "lagom-bakery-eatery-glasgow",
+"new_place": null,
+"source": "audit",
+"evidence": "The strawberry tart from Lagom bakery or paesano's cannoli"
+},
+{
+"row": 5,
 "course": "k",
 "dish": "Margarita (classic / frozen)",
 "dish_label": "Margarita",
@@ -139,6 +169,16 @@
 "venue": "amore-ristorante-e-pizzeria-x",
 "new_place": null,
 "source": "queue",
+"evidence": "Hmmm toughie. I LOVE the prawn bruschetta from Amore. I also really love the bread from The Butchershop especially when it comes all lovely and warm."
+},
+{
+"row": 6,
+"course": "s",
+"dish": "Sourdough / bread and butter",
+"dish_label": "Sourdough / bread and butter",
+"venue": "the-butchershop-x",
+"new_place": null,
+"source": "audit",
 "evidence": "Hmmm toughie. I LOVE the prawn bruschetta from Amore. I also really love the bread from The Butchershop especially when it comes all lovely and warm."
 },
 {
@@ -169,6 +209,16 @@
 "venue": "the-mcmillan-bar-chop-house-x",
 "new_place": null,
 "source": "queue",
+"evidence": "Any sticky toffee pudding - but I really love The McMillan’s one. I also loved the creme brulee from Malmaison."
+},
+{
+"row": 6,
+"course": "p",
+"dish": "Creme brulee / crema catalana",
+"dish_label": "Creme brulee / crema catalana",
+"venue": "malmaison-glasgow-x",
+"new_place": null,
+"source": "audit",
 "evidence": "Any sticky toffee pudding - but I really love The McMillan’s one. I also loved the creme brulee from Malmaison."
 },
 {
@@ -1113,6 +1163,16 @@
 },
 {
 "row": 26,
+"course": "p",
+"dish": "Tiramisu",
+"dish_label": "Tiramisu",
+"venue": "sebb-s-x",
+"new_place": null,
+"source": "audit",
+"evidence": "Any tiramisu or sticky toffee pudding 🤤 Sugo or Sebb's go to"
+},
+{
+"row": 26,
 "course": "k",
 "dish": "Espresso martini",
 "dish_label": "Espresso martini",
@@ -1339,6 +1399,16 @@
 "venue": "crabshakk-finnieston-x",
 "new_place": null,
 "source": "queue",
+"evidence": "Tough one but the scallops in anchovy butter with sage from Crabshakk, with the focaccia from Gloriosa for dipping in (the 🐐)"
+},
+{
+"row": 35,
+"course": "m",
+"dish": "Focaccia",
+"dish_label": "Focaccia",
+"venue": "gloriosa-x",
+"new_place": null,
+"source": "audit",
 "evidence": "Tough one but the scallops in anchovy butter with sage from Crabshakk, with the focaccia from Gloriosa for dipping in (the 🐐)"
 },
 {
@@ -2516,8 +2586,8 @@
 "course": "k",
 "dish": "Cocktail (other / named house cocktail)",
 "dish_label": "House and other cocktails",
-"venue": "luna-pizza-crieff",
-"new_place": null,
+"venue": null,
+"new_place": "Luna (cocktail bar, Glasgow)",
 "source": "queue",
 "evidence": "If we are going boozy, head to Luna for their ever changing cocktail menu."
 },
@@ -2679,6 +2749,26 @@
 "venue": "the-malletsheugh-x",
 "new_place": null,
 "source": "queue",
+"evidence": "My dish of the moment is a lobster ravioli from anywhere… but the Bengali Masala from The Malletsheugh in Newton Mearns was gorgeous! East Ren are knocking it out the park with their curries - including Ashrafs and The New Turban."
+},
+{
+"row": 67,
+"course": "m",
+"dish": "Curry (other)",
+"dish_label": "Curry",
+"venue": "ashraf-s-indian-kitchen-x",
+"new_place": null,
+"source": "audit",
+"evidence": "My dish of the moment is a lobster ravioli from anywhere… but the Bengali Masala from The Malletsheugh in Newton Mearns was gorgeous! East Ren are knocking it out the park with their curries - including Ashrafs and The New Turban."
+},
+{
+"row": 67,
+"course": "m",
+"dish": "Curry (other)",
+"dish_label": "Curry",
+"venue": "the-new-turban-tandoori-x",
+"new_place": null,
+"source": "audit",
 "evidence": "My dish of the moment is a lobster ravioli from anywhere… but the Bengali Masala from The Malletsheugh in Newton Mearns was gorgeous! East Ren are knocking it out the park with their curries - including Ashrafs and The New Turban."
 },
 {
@@ -2949,6 +3039,16 @@
 "venue": "green-gates-cafe-x",
 "new_place": null,
 "source": "queue",
+"evidence": "Veg Pakora - It wasn't until I tried Green Gates in Merchant City that I discovered a liking for Indian Cuisine and specifically vegtable pakora. Also recommend Mother India Cafe."
+},
+{
+"row": 75,
+"course": "s",
+"dish": "Pakora / bhaji",
+"dish_label": "Pakora, bhaji and samosa",
+"venue": "mother-india-restaurant-x",
+"new_place": null,
+"source": "audit",
 "evidence": "Veg Pakora - It wasn't until I tried Green Gates in Merchant City that I discovered a liking for Indian Cuisine and specifically vegtable pakora. Also recommend Mother India Cafe."
 },
 {
@@ -3529,6 +3629,26 @@
 "venue": "sebb-s-x",
 "new_place": null,
 "source": "queue",
+"evidence": "Redmond’s and the Gate are my favourite pubs.  I’d probably have a glass of wine along with my dinner, but which wine is very mood dependent!  And also shout out to the miso & malt old fashioned at Sebb’s - one of the best cocktails I've had!"
+},
+{
+"row": 91,
+"course": "k",
+"dish": "Other",
+"dish_label": "Other",
+"venue": "redmond-s-of-dennistoun-x",
+"new_place": null,
+"source": "audit",
+"evidence": "Redmond’s and the Gate are my favourite pubs.  I’d probably have a glass of wine along with my dinner, but which wine is very mood dependent!  And also shout out to the miso & malt old fashioned at Sebb’s - one of the best cocktails I've had!"
+},
+{
+"row": 91,
+"course": "k",
+"dish": "Other",
+"dish_label": "Other",
+"venue": "the-gate-x",
+"new_place": null,
+"source": "audit",
 "evidence": "Redmond’s and the Gate are my favourite pubs.  I’d probably have a glass of wine along with my dinner, but which wine is very mood dependent!  And also shout out to the miso & malt old fashioned at Sebb’s - one of the best cocktails I've had!"
 },
 {
@@ -4190,6 +4310,16 @@
 "new_place": null,
 "source": "queue",
 "evidence": "McDonalds Fries (soggy)"
+},
+{
+"row": 111,
+"course": "s",
+"dish": "Prawns / langoustines",
+"dish_label": "Prawns / langoustines",
+"venue": "salt-hamilton-x",
+"new_place": null,
+"source": "audit",
+"evidence": "Bang bang shrimp from Salt in Hamilton. Recently tried it, and can confirm was amazing."
 },
 {
 "row": 111,
@@ -10746,8 +10876,8 @@
 "course": "p",
 "dish": "Gulab jamun / Indian sweets",
 "dish_label": "Gulab jamun / Indian sweets",
-"venue": null,
-"new_place": "Mister Singh's India",
+"venue": "mr-singh-s-india-glasgow",
+"new_place": null,
 "source": "queue",
 "evidence": "Gulab Jamun @ Mister Singhs India"
 },
@@ -11350,6 +11480,26 @@
 "new_place": null,
 "source": "auto",
 "evidence": "Sumac spicy margarita from Morito in Hackney"
+},
+{
+"row": 409,
+"course": "m",
+"dish": "Katsu curry",
+"dish_label": "Katsu curry",
+"venue": "salt-hamilton-x",
+"new_place": null,
+"source": "audit",
+"evidence": "My dream main has to be a katsu curry or a blossom roll from SALT although if I lived in Orlando, I’d be choosing a seafood boil from Mr & Mrs Crab"
+},
+{
+"row": 409,
+"course": "d",
+"dish": "Loaded / dirty fries",
+"dish_label": "Chips and fries",
+"venue": "salt-hamilton-x",
+"new_place": null,
+"source": "audit",
+"evidence": "Definitely the dirty fries from SALT"
 },
 {
 "row": 410,
@@ -12636,8 +12786,8 @@
 "course": "p",
 "dish": "Ice cream (other)",
 "dish_label": "Ice cream, gelato and sorbet",
-"venue": null,
-"new_place": "Jaconelli's Cafe",
+"venue": "jaconellies-glasgow",
+"new_place": null,
 "source": "queue",
 "evidence": "Dime bar ice cream from Jaconelli’s at Queens cross, with a nutjob protein bar from the Bad Mum Bakery on Queen Margaret Dr."
 },
@@ -25162,6 +25312,16 @@
 "evidence": "Only one answer here, Sticky Toffee pudding with lots of sauce, nothing worse than an STP that’s dry - needs to be swimming in the sauce. And then a scoop of Vanilla fudge ice cream from Alandas (probably the best gelato flavour from there) "
 },
 {
+"row": 1027,
+"course": "m",
+"dish": "Pulled pork / BBQ ribs",
+"dish_label": "Pulled pork / BBQ ribs",
+"venue": "fazenda-edinburgh",
+"new_place": null,
+"source": "audit",
+"evidence": "Right, now we’re talking. My dream main course has to be a proper Zimbabwean gochi gochi. We grew up on meat, and honestly, if you think you eat meat, you have not met a Zimbabwean person.  A gochi gochi is basically a BBQ or we like to also call it a braai and that’s how we celebrate everything. Birthdays, family gatherings, special occasions… there’s always meat on the grill.  So my ideal main would just be a whole spread of braaied meat. I’m talking boerewors you’ll know exactly what I mean if you’re Zimbabwean plus pork, steak, chicken… just give me the whole lot or a big ass meat platter and I’ll  be happy. Listen, I’m actually drooling just talking about it. Why do you think Fazenda is my second home haha "
+},
+{
 "row": 1028,
 "course": "s",
 "dish": "Fish (other)",
@@ -25799,6 +25959,26 @@
 "venue": "parveen-s-glasgow",
 "new_place": null,
 "source": "queue",
+"evidence": "A curry, any curry, perhaps not too spicy-hot, from Parveens. I grew up eating a lot of Pakistani, Panjabi & Northern Indian food. Since moving to Glasgow I've been spoilt for choice when it comes to exceptional South Asian cuisine (Mother India & Ranjit's Kitchen to name a few). However, when trying Parveen's cooking for the first time, I was taken back. Plus, it is vegan and I striving to have more of a vegetarian diet!  "
+},
+{
+"row": 1056,
+"course": "m",
+"dish": "Curry (other)",
+"dish_label": "Curry",
+"venue": "mother-india-restaurant-x",
+"new_place": null,
+"source": "audit",
+"evidence": "A curry, any curry, perhaps not too spicy-hot, from Parveens. I grew up eating a lot of Pakistani, Panjabi & Northern Indian food. Since moving to Glasgow I've been spoilt for choice when it comes to exceptional South Asian cuisine (Mother India & Ranjit's Kitchen to name a few). However, when trying Parveen's cooking for the first time, I was taken back. Plus, it is vegan and I striving to have more of a vegetarian diet!  "
+},
+{
+"row": 1056,
+"course": "m",
+"dish": "Curry (other)",
+"dish_label": "Curry",
+"venue": "ranjit-s-kitchen-x",
+"new_place": null,
+"source": "audit",
 "evidence": "A curry, any curry, perhaps not too spicy-hot, from Parveens. I grew up eating a lot of Pakistani, Panjabi & Northern Indian food. Since moving to Glasgow I've been spoilt for choice when it comes to exceptional South Asian cuisine (Mother India & Ranjit's Kitchen to name a few). However, when trying Parveen's cooking for the first time, I was taken back. Plus, it is vegan and I striving to have more of a vegetarian diet!  "
 },
 {
@@ -29393,6 +29573,46 @@
 },
 {
 "row": 1201,
+"course": "s",
+"dish": "Bao buns",
+"dish_label": "Bao buns",
+"venue": "dorian-edinburgh",
+"new_place": null,
+"source": "audit",
+"evidence": "I’m cheating slightly here, as I’d start with a selection of canapés from some of my favourite chefs and restaurants!  Kevin Dalgleish’s chicken liver parfait cone and crab crumpet, Orry Shand’s beef tartare and béarnaise croustade, Ross Cochrane’s smoked chicken tartlet, Fish Shop’s smoked haddock bhaji, Gareth Ward’s Thai green prawn, and the Balfegó tuna belly steamed bun with jalapeño and Kewpie from Gareth’s collaboration with N25 at Dorian.  That would be followed by a bread course featuring the focaccia from Quality Wines, absolutely saturated in extra virgin olive oil, served with either homemade chicken skin butter or Ross Cochrane’s onion butter.  Or, if we’re going a little more traditional, the prawn Marie Rose from Champany Inn. Sometimes you just can’t beat a classic!"
+},
+{
+"row": 1201,
+"course": "s",
+"dish": "Pakora / bhaji",
+"dish_label": "Pakora, bhaji and samosa",
+"venue": "the-fish-shop-ballater",
+"new_place": null,
+"source": "audit",
+"evidence": "I’m cheating slightly here, as I’d start with a selection of canapés from some of my favourite chefs and restaurants!  Kevin Dalgleish’s chicken liver parfait cone and crab crumpet, Orry Shand’s beef tartare and béarnaise croustade, Ross Cochrane’s smoked chicken tartlet, Fish Shop’s smoked haddock bhaji, Gareth Ward’s Thai green prawn, and the Balfegó tuna belly steamed bun with jalapeño and Kewpie from Gareth’s collaboration with N25 at Dorian.  That would be followed by a bread course featuring the focaccia from Quality Wines, absolutely saturated in extra virgin olive oil, served with either homemade chicken skin butter or Ross Cochrane’s onion butter.  Or, if we’re going a little more traditional, the prawn Marie Rose from Champany Inn. Sometimes you just can’t beat a classic!"
+},
+{
+"row": 1201,
+"course": "s",
+"dish": "Other",
+"dish_label": "Other",
+"venue": null,
+"new_place": "Quality Wines London",
+"source": "audit",
+"evidence": "I’m cheating slightly here, as I’d start with a selection of canapés from some of my favourite chefs and restaurants!  Kevin Dalgleish’s chicken liver parfait cone and crab crumpet, Orry Shand’s beef tartare and béarnaise croustade, Ross Cochrane’s smoked chicken tartlet, Fish Shop’s smoked haddock bhaji, Gareth Ward’s Thai green prawn, and the Balfegó tuna belly steamed bun with jalapeño and Kewpie from Gareth’s collaboration with N25 at Dorian.  That would be followed by a bread course featuring the focaccia from Quality Wines, absolutely saturated in extra virgin olive oil, served with either homemade chicken skin butter or Ross Cochrane’s onion butter.  Or, if we’re going a little more traditional, the prawn Marie Rose from Champany Inn. Sometimes you just can’t beat a classic!"
+},
+{
+"row": 1201,
+"course": "s",
+"dish": "Other",
+"dish_label": "Other",
+"venue": null,
+"new_place": "Champany Inn",
+"source": "audit",
+"evidence": "I’m cheating slightly here, as I’d start with a selection of canapés from some of my favourite chefs and restaurants!  Kevin Dalgleish’s chicken liver parfait cone and crab crumpet, Orry Shand’s beef tartare and béarnaise croustade, Ross Cochrane’s smoked chicken tartlet, Fish Shop’s smoked haddock bhaji, Gareth Ward’s Thai green prawn, and the Balfegó tuna belly steamed bun with jalapeño and Kewpie from Gareth’s collaboration with N25 at Dorian.  That would be followed by a bread course featuring the focaccia from Quality Wines, absolutely saturated in extra virgin olive oil, served with either homemade chicken skin butter or Ross Cochrane’s onion butter.  Or, if we’re going a little more traditional, the prawn Marie Rose from Champany Inn. Sometimes you just can’t beat a classic!"
+},
+{
+"row": 1201,
 "course": "m",
 "dish": "Seafood pasta",
 "dish_label": "Pasta",
@@ -29689,6 +29909,16 @@
 "venue": null,
 "new_place": "Pazzo",
 "source": "queue",
+"evidence": "Focaccia to soak up all that delicious seafood sauce. Any of the Bianchi’s restaurants (Pazzo, Cotto, Pasta Ripiena) would do a fabulous one."
+},
+{
+"row": 1216,
+"course": "d",
+"dish": "Focaccia",
+"dish_label": "Focaccia",
+"venue": "bianchi-s-x",
+"new_place": null,
+"source": "audit",
 "evidence": "Focaccia to soak up all that delicious seafood sauce. Any of the Bianchi’s restaurants (Pazzo, Cotto, Pasta Ripiena) would do a fabulous one."
 },
 {

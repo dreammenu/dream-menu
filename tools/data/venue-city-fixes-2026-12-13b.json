@@ -1,0 +1,14 @@
+{
+ "note": "Dough Man's Land was pinned in London; it trades from a horsebox on Derby Street by Kelvingrove Park, Glasgow (13 Dec 2026).",
+ "fix": {
+  "dough-man-s-land-london": {
+   "c": "Glasgow",
+   "na": "Scotland",
+   "n": null,
+   "co": "United Kingdom",
+   "la": 55.8664,
+   "lo": -4.2846,
+   "p": "street"
+  }
+ }
+}

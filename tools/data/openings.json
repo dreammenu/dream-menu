@@ -1,5 +1,5 @@
 {
- "built": "2026-12-06",
+ "built": "2026-12-10",
  "headline": "Dessert is the course nobody owns, and most favourite dishes are still up for grabs",
  "findings": [
   {
@@ -15,7 +15,7 @@
   {
    "id": "comfort",
    "t": "Comfort food and dream food are different dishes",
-   "s": "Pizza is a guilty pleasure for 8.6% but a dream main for 3.3%. Pasta crosses over: 11.0% dream of it."
+   "s": "Pizza is a guilty pleasure for 8.5% but a dream main for 3.3%. Pasta crosses over: 11.0% dream of it."
   },
   {
    "id": "price",
@@ -45,16 +45,16 @@
  "owners": [
   {
    "l": "Chips and fries",
-   "ans": 263,
+   "ans": 264,
    "tie": 30,
-   "nv": 83,
+   "nv": 84,
    "lead": "McDonald's",
    "lead_c": "",
    "lead_s": 7
   },
   {
    "l": "Steak",
-   "ans": 231,
+   "ans": 233,
    "tie": 48,
    "nv": 63,
    "lead": "Porter & Rye",
@@ -63,7 +63,7 @@
   },
   {
    "l": "Tiramisu",
-   "ans": 152,
+   "ans": 154,
    "tie": 43,
    "nv": 44,
    "lead": "Sugo Pasta",
@@ -108,7 +108,7 @@
   },
   {
    "l": "Scallops",
-   "ans": 98,
+   "ans": 99,
    "tie": 54,
    "nv": 38,
    "lead": "Crabshakk Finnieston",
@@ -117,7 +117,7 @@
   },
   {
    "l": "Soup",
-   "ans": 84,
+   "ans": 85,
    "tie": 37,
    "nv": 32,
    "lead": "Maison by Glaschu",
@@ -126,7 +126,7 @@
   },
   {
    "l": "Cheesecake",
-   "ans": 80,
+   "ans": 81,
    "tie": 29,
    "nv": 22,
    "lead": "Cheese Box Glasgow",
@@ -135,9 +135,9 @@
   },
   {
    "l": "Prawns and langoustines",
-   "ans": 79,
+   "ans": 80,
    "tie": 47,
-   "nv": 33,
+   "nv": 34,
    "lead": "GaGa kitchen + bar",
    "lead_c": "Glasgow",
    "lead_s": 6

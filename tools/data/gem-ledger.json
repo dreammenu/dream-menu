@@ -564,7 +564,7 @@
 {
 "row": 62,
 "venue": null,
-"new_place": "Casa (brunch, Glasgow)",
+"new_place": "Casa, Great Western Road, Glasgow",
 "source": "row",
 "hidden_gem": "",
 "next_stop": ""
@@ -3380,7 +3380,7 @@
 {
 "row": 360,
 "venue": null,
-"new_place": "Casa (brunch, Glasgow)",
+"new_place": "Casa, Great Western Road, Glasgow",
 "source": "row",
 "hidden_gem": "",
 "next_stop": ""
@@ -3660,7 +3660,7 @@
 {
 "row": 392,
 "venue": null,
-"new_place": "Casa (brunch, Glasgow)",
+"new_place": "Casa, Great Western Road, Glasgow",
 "source": "row",
 "hidden_gem": "",
 "next_stop": ""
@@ -4148,7 +4148,7 @@
 {
 "row": 448,
 "venue": null,
-"new_place": "Casa (brunch, Glasgow)",
+"new_place": "Casa, Great Western Road, Glasgow",
 "source": "row",
 "hidden_gem": "",
 "next_stop": ""
@@ -11155,8 +11155,8 @@
 },
 {
 "row": 1197,
-"venue": null,
-"new_place": "Dough Man's Land",
+"venue": "dough-man-s-land-london",
+"new_place": null,
 "source": "queue",
 "hidden_gem": "Dough Man's Land wood fired pizza outside Kelvingrove Park",
 "next_stop": "Rocco's in Finnieston"

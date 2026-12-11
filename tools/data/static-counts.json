@@ -8,50 +8,51 @@
   "tools/data/new-interviews-2026-11-16.json",
   "tools/data/new-interviews-2026-11-24.json",
   "tools/data/new-interviews-2026-12-07.json",
-  "fix_responses_2026_12_11"
+  "fix_responses_2026_12_11",
+  "tools/data/new-interviews-2026-12-13.json"
  ],
  "debates": {
   "coke": {
-   "n": 1278,
+   "n": 1284,
    "c": {
-    "Irn Bru": 588,
-    "Coca Cola": 432,
-    "Neither": 258
+    "Irn Bru": 591,
+    "Coca Cola": 433,
+    "Neither": 260
    }
   },
   "tea": {
-   "n": 1006,
+   "n": 1012,
    "c": {
-    "Coffee": 679,
-    "Tea": 257,
+    "Coffee": 683,
+    "Tea": 259,
     "Neither": 70
    }
   },
   "pineapple": {
-   "n": 1279,
+   "n": 1285,
    "c": {
-    "Yes": 633,
-    "No": 646
+    "Yes": 636,
+    "No": 649
    }
   },
   "water": {
-   "n": 1279,
+   "n": 1285,
    "c": {
-    "Still": 479,
+    "Still": 481,
     "Tap": 381,
-    "Sparkling": 362,
+    "Sparkling": 366,
     "Scottish tap water": 57
    }
   }
  },
  "course_card_answers": {
-  "s": 1291,
-  "m": 1288,
-  "d": 1281,
-  "p": 1287
+  "s": 1297,
+  "m": 1294,
+  "d": 1287,
+  "p": 1293
  },
  "drink_card": {
-  "n": 1302,
+  "n": 1308,
   "c": [
    [
     "Margarita",
@@ -59,7 +60,7 @@
    ],
    [
     "Lager and beer",
-    69
+    70
    ],
    [
     "House and other cocktails",
@@ -71,7 +72,7 @@
    ],
    [
     "Coke and Diet Coke",
-    60
+    61
    ],
    [
     "Coffee",

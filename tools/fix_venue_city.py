@@ -18,6 +18,8 @@ for vid, f in spec.items():
     if not v:
         continue
     v['c'] = f['c']; v['na'] = f['na']; v['tw'] = ''
+    if f.get('la') is not None:
+        v['la'] = f['la']; v['lo'] = f['lo']; v['p'] = f.get('p', 'street')   # re-pinned to the confirmed address (13 Dec 2026)
     if f.get('co'):
         v['co'] = f['co']   # venues abroad filed under a UK city (13 Dec 2026)
     if f.get('n'):
