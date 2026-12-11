@@ -107,7 +107,7 @@
 {
 "row": 1120,
 "period": "2026-Q3",
-"k": "Italian / craft soda",
+"k": "Iced tea",
 "a": "Cocktail (other / named house cocktail)"
 },
 {
@@ -125,7 +125,7 @@
 {
 "row": 1123,
 "period": "2026-Q3",
-"k": "Italian / craft soda",
+"k": "Soft drink (other)",
 "a": "Cocktail (other / named house cocktail)"
 },
 {
@@ -179,7 +179,7 @@
 {
 "row": 1132,
 "period": "2026-Q3",
-"k": "Orange soda (Fanta, Orangina, Tango)",
+"k": "Soft drink (other)",
 "a": "Spicy margarita"
 },
 {
@@ -317,7 +317,7 @@
 {
 "row": 1155,
 "period": "2026-Q3",
-"k": "Orange soda (Fanta, Orangina, Tango)",
+"k": "Juice (orange, apple, fresh)",
 "a": "Cocktail (other / named house cocktail)"
 },
 {
@@ -336,7 +336,7 @@
 "row": 1158,
 "period": "2026-Q3",
 "k": "Dr Pepper",
-"a": "Lager / pilsner"
+"a": "Cocktail (other / named house cocktail)"
 },
 {
 "row": 1159,
@@ -360,7 +360,7 @@
 "row": 1162,
 "period": "2026-Q3",
 "k": "Energy drink",
-"a": "Latte / flat white / cappuccino"
+"a": "Cocktail (other / named house cocktail)"
 },
 {
 "row": 1163,
@@ -462,7 +462,7 @@
 "row": 1179,
 "period": "2026-Q4",
 "k": "Soft drink (other)",
-"a": "Cocktail (other / named house cocktail)"
+"a": "Mocktail / alcohol-free"
 },
 {
 "row": 1180,
@@ -498,7 +498,7 @@
 "row": 1185,
 "period": "2026-Q4",
 "k": "Energy drink",
-"a": "Red wine"
+"a": "White wine"
 },
 {
 "row": 1186,
@@ -695,7 +695,7 @@
 {
 "row": 1218,
 "period": "2026-Q4",
-"k": "Italian / craft soda",
+"k": "Coca-Cola",
 "a": "Mocktail / alcohol-free"
 },
 {

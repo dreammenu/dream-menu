@@ -33,6 +33,8 @@ def slugify(s):
 
 
 D, C, L = load('dm-data.js', 'DM'), load('dm-cat.js', 'DMC'), load('dm-labels.js', 'DML')
+# the audited dishes per venue, the same list the venue page and /map show (written by build_venue_pages.py)
+VD = load('venue-dishes.js', 'DM_VD') if os.path.exists('venue-dishes.js') else {}
 MV = load('partner/dish-moves.js', 'DM_DISHMOVES')
 CATS = load('partner/category-data.js', 'DM_CATS')
 P = load('partner-data.js', 'DM_PARTNER')
@@ -102,7 +104,7 @@ for n, v in enumerate(D['venues']):
     # guest quotes that name the venue, the same rule as the public venue page (build_venue_pages.py)
     _keys = [w for w in re.findall(r"[a-z0-9']+", slugify(v['n']).replace('-', ' ')) if len(w) >= 4 and w not in STOP]
     qs = [t for c_, t in (v.get('q') or []) if _keys and any(k in slugify(t).replace('-', ' ') for k in _keys)][:2]
-    rows.append(dict(la=v.get('la'), lo=v.get('lo'), cu=((v.get('k') or [[None]])[0][0] or ''), q=qs,
+    rows.append(dict(la=v.get('la'), lo=v.get('lo'), cu=((VD.get(v['i']) or [['']])[0][0]), q=qs,
                      n=v['n'], p=re.sub(r'-x$', '', v['i']), mk=market(v), c=v.get('tw') or v['c'], ad=v.get('ad') or '',
                      m=v['m'], g=v.get('g') or v['m'], aw=(aw['a'][0] if aw and aw.get('a') else (OA[v['i']][0][0] if OA.get(v['i']) else '')), st=st, ch=v.get('y') == 'chain',
                      r=sell, w=sorted(risk, key=lambda r: -r['k'])[:2]))

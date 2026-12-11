@@ -1,0 +1,77 @@
+{
+ "note": "Follow-up to venue-mention-fixes-2026-12-13e.json (11 Dec 2026): nine moves where the site already held the dish under its parent code added a second link; these unlinks remove it, so every venue matches the venue ledger dish for dish.",
+ "ops": [
+  {
+   "row": 138,
+   "op": "unlink",
+   "v": "delhi-darbar-x",
+   "c": "m",
+   "cat": "Curry (other)",
+   "why": "13e moved a finer code the site held under its parent; drop the duplicate link"
+  },
+  {
+   "row": 258,
+   "op": "unlink",
+   "v": "mr-chef-uddingston",
+   "c": "m",
+   "cat": "Curry (other)",
+   "why": "13e moved a finer code the site held under its parent; drop the duplicate link"
+  },
+  {
+   "row": 370,
+   "op": "unlink",
+   "v": "gulistan-indian-glasgow",
+   "c": "m",
+   "cat": "Curry (other)",
+   "why": "13e moved a finer code the site held under its parent; drop the duplicate link"
+  },
+  {
+   "row": 657,
+   "op": "unlink",
+   "v": "sapori-di-italia-gb",
+   "c": "m",
+   "cat": "Amatriciana / arrabbiata / tomato pasta",
+   "why": "13e moved a finer code the site held under its parent; drop the duplicate link"
+  },
+  {
+   "row": 991,
+   "op": "unlink",
+   "v": "gaga-kitchen-bar-x",
+   "c": "d",
+   "cat": "Chicken tenders / popcorn chicken",
+   "why": "13e moved a finer code the site held under its parent; drop the duplicate link"
+  },
+  {
+   "row": 1125,
+   "op": "unlink",
+   "v": "gamba-x",
+   "c": "s",
+   "cat": "Seafood soup / chowder / bisque",
+   "why": "13e moved a finer code the site held under its parent; drop the duplicate link"
+  },
+  {
+   "row": 1139,
+   "op": "unlink",
+   "v": "yang-chow-x",
+   "c": "s",
+   "cat": "Soup (other)",
+   "why": "13e moved a finer code the site held under its parent; drop the duplicate link"
+  },
+  {
+   "row": 1223,
+   "op": "unlink",
+   "v": "smokeys-17-stirling",
+   "c": "m",
+   "cat": "Skinny / French fries",
+   "why": "13e moved a finer code the site held under its parent; drop the duplicate link"
+  },
+  {
+   "row": 1260,
+   "op": "unlink",
+   "v": "rock-salt-cotham-hill-bristol",
+   "c": "s",
+   "cat": "Duck",
+   "why": "13e moved a finer code the site held under its parent; drop the duplicate link"
+  }
+ ]
+}

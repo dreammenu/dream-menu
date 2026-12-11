@@ -1,0 +1,1880 @@
+{
+"note": "Coded answers read and confirmed after tools/check_coding.py flagged them (sheet row, course, code).",
+"ok": [
+[
+14,
+"p",
+"Ice cream (other)"
+],
+[
+24,
+"k",
+"White wine"
+],
+[
+30,
+"s",
+"Vegetable starters (other)"
+],
+[
+33,
+"s",
+"Fried Italian bites (suppli, fritti)"
+],
+[
+39,
+"p",
+"Sticky toffee pudding"
+],
+[
+46,
+"m",
+"Ribeye steak"
+],
+[
+48,
+"m",
+"Chicken parmigiana / schnitzel"
+],
+[
+55,
+"k",
+"Lemonade / limonata"
+],
+[
+64,
+"k",
+"Juice (orange, apple, fresh)"
+],
+[
+64,
+"m",
+"Dosa / South Indian"
+],
+[
+64,
+"s",
+"Fish cakes / fish fritters"
+],
+[
+66,
+"d",
+"Loaded / dirty fries"
+],
+[
+79,
+"k",
+"Champagne"
+],
+[
+80,
+"k",
+"Hot chocolate"
+],
+[
+85,
+"d",
+"Dumplings / gyoza / wontons"
+],
+[
+86,
+"d",
+"Sourdough / bread and butter"
+],
+[
+95,
+"m",
+"Chinese dishes (other)"
+],
+[
+97,
+"m",
+"Peking / crispy duck"
+],
+[
+98,
+"s",
+"Sushi"
+],
+[
+104,
+"d",
+"Dumplings / gyoza / wontons"
+],
+[
+107,
+"s",
+"Chaat / Indian street food"
+],
+[
+110,
+"s",
+"Chaat / Indian street food"
+],
+[
+115,
+"m",
+"Kebab / souvlaki / gyros"
+],
+[
+120,
+"m",
+"Pasta (other)"
+],
+[
+128,
+"m",
+"Biryani"
+],
+[
+128,
+"s",
+"Pakora / bhaji"
+],
+[
+129,
+"d",
+"Chicken tenders / popcorn chicken"
+],
+[
+144,
+"m",
+"Steak (unspecified cut)"
+],
+[
+167,
+"d",
+"Mozzarella sticks / fried cheese"
+],
+[
+168,
+"s",
+"Nachos"
+],
+[
+170,
+"m",
+"Vegetarian / vegan main"
+],
+[
+191,
+"d",
+"Korean / Japanese small dishes"
+],
+[
+192,
+"m",
+"Amatriciana / arrabbiata / tomato pasta"
+],
+[
+194,
+"m",
+"Sandwich / toastie"
+],
+[
+194,
+"s",
+"Sharing loaf / pizza bread"
+],
+[
+207,
+"s",
+"Chaat / Indian street food"
+],
+[
+209,
+"k",
+"Juice (orange, apple, fresh)"
+],
+[
+210,
+"k",
+"White wine"
+],
+[
+212,
+"p",
+"Souffle"
+],
+[
+216,
+"m",
+"Pizza (other)"
+],
+[
+222,
+"m",
+"Game birds (pigeon, grouse, pheasant)"
+],
+[
+224,
+"d",
+"Dumplings / gyoza / wontons"
+],
+[
+224,
+"m",
+"Tacos"
+],
+[
+225,
+"s",
+"Nachos"
+],
+[
+227,
+"s",
+"Chicken wings"
+],
+[
+236,
+"k",
+"Coffee (other)"
+],
+[
+240,
+"s",
+"Fish cakes / fish fritters"
+],
+[
+241,
+"k",
+"Lager / pilsner"
+],
+[
+242,
+"s",
+"Scallops"
+],
+[
+250,
+"d",
+"Tacos / Mexican bites"
+],
+[
+250,
+"m",
+"Ragu / bolognese"
+],
+[
+260,
+"k",
+"Limoncello / amaro / digestif"
+],
+[
+262,
+"k",
+"Negroni"
+],
+[
+263,
+"s",
+"Dumplings / gyoza / dim sum"
+],
+[
+267,
+"p",
+"Tiramisu"
+],
+[
+271,
+"k",
+"Whisky / dram"
+],
+[
+273,
+"d",
+"Korean / Japanese small dishes"
+],
+[
+275,
+"m",
+"Sushi / sashimi"
+],
+[
+277,
+"m",
+"Fillet steak"
+],
+[
+279,
+"p",
+"Affogato"
+],
+[
+284,
+"p",
+"Panna cotta"
+],
+[
+295,
+"m",
+"Lobster"
+],
+[
+297,
+"p",
+"Chocolate (other)"
+],
+[
+298,
+"s",
+"Ramen / pho / noodle soup"
+],
+[
+299,
+"k",
+"Pina colada"
+],
+[
+303,
+"m",
+"Sunday roast / roast dinner"
+],
+[
+308,
+"m",
+"Ethiopian / African"
+],
+[
+314,
+"k",
+"Pornstar martini"
+],
+[
+316,
+"p",
+"Tiramisu"
+],
+[
+317,
+"m",
+"Bavette / flat iron / hanger / picanha"
+],
+[
+317,
+"p",
+"Tiramisu"
+],
+[
+321,
+"m",
+"Noodles (other)"
+],
+[
+323,
+"s",
+"Cheese (other)"
+],
+[
+340,
+"p",
+"Meringue"
+],
+[
+343,
+"s",
+"Ramen / pho / noodle soup"
+],
+[
+346,
+"s",
+"Bruschetta / toast"
+],
+[
+347,
+"m",
+"Duck"
+],
+[
+350,
+"d",
+"Chaat"
+],
+[
+371,
+"m",
+"Seafood pasta"
+],
+[
+377,
+"p",
+"Victoria sponge / sponge cake"
+],
+[
+381,
+"k",
+"Red wine"
+],
+[
+381,
+"m",
+"Seafood platter"
+],
+[
+382,
+"s",
+"Sharing loaf / pizza bread"
+],
+[
+391,
+"m",
+"Caribbean"
+],
+[
+392,
+"p",
+"Creme brulee / crema catalana"
+],
+[
+395,
+"k",
+"Cordial / squash (elderflower, Ribena)"
+],
+[
+395,
+"m",
+"Chicken (other)"
+],
+[
+395,
+"p",
+"Ice cream (other)"
+],
+[
+395,
+"s",
+"Black pudding"
+],
+[
+398,
+"p",
+"Cannoli / Italian pastries"
+],
+[
+404,
+"m",
+"Chateaubriand / cote de boeuf / T-bone"
+],
+[
+408,
+"s",
+"Arancini"
+],
+[
+413,
+"m",
+"Chateaubriand / cote de boeuf / T-bone"
+],
+[
+416,
+"m",
+"Amatriciana / arrabbiata / tomato pasta"
+],
+[
+421,
+"p",
+"Banoffee pie"
+],
+[
+427,
+"k",
+"Limoncello / amaro / digestif"
+],
+[
+429,
+"k",
+"Whisky / dram"
+],
+[
+433,
+"p",
+"Victoria sponge / sponge cake"
+],
+[
+434,
+"k",
+"Pornstar martini"
+],
+[
+438,
+"p",
+"Profiteroles / eclairs / choux"
+],
+[
+438,
+"s",
+"Mussels / clams"
+],
+[
+444,
+"d",
+"Pakora / bhaji"
+],
+[
+446,
+"s",
+"Ramen / pho / noodle soup"
+],
+[
+447,
+"p",
+"Creme brulee / crema catalana"
+],
+[
+454,
+"d",
+"Sourdough / bread and butter"
+],
+[
+459,
+"k",
+"Cordial / squash (elderflower, Ribena)"
+],
+[
+463,
+"k",
+"Port / sherry / dessert wine"
+],
+[
+467,
+"m",
+"Curry (other)"
+],
+[
+475,
+"m",
+"Tagine / Middle Eastern"
+],
+[
+482,
+"d",
+"Tacos / Mexican bites"
+],
+[
+482,
+"m",
+"Donburi / teriyaki / Japanese"
+],
+[
+484,
+"p",
+"Bingsu / Asian desserts"
+],
+[
+485,
+"m",
+"Peking / crispy duck"
+],
+[
+487,
+"m",
+"Seafood pasta"
+],
+[
+495,
+"m",
+"Chinese dishes (other)"
+],
+[
+497,
+"s",
+"Dumplings / gyoza / dim sum"
+],
+[
+500,
+"k",
+"Guinness / stout"
+],
+[
+502,
+"k",
+"Mocktail / alcohol-free"
+],
+[
+502,
+"m",
+"Fried chicken"
+],
+[
+510,
+"m",
+"Ragu / bolognese"
+],
+[
+516,
+"m",
+"Chateaubriand / cote de boeuf / T-bone"
+],
+[
+525,
+"p",
+"Creme brulee / crema catalana"
+],
+[
+527,
+"d",
+"Fried fish / whitebait / seafood"
+],
+[
+527,
+"k",
+"Bubble tea / milk tea"
+],
+[
+533,
+"m",
+"Chicken parmigiana / schnitzel"
+],
+[
+539,
+"m",
+"Chicken parmigiana / schnitzel"
+],
+[
+547,
+"s",
+"Mozzarella sticks / fried cheese"
+],
+[
+550,
+"m",
+"Fish and chips"
+],
+[
+554,
+"m",
+"Chow mein / fried noodles"
+],
+[
+559,
+"k",
+"Limoncello / amaro / digestif"
+],
+[
+560,
+"d",
+"Dumplings / gyoza / wontons"
+],
+[
+562,
+"s",
+"Lentil / pea / veg soup"
+],
+[
+564,
+"d",
+"Side / house salad"
+],
+[
+566,
+"k",
+"White wine"
+],
+[
+568,
+"m",
+"Pesto pasta"
+],
+[
+571,
+"k",
+"Mocktail / alcohol-free"
+],
+[
+585,
+"s",
+"Sourdough / bread and butter"
+],
+[
+586,
+"m",
+"Churrasco / rodizio"
+],
+[
+586,
+"p",
+"Chocolate fondant / lava cake"
+],
+[
+589,
+"d",
+"Georgian / Eastern European sides"
+],
+[
+592,
+"k",
+"Whisky / dram"
+],
+[
+599,
+"p",
+"Affogato"
+],
+[
+603,
+"m",
+"French bistro classics (cassoulet, coq au vin)"
+],
+[
+604,
+"d",
+"Hummus / dips"
+],
+[
+609,
+"m",
+"Sunday roast / roast dinner"
+],
+[
+609,
+"p",
+"Lemon tart"
+],
+[
+618,
+"s",
+"Caprese / tomato salad"
+],
+[
+619,
+"p",
+"Chocolate mousse / pot"
+],
+[
+622,
+"s",
+"Dumplings / gyoza / dim sum"
+],
+[
+629,
+"k",
+"Mocktail / alcohol-free"
+],
+[
+633,
+"m",
+"Ribeye steak"
+],
+[
+643,
+"m",
+"Pork belly"
+],
+[
+644,
+"m",
+"Bavette / flat iron / hanger / picanha"
+],
+[
+645,
+"d",
+"Side / house salad"
+],
+[
+645,
+"m",
+"Tagine / Middle Eastern"
+],
+[
+646,
+"k",
+"Cordial / squash (elderflower, Ribena)"
+],
+[
+653,
+"m",
+"Curry (other)"
+],
+[
+671,
+"k",
+"Limoncello / amaro / digestif"
+],
+[
+678,
+"d",
+"Fried fish / whitebait / seafood"
+],
+[
+679,
+"k",
+"Wine (other)"
+],
+[
+680,
+"m",
+"Pasta (other)"
+],
+[
+684,
+"p",
+"Tiramisu"
+],
+[
+687,
+"p",
+"Creme brulee / crema catalana"
+],
+[
+691,
+"m",
+"Dosa / South Indian"
+],
+[
+698,
+"k",
+"Italian / craft soda"
+],
+[
+709,
+"d",
+"Padron peppers"
+],
+[
+711,
+"p",
+"Profiteroles / eclairs / choux"
+],
+[
+713,
+"k",
+"Whisky / dram"
+],
+[
+714,
+"d",
+"Loaded / dirty fries"
+],
+[
+715,
+"k",
+"Negroni"
+],
+[
+724,
+"d",
+"Pakora / bhaji"
+],
+[
+728,
+"k",
+"Lager / pilsner"
+],
+[
+728,
+"p",
+"Victoria sponge / sponge cake"
+],
+[
+743,
+"p",
+"Victoria sponge / sponge cake"
+],
+[
+745,
+"d",
+"Mozzarella sticks / fried cheese"
+],
+[
+749,
+"d",
+"Greek / tomato salad"
+],
+[
+751,
+"p",
+"Ice cream (other)"
+],
+[
+761,
+"s",
+"Dumplings / gyoza / dim sum"
+],
+[
+762,
+"m",
+"Bavette / flat iron / hanger / picanha"
+],
+[
+763,
+"p",
+"Fruit / berries"
+],
+[
+768,
+"p",
+"Cannoli / Italian pastries"
+],
+[
+770,
+"k",
+"Whisky / dram"
+],
+[
+775,
+"m",
+"Kebab / souvlaki / gyros"
+],
+[
+780,
+"p",
+"Meringue"
+],
+[
+781,
+"m",
+"Lamb curry (rogan josh, karahi)"
+],
+[
+783,
+"d",
+"Pasta"
+],
+[
+794,
+"s",
+"Pork belly / pork bites"
+],
+[
+795,
+"m",
+"Fish (other)"
+],
+[
+798,
+"d",
+"Meat on the side (steak, venison, bone marrow)"
+],
+[
+800,
+"k",
+"Red wine"
+],
+[
+802,
+"d",
+"Korean / Japanese small dishes"
+],
+[
+806,
+"p",
+"Victoria sponge / sponge cake"
+],
+[
+807,
+"m",
+"Dal / dhal"
+],
+[
+808,
+"k",
+"Whisky / dram"
+],
+[
+808,
+"s",
+"Dumplings / gyoza / dim sum"
+],
+[
+809,
+"d",
+"Potatoes (other)"
+],
+[
+817,
+"d",
+"Truffle fries"
+],
+[
+817,
+"s",
+"Nachos"
+],
+[
+823,
+"k",
+"Whisky / dram"
+],
+[
+825,
+"d",
+"Cauliflower (other)"
+],
+[
+831,
+"m",
+"Chow mein / fried noodles"
+],
+[
+836,
+"s",
+"Oysters"
+],
+[
+842,
+"s",
+"Charcuterie / antipasti board"
+],
+[
+851,
+"k",
+"Italian / craft soda"
+],
+[
+852,
+"p",
+"Meringue"
+],
+[
+854,
+"p",
+"Ice cream (other)"
+],
+[
+858,
+"m",
+"Curry (other)"
+],
+[
+862,
+"d",
+"Creamed spinach / greens"
+],
+[
+870,
+"d",
+"Burrata"
+],
+[
+879,
+"k",
+"IPA / craft beer"
+],
+[
+881,
+"p",
+"Cheese board"
+],
+[
+886,
+"s",
+"Ceviche / crudo / raw fish"
+],
+[
+888,
+"p",
+"Brownie"
+],
+[
+889,
+"k",
+"Italian / craft soda"
+],
+[
+898,
+"p",
+"Meringue"
+],
+[
+906,
+"s",
+"Ramen / pho / noodle soup"
+],
+[
+913,
+"p",
+"Gulab jamun / Indian sweets"
+],
+[
+926,
+"d",
+"Tacos / Mexican bites"
+],
+[
+926,
+"k",
+"Latte / flat white / cappuccino"
+],
+[
+930,
+"k",
+"Vodka drinks"
+],
+[
+931,
+"m",
+"Soup / stew"
+],
+[
+932,
+"d",
+"Chicken wings"
+],
+[
+934,
+"k",
+"Beer (other)"
+],
+[
+939,
+"d",
+"Padron peppers"
+],
+[
+939,
+"k",
+"Limoncello / amaro / digestif"
+],
+[
+952,
+"m",
+"Tagine / Middle Eastern"
+],
+[
+958,
+"k",
+"Cordial / squash (elderflower, Ribena)"
+],
+[
+962,
+"p",
+"Tiramisu"
+],
+[
+965,
+"m",
+"Pulled pork / BBQ ribs"
+],
+[
+970,
+"m",
+"Dosa / South Indian"
+],
+[
+973,
+"m",
+"Chow mein / fried noodles"
+],
+[
+973,
+"s",
+"Sushi"
+],
+[
+977,
+"m",
+"Ethiopian / African"
+],
+[
+981,
+"m",
+"Kebab / souvlaki / gyros"
+],
+[
+985,
+"d",
+"Chicken wings"
+],
+[
+986,
+"k",
+"French 75 / sparkling cocktails"
+],
+[
+988,
+"s",
+"Fried Italian bites (suppli, fritti)"
+],
+[
+989,
+"m",
+"Lobster"
+],
+[
+994,
+"k",
+"Limoncello / amaro / digestif"
+],
+[
+998,
+"k",
+"Italian / craft soda"
+],
+[
+1003,
+"m",
+"Ragu / bolognese"
+],
+[
+1004,
+"m",
+"Ragu / bolognese"
+],
+[
+1011,
+"s",
+"Sharing loaf / pizza bread"
+],
+[
+1012,
+"p",
+"Tiramisu"
+],
+[
+1014,
+"p",
+"Tiramisu"
+],
+[
+1015,
+"k",
+"Whisky / dram"
+],
+[
+1015,
+"m",
+"Lamb (other)"
+],
+[
+1018,
+"s",
+"Bruschetta / toast"
+],
+[
+1022,
+"s",
+"Pate / terrine / foie gras"
+],
+[
+1026,
+"d",
+"Hummus / dips"
+],
+[
+1035,
+"m",
+"Georgian / Eastern European"
+],
+[
+1040,
+"m",
+"Soup / stew"
+],
+[
+1044,
+"k",
+"Italian / craft soda"
+],
+[
+1044,
+"m",
+"Pho / Vietnamese"
+],
+[
+1047,
+"d",
+"Cheese (other)"
+],
+[
+1053,
+"d",
+"Creamed spinach / greens"
+],
+[
+1053,
+"p",
+"Ice cream (other)"
+],
+[
+1057,
+"d",
+"Chicken tenders / popcorn chicken"
+],
+[
+1060,
+"k",
+"Juice (orange, apple, fresh)"
+],
+[
+1061,
+"m",
+"Chicken parmigiana / schnitzel"
+],
+[
+1063,
+"m",
+"Chateaubriand / cote de boeuf / T-bone"
+],
+[
+1070,
+"s",
+"Bruschetta / toast"
+],
+[
+1072,
+"k",
+"Lager / pilsner"
+],
+[
+1072,
+"m",
+"Bavette / flat iron / hanger / picanha"
+],
+[
+1072,
+"p",
+"Tart (other)"
+],
+[
+1073,
+"k",
+"Italian / craft soda"
+],
+[
+1073,
+"m",
+"Vegetarian / vegan main"
+],
+[
+1076,
+"d",
+"Korean / Japanese small dishes"
+],
+[
+1076,
+"k",
+"Cream soda / root beer"
+],
+[
+1076,
+"m",
+"Chicken parmigiana / schnitzel"
+],
+[
+1091,
+"m",
+"Short rib / braised beef"
+],
+[
+1095,
+"p",
+"Ice cream (other)"
+],
+[
+1096,
+"p",
+"Victoria sponge / sponge cake"
+],
+[
+1097,
+"s",
+"Fried Italian bites (suppli, fritti)"
+],
+[
+1100,
+"k",
+"Whisky / dram"
+],
+[
+1106,
+"d",
+"Hummus / dips"
+],
+[
+1106,
+"k",
+"Italian / craft soda"
+],
+[
+1106,
+"m",
+"Seafood platter"
+],
+[
+1107,
+"s",
+"Bruschetta / toast"
+],
+[
+1111,
+"p",
+"Sorbet"
+],
+[
+1111,
+"s",
+"Crab"
+],
+[
+1114,
+"k",
+"Italian / craft soda"
+],
+[
+1120,
+"p",
+"Fruit / berries"
+],
+[
+1123,
+"d",
+"Padron peppers"
+],
+[
+1133,
+"m",
+"Donburi / teriyaki / Japanese"
+],
+[
+1136,
+"k",
+"Vodka drinks"
+],
+[
+1138,
+"d",
+"Potatoes (other)"
+],
+[
+1139,
+"k",
+"Italian / craft soda"
+],
+[
+1140,
+"k",
+"Italian / craft soda"
+],
+[
+1140,
+"m",
+"Seafood platter"
+],
+[
+1140,
+"p",
+"Mochi"
+],
+[
+1146,
+"k",
+"Italian / craft soda"
+],
+[
+1148,
+"k",
+"Lemonade / limonata"
+],
+[
+1149,
+"s",
+"Vegetable starters (other)"
+],
+[
+1151,
+"m",
+"Ribeye steak"
+],
+[
+1152,
+"k",
+"Orange soda (Fanta, Orangina, Tango)"
+],
+[
+1155,
+"k",
+"Juice (orange, apple, fresh)"
+],
+[
+1161,
+"s",
+"Cheese (other)"
+],
+[
+1163,
+"k",
+"Cream soda / root beer"
+],
+[
+1165,
+"a",
+"Mocktail / alcohol-free"
+],
+[
+1165,
+"k",
+"Cream soda / root beer"
+],
+[
+1169,
+"a",
+"Mocktail / alcohol-free"
+],
+[
+1173,
+"a",
+"Mocktail / alcohol-free"
+],
+[
+1174,
+"a",
+"Wine (other)"
+],
+[
+1177,
+"m",
+"Steak (unspecified cut)"
+],
+[
+1179,
+"a",
+"Mocktail / alcohol-free"
+],
+[
+1179,
+"s",
+"Empanadas / arepas / Latin bites"
+],
+[
+1181,
+"s",
+"Fried Italian bites (suppli, fritti)"
+],
+[
+1185,
+"a",
+"White wine"
+],
+[
+1187,
+"p",
+"Bingsu / Asian desserts"
+],
+[
+1188,
+"k",
+"Italian / craft soda"
+],
+[
+1189,
+"d",
+"Korean / Japanese small dishes"
+],
+[
+1189,
+"k",
+"Italian / craft soda"
+],
+[
+1195,
+"m",
+"Chateaubriand / cote de boeuf / T-bone"
+],
+[
+1195,
+"s",
+"Sharing loaf / pizza bread"
+],
+[
+1199,
+"k",
+"Tequila / mezcal"
+],
+[
+1200,
+"s",
+"Mussels / clams"
+],
+[
+1207,
+"d",
+"Dumplings / gyoza / wontons"
+],
+[
+1208,
+"d",
+"Side / house salad"
+],
+[
+1208,
+"p",
+"Fruit / berries"
+],
+[
+1214,
+"m",
+"Bavette / flat iron / hanger / picanha"
+],
+[
+1214,
+"p",
+"Tiramisu"
+],
+[
+1218,
+"a",
+"Mocktail / alcohol-free"
+],
+[
+1218,
+"d",
+"Skinny / French fries"
+],
+[
+1218,
+"m",
+"Burger (other)"
+],
+[
+1219,
+"d",
+"Falafel"
+],
+[
+1223,
+"a",
+"Mocktail / alcohol-free"
+],
+[
+1228,
+"m",
+"Korean (bibimbap, bulgogi, KFC)"
+],
+[
+1229,
+"d",
+"Nachos"
+],
+[
+1230,
+"a",
+"Mocktail / alcohol-free"
+],
+[
+1233,
+"p",
+"Gelato"
+],
+[
+1234,
+"k",
+"Italian / craft soda"
+],
+[
+1236,
+"d",
+"Dumplings / gyoza / wontons"
+],
+[
+1239,
+"a",
+"IPA / craft beer"
+],
+[
+1242,
+"a",
+"Mocktail / alcohol-free"
+],
+[
+1244,
+"k",
+"Mocktail / alcohol-free"
+],
+[
+1246,
+"a",
+"Mocktail / alcohol-free"
+],
+[
+1248,
+"a",
+"Mocktail / alcohol-free"
+],
+[
+1249,
+"a",
+"Vodka drinks"
+],
+[
+1252,
+"a",
+"Red wine"
+],
+[
+1253,
+"k",
+"Juice (orange, apple, fresh)"
+],
+[
+1253,
+"p",
+"Croissants / pastries / cinnamon buns"
+],
+[
+1257,
+"s",
+"Fried potatoes / chips"
+],
+[
+1259,
+"d",
+"Fried fish / whitebait / seafood"
+],
+[
+1260,
+"a",
+"Amaretto sour"
+],
+[
+1260,
+"d",
+"Chunky / triple-cooked chips"
+],
+[
+1260,
+"m",
+"Burger (other)"
+],
+[
+1261,
+"k",
+"Iced tea"
+],
+[
+1261,
+"m",
+"Seafood platter"
+],
+[
+1261,
+"s",
+"Lettuce wraps / Thai bites"
+],
+[
+1262,
+"d",
+"Mash / pomme puree"
+],
+[
+1262,
+"m",
+"French bistro classics (cassoulet, coq au vin)"
+],
+[
+1263,
+"a",
+"Mocktail / alcohol-free"
+],
+[
+1266,
+"m",
+"Ethiopian / African"
+],
+[
+1267,
+"a",
+"Limoncello / amaro / digestif"
+],
+[
+1267,
+"d",
+"Focaccia"
+],
+[
+1268,
+"a",
+"Bloody Mary"
+],
+[
+1271,
+"s",
+"Arancini"
+],
+[
+1274,
+"k",
+"Cordial / squash (elderflower, Ribena)"
+],
+[
+1279,
+"k",
+"Lemonade / limonata"
+],
+[
+1280,
+"m",
+"Noodles (other)"
+],
+[
+1284,
+"k",
+"Italian / craft soda"
+],
+[
+1285,
+"d",
+"Mushrooms"
+],
+[
+1290,
+"a",
+"Cider"
+],
+[
+1290,
+"s",
+"Lettuce wraps / Thai bites"
+],
+[
+1291,
+"a",
+"Mocktail / alcohol-free"
+],
+[
+1291,
+"d",
+"Creamed spinach / greens"
+],
+[
+1293,
+"d",
+"Cheese (other)"
+],
+[
+1294,
+"d",
+"Olives"
+],
+[
+1295,
+"s",
+"Mozzarella sticks / fried cheese"
+],
+[
+1300,
+"m",
+"Beef (other)"
+],
+[
+1300,
+"p",
+"Tiramisu"
+],
+[
+1302,
+"a",
+"Daiquiri"
+],
+[
+1303,
+"d",
+"Garlic bread"
+],
+[
+1306,
+"a",
+"IPA / craft beer"
+]
+]
+}

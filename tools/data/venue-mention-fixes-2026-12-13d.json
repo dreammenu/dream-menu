@@ -1,10 +1,42 @@
 {
- "note": "Corner Shop check (11 Dec 2026, Gordon: the venue has dishes recorded). Row 1067 is Barr cream soda 'from your local Scottish corner shop', any corner shop, not the Finnieston restaurant, so that credit and its quote go. The two chorizo toast answers (rows 345, 623) were filed under Other; row 1005, the same dish, is coded Chorizo, so they move to Chorizo.",
+ "note": "Corner Shop check (11 Dec 2026, Gordon: the venue has dishes recorded). Row 1067 is Barr cream soda 'from your local Scottish corner shop', any corner shop, not the Finnieston restaurant, so that credit and its quote go. The two chorizo toast answers (rows 345, 623) were filed under Other; row 1005, the same dish, is coded Chorizo, so they move to Chorizo. The chorizo toast moves are superseded by venue-mention-fixes-2026-12-13e.json: the food data codes chorizo toast as a starter under Bruschetta / toast (starters have no chorizo code), so the venue link follows it.",
  "ops": [
-  {"row": 1067, "op": "remove", "v": "corner-shop-x", "c": "k", "cat": "Cream soda / root beer", "why": "a generic corner shop, not the venue", "q": "Barr Cream soda from your local Scottish corner shop, you can’t beat it 🤣"},
-  {"row": 345, "op": "move", "v": "corner-shop-x", "c": "s", "to_c": "s", "cat": "Other", "to_cat": "Chorizo", "why": "chorizo toast, coded as Chorizo elsewhere (row 1005)"},
-  {"row": 623, "op": "move", "v": "corner-shop-x", "c": "s", "to_c": "s", "cat": "Other", "to_cat": "Chorizo", "why": "chorizo toast, coded as Chorizo elsewhere (row 1005)"}
+  {
+   "row": 1067,
+   "op": "remove",
+   "v": "corner-shop-x",
+   "c": "k",
+   "cat": "Cream soda / root beer",
+   "why": "a generic corner shop, not the venue",
+   "q": "Barr Cream soda from your local Scottish corner shop, you can’t beat it 🤣"
+  },
+  {
+   "row": 345,
+   "op": "move",
+   "v": "corner-shop-x",
+   "c": "s",
+   "to_c": "s",
+   "cat": "Other",
+   "to_cat": "Chorizo",
+   "why": "chorizo toast, coded as Chorizo elsewhere (row 1005)"
+  },
+  {
+   "row": 623,
+   "op": "move",
+   "v": "corner-shop-x",
+   "c": "s",
+   "to_c": "s",
+   "cat": "Other",
+   "to_cat": "Chorizo",
+   "why": "chorizo toast, coded as Chorizo elsewhere (row 1005)"
+  }
  ],
- "quote_drops": {"corner-shop-x": ["Barr Cream soda from your local"]},
- "set_guests": {"corner-shop-x": 35}
+ "quote_drops": {
+  "corner-shop-x": [
+   "Barr Cream soda from your local"
+  ]
+ },
+ "set_guests": {
+  "corner-shop-x": 35
+ }
 }

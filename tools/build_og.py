@@ -118,6 +118,8 @@ def main():
     D = load('dm-data.js', 'DM')
     meta = D['meta']
     VS = {re.sub(r'-x$', '', v['i']): v for v in D['venues']}
+    # the audited dishes (venue-dishes.js, written by build_venue_pages.py), not the pre-audit hand-made list
+    VD = load('venue-dishes.js', 'DM_VD') if os.path.exists('venue-dishes.js') else {}
 
     jobs = [('og.png', 'Dream Menu', 'Foodies, speaking for themselves',
              'UK food trends from the people who cook, serve and eat out',
@@ -127,7 +129,7 @@ def main():
         v = VS.get(s)
         if not v:
             continue
-        dishes = [x for x in (v.get('d') or []) if len(x) < 40][:2]
+        dishes = [x for x, _n in (VD.get(v['i']) or []) if len(x) < 40][:2]
         jobs.append((f'og/venue/{s}.png', f'Venue · {v["c"] or v["co"]}', v['n'],
                      ('Guests name: ' + ', '.join(dishes)) if dishes else 'What Dream Menu guests order there, and why',
                      'Foodies, speaking for themselves', fn))

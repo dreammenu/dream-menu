@@ -8,8 +8,15 @@
    "course": "Alcoholic drink",
    "level": "Group",
    "l": "Spirits",
-   "move": 8.8,
-   "p": 0.001
+   "move": 7.8,
+   "p": 0.002
+  },
+  {
+   "course": "Alcoholic drink",
+   "level": "Dish",
+   "l": "Lager and beer",
+   "move": 6.7,
+   "p": 0.002
   },
   {
    "course": "Alcoholic drink",
@@ -20,45 +27,45 @@
   },
   {
    "course": "Alcoholic drink",
-   "level": "Dish",
-   "l": "Lager and beer",
-   "move": 6.0,
-   "p": 0.004
-  },
-  {
-   "course": "Alcoholic drink",
    "level": "Group",
    "l": "Beer and cider",
-   "move": 5.4,
-   "p": 0.047
+   "move": 6.2,
+   "p": 0.026
   },
   {
    "course": "Starter",
    "level": "Group",
    "l": "Soup",
    "move": 4.3,
-   "p": 0.025
+   "p": 0.036
   },
   {
    "course": "Starter",
    "level": "Dish",
    "l": "Soup",
    "move": 4.3,
-   "p": 0.025
+   "p": 0.036
   },
   {
    "course": "Dessert",
    "level": "Group",
    "l": "Fruit and meringue",
-   "move": 3.2,
-   "p": 0.046
+   "move": 3.3,
+   "p": 0.033
   },
   {
    "course": "Main",
    "level": "Dish",
    "l": "Kebab and souvlaki",
-   "move": -2.5,
-   "p": 0.022
+   "move": -2.8,
+   "p": 0.005
+  },
+  {
+   "course": "Main",
+   "level": "Group",
+   "l": "Scottish and British classics",
+   "move": -3.1,
+   "p": 0.035
   },
   {
    "course": "Side",
@@ -71,21 +78,21 @@
    "course": "Starter",
    "level": "Group",
    "l": "Chicken",
-   "move": -3.8,
-   "p": 0.016
+   "move": -4.1,
+   "p": 0.009
   },
   {
    "course": "Side",
    "level": "Dish",
    "l": "Chips and fries",
-   "move": -7.2,
-   "p": 0.022
+   "move": -6.3,
+   "p": 0.044
   },
   {
    "course": "Alcoholic drink",
    "level": "Group",
    "l": "Cocktails",
-   "move": -18.2,
+   "move": -18.1,
    "p": 0.0
   }
  ]

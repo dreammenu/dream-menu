@@ -5,17 +5,17 @@
   {
    "id": "dessert",
    "t": "Dessert is the course nobody owns",
-   "s": "49.8% of dream starters name a venue, only 34.5% of desserts. 140 guests dream of sticky toffee pudding; 24.1% say where."
+   "s": "49.8% of dream starters name a venue, only 34.5% of desserts. 139 guests dream of sticky toffee pudding; 24.1% say where."
   },
   {
    "id": "owners",
    "t": "Only one favourite has a clear owner",
-   "s": "Crabshakk Finnieston takes 37% of venue mentions for scallops. Steak is spread over 63 venues; the leader has 10%."
+   "s": "Crabshakk Finnieston takes 38% of venue mentions for scallops. Steak is spread over 63 venues; the leader has 10%."
   },
   {
    "id": "comfort",
    "t": "Comfort food and dream food are different dishes",
-   "s": "Pizza is a guilty pleasure for 8.5% but a dream main for 3.3%. Pasta crosses over: 11.0% dream of it."
+   "s": "Pizza is a guilty pleasure for 8.5% but a dream main for 4.0%. Pasta crosses over: 11.1% dream of it."
   },
   {
    "id": "price",
@@ -45,16 +45,16 @@
  "owners": [
   {
    "l": "Chips and fries",
-   "ans": 264,
+   "ans": 263,
    "tie": 30,
-   "nv": 84,
+   "nv": 81,
    "lead": "McDonald's",
    "lead_c": "",
    "lead_s": 7
   },
   {
    "l": "Steak",
-   "ans": 233,
+   "ans": 232,
    "tie": 48,
    "nv": 63,
    "lead": "Porter & Rye",
@@ -63,7 +63,7 @@
   },
   {
    "l": "Tiramisu",
-   "ans": 154,
+   "ans": 156,
    "tie": 43,
    "nv": 44,
    "lead": "Sugo Pasta",
@@ -72,16 +72,16 @@
   },
   {
    "l": "Pasta",
-   "ans": 141,
+   "ans": 143,
    "tie": 48,
-   "nv": 45,
+   "nv": 51,
    "lead": "Sugo Pasta",
    "lead_c": "Glasgow",
-   "lead_s": 16
+   "lead_s": 18
   },
   {
    "l": "Sticky toffee pudding",
-   "ans": 140,
+   "ans": 139,
    "tie": 24,
    "nv": 28,
    "lead": "Hawksmoor Edinburgh",
@@ -90,43 +90,43 @@
   },
   {
    "l": "Ice cream, gelato and sorbet",
-   "ans": 127,
+   "ans": 137,
    "tie": 46,
-   "nv": 53,
+   "nv": 54,
    "lead": "La Gelatessa",
    "lead_c": "Glasgow",
    "lead_s": 17
   },
   {
    "l": "Green vegetables",
-   "ans": 101,
+   "ans": 102,
    "tie": 32,
-   "nv": 24,
+   "nv": 27,
    "lead": "The Loveable Rogue",
    "lead_c": "Glasgow",
-   "lead_s": 10
+   "lead_s": 9
   },
   {
    "l": "Scallops",
-   "ans": 99,
+   "ans": 98,
    "tie": 54,
-   "nv": 38,
+   "nv": 37,
    "lead": "Crabshakk Finnieston",
    "lead_c": "Glasgow",
-   "lead_s": 37
+   "lead_s": 38
   },
   {
    "l": "Soup",
-   "ans": 85,
+   "ans": 98,
    "tie": 37,
-   "nv": 32,
+   "nv": 35,
    "lead": "Maison by Glaschu",
    "lead_c": "Glasgow",
-   "lead_s": 6
+   "lead_s": 5
   },
   {
    "l": "Cheesecake",
-   "ans": 81,
+   "ans": 83,
    "tie": 29,
    "nv": 22,
    "lead": "Cheese Box Glasgow",
@@ -135,18 +135,18 @@
   },
   {
    "l": "Prawns and langoustines",
-   "ans": 80,
+   "ans": 77,
    "tie": 47,
-   "nv": 34,
+   "nv": 35,
    "lead": "GaGa kitchen + bar",
    "lead_c": "Glasgow",
-   "lead_s": 6
+   "lead_s": 5
   },
   {
    "l": "Noodles and ramen",
-   "ans": 74,
+   "ans": 72,
    "tie": 58,
-   "nv": 31,
+   "nv": 29,
    "lead": "Ramen Dayo",
    "lead_c": "Glasgow",
    "lead_s": 15

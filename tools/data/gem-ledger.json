@@ -1,5 +1,5 @@
 {
-"note": "Checked hidden-gem ledger (13 Dec 2026): one record per sheet row (MENU RESPONSES, 9a next stop / 9b hidden gem) and place it names. venue = site venue id, or NEW:<name> for a place not on the map. Duplicate submissions (rows 70, 971) left out.",
+"note": "Checked hidden-gem ledger (13 Dec 2026): one record per sheet row (MENU RESPONSES, 9a next stop / 9b hidden gem) and place it names. venue = site venue id, or NEW:<name> for a place not on the map. Duplicate submissions (rows 70, 971) left out. Row 1018: \"Medium rare.\" describes the Mini Grill steak, so Medium Rare (Ayr) is not credited (11 Dec 2026).",
 "records": [
 {
 "row": 2,
@@ -9104,14 +9104,6 @@
 "source": "queue",
 "hidden_gem": "",
 "next_stop": "White feather on canongate superb last year "
-},
-{
-"row": 1018,
-"venue": "medium-rare-ayr",
-"new_place": null,
-"source": "queue",
-"hidden_gem": "",
-"next_stop": "Mini grill is always a great shout . Medium rare ."
 },
 {
 "row": 1018,

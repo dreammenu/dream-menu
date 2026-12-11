@@ -1,0 +1,45 @@
+{
+ "note": "Venue credits given a code from their own course (11 Dec 2026, tools/fix_coding_2026_12_14c.py).",
+ "ops": [
+  {
+   "row": 181,
+   "op": "move",
+   "v": "teglia-pizza-x",
+   "c": "p",
+   "to_c": "p",
+   "cat": "Pizza (other)",
+   "to_cat": "Savoury instead of dessert",
+   "why": "porchetta pizza in place of dessert"
+  },
+  {
+   "row": 448,
+   "op": "move",
+   "v": "lodge-on-loch-lomond-x",
+   "c": "d",
+   "to_c": "d",
+   "cat": "Beetroot / root veg",
+   "to_cat": "Carrots / roasted veg",
+   "why": "roast beetroot and butternut squash side"
+  },
+  {
+   "row": 1149,
+   "op": "move",
+   "v": "caley-bar-edinburgh",
+   "c": "a",
+   "to_c": "a",
+   "cat": "Ceviche / crudo / raw fish",
+   "to_cat": "Other",
+   "why": "named for ceviche, a food, in the drink answer"
+  },
+  {
+   "row": 1288,
+   "op": "move",
+   "v": "the-freemasons-at-wiswell",
+   "c": "s",
+   "to_c": "s",
+   "cat": "Steak pie / pies",
+   "to_cat": "Beef (other)",
+   "why": "ox cheek brioche pie; no pie code on the starter list"
+  }
+ ]
+}

@@ -1,0 +1,2735 @@
+{
+ "note": "Coding consistency audit (11 Dec 2026): venue dish links moved to the code the checked food and drink data and venue ledger now give each answer (tools/fix_coding_2026_12_14.py). Course and mention counts are unchanged.",
+ "ops": [
+  {
+   "row": 3,
+   "op": "move",
+   "v": "el-jefes-x",
+   "c": "s",
+   "to_c": "s",
+   "cat": "Sunday roast / roast dinner",
+   "to_cat": "Other",
+   "why": "coding consistency audit (11 Dec 2026)"
+  },
+  {
+   "row": 10,
+   "op": "move",
+   "v": "la-bodega-x",
+   "c": "k",
+   "to_c": "k",
+   "cat": "Milkshake",
+   "to_cat": "Iced coffee / iced latte",
+   "why": "coding consistency audit (11 Dec 2026)"
+  },
+  {
+   "row": 18,
+   "op": "move",
+   "v": "thundercat-pub-diner-x",
+   "c": "d",
+   "to_c": "d",
+   "cat": "Pulled pork / BBQ ribs",
+   "to_cat": "Meat on the side (steak, venison, bone marrow)",
+   "why": "coding consistency audit (11 Dec 2026)"
+  },
+  {
+   "row": 20,
+   "op": "move",
+   "v": "sugo-pasta-x",
+   "c": "m",
+   "to_c": "m",
+   "cat": "Vegetarian / vegan main",
+   "to_cat": "Pasta (other)",
+   "why": "coding consistency audit (11 Dec 2026)"
+  },
+  {
+   "row": 22,
+   "op": "move",
+   "v": "joia-italian-restaurant-and-bar-x",
+   "c": "s",
+   "to_c": "s",
+   "cat": "Fried lasagne / lasagne fritta",
+   "to_cat": "Fried Italian bites (suppli, fritti)",
+   "why": "coding consistency audit (11 Dec 2026)"
+  },
+  {
+   "row": 30,
+   "op": "move",
+   "v": "the-last-bookstore-x",
+   "c": "s",
+   "to_c": "s",
+   "cat": "Vegetable fritters / korokke",
+   "to_cat": "Vegetable starters (other)",
+   "why": "coding consistency audit (11 Dec 2026)"
+  },
+  {
+   "row": 33,
+   "op": "move",
+   "v": "the-pizzaioli-ayr-x",
+   "c": "s",
+   "to_c": "s",
+   "cat": "Pasta starter (cacio e pepe, small pasta)",
+   "to_cat": "Fried Italian bites (suppli, fritti)",
+   "why": "coding consistency audit (11 Dec 2026)"
+  },
+  {
+   "row": 35,
+   "op": "move",
+   "v": "gloriosa-x",
+   "c": "m",
+   "to_c": "m",
+   "cat": "Focaccia",
+   "to_cat": "Other",
+   "why": "coding consistency audit (11 Dec 2026)"
+  },
+  {
+   "row": 36,
+   "op": "move",
+   "v": "toast-tea-x",
+   "c": "d",
+   "to_c": "d",
+   "cat": "Chicken tenders / popcorn chicken",
+   "to_cat": "Korean / Japanese small dishes",
+   "why": "coding consistency audit (11 Dec 2026)"
+  },
+  {
+   "row": 37,
+   "op": "move",
+   "v": "banca-di-roma-x",
+   "c": "d",
+   "to_c": "d",
+   "cat": "Truffle fries",
+   "to_cat": "Mash / pomme puree",
+   "why": "coding consistency audit (11 Dec 2026)"
+  },
+  {
+   "row": 37,
+   "op": "move",
+   "v": "the-spiritualist-glasgow-x",
+   "c": "k",
+   "to_c": "k",
+   "cat": "Orange soda (Fanta, Orangina, Tango)",
+   "to_cat": "Cocktail (other / named house cocktail)",
+   "why": "coding consistency audit (11 Dec 2026)"
+  },
+  {
+   "row": 38,
+   "op": "move",
+   "v": "loco-s-burgers-x",
+   "c": "m",
+   "to_c": "m",
+   "cat": "Pulled pork / BBQ ribs",
+   "to_cat": "Smash burger",
+   "why": "coding consistency audit (11 Dec 2026)"
+  },
+  {
+   "row": 40,
+   "op": "move",
+   "v": "maki-ramen-x",
+   "c": "s",
+   "to_c": "s",
+   "cat": "Sushi",
+   "to_cat": "Squid / calamari / octopus",
+   "why": "coding consistency audit (11 Dec 2026)"
+  },
+  {
+   "row": 40,
+   "op": "move",
+   "v": "ka-pao-x",
+   "c": "m",
+   "to_c": "m",
+   "cat": "Corn ribs / elote",
+   "to_cat": "Tapas / small plates",
+   "why": "coding consistency audit (11 Dec 2026)"
+  },
+  {
+   "row": 44,
+   "op": "move",
+   "v": "nando-s-glasgow-west-end-x",
+   "c": "m",
+   "to_c": "m",
+   "cat": "Peri peri / grilled chicken",
+   "to_cat": "Burger (other)",
+   "why": "coding consistency audit (11 Dec 2026)"
+  },
+  {
+   "row": 47,
+   "op": "move",
+   "v": "the-cotton-house-x",
+   "c": "s",
+   "to_c": "s",
+   "cat": "Pork belly / pork bites",
+   "to_cat": "Spring rolls / summer rolls",
+   "why": "coding consistency audit (11 Dec 2026)"
+  },
+  {
+   "row": 55,
+   "op": "move",
+   "v": "turkiye-efes-restaurant-x",
+   "c": "m",
+   "to_c": "m",
+   "cat": "Peri peri / grilled chicken",
+   "to_cat": "Kebab / souvlaki / gyros",
+   "why": "coding consistency audit (11 Dec 2026)"
+  },
+  {
+   "row": 57,
+   "op": "move",
+   "v": "ka-pao-x",
+   "c": "m",
+   "to_c": "m",
+   "cat": "Mushrooms",
+   "to_cat": "Vegetarian / vegan main",
+   "why": "coding consistency audit (11 Dec 2026)"
+  },
+  {
+   "row": 57,
+   "op": "move",
+   "v": "sylvan-x",
+   "c": "d",
+   "to_c": "d",
+   "cat": "Other",
+   "to_cat": "Greek / tomato salad",
+   "why": "coding consistency audit (11 Dec 2026)"
+  },
+  {
+   "row": 60,
+   "op": "move",
+   "v": "kongz-x",
+   "c": "m",
+   "to_c": "m",
+   "cat": "Nachos / loaded fries",
+   "to_cat": "Burger (other)",
+   "why": "coding consistency audit (11 Dec 2026)"
+  },
+  {
+   "row": 65,
+   "op": "move",
+   "v": "meat-joint-scottish-steakhouse-x",
+   "c": "s",
+   "to_c": "s",
+   "cat": "Haggis, neeps and tatties",
+   "to_cat": "Haggis bon bons / haggis",
+   "why": "coding consistency audit (11 Dec 2026)"
+  },
+  {
+   "row": 77,
+   "op": "move",
+   "v": "ramen-dayo-x",
+   "c": "d",
+   "to_c": "d",
+   "cat": "Other",
+   "to_cat": "Croquettes / croquetas",
+   "why": "coding consistency audit (11 Dec 2026)"
+  },
+  {
+   "row": 80,
+   "op": "move",
+   "v": "bantawala-by-masala-twist-x",
+   "c": "s",
+   "to_c": "s",
+   "cat": "Other",
+   "to_cat": "Chaat / Indian street food",
+   "why": "coding consistency audit (11 Dec 2026)"
+  },
+  {
+   "row": 85,
+   "op": "move",
+   "v": "noodles-and-dumplings-x",
+   "c": "m",
+   "to_c": "m",
+   "cat": "Short rib / braised beef",
+   "to_cat": "Noodles (other)",
+   "why": "coding consistency audit (11 Dec 2026)"
+  },
+  {
+   "row": 85,
+   "op": "move",
+   "v": "malaga-tapas-bearsden-x",
+   "c": "d",
+   "to_c": "d",
+   "cat": "Tapas / small plates",
+   "to_cat": "Other",
+   "why": "coding consistency audit (11 Dec 2026)"
+  },
+  {
+   "row": 86,
+   "op": "move",
+   "v": "la-vita-spuntini-city-centre-x",
+   "c": "d",
+   "to_c": "d",
+   "cat": "Bruschetta / toast",
+   "to_cat": "Sourdough / bread and butter",
+   "why": "coding consistency audit (11 Dec 2026)"
+  },
+  {
+   "row": 95,
+   "op": "move",
+   "v": "yummy-roast-glasgow-x",
+   "c": "m",
+   "to_c": "m",
+   "cat": "Sunday roast / roast dinner",
+   "to_cat": "Chinese dishes (other)",
+   "why": "coding consistency audit (11 Dec 2026)"
+  },
+  {
+   "row": 98,
+   "op": "move",
+   "v": "sarang-korean-cafe-x",
+   "c": "s",
+   "to_c": "s",
+   "cat": "Other",
+   "to_cat": "Sushi",
+   "why": "coding consistency audit (11 Dec 2026)"
+  },
+  {
+   "row": 98,
+   "op": "move",
+   "v": "rishi-s-indian-aroma-x",
+   "c": "d",
+   "to_c": "d",
+   "cat": "Curry (other)",
+   "to_cat": "Other",
+   "why": "coding consistency audit (11 Dec 2026)"
+  },
+  {
+   "row": 103,
+   "op": "move",
+   "v": "ora-thai-glasgow",
+   "c": "m",
+   "to_c": "m",
+   "cat": "Chinese dishes (other)",
+   "to_cat": "Thai dishes (other)",
+   "why": "coding consistency audit (11 Dec 2026)"
+  },
+  {
+   "row": 110,
+   "op": "move",
+   "v": "chaakoo-bombay-cafe-x",
+   "c": "s",
+   "to_c": "s",
+   "cat": "Tapas / small plates",
+   "to_cat": "Chaat / Indian street food",
+   "why": "coding consistency audit (11 Dec 2026)"
+  },
+  {
+   "row": 110,
+   "op": "move",
+   "v": "the-brunch-club-x",
+   "c": "m",
+   "to_c": "m",
+   "cat": "Peri peri / grilled chicken",
+   "to_cat": "Sandwich / toastie",
+   "why": "coding consistency audit (11 Dec 2026)"
+  },
+  {
+   "row": 117,
+   "op": "move",
+   "v": "el-santo-bar-and-restaurant-x",
+   "c": "s",
+   "to_c": "s",
+   "cat": "Vegetable fritters / korokke",
+   "to_cat": "Empanadas",
+   "why": "coding consistency audit (11 Dec 2026)"
+  },
+  {
+   "row": 118,
+   "op": "move",
+   "v": "maison-by-glaschu-x",
+   "c": "m",
+   "to_c": "m",
+   "cat": "Duck",
+   "to_cat": "Lasagne",
+   "why": "coding consistency audit (11 Dec 2026)"
+  },
+  {
+   "row": 118,
+   "op": "move",
+   "v": "eight-coffee-co-x",
+   "c": "p",
+   "to_c": "p",
+   "cat": "Coffee (other)",
+   "to_cat": "Drink instead of dessert",
+   "why": "coding consistency audit (11 Dec 2026)"
+  },
+  {
+   "row": 120,
+   "op": "move",
+   "v": "sugo-pasta-x",
+   "c": "m",
+   "to_c": "m",
+   "cat": "Pizza (other)",
+   "to_cat": "Pasta (other)",
+   "why": "coding consistency audit (11 Dec 2026)"
+  },
+  {
+   "row": 138,
+   "op": "move",
+   "v": "delhi-darbar-x",
+   "c": "m",
+   "to_c": "m",
+   "cat": "Chicken tikka masala",
+   "to_cat": "Curry (other)",
+   "why": "coding consistency audit (11 Dec 2026)"
+  },
+  {
+   "row": 153,
+   "op": "move",
+   "v": "la-piola-italian-leeds-x",
+   "c": "s",
+   "to_c": "s",
+   "cat": "Mozzarella sticks / fried cheese",
+   "to_cat": "Bruschetta / toast",
+   "why": "coding consistency audit (11 Dec 2026)"
+  },
+  {
+   "row": 156,
+   "op": "move",
+   "v": "anxious-pete-s-x",
+   "c": "m",
+   "to_c": "m",
+   "cat": "Fried chicken",
+   "to_cat": "Pizza (other)",
+   "why": "coding consistency audit (11 Dec 2026)"
+  },
+  {
+   "row": 161,
+   "op": "move",
+   "v": "panang-x",
+   "c": "m",
+   "to_c": "m",
+   "cat": "Pad thai",
+   "to_cat": "Thai curry (green, red, massaman)",
+   "why": "coding consistency audit (11 Dec 2026)"
+  },
+  {
+   "row": 186,
+   "op": "move",
+   "v": "kawaneko-katsu-coffee-edinburgh",
+   "c": "m",
+   "to_c": "m",
+   "cat": "Pork chop / pork tomahawk",
+   "to_cat": "Katsu curry",
+   "why": "coding consistency audit (11 Dec 2026)"
+  },
+  {
+   "row": 191,
+   "op": "move",
+   "v": "maki-ramen-x",
+   "c": "d",
+   "to_c": "d",
+   "cat": "Chicken tenders / popcorn chicken",
+   "to_cat": "Korean / Japanese small dishes",
+   "why": "coding consistency audit (11 Dec 2026)"
+  },
+  {
+   "row": 193,
+   "op": "move",
+   "v": "old-pal-bar-and-kitchen-x",
+   "c": "m",
+   "to_c": "m",
+   "cat": "Short rib / braised beef",
+   "to_cat": "Sunday roast / roast dinner",
+   "why": "coding consistency audit (11 Dec 2026)"
+  },
+  {
+   "row": 194,
+   "op": "move",
+   "v": "el-perro-negro-woodlands-x",
+   "c": "m",
+   "to_c": "m",
+   "cat": "Burger (other)",
+   "to_cat": "Sandwich / toastie",
+   "why": "coding consistency audit (11 Dec 2026)"
+  },
+  {
+   "row": 200,
+   "op": "move",
+   "v": "la-lanterna-x",
+   "c": "p",
+   "to_c": "p",
+   "cat": "Cocktail (other / named house cocktail)",
+   "to_cat": "Drink instead of dessert",
+   "why": "coding consistency audit (11 Dec 2026)"
+  },
+  {
+   "row": 222,
+   "op": "move",
+   "v": "fin-grape-x",
+   "c": "s",
+   "to_c": "s",
+   "cat": "Fish cakes / fish fritters",
+   "to_cat": "Fish (other)",
+   "why": "coding consistency audit (11 Dec 2026)"
+  },
+  {
+   "row": 222,
+   "op": "move",
+   "v": "dogstar-x",
+   "c": "m",
+   "to_c": "m",
+   "cat": "Sunday roast / roast dinner",
+   "to_cat": "Game birds (pigeon, grouse, pheasant)",
+   "why": "coding consistency audit (11 Dec 2026)"
+  },
+  {
+   "row": 222,
+   "op": "move",
+   "v": "sabzi-edinburgh",
+   "c": "d",
+   "to_c": "d",
+   "cat": "Chaat / Indian street food",
+   "to_cat": "Chaat",
+   "why": "coding consistency audit (11 Dec 2026)"
+  },
+  {
+   "row": 223,
+   "op": "move",
+   "v": "noto-x",
+   "c": "s",
+   "to_c": "s",
+   "cat": "Ceviche / crudo / raw fish",
+   "to_cat": "Sushi",
+   "why": "coding consistency audit (11 Dec 2026)"
+  },
+  {
+   "row": 223,
+   "op": "move",
+   "v": "restaurant-les-armures-x",
+   "c": "m",
+   "to_c": "m",
+   "cat": "Pork belly",
+   "to_cat": "Pork (other)",
+   "why": "coding consistency audit (11 Dec 2026)"
+  },
+  {
+   "row": 232,
+   "op": "move",
+   "v": "the-gilded-saloon-x",
+   "c": "s",
+   "to_c": "s",
+   "cat": "Pork belly / pork bites",
+   "to_cat": "Chicken satay / skewers",
+   "why": "coding consistency audit (11 Dec 2026)"
+  },
+  {
+   "row": 233,
+   "op": "move",
+   "v": "fin-grape-x",
+   "c": "s",
+   "to_c": "s",
+   "cat": "Fish cakes / fish fritters",
+   "to_cat": "Fish (other)",
+   "why": "coding consistency audit (11 Dec 2026)"
+  },
+  {
+   "row": 233,
+   "op": "move",
+   "v": "the-palmerston-x",
+   "c": "m",
+   "to_c": "m",
+   "cat": "Sunday roast / roast dinner",
+   "to_cat": "Roast chicken",
+   "why": "coding consistency audit (11 Dec 2026)"
+  },
+  {
+   "row": 235,
+   "op": "move",
+   "v": "the-balmoral-x",
+   "c": "m",
+   "to_c": "m",
+   "cat": "Chicken parmigiana / schnitzel",
+   "to_cat": "Chicken (other)",
+   "why": "coding consistency audit (11 Dec 2026)"
+  },
+  {
+   "row": 237,
+   "op": "move",
+   "v": "franc-canterbury",
+   "c": "s",
+   "to_c": "s",
+   "cat": "Beetroot / root veg",
+   "to_cat": "Lentil / pea / veg soup",
+   "why": "coding consistency audit (11 Dec 2026)"
+  },
+  {
+   "row": 244,
+   "op": "move",
+   "v": "grosso-x",
+   "c": "m",
+   "to_c": "m",
+   "cat": "Fried chicken",
+   "to_cat": "Pasta (other)",
+   "why": "coding consistency audit (11 Dec 2026)"
+  },
+  {
+   "row": 244,
+   "op": "move",
+   "v": "rebecca-glasgow",
+   "c": "p",
+   "to_c": "p",
+   "cat": "Victoria sponge / sponge cake",
+   "to_cat": "Tart (other)",
+   "why": "coding consistency audit (11 Dec 2026)"
+  },
+  {
+   "row": 247,
+   "op": "move",
+   "v": "chawp-pet-noi-thai-street-food-x",
+   "c": "m",
+   "to_c": "m",
+   "cat": "Chicken satay / skewers",
+   "to_cat": "Thai dishes (other)",
+   "why": "coding consistency audit (11 Dec 2026)"
+  },
+  {
+   "row": 248,
+   "op": "move",
+   "v": "santa-lucia-merchant-city-glasgow-x",
+   "c": "s",
+   "to_c": "s",
+   "cat": "Other",
+   "to_cat": "Burrata / stracciatella",
+   "why": "coding consistency audit (11 Dec 2026)"
+  },
+  {
+   "row": 251,
+   "op": "move",
+   "v": "ka-pao-x",
+   "c": "m",
+   "to_c": "m",
+   "cat": "Korean / sticky fried chicken",
+   "to_cat": "Fried chicken",
+   "why": "coding consistency audit (11 Dec 2026)"
+  },
+  {
+   "row": 252,
+   "op": "move",
+   "v": "gleneagles-townhouse-x",
+   "c": "s",
+   "to_c": "s",
+   "cat": "Ceviche / crudo / raw fish",
+   "to_cat": "Steak tartare / carpaccio",
+   "why": "coding consistency audit (11 Dec 2026)"
+  },
+  {
+   "row": 255,
+   "op": "move",
+   "v": "kurdish-street-food-x",
+   "c": "m",
+   "to_c": "m",
+   "cat": "Tagine / Middle Eastern",
+   "to_cat": "Kebab / souvlaki / gyros",
+   "why": "coding consistency audit (11 Dec 2026)"
+  },
+  {
+   "row": 258,
+   "op": "move",
+   "v": "mr-chef-uddingston",
+   "c": "m",
+   "to_c": "m",
+   "cat": "Chicken tikka masala",
+   "to_cat": "Curry (other)",
+   "why": "coding consistency audit (11 Dec 2026)"
+  },
+  {
+   "row": 264,
+   "op": "move",
+   "v": "pad-taye-hamilton-x",
+   "c": "m",
+   "to_c": "m",
+   "cat": "Pho / Vietnamese",
+   "to_cat": "Thai dishes (other)",
+   "why": "coding consistency audit (11 Dec 2026)"
+  },
+  {
+   "row": 265,
+   "op": "move",
+   "v": "roya-x",
+   "c": "s",
+   "to_c": "s",
+   "cat": "Hummus / dips",
+   "to_cat": "Hummus / dips / falafel",
+   "why": "coding consistency audit (11 Dec 2026)"
+  },
+  {
+   "row": 272,
+   "op": "move",
+   "v": "the-loveable-rogue-x",
+   "c": "d",
+   "to_c": "d",
+   "cat": "Goat's cheese",
+   "to_cat": "Cheese (other)",
+   "why": "coding consistency audit (11 Dec 2026)"
+  },
+  {
+   "row": 272,
+   "op": "move",
+   "v": "salandini-s-x",
+   "c": "d",
+   "to_c": "d",
+   "cat": "Ravioli / filled pasta",
+   "to_cat": "Pasta",
+   "why": "coding consistency audit (11 Dec 2026)"
+  },
+  {
+   "row": 273,
+   "op": "move",
+   "v": "dumplings-of-china-edinburgh",
+   "c": "s",
+   "to_c": "s",
+   "cat": "Pork belly / pork bites",
+   "to_cat": "Dumplings / gyoza / dim sum",
+   "why": "coding consistency audit (11 Dec 2026)"
+  },
+  {
+   "row": 278,
+   "op": "move",
+   "v": "ka-pao-x",
+   "c": "d",
+   "to_c": "d",
+   "cat": "Oysters",
+   "to_cat": "Mushrooms",
+   "why": "coding consistency audit (11 Dec 2026)"
+  },
+  {
+   "row": 280,
+   "op": "move",
+   "v": "sebb-s-x",
+   "c": "s",
+   "to_c": "s",
+   "cat": "Other",
+   "to_cat": "Pork belly / pork bites",
+   "why": "coding consistency audit (11 Dec 2026)"
+  },
+  {
+   "row": 286,
+   "op": "move",
+   "v": "mr-pretzels-glasgow",
+   "c": "p",
+   "to_c": "p",
+   "cat": "Chocolate (other)",
+   "to_cat": "Croissants / pastries / cinnamon buns",
+   "why": "coding consistency audit (11 Dec 2026)"
+  },
+  {
+   "row": 289,
+   "op": "move",
+   "v": "mirin-edinburgh",
+   "c": "m",
+   "to_c": "m",
+   "cat": "Pork belly",
+   "to_cat": "Noodles (other)",
+   "why": "coding consistency audit (11 Dec 2026)"
+  },
+  {
+   "row": 301,
+   "op": "move",
+   "v": "crabshakk-botanics-x",
+   "c": "m",
+   "to_c": "m",
+   "cat": "Squid / calamari / octopus",
+   "to_cat": "Fish (other)",
+   "why": "coding consistency audit (11 Dec 2026)"
+  },
+  {
+   "row": 341,
+   "op": "move",
+   "v": "sylvan-x",
+   "c": "s",
+   "to_c": "s",
+   "cat": "Other",
+   "to_cat": "Vegetable starters (other)",
+   "why": "coding consistency audit (11 Dec 2026)"
+  },
+  {
+   "row": 345,
+   "op": "move",
+   "v": "corner-shop-x",
+   "c": "s",
+   "to_c": "s",
+   "cat": "Chorizo",
+   "to_cat": "Bruschetta / toast",
+   "why": "coding consistency audit (11 Dec 2026)"
+  },
+  {
+   "row": 359,
+   "op": "move",
+   "v": "joelato-x",
+   "c": "p",
+   "to_c": "p",
+   "cat": "Caramel / toffee dessert",
+   "to_cat": "Ice cream (other)",
+   "why": "coding consistency audit (11 Dec 2026)"
+  },
+  {
+   "row": 368,
+   "op": "move",
+   "v": "sylvan-x",
+   "c": "s",
+   "to_c": "s",
+   "cat": "Other",
+   "to_cat": "Vegetable starters (other)",
+   "why": "coding consistency audit (11 Dec 2026)"
+  },
+  {
+   "row": 370,
+   "op": "move",
+   "v": "dumpling-monkey-x",
+   "c": "s",
+   "to_c": "s",
+   "cat": "Pork belly / pork bites",
+   "to_cat": "Dumplings / gyoza / dim sum",
+   "why": "coding consistency audit (11 Dec 2026)"
+  },
+  {
+   "row": 370,
+   "op": "move",
+   "v": "gulistan-indian-glasgow",
+   "c": "m",
+   "to_c": "m",
+   "cat": "Chicken tikka masala",
+   "to_cat": "Curry (other)",
+   "why": "coding consistency audit (11 Dec 2026)"
+  },
+  {
+   "row": 377,
+   "op": "move",
+   "v": "katsu-gb",
+   "c": "s",
+   "to_c": "s",
+   "cat": "Katsu curry",
+   "to_cat": "Other",
+   "why": "coding consistency audit (11 Dec 2026)"
+  },
+  {
+   "row": 403,
+   "op": "move",
+   "v": "dishoom-x",
+   "c": "s",
+   "to_c": "s",
+   "cat": "Breakfast / brunch",
+   "to_cat": "Pork belly / pork bites",
+   "why": "coding consistency audit (11 Dec 2026)"
+  },
+  {
+   "row": 418,
+   "op": "move",
+   "v": "west-side-tavern-x",
+   "c": "d",
+   "to_c": "d",
+   "cat": "Truffle fries",
+   "to_cat": "Crispy / smashed potatoes",
+   "why": "coding consistency audit (11 Dec 2026)"
+  },
+  {
+   "row": 420,
+   "op": "move",
+   "v": "big-counter-x",
+   "c": "m",
+   "to_c": "m",
+   "cat": "Steak (unspecified cut)",
+   "to_cat": "Chateaubriand / cote de boeuf / T-bone",
+   "why": "coding consistency audit (11 Dec 2026)"
+  },
+  {
+   "row": 432,
+   "op": "move",
+   "v": "caravan-of-dreams-new-york",
+   "c": "s",
+   "to_c": "s",
+   "cat": "Sourdough / bread and butter",
+   "to_cat": "Other",
+   "why": "coding consistency audit (11 Dec 2026)"
+  },
+  {
+   "row": 432,
+   "op": "move",
+   "v": "west-side-tavern-x",
+   "c": "d",
+   "to_c": "d",
+   "cat": "Truffle fries",
+   "to_cat": "Crispy / smashed potatoes",
+   "why": "coding consistency audit (11 Dec 2026)"
+  },
+  {
+   "row": 433,
+   "op": "move",
+   "v": "hanoi-bike-shop-glasgow",
+   "c": "s",
+   "to_c": "s",
+   "cat": "Other",
+   "to_cat": "Beef (other)",
+   "why": "coding consistency audit (11 Dec 2026)"
+  },
+  {
+   "row": 443,
+   "op": "move",
+   "v": "razzo-x",
+   "c": "d",
+   "to_c": "d",
+   "cat": "Pepperoni / diavola pizza",
+   "to_cat": "Pizza (as a side)",
+   "why": "coding consistency audit (11 Dec 2026)"
+  },
+  {
+   "row": 443,
+   "op": "move",
+   "v": "paesano-pizza-west-end-x",
+   "c": "d",
+   "to_c": "d",
+   "cat": "Pizza (other)",
+   "to_cat": "Pizza (as a side)",
+   "why": "coding consistency audit (11 Dec 2026)"
+  },
+  {
+   "row": 472,
+   "op": "move",
+   "v": "ecco-st-moritz-x",
+   "c": "d",
+   "to_c": "d",
+   "cat": "Caviar",
+   "to_cat": "Other",
+   "why": "coding consistency audit (11 Dec 2026)"
+  },
+  {
+   "row": 474,
+   "op": "move",
+   "v": "sid-s-spice-x",
+   "c": "m",
+   "to_c": "m",
+   "cat": "Chicken tikka masala",
+   "to_cat": "Curry (other)",
+   "why": "coding consistency audit (11 Dec 2026)"
+  },
+  {
+   "row": 482,
+   "op": "move",
+   "v": "ramen-dayo-x",
+   "c": "m",
+   "to_c": "m",
+   "cat": "Katsu curry",
+   "to_cat": "Donburi / teriyaki / Japanese",
+   "why": "coding consistency audit (11 Dec 2026)"
+  },
+  {
+   "row": 484,
+   "op": "move",
+   "v": "kultura-aberdeen",
+   "c": "s",
+   "to_c": "s",
+   "cat": "Pork belly / pork bites",
+   "to_cat": "Chicken satay / skewers",
+   "why": "coding consistency audit (11 Dec 2026)"
+  },
+  {
+   "row": 484,
+   "op": "move",
+   "v": "the-macallan-estate-x",
+   "c": "m",
+   "to_c": "m",
+   "cat": "Beef (other)",
+   "to_cat": "Fillet steak",
+   "why": "coding consistency audit (11 Dec 2026)"
+  },
+  {
+   "row": 484,
+   "op": "move",
+   "v": "candy-s-dream-cake-aberdeen",
+   "c": "p",
+   "to_c": "p",
+   "cat": "Other",
+   "to_cat": "Bingsu / Asian desserts",
+   "why": "coding consistency audit (11 Dec 2026)"
+  },
+  {
+   "row": 492,
+   "op": "move",
+   "v": "porter-rye-x",
+   "c": "d",
+   "to_c": "d",
+   "cat": "Other",
+   "to_cat": "Loaded / dirty fries",
+   "why": "coding consistency audit (11 Dec 2026)"
+  },
+  {
+   "row": 497,
+   "op": "move",
+   "v": "momo-hub-mother-nepal-x",
+   "c": "d",
+   "to_c": "d",
+   "cat": "Onion rings",
+   "to_cat": "Other",
+   "why": "coding consistency audit (11 Dec 2026)"
+  },
+  {
+   "row": 498,
+   "op": "move",
+   "v": "ballymaloe-house-hotel-an-slh-hotel-x",
+   "c": "p",
+   "to_c": "p",
+   "cat": "Other",
+   "to_cat": "Croissants / pastries / cinnamon buns",
+   "why": "coding consistency audit (11 Dec 2026)"
+  },
+  {
+   "row": 503,
+   "op": "move",
+   "v": "kiln-london",
+   "c": "m",
+   "to_c": "m",
+   "cat": "Crab",
+   "to_cat": "Noodles (other)",
+   "why": "coding consistency audit (11 Dec 2026)"
+  },
+  {
+   "row": 518,
+   "op": "move",
+   "v": "wild-ginger-aberdeen",
+   "c": "s",
+   "to_c": "s",
+   "cat": "Tenderstem / broccoli",
+   "to_cat": "Vegetable starters (other)",
+   "why": "coding consistency audit (11 Dec 2026)"
+  },
+  {
+   "row": 519,
+   "op": "move",
+   "v": "nok-s-kitchen-on-stockbridge-x",
+   "c": "s",
+   "to_c": "s",
+   "cat": "Charcuterie / antipasti board",
+   "to_cat": "Tapas / small plates selection",
+   "why": "coding consistency audit (11 Dec 2026)"
+  },
+  {
+   "row": 519,
+   "op": "move",
+   "v": "sabzi-edinburgh",
+   "c": "d",
+   "to_c": "d",
+   "cat": "Chaat / Indian street food",
+   "to_cat": "Chaat",
+   "why": "coding consistency audit (11 Dec 2026)"
+  },
+  {
+   "row": 520,
+   "op": "move",
+   "v": "ardfern-x",
+   "c": "d",
+   "to_c": "d",
+   "cat": "Potatoes (other)",
+   "to_cat": "Hash brown / rosti",
+   "why": "coding consistency audit (11 Dec 2026)"
+  },
+  {
+   "row": 522,
+   "op": "move",
+   "v": "kenji-shushi-edinburgh",
+   "c": "s",
+   "to_c": "s",
+   "cat": "Ceviche / crudo / raw fish",
+   "to_cat": "Sushi",
+   "why": "coding consistency audit (11 Dec 2026)"
+  },
+  {
+   "row": 529,
+   "op": "move",
+   "v": "ondine-oyster-grill-edinburgh",
+   "c": "s",
+   "to_c": "s",
+   "cat": "Soup (other)",
+   "to_cat": "Seafood soup / chowder / bisque",
+   "why": "coding consistency audit (11 Dec 2026)"
+  },
+  {
+   "row": 531,
+   "op": "move",
+   "v": "bistro-eleven-fifty-five-glasgow",
+   "c": "m",
+   "to_c": "m",
+   "cat": "Steak tartare / carpaccio",
+   "to_cat": "Beef (other)",
+   "why": "coding consistency audit (11 Dec 2026)"
+  },
+  {
+   "row": 531,
+   "op": "move",
+   "v": "ox-and-finch-x",
+   "c": "m",
+   "to_c": "m",
+   "cat": "Steak tartare / carpaccio",
+   "to_cat": "Beef (other)",
+   "why": "coding consistency audit (11 Dec 2026)"
+  },
+  {
+   "row": 531,
+   "op": "move",
+   "v": "gloriosa-x",
+   "c": "m",
+   "to_c": "m",
+   "cat": "Focaccia",
+   "to_cat": "Other",
+   "why": "coding consistency audit (11 Dec 2026)"
+  },
+  {
+   "row": 543,
+   "op": "move",
+   "v": "brett-x",
+   "c": "m",
+   "to_c": "m",
+   "cat": "Vegetarian / vegan main",
+   "to_cat": "Pasta (other)",
+   "why": "coding consistency audit (11 Dec 2026)"
+  },
+  {
+   "row": 544,
+   "op": "move",
+   "v": "london-trullo-london",
+   "c": "d",
+   "to_c": "d",
+   "cat": "Pasta (other)",
+   "to_cat": "Pasta",
+   "why": "coding consistency audit (11 Dec 2026)"
+  },
+  {
+   "row": 553,
+   "op": "move",
+   "v": "shrimpwreck-x",
+   "c": "m",
+   "to_c": "m",
+   "cat": "Other",
+   "to_cat": "Sandwich / toastie",
+   "why": "coding consistency audit (11 Dec 2026)"
+  },
+  {
+   "row": 556,
+   "op": "move",
+   "v": "corner-tree-cafe-aberdeen",
+   "c": "s",
+   "to_c": "s",
+   "cat": "Fried potatoes / chips",
+   "to_cat": "Lentil / pea / veg soup",
+   "why": "coding consistency audit (11 Dec 2026)"
+  },
+  {
+   "row": 585,
+   "op": "move",
+   "v": "ox-and-finch-x",
+   "c": "m",
+   "to_c": "m",
+   "cat": "Pad thai",
+   "to_cat": "Thai curry (green, red, massaman)",
+   "why": "coding consistency audit (11 Dec 2026)"
+  },
+  {
+   "row": 592,
+   "op": "move",
+   "v": "the-glenturret-lalique-restaurant-crieff",
+   "c": "m",
+   "to_c": "m",
+   "cat": "Other",
+   "to_cat": "Cod / hake / white fish",
+   "why": "coding consistency audit (11 Dec 2026)"
+  },
+  {
+   "row": 598,
+   "op": "move",
+   "v": "outback-steakhouse-glasgow",
+   "c": "s",
+   "to_c": "s",
+   "cat": "Onion rings",
+   "to_cat": "Vegetable starters (other)",
+   "why": "coding consistency audit (11 Dec 2026)"
+  },
+  {
+   "row": 611,
+   "op": "move",
+   "v": "sugo-pasta-x",
+   "c": "m",
+   "to_c": "m",
+   "cat": "Cod / hake / white fish",
+   "to_cat": "Seafood pasta",
+   "why": "coding consistency audit (11 Dec 2026)"
+  },
+  {
+   "row": 616,
+   "op": "move",
+   "v": "malmaison-glasgow-x",
+   "c": "s",
+   "to_c": "s",
+   "cat": "Soup (other)",
+   "to_cat": "Lentil / pea / veg soup",
+   "why": "coding consistency audit (11 Dec 2026)"
+  },
+  {
+   "row": 618,
+   "op": "move",
+   "v": "nomad-x",
+   "c": "s",
+   "to_c": "s",
+   "cat": "Other",
+   "to_cat": "Caprese / tomato salad",
+   "why": "coding consistency audit (11 Dec 2026)"
+  },
+  {
+   "row": 623,
+   "op": "move",
+   "v": "corner-shop-x",
+   "c": "s",
+   "to_c": "s",
+   "cat": "Chorizo",
+   "to_cat": "Bruschetta / toast",
+   "why": "coding consistency audit (11 Dec 2026)"
+  },
+  {
+   "row": 631,
+   "op": "move",
+   "v": "chaophraya-x",
+   "c": "m",
+   "to_c": "m",
+   "cat": "Pad thai",
+   "to_cat": "Tapas / small plates",
+   "why": "coding consistency audit (11 Dec 2026)"
+  },
+  {
+   "row": 632,
+   "op": "move",
+   "v": "celentano-s-x",
+   "c": "s",
+   "to_c": "s",
+   "cat": "Charcuterie / antipasti board",
+   "to_cat": "Tapas / small plates selection",
+   "why": "coding consistency audit (11 Dec 2026)"
+  },
+  {
+   "row": 639,
+   "op": "move",
+   "v": "big-counter-x",
+   "c": "m",
+   "to_c": "m",
+   "cat": "Steak (unspecified cut)",
+   "to_cat": "Chateaubriand / cote de boeuf / T-bone",
+   "why": "coding consistency audit (11 Dec 2026)"
+  },
+  {
+   "row": 653,
+   "op": "move",
+   "v": "darjeeling-express-crieff",
+   "c": "m",
+   "to_c": "m",
+   "cat": "Short rib / braised beef",
+   "to_cat": "Curry (other)",
+   "why": "coding consistency audit (11 Dec 2026)"
+  },
+  {
+   "row": 657,
+   "op": "move",
+   "v": "sapori-di-italia-gb",
+   "c": "m",
+   "to_c": "m",
+   "cat": "Pasta (other)",
+   "to_cat": "Amatriciana / arrabbiata / tomato pasta",
+   "why": "coding consistency audit (11 Dec 2026)"
+  },
+  {
+   "row": 662,
+   "op": "move",
+   "v": "non-viet-restaurant-x",
+   "c": "s",
+   "to_c": "s",
+   "cat": "Tofu",
+   "to_cat": "Spring rolls / summer rolls",
+   "why": "coding consistency audit (11 Dec 2026)"
+  },
+  {
+   "row": 665,
+   "op": "move",
+   "v": "sloans-x",
+   "c": "s",
+   "to_c": "s",
+   "cat": "Mac and cheese",
+   "to_cat": "Pasta starter (cacio e pepe, small pasta)",
+   "why": "coding consistency audit (11 Dec 2026)"
+  },
+  {
+   "row": 672,
+   "op": "move",
+   "v": "kinara-glasgow",
+   "c": "d",
+   "to_c": "d",
+   "cat": "Chaat / Indian street food",
+   "to_cat": "Chaat",
+   "why": "coding consistency audit (11 Dec 2026)"
+  },
+  {
+   "row": 685,
+   "op": "move",
+   "v": "the-noble-glasgow",
+   "c": "s",
+   "to_c": "s",
+   "cat": "Pork belly / pork bites",
+   "to_cat": "Croquettes / croquetas",
+   "why": "coding consistency audit (11 Dec 2026)"
+  },
+  {
+   "row": 686,
+   "op": "move",
+   "v": "lebowskis-x",
+   "c": "m",
+   "to_c": "m",
+   "cat": "Haggis, neeps and tatties",
+   "to_cat": "Lasagne",
+   "why": "coding consistency audit (11 Dec 2026)"
+  },
+  {
+   "row": 689,
+   "op": "move",
+   "v": "outlier-x",
+   "c": "d",
+   "to_c": "d",
+   "cat": "Beetroot / root veg",
+   "to_cat": "Carrots / roasted veg",
+   "why": "coding consistency audit (11 Dec 2026)"
+  },
+  {
+   "row": 716,
+   "op": "move",
+   "v": "paloma-edinburgh",
+   "c": "d",
+   "to_c": "d",
+   "cat": "Padron peppers",
+   "to_cat": "Coleslaw",
+   "why": "coding consistency audit (11 Dec 2026)"
+  },
+  {
+   "row": 731,
+   "op": "move",
+   "v": "josie-pops-kitchen-glasgow",
+   "c": "p",
+   "to_c": "p",
+   "cat": "Other",
+   "to_cat": "Bingsu / Asian desserts",
+   "why": "coding consistency audit (11 Dec 2026)"
+  },
+  {
+   "row": 734,
+   "op": "move",
+   "v": "sylvan-x",
+   "c": "d",
+   "to_c": "d",
+   "cat": "Goat's cheese",
+   "to_cat": "Cheese (other)",
+   "why": "coding consistency audit (11 Dec 2026)"
+  },
+  {
+   "row": 735,
+   "op": "move",
+   "v": "st-john-x",
+   "c": "s",
+   "to_c": "s",
+   "cat": "Lentil / pea / veg soup",
+   "to_cat": "Soup (other)",
+   "why": "coding consistency audit (11 Dec 2026)"
+  },
+  {
+   "row": 735,
+   "op": "move",
+   "v": "rolo-us",
+   "c": "d",
+   "to_c": "d",
+   "cat": "Olives",
+   "to_cat": "Sourdough / bread and butter",
+   "why": "coding consistency audit (11 Dec 2026)"
+  },
+  {
+   "row": 736,
+   "op": "move",
+   "v": "tgis-edinburgh",
+   "c": "s",
+   "to_c": "s",
+   "cat": "Chicken (other)",
+   "to_cat": "Fried chicken / tenders / karaage",
+   "why": "coding consistency audit (11 Dec 2026)"
+  },
+  {
+   "row": 736,
+   "op": "move",
+   "v": "sugo-pasta-x",
+   "c": "m",
+   "to_c": "m",
+   "cat": "Short rib / braised beef",
+   "to_cat": "Ragu / bolognese",
+   "why": "coding consistency audit (11 Dec 2026)"
+  },
+  {
+   "row": 737,
+   "op": "move",
+   "v": "ox-and-finch-x",
+   "c": "s",
+   "to_c": "s",
+   "cat": "Hummus / dips",
+   "to_cat": "Hummus / dips / falafel",
+   "why": "coding consistency audit (11 Dec 2026)"
+  },
+  {
+   "row": 741,
+   "op": "move",
+   "v": "shawlands-continental-glasgow",
+   "c": "d",
+   "to_c": "d",
+   "cat": "Samosa",
+   "to_cat": "Other",
+   "why": "coding consistency audit (11 Dec 2026)"
+  },
+  {
+   "row": 749,
+   "op": "move",
+   "v": "sylvan-x",
+   "c": "d",
+   "to_c": "d",
+   "cat": "Other",
+   "to_cat": "Greek / tomato salad",
+   "why": "coding consistency audit (11 Dec 2026)"
+  },
+  {
+   "row": 753,
+   "op": "move",
+   "v": "cocktails-and-steak-uddingston",
+   "c": "d",
+   "to_c": "d",
+   "cat": "Truffle fries",
+   "to_cat": "Mac and cheese",
+   "why": "coding consistency audit (11 Dec 2026)"
+  },
+  {
+   "row": 756,
+   "op": "move",
+   "v": "rys-slice-inverness",
+   "c": "m",
+   "to_c": "m",
+   "cat": "Kebab / souvlaki / gyros",
+   "to_cat": "Pizza (other)",
+   "why": "coding consistency audit (11 Dec 2026)"
+  },
+  {
+   "row": 766,
+   "op": "move",
+   "v": "little-capo-edinburgh",
+   "c": "d",
+   "to_c": "d",
+   "cat": "Other",
+   "to_cat": "Creamed spinach / greens",
+   "why": "coding consistency audit (11 Dec 2026)"
+  },
+  {
+   "row": 769,
+   "op": "move",
+   "v": "caffe-parma-x",
+   "c": "m",
+   "to_c": "m",
+   "cat": "Scallops",
+   "to_cat": "Seafood pasta",
+   "why": "coding consistency audit (11 Dec 2026)"
+  },
+  {
+   "row": 769,
+   "op": "move",
+   "v": "haylynn-canteen-x",
+   "c": "d",
+   "to_c": "d",
+   "cat": "Onion rings",
+   "to_cat": "Potatoes (other)",
+   "why": "coding consistency audit (11 Dec 2026)"
+  },
+  {
+   "row": 769,
+   "op": "move",
+   "v": "chez-janou-paris",
+   "c": "p",
+   "to_c": "p",
+   "cat": "Chocolate (other)",
+   "to_cat": "Chocolate mousse / pot",
+   "why": "coding consistency audit (11 Dec 2026)"
+  },
+  {
+   "row": 770,
+   "op": "move",
+   "v": "ka-pao-x",
+   "c": "s",
+   "to_c": "s",
+   "cat": "Oysters",
+   "to_cat": "Mushrooms",
+   "why": "coding consistency audit (11 Dec 2026)"
+  },
+  {
+   "row": 782,
+   "op": "move",
+   "v": "hickory-s-smokehouse-chester",
+   "c": "d",
+   "to_c": "d",
+   "cat": "Meat on the side (steak, venison, bone marrow)",
+   "to_cat": "Mac and cheese",
+   "why": "coding consistency audit (11 Dec 2026)"
+  },
+  {
+   "row": 783,
+   "op": "move",
+   "v": "the-gannet-x",
+   "c": "s",
+   "to_c": "s",
+   "cat": "Other",
+   "to_cat": "Bruschetta / toast",
+   "why": "coding consistency audit (11 Dec 2026)"
+  },
+  {
+   "row": 785,
+   "op": "move",
+   "v": "ichiban-x",
+   "c": "d",
+   "to_c": "d",
+   "cat": "Sushi",
+   "to_cat": "Sushi / sashimi / ceviche",
+   "why": "coding consistency audit (11 Dec 2026)"
+  },
+  {
+   "row": 786,
+   "op": "move",
+   "v": "ee-usk-oban",
+   "c": "s",
+   "to_c": "s",
+   "cat": "Seafood platter",
+   "to_cat": "Fish (other)",
+   "why": "coding consistency audit (11 Dec 2026)"
+  },
+  {
+   "row": 793,
+   "op": "move",
+   "v": "crabshakk-finnieston-x",
+   "c": "m",
+   "to_c": "m",
+   "cat": "Squid / calamari / octopus",
+   "to_cat": "Fish (other)",
+   "why": "coding consistency audit (11 Dec 2026)"
+  },
+  {
+   "row": 806,
+   "op": "move",
+   "v": "dogstar-x",
+   "c": "p",
+   "to_c": "p",
+   "cat": "Other",
+   "to_cat": "Victoria sponge / sponge cake",
+   "why": "coding consistency audit (11 Dec 2026)"
+  },
+  {
+   "row": 811,
+   "op": "move",
+   "v": "milk-and-honey-dornoch",
+   "c": "s",
+   "to_c": "s",
+   "cat": "Fried potatoes / chips",
+   "to_cat": "Lentil / pea / veg soup",
+   "why": "coding consistency audit (11 Dec 2026)"
+  },
+  {
+   "row": 811,
+   "op": "move",
+   "v": "maggie-s-grill-aberdeen",
+   "c": "m",
+   "to_c": "m",
+   "cat": "Pulled pork / BBQ ribs",
+   "to_cat": "Mac and cheese",
+   "why": "coding consistency audit (11 Dec 2026)"
+  },
+  {
+   "row": 812,
+   "op": "move",
+   "v": "panang-x",
+   "c": "m",
+   "to_c": "m",
+   "cat": "Pad thai",
+   "to_cat": "Thai curry (green, red, massaman)",
+   "why": "coding consistency audit (11 Dec 2026)"
+  },
+  {
+   "row": 813,
+   "op": "move",
+   "v": "devils-advocate-edinburgh",
+   "c": "d",
+   "to_c": "d",
+   "cat": "Haggis bon bons / haggis",
+   "to_cat": "Haggis / black pudding",
+   "why": "coding consistency audit (11 Dec 2026)"
+  },
+  {
+   "row": 827,
+   "op": "move",
+   "v": "barry-fish-x",
+   "c": "s",
+   "to_c": "s",
+   "cat": "Other",
+   "to_cat": "Smoked salmon / cured fish",
+   "why": "coding consistency audit (11 Dec 2026)"
+  },
+  {
+   "row": 835,
+   "op": "move",
+   "v": "jaconellies-glasgow",
+   "c": "s",
+   "to_c": "s",
+   "cat": "Ice cream (other)",
+   "to_cat": "Other",
+   "why": "coding consistency audit (11 Dec 2026)"
+  },
+  {
+   "row": 838,
+   "op": "move",
+   "v": "rickshaw-co-x",
+   "c": "d",
+   "to_c": "d",
+   "cat": "Curry (other)",
+   "to_cat": "Other",
+   "why": "coding consistency audit (11 Dec 2026)"
+  },
+  {
+   "row": 841,
+   "op": "move",
+   "v": "nuku-nuku-x",
+   "c": "m",
+   "to_c": "m",
+   "cat": "Salmon",
+   "to_cat": "Sushi / sashimi",
+   "why": "coding consistency audit (11 Dec 2026)"
+  },
+  {
+   "row": 844,
+   "op": "move",
+   "v": "1610-at-the-globe-inn-dumfries",
+   "c": "p",
+   "to_c": "p",
+   "cat": "Other",
+   "to_cat": "Chocolate (other)",
+   "why": "coding consistency audit (11 Dec 2026)"
+  },
+  {
+   "row": 852,
+   "op": "move",
+   "v": "eleanore-x",
+   "c": "d",
+   "to_c": "d",
+   "cat": "Other",
+   "to_cat": "Sourdough / bread and butter",
+   "why": "coding consistency audit (11 Dec 2026)"
+  },
+  {
+   "row": 854,
+   "op": "move",
+   "v": "the-spiritualist-glasgow-x",
+   "c": "d",
+   "to_c": "d",
+   "cat": "Chicken tenders / popcorn chicken",
+   "to_cat": "Chicken wings",
+   "why": "coding consistency audit (11 Dec 2026)"
+  },
+  {
+   "row": 857,
+   "op": "move",
+   "v": "mcdonald-s-x",
+   "c": "d",
+   "to_c": "d",
+   "cat": "Fried chicken",
+   "to_cat": "Chicken tenders / popcorn chicken",
+   "why": "coding consistency audit (11 Dec 2026)"
+  },
+  {
+   "row": 859,
+   "op": "move",
+   "v": "ardfern-x",
+   "c": "d",
+   "to_c": "d",
+   "cat": "Prawn toast / sesame toast",
+   "to_cat": "Prawns / langoustines",
+   "why": "coding consistency audit (11 Dec 2026)"
+  },
+  {
+   "row": 859,
+   "op": "move",
+   "v": "crabshakk-botanics-x",
+   "c": "p",
+   "to_c": "p",
+   "cat": "Chocolate tart",
+   "to_cat": "Tart (other)",
+   "why": "coding consistency audit (11 Dec 2026)"
+  },
+  {
+   "row": 863,
+   "op": "move",
+   "v": "wetherspoons-gb",
+   "c": "d",
+   "to_c": "d",
+   "cat": "Chicken tenders / popcorn chicken",
+   "to_cat": "Chicken wings",
+   "why": "coding consistency audit (11 Dec 2026)"
+  },
+  {
+   "row": 891,
+   "op": "move",
+   "v": "margo-x",
+   "c": "s",
+   "to_c": "s",
+   "cat": "Other",
+   "to_cat": "Oysters",
+   "why": "coding consistency audit (11 Dec 2026)"
+  },
+  {
+   "row": 899,
+   "op": "move",
+   "v": "dishoom-x",
+   "c": "p",
+   "to_c": "p",
+   "cat": "Other",
+   "to_cat": "Sorbet",
+   "why": "coding consistency audit (11 Dec 2026)"
+  },
+  {
+   "row": 902,
+   "op": "move",
+   "v": "gabs-leigh-x",
+   "c": "s",
+   "to_c": "s",
+   "cat": "Charcuterie / antipasti board",
+   "to_cat": "Tapas / small plates selection",
+   "why": "coding consistency audit (11 Dec 2026)"
+  },
+  {
+   "row": 904,
+   "op": "move",
+   "v": "the-seafood-shack-ullapool",
+   "c": "s",
+   "to_c": "s",
+   "cat": "Seafood platter",
+   "to_cat": "Fish (other)",
+   "why": "coding consistency audit (11 Dec 2026)"
+  },
+  {
+   "row": 905,
+   "op": "move",
+   "v": "oran-mor-x",
+   "c": "m",
+   "to_c": "m",
+   "cat": "Other",
+   "to_cat": "Vegetarian / vegan main",
+   "why": "coding consistency audit (11 Dec 2026)"
+  },
+  {
+   "row": 907,
+   "op": "move",
+   "v": "goodfellow-and-steven-edinburgh",
+   "c": "s",
+   "to_c": "s",
+   "cat": "Tart (other)",
+   "to_cat": "Other",
+   "why": "coding consistency audit (11 Dec 2026)"
+  },
+  {
+   "row": 909,
+   "op": "move",
+   "v": "billy-ho-x",
+   "c": "d",
+   "to_c": "d",
+   "cat": "Chicken tenders / popcorn chicken",
+   "to_cat": "Chicken wings",
+   "why": "coding consistency audit (11 Dec 2026)"
+  },
+  {
+   "row": 926,
+   "op": "move",
+   "v": "la-bodega-x",
+   "c": "d",
+   "to_c": "d",
+   "cat": "Empanadas",
+   "to_cat": "Tacos / Mexican bites",
+   "why": "coding consistency audit (11 Dec 2026)"
+  },
+  {
+   "row": 941,
+   "op": "move",
+   "v": "riley-s-fish-shack-x",
+   "c": "m",
+   "to_c": "m",
+   "cat": "Cod / hake / white fish",
+   "to_cat": "Fish (other)",
+   "why": "coding consistency audit (11 Dec 2026)"
+  },
+  {
+   "row": 946,
+   "op": "move",
+   "v": "bar-iberico-nottingham",
+   "c": "d",
+   "to_c": "d",
+   "cat": "Crispy / smashed potatoes",
+   "to_cat": "Patatas bravas",
+   "why": "coding consistency audit (11 Dec 2026)"
+  },
+  {
+   "row": 951,
+   "op": "move",
+   "v": "mary-s-milk-bar-x",
+   "c": "p",
+   "to_c": "p",
+   "cat": "Ice cream (other)",
+   "to_cat": "Other",
+   "why": "coding consistency audit (11 Dec 2026)"
+  },
+  {
+   "row": 953,
+   "op": "move",
+   "v": "le-gavroche-london",
+   "c": "m",
+   "to_c": "m",
+   "cat": "Lamb (other)",
+   "to_cat": "Ravioli / filled pasta",
+   "why": "coding consistency audit (11 Dec 2026)"
+  },
+  {
+   "row": 960,
+   "op": "move",
+   "v": "haylynn-canteen-x",
+   "c": "d",
+   "to_c": "d",
+   "cat": "Breakfast / brunch",
+   "to_cat": "Sausage / pigs in blankets",
+   "why": "coding consistency audit (11 Dec 2026)"
+  },
+  {
+   "row": 966,
+   "op": "move",
+   "v": "ninety-nine-aberdeen",
+   "c": "m",
+   "to_c": "m",
+   "cat": "Short rib / braised beef",
+   "to_cat": "Ragu / bolognese",
+   "why": "coding consistency audit (11 Dec 2026)"
+  },
+  {
+   "row": 967,
+   "op": "move",
+   "v": "marco-polo-oaxaca",
+   "c": "m",
+   "to_c": "m",
+   "cat": "Lobster",
+   "to_cat": "Tacos",
+   "why": "coding consistency audit (11 Dec 2026)"
+  },
+  {
+   "row": 979,
+   "op": "move",
+   "v": "cafe-cuil-x",
+   "c": "k",
+   "to_c": "k",
+   "cat": "Limoncello / amaro / digestif",
+   "to_cat": "Bloody Mary",
+   "why": "coding consistency audit (11 Dec 2026)"
+  },
+  {
+   "row": 981,
+   "op": "move",
+   "v": "dumpling-time-liverpool",
+   "c": "s",
+   "to_c": "s",
+   "cat": "Pork belly / pork bites",
+   "to_cat": "Dumplings / gyoza / dim sum",
+   "why": "coding consistency audit (11 Dec 2026)"
+  },
+  {
+   "row": 982,
+   "op": "move",
+   "v": "naked-soup-glasgow",
+   "c": "s",
+   "to_c": "s",
+   "cat": "Soup (other)",
+   "to_cat": "Tomato soup",
+   "why": "coding consistency audit (11 Dec 2026)"
+  },
+  {
+   "row": 983,
+   "op": "move",
+   "v": "sylvan-x",
+   "c": "s",
+   "to_c": "s",
+   "cat": "Other",
+   "to_cat": "Vegetable starters (other)",
+   "why": "coding consistency audit (11 Dec 2026)"
+  },
+  {
+   "row": 986,
+   "op": "move",
+   "v": "dishoom-x",
+   "c": "d",
+   "to_c": "d",
+   "cat": "Breakfast / brunch",
+   "to_cat": "Naan / roti / paratha",
+   "why": "coding consistency audit (11 Dec 2026)"
+  },
+  {
+   "row": 987,
+   "op": "move",
+   "v": "plimsoll-london",
+   "c": "d",
+   "to_c": "d",
+   "cat": "Burger (other)",
+   "to_cat": "Other",
+   "why": "coding consistency audit (11 Dec 2026)"
+  },
+  {
+   "row": 991,
+   "op": "move",
+   "v": "gaga-kitchen-bar-x",
+   "c": "d",
+   "to_c": "d",
+   "cat": "Fried chicken",
+   "to_cat": "Chicken tenders / popcorn chicken",
+   "why": "coding consistency audit (11 Dec 2026)"
+  },
+  {
+   "row": 991,
+   "op": "move",
+   "v": "burnfield-bakery-x",
+   "c": "p",
+   "to_c": "p",
+   "cat": "Other",
+   "to_cat": "Victoria sponge / sponge cake",
+   "why": "coding consistency audit (11 Dec 2026)"
+  },
+  {
+   "row": 999,
+   "op": "move",
+   "v": "otto-s-london-london",
+   "c": "m",
+   "to_c": "m",
+   "cat": "French bistro classics (cassoulet, coq au vin)",
+   "to_cat": "Duck",
+   "why": "coding consistency audit (11 Dec 2026)"
+  },
+  {
+   "row": 1001,
+   "op": "move",
+   "v": "oblix-x",
+   "c": "s",
+   "to_c": "s",
+   "cat": "Doughnuts / bomboloni",
+   "to_cat": "Caviar",
+   "why": "coding consistency audit (11 Dec 2026)"
+  },
+  {
+   "row": 1013,
+   "op": "move",
+   "v": "ox-and-finch-x",
+   "c": "d",
+   "to_c": "d",
+   "cat": "Beetroot / root veg",
+   "to_cat": "Carrots / roasted veg",
+   "why": "coding consistency audit (11 Dec 2026)"
+  },
+  {
+   "row": 1014,
+   "op": "move",
+   "v": "sugo-pasta-x",
+   "c": "d",
+   "to_c": "d",
+   "cat": "Caprese / tomato salad",
+   "to_cat": "Greek / tomato salad",
+   "why": "coding consistency audit (11 Dec 2026)"
+  },
+  {
+   "row": 1015,
+   "op": "move",
+   "v": "celentano-s-x",
+   "c": "p",
+   "to_c": "p",
+   "cat": "Other",
+   "to_cat": "Fruit / berries",
+   "why": "coding consistency audit (11 Dec 2026)"
+  },
+  {
+   "row": 1018,
+   "op": "move",
+   "v": "china-sea-restaurant-x",
+   "c": "m",
+   "to_c": "m",
+   "cat": "Curry (other)",
+   "to_cat": "Chinese dishes (other)",
+   "why": "coding consistency audit (11 Dec 2026)"
+  },
+  {
+   "row": 1028,
+   "op": "move",
+   "v": "ox-and-finch-x",
+   "c": "s",
+   "to_c": "s",
+   "cat": "Fish (other)",
+   "to_cat": "Bruschetta / toast",
+   "why": "coding consistency audit (11 Dec 2026)"
+  },
+  {
+   "row": 1043,
+   "op": "move",
+   "v": "the-taybank-dunkeld",
+   "c": "m",
+   "to_c": "m",
+   "cat": "Tacos",
+   "to_cat": "Pizza (other)",
+   "why": "coding consistency audit (11 Dec 2026)"
+  },
+  {
+   "row": 1049,
+   "op": "move",
+   "v": "chilli-pickle-brighton-x",
+   "c": "m",
+   "to_c": "m",
+   "cat": "Dosa / South Indian",
+   "to_cat": "Lamb curry (rogan josh, karahi)",
+   "why": "coding consistency audit (11 Dec 2026)"
+  },
+  {
+   "row": 1072,
+   "op": "move",
+   "v": "gloriosa-x",
+   "c": "p",
+   "to_c": "p",
+   "cat": "Other",
+   "to_cat": "Tart (other)",
+   "why": "coding consistency audit (11 Dec 2026)"
+  },
+  {
+   "row": 1077,
+   "op": "move",
+   "v": "babyfaced-bakery-leith-walk-x",
+   "c": "p",
+   "to_c": "p",
+   "cat": "Other",
+   "to_cat": "Croissants / pastries / cinnamon buns",
+   "why": "coding consistency audit (11 Dec 2026)"
+  },
+  {
+   "row": 1086,
+   "op": "move",
+   "v": "battlefield-rest-x",
+   "c": "m",
+   "to_c": "m",
+   "cat": "Short rib / braised beef",
+   "to_cat": "Ragu / bolognese",
+   "why": "coding consistency audit (11 Dec 2026)"
+  },
+  {
+   "row": 1088,
+   "op": "move",
+   "v": "imperial-palace-edinburgh",
+   "c": "m",
+   "to_c": "m",
+   "cat": "Dumplings / gyoza / dim sum",
+   "to_cat": "Chinese dishes (other)",
+   "why": "coding consistency audit (11 Dec 2026)"
+  },
+  {
+   "row": 1088,
+   "op": "move",
+   "v": "castle-terrace-edinburgh",
+   "c": "d",
+   "to_c": "d",
+   "cat": "Other",
+   "to_cat": "Caesar salad",
+   "why": "coding consistency audit (11 Dec 2026)"
+  },
+  {
+   "row": 1089,
+   "op": "move",
+   "v": "the-wee-hurrie-x",
+   "c": "m",
+   "to_c": "m",
+   "cat": "Seafood platter",
+   "to_cat": "Fish (other)",
+   "why": "coding consistency audit (11 Dec 2026)"
+  },
+  {
+   "row": 1089,
+   "op": "move",
+   "v": "sylvan-x",
+   "c": "d",
+   "to_c": "d",
+   "cat": "Goat's cheese",
+   "to_cat": "Cheese (other)",
+   "why": "coding consistency audit (11 Dec 2026)"
+  },
+  {
+   "row": 1094,
+   "op": "move",
+   "v": "sugo-pasta-x",
+   "c": "d",
+   "to_c": "d",
+   "cat": "Caprese / tomato salad",
+   "to_cat": "Greek / tomato salad",
+   "why": "coding consistency audit (11 Dec 2026)"
+  },
+  {
+   "row": 1095,
+   "op": "move",
+   "v": "dojo-x",
+   "c": "m",
+   "to_c": "m",
+   "cat": "Donburi / teriyaki / Japanese",
+   "to_cat": "Ramen",
+   "why": "coding consistency audit (11 Dec 2026)"
+  },
+  {
+   "row": 1113,
+   "op": "move",
+   "v": "craig-millar-glasgow",
+   "c": "s",
+   "to_c": "s",
+   "cat": "Souffle",
+   "to_cat": "Cheese (other)",
+   "why": "coding consistency audit (11 Dec 2026)"
+  },
+  {
+   "row": 1117,
+   "op": "move",
+   "v": "brat-x",
+   "c": "m",
+   "to_c": "m",
+   "cat": "Cod / hake / white fish",
+   "to_cat": "Fish (other)",
+   "why": "coding consistency audit (11 Dec 2026)"
+  },
+  {
+   "row": 1122,
+   "op": "move",
+   "v": "mono-x",
+   "c": "m",
+   "to_c": "m",
+   "cat": "Vegetarian / vegan main",
+   "to_cat": "Pizza (other)",
+   "why": "coding consistency audit (11 Dec 2026)"
+  },
+  {
+   "row": 1123,
+   "op": "move",
+   "v": "pizza-gaff-ellon",
+   "c": "m",
+   "to_c": "m",
+   "cat": "Roast chicken",
+   "to_cat": "Pizza (other)",
+   "why": "coding consistency audit (11 Dec 2026)"
+  },
+  {
+   "row": 1123,
+   "op": "move",
+   "v": "the-pig-s-wings-restaurant-and-cocktail-bar-x",
+   "c": "d",
+   "to_c": "d",
+   "cat": "Other",
+   "to_cat": "Padron peppers",
+   "why": "coding consistency audit (11 Dec 2026)"
+  },
+  {
+   "row": 1124,
+   "op": "move",
+   "v": "the-east-end-fox-glasgow",
+   "c": "s",
+   "to_c": "s",
+   "cat": "Spring rolls",
+   "to_cat": "Spring rolls / summer rolls",
+   "why": "coding consistency audit (11 Dec 2026)"
+  },
+  {
+   "row": 1125,
+   "op": "move",
+   "v": "gamba-x",
+   "c": "s",
+   "to_c": "s",
+   "cat": "Soup (other)",
+   "to_cat": "Seafood soup / chowder / bisque",
+   "why": "coding consistency audit (11 Dec 2026)"
+  },
+  {
+   "row": 1130,
+   "op": "move",
+   "v": "petit-bao-x",
+   "c": "m",
+   "to_c": "m",
+   "cat": "Dumplings / gyoza / dim sum",
+   "to_cat": "Chinese dishes (other)",
+   "why": "coding consistency audit (11 Dec 2026)"
+  },
+  {
+   "row": 1139,
+   "op": "move",
+   "v": "yang-chow-x",
+   "c": "s",
+   "to_c": "s",
+   "cat": "Tomato soup",
+   "to_cat": "Soup (other)",
+   "why": "coding consistency audit (11 Dec 2026)"
+  },
+  {
+   "row": 1139,
+   "op": "move",
+   "v": "maven-toronto",
+   "c": "d",
+   "to_c": "d",
+   "cat": "Other",
+   "to_cat": "Creamed spinach / greens",
+   "why": "coding consistency audit (11 Dec 2026)"
+  },
+  {
+   "row": 1139,
+   "op": "move",
+   "v": "brennan-carr-new-york",
+   "c": "p",
+   "to_c": "p",
+   "cat": "Burger (other)",
+   "to_cat": "Other",
+   "why": "coding consistency audit (11 Dec 2026)"
+  },
+  {
+   "row": 1148,
+   "op": "move",
+   "v": "the-globe-madison",
+   "c": "d",
+   "to_c": "d",
+   "cat": "Chicken tenders / popcorn chicken",
+   "to_cat": "Dumplings / gyoza / wontons",
+   "why": "coding consistency audit (11 Dec 2026)"
+  },
+  {
+   "row": 1149,
+   "op": "move",
+   "v": "sebb-s-x",
+   "c": "s",
+   "to_c": "s",
+   "cat": "Other",
+   "to_cat": "Vegetable starters (other)",
+   "why": "coding consistency audit (11 Dec 2026)"
+  },
+  {
+   "row": 1159,
+   "op": "move",
+   "v": "salandini-s-x",
+   "c": "m",
+   "to_c": "m",
+   "cat": "Short rib / braised beef",
+   "to_cat": "Ragu / bolognese",
+   "why": "coding consistency audit (11 Dec 2026)"
+  },
+  {
+   "row": 1161,
+   "op": "move",
+   "v": "fonda-glasgow",
+   "c": "s",
+   "to_c": "s",
+   "cat": "Mozzarella sticks / fried cheese",
+   "to_cat": "Cheese (other)",
+   "why": "coding consistency audit (11 Dec 2026)"
+  },
+  {
+   "row": 1163,
+   "op": "move",
+   "v": "figbar-x",
+   "c": "p",
+   "to_c": "p",
+   "cat": "Chocolate (other)",
+   "to_cat": "Chocolate mousse / pot",
+   "why": "coding consistency audit (11 Dec 2026)"
+  },
+  {
+   "row": 1166,
+   "op": "move",
+   "v": "the-noble-glasgow",
+   "c": "s",
+   "to_c": "s",
+   "cat": "Sandwich / toastie",
+   "to_cat": "Pork belly / pork bites",
+   "why": "coding consistency audit (11 Dec 2026)"
+  },
+  {
+   "row": 1168,
+   "op": "move",
+   "v": "copal-x",
+   "c": "m",
+   "to_c": "m",
+   "cat": "Other",
+   "to_cat": "Burrito / fajitas / enchiladas",
+   "why": "coding consistency audit (11 Dec 2026)"
+  },
+  {
+   "row": 1170,
+   "op": "move",
+   "v": "cassajojo-bakes-the-barras-glasgow",
+   "c": "p",
+   "to_c": "p",
+   "cat": "Traybakes / slices / Scottish bakes",
+   "to_cat": "Cookies / cookie dough",
+   "why": "coding consistency audit (11 Dec 2026)"
+  },
+  {
+   "row": 1172,
+   "op": "move",
+   "v": "gaggan-bangkok",
+   "c": "p",
+   "to_c": "p",
+   "cat": "Rice pudding",
+   "to_cat": "Mochi",
+   "why": "coding consistency audit (11 Dec 2026)"
+  },
+  {
+   "row": 1177,
+   "op": "move",
+   "v": "ingliston-country-club-glasgow",
+   "c": "s",
+   "to_c": "s",
+   "cat": "Chicken (other)",
+   "to_cat": "Tempura",
+   "why": "coding consistency audit (11 Dec 2026)"
+  },
+  {
+   "row": 1184,
+   "op": "move",
+   "v": "the-gate-x",
+   "c": "p",
+   "to_c": "p",
+   "cat": "Negroni",
+   "to_cat": "Drink instead of dessert",
+   "why": "coding consistency audit (11 Dec 2026)"
+  },
+  {
+   "row": 1193,
+   "op": "move",
+   "v": "el-cafe-de-la-casa-de-les-lletres-edinburgh",
+   "c": "s",
+   "to_c": "s",
+   "cat": "Smoked salmon / cured fish",
+   "to_cat": "Ceviche / crudo / raw fish",
+   "why": "coding consistency audit (11 Dec 2026)"
+  },
+  {
+   "row": 1200,
+   "op": "move",
+   "v": "scorrybreac-restaurant-x",
+   "c": "m",
+   "to_c": "m",
+   "cat": "Lobster",
+   "to_cat": "Lasagne",
+   "why": "coding consistency audit (11 Dec 2026)"
+  },
+  {
+   "row": 1204,
+   "op": "move",
+   "v": "nauticus-x",
+   "c": "p",
+   "to_c": "p",
+   "cat": "Espresso martini",
+   "to_cat": "Drink instead of dessert",
+   "why": "coding consistency audit (11 Dec 2026)"
+  },
+  {
+   "row": 1209,
+   "op": "move",
+   "v": "the-old-mill-inn-x",
+   "c": "s",
+   "to_c": "s",
+   "cat": "Tomato soup",
+   "to_cat": "Soup (other)",
+   "why": "coding consistency audit (11 Dec 2026)"
+  },
+  {
+   "row": 1210,
+   "op": "move",
+   "v": "thamel-edinburgh",
+   "c": "m",
+   "to_c": "m",
+   "cat": "Butter chicken",
+   "to_cat": "Curry (other)",
+   "why": "coding consistency audit (11 Dec 2026)"
+  },
+  {
+   "row": 1213,
+   "op": "move",
+   "v": "malmaison-glasgow-x",
+   "c": "m",
+   "to_c": "m",
+   "cat": "Steak (unspecified cut)",
+   "to_cat": "Chateaubriand / cote de boeuf / T-bone",
+   "why": "coding consistency audit (11 Dec 2026)"
+  },
+  {
+   "row": 1223,
+   "op": "move",
+   "v": "smokeys-17-stirling",
+   "c": "s",
+   "to_c": "s",
+   "cat": "Skinny / French fries",
+   "to_cat": "Fried potatoes / chips",
+   "why": "coding consistency audit (11 Dec 2026)"
+  },
+  {
+   "row": 1223,
+   "op": "move",
+   "v": "smokeys-17-stirling",
+   "c": "m",
+   "to_c": "m",
+   "cat": "Loaded / dirty fries",
+   "to_cat": "Nachos / loaded fries",
+   "why": "coding consistency audit (11 Dec 2026)"
+  },
+  {
+   "row": 1225,
+   "op": "move",
+   "v": "dumpling-banquet-edinburgh",
+   "c": "m",
+   "to_c": "m",
+   "cat": "Dumplings / gyoza / dim sum",
+   "to_cat": "Chinese dishes (other)",
+   "why": "coding consistency audit (11 Dec 2026)"
+  },
+  {
+   "row": 1231,
+   "op": "move",
+   "v": "the-strange-company-fremantle",
+   "c": "s",
+   "to_c": "s",
+   "cat": "Other",
+   "to_cat": "Smoked salmon / cured fish",
+   "why": "coding consistency audit (11 Dec 2026)"
+  },
+  {
+   "row": 1238,
+   "op": "move",
+   "v": "heron-x",
+   "c": "m",
+   "to_c": "m",
+   "cat": "Seafood platter",
+   "to_cat": "Fish (other)",
+   "why": "coding consistency audit (11 Dec 2026)"
+  },
+  {
+   "row": 1239,
+   "op": "move",
+   "v": "the-patricia-newcastle",
+   "c": "s",
+   "to_c": "s",
+   "cat": "Risotto",
+   "to_cat": "Pasta starter (cacio e pepe, small pasta)",
+   "why": "coding consistency audit (11 Dec 2026)"
+  },
+  {
+   "row": 1242,
+   "op": "move",
+   "v": "noodle-inn-west-end-glasgow",
+   "c": "d",
+   "to_c": "d",
+   "cat": "Peking / crispy duck",
+   "to_cat": "Other",
+   "why": "coding consistency audit (11 Dec 2026)"
+  },
+  {
+   "row": 1242,
+   "op": "move",
+   "v": "partick-duck-club-x",
+   "c": "p",
+   "to_c": "p",
+   "cat": "Ice cream (other)",
+   "to_cat": "Croissants / pastries / cinnamon buns",
+   "why": "coding consistency audit (11 Dec 2026)"
+  },
+  {
+   "row": 1244,
+   "op": "move",
+   "v": "amano-auckland",
+   "c": "s",
+   "to_c": "s",
+   "cat": "Burrata",
+   "to_cat": "Burrata / stracciatella",
+   "why": "coding consistency audit (11 Dec 2026)"
+  },
+  {
+   "row": 1244,
+   "op": "move",
+   "v": "kiin-thai-auckland",
+   "c": "p",
+   "to_c": "p",
+   "cat": "Rice pudding",
+   "to_cat": "Bingsu / Asian desserts",
+   "why": "coding consistency audit (11 Dec 2026)"
+  },
+  {
+   "row": 1248,
+   "op": "move",
+   "v": "ramen-dayo-x",
+   "c": "d",
+   "to_c": "d",
+   "cat": "Dumplings / gyoza / dim sum",
+   "to_cat": "Dumplings / gyoza / wontons",
+   "why": "coding consistency audit (11 Dec 2026)"
+  },
+  {
+   "row": 1248,
+   "op": "move",
+   "v": "french-monkey-glasgow",
+   "c": "p",
+   "to_c": "p",
+   "cat": "Latte / flat white / cappuccino",
+   "to_cat": "Drink instead of dessert",
+   "why": "coding consistency audit (11 Dec 2026)"
+  },
+  {
+   "row": 1256,
+   "op": "move",
+   "v": "dunya-restaurant-glasgow-x",
+   "c": "d",
+   "to_c": "d",
+   "cat": "Kebab / souvlaki / gyros",
+   "to_cat": "Hummus / dips",
+   "why": "coding consistency audit (11 Dec 2026)"
+  },
+  {
+   "row": 1256,
+   "op": "move",
+   "v": "thai-orchid-glasgow",
+   "c": "p",
+   "to_c": "p",
+   "cat": "Rice pudding",
+   "to_cat": "Bingsu / Asian desserts",
+   "why": "coding consistency audit (11 Dec 2026)"
+  },
+  {
+   "row": 1257,
+   "op": "move",
+   "v": "noto-x",
+   "c": "s",
+   "to_c": "s",
+   "cat": "Croquettes / croquetas",
+   "to_cat": "Fried potatoes / chips",
+   "why": "coding consistency audit (11 Dec 2026)"
+  },
+  {
+   "row": 1258,
+   "op": "move",
+   "v": "the-malletsheugh-x",
+   "c": "s",
+   "to_c": "s",
+   "cat": "Pakora / bhaji",
+   "to_cat": "Haggis bon bons / haggis",
+   "why": "coding consistency audit (11 Dec 2026)"
+  },
+  {
+   "row": 1259,
+   "op": "move",
+   "v": "celentano-s-x",
+   "c": "d",
+   "to_c": "d",
+   "cat": "Fish (other)",
+   "to_cat": "Fried fish / whitebait / seafood",
+   "why": "coding consistency audit (11 Dec 2026)"
+  },
+  {
+   "row": 1260,
+   "op": "move",
+   "v": "rock-salt-cotham-hill-bristol",
+   "c": "s",
+   "to_c": "s",
+   "cat": "Peking / crispy duck",
+   "to_cat": "Game (venison, pigeon, quail, duck)",
+   "why": "coding consistency audit (11 Dec 2026)"
+  },
+  {
+   "row": 1260,
+   "op": "move",
+   "v": "pizza-workshop-whiteladies-road-bristol",
+   "c": "d",
+   "to_c": "d",
+   "cat": "Skinny / French fries",
+   "to_cat": "Chunky / triple-cooked chips",
+   "why": "coding consistency audit (11 Dec 2026)"
+  },
+  {
+   "row": 1263,
+   "op": "move",
+   "v": "wingstop-x",
+   "c": "s",
+   "to_c": "s",
+   "cat": "Chicken tenders / popcorn chicken",
+   "to_cat": "Fried chicken / tenders / karaage",
+   "why": "coding consistency audit (11 Dec 2026)"
+  },
+  {
+   "row": 1263,
+   "op": "move",
+   "v": "wagamama-gb",
+   "c": "d",
+   "to_c": "d",
+   "cat": "Calamari / squid",
+   "to_cat": "Salt and chilli (chicken, squid)",
+   "why": "coding consistency audit (11 Dec 2026)"
+  },
+  {
+   "row": 1266,
+   "op": "move",
+   "v": "hup-lee-buffet-motherwell",
+   "c": "d",
+   "to_c": "d",
+   "cat": "Other",
+   "to_cat": "Creamed spinach / greens",
+   "why": "coding consistency audit (11 Dec 2026)"
+  },
+  {
+   "row": 1267,
+   "op": "move",
+   "v": "ichiban-x",
+   "c": "s",
+   "to_c": "s",
+   "cat": "Other",
+   "to_cat": "Vegetable fritters / korokke",
+   "why": "coding consistency audit (11 Dec 2026)"
+  },
+  {
+   "row": 1270,
+   "op": "move",
+   "v": "triobite-leyton-london",
+   "c": "m",
+   "to_c": "m",
+   "cat": "Chicken (other)",
+   "to_cat": "Georgian / Eastern European",
+   "why": "coding consistency audit (11 Dec 2026)"
+  },
+  {
+   "row": 1274,
+   "op": "move",
+   "v": "cardo-perth",
+   "c": "m",
+   "to_c": "m",
+   "cat": "Goat's cheese",
+   "to_cat": "Salad (other)",
+   "why": "coding consistency audit (11 Dec 2026)"
+  },
+  {
+   "row": 1277,
+   "op": "move",
+   "v": "ka-pao-x",
+   "c": "d",
+   "to_c": "d",
+   "cat": "Fried chicken",
+   "to_cat": "Chicken tenders / popcorn chicken",
+   "why": "coding consistency audit (11 Dec 2026)"
+  },
+  {
+   "row": 1278,
+   "op": "move",
+   "v": "the-crumbleologist-ltd-x",
+   "c": "p",
+   "to_c": "p",
+   "cat": "Pudding (other)",
+   "to_cat": "Jelly / custard / childhood puddings",
+   "why": "coding consistency audit (11 Dec 2026)"
+  },
+  {
+   "row": 1280,
+   "op": "move",
+   "v": "margo-x",
+   "c": "s",
+   "to_c": "s",
+   "cat": "Other",
+   "to_cat": "Vegetable starters (other)",
+   "why": "coding consistency audit (11 Dec 2026)"
+  },
+  {
+   "row": 1282,
+   "op": "move",
+   "v": "ikigai-ramen-edinburgh",
+   "c": "m",
+   "to_c": "m",
+   "cat": "Laksa",
+   "to_cat": "Noodles (other)",
+   "why": "coding consistency audit (11 Dec 2026)"
+  },
+  {
+   "row": 1282,
+   "op": "move",
+   "v": "moo-pie-edinburgh",
+   "c": "p",
+   "to_c": "p",
+   "cat": "Soft serve / Mr Whippy",
+   "to_cat": "Ice cream (other)",
+   "why": "coding consistency audit (11 Dec 2026)"
+  },
+  {
+   "row": 1283,
+   "op": "move",
+   "v": "dishoom-x",
+   "c": "d",
+   "to_c": "d",
+   "cat": "Tenderstem / broccoli",
+   "to_cat": "Creamed spinach / greens",
+   "why": "coding consistency audit (11 Dec 2026)"
+  },
+  {
+   "row": 1287,
+   "op": "move",
+   "v": "the-ritz-restaurant-london",
+   "c": "m",
+   "to_c": "m",
+   "cat": "Salad",
+   "to_cat": "Salad (other)",
+   "why": "coding consistency audit (11 Dec 2026)"
+  },
+  {
+   "row": 1291,
+   "op": "move",
+   "v": "love-fish-sydney",
+   "c": "d",
+   "to_c": "d",
+   "cat": "Other",
+   "to_cat": "Creamed spinach / greens",
+   "why": "coding consistency audit (11 Dec 2026)"
+  },
+  {
+   "row": 1292,
+   "op": "move",
+   "v": "swadish-glasgow",
+   "c": "m",
+   "to_c": "m",
+   "cat": "Fish (other)",
+   "to_cat": "Cod / hake / white fish",
+   "why": "coding consistency audit (11 Dec 2026)"
+  },
+  {
+   "row": 1300,
+   "op": "move",
+   "v": "le-swine-london",
+   "c": "s",
+   "to_c": "s",
+   "cat": "Sandwich / toastie",
+   "to_cat": "Pork belly / pork bites",
+   "why": "coding consistency audit (11 Dec 2026)"
+  },
+  {
+   "row": 1306,
+   "op": "move",
+   "v": "white-horse-oyster-bar-edinburgh",
+   "c": "d",
+   "to_c": "d",
+   "cat": "Potatoes (other)",
+   "to_cat": "Crispy / smashed potatoes",
+   "why": "coding consistency audit (11 Dec 2026)"
+  },
+  {
+   "row": 1309,
+   "op": "move",
+   "v": "dishoom-x",
+   "c": "d",
+   "to_c": "d",
+   "cat": "Lamb (other)",
+   "to_cat": "Meat on the side (steak, venison, bone marrow)",
+   "why": "coding consistency audit (11 Dec 2026)"
+  }
+ ]
+}
