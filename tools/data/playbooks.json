@@ -108,27 +108,27 @@
   {
    "principle": "Meet the unrecognised need (Conley)",
    "measure": "Clear moves menus have not yet caught up with",
-   "reading": "Soup 3.5% to 7.6%; alcohol-free 12.4% of soft drinks",
+   "reading": "Soup 3.6% to 7.8%; alcohol-free 12.4% of soft drinks",
    "verdict": "Emerging"
   },
   {
    "principle": "Hold the basics everywhere (Kroc)",
    "measure": "Rated venues guests name that pass their hygiene inspection",
-   "reading": "173 of 191 (90.6%)",
+   "reading": "174 of 192 (90.6%)",
    "verdict": "Strong"
   },
   {
    "principle": "Earn the recommendation (Reichheld, Pine and Gilmore)",
    "measure": "Share of venue mentions held by the ten most-named venues",
-   "reading": "9.8%; 31.6% go to venues named once",
+   "reading": "9.7%; 30.9% go to venues named once",
    "verdict": "Mixed"
   }
  ],
  "anchors": {
-  "hygiene_pass": 173,
-  "hygiene_rated": 191,
-  "top10_share": 9.8,
-  "once_share": 31.6
+  "hygiene_pass": 174,
+  "hygiene_rated": 192,
+  "top10_share": 9.7,
+  "once_share": 30.9
  },
  "lens": {
   "dessert": "last",

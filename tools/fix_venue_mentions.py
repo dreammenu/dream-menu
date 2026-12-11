@@ -5,7 +5,8 @@ Run from the repository root, after clean_venues.py and before the page builds:
   python3 tools/fix_venue_mentions.py tools/data/venue-mention-fixes-2026-12-04.json
 
 Ops: move (same venue, another course and dish), remove (the guest did not name that venue for that dish),
-add (a venue the tagging missed). Updates dm-data.js (venue mentions, guests, course split, quotes, market
+add (a venue the tagging missed), link (the mention is counted but its dish was never linked to the venue),
+unlink (the mention stands but the dish was miscoded, e.g. oyster mushrooms coded as oysters). Updates dm-data.js (venue mentions, guests, course split, quotes, market
 venue counts and course split, headline mention total) and dm-cat.js (refined dish counts per venue).
 Records listed under not_venues (dish words, brands, people, whole regions) have their mentions cleared and pins
 removed. Safe to rerun: a fix file already applied is recorded in DM.meta.fixes and skipped.
@@ -92,6 +93,10 @@ for o in spec['ops']:
     elif o['op'] == 'add':
         v['m'] += 1; v['g'] = v.get('g', 0) + 1; cs_add(v, o['c'], 1); cat_add(v, o['cat'], 1)
         put_quote(v, o['c'], o.get('q'))
+    elif o['op'] == 'link':
+        cat_add(v, o['cat'], 1)
+    elif o['op'] == 'unlink':
+        cat_add(v, o['cat'], -1)
     print(o['row'], o['op'], v['i'], o.get('c'), o.get('cat'), '->', o.get('to_c', ''), o.get('to_cat', ''))
 
 for vid in spec.get('not_venues', []):

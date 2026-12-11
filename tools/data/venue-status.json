@@ -1,21 +1,21 @@
 {
-"extract": "2026-12-09",
-"built": "2026-12-09",
+"extract": "2026-12-11",
+"built": "2026-12-11",
 "source": "Food Standards Agency, Food Hygiene Information Scheme open data (Open Government Licence v3.0)",
 "n_scot": 1372,
 "n_exact": 849,
 "n_listed": 801,
 "n_new": 28,
 "n_check": 149,
-"ir_named": 11.5,
-"ir_all": 9.1,
+"ir_named": 11.8,
+"ir_all": 9.2,
 "lic": {
 "n": 1306,
 "matched": 173,
 "latest": "2026-05-27"
 },
 "n_rated": 747,
-"n_pool": 13120,
+"n_pool": 13130,
 "v": {
 "crabshakk-finnieston-x": {
 "s": "listed",
@@ -3314,9 +3314,9 @@
 "kava-glasgow": {
 "s": "listed",
 "r": "Pass",
-"d": "2024-02-16",
+"d": "2025-09-18",
 "t": "Mobile caterer",
-"f": "1697921",
+"f": "1860236",
 "q": "postcode",
 "c": 1.0,
 "rn": "KAVA Street Coffee"
@@ -3441,8 +3441,8 @@
 },
 "mondo-coatbridge": {
 "s": "listed",
-"r": "Pass",
-"d": "2025-05-20",
+"r": "Improvement Required",
+"d": "2026-11-11",
 "t": "Restaurant/Cafe/Canteen",
 "f": "613500",
 "q": "near",
@@ -4009,8 +4009,8 @@
 },
 "white-house-oyster-seafood-bar-edinburgh": {
 "s": "listed",
-"r": "Pass",
-"d": "2026-04-28",
+"r": "Improvement Required",
+"d": "2026-11-12",
 "t": "Pub/bar/nightclub",
 "f": "1062991",
 "q": "postcode",
@@ -10669,16 +10669,6 @@
 "dm": false
 },
 {
-"n": "Italian Aroma Coffee",
-"t": "Restaurant or café",
-"a": "12-14 Earl Grey Street, Edinburgh",
-"pc": "EH3 9BN",
-"mk": "Edinburgh",
-"d": "2026-10-06",
-"f": "2000139",
-"dm": false
-},
-{
 "n": "Spectrum House",
 "t": "Restaurant or café",
 "a": "1 Norman Street, Glasgow",
@@ -10746,26 +10736,6 @@
 "mk": "Edinburgh",
 "d": "2026-10-02",
 "f": "2000131",
-"dm": false
-},
-{
-"n": "SODEXO LTD",
-"t": "Restaurant or café",
-"a": "Rutland Square, Edinburgh",
-"pc": "",
-"mk": "Edinburgh",
-"d": "2026-10-02",
-"f": "2000132",
-"dm": false
-},
-{
-"n": "Kuna Cafe",
-"t": "Restaurant or café",
-"a": "1 Elm Row, Edinburgh",
-"pc": "EH7 4AA",
-"mk": "Edinburgh",
-"d": "2026-10-01",
-"f": "2000129",
 "dm": false
 },
 {
@@ -10909,16 +10879,6 @@
 "dm": false
 },
 {
-"n": "Veeno",
-"t": "Restaurant or café",
-"a": "76 Rose Street, Edinburgh",
-"pc": "EH2 2NN",
-"mk": "Edinburgh",
-"d": "2026-09-15",
-"f": "1989378",
-"dm": false
-},
-{
 "n": "The Hidden Loft",
 "t": "Restaurant or café",
 "a": "28 Parsons Green Terrace, Edinburgh",
@@ -11016,16 +10976,6 @@
 "mk": "Edinburgh",
 "d": "2026-09-04",
 "f": "1984948",
-"dm": false
-},
-{
-"n": "Crane House",
-"t": "Restaurant or café",
-"a": "87-89 Newhaven Road, Edinburgh",
-"pc": "EH6 5QJ",
-"mk": "Edinburgh",
-"d": "2026-09-03",
-"f": "1984945",
 "dm": false
 },
 {
@@ -12705,16 +12655,6 @@
 "d": "2025-12-11",
 "cap": 30,
 "lic": "2025-12-11",
-"dm": false
-},
-{
-"n": "Guan A Mo",
-"t": "Restaurant or café",
-"a": "145 Dumbarton Road, Glasgow",
-"pc": "G11 6PT",
-"mk": "Glasgow",
-"d": "2025-12-09",
-"f": "1899259",
 "dm": false
 },
 {

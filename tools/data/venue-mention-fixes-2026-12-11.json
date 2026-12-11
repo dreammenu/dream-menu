@@ -1,0 +1,3093 @@
+{
+ "note": "Venue-to-dish audit, 11 Dec 2026 (Gordon: \"I find it hard to believe Maki and Ramen is one of the most popular martinis, check if over categorising or misaligning\"). Every venue mention was rebuilt from MENU RESPONSES: venue cells read against the answer text, plus answers that name a venue whose venue cell is blank (only where exactly one known venue is named and the name is not a common word). Fixes: duplicate submissions (rows 70 and 971 repeat 69 and 970) removed; answers that name another place moved or removed (Scott's in Largs is not Bonnar's at The Scott; the Edinburgh Pakora Bar is not the Glasgow one; 'chipsticks at Margot' is Margo, not Ox and Finch); miscoded dishes unlinked (oyster mushrooms are not oysters, Ka Pao's shrimp corn ribs are not prawns, Panang curry is not pad thai, mozzarella sticks are not loaded fries, a lychee martini is not a classic martini, row 970's soup is not chips); 'A or B' answers credit both venues (Singh Street for the lychee martini); dish links the site was missing are added ('link' adds the dish to a mention already counted; 'add' adds a mention the site never counted).",
+ "ops": [
+  {
+   "row": 63,
+   "op": "remove",
+   "v": "henry-healy-mitchell-street-x",
+   "c": "k",
+   "cat": "Margarita (classic / frozen)",
+   "why": "Henry's in Shawlands, not Henry Healy: Spicy Marg from Henry's"
+  },
+  {
+   "row": 63,
+   "op": "add",
+   "v": "henrys-cafe-bar-restaurant-x",
+   "c": "k",
+   "cat": "Spicy margarita",
+   "q": "Spicy Marg from Henry's"
+  },
+  {
+   "row": 396,
+   "op": "remove",
+   "v": "henry-healy-mitchell-street-x",
+   "c": "k",
+   "cat": "Margarita (classic / frozen)",
+   "why": "Henry's in Shawlands, not Henry Healy: I love a Spicy Marg, especially from Henry's in Shawlands"
+  },
+  {
+   "row": 396,
+   "op": "add",
+   "v": "henrys-cafe-bar-restaurant-x",
+   "c": "k",
+   "cat": "Spicy margarita",
+   "q": "I love a Spicy Marg, especially from Henry's in Shawlands"
+  },
+  {
+   "row": 70,
+   "op": "remove",
+   "v": "cardosi-s-x",
+   "c": "s",
+   "cat": "Bruschetta / toast",
+   "why": "row 70 repeats row 69 (duplicate submission)"
+  },
+  {
+   "row": 70,
+   "op": "remove",
+   "v": "gost-bar-restaurant-x",
+   "c": "m",
+   "cat": "Steak (unspecified cut)",
+   "why": "row 70 repeats row 69 (duplicate submission)"
+  },
+  {
+   "row": 70,
+   "op": "remove",
+   "v": "munros-restaurant-x",
+   "c": "d",
+   "cat": "Yorkshire puddings",
+   "why": "row 70 repeats row 69 (duplicate submission)"
+  },
+  {
+   "row": 144,
+   "op": "remove",
+   "v": "the-pakora-bar-x",
+   "c": "s",
+   "cat": "Haggis bon bons / haggis",
+   "why": "answer names another place: I recently tried The Pakora Bar, Edinburgh - could sit and eat their Haggis or Chicken Pak"
+  },
+  {
+   "row": 161,
+   "op": "unlink",
+   "v": "panang-x",
+   "c": "m",
+   "cat": "Pad thai",
+   "why": "dish miscoded: It’s got to be Panang’s red thai chicken curry (with extra chillies!) + their coconut rice"
+  },
+  {
+   "row": 167,
+   "op": "unlink",
+   "v": "smokey-trotters-kitchen-x",
+   "c": "d",
+   "cat": "Skinny / French fries",
+   "why": "dish miscoded: flaming hot cheeto mozarella sticks from Smokey Trotters! I think about these daily"
+  },
+  {
+   "row": 168,
+   "op": "unlink",
+   "v": "maki-ramen-x",
+   "c": "k",
+   "cat": "Dirty / classic martini",
+   "why": "dish miscoded: Lychee Martini - Singh Street or Maki & Ramen"
+  },
+  {
+   "row": 168,
+   "op": "link",
+   "v": "maki-ramen-x",
+   "c": "k",
+   "cat": "Cocktail (other / named house cocktail)",
+   "why": "a lychee martini is a house cocktail"
+  },
+  {
+   "row": 278,
+   "op": "unlink",
+   "v": "ka-pao-x",
+   "c": "d",
+   "cat": "Oysters",
+   "why": "dish miscoded: The Salt and Szechuan pepper oyster mushrooms from Ka Pao, not even a bit fan of Mushrooms"
+  },
+  {
+   "row": 291,
+   "op": "unlink",
+   "v": "ka-pao-x",
+   "c": "d",
+   "cat": "Oysters",
+   "why": "dish miscoded: Oyster Mushrooms from Kapao"
+  },
+  {
+   "row": 324,
+   "op": "remove",
+   "v": "bonnar-s-at-the-scott-edinburgh",
+   "c": "d",
+   "cat": "Skinny / French fries",
+   "why": "answer names another place: It would have to be any form of truffle and Parmesan fries! I just think it’s the most per"
+  },
+  {
+   "row": 419,
+   "op": "unlink",
+   "v": "ka-pao-x",
+   "c": "d",
+   "cat": "Prawns / langoustines",
+   "why": "dish miscoded: The shrimp, coconut and lime corn ribs from Ka Pao"
+  },
+  {
+   "row": 505,
+   "op": "remove",
+   "v": "bonnar-s-at-the-scott-edinburgh",
+   "c": "m",
+   "cat": "Steak (unspecified cut)",
+   "why": "answer names another place: Rib eye steak med/rare from Scott's at Largs."
+  },
+  {
+   "row": 505,
+   "op": "remove",
+   "v": "bonnar-s-at-the-scott-edinburgh",
+   "c": "d",
+   "cat": "Skinny / French fries",
+   "why": "answer names another place: Side of Fries from Scott's at Largs"
+  },
+  {
+   "row": 737,
+   "op": "remove",
+   "v": "ox-and-finch-x",
+   "c": "s",
+   "cat": "Fried potatoes / chips",
+   "why": "answer names another place: Was blown away by both the Chipsticks with Taramasalata at Margot and also the Whipped Cod"
+  },
+  {
+   "row": 737,
+   "op": "add",
+   "v": "margo-x",
+   "c": "s",
+   "cat": "Fried potatoes / chips",
+   "q": "Was blown away by both the Chipsticks with Taramasalata at Margot and also the Whipped Cod Roe at Ox & Finch in the last few months. Sister venues so hopefully saying both is ok!"
+  },
+  {
+   "row": 754,
+   "op": "unlink",
+   "v": "ka-pao-x",
+   "c": "s",
+   "cat": "Prawns / langoustines",
+   "why": "dish miscoded: I’d probably have to do the salted coconut, shrimp and lime corn ribs from Ka Pao, I can’t"
+  },
+  {
+   "row": 770,
+   "op": "unlink",
+   "v": "ka-pao-x",
+   "c": "s",
+   "cat": "Oysters",
+   "why": "dish miscoded: Ka Pao salt and Szechuan pepper oyster mushrooms"
+  },
+  {
+   "row": 812,
+   "op": "unlink",
+   "v": "panang-x",
+   "c": "m",
+   "cat": "Pad thai",
+   "why": "dish miscoded: Hands down, without a shadow of a doubt, Chicken Panang Curry from Soi One Seafood in Lone"
+  },
+  {
+   "row": 845,
+   "op": "remove",
+   "v": "the-pakora-bar-x",
+   "c": "s",
+   "cat": "Haggis bon bons / haggis",
+   "why": "answer names another place: Haggis pakora from Murphy’s Pakora Bar 🤩 with the crispy kale..I’m not normally a fan of k"
+  },
+  {
+   "row": 845,
+   "op": "add",
+   "v": "murphy-s-pakora-glasgow",
+   "c": "s",
+   "cat": "Haggis bon bons / haggis",
+   "q": "Haggis pakora from Murphy’s Pakora Bar 🤩 with the crispy kale..I’m not normally a fan of kale, but from here…It’s just so damn good"
+  },
+  {
+   "row": 971,
+   "op": "remove",
+   "v": "dakhin-x",
+   "c": "m",
+   "cat": "Dosa / South Indian",
+   "why": "row 971 repeats row 970 (duplicate submission)"
+  },
+  {
+   "row": 2,
+   "op": "link",
+   "v": "gost-bar-restaurant-x",
+   "c": "s",
+   "cat": "Other",
+   "why": "mention already counted, dish link missing"
+  },
+  {
+   "row": 30,
+   "op": "link",
+   "v": "margo-x",
+   "c": "p",
+   "cat": "Chocolate (other)",
+   "why": "mention already counted, dish link missing"
+  },
+  {
+   "row": 35,
+   "op": "link",
+   "v": "margo-x",
+   "c": "p",
+   "cat": "Chocolate (other)",
+   "why": "mention already counted, dish link missing"
+  },
+  {
+   "row": 96,
+   "op": "link",
+   "v": "margo-x",
+   "c": "p",
+   "cat": "Chocolate (other)",
+   "why": "mention already counted, dish link missing"
+  },
+  {
+   "row": 31,
+   "op": "link",
+   "v": "margo-x",
+   "c": "m",
+   "cat": "Steak (unspecified cut)",
+   "why": "mention already counted, dish link missing"
+  },
+  {
+   "row": 96,
+   "op": "link",
+   "v": "margo-x",
+   "c": "d",
+   "cat": "Crispy / smashed potatoes",
+   "why": "mention already counted, dish link missing"
+  },
+  {
+   "row": 104,
+   "op": "link",
+   "v": "margo-x",
+   "c": "p",
+   "cat": "Chocolate cake / fudge cake",
+   "why": "mention already counted, dish link missing"
+  },
+  {
+   "row": 115,
+   "op": "link",
+   "v": "margo-x",
+   "c": "p",
+   "cat": "Sweets / sweeties",
+   "why": "mention already counted, dish link missing"
+  },
+  {
+   "row": 208,
+   "op": "link",
+   "v": "margo-x",
+   "c": "m",
+   "cat": "Cod / hake / white fish",
+   "why": "mention already counted, dish link missing"
+  },
+  {
+   "row": 246,
+   "op": "link",
+   "v": "margo-x",
+   "c": "d",
+   "cat": "Tenderstem / broccoli",
+   "why": "mention already counted, dish link missing"
+  },
+  {
+   "row": 301,
+   "op": "link",
+   "v": "margo-x",
+   "c": "s",
+   "cat": "Steak tartare / carpaccio",
+   "why": "mention already counted, dish link missing"
+  },
+  {
+   "row": 304,
+   "op": "link",
+   "v": "margo-x",
+   "c": "m",
+   "cat": "Duck",
+   "why": "mention already counted, dish link missing"
+  },
+  {
+   "row": 490,
+   "op": "link",
+   "v": "margo-x",
+   "c": "s",
+   "cat": "Fried potatoes / chips",
+   "why": "mention already counted, dish link missing"
+  },
+  {
+   "row": 512,
+   "op": "link",
+   "v": "margo-x",
+   "c": "d",
+   "cat": "Chunky / triple-cooked chips",
+   "why": "mention already counted, dish link missing"
+  },
+  {
+   "row": 691,
+   "op": "link",
+   "v": "margo-x",
+   "c": "s",
+   "cat": "Sourdough / bread and butter",
+   "why": "mention already counted, dish link missing"
+  },
+  {
+   "row": 793,
+   "op": "link",
+   "v": "margo-x",
+   "c": "p",
+   "cat": "Gelato",
+   "why": "mention already counted, dish link missing"
+  },
+  {
+   "row": 15,
+   "op": "add",
+   "v": "margo-x",
+   "c": "p",
+   "cat": "Tiramisu",
+   "why": "second venue named in the same answer"
+  },
+  {
+   "row": 1280,
+   "op": "add",
+   "v": "margo-x",
+   "c": "s",
+   "cat": "Beetroot / root veg",
+   "why": "blank:Charred kabocha pumpkin, white soy, date and chili - Margo, Merchant City. Spicy, sweet, and perfect for a chilly, Autumn day."
+  },
+  {
+   "row": 57,
+   "op": "add",
+   "v": "paesano-pizza-west-end-x",
+   "c": "p",
+   "cat": "Tiramisu",
+   "why": "second venue named in the same answer"
+  },
+  {
+   "row": 648,
+   "op": "link",
+   "v": "paesano-pizza-west-end-x",
+   "c": "m",
+   "cat": "Pork (other)",
+   "why": "mention already counted, dish link missing"
+  },
+  {
+   "row": 7,
+   "op": "link",
+   "v": "porter-rye-x",
+   "c": "d",
+   "cat": "Sourdough / bread and butter",
+   "why": "mention already counted, dish link missing"
+  },
+  {
+   "row": 8,
+   "op": "link",
+   "v": "the-loveable-rogue-x",
+   "c": "s",
+   "cat": "Haggis bon bons / haggis",
+   "why": "mention already counted, dish link missing"
+  },
+  {
+   "row": 9,
+   "op": "link",
+   "v": "the-loveable-rogue-x",
+   "c": "p",
+   "cat": "Chocolate tart",
+   "why": "mention already counted, dish link missing"
+  },
+  {
+   "row": 10,
+   "op": "link",
+   "v": "the-loveable-rogue-x",
+   "c": "s",
+   "cat": "Goat's cheese",
+   "why": "mention already counted, dish link missing"
+  },
+  {
+   "row": 156,
+   "op": "link",
+   "v": "the-loveable-rogue-x",
+   "c": "s",
+   "cat": "Goat's cheese",
+   "why": "mention already counted, dish link missing"
+  },
+  {
+   "row": 25,
+   "op": "link",
+   "v": "the-loveable-rogue-x",
+   "c": "d",
+   "cat": "Tenderstem / broccoli",
+   "why": "mention already counted, dish link missing"
+  },
+  {
+   "row": 167,
+   "op": "link",
+   "v": "the-loveable-rogue-x",
+   "c": "m",
+   "cat": "Steak frites / steak and chips",
+   "why": "mention already counted, dish link missing"
+  },
+  {
+   "row": 590,
+   "op": "link",
+   "v": "the-loveable-rogue-x",
+   "c": "k",
+   "cat": "Pornstar martini",
+   "why": "mention already counted, dish link missing"
+  },
+  {
+   "row": 8,
+   "op": "link",
+   "v": "celino-s-partick-x",
+   "c": "p",
+   "cat": "Tiramisu",
+   "why": "mention already counted, dish link missing"
+  },
+  {
+   "row": 418,
+   "op": "link",
+   "v": "celino-s-partick-x",
+   "c": "p",
+   "cat": "Tiramisu",
+   "why": "mention already counted, dish link missing"
+  },
+  {
+   "row": 982,
+   "op": "link",
+   "v": "celino-s-partick-x",
+   "c": "p",
+   "cat": "Tiramisu",
+   "why": "mention already counted, dish link missing"
+  },
+  {
+   "row": 1046,
+   "op": "link",
+   "v": "celino-s-partick-x",
+   "c": "p",
+   "cat": "Tiramisu",
+   "why": "mention already counted, dish link missing"
+  },
+  {
+   "row": 572,
+   "op": "link",
+   "v": "celino-s-partick-x",
+   "c": "s",
+   "cat": "Arancini",
+   "why": "mention already counted, dish link missing"
+  },
+  {
+   "row": 598,
+   "op": "link",
+   "v": "celino-s-partick-x",
+   "c": "p",
+   "cat": "Sticky toffee pudding",
+   "why": "mention already counted, dish link missing"
+  },
+  {
+   "row": 687,
+   "op": "link",
+   "v": "celino-s-partick-x",
+   "c": "s",
+   "cat": "Prawn cocktail",
+   "why": "mention already counted, dish link missing"
+  },
+  {
+   "row": 248,
+   "op": "add",
+   "v": "roya-x",
+   "c": "m",
+   "cat": "Rack of lamb / lamb chops",
+   "why": "blank:Royâ is my favourite restaurant in Glasgow and their lamb Chops with Chimichurri oil are stunning 👌🏼"
+  },
+  {
+   "row": 10,
+   "op": "link",
+   "v": "celantano-glasgow",
+   "c": "d",
+   "cat": "Potatoes (other)",
+   "why": "mention already counted, dish link missing"
+  },
+  {
+   "row": 86,
+   "op": "link",
+   "v": "la-vita-spuntini-city-centre-x",
+   "c": "d",
+   "cat": "Padron peppers",
+   "why": "mention already counted, dish link missing"
+  },
+  {
+   "row": 1269,
+   "op": "add",
+   "v": "heytea-byres-road-x",
+   "c": "k",
+   "cat": "Bubble tea / milk tea",
+   "why": "blank:Cloud Coconut Blue - Heytea"
+  },
+  {
+   "row": 11,
+   "op": "link",
+   "v": "heytea-byres-road-x",
+   "c": "k",
+   "cat": "Bubble tea / milk tea",
+   "why": "mention already counted, dish link missing"
+  },
+  {
+   "row": 97,
+   "op": "link",
+   "v": "heytea-byres-road-x",
+   "c": "k",
+   "cat": "Bubble tea / milk tea",
+   "why": "mention already counted, dish link missing"
+  },
+  {
+   "row": 255,
+   "op": "link",
+   "v": "ox-and-finch-x",
+   "c": "d",
+   "cat": "Other",
+   "why": "mention already counted, dish link missing"
+  },
+  {
+   "row": 570,
+   "op": "link",
+   "v": "ox-and-finch-x",
+   "c": "s",
+   "cat": "Other",
+   "why": "mention already counted, dish link missing"
+  },
+  {
+   "row": 1093,
+   "op": "link",
+   "v": "ox-and-finch-x",
+   "c": "d",
+   "cat": "Other",
+   "why": "mention already counted, dish link missing"
+  },
+  {
+   "row": 585,
+   "op": "link",
+   "v": "ox-and-finch-x",
+   "c": "m",
+   "cat": "Pad thai",
+   "why": "mention already counted, dish link missing"
+  },
+  {
+   "row": 1028,
+   "op": "link",
+   "v": "ox-and-finch-x",
+   "c": "s",
+   "cat": "Pork belly / pork bites",
+   "why": "mention already counted, dish link missing"
+  },
+  {
+   "row": 246,
+   "op": "add",
+   "v": "sugo-pasta-x",
+   "c": "p",
+   "cat": "Tiramisu",
+   "why": "second venue named in the same answer"
+  },
+  {
+   "row": 205,
+   "op": "link",
+   "v": "sugo-pasta-x",
+   "c": "s",
+   "cat": "Caprese / tomato salad",
+   "why": "mention already counted, dish link missing"
+  },
+  {
+   "row": 580,
+   "op": "link",
+   "v": "sugo-pasta-x",
+   "c": "s",
+   "cat": "Caprese / tomato salad",
+   "why": "mention already counted, dish link missing"
+  },
+  {
+   "row": 656,
+   "op": "link",
+   "v": "sugo-pasta-x",
+   "c": "s",
+   "cat": "Caprese / tomato salad",
+   "why": "mention already counted, dish link missing"
+  },
+  {
+   "row": 229,
+   "op": "link",
+   "v": "sugo-pasta-x",
+   "c": "s",
+   "cat": "Sourdough / bread and butter",
+   "why": "mention already counted, dish link missing"
+  },
+  {
+   "row": 251,
+   "op": "link",
+   "v": "sugo-pasta-x",
+   "c": "d",
+   "cat": "Burrata",
+   "why": "mention already counted, dish link missing"
+  },
+  {
+   "row": 457,
+   "op": "link",
+   "v": "sugo-pasta-x",
+   "c": "d",
+   "cat": "Mozzarella sticks / fried cheese",
+   "why": "mention already counted, dish link missing"
+  },
+  {
+   "row": 575,
+   "op": "link",
+   "v": "sugo-pasta-x",
+   "c": "p",
+   "cat": "Baked / New York cheesecake",
+   "why": "mention already counted, dish link missing"
+  },
+  {
+   "row": 736,
+   "op": "link",
+   "v": "sugo-pasta-x",
+   "c": "m",
+   "cat": "Short rib / braised beef",
+   "why": "mention already counted, dish link missing"
+  },
+  {
+   "row": 838,
+   "op": "link",
+   "v": "sugo-pasta-x",
+   "c": "p",
+   "cat": "Soft serve / Mr Whippy",
+   "why": "mention already counted, dish link missing"
+  },
+  {
+   "row": 1069,
+   "op": "link",
+   "v": "sugo-pasta-x",
+   "c": "m",
+   "cat": "Pad thai",
+   "why": "mention already counted, dish link missing"
+  },
+  {
+   "row": 631,
+   "op": "link",
+   "v": "chaophraya-x",
+   "c": "m",
+   "cat": "Pad thai",
+   "why": "mention already counted, dish link missing"
+  },
+  {
+   "row": 154,
+   "op": "link",
+   "v": "sebb-s-x",
+   "c": "s",
+   "cat": "Other",
+   "why": "mention already counted, dish link missing"
+  },
+  {
+   "row": 43,
+   "op": "add",
+   "v": "sebb-s-x",
+   "c": "m",
+   "cat": "Tapas / small plates",
+   "why": "blank:The entire Sebb’s menu! I love small plates and getting a bit of everything to share."
+  },
+  {
+   "row": 1149,
+   "op": "link",
+   "v": "sebb-s-x",
+   "c": "s",
+   "cat": "Mushrooms",
+   "why": "mention already counted, dish link missing"
+  },
+  {
+   "row": 57,
+   "op": "add",
+   "v": "sylvan-x",
+   "c": "d",
+   "cat": "Carrots / roasted veg",
+   "why": "blank:Sylvan fo this smoked tomato thing and it's genuinely made me only ever want smoked tomatoes."
+  },
+  {
+   "row": 734,
+   "op": "add",
+   "v": "sylvan-x",
+   "c": "d",
+   "cat": "Carrots / roasted veg",
+   "why": "blank:My favourite restaurant in Glasgow is Sylvan on Woodlands Road, and I think I would have a wee side of their friend goats cheese with beetroot chutney. I would "
+  },
+  {
+   "row": 749,
+   "op": "add",
+   "v": "sylvan-x",
+   "c": "d",
+   "cat": "Carrots / roasted veg",
+   "why": "blank:Those smoked tomaotes from sylvan. I could happily die in a plate of them. Petition for them to make a comeback starts now"
+  },
+  {
+   "row": 57,
+   "op": "add",
+   "v": "sylvan-x",
+   "c": "k",
+   "cat": "Amaretto sour",
+   "why": "blank:Anything off the wine menu from Sylvan, an amaretto sour or a whisky sour."
+  },
+  {
+   "row": 341,
+   "op": "add",
+   "v": "sylvan-x",
+   "c": "s",
+   "cat": "Mushrooms",
+   "why": "blank:The smoked tomatoes at Sylvan."
+  },
+  {
+   "row": 983,
+   "op": "add",
+   "v": "sylvan-x",
+   "c": "s",
+   "cat": "Mushrooms",
+   "why": "blank:Smoked tomatoes with yoghurt and chilli butter from Sylvan"
+  },
+  {
+   "row": 496,
+   "op": "add",
+   "v": "sylvan-x",
+   "c": "p",
+   "cat": "Rice pudding",
+   "why": "blank:The rice pudding with plums from Sylvan in Glasgow"
+  },
+  {
+   "row": 934,
+   "op": "add",
+   "v": "sylvan-x",
+   "c": "d",
+   "cat": "Sourdough / bread and butter",
+   "why": "blank:Roast pears with fried bread and stilton custard from Sylvan"
+  },
+  {
+   "row": 1089,
+   "op": "add",
+   "v": "sylvan-x",
+   "c": "d",
+   "cat": "Hummus / dips",
+   "why": "blank:There’s this Fried goat’s cheese from Sylvan that I don’t think they do anymore. Caramelised around the edges with some sort of sweet chutney. Very good."
+  },
+  {
+   "row": 35,
+   "op": "add",
+   "v": "henrys-cafe-bar-restaurant-x",
+   "c": "k",
+   "cat": "Spicy margarita",
+   "why": "blank:Henry’s take on a spicy marg - I think it’s the number 3 on their menu 🍸"
+  },
+  {
+   "row": 657,
+   "op": "add",
+   "v": "henrys-cafe-bar-restaurant-x",
+   "c": "k",
+   "cat": "Margarita (classic / frozen)",
+   "why": "second venue named in the same answer"
+  },
+  {
+   "row": 793,
+   "op": "add",
+   "v": "henrys-cafe-bar-restaurant-x",
+   "c": "k",
+   "cat": "Spicy margarita",
+   "why": "second venue named in the same answer"
+  },
+  {
+   "row": 1046,
+   "op": "add",
+   "v": "el-jefes-x",
+   "c": "k",
+   "cat": "Margarita (classic / frozen)",
+   "why": "second venue named in the same answer"
+  },
+  {
+   "row": 18,
+   "op": "link",
+   "v": "el-jefes-x",
+   "c": "k",
+   "cat": "Spicy margarita",
+   "why": "mention already counted, dish link missing"
+  },
+  {
+   "row": 667,
+   "op": "link",
+   "v": "el-jefes-x",
+   "c": "d",
+   "cat": "Mac and cheese",
+   "why": "mention already counted, dish link missing"
+  },
+  {
+   "row": 761,
+   "op": "link",
+   "v": "el-jefes-x",
+   "c": "m",
+   "cat": "Burrito / fajitas / enchiladas",
+   "why": "mention already counted, dish link missing"
+  },
+  {
+   "row": 1170,
+   "op": "link",
+   "v": "el-jefes-x",
+   "c": "m",
+   "cat": "Nachos / loaded fries",
+   "why": "mention already counted, dish link missing"
+  },
+  {
+   "row": 29,
+   "op": "link",
+   "v": "crabshakk-finnieston-x",
+   "c": "d",
+   "cat": "Hummus / dips",
+   "why": "mention already counted, dish link missing"
+  },
+  {
+   "row": 170,
+   "op": "link",
+   "v": "crabshakk-finnieston-x",
+   "c": "d",
+   "cat": "Chunky / triple-cooked chips",
+   "why": "mention already counted, dish link missing"
+  },
+  {
+   "row": 301,
+   "op": "link",
+   "v": "crabshakk-finnieston-x",
+   "c": "k",
+   "cat": "Negroni",
+   "why": "mention already counted, dish link missing"
+  },
+  {
+   "row": 780,
+   "op": "link",
+   "v": "crabshakk-finnieston-x",
+   "c": "p",
+   "cat": "Meringue",
+   "why": "mention already counted, dish link missing"
+  },
+  {
+   "row": 1125,
+   "op": "link",
+   "v": "crabshakk-finnieston-x",
+   "c": "m",
+   "cat": "Seafood pasta",
+   "why": "mention already counted, dish link missing"
+  },
+  {
+   "row": 1231,
+   "op": "add",
+   "v": "five-march-x",
+   "c": "d",
+   "cat": "Crispy / smashed potatoes",
+   "why": "blank:Fried Baby Spuds with Aioli from Five March, Glasgow"
+  },
+  {
+   "row": 20,
+   "op": "link",
+   "v": "five-march-x",
+   "c": "d",
+   "cat": "Crispy / smashed potatoes",
+   "why": "mention already counted, dish link missing"
+  },
+  {
+   "row": 225,
+   "op": "link",
+   "v": "five-march-x",
+   "c": "d",
+   "cat": "Crispy / smashed potatoes",
+   "why": "mention already counted, dish link missing"
+  },
+  {
+   "row": 439,
+   "op": "link",
+   "v": "five-march-x",
+   "c": "d",
+   "cat": "Crispy / smashed potatoes",
+   "why": "mention already counted, dish link missing"
+  },
+  {
+   "row": 585,
+   "op": "link",
+   "v": "five-march-x",
+   "c": "d",
+   "cat": "Crispy / smashed potatoes",
+   "why": "mention already counted, dish link missing"
+  },
+  {
+   "row": 599,
+   "op": "link",
+   "v": "five-march-x",
+   "c": "d",
+   "cat": "Crispy / smashed potatoes",
+   "why": "mention already counted, dish link missing"
+  },
+  {
+   "row": 1099,
+   "op": "link",
+   "v": "five-march-x",
+   "c": "d",
+   "cat": "Crispy / smashed potatoes",
+   "why": "mention already counted, dish link missing"
+  },
+  {
+   "row": 35,
+   "op": "link",
+   "v": "five-march-x",
+   "c": "d",
+   "cat": "Potatoes (other)",
+   "why": "mention already counted, dish link missing"
+  },
+  {
+   "row": 91,
+   "op": "link",
+   "v": "five-march-x",
+   "c": "d",
+   "cat": "Potatoes (other)",
+   "why": "mention already counted, dish link missing"
+  },
+  {
+   "row": 888,
+   "op": "link",
+   "v": "five-march-x",
+   "c": "d",
+   "cat": "Potatoes (other)",
+   "why": "mention already counted, dish link missing"
+  },
+  {
+   "row": 115,
+   "op": "link",
+   "v": "five-march-x",
+   "c": "d",
+   "cat": "Carrots / roasted veg",
+   "why": "mention already counted, dish link missing"
+  },
+  {
+   "row": 698,
+   "op": "link",
+   "v": "five-march-x",
+   "c": "d",
+   "cat": "Georgian / Eastern European sides",
+   "why": "mention already counted, dish link missing"
+  },
+  {
+   "row": 780,
+   "op": "link",
+   "v": "five-march-x",
+   "c": "d",
+   "cat": "Side / house salad",
+   "why": "mention already counted, dish link missing"
+  },
+  {
+   "row": 21,
+   "op": "link",
+   "v": "suissi-vegan-kitchen-x",
+   "c": "d",
+   "cat": "Other",
+   "why": "mention already counted, dish link missing"
+  },
+  {
+   "row": 458,
+   "op": "link",
+   "v": "chateau-x-steakhouse-glasgow-west-end-x",
+   "c": "d",
+   "cat": "Carrots / roasted veg",
+   "why": "mention already counted, dish link missing"
+  },
+  {
+   "row": 883,
+   "op": "link",
+   "v": "ka-pao-x",
+   "c": "s",
+   "cat": "Oysters",
+   "why": "mention already counted, dish link missing"
+  },
+  {
+   "row": 191,
+   "op": "link",
+   "v": "maki-ramen-x",
+   "c": "d",
+   "cat": "Chicken tenders / popcorn chicken",
+   "why": "mention already counted, dish link missing"
+  },
+  {
+   "row": 693,
+   "op": "link",
+   "v": "maki-ramen-x",
+   "c": "p",
+   "cat": "Victoria sponge / sponge cake",
+   "why": "mention already counted, dish link missing"
+  },
+  {
+   "row": 1166,
+   "op": "add",
+   "v": "ottoman-coffeehouse-x",
+   "c": "k",
+   "cat": "Coffee (other)",
+   "why": "blank:V60 - Ottoman coffeehouse, Glasgow"
+  },
+  {
+   "row": 36,
+   "op": "link",
+   "v": "toast-tea-x",
+   "c": "d",
+   "cat": "Chicken tenders / popcorn chicken",
+   "why": "mention already counted, dish link missing"
+  },
+  {
+   "row": 853,
+   "op": "link",
+   "v": "toast-tea-x",
+   "c": "m",
+   "cat": "Tuna / swordfish",
+   "why": "mention already counted, dish link missing"
+  },
+  {
+   "row": 165,
+   "op": "link",
+   "v": "dishoom-x",
+   "c": "m",
+   "cat": "Chicken tikka masala",
+   "why": "mention already counted, dish link missing"
+  },
+  {
+   "row": 986,
+   "op": "link",
+   "v": "dishoom-x",
+   "c": "d",
+   "cat": "Sausage / pigs in blankets",
+   "why": "mention already counted, dish link missing"
+  },
+  {
+   "row": 37,
+   "op": "link",
+   "v": "banca-di-roma-x",
+   "c": "d",
+   "cat": "Truffle fries",
+   "why": "mention already counted, dish link missing"
+  },
+  {
+   "row": 218,
+   "op": "link",
+   "v": "el-santo-bar-and-restaurant-x",
+   "c": "p",
+   "cat": "Other",
+   "why": "mention already counted, dish link missing"
+  },
+  {
+   "row": 45,
+   "op": "link",
+   "v": "leonardo-s-glasgow-x",
+   "c": "m",
+   "cat": "Steak (unspecified cut)",
+   "why": "mention already counted, dish link missing"
+  },
+  {
+   "row": 45,
+   "op": "link",
+   "v": "finsbay-flatiron-glasgow",
+   "c": "d",
+   "cat": "Chunky / triple-cooked chips",
+   "why": "mention already counted, dish link missing"
+  },
+  {
+   "row": 47,
+   "op": "link",
+   "v": "the-cotton-house-x",
+   "c": "s",
+   "cat": "Pork belly / pork bites",
+   "why": "mention already counted, dish link missing"
+  },
+  {
+   "row": 48,
+   "op": "link",
+   "v": "west-side-tavern-x",
+   "c": "m",
+   "cat": "Chicken parmigiana / schnitzel",
+   "why": "mention already counted, dish link missing"
+  },
+  {
+   "row": 401,
+   "op": "link",
+   "v": "west-side-tavern-x",
+   "c": "m",
+   "cat": "Pizza (other)",
+   "why": "mention already counted, dish link missing"
+  },
+  {
+   "row": 432,
+   "op": "link",
+   "v": "west-side-tavern-x",
+   "c": "d",
+   "cat": "Truffle fries",
+   "why": "mention already counted, dish link missing"
+  },
+  {
+   "row": 124,
+   "op": "link",
+   "v": "smokey-trotters-kitchen-x",
+   "c": "d",
+   "cat": "Skinny / French fries",
+   "why": "mention already counted, dish link missing"
+  },
+  {
+   "row": 1086,
+   "op": "link",
+   "v": "battlefield-rest-x",
+   "c": "m",
+   "cat": "Short rib / braised beef",
+   "why": "mention already counted, dish link missing"
+  },
+  {
+   "row": 173,
+   "op": "link",
+   "v": "alma-mexicana-glasgow",
+   "c": "m",
+   "cat": "Burrito / fajitas / enchiladas",
+   "why": "mention already counted, dish link missing"
+  },
+  {
+   "row": 108,
+   "op": "add",
+   "v": "turkiye-efes-restaurant-x",
+   "c": "m",
+   "cat": "Kebab / souvlaki / gyros",
+   "why": "blank:Mixed shish (Turkiye Efes)"
+  },
+  {
+   "row": 115,
+   "op": "link",
+   "v": "the-real-wan-x",
+   "c": "m",
+   "cat": "Tagine / Middle Eastern",
+   "why": "mention already counted, dish link missing"
+  },
+  {
+   "row": 420,
+   "op": "link",
+   "v": "big-counter-x",
+   "c": "m",
+   "cat": "Tapas / small plates",
+   "why": "mention already counted, dish link missing"
+  },
+  {
+   "row": 639,
+   "op": "link",
+   "v": "big-counter-x",
+   "c": "m",
+   "cat": "Tapas / small plates",
+   "why": "mention already counted, dish link missing"
+  },
+  {
+   "row": 63,
+   "op": "link",
+   "v": "loop-scoop-x",
+   "c": "p",
+   "cat": "Gelato",
+   "why": "mention already counted, dish link missing"
+  },
+  {
+   "row": 68,
+   "op": "link",
+   "v": "malocchio-x",
+   "c": "p",
+   "cat": "Sticky toffee pudding",
+   "why": "mention already counted, dish link missing"
+  },
+  {
+   "row": 73,
+   "op": "link",
+   "v": "malocchio-x",
+   "c": "k",
+   "cat": "Hugo / limoncello / other spritz",
+   "why": "mention already counted, dish link missing"
+  },
+  {
+   "row": 305,
+   "op": "add",
+   "v": "malocchio-x",
+   "c": "p",
+   "cat": "Tiramisu",
+   "why": "second venue named in the same answer"
+  },
+  {
+   "row": 457,
+   "op": "add",
+   "v": "malocchio-x",
+   "c": "p",
+   "cat": "Tiramisu",
+   "why": "second venue named in the same answer"
+  },
+  {
+   "row": 154,
+   "op": "link",
+   "v": "malocchio-x",
+   "c": "p",
+   "cat": "Sundae / knickerbocker glory",
+   "why": "mention already counted, dish link missing"
+  },
+  {
+   "row": 324,
+   "op": "link",
+   "v": "malocchio-x",
+   "c": "p",
+   "cat": "Sundae / knickerbocker glory",
+   "why": "mention already counted, dish link missing"
+  },
+  {
+   "row": 599,
+   "op": "link",
+   "v": "malocchio-x",
+   "c": "s",
+   "cat": "Burrata / stracciatella",
+   "why": "mention already counted, dish link missing"
+  },
+  {
+   "row": 656,
+   "op": "link",
+   "v": "malocchio-x",
+   "c": "d",
+   "cat": "Crispy / smashed potatoes",
+   "why": "mention already counted, dish link missing"
+  },
+  {
+   "row": 69,
+   "op": "link",
+   "v": "cardosi-s-x",
+   "c": "s",
+   "cat": "Bruschetta / toast",
+   "why": "mention already counted, dish link missing"
+  },
+  {
+   "row": 69,
+   "op": "link",
+   "v": "munros-restaurant-x",
+   "c": "d",
+   "cat": "Yorkshire puddings",
+   "why": "mention already counted, dish link missing"
+  },
+  {
+   "row": 543,
+   "op": "link",
+   "v": "brett-x",
+   "c": "m",
+   "cat": "Vegetarian / vegan main",
+   "why": "mention already counted, dish link missing"
+  },
+  {
+   "row": 77,
+   "op": "link",
+   "v": "ramen-dayo-x",
+   "c": "d",
+   "cat": "Carrots / roasted veg",
+   "why": "mention already counted, dish link missing"
+  },
+  {
+   "row": 312,
+   "op": "add",
+   "v": "fat-hippo-glasgow-x",
+   "c": "m",
+   "cat": "Burger (other)",
+   "why": "blank:Peanut butter and jelly burgers from fat hippo"
+  },
+  {
+   "row": 795,
+   "op": "add",
+   "v": "fat-hippo-glasgow-x",
+   "c": "d",
+   "cat": "Chicken tenders / popcorn chicken",
+   "why": "blank:Crunchy chicken tenders (Fat Hippo did a crunchy nut coated special once that was phenomenal, so that texture)"
+  },
+  {
+   "row": 80,
+   "op": "link",
+   "v": "bantawala-by-masala-twist-x",
+   "c": "s",
+   "cat": "Tikka / tandoori starters",
+   "why": "mention already counted, dish link missing"
+  },
+  {
+   "row": 80,
+   "op": "link",
+   "v": "bantawala-by-masala-twist-x",
+   "c": "m",
+   "cat": "Breakfast / brunch",
+   "why": "mention already counted, dish link missing"
+  },
+  {
+   "row": 926,
+   "op": "link",
+   "v": "bantawala-by-masala-twist-x",
+   "c": "s",
+   "cat": "Samosa",
+   "why": "mention already counted, dish link missing"
+  },
+  {
+   "row": 240,
+   "op": "add",
+   "v": "la-gelatessa-gelato-coffee-x",
+   "c": "p",
+   "cat": "Gelato",
+   "why": "blank:La Gelatessa, literally any flavour I have tried is amazing"
+  },
+  {
+   "row": 615,
+   "op": "add",
+   "v": "la-gelatessa-gelato-coffee-x",
+   "c": "p",
+   "cat": "Gelato",
+   "why": "blank:La Gelatessa in the Southside has the best ice cream I've ever tasted. They change their menu regularly so I always like to try new flavours."
+  },
+  {
+   "row": 623,
+   "op": "add",
+   "v": "la-gelatessa-gelato-coffee-x",
+   "c": "p",
+   "cat": "Gelato",
+   "why": "blank:Any flavour of gelato from La gelatessa"
+  },
+  {
+   "row": 722,
+   "op": "add",
+   "v": "la-gelatessa-gelato-coffee-x",
+   "c": "p",
+   "cat": "Gelato",
+   "why": "blank:A few scoops of La Gelatessa, especially their salted pistachio or brown butter."
+  },
+  {
+   "row": 585,
+   "op": "link",
+   "v": "outlier-x",
+   "c": "p",
+   "cat": "Chocolate mousse / pot",
+   "why": "mention already counted, dish link missing"
+  },
+  {
+   "row": 95,
+   "op": "link",
+   "v": "yummy-roast-glasgow-x",
+   "c": "m",
+   "cat": "Sunday roast / roast dinner",
+   "why": "mention already counted, dish link missing"
+  },
+  {
+   "row": 95,
+   "op": "link",
+   "v": "sunny-acre-x",
+   "c": "d",
+   "cat": "Other",
+   "why": "mention already counted, dish link missing"
+  },
+  {
+   "row": 98,
+   "op": "link",
+   "v": "aroma-coffee-kitchen-x",
+   "c": "d",
+   "cat": "Other",
+   "why": "mention already counted, dish link missing"
+  },
+  {
+   "row": 105,
+   "op": "link",
+   "v": "moss-edinburgh",
+   "c": "s",
+   "cat": "Other",
+   "why": "mention already counted, dish link missing"
+  },
+  {
+   "row": 210,
+   "op": "link",
+   "v": "station-kitchen-glasgow",
+   "c": "d",
+   "cat": "Creamed spinach / greens",
+   "why": "mention already counted, dish link missing"
+  },
+  {
+   "row": 110,
+   "op": "link",
+   "v": "the-brunch-club-x",
+   "c": "m",
+   "cat": "Peri peri / grilled chicken",
+   "why": "mention already counted, dish link missing"
+  },
+  {
+   "row": 185,
+   "op": "add",
+   "v": "mcdonald-s-x",
+   "c": "d",
+   "cat": "Skinny / French fries",
+   "why": "blank:You can’t beat McDonald’s fries 🍟"
+  },
+  {
+   "row": 927,
+   "op": "add",
+   "v": "mcdonald-s-x",
+   "c": "d",
+   "cat": "Skinny / French fries",
+   "why": "blank:I'm a sucker for McDonald's fries 🍟"
+  },
+  {
+   "row": 1023,
+   "op": "add",
+   "v": "mcdonald-s-x",
+   "c": "d",
+   "cat": "Skinny / French fries",
+   "why": "blank:Dream side dish is the soggiest most salty McDonald’s fries I can get my hands on"
+  },
+  {
+   "row": 1252,
+   "op": "add",
+   "v": "mcdonald-s-x",
+   "c": "k",
+   "cat": "Diet Coke / Coke Zero",
+   "why": "blank:You can't beat a McDonald's Diet Coke"
+  },
+  {
+   "row": 1060,
+   "op": "add",
+   "v": "mcdonald-s-x",
+   "c": "p",
+   "cat": "Sundae / knickerbocker glory",
+   "why": "blank:McDonald's Fudge Sundae from the 90s"
+  },
+  {
+   "row": 92,
+   "op": "add",
+   "v": "mother-india-restaurant-x",
+   "c": "m",
+   "cat": "Butter chicken",
+   "why": "blank:Mother India cafe butter chicken, with garlic naan."
+  },
+  {
+   "row": 254,
+   "op": "add",
+   "v": "mother-india-restaurant-x",
+   "c": "s",
+   "cat": "Beetroot / root veg",
+   "why": "blank:Garlic nan and beetroot hummus from mother india"
+  },
+  {
+   "row": 770,
+   "op": "add",
+   "v": "mother-india-restaurant-x",
+   "c": "p",
+   "cat": "Gulab jamun / Indian sweets",
+   "why": "blank:Mother India Gulab Jamun and ice cream"
+  },
+  {
+   "row": 114,
+   "op": "link",
+   "v": "corner-shop-x",
+   "c": "d",
+   "cat": "Croquettes / croquetas",
+   "why": "mention already counted, dish link missing"
+  },
+  {
+   "row": 301,
+   "op": "link",
+   "v": "corner-shop-x",
+   "c": "d",
+   "cat": "Croquettes / croquetas",
+   "why": "mention already counted, dish link missing"
+  },
+  {
+   "row": 722,
+   "op": "link",
+   "v": "corner-shop-x",
+   "c": "d",
+   "cat": "Croquettes / croquetas",
+   "why": "mention already counted, dish link missing"
+  },
+  {
+   "row": 279,
+   "op": "link",
+   "v": "corner-shop-x",
+   "c": "d",
+   "cat": "Sourdough / bread and butter",
+   "why": "mention already counted, dish link missing"
+  },
+  {
+   "row": 341,
+   "op": "link",
+   "v": "corner-shop-x",
+   "c": "d",
+   "cat": "Potatoes (other)",
+   "why": "mention already counted, dish link missing"
+  },
+  {
+   "row": 1028,
+   "op": "link",
+   "v": "corner-shop-x",
+   "c": "d",
+   "cat": "Potatoes (other)",
+   "why": "mention already counted, dish link missing"
+  },
+  {
+   "row": 345,
+   "op": "link",
+   "v": "corner-shop-x",
+   "c": "s",
+   "cat": "Pork belly / pork bites",
+   "why": "mention already counted, dish link missing"
+  },
+  {
+   "row": 623,
+   "op": "link",
+   "v": "corner-shop-x",
+   "c": "s",
+   "cat": "Pork belly / pork bites",
+   "why": "mention already counted, dish link missing"
+  },
+  {
+   "row": 372,
+   "op": "link",
+   "v": "corner-shop-x",
+   "c": "s",
+   "cat": "Oysters",
+   "why": "mention already counted, dish link missing"
+  },
+  {
+   "row": 485,
+   "op": "link",
+   "v": "corner-shop-x",
+   "c": "s",
+   "cat": "Oysters",
+   "why": "mention already counted, dish link missing"
+  },
+  {
+   "row": 385,
+   "op": "link",
+   "v": "corner-shop-x",
+   "c": "d",
+   "cat": "Crispy / smashed potatoes",
+   "why": "mention already counted, dish link missing"
+  },
+  {
+   "row": 780,
+   "op": "link",
+   "v": "corner-shop-x",
+   "c": "k",
+   "cat": "Dirty / classic martini",
+   "why": "mention already counted, dish link missing"
+  },
+  {
+   "row": 1005,
+   "op": "link",
+   "v": "corner-shop-x",
+   "c": "d",
+   "cat": "Chorizo",
+   "why": "mention already counted, dish link missing"
+  },
+  {
+   "row": 1067,
+   "op": "link",
+   "v": "corner-shop-x",
+   "c": "k",
+   "cat": "Cream soda / root beer",
+   "why": "mention already counted, dish link missing"
+  },
+  {
+   "row": 233,
+   "op": "link",
+   "v": "the-palmerston-x",
+   "c": "m",
+   "cat": "Sunday roast / roast dinner",
+   "why": "mention already counted, dish link missing"
+  },
+  {
+   "row": 1083,
+   "op": "link",
+   "v": "the-palmerston-x",
+   "c": "s",
+   "cat": "Olives",
+   "why": "mention already counted, dish link missing"
+  },
+  {
+   "row": 124,
+   "op": "link",
+   "v": "sushisamba-edinburgh-x",
+   "c": "s",
+   "cat": "Tempura",
+   "why": "mention already counted, dish link missing"
+  },
+  {
+   "row": 181,
+   "op": "link",
+   "v": "celentano-s-x",
+   "c": "s",
+   "cat": "Korean starters (kimchi, pancakes)",
+   "why": "mention already counted, dish link missing"
+  },
+  {
+   "row": 240,
+   "op": "link",
+   "v": "celentano-s-x",
+   "c": "s",
+   "cat": "Fish cakes / fish fritters",
+   "why": "mention already counted, dish link missing"
+  },
+  {
+   "row": 632,
+   "op": "link",
+   "v": "celentano-s-x",
+   "c": "s",
+   "cat": "Charcuterie / antipasti board",
+   "why": "mention already counted, dish link missing"
+  },
+  {
+   "row": 1111,
+   "op": "link",
+   "v": "celentano-s-x",
+   "c": "s",
+   "cat": "Olives",
+   "why": "mention already counted, dish link missing"
+  },
+  {
+   "row": 1219,
+   "op": "add",
+   "v": "hawksmoor-edinburgh-x",
+   "c": "m",
+   "cat": "Steak (unspecified cut)",
+   "why": "blank:Steak! - Hawksmoor"
+  },
+  {
+   "row": 1204,
+   "op": "add",
+   "v": "hawksmoor-edinburgh-x",
+   "c": "d",
+   "cat": "Mac and cheese",
+   "why": "blank:Hawksmoor Macaroni & Cheese "
+  },
+  {
+   "row": 133,
+   "op": "link",
+   "v": "sprigg-x",
+   "c": "d",
+   "cat": "Tacos / Mexican bites",
+   "why": "mention already counted, dish link missing"
+  },
+  {
+   "row": 138,
+   "op": "link",
+   "v": "nonna-rina-s-x",
+   "c": "d",
+   "cat": "Chunky / triple-cooked chips",
+   "why": "mention already counted, dish link missing"
+  },
+  {
+   "row": 785,
+   "op": "link",
+   "v": "ichiban-x",
+   "c": "d",
+   "cat": "Georgian / Eastern European sides",
+   "why": "mention already counted, dish link missing"
+  },
+  {
+   "row": 370,
+   "op": "link",
+   "v": "dumpling-monkey-x",
+   "c": "s",
+   "cat": "Pork belly / pork bites",
+   "why": "mention already counted, dish link missing"
+  },
+  {
+   "row": 153,
+   "op": "link",
+   "v": "la-piola-italian-leeds-x",
+   "c": "s",
+   "cat": "Mozzarella sticks / fried cheese",
+   "why": "mention already counted, dish link missing"
+  },
+  {
+   "row": 154,
+   "op": "link",
+   "v": "cibo-x",
+   "c": "d",
+   "cat": "Crispy / smashed potatoes",
+   "why": "mention already counted, dish link missing"
+  },
+  {
+   "row": 156,
+   "op": "link",
+   "v": "anxious-pete-s-x",
+   "c": "m",
+   "cat": "Fried chicken",
+   "why": "mention already counted, dish link missing"
+  },
+  {
+   "row": 360,
+   "op": "link",
+   "v": "anxious-pete-s-x",
+   "c": "m",
+   "cat": "Pizza (other)",
+   "why": "mention already counted, dish link missing"
+  },
+  {
+   "row": 244,
+   "op": "link",
+   "v": "grosso-x",
+   "c": "m",
+   "cat": "Fried chicken",
+   "why": "mention already counted, dish link missing"
+  },
+  {
+   "row": 622,
+   "op": "link",
+   "v": "the-anchor-line-x",
+   "c": "d",
+   "cat": "Crab / lobster",
+   "why": "mention already counted, dish link missing"
+  },
+  {
+   "row": 908,
+   "op": "link",
+   "v": "the-anchor-line-x",
+   "c": "k",
+   "cat": "Gin and tonic",
+   "why": "mention already counted, dish link missing"
+  },
+  {
+   "row": 414,
+   "op": "link",
+   "v": "paloma-edinburgh",
+   "c": "d",
+   "cat": "Corn ribs / elote",
+   "why": "mention already counted, dish link missing"
+  },
+  {
+   "row": 716,
+   "op": "link",
+   "v": "paloma-edinburgh",
+   "c": "d",
+   "cat": "Padron peppers",
+   "why": "mention already counted, dish link missing"
+  },
+  {
+   "row": 1185,
+   "op": "link",
+   "v": "pablo-eggs-go-bao-edinburgh",
+   "c": "d",
+   "cat": "Hash brown / rosti",
+   "why": "mention already counted, dish link missing"
+  },
+  {
+   "row": 169,
+   "op": "link",
+   "v": "stravaigin-x",
+   "c": "s",
+   "cat": "Other",
+   "why": "mention already counted, dish link missing"
+  },
+  {
+   "row": 1019,
+   "op": "link",
+   "v": "mary-s-milk-bar-x",
+   "c": "p",
+   "cat": "Drink instead of dessert",
+   "why": "mention already counted, dish link missing"
+  },
+  {
+   "row": 951,
+   "op": "add",
+   "v": "mary-s-milk-bar-x",
+   "c": "p",
+   "cat": "Other",
+   "why": "blank:My wee girl is obsessed with Mary’s Milk Bar so I’d say probs having a desert with her there."
+  },
+  {
+   "row": 718,
+   "op": "add",
+   "v": "bothy-glasgow-x",
+   "c": "s",
+   "cat": "Cullen skink",
+   "why": "blank:Cullen Skink, The Bothy, West End."
+  },
+  {
+   "row": 893,
+   "op": "link",
+   "v": "unalome-by-graeme-cheevers-x",
+   "c": "d",
+   "cat": "Cauliflower (other)",
+   "why": "mention already counted, dish link missing"
+  },
+  {
+   "row": 1191,
+   "op": "add",
+   "v": "hey-palu-x",
+   "c": "a",
+   "cat": "Dirty / classic martini",
+   "why": "blank:a bit of a self nom here, but i love the gin martini in Hey Palu."
+  },
+  {
+   "row": 193,
+   "op": "link",
+   "v": "hey-palu-x",
+   "c": "d",
+   "cat": "Truffle fries",
+   "why": "mention already counted, dish link missing"
+  },
+  {
+   "row": 186,
+   "op": "link",
+   "v": "kawaneko-katsu-coffee-edinburgh",
+   "c": "m",
+   "cat": "Pork chop / pork tomahawk",
+   "why": "mention already counted, dish link missing"
+  },
+  {
+   "row": 1204,
+   "op": "add",
+   "v": "chez-jules-x",
+   "c": "m",
+   "cat": "Steak frites / steak and chips",
+   "why": "blank:Le Steak Frites from Chez Jules. Never disappoints and excellent value. "
+  },
+  {
+   "row": 194,
+   "op": "link",
+   "v": "el-perro-negro-woodlands-x",
+   "c": "m",
+   "cat": "Burger (other)",
+   "why": "mention already counted, dish link missing"
+  },
+  {
+   "row": 1201,
+   "op": "add",
+   "v": "cuvee-glasgow-x",
+   "c": "a",
+   "cat": "Champagne",
+   "why": "blank:I’d start with a Rivoli 75 cocktail from The Ritz in London, or a glass of Pol Roger Cuvée Sir Winston Churchill Champagne.  With dinner, it would have to be Gu"
+  },
+  {
+   "row": 1215,
+   "op": "add",
+   "v": "cuvee-glasgow-x",
+   "c": "a",
+   "cat": "Champagne",
+   "why": "blank:Black Chalk Classic Cuvée 2020, Test Valley, Hampshire. I love Champagne, but this is better. I said what I said. The 2020 is their first vintage made entirely "
+  },
+  {
+   "row": 1056,
+   "op": "link",
+   "v": "yianni-s-x",
+   "c": "d",
+   "cat": "Hummus / dips",
+   "why": "mention already counted, dish link missing"
+  },
+  {
+   "row": 210,
+   "op": "link",
+   "v": "crabshakk-botanics-x",
+   "c": "p",
+   "cat": "Chocolate tart",
+   "why": "mention already counted, dish link missing"
+  },
+  {
+   "row": 859,
+   "op": "link",
+   "v": "crabshakk-botanics-x",
+   "c": "p",
+   "cat": "Chocolate tart",
+   "why": "mention already counted, dish link missing"
+  },
+  {
+   "row": 368,
+   "op": "link",
+   "v": "elements-x",
+   "c": "s",
+   "cat": "Mushrooms",
+   "why": "mention already counted, dish link missing"
+  },
+  {
+   "row": 484,
+   "op": "link",
+   "v": "elements-x",
+   "c": "m",
+   "cat": "Beef (other)",
+   "why": "mention already counted, dish link missing"
+  },
+  {
+   "row": 799,
+   "op": "link",
+   "v": "fin-grape-x",
+   "c": "s",
+   "cat": "Other",
+   "why": "mention already counted, dish link missing"
+  },
+  {
+   "row": 222,
+   "op": "link",
+   "v": "dogstar-x",
+   "c": "m",
+   "cat": "Sunday roast / roast dinner",
+   "why": "mention already counted, dish link missing"
+  },
+  {
+   "row": 806,
+   "op": "link",
+   "v": "dogstar-x",
+   "c": "p",
+   "cat": "Creme brulee / crema catalana",
+   "why": "mention already counted, dish link missing"
+  },
+  {
+   "row": 852,
+   "op": "link",
+   "v": "dogstar-x",
+   "c": "m",
+   "cat": "Rice dishes (other)",
+   "why": "mention already counted, dish link missing"
+  },
+  {
+   "row": 1204,
+   "op": "add",
+   "v": "dogstar-x",
+   "c": "s",
+   "cat": "Chicken liver pate / parfait",
+   "why": "blank:Chicken liver parfait - Dogstar"
+  },
+  {
+   "row": 223,
+   "op": "link",
+   "v": "restaurant-les-armures-x",
+   "c": "m",
+   "cat": "Pork belly",
+   "why": "mention already counted, dish link missing"
+  },
+  {
+   "row": 1216,
+   "op": "add",
+   "v": "sarti-x",
+   "c": "a",
+   "cat": "Hugo / limoncello / other spritz",
+   "why": "blank:Sarti Spritz. Not many places do it though!"
+  },
+  {
+   "row": 232,
+   "op": "link",
+   "v": "the-gilded-saloon-x",
+   "c": "s",
+   "cat": "Pork belly / pork bites",
+   "why": "mention already counted, dish link missing"
+  },
+  {
+   "row": 235,
+   "op": "link",
+   "v": "the-balmoral-x",
+   "c": "m",
+   "cat": "Chicken parmigiana / schnitzel",
+   "why": "mention already counted, dish link missing"
+  },
+  {
+   "row": 678,
+   "op": "add",
+   "v": "kelvingrove-cafe-x",
+   "c": "k",
+   "cat": "Negroni",
+   "why": "blank:A negroni. Kelvingrove Café make a great one."
+  },
+  {
+   "row": 244,
+   "op": "link",
+   "v": "rebecca-glasgow",
+   "c": "p",
+   "cat": "Victoria sponge / sponge cake",
+   "why": "mention already counted, dish link missing"
+  },
+  {
+   "row": 252,
+   "op": "link",
+   "v": "gleneagles-townhouse-x",
+   "c": "s",
+   "cat": "Ceviche / crudo / raw fish",
+   "why": "mention already counted, dish link missing"
+  },
+  {
+   "row": 255,
+   "op": "link",
+   "v": "kurdish-street-food-x",
+   "c": "m",
+   "cat": "Tagine / Middle Eastern",
+   "why": "mention already counted, dish link missing"
+  },
+  {
+   "row": 259,
+   "op": "link",
+   "v": "eleanore-x",
+   "c": "s",
+   "cat": "Oysters",
+   "why": "mention already counted, dish link missing"
+  },
+  {
+   "row": 852,
+   "op": "link",
+   "v": "eleanore-x",
+   "c": "d",
+   "cat": "Chicken tenders / popcorn chicken",
+   "why": "mention already counted, dish link missing"
+  },
+  {
+   "row": 1241,
+   "op": "add",
+   "v": "eleanore-x",
+   "c": "p",
+   "cat": "Lemon tart",
+   "why": "blank:Tarte au Citron brûlée with creme fraiche from La Gavroche, or the Tiramichoux bun from Eleanore, I know that's two deserts, but this is a Dream Menu"
+  },
+  {
+   "row": 263,
+   "op": "link",
+   "v": "el-jefe-s-sunday-roast-edinburgh",
+   "c": "d",
+   "cat": "Other",
+   "why": "mention already counted, dish link missing"
+  },
+  {
+   "row": 264,
+   "op": "link",
+   "v": "pad-taye-hamilton-x",
+   "c": "m",
+   "cat": "Pho / Vietnamese",
+   "why": "mention already counted, dish link missing"
+  },
+  {
+   "row": 271,
+   "op": "link",
+   "v": "vietfresh-restaurant-x",
+   "c": "d",
+   "cat": "Prawns / langoustines",
+   "why": "mention already counted, dish link missing"
+  },
+  {
+   "row": 612,
+   "op": "link",
+   "v": "vietfresh-restaurant-x",
+   "c": "d",
+   "cat": "Spring rolls",
+   "why": "mention already counted, dish link missing"
+  },
+  {
+   "row": 273,
+   "op": "link",
+   "v": "dumplings-of-china-edinburgh",
+   "c": "s",
+   "cat": "Pork belly / pork bites",
+   "why": "mention already counted, dish link missing"
+  },
+  {
+   "row": 765,
+   "op": "link",
+   "v": "shrimpwreck-x",
+   "c": "s",
+   "cat": "Haggis bon bons / haggis",
+   "why": "mention already counted, dish link missing"
+  },
+  {
+   "row": 286,
+   "op": "link",
+   "v": "mr-pretzels-glasgow",
+   "c": "p",
+   "cat": "Chocolate (other)",
+   "why": "mention already counted, dish link missing"
+  },
+  {
+   "row": 1159,
+   "op": "link",
+   "v": "colpi-x",
+   "c": "p",
+   "cat": "Chocolate (other)",
+   "why": "mention already counted, dish link missing"
+  },
+  {
+   "row": 578,
+   "op": "link",
+   "v": "the-kirkmichael-arms-x",
+   "c": "d",
+   "cat": "Other",
+   "why": "mention already counted, dish link missing"
+  },
+  {
+   "row": 259,
+   "op": "add",
+   "v": "noto-x",
+   "c": "d",
+   "cat": "Crab / lobster",
+   "why": "blank:It's usually served as a starter but you can't not include it in a dream menu! The North sea crab butter dish from Noto it's amazing"
+  },
+  {
+   "row": 522,
+   "op": "add",
+   "v": "noto-x",
+   "c": "d",
+   "cat": "Crab / lobster",
+   "why": "blank:The famous crab, butter and bread at Noto"
+  },
+  {
+   "row": 142,
+   "op": "add",
+   "v": "noto-x",
+   "c": "s",
+   "cat": "Crab",
+   "why": "blank:The north sea crab, warm butter and sourdough from Noto"
+  },
+  {
+   "row": 175,
+   "op": "add",
+   "v": "noto-x",
+   "c": "s",
+   "cat": "Crab",
+   "why": "blank:The crab,beurre blanc & sourdough from noto is outstanding"
+  },
+  {
+   "row": 239,
+   "op": "add",
+   "v": "noto-x",
+   "c": "s",
+   "cat": "Crab",
+   "why": "blank:I literally never go out because I'm always cooking, but the crab butter from Noto in Edinburgh is pretty hard to beat."
+  },
+  {
+   "row": 503,
+   "op": "add",
+   "v": "noto-x",
+   "c": "s",
+   "cat": "Crab",
+   "why": "blank:North Sea Crab butter on sourdough Toast (made by the team at NOTO in Edinburgh)."
+  },
+  {
+   "row": 512,
+   "op": "add",
+   "v": "noto-x",
+   "c": "s",
+   "cat": "Crab",
+   "why": "blank:The crab with cultured butter and sourdough from Noto. I think about this dish roughly once a week"
+  },
+  {
+   "row": 661,
+   "op": "add",
+   "v": "noto-x",
+   "c": "s",
+   "cat": "Crab",
+   "why": "blank:Noto. Buttery crab and sourdough. Hard to beat as a starter."
+  },
+  {
+   "row": 834,
+   "op": "add",
+   "v": "noto-x",
+   "c": "s",
+   "cat": "Crab",
+   "why": "blank:Noto's Crab in butter with focaccia is insane"
+  },
+  {
+   "row": 852,
+   "op": "add",
+   "v": "noto-x",
+   "c": "s",
+   "cat": "Crab",
+   "why": "blank:North sea crab with warm butter and focaccia at Noto - usually ordered in multiples"
+  },
+  {
+   "row": 951,
+   "op": "add",
+   "v": "noto-x",
+   "c": "s",
+   "cat": "Crab",
+   "why": "blank:That butter Crab from Noto in Edinburgh. BUT my old producer Les Watt used to order what he’d call ‘kickers’, basically pre starters. So I’d like kickers then a"
+  },
+  {
+   "row": 223,
+   "op": "add",
+   "v": "noto-x",
+   "c": "s",
+   "cat": "Ceviche / crudo / raw fish",
+   "why": "blank:Trout temaki, yuzo koshu, diakon and keta from noto"
+  },
+  {
+   "row": 1257,
+   "op": "add",
+   "v": "noto-x",
+   "c": "s",
+   "cat": "Fried potatoes / chips",
+   "why": "blank:Definitely from Noto, Edinburgh. The pomme dauphine live rent free in my mind, but really, any Stuart Ralston small plate.   "
+  },
+  {
+   "row": 1121,
+   "op": "link",
+   "v": "katsu-gb",
+   "c": "d",
+   "cat": "Tacos / Mexican bites",
+   "why": "mention already counted, dish link missing"
+  },
+  {
+   "row": 379,
+   "op": "link",
+   "v": "grenoble-glasgow",
+   "c": "d",
+   "cat": "Dauphinoise / gratin",
+   "why": "mention already counted, dish link missing"
+  },
+  {
+   "row": 1108,
+   "op": "add",
+   "v": "l-escargot-bleu-edinburgh",
+   "c": "d",
+   "cat": "Dauphinoise / gratin",
+   "why": "blank:Dauphinoise. A good Dauphinoise can fix almost anything and I will stand by it. One of my favorite places to eat in Edinburgh where you can get a smashing dauph"
+  },
+  {
+   "row": 1117,
+   "op": "add",
+   "v": "brat-x",
+   "c": "m",
+   "cat": "Cod / hake / white fish",
+   "why": "blank:Whole grilled fish with vegetables, olive oil, lemon and absolutely no unnecessary drama — BRAT, Shoreditch.  I love food where the ingredient is allowed to be "
+  },
+  {
+   "row": 422,
+   "op": "link",
+   "v": "salandini-s-x",
+   "c": "m",
+   "cat": "Ravioli / filled pasta",
+   "why": "mention already counted, dish link missing"
+  },
+  {
+   "row": 422,
+   "op": "link",
+   "v": "ranjit-s-kitchen-x",
+   "c": "d",
+   "cat": "Kimchi / pickles",
+   "why": "mention already counted, dish link missing"
+  },
+  {
+   "row": 424,
+   "op": "link",
+   "v": "jam-jar-paisley-x",
+   "c": "k",
+   "cat": "Orange soda (Fanta, Orangina, Tango)",
+   "why": "mention already counted, dish link missing"
+  },
+  {
+   "row": 440,
+   "op": "link",
+   "v": "juliana-s-new-york",
+   "c": "m",
+   "cat": "Pizza (other)",
+   "why": "mention already counted, dish link missing"
+  },
+  {
+   "row": 460,
+   "op": "link",
+   "v": "gandarias-x",
+   "c": "m",
+   "cat": "Beef (other)",
+   "why": "mention already counted, dish link missing"
+  },
+  {
+   "row": 461,
+   "op": "link",
+   "v": "adeel-tandoori-x",
+   "c": "m",
+   "cat": "Chicken (other)",
+   "why": "mention already counted, dish link missing"
+  },
+  {
+   "row": 662,
+   "op": "link",
+   "v": "non-viet-restaurant-x",
+   "c": "s",
+   "cat": "Tofu",
+   "why": "mention already counted, dish link missing"
+  },
+  {
+   "row": 1133,
+   "op": "add",
+   "v": "choux-x",
+   "c": "p",
+   "cat": "Profiteroles / eclairs / choux",
+   "why": "blank:Woof, something involving choux pastry and filling- whether in the form of small profiteroles or larger contraptions, I don’t mind. There’s a very satisfying se"
+  },
+  {
+   "row": 650,
+   "op": "link",
+   "v": "sticks-n-sushi-gb",
+   "c": "s",
+   "cat": "Ceviche / crudo / raw fish",
+   "why": "mention already counted, dish link missing"
+  },
+  {
+   "row": 484,
+   "op": "link",
+   "v": "kultura-aberdeen",
+   "c": "s",
+   "cat": "Pork belly / pork bites",
+   "why": "mention already counted, dish link missing"
+  },
+  {
+   "row": 1201,
+   "op": "add",
+   "v": "locanda-de-gusti-x",
+   "c": "m",
+   "cat": "Seafood pasta",
+   "why": "blank:This is probably the easiest question of the lot!  I’d start with Rosario’s linguine vongole in bianco from Locanda de Gusti as a pasta course. It’s one of my a"
+  },
+  {
+   "row": 272,
+   "op": "add",
+   "v": "eighty-eight-glasgow",
+   "c": "s",
+   "cat": "Goat's cheese",
+   "why": "blank:Eighty eight on Dumbarton Road do the following : Hinba bakery sourdough, goats cheese custard, marmalade, basil. It tastes unbelieveable and is a delight to se"
+  },
+  {
+   "row": 497,
+   "op": "link",
+   "v": "momo-hub-mother-nepal-x",
+   "c": "d",
+   "cat": "Onion rings",
+   "why": "mention already counted, dish link missing"
+  },
+  {
+   "row": 533,
+   "op": "link",
+   "v": "lobo-x",
+   "c": "d",
+   "cat": "Roast potatoes",
+   "why": "mention already counted, dish link missing"
+  },
+  {
+   "row": 1092,
+   "op": "link",
+   "v": "lobo-x",
+   "c": "d",
+   "cat": "Olives",
+   "why": "mention already counted, dish link missing"
+  },
+  {
+   "row": 1034,
+   "op": "link",
+   "v": "wagamama-gb",
+   "c": "s",
+   "cat": "Squid / calamari / octopus",
+   "why": "mention already counted, dish link missing"
+  },
+  {
+   "row": 1011,
+   "op": "add",
+   "v": "wagamama-gb",
+   "c": "m",
+   "cat": "Katsu curry",
+   "why": "blank:Wagamama katsu curry with kids veg 😭"
+  },
+  {
+   "row": 1263,
+   "op": "add",
+   "v": "wagamama-gb",
+   "c": "d",
+   "cat": "Salt and chilli (chicken, squid)",
+   "why": "blank:Chilli squid from Wagamama is class!"
+  },
+  {
+   "row": 518,
+   "op": "link",
+   "v": "wild-ginger-aberdeen",
+   "c": "s",
+   "cat": "Mushrooms",
+   "why": "mention already counted, dish link missing"
+  },
+  {
+   "row": 525,
+   "op": "link",
+   "v": "ardler-tavern-dundee",
+   "c": "s",
+   "cat": "Prawn cocktail",
+   "why": "mention already counted, dish link missing"
+  },
+  {
+   "row": 544,
+   "op": "link",
+   "v": "london-trullo-london",
+   "c": "d",
+   "cat": "Other",
+   "why": "mention already counted, dish link missing"
+  },
+  {
+   "row": 1204,
+   "op": "add",
+   "v": "nauticus-x",
+   "c": "p",
+   "cat": "No dessert / not a dessert person",
+   "why": "blank:I'm not much of a dessert gal so it's usually an Espresso Martini at Nauticus!  "
+  },
+  {
+   "row": 618,
+   "op": "link",
+   "v": "nomad-x",
+   "c": "s",
+   "cat": "Mushrooms",
+   "why": "mention already counted, dish link missing"
+  },
+  {
+   "row": 769,
+   "op": "add",
+   "v": "cottonrake-cafe-x",
+   "c": "s",
+   "cat": "Focaccia",
+   "why": "blank:I'm a sucker for simple warm bread, and Cottonrake's evening menu has focaccia with whipped hollandaise butter and confit garlic oil (drooling writing this!)"
+  },
+  {
+   "row": 653,
+   "op": "link",
+   "v": "darjeeling-express-crieff",
+   "c": "m",
+   "cat": "Short rib / braised beef",
+   "why": "mention already counted, dish link missing"
+  },
+  {
+   "row": 680,
+   "op": "link",
+   "v": "gelatateria-del-porto-fr",
+   "c": "p",
+   "cat": "Fruit / berries",
+   "why": "mention already counted, dish link missing"
+  },
+  {
+   "row": 698,
+   "op": "link",
+   "v": "french-mcdonald-glasgow",
+   "c": "s",
+   "cat": "Other",
+   "why": "mention already counted, dish link missing"
+  },
+  {
+   "row": 701,
+   "op": "link",
+   "v": "nyc-bar-and-grill-gb",
+   "c": "m",
+   "cat": "Duck",
+   "why": "mention already counted, dish link missing"
+  },
+  {
+   "row": 729,
+   "op": "link",
+   "v": "giuliano-s-on-the-shore-edinburgh",
+   "c": "m",
+   "cat": "Pasta (other)",
+   "why": "mention already counted, dish link missing"
+  },
+  {
+   "row": 729,
+   "op": "link",
+   "v": "giuliano-s-on-the-shore-edinburgh",
+   "c": "d",
+   "cat": "Focaccia",
+   "why": "mention already counted, dish link missing"
+  },
+  {
+   "row": 734,
+   "op": "link",
+   "v": "tiree-glasgow",
+   "c": "m",
+   "cat": "Vegetarian / vegan main",
+   "why": "mention already counted, dish link missing"
+  },
+  {
+   "row": 735,
+   "op": "link",
+   "v": "rolo-us",
+   "c": "d",
+   "cat": "Olives",
+   "why": "mention already counted, dish link missing"
+  },
+  {
+   "row": 738,
+   "op": "link",
+   "v": "skiathos-edinburgh",
+   "c": "m",
+   "cat": "Cod / hake / white fish",
+   "why": "mention already counted, dish link missing"
+  },
+  {
+   "row": 741,
+   "op": "link",
+   "v": "shawlands-continental-glasgow",
+   "c": "d",
+   "cat": "Creamed spinach / greens",
+   "why": "mention already counted, dish link missing"
+  },
+  {
+   "row": 966,
+   "op": "link",
+   "v": "ninety-nine-aberdeen",
+   "c": "m",
+   "cat": "Short rib / braised beef",
+   "why": "mention already counted, dish link missing"
+  },
+  {
+   "row": 769,
+   "op": "link",
+   "v": "haylynn-canteen-x",
+   "c": "d",
+   "cat": "Onion rings",
+   "why": "mention already counted, dish link missing"
+  },
+  {
+   "row": 782,
+   "op": "link",
+   "v": "hickory-s-smokehouse-chester",
+   "c": "d",
+   "cat": "Meat on the side (steak, venison, bone marrow)",
+   "why": "mention already counted, dish link missing"
+  },
+  {
+   "row": 1116,
+   "op": "link",
+   "v": "hickory-s-smokehouse-chester",
+   "c": "s",
+   "cat": "Sourdough / bread and butter",
+   "why": "mention already counted, dish link missing"
+  },
+  {
+   "row": 786,
+   "op": "link",
+   "v": "ee-usk-oban",
+   "c": "s",
+   "cat": "Charcuterie / antipasti board",
+   "why": "mention already counted, dish link missing"
+  },
+  {
+   "row": 935,
+   "op": "link",
+   "v": "ting-thai-caravan-glasgow",
+   "c": "s",
+   "cat": "Other",
+   "why": "mention already counted, dish link missing"
+  },
+  {
+   "row": 1209,
+   "op": "add",
+   "v": "ting-thai-caravan-glasgow",
+   "c": "m",
+   "cat": "Pad thai",
+   "why": "blank:Honestly, Chicken Pad Thai from Ting Thai Caravan. I love that place!"
+  },
+  {
+   "row": 819,
+   "op": "link",
+   "v": "kobe-jp",
+   "c": "m",
+   "cat": "Beef (other)",
+   "why": "mention already counted, dish link missing"
+  },
+  {
+   "row": 821,
+   "op": "link",
+   "v": "pizza-punks-glasgow",
+   "c": "m",
+   "cat": "Pad thai",
+   "why": "mention already counted, dish link missing"
+  },
+  {
+   "row": 821,
+   "op": "link",
+   "v": "sicily-or-glasgow",
+   "c": "k",
+   "cat": "Aperol spritz",
+   "why": "mention already counted, dish link missing"
+  },
+  {
+   "row": 835,
+   "op": "link",
+   "v": "jaconellies-glasgow",
+   "c": "s",
+   "cat": "Other",
+   "why": "mention already counted, dish link missing"
+  },
+  {
+   "row": 180,
+   "op": "add",
+   "v": "dakota-glasgow-glasgow",
+   "c": "k",
+   "cat": "Amaretto sour",
+   "why": "blank:amaretto sour (dakota does a 10/10 one)"
+  },
+  {
+   "row": 737,
+   "op": "add",
+   "v": "dakota-glasgow-glasgow",
+   "c": "d",
+   "cat": "Hummus / dips",
+   "why": "blank:Dakota Hotels' Venetian Dip - iykyk"
+  },
+  {
+   "row": 863,
+   "op": "link",
+   "v": "wetherspoons-gb",
+   "c": "d",
+   "cat": "Chicken tenders / popcorn chicken",
+   "why": "mention already counted, dish link missing"
+  },
+  {
+   "row": 868,
+   "op": "link",
+   "v": "davos-ch",
+   "c": "m",
+   "cat": "Pork belly",
+   "why": "mention already counted, dish link missing"
+  },
+  {
+   "row": 880,
+   "op": "link",
+   "v": "pizza-pilgrims-glasgow",
+   "c": "d",
+   "cat": "Chicken tenders / popcorn chicken",
+   "why": "mention already counted, dish link missing"
+  },
+  {
+   "row": 881,
+   "op": "link",
+   "v": "quality-chop-house-london",
+   "c": "d",
+   "cat": "Crispy / smashed potatoes",
+   "why": "mention already counted, dish link missing"
+  },
+  {
+   "row": 999,
+   "op": "link",
+   "v": "quality-chop-house-london",
+   "c": "d",
+   "cat": "Crispy / smashed potatoes",
+   "why": "mention already counted, dish link missing"
+  },
+  {
+   "row": 881,
+   "op": "link",
+   "v": "i-j-mellis-x",
+   "c": "p",
+   "cat": "Cheese board",
+   "why": "mention already counted, dish link missing"
+  },
+  {
+   "row": 887,
+   "op": "link",
+   "v": "alinea-x",
+   "c": "p",
+   "cat": "Other",
+   "why": "mention already counted, dish link missing"
+  },
+  {
+   "row": 888,
+   "op": "link",
+   "v": "big-bear-bakery-glasgow",
+   "c": "p",
+   "cat": "Gelato",
+   "why": "mention already counted, dish link missing"
+  },
+  {
+   "row": 902,
+   "op": "link",
+   "v": "gabs-leigh-x",
+   "c": "s",
+   "cat": "Charcuterie / antipasti board",
+   "why": "mention already counted, dish link missing"
+  },
+  {
+   "row": 909,
+   "op": "link",
+   "v": "billy-ho-x",
+   "c": "d",
+   "cat": "Chicken tenders / popcorn chicken",
+   "why": "mention already counted, dish link missing"
+  },
+  {
+   "row": 946,
+   "op": "link",
+   "v": "bar-iberico-nottingham",
+   "c": "d",
+   "cat": "Crispy / smashed potatoes",
+   "why": "mention already counted, dish link missing"
+  },
+  {
+   "row": 953,
+   "op": "link",
+   "v": "number-16-x",
+   "c": "p",
+   "cat": "Other",
+   "why": "mention already counted, dish link missing"
+  },
+  {
+   "row": 967,
+   "op": "link",
+   "v": "white-lyan-x",
+   "c": "k",
+   "cat": "Other",
+   "why": "mention already counted, dish link missing"
+  },
+  {
+   "row": 951,
+   "op": "add",
+   "v": "the-free-company-gb",
+   "c": "d",
+   "cat": "Sourdough / bread and butter",
+   "why": "blank:The butter from The Free Company. I know strictly it’s just a man eating butter, but it’s great butter."
+  },
+  {
+   "row": 1111,
+   "op": "add",
+   "v": "the-free-company-gb",
+   "c": "m",
+   "cat": "Lamb (other)",
+   "why": "blank:Free Company Mutton | Mutton Shoulder Press – Barbeque Loin – Mutton Bone tea  "
+  },
+  {
+   "row": 981,
+   "op": "link",
+   "v": "dumpling-time-liverpool",
+   "c": "s",
+   "cat": "Pork belly / pork bites",
+   "why": "mention already counted, dish link missing"
+  },
+  {
+   "row": 984,
+   "op": "link",
+   "v": "bangkok-diners-club-glasgow",
+   "c": "d",
+   "cat": "Georgian / Eastern European sides",
+   "why": "mention already counted, dish link missing"
+  },
+  {
+   "row": 990,
+   "op": "link",
+   "v": "songwat-bangkok",
+   "c": "p",
+   "cat": "Rice pudding",
+   "why": "mention already counted, dish link missing"
+  },
+  {
+   "row": 995,
+   "op": "link",
+   "v": "razzo-x",
+   "c": "m",
+   "cat": "Pork (other)",
+   "why": "mention already counted, dish link missing"
+  },
+  {
+   "row": 1065,
+   "op": "link",
+   "v": "mr-singh-s-india-glasgow",
+   "c": "m",
+   "cat": "Dosa / South Indian",
+   "why": "mention already counted, dish link missing"
+  },
+  {
+   "row": 1121,
+   "op": "link",
+   "v": "blue-dog-x",
+   "c": "a",
+   "cat": "Hugo / limoncello / other spritz",
+   "why": "mention already counted, dish link missing"
+  },
+  {
+   "row": 761,
+   "op": "add",
+   "v": "bloc-x",
+   "c": "d",
+   "cat": "Fried pickles (frickles)",
+   "why": "blank:The frickles from bloc are epic - Dan"
+  },
+  {
+   "row": 62,
+   "op": "add",
+   "v": "bloc-x",
+   "c": "d",
+   "cat": "Haggis / black pudding",
+   "why": "blank:If you've been to bloc and ordered their haggis poutine then i highly recommend grabbing a pal & splitting one these (or dont share, no judgement here 😉)"
+  },
+  {
+   "row": 377,
+   "op": "add",
+   "v": "bloc-x",
+   "c": "d",
+   "cat": "Loaded / dirty fries",
+   "why": "blank:Poutine from Bloc"
+  },
+  {
+   "row": 794,
+   "op": "add",
+   "v": "bloc-x",
+   "c": "d",
+   "cat": "Loaded / dirty fries",
+   "why": "blank:Poutine chips from Bloc on Bath Street."
+  },
+  {
+   "row": 186,
+   "op": "add",
+   "v": "mirin-edinburgh",
+   "c": "s",
+   "cat": "Dumplings / gyoza / dim sum",
+   "why": "blank:Any dumpling from Mirin"
+  },
+  {
+   "row": 677,
+   "op": "add",
+   "v": "mirin-edinburgh",
+   "c": "m",
+   "cat": "Noodles (other)",
+   "why": "blank:The Carolina reaper and miso noodle soup from Mirin, spice level 4/5"
+  },
+  {
+   "row": 1134,
+   "op": "link",
+   "v": "piemaker-edinburgh",
+   "c": "d",
+   "cat": "Haggis / black pudding",
+   "why": "mention already counted, dish link missing"
+  },
+  {
+   "row": 1136,
+   "op": "link",
+   "v": "scotts-mount-glasgow",
+   "c": "s",
+   "cat": "Squid / calamari / octopus",
+   "why": "mention already counted, dish link missing"
+  },
+  {
+   "row": 1139,
+   "op": "link",
+   "v": "brennan-carr-new-york",
+   "c": "p",
+   "cat": "Other",
+   "why": "mention already counted, dish link missing"
+  },
+  {
+   "row": 1140,
+   "op": "link",
+   "v": "l-atelier-de-joel-robuchon-x",
+   "c": "d",
+   "cat": "Mash / pomme puree",
+   "why": "mention already counted, dish link missing"
+  },
+  {
+   "row": 1148,
+   "op": "link",
+   "v": "the-globe-madison",
+   "c": "d",
+   "cat": "Chicken tenders / popcorn chicken",
+   "why": "mention already counted, dish link missing"
+  },
+  {
+   "row": 1161,
+   "op": "link",
+   "v": "fonda-glasgow",
+   "c": "s",
+   "cat": "Mozzarella sticks / fried cheese",
+   "why": "mention already counted, dish link missing"
+  },
+  {
+   "row": 1163,
+   "op": "link",
+   "v": "figbar-x",
+   "c": "p",
+   "cat": "Chocolate (other)",
+   "why": "mention already counted, dish link missing"
+  },
+  {
+   "row": 685,
+   "op": "add",
+   "v": "the-noble-glasgow",
+   "c": "s",
+   "cat": "Pork belly / pork bites",
+   "why": "blank:Chorizo Croquettes with Garlic aioli from my wee pals at The Noble (unreal)"
+  },
+  {
+   "row": 263,
+   "op": "add",
+   "v": "the-noble-glasgow",
+   "c": "k",
+   "cat": "Dirty / classic martini",
+   "why": "blank:Tomato Martini from The Noble"
+  },
+  {
+   "row": 501,
+   "op": "add",
+   "v": "the-noble-glasgow",
+   "c": "k",
+   "cat": "Red wine",
+   "why": "blank:I love a large glass of Pinot Noir at The Noble with some live music in the background or on the heated terrace watching Glasgow go by"
+  },
+  {
+   "row": 845,
+   "op": "add",
+   "v": "the-noble-glasgow",
+   "c": "d",
+   "cat": "Salt and chilli (chicken, squid)",
+   "why": "blank:Salt and chilli fat hash browns from The Noble Public House  Me and David were literally fighting over these, so crispy, spicy, ridiculously good and 100% worth"
+  },
+  {
+   "row": 1170,
+   "op": "link",
+   "v": "cassajojo-bakes-the-barras-glasgow",
+   "c": "p",
+   "cat": "Cookies / cookie dough",
+   "why": "mention already counted, dish link missing"
+  },
+  {
+   "row": 1172,
+   "op": "link",
+   "v": "gaggan-bangkok",
+   "c": "p",
+   "cat": "Rice pudding",
+   "why": "mention already counted, dish link missing"
+  },
+  {
+   "row": 1178,
+   "op": "link",
+   "v": "sugar-daddy-s-bakery-glasgow",
+   "c": "p",
+   "cat": "Other",
+   "why": "mention already counted, dish link missing"
+  },
+  {
+   "row": 1180,
+   "op": "link",
+   "v": "rab-ha-s-glasgow",
+   "c": "d",
+   "cat": "Chicken tenders / popcorn chicken",
+   "why": "mention already counted, dish link missing"
+  },
+  {
+   "row": 941,
+   "op": "add",
+   "v": "riley-s-fish-shack-x",
+   "c": "m",
+   "cat": "Cod / hake / white fish",
+   "why": "blank:Whatever fish of the day Riley’s Fish Shack, Newcastle serves"
+  },
+  {
+   "row": 1239,
+   "op": "add",
+   "v": "riley-s-fish-shack-x",
+   "c": "d",
+   "cat": "Potatoes (other)",
+   "why": "blank:A cardboard box of potatoes and aioli from Riley’s Fish Shack"
+  },
+  {
+   "row": 1192,
+   "op": "link",
+   "v": "boquerones-heaton-x",
+   "c": "d",
+   "cat": "Patatas bravas",
+   "why": "mention already counted, dish link missing"
+  },
+  {
+   "row": 1193,
+   "op": "link",
+   "v": "el-cafe-de-la-casa-de-les-lletres-edinburgh",
+   "c": "s",
+   "cat": "Smoked salmon / cured fish",
+   "why": "mention already counted, dish link missing"
+  },
+  {
+   "row": 1235,
+   "op": "add",
+   "v": "dulse-seafood-wine-edinburgh-west-end-x",
+   "c": "d",
+   "cat": "Potatoes (other)",
+   "why": "blank:Dulse potatoes at Dulse west end "
+  },
+  {
+   "row": 60,
+   "op": "add",
+   "v": "pure-sweet-x",
+   "c": "p",
+   "cat": "Dubai chocolate",
+   "why": "blank:Some Dubai strawberries and a milkyway Rice Krispie cup from Pure Sweet"
+  },
+  {
+   "row": 236,
+   "op": "add",
+   "v": "pure-sweet-x",
+   "c": "p",
+   "cat": "Dubai chocolate",
+   "why": "blank:Oakberry açai bowl. If I wanted something really sweet then Dubai Cooke dough from pure sweet"
+  },
+  {
+   "row": 145,
+   "op": "add",
+   "v": "pure-sweet-x",
+   "c": "p",
+   "cat": "Sticky toffee pudding",
+   "why": "blank:I love a sticky toffee pudding but the Dubai pistachio strawberry cup from pure sweet is up there as well, unreal!!"
+  },
+  {
+   "row": 159,
+   "op": "add",
+   "v": "pure-sweet-x",
+   "c": "p",
+   "cat": "Chocolate (other)",
+   "why": "blank:Chocolate covered strawberries from Pure Sweet 👌🏽"
+  },
+  {
+   "row": 168,
+   "op": "add",
+   "v": "singh-street-edinburgh",
+   "c": "k",
+   "cat": "Cocktail (other / named house cocktail)",
+   "why": "second venue named in the same answer"
+  },
+  {
+   "row": 978,
+   "op": "add",
+   "v": "nando-s-glasgow-west-end-x",
+   "c": "d",
+   "cat": "Chicken wings",
+   "why": "blank:Wings, I get wings everywhere I go, and my favours wing is definitely a Nando’s wing, I love a Nando’s wing 👏🏼"
+  },
+  {
+   "row": 773,
+   "op": "add",
+   "v": "cafe-andaluz-x",
+   "c": "s",
+   "cat": "Prawns / langoustines",
+   "why": "blank:Café Andaluz Gambas Pil Pil (chilli prawns). Proper garlic, chilli, oil bubbling away… unreal every time!"
+  },
+  {
+   "row": 1200,
+   "op": "add",
+   "v": "scorrybreac-restaurant-x",
+   "c": "m",
+   "cat": "Lobster",
+   "why": "blank:Lobster Lasagne - Scorrybreac, Portree"
+  },
+  {
+   "row": 1204,
+   "op": "add",
+   "v": "the-keelson-edinburgh",
+   "c": "a",
+   "cat": "Margarita (classic / frozen)",
+   "why": "blank:Greek Salad Gimlet from The Clumsies in Athens or Dirty Margarita from The Keelson in Leith"
+  },
+  {
+   "row": 1209,
+   "op": "add",
+   "v": "st-luke-s-glasgow",
+   "c": "d",
+   "cat": "Onion rings",
+   "why": "blank:I love the Buffalo, Blue Cheese and Crispy Onion Loaded fries from St Luke’s, but i get the handcut fries instead of the regular fries and it’s just 🤤🤤🤤 "
+  },
+  {
+   "row": 1256,
+   "op": "add",
+   "v": "watan-grill-x",
+   "c": "m",
+   "cat": "Cod / hake / white fish",
+   "why": "blank:Lahori masala fish — whole fried seabass with rice and naan — Watan Grill,  Pollokshields"
+  },
+  {
+   "row": 1256,
+   "op": "add",
+   "v": "dunya-restaurant-glasgow-x",
+   "c": "d",
+   "cat": "Hummus / dips",
+   "why": "blank:Lamb Shawarma & Hummus with Fresh Kurdish Bread - Dunya, Duke Street"
+  }
+ ]
+}

@@ -956,6 +956,26 @@
       "source": "/city/whitstable",
       "destination": "/cities",
       "permanent": false
+    },
+    {
+      "source": "/venue/bonnar-s-at-the-scott-edinburgh",
+      "destination": "/map",
+      "permanent": false
+    },
+    {
+      "source": "/venue/cardosi-s",
+      "destination": "/map",
+      "permanent": false
+    },
+    {
+      "source": "/venue/henry-healy-mitchell-street",
+      "destination": "/map",
+      "permanent": false
+    },
+    {
+      "source": "/venue/the-pakora-bar",
+      "destination": "/map",
+      "permanent": false
     }
   ],
   "headers": [

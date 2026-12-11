@@ -1,7 +1,7 @@
 {
  "last": "2026-12-06",
  "built": "2026-12-07",
- "n": 1299,
+ "n": 1297,
  "source": "tools/build_briefing_extras.py",
  "movers": [
   {
@@ -36,22 +36,22 @@
    "course": "Starter",
    "level": "Group",
    "l": "Soup",
-   "move": 4.1,
-   "p": 0.031
+   "move": 4.2,
+   "p": 0.027
   },
   {
    "course": "Starter",
    "level": "Dish",
    "l": "Soup",
-   "move": 4.1,
-   "p": 0.031
+   "move": 4.2,
+   "p": 0.027
   },
   {
    "course": "Dessert",
    "level": "Group",
    "l": "Fruit and meringue",
    "move": 3.2,
-   "p": 0.042
+   "p": 0.044
   },
   {
    "course": "Main",
@@ -78,8 +78,8 @@
    "course": "Side",
    "level": "Dish",
    "l": "Chips and fries",
-   "move": -7.0,
-   "p": 0.026
+   "move": -7.2,
+   "p": 0.024
   },
   {
    "course": "Alcoholic drink",

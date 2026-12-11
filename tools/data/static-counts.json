@@ -7,7 +7,8 @@
   "tools/data/new-interviews-2026-11-11.json",
   "tools/data/new-interviews-2026-11-16.json",
   "tools/data/new-interviews-2026-11-24.json",
-  "tools/data/new-interviews-2026-12-07.json"
+  "tools/data/new-interviews-2026-12-07.json",
+  "fix_responses_2026_12_11"
  ],
  "debates": {
   "coke": {
@@ -44,17 +45,17 @@
   }
  },
  "course_card_answers": {
-  "s": 1293,
-  "m": 1290,
-  "d": 1283,
-  "p": 1289
+  "s": 1291,
+  "m": 1288,
+  "d": 1281,
+  "p": 1287
  },
  "drink_card": {
-  "n": 1304,
+  "n": 1302,
   "c": [
    [
     "Margarita",
-    106
+    105
    ],
    [
     "Lager and beer",
