@@ -1,0 +1,2171 @@
+{
+ "note": "13 Dec 2026, Gordon: put the venues that took part in Dream Menu on the map. Read from MENU RESPONSES column F (username) and G (introduction): a venue's own account, its owner, operator or manager ('o'), or a chef, bartender or other team member who named where they work ('t'). Sheet rows only; no names are stored.",
+ "new_venues": [
+  {
+   "i": "bar-soba-glasgow-tp",
+   "n": "Bar Soba",
+   "c": "Glasgow",
+   "tw": "City centre",
+   "co": "United Kingdom",
+   "na": "Scotland",
+   "p": "street",
+   "la": 55.8606,
+   "lo": -4.2548,
+   "ad": "Mitchell Lane, Glasgow",
+   "no": "Placed on the street; exact door not checked."
+  },
+  {
+   "i": "blackfriars-glasgow-tp",
+   "n": "Blackfriars",
+   "c": "Glasgow",
+   "tw": "Merchant City",
+   "co": "United Kingdom",
+   "na": "Scotland",
+   "p": "street",
+   "la": 55.8578,
+   "lo": -4.2421,
+   "ad": "Bell Street, Merchant City, Glasgow",
+   "no": "Placed on the street; exact door not checked."
+  },
+  {
+   "i": "baad-glasgow-tp",
+   "n": "BAaD",
+   "c": "Glasgow",
+   "tw": "Barras",
+   "co": "United Kingdom",
+   "na": "Scotland",
+   "p": "street",
+   "la": 55.8549,
+   "lo": -4.2348,
+   "ad": "Barras Art and Design, Calton Entry, Glasgow",
+   "no": "Placed on the street; exact door not checked."
+  },
+  {
+   "i": "the-drake-glasgow-tp",
+   "n": "The Drake",
+   "c": "Glasgow",
+   "tw": "Park",
+   "co": "United Kingdom",
+   "na": "Scotland",
+   "p": "street",
+   "la": 55.8688,
+   "lo": -4.2779,
+   "ad": "Lynedoch Street, Glasgow",
+   "no": "Placed on the street; exact door not checked."
+  },
+  {
+   "i": "andersons-glasgow-tp",
+   "n": "Andersons",
+   "c": "Glasgow",
+   "tw": "",
+   "co": "United Kingdom",
+   "na": "Scotland",
+   "p": "city",
+   "la": 55.8609,
+   "lo": -4.2514,
+   "ad": "",
+   "no": "Placed in Glasgow; exact spot not known."
+  },
+  {
+   "i": "the-mother-superior-glasgow-tp",
+   "n": "The Mother Superior",
+   "c": "Glasgow",
+   "tw": "",
+   "co": "United Kingdom",
+   "na": "Scotland",
+   "p": "city",
+   "la": 55.8609,
+   "lo": -4.2514,
+   "ad": "",
+   "no": "Placed in Glasgow; exact spot not known."
+  },
+  {
+   "i": "the-powder-room-glasgow-tp",
+   "n": "The Powder Room",
+   "c": "Glasgow",
+   "tw": "",
+   "co": "United Kingdom",
+   "na": "Scotland",
+   "p": "city",
+   "la": 55.8609,
+   "lo": -4.2514,
+   "ad": "",
+   "no": "Placed in Glasgow; exact spot not known."
+  },
+  {
+   "i": "the-false-widow-glasgow-tp",
+   "n": "The False Widow",
+   "c": "Glasgow",
+   "tw": "",
+   "co": "United Kingdom",
+   "na": "Scotland",
+   "p": "city",
+   "la": 55.8609,
+   "lo": -4.2514,
+   "ad": "",
+   "no": "Placed in Glasgow; exact spot not known."
+  },
+  {
+   "i": "phillies-of-shawlands-glasgow-tp",
+   "n": "Phillies of Shawlands",
+   "c": "Glasgow",
+   "tw": "Shawlands",
+   "co": "United Kingdom",
+   "na": "Scotland",
+   "p": "street",
+   "la": 55.8296,
+   "lo": -4.2858,
+   "ad": "Skirving Street, Shawlands, Glasgow",
+   "no": "Placed on the street; exact door not checked."
+  },
+  {
+   "i": "partenope-glasgow-tp",
+   "n": "Partenope",
+   "c": "Glasgow",
+   "tw": "Shawlands",
+   "co": "United Kingdom",
+   "na": "Scotland",
+   "p": "neighbourhood",
+   "la": 55.829,
+   "lo": -4.283,
+   "ad": "",
+   "no": "Placed in Shawlands, Glasgow; exact spot not known."
+  },
+  {
+   "i": "sick-coffee-glasgow-tp",
+   "n": "SICK Coffee",
+   "c": "Glasgow",
+   "tw": "Finnieston",
+   "co": "United Kingdom",
+   "na": "Scotland",
+   "p": "neighbourhood",
+   "la": 55.865,
+   "lo": -4.283,
+   "ad": "",
+   "no": "Placed in Finnieston, Glasgow; exact spot not known."
+  },
+  {
+   "i": "the-old-fruitshop-glasgow-tp",
+   "n": "The Old Fruitshop",
+   "c": "Glasgow",
+   "tw": "West End",
+   "co": "United Kingdom",
+   "na": "Scotland",
+   "p": "neighbourhood",
+   "la": 55.8738,
+   "lo": -4.293,
+   "ad": "",
+   "no": "Placed in West End, Glasgow; exact spot not known."
+  },
+  {
+   "i": "the-good-coffee-cartel-glasgow-tp",
+   "n": "The Good Coffee Cartel",
+   "c": "Glasgow",
+   "tw": "",
+   "co": "United Kingdom",
+   "na": "Scotland",
+   "p": "city",
+   "la": 55.8609,
+   "lo": -4.2514,
+   "ad": "",
+   "no": "Placed in Glasgow; exact spot not known."
+  },
+  {
+   "i": "kramer-s-glasgow-tp",
+   "n": "Krämer's",
+   "c": "Glasgow",
+   "tw": "",
+   "co": "United Kingdom",
+   "na": "Scotland",
+   "p": "city",
+   "la": 55.8609,
+   "lo": -4.2514,
+   "ad": "",
+   "no": "Placed in Glasgow; exact spot not known."
+  },
+  {
+   "i": "smoke-and-marrow-glasgow-tp",
+   "n": "Smoke and Marrow",
+   "c": "Glasgow",
+   "tw": "Calton",
+   "co": "United Kingdom",
+   "na": "Scotland",
+   "p": "street",
+   "la": 55.8556,
+   "lo": -4.2331,
+   "ad": "226 Gallowgate, Glasgow",
+   "no": "Placed on the street; exact door not checked."
+  },
+  {
+   "i": "pistachio-turkish-bakery-glasgow-tp",
+   "n": "Pistachio Turkish Bakery",
+   "c": "Glasgow",
+   "tw": "Southside",
+   "co": "United Kingdom",
+   "na": "Scotland",
+   "p": "street",
+   "la": 55.8372,
+   "lo": -4.2592,
+   "ad": "Victoria Road, Glasgow",
+   "no": "Placed on the street; exact door not checked."
+  },
+  {
+   "i": "durty-macs-glasgow-tp",
+   "n": "Durty Macs",
+   "c": "Glasgow",
+   "tw": "Barras",
+   "co": "United Kingdom",
+   "na": "Scotland",
+   "p": "street",
+   "la": 55.8551,
+   "lo": -4.236,
+   "ad": "The Barras Market, Glasgow",
+   "no": "Placed on the street; exact door not checked."
+  },
+  {
+   "i": "dozo-glasgow-tp",
+   "n": "Dozo",
+   "c": "Glasgow",
+   "tw": "Barras",
+   "co": "United Kingdom",
+   "na": "Scotland",
+   "p": "street",
+   "la": 55.8551,
+   "lo": -4.236,
+   "ad": "The Barras Market, Glasgow",
+   "no": "Placed on the street; exact door not checked."
+  },
+  {
+   "i": "haggis-gu-leor-glasgow-tp",
+   "n": "Haggis Gu Leòr",
+   "c": "Glasgow",
+   "tw": "Barras",
+   "co": "United Kingdom",
+   "na": "Scotland",
+   "p": "street",
+   "la": 55.8551,
+   "lo": -4.236,
+   "ad": "The Barras Market, Glasgow",
+   "no": "Placed on the street; exact door not checked."
+  },
+  {
+   "i": "pop-up-street-food-glasgow-tp",
+   "n": "Pop Up Street Food",
+   "c": "Glasgow",
+   "tw": "Barras",
+   "co": "United Kingdom",
+   "na": "Scotland",
+   "p": "street",
+   "la": 55.8551,
+   "lo": -4.236,
+   "ad": "The Barras Market, Glasgow",
+   "no": "Placed on the street; exact door not checked."
+  },
+  {
+   "i": "the-prancing-stag-glasgow-tp",
+   "n": "The Prancing Stag",
+   "c": "Glasgow",
+   "tw": "Jordanhill",
+   "co": "United Kingdom",
+   "na": "Scotland",
+   "p": "neighbourhood",
+   "la": 55.883,
+   "lo": -4.329,
+   "ad": "",
+   "no": "Placed in Jordanhill, Glasgow; exact spot not known."
+  },
+  {
+   "i": "scran-glasgow-tp",
+   "n": "Scran",
+   "c": "Glasgow",
+   "tw": "Saltmarket",
+   "co": "United Kingdom",
+   "na": "Scotland",
+   "p": "street",
+   "la": 55.8546,
+   "lo": -4.2441,
+   "ad": "Saltmarket, Glasgow",
+   "no": "Placed on the street; exact door not checked."
+  },
+  {
+   "i": "the-jessie-cafe-milngavie-tp",
+   "n": "The Jessie Cafe",
+   "c": "Milngavie",
+   "tw": "",
+   "co": "United Kingdom",
+   "na": "Scotland",
+   "p": "town",
+   "la": 55.942,
+   "lo": -4.317,
+   "ad": "",
+   "no": "Placed in Milngavie; exact spot not known."
+  },
+  {
+   "i": "kaf-goods-bearsden-tp",
+   "n": "Kaf Goods",
+   "c": "Bearsden",
+   "tw": "",
+   "co": "United Kingdom",
+   "na": "Scotland",
+   "p": "town",
+   "la": 55.92,
+   "lo": -4.333,
+   "ad": "",
+   "no": "Placed in Bearsden; exact spot not known."
+  },
+  {
+   "i": "the-bookmonger-bearsden-tp",
+   "n": "The Bookmonger",
+   "c": "Bearsden",
+   "tw": "",
+   "co": "United Kingdom",
+   "na": "Scotland",
+   "p": "town",
+   "la": 55.92,
+   "lo": -4.333,
+   "ad": "",
+   "no": "Placed in Bearsden; exact spot not known."
+  },
+  {
+   "i": "9-75-east-kilbride-tp",
+   "n": "9.75",
+   "c": "East Kilbride",
+   "tw": "East Kilbride station",
+   "co": "United Kingdom",
+   "na": "Scotland",
+   "p": "street",
+   "la": 55.7663,
+   "lo": -4.1729,
+   "ad": "East Kilbride railway station",
+   "no": "Placed on the street; exact door not checked."
+  },
+  {
+   "i": "hometown-east-linton-tp",
+   "n": "Hometown",
+   "c": "East Linton",
+   "tw": "",
+   "co": "United Kingdom",
+   "na": "Scotland",
+   "p": "town",
+   "la": 55.986,
+   "lo": -2.656,
+   "ad": "",
+   "no": "Placed in East Linton; exact spot not known."
+  },
+  {
+   "i": "margot-edinburgh-tp",
+   "n": "Margot",
+   "c": "Edinburgh",
+   "tw": "Bruntsfield",
+   "co": "United Kingdom",
+   "na": "Scotland",
+   "p": "neighbourhood",
+   "la": 55.9385,
+   "lo": -3.204,
+   "ad": "",
+   "no": "Placed in Bruntsfield, Edinburgh; exact spot not known."
+  },
+  {
+   "i": "leftfield-edinburgh-tp",
+   "n": "Leftfield",
+   "c": "Edinburgh",
+   "tw": "Bruntsfield",
+   "co": "United Kingdom",
+   "na": "Scotland",
+   "p": "street",
+   "la": 55.939,
+   "lo": -3.2047,
+   "ad": "Barclay Terrace, Edinburgh",
+   "no": "Placed on the street; exact door not checked."
+  },
+  {
+   "i": "mimi-s-bakehouse-edinburgh-tp",
+   "n": "Mimi's Bakehouse",
+   "c": "Edinburgh",
+   "tw": "Leith",
+   "co": "United Kingdom",
+   "na": "Scotland",
+   "p": "neighbourhood",
+   "la": 55.976,
+   "lo": -3.17,
+   "ad": "",
+   "no": "Placed in Leith, Edinburgh; exact spot not known."
+  },
+  {
+   "i": "bittersweet-edinburgh-tp",
+   "n": "Bittersweet",
+   "c": "Edinburgh",
+   "tw": "Leith",
+   "co": "United Kingdom",
+   "na": "Scotland",
+   "p": "neighbourhood",
+   "la": 55.976,
+   "lo": -3.17,
+   "ad": "",
+   "no": "Placed in Leith, Edinburgh; exact spot not known."
+  },
+  {
+   "i": "old-poison-edinburgh-tp",
+   "n": "Old Poison",
+   "c": "Edinburgh",
+   "tw": "",
+   "co": "United Kingdom",
+   "na": "Scotland",
+   "p": "city",
+   "la": 55.9533,
+   "lo": -3.1883,
+   "ad": "",
+   "no": "Placed in Edinburgh; exact spot not known."
+  },
+  {
+   "i": "uno-mas-edinburgh-tp",
+   "n": "Uno Mas",
+   "c": "Edinburgh",
+   "tw": "City centre",
+   "co": "United Kingdom",
+   "na": "Scotland",
+   "p": "city",
+   "la": 55.9533,
+   "lo": -3.1883,
+   "ad": "",
+   "no": "Placed in City centre, Edinburgh; exact spot not known."
+  },
+  {
+   "i": "keller-taproom-edinburgh-tp",
+   "n": "Keller Taproom",
+   "c": "Edinburgh",
+   "tw": "City centre",
+   "co": "United Kingdom",
+   "na": "Scotland",
+   "p": "city",
+   "la": 55.9533,
+   "lo": -3.1883,
+   "ad": "",
+   "no": "Placed in City centre, Edinburgh; exact spot not known."
+  },
+  {
+   "i": "roseleaf-bar-cafe-edinburgh-tp",
+   "n": "Roseleaf Bar Cafe",
+   "c": "Edinburgh",
+   "tw": "Leith",
+   "co": "United Kingdom",
+   "na": "Scotland",
+   "p": "neighbourhood",
+   "la": 55.977,
+   "lo": -3.173,
+   "ad": "",
+   "no": "Placed in Leith, Edinburgh; exact spot not known."
+  },
+  {
+   "i": "the-stockbridge-tap-edinburgh-tp",
+   "n": "The Stockbridge Tap",
+   "c": "Edinburgh",
+   "tw": "Stockbridge",
+   "co": "United Kingdom",
+   "na": "Scotland",
+   "p": "street",
+   "la": 55.959,
+   "lo": -3.21,
+   "ad": "Raeburn Place, Edinburgh",
+   "no": "Placed on the street; exact door not checked."
+  },
+  {
+   "i": "via-aemilia-edinburgh-tp",
+   "n": "Via Aemilia",
+   "c": "Edinburgh",
+   "tw": "Portobello",
+   "co": "United Kingdom",
+   "na": "Scotland",
+   "p": "neighbourhood",
+   "la": 55.953,
+   "lo": -3.113,
+   "ad": "",
+   "no": "Placed in Portobello, Edinburgh; exact spot not known."
+  },
+  {
+   "i": "cafe-kawaii-edinburgh-tp",
+   "n": "Café Kawaii",
+   "c": "Edinburgh",
+   "tw": "Abbeyhill",
+   "co": "United Kingdom",
+   "na": "Scotland",
+   "p": "street",
+   "la": 55.958,
+   "lo": -3.174,
+   "ad": "London Road, Edinburgh",
+   "no": "Placed on the street; exact door not checked."
+  },
+  {
+   "i": "red-kite-cafe-edinburgh-tp",
+   "n": "Red Kite Café",
+   "c": "Edinburgh",
+   "tw": "Abbeyhill",
+   "co": "United Kingdom",
+   "na": "Scotland",
+   "p": "neighbourhood",
+   "la": 55.956,
+   "lo": -3.172,
+   "ad": "",
+   "no": "Placed in Abbeyhill, Edinburgh; exact spot not known."
+  },
+  {
+   "i": "love-peace-coffee-edinburgh-tp",
+   "n": "Love, Peace & Coffee",
+   "c": "Edinburgh",
+   "tw": "",
+   "co": "United Kingdom",
+   "na": "Scotland",
+   "p": "city",
+   "la": 55.9533,
+   "lo": -3.1883,
+   "ad": "",
+   "no": "Placed in Edinburgh; exact spot not known."
+  },
+  {
+   "i": "kof-kitchen-at-the-hanging-bat-edinburgh-tp",
+   "n": "KOF Kitchen at The Hanging Bat",
+   "c": "Edinburgh",
+   "tw": "Tollcross",
+   "co": "United Kingdom",
+   "na": "Scotland",
+   "p": "street",
+   "la": 55.9455,
+   "lo": -3.2055,
+   "ad": "Lothian Road, Edinburgh",
+   "no": "Placed on the street; exact door not checked."
+  },
+  {
+   "i": "the-scotch-malt-whisky-society-queen-street-edinburgh-tp",
+   "n": "The Scotch Malt Whisky Society, Queen Street",
+   "c": "Edinburgh",
+   "tw": "New Town",
+   "co": "United Kingdom",
+   "na": "Scotland",
+   "p": "street",
+   "la": 55.9545,
+   "lo": -3.2,
+   "ad": "Queen Street, Edinburgh",
+   "no": "Placed on the street; exact door not checked."
+  },
+  {
+   "i": "puck-espresso-ayr-tp",
+   "n": "Puck Espresso",
+   "c": "Ayr",
+   "tw": "",
+   "co": "United Kingdom",
+   "na": "Scotland",
+   "p": "town",
+   "la": 55.462,
+   "lo": -4.629,
+   "ad": "",
+   "no": "Placed in Ayr; exact spot not known."
+  },
+  {
+   "i": "hofn-dundee-tp",
+   "n": "Höfn",
+   "c": "Dundee",
+   "tw": "",
+   "co": "United Kingdom",
+   "na": "Scotland",
+   "p": "city",
+   "la": 56.462,
+   "lo": -2.9707,
+   "ad": "",
+   "no": "Placed in Dundee; exact spot not known."
+  },
+  {
+   "i": "the-shack-street-food-dundee-tp",
+   "n": "The Shack Street Food",
+   "c": "Dundee",
+   "tw": "",
+   "co": "United Kingdom",
+   "na": "Scotland",
+   "p": "city",
+   "la": 56.462,
+   "lo": -2.9707,
+   "ad": "",
+   "no": "Placed in Dundee; exact spot not known."
+  },
+  {
+   "i": "birch-portree-tp",
+   "n": "Birch",
+   "c": "Portree",
+   "tw": "Isle of Skye",
+   "co": "United Kingdom",
+   "na": "Scotland",
+   "p": "town",
+   "la": 57.4125,
+   "lo": -6.196,
+   "ad": "",
+   "no": "Placed in Isle of Skye, Portree; exact spot not known."
+  },
+  {
+   "i": "hebridean-lodge-tobermory-tp",
+   "n": "Hebridean Lodge",
+   "c": "Tobermory",
+   "tw": "Isle of Mull",
+   "co": "United Kingdom",
+   "na": "Scotland",
+   "p": "town",
+   "la": 56.623,
+   "lo": -6.07,
+   "ad": "",
+   "no": "Placed in Isle of Mull, Tobermory; exact spot not known."
+  },
+  {
+   "i": "tobermory-fish-co-tobermory-tp",
+   "n": "Tobermory Fish Co",
+   "c": "Tobermory",
+   "tw": "Isle of Mull",
+   "co": "United Kingdom",
+   "na": "Scotland",
+   "p": "town",
+   "la": 56.62,
+   "lo": -6.075,
+   "ad": "",
+   "no": "Placed in Isle of Mull, Tobermory; exact spot not known."
+  },
+  {
+   "i": "isle-of-eriska-isle-of-eriska-tp",
+   "n": "Isle of Eriska",
+   "c": "Isle of Eriska",
+   "tw": "",
+   "co": "United Kingdom",
+   "na": "Scotland",
+   "p": "town",
+   "la": 56.528,
+   "lo": -5.408,
+   "ad": "",
+   "no": "Placed in Isle of Eriska; exact spot not known."
+  },
+  {
+   "i": "forss-house-hotel-thurso-tp",
+   "n": "Forss House Hotel",
+   "c": "Thurso",
+   "tw": "",
+   "co": "United Kingdom",
+   "na": "Scotland",
+   "p": "town",
+   "la": 58.588,
+   "lo": -3.682,
+   "ad": "",
+   "no": "Placed in Thurso; exact spot not known."
+  },
+  {
+   "i": "meldrum-house-hotel-oldmeldrum-tp",
+   "n": "Meldrum House Hotel",
+   "c": "Oldmeldrum",
+   "tw": "",
+   "co": "United Kingdom",
+   "na": "Scotland",
+   "p": "town",
+   "la": 57.33,
+   "lo": -2.33,
+   "ad": "",
+   "no": "Placed in Oldmeldrum; exact spot not known."
+  },
+  {
+   "i": "the-park-hotel-peebles-tp",
+   "n": "The Park Hotel",
+   "c": "Peebles",
+   "tw": "",
+   "co": "United Kingdom",
+   "na": "Scotland",
+   "p": "town",
+   "la": 55.651,
+   "lo": -3.189,
+   "ad": "",
+   "no": "Placed in Peebles; exact spot not known."
+  },
+  {
+   "i": "buns-crumbs-monkton-tp",
+   "n": "Buns & Crumbs",
+   "c": "Monkton",
+   "tw": "",
+   "co": "United Kingdom",
+   "na": "Scotland",
+   "p": "town",
+   "la": 55.518,
+   "lo": -4.602,
+   "ad": "",
+   "no": "Placed in Monkton; exact spot not known."
+  },
+  {
+   "i": "the-roost-aberdeen-tp",
+   "n": "The Roost",
+   "c": "Aberdeen",
+   "tw": "",
+   "co": "United Kingdom",
+   "na": "Scotland",
+   "p": "city",
+   "la": 57.1497,
+   "lo": -2.0943,
+   "ad": "",
+   "no": "Placed in Aberdeen; exact spot not known."
+  },
+  {
+   "i": "sobr-aberdeen-tp",
+   "n": "SOBR",
+   "c": "Aberdeen",
+   "tw": "",
+   "co": "United Kingdom",
+   "na": "Scotland",
+   "p": "city",
+   "la": 57.1497,
+   "lo": -2.0943,
+   "ad": "",
+   "no": "Placed in Aberdeen; exact spot not known."
+  },
+  {
+   "i": "the-shack-and-grill-isle-of-arran-tp",
+   "n": "The Shack and Grill",
+   "c": "Isle of Arran",
+   "tw": "",
+   "co": "United Kingdom",
+   "na": "Scotland",
+   "p": "region",
+   "la": 55.577,
+   "lo": -5.15,
+   "ad": "",
+   "no": "Placed on Isle of Arran; exact spot not known."
+  },
+  {
+   "i": "brew-coffee-bar-bracknell-tp",
+   "n": "Brew Coffee Bar",
+   "c": "Bracknell",
+   "tw": "",
+   "co": "United Kingdom",
+   "na": "England",
+   "p": "town",
+   "la": 51.416,
+   "lo": -0.75,
+   "ad": "",
+   "no": "Placed in Bracknell; exact spot not known."
+  },
+  {
+   "i": "sete-margate-tp",
+   "n": "Sète",
+   "c": "Margate",
+   "tw": "",
+   "co": "United Kingdom",
+   "na": "England",
+   "p": "town",
+   "la": 51.389,
+   "lo": 1.386,
+   "ad": "",
+   "no": "Placed in Margate; exact spot not known."
+  },
+  {
+   "i": "hopscotch-liverpool-tp",
+   "n": "Hopscotch",
+   "c": "Liverpool",
+   "tw": "",
+   "co": "United Kingdom",
+   "na": "England",
+   "p": "city",
+   "la": 53.4084,
+   "lo": -2.9916,
+   "ad": "",
+   "no": "Placed in Liverpool; exact spot not known."
+  },
+  {
+   "i": "hotel-gotham-newcastle-upon-tyne-tp",
+   "n": "Hotel Gotham",
+   "c": "Newcastle upon Tyne",
+   "tw": "",
+   "co": "United Kingdom",
+   "na": "England",
+   "p": "street",
+   "la": 54.9712,
+   "lo": -1.61,
+   "ad": "Pilgrim Street, Newcastle",
+   "no": "Placed on the street; exact door not checked."
+  },
+  {
+   "i": "vampire-rabbit-newcastle-upon-tyne-tp",
+   "n": "Vampire Rabbit",
+   "c": "Newcastle upon Tyne",
+   "tw": "",
+   "co": "United Kingdom",
+   "na": "England",
+   "p": "street",
+   "la": 54.9701,
+   "lo": -1.6112,
+   "ad": "St Nicholas Churchyard, Newcastle",
+   "no": "Placed on the street; exact door not checked."
+  },
+  {
+   "i": "the-bloomsbury-club-london-tp",
+   "n": "The Bloomsbury Club",
+   "c": "London",
+   "tw": "Bloomsbury",
+   "co": "United Kingdom",
+   "na": "England",
+   "p": "neighbourhood",
+   "la": 51.523,
+   "lo": -0.123,
+   "ad": "",
+   "no": "Placed in Bloomsbury, London; exact spot not known."
+  },
+  {
+   "i": "naya-london-tp",
+   "n": "Naya",
+   "c": "London",
+   "tw": "Mayfair",
+   "co": "United Kingdom",
+   "na": "England",
+   "p": "neighbourhood",
+   "la": 51.51,
+   "lo": -0.147,
+   "ad": "",
+   "no": "Placed in Mayfair, London; exact spot not known."
+  },
+  {
+   "i": "din-tai-fung-covent-garden-london-tp",
+   "n": "Din Tai Fung Covent Garden",
+   "c": "London",
+   "tw": "Covent Garden",
+   "co": "United Kingdom",
+   "na": "England",
+   "p": "neighbourhood",
+   "la": 51.5117,
+   "lo": -0.124,
+   "ad": "",
+   "no": "Placed in Covent Garden, London; exact spot not known."
+  },
+  {
+   "i": "pavyllon-london-london-tp",
+   "n": "Pavyllon London",
+   "c": "London",
+   "tw": "Mayfair",
+   "co": "United Kingdom",
+   "na": "England",
+   "p": "neighbourhood",
+   "la": 51.505,
+   "lo": -0.151,
+   "ad": "Park Lane, London",
+   "no": "Placed in Mayfair, London; exact spot not known."
+  },
+  {
+   "i": "behind-london-tp",
+   "n": "Behind",
+   "c": "London",
+   "tw": "Hackney",
+   "co": "United Kingdom",
+   "na": "England",
+   "p": "neighbourhood",
+   "la": 51.542,
+   "lo": -0.06,
+   "ad": "",
+   "no": "Placed in Hackney, London; exact spot not known."
+  },
+  {
+   "i": "sprout-bar-london-tp",
+   "n": "Sprout Bar",
+   "c": "London",
+   "tw": "Earl's Court",
+   "co": "United Kingdom",
+   "na": "England",
+   "p": "neighbourhood",
+   "la": 51.491,
+   "lo": -0.194,
+   "ad": "",
+   "no": "Placed in Earl's Court, London; exact spot not known."
+  },
+  {
+   "i": "all-my-gods-london-tp",
+   "n": "All My Gods",
+   "c": "London",
+   "tw": "Bethnal Green",
+   "co": "United Kingdom",
+   "na": "England",
+   "p": "neighbourhood",
+   "la": 51.527,
+   "lo": -0.055,
+   "ad": "",
+   "no": "Placed in Bethnal Green, London; exact spot not known."
+  },
+  {
+   "i": "the-crown-seven-dials-london-tp",
+   "n": "The Crown, Seven Dials",
+   "c": "London",
+   "tw": "Covent Garden",
+   "co": "United Kingdom",
+   "na": "England",
+   "p": "street",
+   "la": 51.514,
+   "lo": -0.127,
+   "ad": "Seven Dials, London",
+   "no": "Placed on the street; exact door not checked."
+  },
+  {
+   "i": "casa-n216-london-tp",
+   "n": "Casa N216",
+   "c": "London",
+   "tw": "Notting Hill",
+   "co": "United Kingdom",
+   "na": "England",
+   "p": "neighbourhood",
+   "la": 51.515,
+   "lo": -0.205,
+   "ad": "",
+   "no": "Placed in Notting Hill, London; exact spot not known."
+  },
+  {
+   "i": "stanley-s-london-tp",
+   "n": "Stanley's",
+   "c": "London",
+   "tw": "Chelsea",
+   "co": "United Kingdom",
+   "na": "England",
+   "p": "neighbourhood",
+   "la": 51.4875,
+   "lo": -0.1687,
+   "ad": "",
+   "no": "Placed in Chelsea, London; exact spot not known."
+  },
+  {
+   "i": "kitchen-table-london-tp",
+   "n": "Kitchen Table",
+   "c": "London",
+   "tw": "Fitzrovia",
+   "co": "United Kingdom",
+   "na": "England",
+   "p": "street",
+   "la": 51.52,
+   "lo": -0.136,
+   "ad": "Charlotte Street, London",
+   "no": "Placed on the street; exact door not checked."
+  },
+  {
+   "i": "the-oak-at-curthwaite-curthwaite-tp",
+   "n": "The Oak at Curthwaite",
+   "c": "Curthwaite",
+   "tw": "Cumbria",
+   "co": "United Kingdom",
+   "na": "England",
+   "p": "town",
+   "la": 54.864,
+   "lo": -3.04,
+   "ad": "",
+   "no": "Placed in Cumbria, Curthwaite; exact spot not known."
+  },
+  {
+   "i": "santa-claran-hotel-casino-espanola-tp",
+   "n": "Santa Claran Hotel Casino",
+   "c": "Española",
+   "tw": "New Mexico",
+   "co": "United States",
+   "na": "New Mexico",
+   "p": "town",
+   "la": 35.991,
+   "lo": -106.08,
+   "ad": "",
+   "no": "Placed in New Mexico, Española; exact spot not known."
+  },
+  {
+   "i": "sweet-tooth-by-carla-clydebank-tp",
+   "n": "Sweet Tooth by Carla",
+   "c": "Clydebank",
+   "tw": "",
+   "co": "United Kingdom",
+   "na": "Scotland",
+   "p": "street",
+   "la": 55.895477,
+   "lo": -4.396278,
+   "ad": "260 Glasgow Road, Clydebank G81 1PG",
+   "no": "Placed at its address."
+  },
+  {
+   "i": "villaggio-gelato-winchburgh-tp",
+   "n": "Villaggio Gelato",
+   "c": "Winchburgh",
+   "tw": "Winchburgh Marina",
+   "co": "United Kingdom",
+   "na": "Scotland",
+   "p": "street",
+   "la": 55.96,
+   "lo": -3.465,
+   "ad": "Winchburgh Marina, West Lothian",
+   "no": "Placed at the marina; exact spot not checked."
+  },
+  {
+   "i": "bad-girl-bakery-muir-of-ord-tp",
+   "n": "Bad Girl Bakery",
+   "c": "Muir of Ord",
+   "tw": "",
+   "co": "United Kingdom",
+   "na": "Scotland",
+   "p": "town",
+   "la": 57.516,
+   "lo": -4.461,
+   "ad": "",
+   "no": "Placed in Muir of Ord; exact spot not known."
+  },
+  {
+   "i": "bad-girl-bakery-victorian-market-inverness-tp",
+   "n": "Bad Girl Bakery, Victorian Market",
+   "c": "Inverness",
+   "tw": "",
+   "co": "United Kingdom",
+   "na": "Scotland",
+   "p": "street",
+   "la": 57.479,
+   "lo": -4.2265,
+   "ad": "Victorian Market Food Hall, Inverness",
+   "no": "Placed at the Victorian Market; exact stall not checked."
+  },
+  {
+   "i": "luna-pizza-perth-tp",
+   "n": "Luna Pizza",
+   "c": "Perth",
+   "tw": "",
+   "co": "United Kingdom",
+   "na": "Scotland",
+   "p": "town",
+   "la": 56.396,
+   "lo": -3.437,
+   "ad": "",
+   "no": "Opening soon, according to the owners when they took part; placed in Perth until the address is known."
+  },
+  {
+   "i": "north-uist-distillery-benbecula-tp",
+   "n": "North Uist Distillery",
+   "c": "Benbecula",
+   "tw": "Outer Hebrides",
+   "co": "United Kingdom",
+   "na": "Scotland",
+   "p": "town",
+   "la": 57.449,
+   "lo": -7.395,
+   "ad": "Nunton Steadings, Benbecula",
+   "no": "Placed at Nunton; exact spot not checked."
+  },
+  {
+   "i": "edinburgh-gin-distillery-edinburgh-tp",
+   "n": "Edinburgh Gin Distillery",
+   "c": "Edinburgh",
+   "tw": "Leith",
+   "co": "United Kingdom",
+   "na": "Scotland",
+   "p": "neighbourhood",
+   "la": 55.976,
+   "lo": -3.17,
+   "ad": "",
+   "no": "Placed in Leith; exact spot not known."
+  },
+  {
+   "i": "origins-brewing-cairndow-tp",
+   "n": "Origins Brewing",
+   "c": "Cairndow",
+   "tw": "Loch Fyne",
+   "co": "United Kingdom",
+   "na": "Scotland",
+   "p": "town",
+   "la": 56.2563,
+   "lo": -4.865,
+   "ad": "Fyne Ales, Achadunan, Cairndow",
+   "no": "Placed at the Fyne Ales site; exact spot not checked."
+  },
+  {
+   "i": "dookit-brewing-glasgow-tp",
+   "n": "Dookit Brewing",
+   "c": "Glasgow",
+   "tw": "Tollcross",
+   "co": "United Kingdom",
+   "na": "Scotland",
+   "p": "neighbourhood",
+   "la": 55.848,
+   "lo": -4.196,
+   "ad": "",
+   "no": "Placed in Tollcross; exact spot not known."
+  }
+ ],
+ "fix_venues": {},
+ "mentions": [],
+ "took_part": {
+  "eight-coffee-co-x": {
+   "r": [
+    84
+   ],
+   "role": "o"
+  },
+  "west-side-tavern-x": {
+   "r": [
+    104,
+    336
+   ],
+   "role": "o"
+  },
+  "the-gannet-x": {
+   "r": [
+    106
+   ],
+   "role": "o"
+  },
+  "the-pizza-cult-glasgow": {
+   "r": [
+    118,
+    156
+   ],
+   "role": "o"
+  },
+  "anxious-pete-s-x": {
+   "r": [
+    156
+   ],
+   "role": "o"
+  },
+  "number-16-x": {
+   "r": [
+    119
+   ],
+   "role": "t"
+  },
+  "henry-healy-mitchell-street-x": {
+   "r": [
+    143
+   ],
+   "role": "o"
+  },
+  "edinbane-lodge-x": {
+   "r": [
+    152
+   ],
+   "role": "o"
+  },
+  "wild-flours-bakery-x": {
+   "r": [
+    158
+   ],
+   "role": "o"
+  },
+  "tantrum-doughnuts-gordon-street-x": {
+   "r": [
+    194
+   ],
+   "role": "o"
+  },
+  "akiko-glasgow": {
+   "r": [
+    198
+   ],
+   "role": "o"
+  },
+  "delivino-glasgow": {
+   "r": [
+    202
+   ],
+   "role": "t"
+  },
+  "corner-shop-x": {
+   "r": [
+    210
+   ],
+   "role": "o"
+  },
+  "mirin-edinburgh": {
+   "r": [
+    222
+   ],
+   "role": "o"
+  },
+  "the-boathouse-cameron-house-loch-lomond": {
+   "r": [
+    242
+   ],
+   "role": "o"
+  },
+  "cameron-grill-x": {
+   "r": [
+    242
+   ],
+   "role": "o"
+  },
+  "sebb-s-x": {
+   "r": [
+    245
+   ],
+   "role": "t"
+  },
+  "hey-palu-x": {
+   "r": [
+    259,
+    1191
+   ],
+   "role": "o"
+  },
+  "lodge-on-loch-lomond-x": {
+   "r": [
+    287
+   ],
+   "role": "t"
+  },
+  "festa-x": {
+   "r": [
+    293
+   ],
+   "role": "o"
+  },
+  "the-corset-club-x": {
+   "r": [
+    286,
+    317
+   ],
+   "role": "o"
+  },
+  "restaurant-andrew-fairlie-auchterarder": {
+   "r": [
+    320
+   ],
+   "role": "t"
+  },
+  "the-balmoral-x": {
+   "r": [
+    322
+   ],
+   "role": "o"
+  },
+  "the-cheesy-toast-shack-x": {
+   "r": [
+    325
+   ],
+   "role": "o"
+  },
+  "the-locale-x": {
+   "r": [
+    336
+   ],
+   "role": "o"
+  },
+  "amulet-x": {
+   "r": [
+    341
+   ],
+   "role": "o"
+  },
+  "porter-rye-x": {
+   "r": [
+    345,
+    749,
+    1005
+   ],
+   "role": "o"
+  },
+  "cafe-cuil-x": {
+   "r": [
+    353
+   ],
+   "role": "o"
+  },
+  "the-hug-and-pint-x": {
+   "r": [
+    377
+   ],
+   "role": "o"
+  },
+  "outlier-x": {
+   "r": [
+    393
+   ],
+   "role": "t"
+  },
+  "stravaigin-x": {
+   "r": [
+    410
+   ],
+   "role": "o"
+  },
+  "kahawa-mzuri-specialty-coffee-x": {
+   "r": [
+    422
+   ],
+   "role": "o"
+  },
+  "songbird-specialty-coffee-glasgow": {
+   "r": [
+    430
+   ],
+   "role": "o"
+  },
+  "macau-kitchen-progressive-macanese-cuisine-x": {
+   "r": [
+    436
+   ],
+   "role": "o"
+  },
+  "bolt-burger-glasgow": {
+   "r": [
+    447
+   ],
+   "role": "o"
+  },
+  "kelvingrove-cafe-x": {
+   "r": [
+    460,
+    479,
+    531,
+    1294
+   ],
+   "role": "o"
+  },
+  "bar-dani-glasgow": {
+   "r": [
+    1069,
+    1294
+   ],
+   "role": "o"
+  },
+  "pad-taye-hamilton-x": {
+   "r": [
+    465
+   ],
+   "role": "o"
+  },
+  "unalome-by-graeme-cheevers-x": {
+   "r": [
+    466
+   ],
+   "role": "t"
+  },
+  "qasba-glasgow": {
+   "r": [
+    517
+   ],
+   "role": "o"
+  },
+  "nami-edinburgh": {
+   "r": [
+    519
+   ],
+   "role": "o"
+  },
+  "kaf-glasgow": {
+   "r": [
+    551
+   ],
+   "role": "o"
+  },
+  "cardinal-edinburgh": {
+   "r": [
+    559
+   ],
+   "role": "t"
+  },
+  "the-rose-reilly-x": {
+   "r": [
+    562
+   ],
+   "role": "o"
+  },
+  "nowita-ice-cream-x": {
+   "r": [
+    585
+   ],
+   "role": "o"
+  },
+  "the-buttery-x": {
+   "r": [
+    628
+   ],
+   "role": "t"
+  },
+  "cottonrake-cafe-x": {
+   "r": [
+    632
+   ],
+   "role": "t"
+  },
+  "tabac-glasgow": {
+   "r": [
+    637
+   ],
+   "role": "o"
+  },
+  "black-pine-glasgow": {
+   "r": [
+    638
+   ],
+   "role": "o"
+  },
+  "ka-pao-x": {
+   "r": [
+    639
+   ],
+   "role": "t"
+  },
+  "moss-edinburgh": {
+   "r": [
+    661
+   ],
+   "role": "o"
+  },
+  "the-torridon-glasgow": {
+   "r": [
+    663
+   ],
+   "role": "t"
+  },
+  "smokey-trotters-kitchen-x": {
+   "r": [
+    679
+   ],
+   "role": "o"
+  },
+  "knockinaam-x": {
+   "r": [
+    692
+   ],
+   "role": "o"
+  },
+  "basement-gelato-edinburgh": {
+   "r": [
+    714
+   ],
+   "role": "o"
+  },
+  "suissi-vegan-kitchen-x": {
+   "r": [
+    730
+   ],
+   "role": "t"
+  },
+  "redmond-s-of-dennistoun-x": {
+   "r": [
+    735
+   ],
+   "role": "o"
+  },
+  "krema-bakery-edinburgh": {
+   "r": [
+    743
+   ],
+   "role": "o"
+  },
+  "evergreen-edinburgh": {
+   "r": [
+    746
+   ],
+   "role": "t"
+  },
+  "oran-mor-x": {
+   "r": [
+    757,
+    1311
+   ],
+   "role": "o"
+  },
+  "cala-cala-edinburgh": {
+   "r": [
+    758
+   ],
+   "role": "o"
+  },
+  "the-spence-x": {
+   "r": [
+    762
+   ],
+   "role": "t"
+  },
+  "pasha-glasgow": {
+   "r": [
+    764
+   ],
+   "role": "o"
+  },
+  "barry-fish-x": {
+   "r": [
+    765
+   ],
+   "role": "t"
+  },
+  "the-gilded-saloon-x": {
+   "r": [
+    768
+   ],
+   "role": "t"
+  },
+  "kittys-donuts-x": {
+   "r": [
+    770
+   ],
+   "role": "o"
+  },
+  "nobles-edinburgh": {
+   "r": [
+    802
+   ],
+   "role": "t"
+  },
+  "the-palmerston-x": {
+   "r": [
+    810
+   ],
+   "role": "t"
+  },
+  "sabai-coffee-house-glasgow": {
+   "r": [
+    812
+   ],
+   "role": "o"
+  },
+  "sushi-riot-x": {
+   "r": [
+    831
+   ],
+   "role": "o"
+  },
+  "dakota-glasgow-glasgow": {
+   "r": [
+    836,
+    884
+   ],
+   "role": "o"
+  },
+  "don-padrino-dundee": {
+   "r": [
+    924
+   ],
+   "role": "o"
+  },
+  "sisi-glasgow": {
+   "r": [
+    950
+   ],
+   "role": "t"
+  },
+  "gaga-kitchen-bar-x": {
+   "r": [
+    960
+   ],
+   "role": "o"
+  },
+  "nonna-said-x": {
+   "r": [
+    1006
+   ],
+   "role": "o"
+  },
+  "zucca-east-kilbride": {
+   "r": [
+    1014
+   ],
+   "role": "o"
+  },
+  "non-viet-restaurant-x": {
+   "r": [
+    1053
+   ],
+   "role": "o"
+  },
+  "vittoria-on-the-walk-edinburgh": {
+   "r": [
+    1063
+   ],
+   "role": "o"
+  },
+  "the-finnieston-x": {
+   "r": [
+    1099,
+    1265
+   ],
+   "role": "o"
+  },
+  "cafe-gandolfi-x": {
+   "r": [
+    1102
+   ],
+   "role": "o"
+  },
+  "maison-by-glaschu-x": {
+   "r": [
+    1124
+   ],
+   "role": "o"
+  },
+  "cibo-x": {
+   "r": [
+    1137
+   ],
+   "role": "o"
+  },
+  "bartenders-lounge-aberdeen": {
+   "r": [
+    1146
+   ],
+   "role": "o"
+  },
+  "maki-ramen-x": {
+   "r": [
+    1169
+   ],
+   "role": "o"
+  },
+  "fife-arms-x": {
+   "r": [
+    1171
+   ],
+   "role": "o"
+  },
+  "iro-sushi-gb": {
+   "r": [
+    1189
+   ],
+   "role": "o"
+  },
+  "the-east-end-fox-glasgow": {
+   "r": [
+    1203
+   ],
+   "role": "o"
+  },
+  "chawp-pet-noi-thai-street-food-x": {
+   "r": [
+    1208
+   ],
+   "role": "o"
+  },
+  "the-leddie-hotel-restaurant-east-lothian-east-lothian": {
+   "r": [
+    1217
+   ],
+   "role": "o"
+  },
+  "the-bami-leith-walk-edinburgh": {
+   "r": [
+    1238
+   ],
+   "role": "o"
+  },
+  "cairngorm-coffee-edinburgh": {
+   "r": [
+    359
+   ],
+   "role": "o"
+  },
+  "bar-soba-glasgow-tp": {
+   "r": [
+    983
+   ],
+   "role": "o"
+  },
+  "blackfriars-glasgow-tp": {
+   "r": [
+    1006
+   ],
+   "role": "o"
+  },
+  "baad-glasgow-tp": {
+   "r": [
+    1006
+   ],
+   "role": "o"
+  },
+  "the-drake-glasgow-tp": {
+   "r": [
+    1006
+   ],
+   "role": "o"
+  },
+  "andersons-glasgow-tp": {
+   "r": [
+    1006
+   ],
+   "role": "o"
+  },
+  "the-mother-superior-glasgow-tp": {
+   "r": [
+    1160
+   ],
+   "role": "o"
+  },
+  "the-powder-room-glasgow-tp": {
+   "r": [
+    1160
+   ],
+   "role": "o"
+  },
+  "the-false-widow-glasgow-tp": {
+   "r": [
+    1160
+   ],
+   "role": "o"
+  },
+  "phillies-of-shawlands-glasgow-tp": {
+   "r": [
+    368
+   ],
+   "role": "o"
+  },
+  "partenope-glasgow-tp": {
+   "r": [
+    427
+   ],
+   "role": "o"
+  },
+  "sick-coffee-glasgow-tp": {
+   "r": [
+    611
+   ],
+   "role": "t"
+  },
+  "the-old-fruitshop-glasgow-tp": {
+   "r": [
+    412
+   ],
+   "role": "t"
+  },
+  "the-good-coffee-cartel-glasgow-tp": {
+   "r": [
+    536
+   ],
+   "role": "o"
+  },
+  "kramer-s-glasgow-tp": {
+   "r": [
+    361
+   ],
+   "role": "o"
+  },
+  "smoke-and-marrow-glasgow-tp": {
+   "r": [
+    883
+   ],
+   "role": "o"
+  },
+  "pistachio-turkish-bakery-glasgow-tp": {
+   "r": [
+    712
+   ],
+   "role": "o"
+  },
+  "durty-macs-glasgow-tp": {
+   "r": [
+    455
+   ],
+   "role": "o"
+  },
+  "dozo-glasgow-tp": {
+   "r": [
+    934
+   ],
+   "role": "o"
+  },
+  "haggis-gu-leor-glasgow-tp": {
+   "r": [
+    731
+   ],
+   "role": "o"
+  },
+  "pop-up-street-food-glasgow-tp": {
+   "r": [
+    648
+   ],
+   "role": "o"
+  },
+  "the-prancing-stag-glasgow-tp": {
+   "r": [
+    953
+   ],
+   "role": "o"
+  },
+  "scran-glasgow-tp": {
+   "r": [
+    538
+   ],
+   "role": "o"
+  },
+  "the-jessie-cafe-milngavie-tp": {
+   "r": [
+    489
+   ],
+   "role": "o"
+  },
+  "kaf-goods-bearsden-tp": {
+   "r": [
+    551
+   ],
+   "role": "o"
+  },
+  "the-bookmonger-bearsden-tp": {
+   "r": [
+    291
+   ],
+   "role": "o"
+  },
+  "9-75-east-kilbride-tp": {
+   "r": [
+    962
+   ],
+   "role": "o"
+  },
+  "hometown-east-linton-tp": {
+   "r": [
+    766
+   ],
+   "role": "o"
+  },
+  "margot-edinburgh-tp": {
+   "r": [
+    853
+   ],
+   "role": "o"
+  },
+  "leftfield-edinburgh-tp": {
+   "r": [
+    853
+   ],
+   "role": "o"
+  },
+  "mimi-s-bakehouse-edinburgh-tp": {
+   "r": [
+    519
+   ],
+   "role": "o"
+  },
+  "bittersweet-edinburgh-tp": {
+   "r": [
+    1096
+   ],
+   "role": "o"
+  },
+  "old-poison-edinburgh-tp": {
+   "r": [
+    1096
+   ],
+   "role": "o"
+  },
+  "uno-mas-edinburgh-tp": {
+   "r": [
+    1103
+   ],
+   "role": "o"
+  },
+  "keller-taproom-edinburgh-tp": {
+   "r": [
+    1103
+   ],
+   "role": "o"
+  },
+  "roseleaf-bar-cafe-edinburgh-tp": {
+   "r": [
+    1088
+   ],
+   "role": "o"
+  },
+  "the-stockbridge-tap-edinburgh-tp": {
+   "r": [
+    912
+   ],
+   "role": "o"
+  },
+  "via-aemilia-edinburgh-tp": {
+   "r": [
+    404
+   ],
+   "role": "o"
+  },
+  "cafe-kawaii-edinburgh-tp": {
+   "r": [
+    1084
+   ],
+   "role": "o"
+  },
+  "red-kite-cafe-edinburgh-tp": {
+   "r": [
+    874
+   ],
+   "role": "t"
+  },
+  "love-peace-coffee-edinburgh-tp": {
+   "r": [
+    1073
+   ],
+   "role": "o"
+  },
+  "kof-kitchen-at-the-hanging-bat-edinburgh-tp": {
+   "r": [
+    273
+   ],
+   "role": "o"
+  },
+  "the-scotch-malt-whisky-society-queen-street-edinburgh-tp": {
+   "r": [
+    1131
+   ],
+   "role": "t"
+  },
+  "puck-espresso-ayr-tp": {
+   "r": [
+    724
+   ],
+   "role": "o"
+  },
+  "hofn-dundee-tp": {
+   "r": [
+    476
+   ],
+   "role": "o"
+  },
+  "the-shack-street-food-dundee-tp": {
+   "r": [
+    865,
+    911
+   ],
+   "role": "o"
+  },
+  "birch-portree-tp": {
+   "r": [
+    442
+   ],
+   "role": "o"
+  },
+  "hebridean-lodge-tobermory-tp": {
+   "r": [
+    719
+   ],
+   "role": "o"
+  },
+  "tobermory-fish-co-tobermory-tp": {
+   "r": [
+    717
+   ],
+   "role": "o"
+  },
+  "isle-of-eriska-isle-of-eriska-tp": {
+   "r": [
+    720
+   ],
+   "role": "t"
+  },
+  "forss-house-hotel-thurso-tp": {
+   "r": [
+    805
+   ],
+   "role": "t"
+  },
+  "meldrum-house-hotel-oldmeldrum-tp": {
+   "r": [
+    261
+   ],
+   "role": "t"
+  },
+  "the-park-hotel-peebles-tp": {
+   "r": [
+    223
+   ],
+   "role": "t"
+  },
+  "buns-crumbs-monkton-tp": {
+   "r": [
+    1264
+   ],
+   "role": "o"
+  },
+  "the-roost-aberdeen-tp": {
+   "r": [
+    811
+   ],
+   "role": "o"
+  },
+  "sobr-aberdeen-tp": {
+   "r": [
+    1193
+   ],
+   "role": "o"
+  },
+  "the-shack-and-grill-isle-of-arran-tp": {
+   "r": [
+    1079
+   ],
+   "role": "o"
+  },
+  "brew-coffee-bar-bracknell-tp": {
+   "r": [
+    778
+   ],
+   "role": "o"
+  },
+  "sete-margate-tp": {
+   "r": [
+    750
+   ],
+   "role": "o"
+  },
+  "hopscotch-liverpool-tp": {
+   "r": [
+    981
+   ],
+   "role": "o"
+  },
+  "the-bloomsbury-club-london-tp": {
+   "r": [
+    1183
+   ],
+   "role": "o"
+  },
+  "naya-london-tp": {
+   "r": [
+    1100
+   ],
+   "role": "t"
+  },
+  "din-tai-fung-covent-garden-london-tp": {
+   "r": [
+    1120
+   ],
+   "role": "t"
+  },
+  "pavyllon-london-london-tp": {
+   "r": [
+    990
+   ],
+   "role": "t"
+  },
+  "behind-london-tp": {
+   "r": [
+    583
+   ],
+   "role": "t"
+  },
+  "sprout-bar-london-tp": {
+   "r": [
+    1168
+   ],
+   "role": "t"
+  },
+  "all-my-gods-london-tp": {
+   "r": [
+    1133
+   ],
+   "role": "t"
+  },
+  "the-crown-seven-dials-london-tp": {
+   "r": [
+    1271
+   ],
+   "role": "t"
+  },
+  "casa-n216-london-tp": {
+   "r": [
+    1195
+   ],
+   "role": "o"
+  },
+  "stanley-s-london-tp": {
+   "r": [
+    589
+   ],
+   "role": "t"
+  },
+  "kitchen-table-london-tp": {
+   "r": [
+    446
+   ],
+   "role": "o"
+  },
+  "the-oak-at-curthwaite-curthwaite-tp": {
+   "r": [
+    1174
+   ],
+   "role": "t"
+  },
+  "santa-claran-hotel-casino-espanola-tp": {
+   "r": [
+    887
+   ],
+   "role": "t"
+  },
+  "brasserie-prince-x": {
+   "r": [
+    655
+   ],
+   "role": "o"
+  },
+  "hotel-gotham-newcastle-upon-tyne-tp": {
+   "r": [
+    1095
+   ],
+   "role": "o"
+  },
+  "vampire-rabbit-newcastle-upon-tyne-tp": {
+   "r": [
+    1185
+   ],
+   "role": "o"
+  },
+  "sweet-tooth-by-carla-clydebank-tp": {
+   "r": [
+    471
+   ],
+   "role": "o"
+  },
+  "villaggio-gelato-winchburgh-tp": {
+   "r": [
+    998
+   ],
+   "role": "o"
+  },
+  "bad-girl-bakery-muir-of-ord-tp": {
+   "r": [
+    899
+   ],
+   "role": "o"
+  },
+  "bad-girl-bakery-victorian-market-inverness-tp": {
+   "r": [
+    899
+   ],
+   "role": "o"
+  },
+  "luna-pizza-perth-tp": {
+   "r": [
+    640,
+    643
+   ],
+   "role": "o"
+  },
+  "north-uist-distillery-benbecula-tp": {
+   "r": [
+    1220
+   ],
+   "role": "t"
+  },
+  "edinburgh-gin-distillery-edinburgh-tp": {
+   "r": [
+    1241
+   ],
+   "role": "t"
+  },
+  "origins-brewing-cairndow-tp": {
+   "r": [
+    1114
+   ],
+   "role": "o"
+  },
+  "dookit-brewing-glasgow-tp": {
+   "r": [
+    1056
+   ],
+   "role": "o"
+  },
+  "manda-huevos-madrid": {
+   "r": [
+    755
+   ],
+   "role": "o"
+  },
+  "osteria-finestra-pop-up-glasgow": {
+   "r": [
+    127
+   ],
+   "role": "o"
+  },
+  "jackton-distillery-x": {
+   "r": [
+    1008
+   ],
+   "role": "t"
+  }
+ }
+}

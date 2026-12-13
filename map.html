@@ -904,6 +904,10 @@ section.blk h3 small{font-weight:500;letter-spacing:.04em;text-transform:none}
 .dm-pin.is-located i{background:var(--pin);box-shadow:0 0 0 2px var(--pin-ring)}
 .dm-pin.is-approx i{background:var(--accent-soft);border:2px dashed var(--accent)}
 .dm-pin.is-sel i{box-shadow:0 0 0 3px var(--pin-ring),0 0 0 6px var(--accent)}
+/* Took part (13 Dec 2026): the venue's owner, account or team answered a Dream Menu interview */
+.dm-pin.is-tp i{outline:2.5px solid var(--good);outline-offset:2px}
+.key.tp{background:var(--card);border:2px solid var(--good)}
+.badge.tp{color:var(--good)}
 .dm-cluster{background:none}
 .dm-cluster span{display:grid;place-items:center;width:100%;height:100%;border-radius:50%;background:var(--ink);color:var(--paper);font:600 12px/1 var(--mono);box-shadow:0 0 0 4px color-mix(in srgb,var(--ink) 22%,transparent)}
 .dm-area{background:none}
@@ -1016,6 +1020,7 @@ section.blk h3 small{font-weight:500;letter-spacing:.04em;text-transform:none}
       <span><i class="key l"></i> Address confirmed</span>
       <label><input type="checkbox" id="fApprox" checked> <i class="key a"></i> Approximate pin</label>
       <label><input type="checkbox" id="fArea" checked> <i class="key u"></i> Named, not yet pinned</label>
+      <label title="Venues whose owner, own account or team took part in a Dream Menu interview"><input type="checkbox" id="fTook"> <i class="key tp"></i> Took part in Dream Menu only</label>
     </div>
     <div class="awbar" id="awbar">
       <label><input type="checkbox" id="fAw"> <i class="key aw"></i> Awards and guides</label>
@@ -1162,7 +1167,7 @@ map.addLayer(cluster);
 var areaLayer=L.layerGroup().addTo(map);
 var markers={}, selected=null;
 function size(v){return v.m>=8?20:v.m>=3?16:13}
-function pinIcon(v,sel){var s=size(v);return L.divIcon({className:'dm-pin '+(v.t==='L'?'is-located':'is-approx')+(sel?' is-sel':''),html:'<i></i>',iconSize:[s,s]})}
+function pinIcon(v,sel){var s=size(v);return L.divIcon({className:'dm-pin '+(v.t==='L'?'is-located':'is-approx')+(v.tp?' is-tp':'')+(sel?' is-sel':''),html:'<i></i>',iconSize:[s,s]})}
 /* Dietary toggles (28 Nov 2026): diet.js scores every venue 0, 1 (good options) or 2 (dedicated) for vegan, vegetarian,
    gluten free and halal, with sources. Several toggles together mean a venue must fit all of them. */
 var DIET=(window.DM_DIET&&window.DM_DIET.v)||{}, DNAME=['Vegan','Vegetarian','Gluten free','Halal'], DLONG=[['Fully vegan','Good vegan options'],['Fully vegetarian','Good vegetarian options'],['Gluten free kitchen or Coeliac UK accredited','Good gluten free options'],['Fully halal','Halal options']];
@@ -1174,9 +1179,9 @@ function passCourse(v){var f=filt();return (f.g?DG.count(v,f.g)>0:(!f.c||(v.cs&&
 function F0(){var F=filt();return !!F.label||dietOn()}
 function buildPins(){
   cluster.clearLayers(); markers={};
-  var showA=document.getElementById('fApprox').checked, list=[];
+  var showA=document.getElementById('fApprox').checked, onlyTp=document.getElementById('fTook').checked, list=[];
   D.venues.forEach(function(v){
-    if(v.la==null)return; if(v.t==='A'&&!showA)return; if(!passCourse(v))return;
+    if(v.la==null)return; if(v.t==='A'&&!showA)return; if(onlyTp&&!v.tp)return; if(!passCourse(v))return;
     var mk=L.marker([v.la,v.lo],{icon:pinIcon(v,v.i===selected),title:v.n,keyboard:false});
     mk.bindTooltip(esc(v.n)+(v.m&&CT[v.c+'|'+v.co]?' · '+pctS(v.m/CT[v.c+'|'+v.co]*100)+' of '+esc(v.c)+' mentions':''),{direction:'top',offset:[0,-8]});
     mk.on('click',function(){showVenue(v.i,false)});
@@ -1230,7 +1235,7 @@ function drawLabels(){
   CITYLAB.forEach(function(c){if(c[3]>=min)lab(c[0],c[1],c[2])});
 }
 map.on('zoomend moveend',drawLabels);
-['fApprox','fArea'].forEach(function(id){document.getElementById(id).addEventListener('change',function(){buildPins();buildAreas()})});
+['fApprox','fArea','fTook'].forEach(function(id){document.getElementById(id).addEventListener('change',function(){buildPins();buildAreas()})});
 function refilter(){buildPins();buildAreas();renderCurrent();try{var q=new URLSearchParams(location.search);fDish.value?q.set('dish',fDish.value):q.delete('dish');var qs=q.toString();history.replaceState(history.state,'',location.pathname+(qs?'?'+qs:'')+location.hash)}catch(e){}}
 fCourse.addEventListener('change',function(){if(fCourse.value)fDish.value='';refilter()});
 (function(){
@@ -1368,12 +1373,13 @@ function venueHTML(v){
   var m=MK[state.market], where=PREC[v.p]||'';
   var place=[v.tw,v.c,v.na&&v.na!==v.c?v.na:'',v.co].filter(function(x,i,a){return x&&a.indexOf(x)===i}).join(', ');
   var h='<button type="button" class="back" data-m="'+esc(state.market)+'">Back to '+esc(m.n)+'</button>'+
-    '<div class="kind"><span class="eyebrow">'+esc(v.y==='chain'?'Chain':v.y==='producer'?'Producer':v.y==='area'?'Area':'Venue')+'</span>'+(v.s==='closed'?'<span class="badge closed">Closed</span>':'')+(v.u?'<span class="badge early">Needs checking</span>':'')+'</div>'+
+    '<div class="kind"><span class="eyebrow">'+esc(v.y==='chain'?'Chain':v.y==='producer'?'Producer':v.y==='area'?'Area':'Venue')+'</span>'+(v.s==='closed'?'<span class="badge closed">Closed</span>':'')+(v.u?'<span class="badge early">Needs checking</span>':'')+(v.tp?'<span class="badge tp">Took part</span>':'')+'</div>'+
     '<h2>'+esc(v.n)+'</h2><p class="lede">'+esc(place||'Location not yet known')+'</p>'+
     '<div class="where"><i class="dot '+v.t+'" style="margin-top:4px;flex:none"></i><div><b>'+esc(where)+'</b>'+(v.ad?'<br>'+esc(v.ad):'')+(v.no?'<br><span style="color:var(--muted)">'+esc(v.no)+'</span>':'')+(v.su?'<br><a href="'+esc(v.su)+'" target="_blank" rel="noopener">Source for this location</a>':'')+'</div></div>'+
+    (v.tp?'<p class="note"><b>Took part in Dream Menu.</b> '+(v.tp==='o'?'The venue\'s owner, manager or own account':'A member of the team')+' answered a Dream Menu interview.'+(v.m?'':' No other guest has named it yet.')+'</p>':'')+
     dietHTML(v)+awardsForVenueHTML(v)+
     (v.m?venueShares(v)
-        :'<p class="note"><b>On the Dream Menu list.</b> A place Dream Menu has saved; no guest has named it in an interview yet.</p>');
+        :v.tp?'':'<p class="note"><b>On the Dream Menu list.</b> A place Dream Menu has saved; no guest has named it in an interview yet.</p>');
   if(v.cs&&Object.keys(v.cs).length){h+='<section class="blk"><h3>Named for</h3><ol class="menu">'+Object.keys(COURSE).filter(function(k){return v.cs[k]}).map(function(k){return '<li><span class="dish">'+COURSE[k]+'</span><span class="dots"></span><span class="price">'+pctS(v.cs[k]/(v.m||1)*100)+'</span></li>'}).join('')+'</ol></section>'}
   if(v.q&&v.q.length){h+='<section class="blk"><h3>In the guests\' words</h3>'+v.q.map(function(q){return '<blockquote class="quote"><small>'+esc(COURSE[q[0]]||'')+'</small>'+esc(q[1])+'</blockquote>'}).join('')+'</section>'}
   if(!v.m&&v.d&&v.d.length){h+='<section class="blk"><h3>On the Dream Menu map list</h3><div class="chips">'+v.d.map(function(d){return '<span class="chip">'+esc(d)+'</span>'}).join('')+'</div></section>'}
