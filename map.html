@@ -1066,6 +1066,7 @@ section.blk h3 small{font-weight:500;letter-spacing:.04em;text-transform:none}
 <script src="/world-topo.js"></script>
 <script src="/partner/map-trends.js" onerror="void 0"></script>
 <script>if(window.DM_TRENDS){window.DM.markets.forEach(function(m){if(DM_TRENDS[m.id])m.qs=DM_TRENDS[m.id]})}</script>
+<script src="/gplace.js"></script>
 <script src="/lib/leaflet.js"></script>
 <script src="/lib/leaflet.markercluster.js"></script>
 <script src="/lib/topojson-client.min.js"></script><script src="/transit.js?v=20261209b" defer></script>
@@ -1376,6 +1377,7 @@ function venueHTML(v){
     '<div class="kind"><span class="eyebrow">'+esc(v.y==='chain'?'Chain':v.y==='producer'?'Producer':v.y==='area'?'Area':'Venue')+'</span>'+(v.s==='closed'?'<span class="badge closed">Closed</span>':'')+(v.u?'<span class="badge early">Needs checking</span>':'')+(v.tp?'<span class="badge tp">Took part</span>':'')+'</div>'+
     '<h2>'+esc(v.n)+'</h2><p class="lede">'+esc(place||'Location not yet known')+'</p>'+
     '<div class="where"><i class="dot '+v.t+'" style="margin-top:4px;flex:none"></i><div><b>'+esc(where)+'</b>'+(v.ad?'<br>'+esc(v.ad):'')+(v.no?'<br><span style="color:var(--muted)">'+esc(v.no)+'</span>':'')+(v.su?'<br><a href="'+esc(v.su)+'" target="_blank" rel="noopener">Source for this location</a>':'')+'</div></div>'+
+    '<p class="gp-row" style="margin:8px 0 0"><span class="gplace" data-n="'+esc(v.n)+'" data-w="'+esc(v.ad||[v.tw,v.c||v.co].filter(Boolean).join(', '))+'"'+(v.la!=null&&v.p!=='country'?' data-la="'+v.la+'" data-lo="'+v.lo+'" data-p="'+esc(v.p)+'"':'')+'></span></p>'+
     (v.tp?'<p class="note"><b>Took part in Dream Menu.</b> '+(v.tp==='o'?'The venue\'s owner, manager or own account':'A member of the team')+' answered a Dream Menu interview.'+(v.m?'':' No other guest has named it yet.')+'</p>':'')+
     dietHTML(v)+awardsForVenueHTML(v)+
     (v.m?venueShares(v)
@@ -1419,7 +1421,7 @@ function showVenue(vid,fly,noHash){
   if(selected&&markers[selected])markers[selected].setIcon(pinIcon(VN[selected],false));
   selected=vid;
   if(markers[vid])markers[vid].setIcon(pinIcon(v,true));
-  crumbs(state.market,v.n); panel.innerHTML=venueHTML(v);
+  crumbs(state.market,v.n); panel.innerHTML=venueHTML(v); if(window.DMPlace)DMPlace.scan(panel);
   if(fly){
     if(v.la!=null){var mk=markers[vid];map.setView([v.la,v.lo],Math.max((map._loaded&&map.getZoom())||0,14),{animate:!reduce&&!!map._loaded});if(mk&&cluster.hasLayer(mk)){try{cluster.zoomToShowLayer(mk,function(){})}catch(err){}}}
     else if(v.ar){map.setView(v.ar,v.al==='country'?5:12,{animate:!reduce})}
