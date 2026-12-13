@@ -204,6 +204,15 @@ def cnt_of(counter, cis):
     return sum(counter.get(i, 0) for i in cis)
 
 
+
+def gplace_span(v):
+    """Google rating and Google Maps link (13 Dec 2026): gplace.js fills this live; ratings are never stored."""
+    w = v.get('ad') or ', '.join(x for x in (v.get('tw'), v.get('c') or v.get('co')) if x)
+    geo = (f' data-la="{v["la"]}" data-lo="{v["lo"]}" data-p="{E(v["p"])}"'
+           if v.get('la') is not None and v.get('p') not in ('country', 'none') else '')
+    return f' · <span class="gplace" data-n="{E(v["n"])}" data-w="{E(w)}"{geo}></span><script src="/gplace.js" defer></script>'
+
+
 def vlink(v):
     return f'<a href="/venue/{vslug(v)}">{E(v["n"])}</a>' if v['i'] in HAS_PAGE else f'<a href="/map#venue-{v["i"]}">{E(v["n"])}</a>'
 
@@ -624,7 +633,7 @@ for v in PUBLIC_V:
   <p class="eyebrow"><a href="/rankings">Venues</a> · {('<a href="' + city_url(v) + '">' + E(place(v)) + '</a>') if city_url(v) else E(place(v))}</p>
   <h1>{E(v["n"])}{closed}</h1>
   <p class="lede">{lede}</p>
-  <p class="pg-mut">{addr} · <a href="/map#venue-{v["i"]}">See it on the map</a></p>
+  <p class="pg-mut">{addr} · <a href="/map#venue-{v["i"]}">See it on the map</a>{gplace_span(v)}</p>
   <div class="pg-facts"><div><b>{_pc(_ms)}</b><span>of {E(v["c"])} mentions</span></div>{f'<div><b>{_pc(_gs)}</b><span>of {E(v["c"])} guests name it</span></div>' if _cg else ''}<div><b>#{rank}</b><span>in {E(v["c"])}</span></div><div><b>{_pc(100 * courses[0][1] / _vt) if courses else '0%'}</b><span>of its mentions: {E(courses[0][0].lower()) if courses else 'no course'}</span></div></div>
 </div></section>
 <section><div class="wrap pg-grid">

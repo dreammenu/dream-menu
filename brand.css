@@ -836,3 +836,6 @@ table.heat tbody td:first-child{white-space:normal;padding-left:8px!important}
 .hp-pic{display:block;width:100%;border-radius:10px;overflow:hidden;margin-bottom:16px}
 .hp-pic img{display:block;width:100%;height:150px;object-fit:cover}
 /* /home-find */
+
+/* Google rating and Google Maps link on venues (13 Dec 2026, gplace.js) */
+.gplace{display:inline}.gp-link{font-size:13px;white-space:nowrap}.gp-rated{text-decoration:none}.gp-rated b{color:#b7791f;font-weight:700}.gp-rated span{color:var(--muted);text-decoration:underline}
