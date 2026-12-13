@@ -22,6 +22,9 @@ for vid, f in spec.items():
         v['la'] = f['la']; v['lo'] = f['lo']; v['p'] = f.get('p', 'street')   # re-pinned to the confirmed address (13 Dec 2026)
     if f.get('co'):
         v['co'] = f['co']   # venues abroad filed under a UK city (13 Dec 2026)
+        v['cc'] = av.CC.get(f['co'], v.get('cc', ''))
+    if f.get('no'):
+        v['no'] = f['no']
     if f.get('n'):
         v['n'] = f['n']
     rules['rename'][vid] = v['n']   # also makes clean_venues rewrite the partner row

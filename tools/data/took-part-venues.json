@@ -962,6 +962,123 @@
    "lo": -106.08,
    "ad": "",
    "no": "Placed in New Mexico, Española; exact spot not known."
+  },
+  {
+   "i": "sweet-tooth-by-carla-clydebank-tp",
+   "n": "Sweet Tooth by Carla",
+   "c": "Clydebank",
+   "tw": "",
+   "co": "United Kingdom",
+   "na": "Scotland",
+   "p": "street",
+   "la": 55.895477,
+   "lo": -4.396278,
+   "ad": "260 Glasgow Road, Clydebank G81 1PG",
+   "no": "Placed at its address."
+  },
+  {
+   "i": "villaggio-gelato-winchburgh-tp",
+   "n": "Villaggio Gelato",
+   "c": "Winchburgh",
+   "tw": "Winchburgh Marina",
+   "co": "United Kingdom",
+   "na": "Scotland",
+   "p": "street",
+   "la": 55.96,
+   "lo": -3.465,
+   "ad": "Winchburgh Marina, West Lothian",
+   "no": "Placed at the marina; exact spot not checked."
+  },
+  {
+   "i": "bad-girl-bakery-muir-of-ord-tp",
+   "n": "Bad Girl Bakery",
+   "c": "Muir of Ord",
+   "tw": "",
+   "co": "United Kingdom",
+   "na": "Scotland",
+   "p": "town",
+   "la": 57.516,
+   "lo": -4.461,
+   "ad": "",
+   "no": "Placed in Muir of Ord; exact spot not known."
+  },
+  {
+   "i": "bad-girl-bakery-victorian-market-inverness-tp",
+   "n": "Bad Girl Bakery, Victorian Market",
+   "c": "Inverness",
+   "tw": "",
+   "co": "United Kingdom",
+   "na": "Scotland",
+   "p": "street",
+   "la": 57.479,
+   "lo": -4.2265,
+   "ad": "Victorian Market Food Hall, Inverness",
+   "no": "Placed at the Victorian Market; exact stall not checked."
+  },
+  {
+   "i": "luna-pizza-perth-tp",
+   "n": "Luna Pizza",
+   "c": "Perth",
+   "tw": "",
+   "co": "United Kingdom",
+   "na": "Scotland",
+   "p": "town",
+   "la": 56.396,
+   "lo": -3.437,
+   "ad": "",
+   "no": "Opening soon, according to the owners when they took part; placed in Perth until the address is known."
+  },
+  {
+   "i": "north-uist-distillery-benbecula-tp",
+   "n": "North Uist Distillery",
+   "c": "Benbecula",
+   "tw": "Outer Hebrides",
+   "co": "United Kingdom",
+   "na": "Scotland",
+   "p": "town",
+   "la": 57.449,
+   "lo": -7.395,
+   "ad": "Nunton Steadings, Benbecula",
+   "no": "Placed at Nunton; exact spot not checked."
+  },
+  {
+   "i": "edinburgh-gin-distillery-edinburgh-tp",
+   "n": "Edinburgh Gin Distillery",
+   "c": "Edinburgh",
+   "tw": "Leith",
+   "co": "United Kingdom",
+   "na": "Scotland",
+   "p": "neighbourhood",
+   "la": 55.976,
+   "lo": -3.17,
+   "ad": "",
+   "no": "Placed in Leith; exact spot not known."
+  },
+  {
+   "i": "origins-brewing-cairndow-tp",
+   "n": "Origins Brewing",
+   "c": "Cairndow",
+   "tw": "Loch Fyne",
+   "co": "United Kingdom",
+   "na": "Scotland",
+   "p": "town",
+   "la": 56.2563,
+   "lo": -4.865,
+   "ad": "Fyne Ales, Achadunan, Cairndow",
+   "no": "Placed at the Fyne Ales site; exact spot not checked."
+  },
+  {
+   "i": "dookit-brewing-glasgow-tp",
+   "n": "Dookit Brewing",
+   "c": "Glasgow",
+   "tw": "Tollcross",
+   "co": "United Kingdom",
+   "na": "Scotland",
+   "p": "neighbourhood",
+   "la": 55.848,
+   "lo": -4.196,
+   "ad": "",
+   "no": "Placed in Tollcross; exact spot not known."
   }
  ],
  "fix_venues": {},
@@ -1976,6 +2093,79 @@
     1185
    ],
    "role": "o"
+  },
+  "sweet-tooth-by-carla-clydebank-tp": {
+   "r": [
+    471
+   ],
+   "role": "o"
+  },
+  "villaggio-gelato-winchburgh-tp": {
+   "r": [
+    998
+   ],
+   "role": "o"
+  },
+  "bad-girl-bakery-muir-of-ord-tp": {
+   "r": [
+    899
+   ],
+   "role": "o"
+  },
+  "bad-girl-bakery-victorian-market-inverness-tp": {
+   "r": [
+    899
+   ],
+   "role": "o"
+  },
+  "luna-pizza-perth-tp": {
+   "r": [
+    640,
+    643
+   ],
+   "role": "o"
+  },
+  "north-uist-distillery-benbecula-tp": {
+   "r": [
+    1220
+   ],
+   "role": "t"
+  },
+  "edinburgh-gin-distillery-edinburgh-tp": {
+   "r": [
+    1241
+   ],
+   "role": "t"
+  },
+  "origins-brewing-cairndow-tp": {
+   "r": [
+    1114
+   ],
+   "role": "o"
+  },
+  "dookit-brewing-glasgow-tp": {
+   "r": [
+    1056
+   ],
+   "role": "o"
+  },
+  "manda-huevos-madrid": {
+   "r": [
+    755
+   ],
+   "role": "o"
+  },
+  "osteria-finestra-pop-up-glasgow": {
+   "r": [
+    127
+   ],
+   "role": "o"
+  },
+  "jackton-distillery-x": {
+   "r": [
+    1008
+   ],
+   "role": "t"
   }
  }
 }

@@ -1,0 +1,15 @@
+{
+ "note": "Manda Huevos was a best guess in Madrid from the Google Maps list; it is a Spanish tapas takeaway at the Midlothian Innovation Centre, Pentlandfield, by Roslin (owner took part, sheet row 755). 13 Dec 2026.",
+ "fix": {
+  "manda-huevos-madrid": {
+   "c": "Roslin",
+   "na": "Scotland",
+   "n": null,
+   "co": "United Kingdom",
+   "la": 55.8615,
+   "lo": -3.203,
+   "p": "street",
+   "no": "Room 19, Midlothian Innovation Centre, Pentlandfield, Roslin. Placed on the site; exact door not checked."
+  }
+ }
+}
