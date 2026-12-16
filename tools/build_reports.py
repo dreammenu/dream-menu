@@ -139,7 +139,7 @@ sp = re.search(r'<section id="sponsor">.*?</section>\s*', rp, re.S)
 _q = len([x for x in _P['extra']['interviews_q'] if x])
 hero = ('<section class="navyband"><div class="wrap">\n  <div class="eyebrow">Reports and briefings</div>\n  <h1>Every Dream Menu publication, <em>kept current</em></h1>\n'
         '  <p class="lede">State of the Menu each quarter and the Insight Series of commissioned reports. The findings behind them live in the analysis, which refreshes with every interview.</p>'
-        f'<div class="facts"><div><b>{_P["n_all"]:,}</b><span>interviews</span></div><div><b>{len(_D["venues"]):,}</b><span>venues named</span></div>'
+        f'<div class="facts"><div><b>{_P["n_all"]:,}</b><span>interviews</span></div><div><b>{_D["meta"]["venues"]:,}</b><span>venues named</span></div>'
         f'<div><b>{_q}</b><span>quarters tracked</span></div><div><b>{len(cs_items)}</b><span>Insight Series reports</span></div></div>\n</div></section>\n')
 main_a, main_b = rp.index('<main'), rp.index('</main>')
 main_open = rp[main_a:rp.index('>', main_a) + 1]

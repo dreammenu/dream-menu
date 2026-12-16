@@ -1,21 +1,21 @@
 {
-"extract": "2026-12-11",
-"built": "2026-12-11",
+"extract": "2026-12-16",
+"built": "2026-12-16",
 "source": "Food Standards Agency, Food Hygiene Information Scheme open data (Open Government Licence v3.0)",
-"n_scot": 1356,
-"n_exact": 848,
-"n_listed": 801,
-"n_new": 28,
-"n_check": 147,
-"ir_named": 11.8,
-"ir_all": 9.2,
+"n_scot": 1422,
+"n_exact": 849,
+"n_listed": 814,
+"n_new": 25,
+"n_check": 159,
+"ir_named": 11.3,
+"ir_all": 9.1,
 "lic": {
-"n": 1306,
-"matched": 173,
-"latest": "2026-05-27"
+"n": 0,
+"matched": 0,
+"latest": ""
 },
-"n_rated": 747,
-"n_pool": 13130,
+"n_rated": 768,
+"n_pool": 13597,
 "v": {
 "crabshakk-finnieston-x": {
 "s": "listed",
@@ -105,13 +105,7 @@
 "f": "680332",
 "q": "postcode",
 "c": 1.0,
-"rn": "Porter and Rye",
-"lic": {
-"no": "GC2100",
-"cap": 73,
-"g": "2014-12-23",
-"h": "498a04f2cf"
-}
+"rn": "Porter and Rye"
 },
 "malocchio-x": {
 "s": "new",
@@ -131,13 +125,7 @@
 "f": "680344",
 "q": "postcode",
 "c": 1.0,
-"rn": "Ox And Finch",
-"lic": {
-"no": "GC1313",
-"cap": 124,
-"g": "2009-02-09",
-"h": "1993155d2f"
-}
+"rn": "Ox And Finch"
 },
 "the-loveable-rogue-x": {
 "s": "listed",
@@ -147,13 +135,7 @@
 "f": "1769127",
 "q": "postcode",
 "c": 1.0,
-"rn": "The Loveable Rogue",
-"lic": {
-"no": "GC1773",
-"cap": 48,
-"g": "2009-11-23",
-"h": "2651849d6a"
-}
+"rn": "The Loveable Rogue"
 },
 "the-spanish-butcher-glasgow-x": {
 "s": "listed",
@@ -163,13 +145,7 @@
 "f": "934084",
 "q": "postcode",
 "c": 1.0,
-"rn": "The Spanish Butcher",
-"lic": {
-"no": "GC2083",
-"cap": 197,
-"g": "2016-12-23",
-"h": "cf06954086"
-}
+"rn": "The Spanish Butcher"
 },
 "roya-x": {
 "s": "listed",
@@ -209,13 +185,7 @@
 "f": "1521983",
 "q": "near",
 "c": 1.0,
-"rn": "Gloriosa",
-"lic": {
-"no": "GC0227",
-"cap": 184,
-"g": "2008-06-13",
-"h": "0761ae47ac"
-}
+"rn": "Gloriosa"
 },
 "miller-carter-glasgow-x": {
 "s": "listed",
@@ -225,13 +195,7 @@
 "f": "852320",
 "q": "near",
 "c": 1.0,
-"rn": "Miller And Carter",
-"lic": {
-"no": "GC2186",
-"cap": 226,
-"g": "2016-03-23",
-"h": "897f6a20a9"
-}
+"rn": "Miller And Carter"
 },
 "eleven-fifty-five-glasgow": {
 "s": "new",
@@ -281,13 +245,7 @@
 "f": "1552947",
 "q": "postcode",
 "c": 1.0,
-"rn": "Gost",
-"lic": {
-"no": "GC0415",
-"cap": 135,
-"g": "2008-06-20",
-"h": "76663680df"
-}
+"rn": "Gost"
 },
 "santa-lucia-merchant-city-glasgow-x": {
 "s": "listed",
@@ -297,13 +255,7 @@
 "f": "1452743",
 "q": "postcode",
 "c": 0.95,
-"rn": "Santa Lucia",
-"lic": {
-"no": "GC1424",
-"cap": 114,
-"g": "2009-05-11",
-"h": "f65be98ad2"
-}
+"rn": "Santa Lucia"
 },
 "six-by-nico-x": {
 "s": "listed",
@@ -313,13 +265,7 @@
 "f": "1687268",
 "q": "postcode",
 "c": 1.0,
-"rn": "Six By Nico",
-"lic": {
-"no": "GC0796",
-"cap": 94,
-"g": "2008-09-15",
-"h": "cbf2d9695a"
-}
+"rn": "Six By Nico"
 },
 "the-palmerston-x": {
 "s": "listed",
@@ -395,13 +341,7 @@
 "rn": "Maki And Ramen"
 },
 "mowgli-street-food-glasgow-x": {
-"s": "listed",
-"lic": {
-"no": "GC1076",
-"cap": 114,
-"g": "2009-01-30",
-"h": "2889cc5557"
-}
+"s": "check"
 },
 "paesano-pizza-west-end-x": {
 "s": "listed",
@@ -421,13 +361,7 @@
 "f": "1373408",
 "q": "postcode",
 "c": 1.0,
-"rn": "Suissi Vegan Kitchen",
-"lic": {
-"no": "GC0618",
-"cap": 60,
-"g": "2008-09-05",
-"h": "573b05c8cd"
-}
+"rn": "Suissi Vegan Kitchen"
 },
 "brett-x": {
 "s": "listed",
@@ -437,13 +371,7 @@
 "f": "1231179",
 "q": "postcode",
 "c": 1.0,
-"rn": "Brett",
-"lic": {
-"no": "GC0746",
-"cap": 30,
-"g": "2010-04-09",
-"h": "a21d8b790e"
-}
+"rn": "Brett"
 },
 "el-santo-bar-and-restaurant-x": {
 "s": "listed",
@@ -453,13 +381,7 @@
 "f": "1570579",
 "q": "postcode",
 "c": 1.0,
-"rn": "El Santo",
-"lic": {
-"no": "GC1435",
-"cap": 120,
-"g": "2009-04-27",
-"h": "9e4726d3cf"
-}
+"rn": "El Santo"
 },
 "the-gannet-x": {
 "s": "check"
@@ -472,13 +394,7 @@
 "f": "1681931",
 "q": "postcode",
 "c": 1.0,
-"rn": "El Jefes",
-"lic": {
-"no": "GC1339",
-"cap": 110,
-"g": "2009-01-26",
-"h": "8a03b25792"
-}
+"rn": "El Jefes"
 },
 "elements-x": {
 "s": "listed",
@@ -528,13 +444,7 @@
 "f": "1755005",
 "q": "postcode",
 "c": 1.0,
-"rn": "West Side Tavern",
-"lic": {
-"no": "GC2006",
-"cap": 90,
-"g": "2013-07-04",
-"h": "4cdc809928"
-}
+"rn": "West Side Tavern"
 },
 "battlefield-rest-x": {
 "s": "listed",
@@ -544,29 +454,17 @@
 "f": "66154",
 "q": "postcode",
 "c": 1.0,
-"rn": "Battlefield Rest",
-"lic": {
-"no": "GC1251",
-"cap": 75,
-"g": "2009-02-16",
-"h": "9c4c06f788"
-}
+"rn": "Battlefield Rest"
 },
 "grosso-x": {
-"s": "new",
+"s": "listed",
 "r": "Pass",
 "d": "2025-10-15",
 "t": "Restaurant/Cafe/Canteen",
 "f": "1880823",
 "q": "postcode",
 "c": 1.0,
-"rn": "Grosso",
-"lic": {
-"no": "GC2766",
-"cap": 40,
-"g": "2026-03-13",
-"h": "f0d40051b4"
-}
+"rn": "Grosso"
 },
 "kelvingrove-cafe-x": {
 "s": "listed",
@@ -586,13 +484,7 @@
 "f": "1412541",
 "q": "postcode",
 "c": 1.0,
-"rn": "Lobo",
-"lic": {
-"no": "GC2365",
-"cap": 60,
-"g": "2019-03-29",
-"h": "569f19f743"
-}
+"rn": "Lobo"
 },
 "sannio-italian-restaurant-bar-x": {
 "s": "listed",
@@ -602,13 +494,7 @@
 "f": "2016308",
 "q": "postcode",
 "c": 1.0,
-"rn": "Sannio Italian Restaurant And Bar",
-"lic": {
-"no": "GC0026",
-"cap": 58,
-"g": "2008-06-17",
-"h": "89a68d5285"
-}
+"rn": "Sannio Italian Restaurant And Bar"
 },
 "the-caravan-shop-x": {
 "s": "listed",
@@ -668,13 +554,7 @@
 "f": "1496822",
 "q": "postcode",
 "c": 1.0,
-"rn": "GaGa Kitchen And Bar",
-"lic": {
-"no": "GC1729",
-"cap": 195,
-"g": "2009-08-28",
-"h": "54373053d7"
-}
+"rn": "GaGa Kitchen And Bar"
 },
 "gaucho-edinburgh-x": {
 "s": "listed",
@@ -724,13 +604,7 @@
 "f": "108509",
 "q": "postcode",
 "c": 1.0,
-"rn": "La Lanterna",
-"lic": {
-"no": "GC1480",
-"cap": 75,
-"g": "2009-05-15",
-"h": "8ca7ca6aed"
-}
+"rn": "La Lanterna"
 },
 "loop-scoop-x": {
 "s": "listed",
@@ -760,13 +634,7 @@
 "f": "112543",
 "q": "postcode",
 "c": 1.0,
-"rn": "ORO",
-"lic": {
-"no": "GC1563",
-"cap": 130,
-"g": "2009-06-01",
-"h": "6ac3851915"
-}
+"rn": "ORO"
 },
 "old-pal-bar-and-kitchen-x": {
 "s": "listed",
@@ -796,13 +664,7 @@
 "f": "1655290",
 "q": "postcode",
 "c": 1.0,
-"rn": "Table Twenty Eight",
-"lic": {
-"no": "GC1343",
-"cap": 106,
-"g": "2009-02-13",
-"h": "6fb9fed0b6"
-}
+"rn": "Table Twenty Eight"
 },
 "the-mcmillan-bar-chop-house-x": {
 "s": "listed",
@@ -822,22 +684,10 @@
 "f": "1082263",
 "q": "postcode",
 "c": 1.0,
-"rn": "Ardnamurchan Scottish Restaurant And Bar",
-"lic": {
-"no": "GC0317",
-"cap": 195,
-"g": "2009-08-07",
-"h": "d42c7a3f21"
-}
+"rn": "Ardnamurchan Scottish Restaurant And Bar"
 },
 "bar-vini-x": {
-"s": "listed",
-"lic": {
-"no": "GC1265",
-"cap": 90,
-"g": "2009-02-06",
-"h": "e4e13099b7"
-}
+"s": "check"
 },
 "dumpling-monkey-x": {
 "s": "listed",
@@ -887,13 +737,7 @@
 "f": "1501010",
 "q": "postcode",
 "c": 1.0,
-"rn": "Kelp",
-"lic": {
-"no": "GC2364",
-"cap": 50,
-"g": "2020-02-25",
-"h": "38d678f143"
-}
+"rn": "Kelp"
 },
 "la-gelatessa-gelato-coffee-x": {
 "s": "listed",
@@ -923,13 +767,7 @@
 "f": "1388567",
 "q": "postcode",
 "c": 0.97,
-"rn": "Loon Fung",
-"lic": {
-"no": "GC1134",
-"cap": 195,
-"g": "2009-02-02",
-"h": "d5561832c3"
-}
+"rn": "Loon Fung"
 },
 "nonna-said-x": {
 "s": "listed",
@@ -969,13 +807,7 @@
 "f": "1967148",
 "q": "postcode",
 "c": 1.0,
-"rn": "The Delphine",
-"lic": {
-"no": "GC0397",
-"cap": 450,
-"g": "2008-06-23",
-"h": "41de9e89af"
-}
+"rn": "The Delphine"
 },
 "the-kirkmichael-arms-x": {
 "s": "listed",
@@ -995,13 +827,7 @@
 "f": "1373385",
 "q": "postcode",
 "c": 1.0,
-"rn": "Unalome By Graeme Cheevers",
-"lic": {
-"no": "GC0314",
-"cap": 60,
-"g": "2008-06-17",
-"h": "b6301a0e6f"
-}
+"rn": "Unalome By Graeme Cheevers"
 },
 "bramble-x": {
 "s": "listed",
@@ -1037,13 +863,7 @@
 "f": "1528170",
 "q": "postcode",
 "c": 1.0,
-"rn": "Daddy Marmalades",
-"lic": {
-"no": "GC0708",
-"cap": 37,
-"g": "2008-09-01",
-"h": "b939970c34"
-}
+"rn": "Daddy Marmalades"
 },
 "eight-coffee-co-x": {
 "s": "new",
@@ -1076,13 +896,7 @@
 "f": "1959890",
 "q": "postcode",
 "c": 1.0,
-"rn": "La Masa",
-"lic": {
-"no": "GC1114",
-"cap": 38,
-"g": "2009-01-23",
-"h": "a32c0739ea"
-}
+"rn": "La Masa"
 },
 "little-capo-edinburgh": {
 "s": "listed",
@@ -1152,13 +966,7 @@
 "f": "562671",
 "q": "postcode",
 "c": 1.0,
-"rn": "Nippon Kitchen",
-"lic": {
-"no": "GC1963",
-"cap": 180,
-"g": "2013-09-26",
-"h": "1fcedd34a5"
-}
+"rn": "Nippon Kitchen"
 },
 "noodles-and-dumplings-x": {
 "s": "listed",
@@ -1191,13 +999,7 @@
 "f": "1471982",
 "q": "postcode",
 "c": 0.97,
-"rn": "Ting Thai",
-"lic": {
-"no": "GC0664",
-"cap": 173,
-"g": "2008-09-08",
-"h": "8ff37acbc6"
-}
+"rn": "Ting Thai"
 },
 "vinette-edinburgh": {
 "s": "listed",
@@ -1227,13 +1029,7 @@
 "f": "1420374",
 "q": "postcode",
 "c": 1.0,
-"rn": "CIBO",
-"lic": {
-"no": "GC2564",
-"cap": 40,
-"g": "2023-02-01",
-"h": "99e439b902"
-}
+"rn": "CIBO"
 },
 "cafe-andaluz-x": {
 "s": "check"
@@ -1246,13 +1042,7 @@
 "f": "44283",
 "q": "postcode",
 "c": 1.0,
-"rn": "Cafe Gandolfi",
-"lic": {
-"no": "GC0795",
-"cap": 120,
-"g": "2008-09-22",
-"h": "8b68cae756"
-}
+"rn": "Cafe Gandolfi"
 },
 "chaophraya-x": {
 "s": "listed",
@@ -1262,13 +1052,7 @@
 "f": "460408",
 "q": "near",
 "c": 1.0,
-"rn": "Chaophraya",
-"lic": {
-"no": "GC1952",
-"cap": 445,
-"g": "2012-10-05",
-"h": "3157e43921"
-}
+"rn": "Chaophraya"
 },
 "devil-of-brooklyn-x": {
 "s": "listed",
@@ -1283,7 +1067,7 @@
 "fin-grape-x": {
 "s": "listed",
 "r": "Pass",
-"d": "2025-11-19",
+"d": "2026-11-27",
 "t": "Restaurant/Cafe/Canteen",
 "f": "1274945",
 "q": "postcode",
@@ -1328,13 +1112,7 @@
 "f": "133541",
 "q": "postcode",
 "c": 1.0,
-"rn": "Mother India",
-"lic": {
-"no": "GC1277",
-"cap": 204,
-"g": "2009-03-09",
-"h": "040d8aa462"
-}
+"rn": "Mother India"
 },
 "nauticus-x": {
 "s": "listed",
@@ -1367,13 +1145,7 @@
 "f": "1152806",
 "q": "shared",
 "c": 0.9,
-"rn": "Swadish Modern Indian Cuisine",
-"lic": {
-"no": "GC1479",
-"cap": 135,
-"g": "2009-04-27",
-"h": "2f0855d8ef"
-}
+"rn": "Swadish Modern Indian Cuisine"
 },
 "the-alchemist-glasgow-x": {
 "s": "listed",
@@ -1383,13 +1155,7 @@
 "f": "1577829",
 "q": "postcode",
 "c": 1.0,
-"rn": "The Alchemist",
-"lic": {
-"no": "GC2551",
-"cap": 195,
-"g": "2022-12-20",
-"h": "b848ccf3fa"
-}
+"rn": "The Alchemist"
 },
 "the-anchor-line-x": {
 "s": "listed",
@@ -1442,13 +1208,7 @@
 "f": "1075693",
 "q": "postcode",
 "c": 1.0,
-"rn": "Turkiye Efes",
-"lic": {
-"no": "GC0571",
-"cap": 227,
-"g": "2008-09-15",
-"h": "6db040a278"
-}
+"rn": "Turkiye Efes"
 },
 "yorokobi-by-cj-x": {
 "s": "listed",
@@ -1488,13 +1248,7 @@
 "f": "877020",
 "q": "postcode",
 "c": 1.0,
-"rn": "Amalfi",
-"lic": {
-"no": "GC0205",
-"cap": 38,
-"g": "2008-06-13",
-"h": "9685db5946"
-}
+"rn": "Amalfi"
 },
 "anxious-pete-s-x": {
 "s": "listed",
@@ -1514,13 +1268,7 @@
 "f": "979080",
 "q": "postcode",
 "c": 1.0,
-"rn": "Babs",
-"lic": {
-"no": "GC2299",
-"cap": 60,
-"g": "2017-12-21",
-"h": "ede9d3508e"
-}
+"rn": "Babs"
 },
 "bantawala-by-masala-twist-x": {
 "s": "listed",
@@ -1530,13 +1278,7 @@
 "f": "1602877",
 "q": "postcode",
 "c": 1.0,
-"rn": "Bantawala By Masala Twist",
-"lic": {
-"no": "GC1287",
-"cap": 195,
-"g": "2009-02-09",
-"h": "19f7952384"
-}
+"rn": "Bantawala By Masala Twist"
 },
 "beirut-star-x": {
 "s": "listed",
@@ -1556,13 +1298,7 @@
 "f": "56101",
 "q": "postcode",
 "c": 1.0,
-"rn": "Brel",
-"lic": {
-"no": "GC1486",
-"cap": 255,
-"g": "2009-05-15",
-"h": "d3797b7660"
-}
+"rn": "Brel"
 },
 "bucks-bar-trongate-x": {
 "s": "listed",
@@ -1572,13 +1308,7 @@
 "f": "1209150",
 "q": "postcode",
 "c": 0.9,
-"rn": "Bucks Bar",
-"lic": {
-"no": "GC2233",
-"cap": 97,
-"g": "2016-11-29",
-"h": "6fb9fed0b6"
-}
+"rn": "Bucks Bar"
 },
 "chaakoo-bombay-cafe-x": {
 "s": "listed",
@@ -1588,13 +1318,7 @@
 "f": "922562",
 "q": "postcode",
 "c": 1.0,
-"rn": "Chaakoo Bombay Cafe",
-"lic": {
-"no": "GC1584",
-"cap": 200,
-"g": "2009-05-11",
-"h": "6e323b5a58"
-}
+"rn": "Chaakoo Bombay Cafe"
 },
 "cheese-box-glasgow-x": {
 "s": "listed",
@@ -1614,13 +1338,7 @@
 "f": "19482",
 "q": "postcode",
 "c": 1.0,
-"rn": "Dakhin",
-"lic": {
-"no": "GC1118",
-"cap": 200,
-"g": "2009-02-06",
-"h": "7a7e7be7a8"
-}
+"rn": "Dakhin"
 },
 "dakota-hotel-edinburgh-x": {
 "s": "listed",
@@ -1643,13 +1361,7 @@
 "f": "1427185",
 "q": "near",
 "c": 1.0,
-"rn": "Ho-Wong",
-"lic": {
-"no": "GC1808",
-"cap": 194,
-"g": "2010-07-13",
-"h": "709579158e"
-}
+"rn": "Ho-Wong"
 },
 "kaf-glasgow": {
 "s": "listed",
@@ -1699,13 +1411,7 @@
 "f": "444480",
 "q": "postcode",
 "c": 1.0,
-"rn": "Lychee Oriental",
-"lic": {
-"no": "GC1942",
-"cap": 98,
-"g": "2012-09-07",
-"h": "5defe009f0"
-}
+"rn": "Lychee Oriental"
 },
 "mary-s-milk-bar-x": {
 "s": "listed",
@@ -1871,16 +1577,17 @@
 "f": "1545852",
 "q": "postcode",
 "c": 1.0,
-"rn": "Stravaigin",
-"lic": {
-"no": "GC1511",
-"cap": 178,
-"g": "2010-09-28",
-"h": "b2ae8b1a0e"
-}
+"rn": "Stravaigin"
 },
 "the-braided-fig-x": {
-"s": "check"
+"s": "listed",
+"r": "Pass",
+"d": "2025-10-07",
+"t": "Restaurant/Cafe/Canteen",
+"f": "1060731",
+"q": "postcode",
+"c": 1.0,
+"rn": "BRAIDED FIG"
 },
 "the-duke-s-umbrella-x": {
 "s": "listed",
@@ -1890,13 +1597,7 @@
 "f": "1589269",
 "q": "postcode",
 "c": 1.0,
-"rn": "The Dukes Umbrella",
-"lic": {
-"no": "GC1212",
-"cap": 137,
-"g": "2009-01-23",
-"h": "4af6ecc8dc"
-}
+"rn": "The Dukes Umbrella"
 },
 "the-gilded-saloon-x": {
 "s": "listed",
@@ -1916,13 +1617,7 @@
 "f": "805227",
 "q": "postcode",
 "c": 1.0,
-"rn": "Italian Kitchen",
-"lic": {
-"no": "GC0739",
-"cap": 84,
-"g": "2008-09-15",
-"h": "6a19b8dd51"
-}
+"rn": "Italian Kitchen"
 },
 "the-locale-x": {
 "s": "listed",
@@ -1932,13 +1627,7 @@
 "f": "1209152",
 "q": "postcode",
 "c": 1.0,
-"rn": "The Locale",
-"lic": {
-"no": "GC0668",
-"cap": 364,
-"g": "2008-09-01",
-"h": "35a3312e67"
-}
+"rn": "The Locale"
 },
 "the-merchant-steakhouse-glasgow": {
 "s": "listed",
@@ -1948,13 +1637,7 @@
 "f": "1651542",
 "q": "postcode",
 "c": 1.0,
-"rn": "The Merchant Steakhouse",
-"lic": {
-"no": "GC1644",
-"cap": 149,
-"g": "2009-12-09",
-"h": "3189c07425"
-}
+"rn": "The Merchant Steakhouse"
 },
 "the-pastry-section-x": {
 "s": "listed",
@@ -1984,13 +1667,7 @@
 "f": "1388557",
 "q": "postcode",
 "c": 1.0,
-"rn": "The Pot Still",
-"lic": {
-"no": "GC0583",
-"cap": 110,
-"g": "2008-09-12",
-"h": "3ad225125b"
-}
+"rn": "The Pot Still"
 },
 "the-witchery-x": {
 "s": "listed",
@@ -2010,13 +1687,7 @@
 "f": "1845459",
 "q": "postcode",
 "c": 1.0,
-"rn": "Thunderdog",
-"lic": {
-"no": "GC1502",
-"cap": 232,
-"g": "2009-05-08",
-"h": "3ad225125b"
-}
+"rn": "Thunderdog"
 },
 "ubiquitous-chip-x": {
 "s": "listed",
@@ -2026,13 +1697,7 @@
 "f": "1557960",
 "q": "postcode",
 "c": 1.0,
-"rn": "Ubiquitous Chip",
-"lic": {
-"no": "GC1165",
-"cap": 398,
-"g": "2009-11-23",
-"h": "b2ae8b1a0e"
-}
+"rn": "Ubiquitous Chip"
 },
 "whirlybird-edinburgh": {
 "s": "listed",
@@ -2065,13 +1730,7 @@
 "f": "1552942",
 "q": "postcode",
 "c": 1.0,
-"rn": "Banca Di Roma",
-"lic": {
-"no": "GC1947",
-"cap": 314,
-"g": "2013-02-22",
-"h": "8b41f5dceb"
-}
+"rn": "Banca Di Roma"
 },
 "barolo-italian-bar-kitchen-x": {
 "s": "listed",
@@ -2081,13 +1740,7 @@
 "f": "48941",
 "q": "postcode",
 "c": 0.9,
-"rn": "Barolo Grill",
-"lic": {
-"no": "GC0196",
-"cap": 147,
-"g": "2008-06-24",
-"h": "b9e737ed6e"
-}
+"rn": "Barolo Grill"
 },
 "cardinal-edinburgh": {
 "s": "listed",
@@ -2137,13 +1790,7 @@
 "f": "775633",
 "q": "postcode",
 "c": 1.0,
-"rn": "Eusebi Deli",
-"lic": {
-"no": "GC2197",
-"cap": 70,
-"g": "2016-02-09",
-"h": "da647075e0"
-}
+"rn": "Eusebi Deli"
 },
 "festa-x": {
 "s": "check"
@@ -2186,13 +1833,7 @@
 "f": "2022771",
 "q": "postcode",
 "c": 1.0,
-"rn": "Halloumi",
-"lic": {
-"no": "GC1943",
-"cap": 95,
-"g": "2012-02-20",
-"h": "ec9801be17"
-}
+"rn": "Halloumi"
 },
 "haylynn-canteen-x": {
 "s": "listed",
@@ -2225,13 +1866,7 @@
 "f": "78065",
 "q": "postcode",
 "c": 1.0,
-"rn": "Il Pavone",
-"lic": {
-"no": "GC1006",
-"cap": 125,
-"g": "2009-02-13",
-"h": "f27806d622"
-}
+"rn": "Il Pavone"
 },
 "inver-strachur": {
 "s": "listed",
@@ -2266,7 +1901,7 @@
 "kampong-ah-lee-x": {
 "s": "listed",
 "r": "Pass",
-"d": "2025-05-15",
+"d": "2026-12-09",
 "t": "Restaurant/Cafe/Canteen",
 "f": "68080",
 "q": "postcode",
@@ -2301,13 +1936,7 @@
 "f": "30881",
 "q": "postcode",
 "c": 0.97,
-"rn": "Spuntini La Vita",
-"lic": {
-"no": "GC0656",
-"cap": 138,
-"g": "2009-09-22",
-"h": "7d0769c923"
-}
+"rn": "Spuntini La Vita"
 },
 "leith-depot-edinburgh": {
 "s": "listed",
@@ -2337,13 +1966,7 @@
 "f": "1657803",
 "q": "postcode",
 "c": 1.0,
-"rn": "Little Vietnam",
-"lic": {
-"no": "GC0982",
-"cap": 112,
-"g": "2009-01-19",
-"h": "8bf3f221e4"
-}
+"rn": "Little Vietnam"
 },
 "locanda-de-gusti-x": {
 "s": "listed",
@@ -2401,7 +2024,7 @@
 "mother-india-s-cafe-edinburgh-x": {
 "s": "listed",
 "r": "Pass",
-"d": "2024-06-04",
+"d": "2026-12-01",
 "t": "Restaurant/Cafe/Canteen",
 "f": "68570",
 "q": "postcode",
@@ -2429,13 +2052,7 @@
 "f": "1514532",
 "q": "postcode",
 "c": 1.0,
-"rn": "Murphys Pakora Bar",
-"lic": {
-"no": "GC0563",
-"cap": 87,
-"g": "2008-08-29",
-"h": "86821b699e"
-}
+"rn": "Murphys Pakora Bar"
 },
 "ninety-nine-aberdeen": {
 "s": "listed",
@@ -2488,13 +2105,7 @@
 "f": "1029109",
 "q": "postcode",
 "c": 1.0,
-"rn": "Partick Duck Club",
-"lic": {
-"no": "GC0368",
-"cap": 50,
-"g": "2008-06-17",
-"h": "ecb99f5820"
-}
+"rn": "Partick Duck Club"
 },
 "paz-taqueria-x": {
 "s": "listed",
@@ -2531,8 +2142,8 @@
 },
 "restaurant-martin-wishart-edinburgh": {
 "s": "listed",
-"r": "Improvement Required",
-"d": "2026-10-08",
+"r": "Pass",
+"d": "2026-12-02",
 "t": "Restaurant/Cafe/Canteen",
 "f": "662941",
 "q": "near",
@@ -2643,13 +2254,7 @@
 "f": "53592",
 "q": "postcode",
 "c": 1.0,
-"rn": "Ben Nevis Bar",
-"lic": {
-"no": "GC0137",
-"cap": 105,
-"g": "2008-06-09",
-"h": "f28985f062"
-}
+"rn": "Ben Nevis Bar"
 },
 "the-boarding-house-howwood": {
 "s": "listed",
@@ -2735,13 +2340,7 @@
 "f": "905250",
 "q": "postcode",
 "c": 1.0,
-"rn": "The Parlour",
-"lic": {
-"no": "GC1485",
-"cap": 131,
-"g": "2009-05-15",
-"h": "deec1dbf35"
-}
+"rn": "The Parlour"
 },
 "the-spence-x": {
 "s": "check"
@@ -2754,13 +2353,7 @@
 "f": "53582",
 "q": "near",
 "c": 1.0,
-"rn": "Two Fat Ladies (Buttery) Ltd",
-"lic": {
-"no": "GC0855",
-"cap": 152,
-"g": "2008-10-06",
-"h": "08d364abc7"
-}
+"rn": "Two Fat Ladies (Buttery) Ltd"
 },
 "wild-flours-bakery-x": {
 "s": "listed",
@@ -2842,13 +2435,7 @@
 "f": "663868",
 "q": "postcode",
 "c": 0.97,
-"rn": "Alston Bar And Beef (Basement)",
-"lic": {
-"no": "GC2017",
-"cap": 195,
-"g": "2014-05-12",
-"h": "1cd5867c2c"
-}
+"rn": "Alston Bar And Beef (Basement)"
 },
 "applecross-inn-x": {
 "s": "listed",
@@ -2894,22 +2481,10 @@
 "rn": "Bavaria Brauhaus"
 },
 "bibis-restaurant-x": {
-"s": "listed",
-"lic": {
-"no": "GC1688",
-"cap": 40,
-"g": "2009-05-01",
-"h": "9b76a46502"
-}
+"s": "check"
 },
 "big-slope-x": {
-"s": "listed",
-"lic": {
-"no": "GC0312",
-"cap": 102,
-"g": "2008-06-17",
-"h": "822d86e703"
-}
+"s": "check"
 },
 "boteco-do-brasil-x": {
 "s": "listed",
@@ -2919,13 +2494,7 @@
 "f": "35742",
 "q": "postcode",
 "c": 1.0,
-"rn": "Boteco Do Brasil",
-"lic": {
-"no": "GC1097",
-"cap": 314,
-"g": "2009-08-07",
-"h": "5d1d87d096"
-}
+"rn": "Boteco Do Brasil"
 },
 "brutti-compadres-glasgow": {
 "s": "listed",
@@ -2991,13 +2560,7 @@
 "f": "594158",
 "q": "postcode",
 "c": 1.0,
-"rn": "China Sea Restaurant",
-"lic": {
-"no": "GC0470",
-"cap": 60,
-"g": "2008-06-23",
-"h": "792ec20e62"
-}
+"rn": "China Sea Restaurant"
 },
 "chinatown-restaurant-glasgow-x": {
 "s": "listed",
@@ -3139,13 +2702,7 @@
 "f": "1496830",
 "q": "postcode",
 "c": 1.0,
-"rn": "Fat Hippo Glasgow",
-"lic": {
-"no": "GC2370",
-"cap": 84,
-"g": "2022-10-12",
-"h": "4af6ecc8dc"
-}
+"rn": "Fat Hippo Glasgow"
 },
 "gamba-x": {
 "s": "listed",
@@ -3155,13 +2712,7 @@
 "f": "908972",
 "q": "postcode",
 "c": 1.0,
-"rn": "Gamba",
-"lic": {
-"no": "GC0483",
-"cap": 84,
-"g": "2008-06-24",
-"h": "4d7b025719"
-}
+"rn": "Gamba"
 },
 "gidi-grill-aberdeen": {
 "s": "listed",
@@ -3231,13 +2782,7 @@
 "f": "1538893",
 "q": "postcode",
 "c": 1.0,
-"rn": "Himalayan Dine",
-"lic": {
-"no": "GC0755",
-"cap": 46,
-"g": "2008-09-01",
-"h": "866be8a795"
-}
+"rn": "Himalayan Dine"
 },
 "honeytrap-bakery-x": {
 "s": "listed",
@@ -3267,13 +2812,7 @@
 "f": "126269",
 "q": "postcode",
 "c": 1.0,
-"rn": "Ichiban",
-"lic": {
-"no": "GC1662",
-"cap": 80,
-"g": "2009-05-08",
-"h": "c3df230d78"
-}
+"rn": "Ichiban"
 },
 "il-pastaio-by-otello-glasgow": {
 "s": "listed",
@@ -3303,13 +2842,7 @@
 "f": "1887483",
 "q": "postcode",
 "c": 1.0,
-"rn": "Kochchi",
-"lic": {
-"no": "GC1455",
-"cap": 120,
-"g": "2009-05-15",
-"h": "6c30cf713b"
-}
+"rn": "Kochchi"
 },
 "kava-glasgow": {
 "s": "listed",
@@ -3359,13 +2892,7 @@
 "f": "28846",
 "q": "postcode",
 "c": 1.0,
-"rn": "Lebowski's",
-"lic": {
-"no": "GC0293",
-"cap": 152,
-"g": "2009-08-21",
-"h": "aebcaca024"
-}
+"rn": "Lebowski's"
 },
 "li-hao-x": {
 "s": "listed",
@@ -3428,13 +2955,7 @@
 "f": "1091351",
 "q": "postcode",
 "c": 1.0,
-"rn": "Mharsanta",
-"lic": {
-"no": "GC1721",
-"cap": 175,
-"g": "2009-05-01",
-"h": "3515e0fbbc"
-}
+"rn": "Mharsanta"
 },
 "momo-hub-mother-nepal-x": {
 "s": "check"
@@ -3457,13 +2978,7 @@
 "f": "769538",
 "q": "postcode",
 "c": 1.0,
-"rn": "Naked Soup",
-"lic": {
-"no": "GC2219",
-"cap": 20,
-"g": "2020-12-17",
-"h": "91ba7b3e98"
-}
+"rn": "Naked Soup"
 },
 "namak-mandi-x": {
 "s": "listed",
@@ -3526,13 +3041,7 @@
 "rn": "Puffin Rooms Edinburgh"
 },
 "radio-buena-vida-glasgow": {
-"s": "listed",
-"lic": {
-"no": "GC2650",
-"cap": 20,
-"g": "2024-07-01",
-"h": "9c6378f014"
-}
+"s": "check"
 },
 "rafa-s-glasgow": {
 "s": "listed",
@@ -3615,13 +3124,7 @@
 "f": "1782817",
 "q": "postcode",
 "c": 1.0,
-"rn": "Sandro's",
-"lic": {
-"no": "GC0772",
-"cap": 106,
-"g": "2008-10-06",
-"h": "0e1e8e464c"
-}
+"rn": "Sandro's"
 },
 "scarpetta-edinburgh-x": {
 "s": "listed",
@@ -3854,13 +3357,7 @@
 "f": "1397302",
 "q": "postcode",
 "c": 1.0,
-"rn": "The Gate",
-"lic": {
-"no": "GC1307",
-"cap": 75,
-"g": "2009-02-02",
-"h": "d7103049b6"
-}
+"rn": "The Gate"
 },
 "the-iron-duke-glasgow": {
 "s": "listed",
@@ -3963,13 +3460,7 @@
 "f": "931285",
 "q": "postcode",
 "c": 1.0,
-"rn": "Thundercat Bar And Diner",
-"lic": {
-"no": "GC0149",
-"cap": 150,
-"g": "2008-06-09",
-"h": "571dc6d2d6"
-}
+"rn": "Thundercat Bar And Diner"
 },
 "toast-tea-x": {
 "s": "listed",
@@ -4115,18 +3606,12 @@
 "f": "133364",
 "q": "postcode",
 "c": 1.0,
-"rn": "Amber Regent",
-"lic": {
-"no": "GC1122",
-"cap": 80,
-"g": "2009-02-06",
-"h": "17f24e9f4a"
-}
+"rn": "Amber Regent"
 },
 "amuse-by-kevin-dalgleish-edinburgh": {
 "s": "listed",
-"r": "Pass",
-"d": "2026-09-30",
+"r": "Improvement Required",
+"d": "2026-09-24",
 "t": "Restaurant/Cafe/Canteen",
 "f": "1766596",
 "q": "near",
@@ -4184,13 +3669,7 @@
 "f": "1634218",
 "q": "postcode",
 "c": 1.0,
-"rn": "Ashoka Finnieston",
-"lic": {
-"no": "GC0231",
-"cap": 56,
-"g": "2008-06-13",
-"h": "69189c5876"
-}
+"rn": "Ashoka Finnieston"
 },
 "atlantic-bar-brasserie-x": {
 "s": "listed",
@@ -4250,18 +3729,12 @@
 "f": "594153",
 "q": "postcode",
 "c": 1.0,
-"rn": "Bank Street Bar And Kitchen",
-"lic": {
-"no": "GC1994",
-"cap": 135,
-"g": "2013-08-30",
-"h": "57f5b26172"
-}
+"rn": "Bank Street Bar And Kitchen"
 },
 "bar-napoli-edinburgh": {
 "s": "listed",
-"r": "Improvement Required",
-"d": "2026-11-10",
+"r": "Pass",
+"d": "2026-12-01",
 "t": "Restaurant/Cafe/Canteen",
 "f": "927558",
 "q": "postcode",
@@ -4306,13 +3779,7 @@
 "f": "594146",
 "q": "postcode",
 "c": 1.0,
-"rn": "Bella Vita",
-"lic": {
-"no": "GC1810",
-"cap": 85,
-"g": "2010-02-22",
-"h": "054ed97476"
-}
+"rn": "Bella Vita"
 },
 "bibimbap-glasgow": {
 "s": "listed",
@@ -4332,13 +3799,7 @@
 "f": "104179",
 "q": "postcode",
 "c": 0.97,
-"rn": "The Republic Bier Halle",
-"lic": {
-"no": "GC0360",
-"cap": 196,
-"g": "2008-06-17",
-"h": "4356fbbf17"
-}
+"rn": "The Republic Bier Halle"
 },
 "big-bear-bakery-glasgow": {
 "s": "listed",
@@ -4381,13 +3842,7 @@
 "f": "22909",
 "q": "postcode",
 "c": 1.0,
-"rn": "Bar Bloc",
-"lic": {
-"no": "GC1231",
-"cap": 170,
-"g": "2009-03-09",
-"h": "dac9aae233"
-}
+"rn": "Bar Bloc"
 },
 "blue-dog-x": {
 "s": "listed",
@@ -4397,13 +3852,7 @@
 "f": "27052",
 "q": "postcode",
 "c": 1.0,
-"rn": "Blue Dog",
-"lic": {
-"no": "GC0819",
-"cap": 189,
-"g": "2008-10-10",
-"h": "158da16354"
-}
+"rn": "Blue Dog"
 },
 "bonnar-edinburgh": {
 "s": "check"
@@ -4429,13 +3878,7 @@
 "f": "1767333",
 "q": "postcode",
 "c": 1.0,
-"rn": "The Bothy",
-"lic": {
-"no": "GC1587",
-"cap": 140,
-"g": "2009-05-18",
-"h": "19f7952384"
-}
+"rn": "The Bothy"
 },
 "braidwoods-dalry": {
 "s": "check"
@@ -4451,13 +3894,7 @@
 "f": "1350209",
 "q": "postcode",
 "c": 1.0,
-"rn": "Bread Meats Bread",
-"lic": {
-"no": "GC2112",
-"cap": 120,
-"g": "2014-12-10",
-"h": "ede9d3508e"
-}
+"rn": "Bread Meats Bread"
 },
 "brew-culture-edinburgh": {
 "s": "listed",
@@ -4672,13 +4109,7 @@
 "f": "1079076",
 "q": "postcode",
 "c": 1.0,
-"rn": "Chow",
-"lic": {
-"no": "GC1258",
-"cap": 40,
-"g": "2009-04-27",
-"h": "c7345cb3b6"
-}
+"rn": "Chow"
 },
 "church-on-the-hill-x": {
 "s": "listed",
@@ -4688,13 +4119,7 @@
 "f": "1070958",
 "q": "postcode",
 "c": 1.0,
-"rn": "Church On The Hill",
-"lic": {
-"no": "GC0824",
-"cap": 510,
-"g": "2009-08-31",
-"h": "302678dc3f"
-}
+"rn": "Church On The Hill"
 },
 "cocktail-geeks-edinburgh": {
 "s": "listed",
@@ -4724,13 +4149,7 @@
 "f": "95625",
 "q": "postcode",
 "c": 1.0,
-"rn": "Coias Cafe",
-"lic": {
-"no": "GC0801",
-"cap": 135,
-"g": "2008-08-29",
-"h": "7a0fcabf6a"
-}
+"rn": "Coias Cafe"
 },
 "colombian-bites-glasgow-x": {
 "s": "new",
@@ -4750,13 +4169,7 @@
 "f": "109657",
 "q": "postcode",
 "c": 1.0,
-"rn": "The Corinthian Club",
-"lic": {
-"no": "GC0823",
-"cap": 1818,
-"g": "2010-07-23",
-"h": "19f7952384"
-}
+"rn": "The Corinthian Club"
 },
 "corner-tree-cafe-aberdeen": {
 "s": "check"
@@ -5163,13 +4576,7 @@
 "f": "1860413",
 "q": "postcode",
 "c": 1.0,
-"rn": "Green Gates Cafe",
-"lic": {
-"no": "GC1473",
-"cap": 100,
-"g": "2009-04-27",
-"h": "b38373bd5d"
-}
+"rn": "Green Gates Cafe"
 },
 "grunting-growler-x": {
 "s": "listed",
@@ -5179,13 +4586,7 @@
 "f": "1388591",
 "q": "postcode",
 "c": 1.0,
-"rn": "Grunting Growler",
-"lic": {
-"no": "GC1425",
-"cap": 20,
-"g": "2009-05-08",
-"h": "927013965f"
-}
+"rn": "Grunting Growler"
 },
 "gulp-ramen-edinburgh": {
 "s": "listed",
@@ -5208,13 +4609,7 @@
 "f": "1174294",
 "q": "postcode",
 "c": 1.0,
-"rn": "Hanami",
-"lic": {
-"no": "GC2393",
-"cap": 20,
-"g": "2020-03-20",
-"h": "d38dbdf21c"
-}
+"rn": "Hanami"
 },
 "harajuku-glasgow": {
 "s": "listed",
@@ -5274,13 +4669,7 @@
 "f": "125746",
 "q": "postcode",
 "c": 1.0,
-"rn": "Heraghty's Bar",
-"lic": {
-"no": "GC0024",
-"cap": 60,
-"g": "2008-06-02",
-"h": "8c27b64236"
-}
+"rn": "Heraghty's Bar"
 },
 "honest-grains-glasgow-x": {
 "s": "listed",
@@ -5293,13 +4682,7 @@
 "rn": "Honest Grains"
 },
 "house-of-gods-glasgow-x": {
-"s": "listed",
-"lic": {
-"no": "GC0254",
-"cap": 328,
-"g": "2008-06-13",
-"h": "96e466304d"
-}
+"s": "check"
 },
 "i-j-mellis-x": {
 "s": "check"
@@ -5325,13 +4708,7 @@
 "f": "612670",
 "q": "postcode",
 "c": 0.97,
-"rn": "Inn Deep - Cafe XO",
-"lic": {
-"no": "GC0490",
-"cap": 256,
-"g": "2008-06-24",
-"h": "0ec6582de9"
-}
+"rn": "Inn Deep - Cafe XO"
 },
 "inverie-edinburgh": {
 "s": "check"
@@ -5384,13 +4761,7 @@
 "f": "1557972",
 "q": "postcode",
 "c": 1.0,
-"rn": "Jays BBQ Bar",
-"lic": {
-"no": "GC0388",
-"cap": 150,
-"g": "2008-06-20",
-"h": "02696b3b02"
-}
+"rn": "Jays BBQ Bar"
 },
 "jintys-glasgow": {
 "s": "check"
@@ -5618,13 +4989,7 @@
 "f": "629290",
 "q": "postcode",
 "c": 1.0,
-"rn": "The Little Curry House",
-"lic": {
-"no": "GC1517",
-"cap": 58,
-"g": "2009-04-27",
-"h": "3ee4487732"
-}
+"rn": "The Little Curry House"
 },
 "little-soho-jordanhill-x": {
 "s": "listed",
@@ -5634,13 +4999,7 @@
 "f": "1277417",
 "q": "postcode",
 "c": 1.0,
-"rn": "Little Soho Jordanhill",
-"lic": {
-"no": "GC1815",
-"cap": 120,
-"g": "2010-03-22",
-"h": "8f25a72e51"
-}
+"rn": "Little Soho Jordanhill"
 },
 "little-tuscany-x": {
 "s": "listed",
@@ -5705,13 +5064,7 @@
 "f": "133325",
 "q": "postcode",
 "c": 1.0,
-"rn": "Malmaison",
-"lic": {
-"no": "GC0506",
-"cap": 442,
-"g": "2008-06-24",
-"h": "e7a9c5296d"
-}
+"rn": "Malmaison"
 },
 "malo-glasgow": {
 "s": "listed",
@@ -5834,13 +5187,7 @@
 "f": "1431044",
 "q": "postcode",
 "c": 1.0,
-"rn": "Mosob Bar and Restaurant",
-"lic": {
-"no": "GC1110",
-"cap": 288,
-"g": "2009-02-13",
-"h": "8dc937024a"
-}
+"rn": "Mosob Bar and Restaurant"
 },
 "mosque-kitchen-edinburgh": {
 "s": "listed",
@@ -6005,13 +5352,7 @@
 "f": "48606",
 "q": "postcode",
 "c": 1.0,
-"rn": "Opium",
-"lic": {
-"no": "GC0335",
-"cap": 60,
-"g": "2008-06-17",
-"h": "3a401f2e0a"
-}
+"rn": "Opium"
 },
 "ottolenghi-edinburgh": {
 "s": "listed",
@@ -6144,13 +5485,7 @@
 "f": "1771678",
 "q": "postcode",
 "c": 0.95,
-"rn": "Poko Loko Tequila And Tacos",
-"lic": {
-"no": "GC0008",
-"cap": 75,
-"g": "2008-06-02",
-"h": "cce2c6031f"
-}
+"rn": "Poko Loko Tequila And Tacos"
 },
 "potarch-london": {
 "s": "listed",
@@ -6190,13 +5525,7 @@
 "f": "1203910",
 "q": "postcode",
 "c": 1.0,
-"rn": "Rab Ha's",
-"lic": {
-"no": "GC1527",
-"cap": 135,
-"g": "2009-05-11",
-"h": "5286f00338"
-}
+"rn": "Rab Ha's"
 },
 "raeburn-edinburgh": {
 "s": "listed",
@@ -6239,13 +5568,7 @@
 "f": "701355",
 "q": "postcode",
 "c": 1.0,
-"rn": "Redmonds",
-"lic": {
-"no": "GC0168",
-"cap": 75,
-"g": "2008-06-09",
-"h": "bfbcce89d0"
-}
+"rn": "Redmonds"
 },
 "rest-glasgow": {
 "s": "listed",
@@ -6268,7 +5591,7 @@
 "rn": "Rice and Noodle"
 },
 "rocpool-inverness": {
-"s": "new",
+"s": "listed",
 "r": "Awaiting Inspection",
 "d": "2025-12-11",
 "t": "Other catering premises",
@@ -6305,13 +5628,7 @@
 "f": "1725193",
 "q": "near",
 "c": 1.0,
-"rn": "Rumi Bar and Restaurant",
-"lic": {
-"no": "GC1538",
-"cap": 135,
-"g": "2009-05-08",
-"h": "5c8f756436"
-}
+"rn": "Rumi Bar and Restaurant"
 },
 "ryan-s-bar-glasgow": {
 "s": "listed",
@@ -6321,13 +5638,7 @@
 "f": "1675405",
 "q": "postcode",
 "c": 1.0,
-"rn": "Ryan's Bar",
-"lic": {
-"no": "GC0153",
-"cap": 60,
-"g": "2008-06-09",
-"h": "f567e84735"
-}
+"rn": "Ryan's Bar"
 },
 "rys-slice-inverness": {
 "s": "listed",
@@ -6410,13 +5721,7 @@
 "f": "1941332",
 "q": "near",
 "c": 1.0,
-"rn": "Shish Mahal",
-"lic": {
-"no": "GC0382",
-"cap": 96,
-"g": "2008-06-17",
-"h": "83097d3687"
-}
+"rn": "Shish Mahal"
 },
 "short-long-black-x": {
 "s": "listed",
@@ -6456,13 +5761,7 @@
 "f": "448769",
 "q": "postcode",
 "c": 1.0,
-"rn": "Sloan's",
-"lic": {
-"no": "GC0283",
-"cap": 450,
-"g": "2008-06-23",
-"h": "3091f3fc4b"
-}
+"rn": "Sloan's"
 },
 "solid-rock-glasgow": {
 "s": "listed",
@@ -6472,13 +5771,7 @@
 "f": "108507",
 "q": "postcode",
 "c": 1.0,
-"rn": "The Solid Rock Cafe",
-"lic": {
-"no": "GC1211",
-"cap": 435,
-"g": "2009-03-02",
-"h": "5ef3a6dede"
-}
+"rn": "The Solid Rock Cafe"
 },
 "solti-x": {
 "s": "listed",
@@ -6561,13 +5854,7 @@
 "f": "34270",
 "q": "near",
 "c": 1.0,
-"rn": "Stereo",
-"lic": {
-"no": "GC1748",
-"cap": 552,
-"g": "2009-08-31",
-"h": "3698a28f65"
-}
+"rn": "Stereo"
 },
 "tabac-glasgow": {
 "s": "listed",
@@ -6577,13 +5864,7 @@
 "f": "1091361",
 "q": "postcode",
 "c": 1.0,
-"rn": "Tabac",
-"lic": {
-"no": "GC0525",
-"cap": 240,
-"g": "2008-10-24",
-"h": "10d5a1114c"
-}
+"rn": "Tabac"
 },
 "taj-bar-kitchen-x": {
 "s": "listed",
@@ -6693,13 +5974,7 @@
 "f": "1108336",
 "q": "postcode",
 "c": 1.0,
-"rn": "The Bell Jar",
-"lic": {
-"no": "GC0021",
-"cap": 166,
-"g": "2008-06-02",
-"h": "3752d08bd2"
-}
+"rn": "The Bell Jar"
 },
 "the-bombay-cottage-x": {
 "s": "listed",
@@ -6762,13 +6037,7 @@
 "f": "1388532",
 "q": "postcode",
 "c": 1.0,
-"rn": "The Dapper Mongoose",
-"lic": {
-"no": "GC2183",
-"cap": 42,
-"g": "2015-09-22",
-"h": "2ba2657855"
-}
+"rn": "The Dapper Mongoose"
 },
 "the-dockyard-social-x": {
 "s": "listed",
@@ -6778,13 +6047,7 @@
 "f": "1899242",
 "q": "postcode",
 "c": 1.0,
-"rn": "Dockyard Social",
-"lic": {
-"no": "GC2353",
-"cap": 225,
-"g": "2019-08-15",
-"h": "29712d41c5"
-}
+"rn": "Dockyard Social"
 },
 "the-finnieston-x": {
 "s": "listed",
@@ -6794,32 +6057,20 @@
 "f": "360828",
 "q": "postcode",
 "c": 1.0,
-"rn": "The Finnieston",
-"lic": {
-"no": "GC1859",
-"cap": 150,
-"g": "2012-07-19",
-"h": "498a04f2cf"
-}
+"rn": "The Finnieston"
 },
 "the-gallus-goat-x": {
 "s": "check"
 },
 "the-golf-bar-x": {
-"s": "new",
+"s": "listed",
 "r": "Pass",
 "d": "2023-06-22",
 "t": "Pub/bar/nightclub",
 "f": "26099",
 "q": "shared",
 "c": 0.9,
-"rn": "The Golf and Paloma Lounge",
-"lic": {
-"no": "GC2761",
-"cap": 233,
-"g": "2026-02-13",
-"h": "bdc1044ea8"
-}
+"rn": "The Golf and Paloma Lounge"
 },
 "the-good-spirits-co-wine-beer-x": {
 "s": "check"
@@ -6832,13 +6083,7 @@
 "f": "200665",
 "q": "near",
 "c": 1.0,
-"rn": "The Grove",
-"lic": {
-"no": "GC0126",
-"cap": 60,
-"g": "2008-06-09",
-"h": "bd4be710a5"
-}
+"rn": "The Grove"
 },
 "the-howlin-wolf-glasgow": {
 "s": "listed",
@@ -6848,13 +6093,7 @@
 "f": "663867",
 "q": "postcode",
 "c": 1.0,
-"rn": "Howlin' Wolf",
-"lic": {
-"no": "GC0973",
-"cap": 300,
-"g": "2009-08-14",
-"h": "affa48f03b"
-}
+"rn": "Howlin' Wolf"
 },
 "the-hoxton-edinburgh-x": {
 "s": "listed",
@@ -6894,13 +6133,7 @@
 "f": "75589",
 "q": "postcode",
 "c": 1.0,
-"rn": "Laurieston Bar",
-"lic": {
-"no": "GC0409",
-"cap": 60,
-"g": "2008-06-20",
-"h": "670ba1e67f"
-}
+"rn": "Laurieston Bar"
 },
 "the-little-chartroom-x": {
 "s": "listed",
@@ -6985,13 +6218,7 @@
 "f": "1657818",
 "q": "postcode",
 "c": 1.0,
-"rn": "The Rose Reilly",
-"lic": {
-"no": "GC0685",
-"cap": 75,
-"g": "2008-10-06",
-"h": "7da342a3ab"
-}
+"rn": "The Rose Reilly"
 },
 "the-sisters-kelvingrove-x": {
 "s": "check"
@@ -7004,13 +6231,7 @@
 "f": "860868",
 "q": "postcode",
 "c": 1.0,
-"rn": "The Smokin' Fox",
-"lic": {
-"no": "GC0493",
-"cap": 240,
-"g": "2008-06-27",
-"h": "302678dc3f"
-}
+"rn": "The Smokin' Fox"
 },
 "the-spiritualist-glasgow-x": {
 "s": "listed",
@@ -7030,13 +6251,7 @@
 "f": "1959881",
 "q": "postcode",
 "c": 1.0,
-"rn": "The Star Bar",
-"lic": {
-"no": "GC0582",
-"cap": 100,
-"g": "2008-08-29",
-"h": "e76f328835"
-}
+"rn": "The Star Bar"
 },
 "the-voyage-of-buck-x": {
 "s": "listed",
@@ -7059,13 +6274,7 @@
 "rn": "The Wee Hurrie"
 },
 "the-barrowlands-glasgow": {
-"s": "listed",
-"lic": {
-"no": "GC0289",
-"cap": 2252,
-"g": "2008-06-20",
-"h": "e81580787f"
-}
+"s": "check"
 },
 "three-brothers-x": {
 "s": "listed",
@@ -7088,13 +6297,7 @@
 "f": "799164",
 "q": "postcode",
 "c": 0.9,
-"rn": "Tiffney's",
-"lic": {
-"no": "GC0761",
-"cap": 60,
-"g": "2008-10-06",
-"h": "a41159e554"
-}
+"rn": "Tiffney's"
 },
 "tiki-bar-and-kitch-glasgow": {
 "s": "listed",
@@ -7160,13 +6363,7 @@
 "f": "1706691",
 "q": "postcode",
 "c": 1.0,
-"rn": "Umami",
-"lic": {
-"no": "GC2123",
-"cap": 50,
-"g": "2014-12-12",
-"h": "713142c98c"
-}
+"rn": "Umami"
 },
 "university-cafe-x": {
 "s": "listed",
@@ -7235,13 +6432,7 @@
 "rn": "Visocchi"
 },
 "vroni-s-wine-bar-x": {
-"s": "listed",
-"lic": {
-"no": "GC1315",
-"cap": 155,
-"g": "2009-02-13",
-"h": "710aa41602"
-}
+"s": "check"
 },
 "w-j-macdonald-ltd-x": {
 "s": "listed",
@@ -7264,13 +6455,7 @@
 "f": "581113",
 "q": "postcode",
 "c": 1.0,
-"rn": "West Brewery",
-"lic": {
-"no": "GC1537",
-"cap": 679,
-"g": "2009-05-15",
-"h": "2075458be6"
-}
+"rn": "West Brewery"
 },
 "weavers-x": {
 "s": "listed",
@@ -7285,7 +6470,7 @@
 "wedgwood-edinburgh": {
 "s": "listed",
 "r": "Pass",
-"d": "2026-09-29",
+"d": "2026-12-08",
 "t": "Restaurant/Cafe/Canteen",
 "f": "66470",
 "q": "postcode",
@@ -7343,13 +6528,7 @@
 "f": "1620833",
 "q": "postcode",
 "c": 1.0,
-"rn": "Whistler On The Green",
-"lic": {
-"no": "GC0578",
-"cap": 60,
-"g": "2008-09-08",
-"h": "85cc60da3b"
-}
+"rn": "Whistler On The Green"
 },
 "wildcat-edinburgh": {
 "s": "listed",
@@ -7372,13 +6551,7 @@
 "f": "1210815",
 "q": "near",
 "c": 1.0,
-"rn": "Willow Hotel",
-"lic": {
-"no": "GC0624",
-"cap": 60,
-"g": "2008-09-05",
-"h": "b0f99a860f"
-}
+"rn": "Willow Hotel"
 },
 "wilson-s-glasgow": {
 "s": "listed",
@@ -7421,13 +6594,7 @@
 "f": "1831562",
 "q": "postcode",
 "c": 1.0,
-"rn": "Ziques Hinba",
-"lic": {
-"no": "GC1567",
-"cap": 60,
-"g": "2009-04-27",
-"h": "57374564c5"
-}
+"rn": "Ziques Hinba"
 },
 "homegrown-garden-centre-x": {
 "s": "listed",
@@ -7447,13 +6614,7 @@
 "f": "1015599",
 "q": "postcode",
 "c": 1.0,
-"rn": "I-Chai",
-"lic": {
-"no": "GC0958",
-"cap": 30,
-"g": "2009-01-19",
-"h": "5c4ec0b93d"
-}
+"rn": "I-Chai"
 },
 "oran-mor-x": {
 "s": "listed",
@@ -7463,13 +6624,7 @@
 "f": "10375",
 "q": "postcode",
 "c": 1.0,
-"rn": "Oran Mor",
-"lic": {
-"no": "GC1092",
-"cap": 1815,
-"g": "2009-03-09",
-"h": "eda5986572"
-}
+"rn": "Oran Mor"
 },
 "1051-gwr-x": {
 "s": "listed",
@@ -7536,7 +6691,7 @@
 },
 "andiamo-x": {
 "s": "listed",
-"r": "Improvement Required",
+"r": "Pass",
 "d": "2026-10-22",
 "t": "Restaurant/Cafe/Canteen",
 "f": "635186",
@@ -7562,22 +6717,10 @@
 "f": "1557950",
 "q": "postcode",
 "c": 1.0,
-"rn": "Ashoka Ashton Lane",
-"lic": {
-"no": "GC0561",
-"cap": 94,
-"g": "2008-08-29",
-"h": "7e2f89adcc"
-}
+"rn": "Ashoka Ashton Lane"
 },
 "ashoka-south-side-x": {
-"s": "listed",
-"lic": {
-"no": "GC0562",
-"cap": 50,
-"g": "2008-08-29",
-"h": "315f78b7ef"
-}
+"s": "check"
 },
 "ashraf-s-indian-kitchen-x": {
 "s": "listed",
@@ -7617,13 +6760,7 @@
 "f": "1521982",
 "q": "postcode",
 "c": 1.0,
-"rn": "Bananamoon",
-"lic": {
-"no": "GC1505",
-"cap": 50,
-"g": "2009-05-15",
-"h": "9057785d5f"
-}
+"rn": "Bananamoon"
 },
 "banco-bar-kitchen-x": {
 "s": "listed",
@@ -7656,13 +6793,7 @@
 "rn": "Barra Airport Cafe"
 },
 "beefcake-cafe-x": {
-"s": "listed",
-"lic": {
-"no": "GC1123",
-"cap": 53,
-"g": "2009-01-30",
-"h": "68c930e4e7"
-}
+"s": "check"
 },
 "belmont-st-x": {
 "s": "listed",
@@ -7715,13 +6846,7 @@
 "f": "108510",
 "q": "postcode",
 "c": 1.0,
-"rn": "Bombay Blues",
-"lic": {
-"no": "GC1845",
-"cap": 123,
-"g": "2010-11-15",
-"h": "929943ae4a"
-}
+"rn": "Bombay Blues"
 },
 "bonnie-wild-x": {
 "s": "listed",
@@ -7741,13 +6866,7 @@
 "f": "1651522",
 "q": "postcode",
 "c": 1.0,
-"rn": "Box",
-"lic": {
-"no": "GC0658",
-"cap": 288,
-"g": "2008-09-19",
-"h": "c943b287e8"
-}
+"rn": "Box"
 },
 "cafe-yugo-x": {
 "s": "listed",
@@ -7826,13 +6945,7 @@
 "f": "18485",
 "q": "postcode",
 "c": 1.0,
-"rn": "Chinaskis",
-"lic": {
-"no": "GC0701",
-"cap": 124,
-"g": "2008-09-19",
-"h": "545afeb9b3"
-}
+"rn": "Chinaskis"
 },
 "cielo-cafe-x": {
 "s": "check"
@@ -7848,13 +6961,7 @@
 "f": "95625",
 "q": "postcode",
 "c": 1.0,
-"rn": "Coias Cafe",
-"lic": {
-"no": "GC0801",
-"cap": 135,
-"g": "2008-08-29",
-"h": "7a0fcabf6a"
-}
+"rn": "Coias Cafe"
 },
 "cottiers-x": {
 "s": "listed",
@@ -7874,13 +6981,7 @@
 "f": "79751",
 "q": "postcode",
 "c": 0.9,
-"rn": "Curlers",
-"lic": {
-"no": "GC1359",
-"cap": 435,
-"g": "2009-01-26",
-"h": "897f6a20a9"
-}
+"rn": "Curlers"
 },
 "dando-s-cafe-x": {
 "s": "listed",
@@ -7949,13 +7050,7 @@
 "f": "1651532",
 "q": "postcode",
 "c": 0.97,
-"rn": "Flight Club Darts",
-"lic": {
-"no": "GC2468",
-"cap": 375,
-"g": "2023-10-05",
-"h": "021ed26e67"
-}
+"rn": "Flight Club Darts"
 },
 "gro-coffee-irvine": {
 "s": "listed",
@@ -7998,13 +7093,7 @@
 "f": "10295",
 "q": "shared",
 "c": 0.9,
-"rn": "Grosvenor Cinema Kiosk/Lane Bar/Grosvenor Cafe",
-"lic": {
-"no": "GC0788",
-"cap": 869,
-"g": "2008-10-24",
-"h": "19f7952384"
-}
+"rn": "Grosvenor Cinema Kiosk/Lane Bar/Grosvenor Cafe"
 },
 "gurkha-bar-and-restaurant-edinburgh-x": {
 "s": "listed",
@@ -8043,13 +7132,7 @@
 "f": "48953",
 "q": "postcode",
 "c": 1.0,
-"rn": "Bar Home Glasgow",
-"lic": {
-"no": "GC1352",
-"cap": 375,
-"g": "2009-01-26",
-"h": "4f5d7b319b"
-}
+"rn": "Bar Home Glasgow"
 },
 "hook-and-catch-x-tuck-shakk-bearsden-x": {
 "s": "check"
@@ -8068,13 +7151,7 @@
 "s": "check"
 },
 "jinty-mcguinty-s-irish-bar-x": {
-"s": "listed",
-"lic": {
-"no": "GC1144",
-"cap": 195,
-"g": "2009-02-13",
-"h": "57a3e1674e"
-}
+"s": "check"
 },
 "ka-ka-lok-chinese-restaurant-x": {
 "s": "listed",
@@ -8084,13 +7161,7 @@
 "f": "1750180",
 "q": "postcode",
 "c": 0.97,
-"rn": "Ka Ka Lok",
-"lic": {
-"no": "GC2160",
-"cap": 40,
-"g": "2015-07-24",
-"h": "c1901addd9"
-}
+"rn": "Ka Ka Lok"
 },
 "killiecrankie-house-x": {
 "s": "listed",
@@ -8136,13 +7207,7 @@
 "f": "1781383",
 "q": "postcode",
 "c": 0.97,
-"rn": "La Fiorentina",
-"lic": {
-"no": "GC0459",
-"cap": 140,
-"g": "2008-06-23",
-"h": "10d5a1114c"
-}
+"rn": "La Fiorentina"
 },
 "la-mesa-paisley-x": {
 "s": "listed",
@@ -8191,13 +7256,7 @@
 "s": "check"
 },
 "maggies-rock-n-rodeo-x": {
-"s": "listed",
-"lic": {
-"no": "GC1436",
-"cap": 670,
-"g": "2009-06-12",
-"h": "d3797b7660"
-}
+"s": "check"
 },
 "maharani-troon": {
 "s": "listed",
@@ -8227,13 +7286,7 @@
 "f": "1959886",
 "q": "postcode",
 "c": 1.0,
-"rn": "Masala Twist",
-"lic": {
-"no": "GC1353",
-"cap": 200,
-"g": "2010-06-17",
-"h": "fcc123aac0"
-}
+"rn": "Masala Twist"
 },
 "massimo-restaurant-x": {
 "s": "listed",
@@ -8266,7 +7319,14 @@
 "rn": "Mezcal"
 },
 "mr-wood-fire-x": {
-"s": "check"
+"s": "listed",
+"r": "Pass",
+"d": "2026-04-02",
+"t": "Restaurant/Cafe/Canteen",
+"f": "1721873",
+"q": "near",
+"c": 1.0,
+"rn": "Mr Wood Fire"
 },
 "nadair-x": {
 "s": "listed",
@@ -8286,13 +7346,7 @@
 "f": "1100936",
 "q": "postcode",
 "c": 0.9,
-"rn": "Nando's",
-"lic": {
-"no": "GC2363",
-"cap": 112,
-"g": "2019-03-11",
-"h": "1a0c4e0b56"
-}
+"rn": "Nando's"
 },
 "no-10-bar-and-restaurant-x": {
 "s": "listed",
@@ -8510,13 +7564,7 @@
 "rn": "Scorrybreac Guest House"
 },
 "sichuan-house-x": {
-"s": "listed",
-"lic": {
-"no": "GC0712",
-"cap": 154,
-"g": "2008-09-12",
-"h": "2288f8b693"
-}
+"s": "check"
 },
 "sid-s-spice-x": {
 "s": "listed",
@@ -8566,13 +7614,7 @@
 "f": "1412528",
 "q": "postcode",
 "c": 1.0,
-"rn": "Sorriso Café",
-"lic": {
-"no": "GC2704",
-"cap": 48,
-"g": "2025-03-14",
-"h": "cc42f663ed"
-}
+"rn": "Sorriso Café"
 },
 "soul-food-gla-x": {
 "s": "check"
@@ -8614,13 +7656,7 @@
 "rn": "SugarFall Patisserie"
 },
 "tgi-fridays-glasgow-buchanan-street-x": {
-"s": "listed",
-"lic": {
-"no": "GC0440",
-"cap": 365,
-"g": "2008-06-20",
-"h": "05e68d461e"
-}
+"s": "check"
 },
 "taste-of-arran-ltd-x": {
 "s": "check"
@@ -8656,13 +7692,7 @@
 "f": "117119",
 "q": "postcode",
 "c": 1.0,
-"rn": "The Croft Bar",
-"lic": {
-"no": "GC0987",
-"cap": 230,
-"g": "2009-02-09",
-"h": "8fafdc5f20"
-}
+"rn": "The Croft Bar"
 },
 "the-crumbleologist-ltd-x": {
 "s": "new",
@@ -8692,13 +7722,7 @@
 "f": "1875710",
 "q": "postcode",
 "c": 1.0,
-"rn": "The Dhabba",
-"lic": {
-"no": "GC1105",
-"cap": 124,
-"g": "2009-01-23",
-"h": "7a7e7be7a8"
-}
+"rn": "The Dhabba"
 },
 "the-exchange-x": {
 "s": "check"
@@ -8761,13 +7785,7 @@
 "f": "1714468",
 "q": "postcode",
 "c": 1.0,
-"rn": "The Griffin Bar",
-"lic": {
-"no": "GC0396",
-"cap": 282,
-"g": "2008-06-20",
-"h": "3091f3fc4b"
-}
+"rn": "The Griffin Bar"
 },
 "the-hoxton-hound-x": {
 "s": "listed",
@@ -8787,13 +7805,7 @@
 "f": "979052",
 "q": "postcode",
 "c": 1.0,
-"rn": "The Hug And Pint",
-"lic": {
-"no": "GC1073",
-"cap": 204,
-"g": "2009-02-06",
-"h": "4e14421f0a"
-}
+"rn": "The Hug And Pint"
 },
 "the-lemon-tree-x": {
 "s": "new",
@@ -8813,13 +7825,7 @@
 "f": "95685",
 "q": "postcode",
 "c": 1.0,
-"rn": "The Lismore",
-"lic": {
-"no": "GC1976",
-"cap": 170,
-"g": "2012-09-17",
-"h": "c835d9ee89"
-}
+"rn": "The Lismore"
 },
 "the-little-bakery-south-queensferry": {
 "s": "listed",
@@ -8868,13 +7874,7 @@
 "f": "31302",
 "q": "postcode",
 "c": 1.0,
-"rn": "The Park Bar",
-"lic": {
-"no": "GC0634",
-"cap": 179,
-"g": "2008-09-19",
-"h": "a14819b117"
-}
+"rn": "The Park Bar"
 },
 "the-piper-s-rest-edinburgh": {
 "s": "listed",
@@ -8914,13 +7914,7 @@
 "f": "1679772",
 "q": "postcode",
 "c": 1.0,
-"rn": "The Social Hub",
-"lic": {
-"no": "GC2611",
-"cap": 1110,
-"g": "2025-09-10",
-"h": "9a01cfd1f2"
-}
+"rn": "The Social Hub"
 },
 "the-tap-yard-merchant-square-x": {
 "s": "listed",
@@ -8930,13 +7924,7 @@
 "f": "1700134",
 "q": "postcode",
 "c": 1.0,
-"rn": "The Tap Yard",
-"lic": {
-"no": "GC0197",
-"cap": 178,
-"g": "2008-06-10",
-"h": "6fb9fed0b6"
-}
+"rn": "The Tap Yard"
 },
 "the-tea-house-larbert": {
 "s": "listed",
@@ -8986,13 +7974,7 @@
 "f": "48878",
 "q": "postcode",
 "c": 1.0,
-"rn": "Tibo Bistro",
-"lic": {
-"no": "GC0850",
-"cap": 50,
-"g": "2008-09-01",
-"h": "0b4ceb34ed"
-}
+"rn": "Tibo Bistro"
 },
 "turban-tandoori-x": {
 "s": "listed",
@@ -9376,6 +8358,16 @@
 "c": 1.0,
 "rn": "The Auld Hoose"
 },
+"fern-coffee-bar-glasgow": {
+"s": "listed",
+"r": "Improvement Required",
+"d": "2026-07-29",
+"t": "Other catering premises",
+"f": "1973481",
+"q": "shared",
+"c": 0.9,
+"rn": "The Castle Café/Fern&Fizz"
+},
 "curry-house-glasgow-glasgow": {
 "s": "listed",
 "r": "Pass",
@@ -9438,6 +8430,16 @@
 "q": "shared",
 "c": 0.9,
 "rn": "Katherine Carter - The Cheesy Toast Shack"
+},
+"manda-huevos-madrid": {
+"s": "listed",
+"r": "Pass",
+"d": "2026-09-14",
+"t": "Takeaway/sandwich shop",
+"f": "1396667",
+"q": "near",
+"c": 1.0,
+"rn": "Manda Huevos"
 },
 "dino-s-bar-grill-glasgow": {
 "s": "listed",
@@ -9662,26 +8664,388 @@
 "c": 1.0,
 "rn": "Pho & Roll"
 },
-"finsbay-flatiron-glasgow": {
+"bar-soba-glasgow-tp": {
 "s": "listed",
-"lic": {
-"no": "GC0475",
-"cap": 120,
-"g": "2008-06-23",
-"h": "876f9aa1d9"
-}
+"r": "Pass",
+"d": "2022-10-10",
+"t": "Pub/bar/nightclub",
+"f": "120348",
+"q": "near",
+"c": 1.0,
+"rn": "Bar Soba"
 },
-"mr-singh-s-india-glasgow": {
+"blackfriars-glasgow-tp": {
 "s": "listed",
-"lic": {
-"no": "GC1590",
-"cap": 90,
-"g": "2009-04-27",
-"h": "edab0087a2"
-}
+"r": "Awaiting Inspection",
+"d": "2024-08-23",
+"t": "Pub/bar/nightclub",
+"f": "1755009",
+"q": "near",
+"c": 1.0,
+"rn": "Blackfriars"
+},
+"phillies-of-shawlands-glasgow-tp": {
+"s": "listed",
+"r": "Pass",
+"d": "2019-10-21",
+"t": "Pub/bar/nightclub",
+"f": "1060530",
+"q": "near",
+"c": 1.0,
+"rn": "Phillies Of Shawlands"
+},
+"the-old-fruitshop-glasgow-tp": {
+"s": "listed",
+"r": "Pass",
+"d": "2026-04-14",
+"t": "Restaurant/Cafe/Canteen",
+"f": "65549",
+"q": "postcode",
+"c": 0.9,
+"rn": "Old Kitchen Cafe"
+},
+"haggis-gu-leor-glasgow-tp": {
+"s": "listed",
+"r": "Pass",
+"d": "2025-09-23",
+"t": "Mobile caterer",
+"f": "1830056",
+"q": "postcode",
+"c": 1.0,
+"rn": "Haggis Gu Le'or"
+},
+"scran-glasgow-tp": {
+"s": "listed",
+"r": "Pass",
+"d": "2026-11-11",
+"t": "Restaurant/Cafe/Canteen",
+"f": "1500825",
+"q": "postcode",
+"c": 1.0,
+"rn": "Scran"
+},
+"9-75-east-kilbride-tp": {
+"s": "listed",
+"r": "Pass",
+"d": "2026-08-18",
+"t": "Takeaway/sandwich shop",
+"f": "1863223",
+"q": "near",
+"c": 1.0,
+"rn": "9.75"
+},
+"leftfield-edinburgh-tp": {
+"s": "listed",
+"r": "Pass",
+"d": "2025-06-04",
+"t": "Takeaway/sandwich shop",
+"f": "998952",
+"q": "near",
+"c": 1.0,
+"rn": "LeftField"
+},
+"mimi-s-bakehouse-edinburgh-tp": {
+"s": "listed",
+"r": "Pass",
+"d": "2020-02-19",
+"t": "Restaurant/Cafe/Canteen",
+"f": "1559017",
+"q": "shared",
+"c": 0.9,
+"rn": "Mimi's Little Bakehouse On The Go"
+},
+"old-poison-edinburgh-tp": {
+"s": "listed",
+"r": "Pass",
+"d": "2026-04-14",
+"t": "Restaurant/Cafe/Canteen",
+"f": "65549",
+"q": "postcode",
+"c": 0.9,
+"rn": "Old Kitchen Cafe"
+},
+"the-stockbridge-tap-edinburgh-tp": {
+"s": "listed",
+"r": "Pass",
+"d": "2022-02-17",
+"t": "Pub/bar/nightclub",
+"f": "1173617",
+"q": "near",
+"c": 1.0,
+"rn": "The Stockbridge Tap Bar"
+},
+"cafe-kawaii-edinburgh-tp": {
+"s": "listed",
+"r": "Pass",
+"d": "2025-05-07",
+"t": "Restaurant/Cafe/Canteen",
+"f": "1750518",
+"q": "near",
+"c": 1.0,
+"rn": "Café Kawaii"
+},
+"the-scotch-malt-whisky-society-queen-street-edinburgh-tp": {
+"s": "listed",
+"r": "Pass",
+"d": "2026-11-05",
+"t": "Pub/bar/nightclub",
+"f": "1785426",
+"q": "near",
+"c": 0.98,
+"rn": "The Scotch Malt Whisky Society"
+},
+"the-shack-street-food-dundee-tp": {
+"s": "listed",
+"r": "Pass",
+"d": "2025-03-26",
+"t": "Takeaway/sandwich shop",
+"f": "1381873",
+"q": "postcode",
+"c": 1.0,
+"rn": "The Foodie Shack"
+},
+"birch-portree-tp": {
+"s": "listed",
+"r": "Awaiting Inspection",
+"d": "",
+"t": "Hotel/bed & breakfast/guest house",
+"f": "1753268",
+"q": "shared",
+"c": 0.9,
+"rn": "Birch Grove Cabin Self Catering Holiday Let"
+},
+"meldrum-house-hotel-oldmeldrum-tp": {
+"s": "listed",
+"r": "Pass",
+"d": "2025-06-20",
+"t": "Hotel/bed & breakfast/guest house",
+"f": "1804623",
+"q": "shared",
+"c": 0.9,
+"rn": "Meldrum House Country Hotel & Golf Course"
+},
+"the-park-hotel-peebles-tp": {
+"s": "listed",
+"r": "Pass",
+"d": "2024-09-04",
+"t": "Restaurant/Cafe/Canteen",
+"f": "1319069",
+"q": "shared",
+"c": 0.9,
+"rn": "Duthie Park Cafe"
+},
+"the-shack-and-grill-isle-of-arran-tp": {
+"s": "listed",
+"r": "Pass",
+"d": "2023-05-09",
+"t": "Mobile caterer",
+"f": "1619341",
+"q": "shared",
+"c": 0.9,
+"rn": "Chef Shack"
+},
+"sweet-tooth-by-carla-clydebank-tp": {
+"s": "listed",
+"r": "Pass",
+"d": "2025-12-16",
+"t": "Manufacturers/packers",
+"f": "1384747",
+"q": "postcode",
+"c": 1.0,
+"rn": "Sweet Tooth by Carla"
+},
+"villaggio-gelato-winchburgh-tp": {
+"s": "listed",
+"r": "Pass",
+"d": "2025-09-02",
+"t": "Takeaway/sandwich shop",
+"f": "1766613",
+"q": "postcode",
+"c": 1.0,
+"rn": "Villaggio Gelato"
+},
+"bad-girl-bakery-muir-of-ord-tp": {
+"s": "listed",
+"r": "Awaiting Inspection",
+"d": "2022-07-28",
+"t": "Mobile caterer",
+"f": "1539251",
+"q": "postcode",
+"c": 1.0,
+"rn": "Bad Girl Bakery Ltd"
+},
+"bad-girl-bakery-victorian-market-inverness-tp": {
+"s": "listed",
+"r": "Pass",
+"d": "2024-08-14",
+"t": "Restaurant/Cafe/Canteen",
+"f": "1537034",
+"q": "near",
+"c": 0.95,
+"rn": "Bad Girl Bakery"
 }
 },
 "leads": [
+{
+"n": "77 South",
+"t": "Restaurant or café",
+"a": "Discovery Point, Riverside Drive, Dundee",
+"pc": "DD1 4XA",
+"mk": "Dundee",
+"d": "2026-12-11",
+"f": "1397825",
+"dm": false
+},
+{
+"n": "Amiras Arabic and Mediterrean Cuisine",
+"t": "Restaurant or café",
+"a": "2 West Marketgait, Dundee",
+"pc": "DD1 1QN",
+"mk": "Dundee",
+"d": "2026-12-11",
+"f": "1986301",
+"dm": false
+},
+{
+"n": "Dook",
+"t": "Restaurant or café",
+"a": "Slessor Gardens Pavilion, Slessor Gardens, Dundee",
+"pc": "DD1 3AZ",
+"mk": "Dundee",
+"d": "2026-12-11",
+"f": "2011703",
+"dm": false
+},
+{
+"n": "Hot World Cuisine",
+"t": "Restaurant or café",
+"a": "5 East Dock Street, Dundee",
+"pc": "DD1 3HB",
+"mk": "Dundee",
+"d": "2026-12-11",
+"f": "2019930",
+"dm": false
+},
+{
+"n": "Malones Dundee",
+"t": "Pub or bar",
+"a": "Chamber Of Commerce Buildings, Panmure Street, Dundee",
+"pc": "DD1 1EP",
+"mk": "Dundee",
+"d": "2026-12-11",
+"f": "1986299",
+"dm": false
+},
+{
+"n": "Neon Greens Mini Golf Ltd",
+"t": "Restaurant or café",
+"a": "24 Murraygate, Dundee",
+"pc": "DD1 2AZ",
+"mk": "Dundee",
+"d": "2026-12-11",
+"f": "2001810",
+"dm": false
+},
+{
+"n": "Premier Inn Dundee North",
+"t": "Restaurant or café",
+"a": "1 Dayton Drive, Dundee",
+"pc": "DD2 3SQ",
+"mk": "Dundee",
+"d": "2026-12-11",
+"f": "1937827",
+"dm": false
+},
+{
+"n": "Safari & Co",
+"t": "Pub or bar",
+"a": "142 West Marketgait, Dundee",
+"pc": "DD1 1NJ",
+"mk": "Dundee",
+"d": "2026-12-11",
+"f": "1986297",
+"dm": false
+},
+{
+"n": "Sejuiced",
+"t": "Restaurant or café",
+"a": "Unit 25 Wellgate Shopping Centre, Panmure Street, Dundee",
+"pc": "DD1 2DB",
+"mk": "Dundee",
+"d": "2026-12-11",
+"f": "1991217",
+"dm": false
+},
+{
+"n": "HeyNoodle",
+"t": "Restaurant or café",
+"a": "29 West Maitland Street, Edinburgh",
+"pc": "EH12 5DX",
+"mk": "Edinburgh",
+"d": "2026-12-10",
+"f": "2023898",
+"dm": false
+},
+{
+"n": "iller & Carter Edinburgh fairmilehead",
+"t": "Restaurant or café",
+"a": "47 Buckstone Terrace, Edinburgh",
+"pc": "EH10 6QJ",
+"mk": "Edinburgh",
+"d": "2026-12-10",
+"f": "2023900",
+"dm": false
+},
+{
+"n": "Slainte Mhath",
+"t": "Restaurant or café",
+"a": "143 Cowgate, Edinburgh",
+"pc": "EH1 1JS",
+"mk": "Edinburgh",
+"d": "2026-12-10",
+"f": "2023896",
+"dm": false
+},
+{
+"n": "The Highland Bite",
+"t": "Restaurant or café",
+"a": "67 Salamander Street, Edinburgh",
+"pc": "",
+"mk": "Edinburgh",
+"d": "2026-12-08",
+"f": "2023891",
+"dm": false
+},
+{
+"n": "Nikos Gyle Express LTD",
+"t": "Restaurant or café",
+"a": "Gyle Avenue, Edinburgh",
+"pc": "EH12 9JY",
+"mk": "Edinburgh",
+"d": "2026-12-07",
+"f": "2023889",
+"dm": false
+},
+{
+"n": "Noodle Inn",
+"t": "Restaurant or café",
+"a": "8 Morrison Street, Edinburgh",
+"pc": "EH3 8BJ",
+"mk": "Edinburgh",
+"d": "2026-12-07",
+"f": "2023890",
+"dm": false
+},
+{
+"n": "BUCC",
+"t": "Restaurant or café",
+"a": "145 Buccleuch Street, Edinburgh",
+"pc": "EH8 9NE",
+"mk": "Edinburgh",
+"d": "2026-12-04",
+"f": "2023888",
+"dm": false
+},
 {
 "n": "Adrians Bar",
 "t": "Restaurant or café",
@@ -9713,6 +9077,16 @@
 "dm": false
 },
 {
+"n": "TINY GARDEN CAFE",
+"t": "Restaurant or café",
+"a": "12 Geissler Drive, Edinburgh",
+"pc": "EH6 6AP",
+"mk": "Edinburgh",
+"d": "2026-12-02",
+"f": "2023883",
+"dm": false
+},
+{
 "n": "Dug N Duck",
 "t": "Pub or bar",
 "a": "3 Avenue End Road, Glasgow",
@@ -9720,116 +9094,6 @@
 "mk": "Glasgow",
 "d": "2026-12-02",
 "f": "2021597",
-"dm": false
-},
-{
-"n": "77 South",
-"t": "Restaurant or café",
-"a": "Discovery Point, Riverside Drive, Dundee",
-"pc": "DD1 4XA",
-"mk": "Dundee",
-"d": "2026-11-27",
-"f": "1397825",
-"dm": false
-},
-{
-"n": "Amiras Arabic and Mediterrean Cuisine",
-"t": "Restaurant or café",
-"a": "2 West Marketgait, Dundee",
-"pc": "DD1 1QN",
-"mk": "Dundee",
-"d": "2026-11-27",
-"f": "1986301",
-"dm": false
-},
-{
-"n": "Dook",
-"t": "Restaurant or café",
-"a": "Slessor Gardens Pavilion, Slessor Gardens, Dundee",
-"pc": "DD1 3AZ",
-"mk": "Dundee",
-"d": "2026-11-27",
-"f": "2011703",
-"dm": false
-},
-{
-"n": "Hot World Cuisine",
-"t": "Restaurant or café",
-"a": "5 East Dock Street, Dundee",
-"pc": "DD1 3HB",
-"mk": "Dundee",
-"d": "2026-11-27",
-"f": "2019930",
-"dm": false
-},
-{
-"n": "Malones Dundee",
-"t": "Pub or bar",
-"a": "Chamber Of Commerce Buildings, Panmure Street, Dundee",
-"pc": "DD1 1EP",
-"mk": "Dundee",
-"d": "2026-11-27",
-"f": "1986299",
-"dm": false
-},
-{
-"n": "Neon Greens Mini Golf Ltd",
-"t": "Restaurant or café",
-"a": "24 Murraygate, Dundee",
-"pc": "DD1 2AZ",
-"mk": "Dundee",
-"d": "2026-11-27",
-"f": "2001810",
-"dm": false
-},
-{
-"n": "Next Door",
-"t": "Restaurant or café",
-"a": "339 Brook Street, Broughty Ferry, Dundee",
-"pc": "DD5 2DS",
-"mk": "Dundee",
-"d": "2026-11-27",
-"f": "1976190",
-"dm": false
-},
-{
-"n": "Premier Inn Dundee North",
-"t": "Restaurant or café",
-"a": "1 Dayton Drive, Dundee",
-"pc": "DD2 3SQ",
-"mk": "Dundee",
-"d": "2026-11-27",
-"f": "1937827",
-"dm": false
-},
-{
-"n": "Safari & Co",
-"t": "Pub or bar",
-"a": "142 West Marketgait, Dundee",
-"pc": "DD1 1NJ",
-"mk": "Dundee",
-"d": "2026-11-27",
-"f": "1986297",
-"dm": false
-},
-{
-"n": "Sejuiced",
-"t": "Restaurant or café",
-"a": "Unit 25 Wellgate Shopping Centre, Panmure Street, Dundee",
-"pc": "DD1 2DB",
-"mk": "Dundee",
-"d": "2026-11-27",
-"f": "1991217",
-"dm": false
-},
-{
-"n": "Tay Square Bar & Kitchen",
-"t": "Pub or bar",
-"a": "10 South Tay Street, Dundee",
-"pc": "DD1 1PA",
-"mk": "Dundee",
-"d": "2026-11-27",
-"f": "913307",
 "dm": false
 },
 {
@@ -10433,16 +9697,6 @@
 "dm": false
 },
 {
-"n": "Equip Bookshop and Cafe",
-"t": "Restaurant or café",
-"a": "548 Gilmerton Road, Edinburgh",
-"pc": "EH17 7JD",
-"mk": "Edinburgh",
-"d": "2026-10-14",
-"f": "2001947",
-"dm": false
-},
-{
 "n": "Hyderabadi Spice Kitchen",
 "t": "Restaurant or café",
 "a": "25 Greenacres Court, Glasgow",
@@ -10593,16 +9847,6 @@
 "dm": false
 },
 {
-"n": "Wee Rebel Food ltd",
-"t": "Restaurant or café",
-"a": "2 a Bankhead Drive, Edinburgh",
-"pc": "EH11 4EJ",
-"mk": "Edinburgh",
-"d": "2026-10-08",
-"f": "2000148",
-"dm": false
-},
-{
 "n": "Bana And Bake",
 "t": "Restaurant or café",
 "a": "174 Dormanside Road, Glasgow",
@@ -10625,7 +9869,7 @@
 {
 "n": "Little Green Van Portobello Promenade",
 "t": "Restaurant or café",
-"a": "C/O City of Edinburgh Council, Edinburgh",
+"a": "32 Marlborough Street, Edinburgh",
 "pc": "",
 "mk": "Edinburgh",
 "d": "2026-10-07",
@@ -10733,16 +9977,6 @@
 "dm": false
 },
 {
-"n": "Bibimbap",
-"t": "Restaurant or café",
-"a": "96 Hanover Street, Edinburgh",
-"pc": "EH2 1DR",
-"mk": "Edinburgh",
-"d": "2026-09-30",
-"f": "2000128",
-"dm": false
-},
-{
 "n": "NICOLSON SQUARE VENUES LTD",
 "t": "Restaurant or café",
 "a": "25 Nicolson Square, Edinburgh",
@@ -10750,16 +9984,6 @@
 "mk": "Edinburgh",
 "d": "2026-09-30",
 "f": "2000127",
-"dm": false
-},
-{
-"n": "TONY MACARONI",
-"t": "Restaurant or café",
-"a": "61 Leith Street, Edinburgh",
-"pc": "",
-"mk": "Edinburgh",
-"d": "2026-09-30",
-"f": "2000126",
 "dm": false
 },
 {
@@ -10800,16 +10024,6 @@
 "mk": "Glasgow",
 "d": "2026-09-29",
 "f": "1993251",
-"dm": false
-},
-{
-"n": "eteaket Limited",
-"t": "Restaurant or café",
-"a": "99 Giles Street, Edinburgh",
-"pc": "EH6 6BZ",
-"mk": "Edinburgh",
-"d": "2026-09-28",
-"f": "2000123",
 "dm": false
 },
 {
@@ -10870,16 +10084,6 @@
 "mk": "Edinburgh",
 "d": "2026-09-18",
 "f": "1991396",
-"dm": false
-},
-{
-"n": "The Hidden Loft",
-"t": "Restaurant or café",
-"a": "28 Parsons Green Terrace, Edinburgh",
-"pc": "EH8 7AF",
-"mk": "Edinburgh",
-"d": "2026-09-14",
-"f": "1989375",
 "dm": false
 },
 {
@@ -11020,16 +10224,6 @@
 "mk": "Glasgow",
 "d": "2026-08-25",
 "f": "1985085",
-"dm": false
-},
-{
-"n": "Ripple Grove Coffee",
-"t": "Restaurant or café",
-"a": "21 Albert Street, Edinburgh",
-"pc": "EH7 5LH",
-"mk": "Edinburgh",
-"d": "2026-08-21",
-"f": "1980518",
 "dm": false
 },
 {
@@ -11180,16 +10374,6 @@
 "mk": "Glasgow",
 "d": "2026-08-13",
 "f": "1979427",
-"dm": false
-},
-{
-"n": "Xuzhou Chicken Soup Rice Noodle Edinburgh",
-"t": "Restaurant or café",
-"a": "51-53 West Nicolson Street, Edinburgh",
-"pc": "EH8 9DB",
-"mk": "Edinburgh",
-"d": "2026-08-12",
-"f": "1978508",
 "dm": false
 },
 {
@@ -11365,7 +10549,7 @@
 {
 "n": "Event catering Scotland ltd",
 "t": "Restaurant or café",
-"a": "C/O City of Edinburgh Council, Edinburgh",
+"a": "Queen's Drive, Edinburgh",
 "pc": "",
 "mk": "Edinburgh",
 "d": "2026-07-23",
@@ -11375,7 +10559,7 @@
 {
 "n": "G&C Murray Ltd",
 "t": "Restaurant or café",
-"a": "C/O City of Edinburgh Council, Edinburgh",
+"a": "SJ11 0TN, Edinburgh",
 "pc": "",
 "mk": "Edinburgh",
 "d": "2026-07-23",
@@ -11603,16 +10787,6 @@
 "dm": false
 },
 {
-"n": "BASHÆD Ltd trading as Company Bakery",
-"t": "Restaurant or café",
-"a": "36 West Telferton, Edinburgh",
-"pc": "EH7 6UL",
-"mk": "Edinburgh",
-"d": "2026-06-24",
-"f": "1962686",
-"dm": false
-},
-{
 "n": "Brass Monkey Gorgie",
 "t": "Pub or bar",
 "a": "316 Gorgie Road, Edinburgh",
@@ -11625,7 +10799,7 @@
 {
 "n": "JK Anderson Fish Merchants",
 "t": "Restaurant or café",
-"a": "C/O City of Edinburgh Council, Edinburgh",
+"a": "56 East Forth, Edinburgh",
 "pc": "",
 "mk": "Edinburgh",
 "d": "2026-06-24",
@@ -11765,7 +10939,7 @@
 {
 "n": "Good Bird",
 "t": "Restaurant or café",
-"a": "C/O City of Edinburgh Council, Edinburgh",
+"a": "Portgower Place, Edinburgh",
 "pc": "",
 "mk": "Edinburgh",
 "d": "2026-06-01",
@@ -11830,17 +11004,6 @@
 "mk": "Glasgow",
 "d": "2026-05-27",
 "f": "1952560",
-"dm": false
-},
-{
-"n": "Molendinar Bar",
-"t": "Licensed premises",
-"a": "161 Duke Street Glasgow G31 1JD",
-"pc": "G31 1JD",
-"mk": "Glasgow",
-"d": "2026-05-27",
-"cap": 170,
-"lic": "2026-05-27",
 "dm": false
 },
 {
@@ -12031,28 +11194,6 @@
 "mk": "Glasgow",
 "d": "2026-04-17",
 "f": "1936377",
-"dm": false
-},
-{
-"n": "Madras Cafe",
-"t": "Licensed premises",
-"a": "120 Stockwell Street Glasgow G1 4LW",
-"pc": "G1 4LW",
-"mk": "Glasgow",
-"d": "2026-04-17",
-"cap": 100,
-"lic": "2026-04-17",
-"dm": false
-},
-{
-"n": "Queen's Diner",
-"t": "Licensed premises",
-"a": "54 Battlefield Road Glasgow G42 9QF",
-"pc": "G42 9QF",
-"mk": "Glasgow",
-"d": "2026-04-17",
-"cap": 36,
-"lic": "2026-04-17",
 "dm": false
 },
 {
@@ -12296,17 +11437,6 @@
 "dm": false
 },
 {
-"n": "Mezcal Unit D",
-"t": "Licensed premises",
-"a": "66 Provan Walk Glasgow G34 9DL",
-"pc": "G34 9DL",
-"mk": "Glasgow",
-"d": "2026-02-26",
-"cap": 195,
-"lic": "2026-02-26",
-"dm": false
-},
-{
 "n": "Cottage Brew",
 "t": "Restaurant or café",
 "a": "45 Harland Street, Glasgow",
@@ -12457,17 +11587,6 @@
 "dm": false
 },
 {
-"n": "JP Morgan Chase",
-"t": "Licensed premises",
-"a": "315 Argyle Street Glasgow G2 8AT",
-"pc": "G2 8AT",
-"mk": "Glasgow",
-"d": "2026-01-22",
-"cap": 846,
-"lic": "2026-01-22",
-"dm": false
-},
-{
 "n": "Polish Family Support Centre",
 "t": "Restaurant or café",
 "a": "19 Smith's Place, Edinburgh",
@@ -12495,28 +11614,6 @@
 "mk": "Glasgow",
 "d": "2026-01-20",
 "f": "1908877",
-"dm": false
-},
-{
-"n": "Beech Avenue",
-"t": "Licensed premises",
-"a": "1 Beech Avenue Dumbreck Glasgow G41 5DF",
-"pc": "G41 5DF",
-"mk": "Glasgow",
-"d": "2026-01-16",
-"cap": 300,
-"lic": "2026-01-16",
-"dm": false
-},
-{
-"n": "Zaika Taal",
-"t": "Licensed premises",
-"a": "82 Howard Street Glasgow G1 4EE",
-"pc": "G1 4EE",
-"mk": "Glasgow",
-"d": "2026-01-16",
-"cap": 44,
-"lic": "2026-01-16",
 "dm": false
 },
 {
@@ -12592,7 +11689,7 @@
 {
 "n": "Malay Laska",
 "t": "Restaurant or café",
-"a": "C/O City of Edinburgh Council, Edinburgh",
+"a": "20 West Shore Road, Edinburgh",
 "pc": "",
 "mk": "Edinburgh",
 "d": "2025-12-22",
@@ -12620,17 +11717,6 @@
 "dm": false
 },
 {
-"n": "Hotel Chocolat Silverburn Unit",
-"t": "Licensed premises",
-"a": "Unit 72 Silverburn Shopping Centre 763 Barrhead Road Glasgow G53 6AG",
-"pc": "G53 6AG",
-"mk": "Glasgow",
-"d": "2025-12-19",
-"cap": 36,
-"lic": "2025-12-19",
-"dm": false
-},
-{
 "n": "Lanz Noodle",
 "t": "Restaurant or café",
 "a": "11-12 Seafield Road East, Edinburgh",
@@ -12641,15 +11727,862 @@
 "dm": false
 },
 {
-"n": "Kooee Cafe",
-"t": "Licensed premises",
-"a": "1 Old Castle Road Glasgow G44 4BN",
-"pc": "G44 4BN",
-"mk": "Glasgow",
-"d": "2025-12-11",
-"cap": 30,
-"lic": "2025-12-11",
-"dm": false
+"n": "Thali house ltd",
+"t": "Restaurant or café",
+"a": "420 Green Lane, Seven Kings",
+"pc": "IG3 9JX",
+"mk": "London",
+"d": "",
+"f": "2025715",
+"dm": false,
+"ar": "Redbridge"
+},
+{
+"n": "Graberz",
+"t": "Restaurant or café",
+"a": "353 Eastern Avenue, Ilford",
+"pc": "IG2 6NE",
+"mk": "London",
+"d": "",
+"f": "2025711",
+"dm": false,
+"ar": "Redbridge"
+},
+{
+"n": "Raging Bull",
+"t": "Restaurant or café",
+"a": "Unit 1, 210 Ilford Lane, Ilford",
+"pc": "IG1 2LW",
+"mk": "London",
+"d": "",
+"f": "2025710",
+"dm": false,
+"ar": "Redbridge"
+},
+{
+"n": "I H Catering And Maintenance @ Victory Club",
+"t": "Restaurant or café",
+"a": "Victory Club And Premises, 227 Selhurst Road, South Norwood, London",
+"pc": "SE25 6XY",
+"mk": "London",
+"d": "",
+"f": "2025447",
+"dm": false,
+"ar": "Croydon"
+},
+{
+"n": "Adeena Cuisine",
+"t": "Restaurant or café",
+"a": "300 High Street, Croydon",
+"pc": "CR0 1NG",
+"mk": "London",
+"d": "",
+"f": "2025434",
+"dm": false,
+"ar": "Croydon"
+},
+{
+"n": "McDonald's",
+"t": "Restaurant or café",
+"a": "Mcdonalds Drive Through Restaurant, 415 Purley Way, Croydon",
+"pc": "CR0 4NX",
+"mk": "London",
+"d": "",
+"f": "2025432",
+"dm": false,
+"ar": "Croydon"
+},
+{
+"n": "Coco And Nut Coffee Limpsfield Road",
+"t": "Restaurant or café",
+"a": "350 Limpsfield Road, South Croydon",
+"pc": "CR2 9BX",
+"mk": "London",
+"d": "",
+"f": "2025416",
+"dm": false,
+"ar": "Croydon"
+},
+{
+"n": "Alfonso’s",
+"t": "Restaurant or café",
+"a": "235B Amhurst Road London, Hackney, London",
+"pc": "N16 7UN",
+"mk": "London",
+"d": "",
+"f": "2025397",
+"dm": false,
+"ar": "Hackney"
+},
+{
+"n": "BANTAMA JUNCTION RESTAURANT AND LOUNGE",
+"t": "Restaurant or café",
+"a": "Ground floor 257 Mare Street London, Hackney, London",
+"pc": "E8 3NS",
+"mk": "London",
+"d": "",
+"f": "2025395",
+"dm": false,
+"ar": "Hackney"
+},
+{
+"n": "Dub Pan",
+"t": "Restaurant or café",
+"a": "5 Bohemia Place London, Hackney, London",
+"pc": "E8 1DU",
+"mk": "London",
+"d": "",
+"f": "2025391",
+"dm": false,
+"ar": "Hackney"
+},
+{
+"n": "Spicy N bites LTD",
+"t": "Restaurant or café",
+"a": "197 Well Street London, Hackney, London",
+"pc": "E9 6QU",
+"mk": "London",
+"d": "",
+"f": "2025390",
+"dm": false,
+"ar": "Hackney"
+},
+{
+"n": "876 Cuisine",
+"t": "Restaurant or café",
+"a": "114 Upper Clapton Road London, Hackney, London",
+"pc": "E5 9JY",
+"mk": "London",
+"d": "",
+"f": "2025388",
+"dm": false,
+"ar": "Hackney"
+},
+{
+"n": "People's Chocie Caribbean",
+"t": "Restaurant or café",
+"a": "482 Kingsland Road London, Hackney, London",
+"pc": "E8 4AE",
+"mk": "London",
+"d": "",
+"f": "2025387",
+"dm": false,
+"ar": "Hackney"
+},
+{
+"n": "PAPA'S GREEK GRILL",
+"t": "Restaurant or café",
+"a": "199 Homerton High Street London, Hackney, London",
+"pc": "E9 6BB",
+"mk": "London",
+"d": "",
+"f": "2025386",
+"dm": false,
+"ar": "Hackney"
+},
+{
+"n": "H?I AN",
+"t": "Restaurant or café",
+"a": "134E Kingsland Road London, Hackney, London",
+"pc": "E2 8DY",
+"mk": "London",
+"d": "",
+"f": "2025383",
+"dm": false,
+"ar": "Hackney"
+},
+{
+"n": "Prince George",
+"t": "Pub or bar",
+"a": "40 Parkholme Road London, Hackney, London",
+"pc": "E8 3AG",
+"mk": "London",
+"d": "",
+"f": "2025381",
+"dm": false,
+"ar": "Hackney"
+},
+{
+"n": "GRANDADS' SHAHI NAN KABAB LIMITED",
+"t": "Restaurant or café",
+"a": "Market Place Harrow 82-84 St Anns Road, Harrow",
+"pc": "HA1 1JX",
+"mk": "London",
+"d": "",
+"f": "2025202",
+"dm": false,
+"ar": "Harrow"
+},
+{
+"n": "Ivor's Hot Dogs",
+"t": "Restaurant or café",
+"a": "127 Ripple Road, Barking",
+"pc": "IG11 7PB",
+"mk": "London",
+"d": "",
+"f": "2025106",
+"dm": false,
+"ar": "Barking and Dagenham"
+},
+{
+"n": "Fish N Grill",
+"t": "Restaurant or café",
+"a": "687 Green Lane, Dagenham",
+"pc": "RM8 1UU",
+"mk": "London",
+"d": "",
+"f": "2025093",
+"dm": false,
+"ar": "Barking and Dagenham"
+},
+{
+"n": "Lingling's Crepes",
+"t": "Restaurant or café",
+"a": "GROUND 25 LISLE STREET, LONDON",
+"pc": "WC2H 7BA",
+"mk": "London",
+"d": "",
+"f": "2024908",
+"dm": false,
+"ar": "Westminster"
+},
+{
+"n": "KAMU",
+"t": "Restaurant or café",
+"a": "21 GREAT PULTENEY STREET, LONDON",
+"pc": "W1F 9NG",
+"mk": "London",
+"d": "",
+"f": "2024906",
+"dm": false,
+"ar": "Westminster"
+},
+{
+"n": "Matchado",
+"t": "Restaurant or café",
+"a": "69a Brushfield Street, London",
+"pc": "E1 6AA",
+"mk": "London",
+"d": "",
+"f": "2024048",
+"dm": false,
+"ar": "Tower Hamlets"
+},
+{
+"n": "Bunstar",
+"t": "Restaurant or café",
+"a": "292 Bethnal Green Road, London",
+"pc": "E2 0AG",
+"mk": "London",
+"d": "",
+"f": "2024047",
+"dm": false,
+"ar": "Tower Hamlets"
+},
+{
+"n": "Subway",
+"t": "Restaurant or café",
+"a": "11-12 Harbour Exchange Square, London",
+"pc": "E14 9GE",
+"mk": "London",
+"d": "",
+"f": "2024040",
+"dm": false,
+"ar": "Tower Hamlets"
+},
+{
+"n": "Jhal Point",
+"t": "Restaurant or café",
+"a": "116 Mile End Road, London",
+"pc": "E1 4UN",
+"mk": "London",
+"d": "",
+"f": "2024036",
+"dm": false,
+"ar": "Tower Hamlets"
+},
+{
+"n": "Imad's Syrian Kitchen",
+"t": "Restaurant or café",
+"a": "Imad's Syrian Kitchen, 14 Blossom Street, London",
+"pc": "E1 6PL",
+"mk": "London",
+"d": "",
+"f": "2024033",
+"dm": false,
+"ar": "Tower Hamlets"
+},
+{
+"n": "Baha Lounge",
+"t": "Restaurant or café",
+"a": "Baha Lounge, 2-6 Deancross Street, London",
+"pc": "E1 2QA",
+"mk": "London",
+"d": "",
+"f": "2024032",
+"dm": false,
+"ar": "Tower Hamlets"
+},
+{
+"n": "Altitude CP",
+"t": "Restaurant or café",
+"a": "87 Church Road, Anerley, London",
+"pc": "SE19 2TA",
+"mk": "London",
+"d": "",
+"f": "2024014",
+"dm": false,
+"ar": "Bromley"
+},
+{
+"n": "Yard Sale Pizza",
+"t": "Restaurant or café",
+"a": "186 High Street, Beckenham",
+"pc": "BR3 1EN",
+"mk": "London",
+"d": "",
+"f": "2024012",
+"dm": false,
+"ar": "Bromley"
+},
+{
+"n": "Mont58 Coffee",
+"t": "Restaurant or café",
+"a": "31A Green Lane, Chislehurst",
+"pc": "BR7 6AG",
+"mk": "London",
+"d": "",
+"f": "2024011",
+"dm": false,
+"ar": "Bromley"
+},
+{
+"n": "Pantita",
+"t": "Restaurant or café",
+"a": "51 Croydon Road, Beckenham",
+"pc": "BR3 4AB",
+"mk": "London",
+"d": "",
+"f": "2024010",
+"dm": false,
+"ar": "Bromley"
+},
+{
+"n": "Blue Mango",
+"t": "Restaurant or café",
+"a": "Victory House 131 Queensway, Petts Wood, Orpington",
+"pc": "BR5 1DG",
+"mk": "London",
+"d": "",
+"f": "2024009",
+"dm": false,
+"ar": "Bromley"
+},
+{
+"n": "Nene Cafe & Bistro",
+"t": "Restaurant or café",
+"a": "3A Station Approach, Hayes, Bromley",
+"pc": "BR2 7EQ",
+"mk": "London",
+"d": "",
+"f": "2024006",
+"dm": false,
+"ar": "Bromley"
+},
+{
+"n": "Stuffed Bread",
+"t": "Restaurant or café",
+"a": "Stuffed Bread, Ground Floor Shop, 237 Upper Street, London",
+"pc": "N1 1RU",
+"mk": "London",
+"d": "",
+"f": "2023921",
+"dm": false,
+"ar": "Islington"
+},
+{
+"n": "Com Pho",
+"t": "Restaurant or café",
+"a": "Com Pho, Ground Floor, 55 Exmouth Market, London",
+"pc": "EC1R 4QL",
+"mk": "London",
+"d": "",
+"f": "2023920",
+"dm": false,
+"ar": "Islington"
+},
+{
+"n": "The Base",
+"t": "Restaurant or café",
+"a": "The Base, Restaurant Basement And Ground Floors, 206 Upper Street, London",
+"pc": "N1 1RQ",
+"mk": "London",
+"d": "",
+"f": "2023910",
+"dm": false,
+"ar": "Islington"
+},
+{
+"n": "4 Lebanese Grill",
+"t": "Restaurant or café",
+"a": "4 Lebanese Grill, Shop, 99 Stroud Green Road, London",
+"pc": "N4 3PX",
+"mk": "London",
+"d": "",
+"f": "2023909",
+"dm": false,
+"ar": "Islington"
+},
+{
+"n": "Flamin' Peri Peri",
+"t": "Restaurant or café",
+"a": "64 Bilton Road, Perivale",
+"pc": "UB6 7DH",
+"mk": "London",
+"d": "",
+"f": "2023807",
+"dm": false,
+"ar": "Ealing"
+},
+{
+"n": "The Red Lion",
+"t": "Pub or bar",
+"a": "The Red Lion, 13 St Marys Road, Ealing",
+"pc": "W5 5RA",
+"mk": "London",
+"d": "",
+"f": "2023806",
+"dm": false,
+"ar": "Ealing"
+},
+{
+"n": "Nuki's Kitchen",
+"t": "Restaurant or café",
+"a": "58 Northfield Avenue, West Ealing",
+"pc": "W13 9RR",
+"mk": "London",
+"d": "",
+"f": "2023805",
+"dm": false,
+"ar": "Ealing"
+},
+{
+"n": "Fields",
+"t": "Restaurant or café",
+"a": "36 Churchfield Road, Acton",
+"pc": "W3 6EB",
+"mk": "London",
+"d": "",
+"f": "2023803",
+"dm": false,
+"ar": "Ealing"
+},
+{
+"n": "Neplise Street Food",
+"t": "Restaurant or café",
+"a": "63 The Broadway, Southall",
+"pc": "UB1 1JY",
+"mk": "London",
+"d": "",
+"f": "2023801",
+"dm": false,
+"ar": "Ealing"
+},
+{
+"n": "Kabab & Karahi",
+"t": "Restaurant or café",
+"a": "1340 Greenford Road, Greenford",
+"pc": "UB6 0HL",
+"mk": "London",
+"d": "",
+"f": "2023800",
+"dm": false,
+"ar": "Ealing"
+},
+{
+"n": "Cottage Pizza",
+"t": "Restaurant or café",
+"a": "78 Western Road, Southall",
+"pc": "UB2 5DZ",
+"mk": "London",
+"d": "",
+"f": "2023798",
+"dm": false,
+"ar": "Ealing"
+},
+{
+"n": "Punjabi Falooda",
+"t": "Restaurant or café",
+"a": "Unit 1, Luther House, 30 Montague Waye, Southall",
+"pc": "UB2 5PA",
+"mk": "London",
+"d": "",
+"f": "2023797",
+"dm": false,
+"ar": "Ealing"
+},
+{
+"n": "Ramen Monster",
+"t": "Restaurant or café",
+"a": "Unit 28, Dickens Yard, Longfield Avenue, Ealing",
+"pc": "W5 2TD",
+"mk": "London",
+"d": "",
+"f": "2023795",
+"dm": false,
+"ar": "Ealing"
+},
+{
+"n": "AURA AFRICAN CAFE & JUICE BAR",
+"t": "Restaurant or café",
+"a": "40 - 42 Powis Street, Woolwich, Greenwich",
+"pc": "SE18 6LQ",
+"mk": "London",
+"d": "",
+"f": "2023699",
+"dm": false,
+"ar": "Greenwich"
+},
+{
+"n": "Fretana Deli Cafe",
+"t": "Restaurant or café",
+"a": "23 - 25 Bramshot Avenue, Charlton, Greenwich",
+"pc": "SE7 7HY",
+"mk": "London",
+"d": "",
+"f": "2023697",
+"dm": false,
+"ar": "Greenwich"
+},
+{
+"n": "The London and Rye",
+"t": "Restaurant or café",
+"a": "109 Rushey Green, London",
+"pc": "SE6 4AF",
+"mk": "London",
+"d": "",
+"f": "2023617",
+"dm": false,
+"ar": "Lewisham"
+},
+{
+"n": "Bellavista",
+"t": "Restaurant or café",
+"a": "13 Lewis Grove, London",
+"pc": "SE13 6BG",
+"mk": "London",
+"d": "",
+"f": "2023612",
+"dm": false,
+"ar": "Lewisham"
+},
+{
+"n": "Lewisham Youth Theatre",
+"t": "Pub or bar",
+"a": "The Saville Day Centre, 436-438 Lewisham High Street, London",
+"pc": "SE13 6LJ",
+"mk": "London",
+"d": "",
+"f": "2023611",
+"dm": false,
+"ar": "Lewisham"
+},
+{
+"n": "161 Bar Mleczny",
+"t": "Restaurant or café",
+"a": "161 Kirkdale, London",
+"pc": "SE26 4QJ",
+"mk": "London",
+"d": "",
+"f": "2023603",
+"dm": false,
+"ar": "Lewisham"
+},
+{
+"n": "Countrystyle Cafe",
+"t": "Restaurant or café",
+"a": "Staff Canteen, Thames Road Depot, Thames Road, Crayford",
+"pc": "DA1 5QJ",
+"mk": "London",
+"d": "",
+"f": "2023579",
+"dm": false,
+"ar": "Bexley"
+},
+{
+"n": "Marmaris Kitchen",
+"t": "Restaurant or café",
+"a": "28 - 70 Broadway, Bexleyheath, Kent",
+"pc": "DA6 7LL",
+"mk": "London",
+"d": "",
+"f": "2023577",
+"dm": false,
+"ar": "Bexley"
+},
+{
+"n": "Ove Fulham",
+"t": "Restaurant or café",
+"a": "41 Fulham High Street, London",
+"pc": "SW6 3JJ",
+"mk": "London",
+"d": "",
+"f": "2023463",
+"dm": false,
+"ar": "Hammersmith and Fulham"
+},
+{
+"n": "Bridge Cafe",
+"t": "Restaurant or café",
+"a": "188 Du Cane Road, London",
+"pc": "W12 0BJ",
+"mk": "London",
+"d": "",
+"f": "2023461",
+"dm": false,
+"ar": "Hammersmith and Fulham"
+},
+{
+"n": "Toastee",
+"t": "Restaurant or café",
+"a": "Kiosk 1018b, Westfield London Shopping Centre, Ariel Way, London",
+"pc": "W12 7GQ",
+"mk": "London",
+"d": "",
+"f": "2023460",
+"dm": false,
+"ar": "Hammersmith and Fulham"
+},
+{
+"n": "The goat cafe",
+"t": "Restaurant or café",
+"a": "603 Fulham Road, London",
+"pc": "SW6 5UA",
+"mk": "London",
+"d": "",
+"f": "2023457",
+"dm": false,
+"ar": "Hammersmith and Fulham"
+},
+{
+"n": "Thomas Franks London",
+"t": "Restaurant or café",
+"a": "184 Shepherd's Bush Road, London",
+"pc": "W6 7NL",
+"mk": "London",
+"d": "",
+"f": "2023450",
+"dm": false,
+"ar": "Hammersmith and Fulham"
+},
+{
+"n": "Eutopia CIC Community Coffee",
+"t": "Restaurant or café",
+"a": "158 Rainville Road, London",
+"pc": "W6 9HN",
+"mk": "London",
+"d": "",
+"f": "2023441",
+"dm": false,
+"ar": "Hammersmith and Fulham"
+},
+{
+"n": "Tilly's",
+"t": "Pub or bar",
+"a": "2B Macfarlane Road, London",
+"pc": "W12 7JZ",
+"mk": "London",
+"d": "",
+"f": "2023431",
+"dm": false,
+"ar": "Hammersmith and Fulham"
+},
+{
+"n": "Crazy For Coffee TO GO",
+"t": "Restaurant or café",
+"a": "150 West Cromwell Road, London",
+"pc": "W14 9AE",
+"mk": "London",
+"d": "",
+"f": "2023427",
+"dm": false,
+"ar": "Hammersmith and Fulham"
+},
+{
+"n": "Cuppa Chaii",
+"t": "Restaurant or café",
+"a": "Wood Lane Underground Station, Wood Lane, London",
+"pc": "W12 7DS",
+"mk": "London",
+"d": "",
+"f": "2023424",
+"dm": false,
+"ar": "Hammersmith and Fulham"
+},
+{
+"n": "Fuller Smith and Turner PLC Lillie Langtry",
+"t": "Pub or bar",
+"a": "The Lillie Langtry, 19 Lillie Road, London",
+"pc": "SW6 1UE",
+"mk": "London",
+"d": "",
+"f": "2023419",
+"dm": false,
+"ar": "Hammersmith and Fulham"
+},
+{
+"n": "Feast at Studioworks Limited",
+"t": "Restaurant or café",
+"a": "6 Television Centre, 101 Wood Lane, London",
+"pc": "W12 7FW",
+"mk": "London",
+"d": "",
+"f": "2023415",
+"dm": false,
+"ar": "Hammersmith and Fulham"
+},
+{
+"n": "Juno",
+"t": "Restaurant or café",
+"a": "50 Hammersmith Road, London",
+"pc": "W14 8UD",
+"mk": "London",
+"d": "",
+"f": "2023412",
+"dm": false,
+"ar": "Hammersmith and Fulham"
+},
+{
+"n": "Sodexo TFL Ashfield House",
+"t": "Restaurant or café",
+"a": "Ashfield House, 7 Beaumont Avenue, London",
+"pc": "W14 9UY",
+"mk": "London",
+"d": "",
+"f": "2023411",
+"dm": false,
+"ar": "Hammersmith and Fulham"
+},
+{
+"n": "Spud Palace",
+"t": "Restaurant or café",
+"a": "105 Fulham Palace Road, London",
+"pc": "W6 8JA",
+"mk": "London",
+"d": "",
+"f": "2023408",
+"dm": false,
+"ar": "Hammersmith and Fulham"
+},
+{
+"n": "The Nizams Darbaar",
+"t": "Restaurant or café",
+"a": "381 Barking Road, East Ham, London",
+"pc": "E6 1LA",
+"mk": "London",
+"d": "",
+"f": "2023384",
+"dm": false,
+"ar": "Newham"
+},
+{
+"n": "The Encanto Kitchen",
+"t": "Restaurant or café",
+"a": "6 - 7 Station Parade, Brighton Road, Sutton",
+"pc": "SM2 5AD",
+"mk": "London",
+"d": "",
+"f": "2023324",
+"dm": false,
+"ar": "Sutton"
+},
+{
+"n": "Caro",
+"t": "Restaurant or café",
+"a": "50 Eden Street, Kingston Upon Thames",
+"pc": "KT1 1EE",
+"mk": "London",
+"d": "",
+"f": "2023320",
+"dm": false,
+"ar": "Kingston-Upon-Thames"
+},
+{
+"n": "The Fountain Maison de Paris",
+"t": "Restaurant or café",
+"a": "The Fountain, 120 Malden Road, New Malden",
+"pc": "KT3 6DD",
+"mk": "London",
+"d": "",
+"f": "2023319",
+"dm": false,
+"ar": "Kingston-Upon-Thames"
+},
+{
+"n": "The Black Lion",
+"t": "Pub or bar",
+"a": "58 Brighton Road, Surbiton",
+"pc": "KT6 5PL",
+"mk": "London",
+"d": "",
+"f": "2023318",
+"dm": false,
+"ar": "Kingston-Upon-Thames"
+},
+{
+"n": "Fireaway Pizza Kingston",
+"t": "Restaurant or café",
+"a": "63 Richmond Road, Kingston Upon Thames",
+"pc": "KT2 5BP",
+"mk": "London",
+"d": "",
+"f": "2023317",
+"dm": false,
+"ar": "Kingston-Upon-Thames"
+},
+{
+"n": "Chop Chop Kitchen",
+"t": "Restaurant or café",
+"a": "Tolworth Railway Station, Kingston Road, Tolworth",
+"pc": "KT5 9NX",
+"mk": "London",
+"d": "",
+"f": "2023313",
+"dm": false,
+"ar": "Kingston-Upon-Thames"
+},
+{
+"n": "Chopstix",
+"t": "Restaurant or café",
+"a": "136 High Street, Hounslow",
+"pc": "TW3 1LR",
+"mk": "London",
+"d": "",
+"f": "2023309",
+"dm": false,
+"ar": "Hounslow"
+},
+{
+"n": "Curzon Chelsea",
+"t": "Restaurant or café",
+"a": "214 King's Road, LONDON",
+"pc": "SW3 5XP",
+"mk": "London",
+"d": "",
+"f": "2023285",
+"dm": false,
+"ar": "Kensington and Chelsea"
+},
+{
+"n": "Fireaway pizza",
+"t": "Restaurant or café",
+"a": "Basement And Ground Floor Rear, 13 Gloucester Road, LONDON",
+"pc": "SW7 4PP",
+"mk": "London",
+"d": "",
+"f": "2023284",
+"dm": false,
+"ar": "Kensington and Chelsea"
 },
 {
 "n": "X2 lab",
@@ -13598,17 +13531,6 @@
 "ar": "Barnet"
 },
 {
-"n": "Deman Turkish Cuisine",
-"t": "Restaurant or café",
-"a": "Greenhill Parade  Great North Road Barnet",
-"pc": "EN5 1EU",
-"mk": "London",
-"d": "",
-"f": "2022174",
-"dm": false,
-"ar": "Barnet"
-},
-{
 "n": "Surf & Turf Asian Fusion Flavours Ltd",
 "t": "Restaurant or café",
 "a": "Business, 118 Ferndale Road, London",
@@ -13629,17 +13551,6 @@
 "f": "2022122",
 "dm": false,
 "ar": "Lambeth"
-},
-{
-"n": "Balkan Grill",
-"t": "Restaurant or café",
-"a": "167 Homesdale Road, Bromley",
-"pc": "BR1 2QL",
-"mk": "London",
-"d": "",
-"f": "2022080",
-"dm": false,
-"ar": "Bromley"
 },
 {
 "n": "Baan Thai",
@@ -14104,6 +14015,17 @@
 "ar": "Westminster"
 },
 {
+"n": "Brigit's Bakery",
+"t": "Restaurant or café",
+"a": "GROUND FLOOR 40 TAVISTOCK STREET, LONDON",
+"pc": "WC2E 7PB",
+"mk": "London",
+"d": "",
+"f": "2021381",
+"dm": false,
+"ar": "Westminster"
+},
+{
 "n": "Lunette",
 "t": "Restaurant or café",
 "a": "12 TEMPLE PLACE, LONDON",
@@ -14126,6 +14048,17 @@
 "ar": "Westminster"
 },
 {
+"n": "taste of delhi",
+"t": "Restaurant or café",
+"a": "131 High Street, Yiewsley",
+"pc": "UB7 7QL",
+"mk": "London",
+"d": "",
+"f": "2021325",
+"dm": false,
+"ar": "Hillingdon"
+},
+{
 "n": "B Kitchen",
 "t": "Restaurant or café",
 "a": "114-120 Notting Hill Gate, LONDON",
@@ -14144,17 +14077,6 @@
 "mk": "London",
 "d": "",
 "f": "2021286",
-"dm": false,
-"ar": "Kensington and Chelsea"
-},
-{
-"n": "Nox Chelsea",
-"t": "Pub or bar",
-"a": "33-37 Eardley Crescent, LONDON",
-"pc": "SW5 9JT",
-"mk": "London",
-"d": "",
-"f": "2021284",
 "dm": false,
 "ar": "Kensington and Chelsea"
 },
@@ -14192,39 +14114,6 @@
 "ar": "Kingston-Upon-Thames"
 },
 {
-"n": "UNITED BiRYANI KINGDOM / BIRYANI ADDICT",
-"t": "Restaurant or café",
-"a": "Unit 21 87 Ealing Road, Wembley, Brent",
-"pc": "HA0 4BD",
-"mk": "London",
-"d": "",
-"f": "2021103",
-"dm": false,
-"ar": "Brent"
-},
-{
-"n": "Pancakes Bar",
-"t": "Restaurant or café",
-"a": "Unit 20 87 Ealing Road, Wembley, Brent",
-"pc": "HA0 4BD",
-"mk": "London",
-"d": "",
-"f": "2021100",
-"dm": false,
-"ar": "Brent"
-},
-{
-"n": "Bun Burger Club / House of Biryani",
-"t": "Restaurant or café",
-"a": "24 Cromwell Court Ealing Road, Wembley, Brent",
-"pc": "HA0 1JX",
-"mk": "London",
-"d": "",
-"f": "2021099",
-"dm": false,
-"ar": "Brent"
-},
-{
 "n": "Little Haven",
 "t": "Restaurant or café",
 "a": "117 High Road, London, Brent",
@@ -14236,17 +14125,6 @@
 "ar": "Brent"
 },
 {
-"n": "Ashiq Foods Ltd",
-"t": "Restaurant or café",
-"a": "Unit 9 Wharfside Rosemont Road, Wembley, Brent",
-"pc": "HA0 4PE",
-"mk": "London",
-"d": "",
-"f": "2021073",
-"dm": false,
-"ar": "Brent"
-},
-{
 "n": "Bonbon Pottery",
 "t": "Restaurant or café",
 "a": "12 Wembley Park Boulevard, Wembley, Brent",
@@ -14254,94 +14132,6 @@
 "mk": "London",
 "d": "",
 "f": "2021070",
-"dm": false,
-"ar": "Brent"
-},
-{
-"n": "Cusina Ko",
-"t": "Restaurant or café",
-"a": "12 Willesden Lane, Kilburn, London, Brent",
-"pc": "NW6 7SR",
-"mk": "London",
-"d": "",
-"f": "2021069",
-"dm": false,
-"ar": "Brent"
-},
-{
-"n": "Chopstix Noodle Bar",
-"t": "Restaurant or café",
-"a": "486 High Road, Wembley, Brent",
-"pc": "HA9 7BH",
-"mk": "London",
-"d": "",
-"f": "2021058",
-"dm": false,
-"ar": "Brent"
-},
-{
-"n": "CAVA Centre of Excellence",
-"t": "Restaurant or café",
-"a": "26 Manor Park Road, London, Brent",
-"pc": "NW10 4JJ",
-"mk": "London",
-"d": "",
-"f": "2021050",
-"dm": false,
-"ar": "Brent"
-},
-{
-"n": "Olive Branch",
-"t": "Restaurant or café",
-"a": "162 Manor Park Road, London, Brent",
-"pc": "NW10 4JT",
-"mk": "London",
-"d": "",
-"f": "2021048",
-"dm": false,
-"ar": "Brent"
-},
-{
-"n": "Chaiiwaryaa",
-"t": "Restaurant or café",
-"a": "128 High Street, London, Brent",
-"pc": "NW10 4SP",
-"mk": "London",
-"d": "",
-"f": "2021044",
-"dm": false,
-"ar": "Brent"
-},
-{
-"n": "Dual Arts Fusion",
-"t": "Restaurant or café",
-"a": "Unit 1 Welford Centre 113 Chalkhill Road, Wembley, Brent",
-"pc": "HA9 9FX",
-"mk": "London",
-"d": "",
-"f": "2021038",
-"dm": false,
-"ar": "Brent"
-},
-{
-"n": "Vico Sandwich Bar & Coffee",
-"t": "Restaurant or café",
-"a": "119A Kenton Road, Harrow, Brent",
-"pc": "HA3 0AZ",
-"mk": "London",
-"d": "",
-"f": "2021037",
-"dm": false,
-"ar": "Brent"
-},
-{
-"n": "Macaroni Penguin",
-"t": "Restaurant or café",
-"a": "3 Wellers Way, Wembley, Brent",
-"pc": "HA9 0UH",
-"mk": "London",
-"d": "",
-"f": "2021036",
 "dm": false,
 "ar": "Brent"
 },
@@ -14410,17 +14200,6 @@
 "f": "2020230",
 "dm": false,
 "ar": "Havering"
-},
-{
-"n": "Beans and Bowls",
-"t": "Restaurant or café",
-"a": "201 Field End Road, Eastcote",
-"pc": "HA5 1QZ",
-"mk": "London",
-"d": "",
-"f": "2020210",
-"dm": false,
-"ar": "Hillingdon"
 },
 {
 "n": "Duchy (unit 1)",
@@ -14619,17 +14398,6 @@
 "f": "2019805",
 "dm": false,
 "ar": "Hillingdon"
-},
-{
-"n": "Vivid",
-"t": "Restaurant or café",
-"a": "11 Hanger Green, Ealing",
-"pc": "W5 3EL",
-"mk": "London",
-"d": "",
-"f": "2019703",
-"dm": false,
-"ar": "Ealing"
 },
 {
 "n": "Passion Charity",
@@ -15072,7 +14840,7 @@
 "ar": "Bromley"
 },
 {
-"n": "Ocean Fish & Chips",
+"n": "Proper Portions Meals",
 "t": "Restaurant or café",
 "a": "8 Central Parade High Street, Penge, London",
 "pc": "SE20 7TN",
@@ -15167,17 +14935,6 @@
 "mk": "London",
 "d": "",
 "f": "2019102",
-"dm": false,
-"ar": "Tower Hamlets"
-},
-{
-"n": "Wick House",
-"t": "Restaurant or café",
-"a": "Unit 19, 10 Stour Road, London",
-"pc": "E3 2NT",
-"mk": "London",
-"d": "",
-"f": "2019101",
 "dm": false,
 "ar": "Tower Hamlets"
 },
@@ -15281,17 +15038,6 @@
 "ar": "Barking and Dagenham"
 },
 {
-"n": "Brass Dove - Chancery Lane",
-"t": "Pub or bar",
-"a": "1 New Fetter Lane, London",
-"pc": "EC4A 1AN",
-"mk": "London",
-"d": "",
-"f": "2018135",
-"dm": false,
-"ar": "City of London Corporation"
-},
-{
 "n": "T8k-Out At Smugglers",
 "t": "Restaurant or café",
 "a": "318 - 320 Chipstead Valley Road, Coulsdon",
@@ -15356,17 +15102,6 @@
 "f": "2017594",
 "dm": false,
 "ar": "Harrow"
-},
-{
-"n": "Sylhet Fried Chicken (SFC)",
-"t": "Restaurant or café",
-"a": "233 East India Dock Road, London",
-"pc": "E14 0EG",
-"mk": "London",
-"d": "",
-"f": "2017489",
-"dm": false,
-"ar": "Tower Hamlets"
 },
 {
 "n": "Pizza GoGo Upminster",
@@ -15620,17 +15355,6 @@
 "f": "2016227",
 "dm": false,
 "ar": "Hillingdon"
-},
-{
-"n": "Spice Hut",
-"t": "Restaurant or café",
-"a": "13-15 Ridley Road London, Hackney, London",
-"pc": "E8 2NP",
-"mk": "London",
-"d": "",
-"f": "2016209",
-"dm": false,
-"ar": "Hackney"
 },
 {
 "n": "Iro sushi",
@@ -16095,17 +15819,6 @@
 "ar": "Lambeth"
 },
 {
-"n": "Caravan Southbank",
-"t": "Restaurant or café",
-"a": "The Southbank Centre, Belvedere Road, London",
-"pc": "SE1 8XX",
-"mk": "London",
-"d": "",
-"f": "2014398",
-"dm": false,
-"ar": "Lambeth"
-},
-{
 "n": "Gail's Bakery Clapham Common",
 "t": "Restaurant or café",
 "a": "12-13 Clapham Common South Side, London",
@@ -16172,17 +15885,6 @@
 "ar": "Waltham Forest"
 },
 {
-"n": "Melur",
-"t": "Restaurant or café",
-"a": "175A EDGWARE ROAD, LONDON",
-"pc": "W2 1ET",
-"mk": "London",
-"d": "",
-"f": "2013709",
-"dm": false,
-"ar": "Westminster"
-},
-{
 "n": "El Jardin",
 "t": "Restaurant or café",
 "a": "3-4 KINGLY STREET, LONDON",
@@ -16190,6 +15892,17 @@
 "mk": "London",
 "d": "",
 "f": "2013704",
+"dm": false,
+"ar": "Westminster"
+},
+{
+"n": "Casa Lumia",
+"t": "Restaurant or café",
+"a": "21 THE MARKET, COVENT GARDEN, LONDON",
+"pc": "",
+"mk": "London",
+"d": "",
+"f": "2013696",
 "dm": false,
 "ar": "Westminster"
 },
@@ -16205,7 +15918,7 @@
 "ar": "Westminster"
 },
 {
-"n": "Gail's Bakery",
+"n": "GAIL's Bakery Earl's Court",
 "t": "Restaurant or café",
 "a": "Bank, 195-201 Earl's Court Road, LONDON",
 "pc": "SW5 9AP",
@@ -16214,17 +15927,6 @@
 "f": "2013650",
 "dm": false,
 "ar": "Kensington and Chelsea"
-},
-{
-"n": "Tipsy Tikka",
-"t": "Restaurant or café",
-"a": "130 Upper Wickham Lane, Welling, Kent",
-"pc": "DA16 3DP",
-"mk": "London",
-"d": "",
-"f": "2013574",
-"dm": false,
-"ar": "Bexley"
 },
 {
 "n": "Bamboo Restaurant",
@@ -16245,17 +15947,6 @@
 "mk": "London",
 "d": "",
 "f": "2013562",
-"dm": false,
-"ar": "Ealing"
-},
-{
-"n": "Tapelia",
-"t": "Restaurant or café",
-"a": "92 Northfield Avenue, West Ealing",
-"pc": "W13 9RT",
-"mk": "London",
-"d": "",
-"f": "2013560",
 "dm": false,
 "ar": "Ealing"
 },
@@ -16366,17 +16057,6 @@
 "mk": "London",
 "d": "",
 "f": "2013498",
-"dm": false,
-"ar": "Hackney"
-},
-{
-"n": "DUO Bike Workshop & Coffee Bar",
-"t": "Restaurant or café",
-"a": "225 Mare Street London, Hackney, London",
-"pc": "E8 3QE",
-"mk": "London",
-"d": "",
-"f": "2013497",
 "dm": false,
 "ar": "Hackney"
 },
@@ -16766,17 +16446,6 @@
 "ar": "Westminster"
 },
 {
-"n": "The King of Soho",
-"t": "Pub or bar",
-"a": "19-21 OLD COMPTON STREET, LONDON",
-"pc": "W1D 5JJ",
-"mk": "London",
-"d": "",
-"f": "2011097",
-"dm": false,
-"ar": "Westminster"
-},
-{
 "n": "Atlantiques Fine Art",
 "t": "Restaurant or café",
 "a": "132-134 Lots Road, LONDON",
@@ -16898,17 +16567,6 @@
 "ar": "Kingston-Upon-Thames"
 },
 {
-"n": "Krispy Kreme",
-"t": "Restaurant or café",
-"a": "Unit F1 First Floor, The Bentall Centre, Wood Street, Kingston Upon Thames",
-"pc": "KT1 1TP",
-"mk": "London",
-"d": "",
-"f": "2010748",
-"dm": false,
-"ar": "Kingston-Upon-Thames"
-},
-{
 "n": "Nourished",
 "t": "Restaurant or café",
 "a": "684 Chigwell Road, Woodford Green",
@@ -17019,17 +16677,6 @@
 "ar": "Islington"
 },
 {
-"n": "Villas Cafe",
-"t": "Restaurant or café",
-"a": "Villas Cafe, Basement And Ground Floor, 146A Seven Sisters Road, London",
-"pc": "N7 7NS",
-"mk": "London",
-"d": "",
-"f": "2010114",
-"dm": false,
-"ar": "Islington"
-},
-{
 "n": "Fresh Flower Scent",
 "t": "Restaurant or café",
 "a": "Fresh Flower Scent, Ground Floor, 748 Holloway Road, London",
@@ -17118,17 +16765,6 @@
 "ar": "Bromley"
 },
 {
-"n": "Vanguard Asset Management UK LTD",
-"t": "Restaurant or café",
-"a": "The Walbrook Building, 25 Walbrook, London",
-"pc": "EC4N 8AF",
-"mk": "London",
-"d": "",
-"f": "2009903",
-"dm": false,
-"ar": "City of London Corporation"
-},
-{
 "n": "Green And Fortune",
 "t": "Restaurant or café",
 "a": "London Museum, General Market, West Smithfield, London",
@@ -17136,17 +16772,6 @@
 "mk": "London",
 "d": "",
 "f": "2009902",
-"dm": false,
-"ar": "City of London Corporation"
-},
-{
-"n": "Green And Fortune",
-"t": "Restaurant or café",
-"a": "Millennium Bridge House, 1 High Timber Street, London",
-"pc": "",
-"mk": "London",
-"d": "",
-"f": "2009901",
 "dm": false,
 "ar": "City of London Corporation"
 },
@@ -17503,17 +17128,6 @@
 "ar": "Waltham Forest"
 },
 {
-"n": "Shrimp & Co Walthamstow",
-"t": "Restaurant or café",
-"a": "269 High Street, Walthamstow, London",
-"pc": "E17 7FD",
-"mk": "London",
-"d": "",
-"f": "2009239",
-"dm": false,
-"ar": "Waltham Forest"
-},
-{
 "n": "JM Finn/Roof Terrace",
 "t": "Restaurant or café",
 "a": "Surrey County Cricket Club, Kennington Oval, London",
@@ -17534,6 +17148,17 @@
 "f": "2009109",
 "dm": false,
 "ar": "Lambeth"
+},
+{
+"n": "JUNK",
+"t": "Restaurant or café",
+"a": "BASEMENT AND GROUND FLOOR 19 NEW ROW, LONDON",
+"pc": "WC2N 4LA",
+"mk": "London",
+"d": "",
+"f": "2008944",
+"dm": false,
+"ar": "Westminster"
 },
 {
 "n": "OMNES Café",
@@ -17578,17 +17203,6 @@
 "f": "2008920",
 "dm": false,
 "ar": "Westminster"
-},
-{
-"n": "The Party Plug",
-"t": "Restaurant or café",
-"a": "5 Manor Road, South Norwood, London",
-"pc": "SE25 4TA",
-"mk": "London",
-"d": "",
-"f": "2008902",
-"dm": false,
-"ar": "Croydon"
 },
 {
 "n": "Sanderstead Tandoori",
@@ -17655,17 +17269,6 @@
 "f": "2008669",
 "dm": false,
 "ar": "Kensington and Chelsea"
-},
-{
-"n": "The Waterside",
-"t": "Restaurant or café",
-"a": "4 Waterside, Crayford, Dartford, Kent",
-"pc": "DA1 4JJ",
-"mk": "London",
-"d": "",
-"f": "2008604",
-"dm": false,
-"ar": "Bexley"
 },
 {
 "n": "Mystic",
@@ -17774,17 +17377,6 @@
 "mk": "London",
 "d": "",
 "f": "2007479",
-"dm": false,
-"ar": "City of London Corporation"
-},
-{
-"n": "Tiktok Information Technologies UK Limited",
-"t": "Restaurant or café",
-"a": "4 Lindsey Street, London",
-"pc": "EC1A 9HP",
-"mk": "London",
-"d": "",
-"f": "2007478",
 "dm": false,
 "ar": "City of London Corporation"
 },
@@ -18016,39 +17608,6 @@
 "mk": "London",
 "d": "",
 "f": "2006624",
-"dm": false,
-"ar": "Westminster"
-},
-{
-"n": "ORA Retreat House",
-"t": "Restaurant or café",
-"a": "12 BLENHEIM TERRACE, LONDON",
-"pc": "NW8 0EB",
-"mk": "London",
-"d": "",
-"f": "2006622",
-"dm": false,
-"ar": "Westminster"
-},
-{
-"n": "Chocofruit",
-"t": "Restaurant or café",
-"a": "MADAME TUSSAUDS MARYLEBONE ROAD, LONDON",
-"pc": "NW1 5LR",
-"mk": "London",
-"d": "",
-"f": "2006609",
-"dm": false,
-"ar": "Westminster"
-},
-{
-"n": "Fulvio?s Focacceria Soho",
-"t": "Restaurant or café",
-"a": "3 GREAT CHAPEL STREET, LONDON",
-"pc": "W1F 8FL",
-"mk": "London",
-"d": "",
-"f": "2006605",
 "dm": false,
 "ar": "Westminster"
 },
@@ -18361,17 +17920,6 @@
 "ar": "Bromley"
 },
 {
-"n": "Chutney Lane",
-"t": "Restaurant or café",
-"a": "18 Tylney Road, Bromley",
-"pc": "BR1 2RL",
-"mk": "London",
-"d": "",
-"f": "2002075",
-"dm": false,
-"ar": "Bromley"
-},
-{
 "n": "Wok Junction",
 "t": "Restaurant or café",
 "a": "2 Bell Parade Glebe Way, West Wickham",
@@ -18526,17 +18074,6 @@
 "ar": "Croydon"
 },
 {
-"n": "Ouna",
-"t": "Restaurant or café",
-"a": "Walthamstow Library 206 High Street, Walthamstow, London",
-"pc": "E17 7JN",
-"mk": "London",
-"d": "",
-"f": "2001632",
-"dm": false,
-"ar": "Waltham Forest"
-},
-{
 "n": "85 studio cellar",
 "t": "Restaurant or café",
 "a": "85, Tower Bridge Road, London",
@@ -18636,28 +18173,6 @@
 "ar": "Sutton"
 },
 {
-"n": "Noah?s pizzeria",
-"t": "Restaurant or café",
-"a": "GROUND FLOOR 547 HARROW ROAD, LONDON",
-"pc": "W10 4RH",
-"mk": "London",
-"d": "",
-"f": "2001330",
-"dm": false,
-"ar": "Westminster"
-},
-{
-"n": "Cabman?s Shelter",
-"t": "Restaurant or café",
-"a": "TAXI CAB SHELTER WARWICK AVENUE, LONDON",
-"pc": "W9 2PT",
-"mk": "London",
-"d": "",
-"f": "2001329",
-"dm": false,
-"ar": "Westminster"
-},
-{
 "n": "Jollibee",
 "t": "Restaurant or café",
 "a": "52 OXFORD STREET, LONDON",
@@ -18665,17 +18180,6 @@
 "mk": "London",
 "d": "",
 "f": "2001322",
-"dm": false,
-"ar": "Westminster"
-},
-{
-"n": "OORJA",
-"t": "Restaurant or café",
-"a": "13-14 THAYER STREET, LONDON",
-"pc": "W1U 3JR",
-"mk": "London",
-"d": "",
-"f": "2001321",
 "dm": false,
 "ar": "Westminster"
 },
@@ -18779,9 +18283,9 @@
 "ar": "Newham"
 },
 {
-"n": "OH BABU EASTCOTE",
+"n": "Oh Babu Eastcote",
 "t": "Restaurant or café",
-"a": "101 Field End Road, Ruislip",
+"a": "97 Field End Road, Ruislip",
 "pc": "HA5 1QG",
 "mk": "London",
 "d": "",
@@ -18812,17 +18316,6 @@
 "ar": "Havering"
 },
 {
-"n": "Meshi",
-"t": "Restaurant or café",
-"a": "277 London Road, Romford",
-"pc": "RM7 9NP",
-"mk": "London",
-"d": "",
-"f": "2000489",
-"dm": false,
-"ar": "Havering"
-},
-{
 "n": "Norah Artisan",
 "t": "Restaurant or café",
 "a": "100 Clockhouse Lane, Romford",
@@ -18830,17 +18323,6 @@
 "mk": "London",
 "d": "",
 "f": "2000475",
-"dm": false,
-"ar": "Havering"
-},
-{
-"n": "Bekash",
-"t": "Restaurant or café",
-"a": "70 Victoria Road, Romford",
-"pc": "RM1 2LA",
-"mk": "London",
-"d": "",
-"f": "2000474",
 "dm": false,
 "ar": "Havering"
 },
@@ -18856,28 +18338,6 @@
 "ar": "Westminster"
 },
 {
-"n": "ZAZA",
-"t": "Restaurant or café",
-"a": "145-147 EDGWARE ROAD, LONDON",
-"pc": "W2 2HR",
-"mk": "London",
-"d": "",
-"f": "2000273",
-"dm": false,
-"ar": "Westminster"
-},
-{
-"n": "AMICA",
-"t": "Restaurant or café",
-"a": "23 FRITH STREET, LONDON",
-"pc": "W1D 4RR",
-"mk": "London",
-"d": "",
-"f": "2000269",
-"dm": false,
-"ar": "Westminster"
-},
-{
 "n": "OATIS",
 "t": "Restaurant or café",
 "a": "20-21 LEICESTER SQUARE, LONDON",
@@ -18885,6 +18345,17 @@
 "mk": "London",
 "d": "",
 "f": "2000264",
+"dm": false,
+"ar": "Westminster"
+},
+{
+"n": "Pepes piri piri",
+"t": "Restaurant or café",
+"a": "106 QUEENSWAY, LONDON",
+"pc": "W2 3RR",
+"mk": "London",
+"d": "",
+"f": "2000259",
 "dm": false,
 "ar": "Westminster"
 },
@@ -18929,39 +18400,6 @@
 "mk": "London",
 "d": "",
 "f": "2000237",
-"dm": false,
-"ar": "Westminster"
-},
-{
-"n": "temper tantrums",
-"t": "Restaurant or café",
-"a": "94 WIMPOLE STREET, LONDON",
-"pc": "W1G 0EH",
-"mk": "London",
-"d": "",
-"f": "2000234",
-"dm": false,
-"ar": "Westminster"
-},
-{
-"n": "Jersey Mike's",
-"t": "Restaurant or café",
-"a": "SEVENTH FLOOR PALLADIUM HOUSE 1-4 ARGYLL STREET, WEST END, LONDON",
-"pc": "W1F 7TA",
-"mk": "London",
-"d": "",
-"f": "2000229",
-"dm": false,
-"ar": "Westminster"
-},
-{
-"n": "Aramark @ The Leaky Cauldron Cafe",
-"t": "Restaurant or café",
-"a": "134 OXFORD STREET, LONDON",
-"pc": "W1D 1LU",
-"mk": "London",
-"d": "",
-"f": "2000227",
 "dm": false,
 "ar": "Westminster"
 },
@@ -19017,17 +18455,6 @@
 "mk": "London",
 "d": "",
 "f": "1999820",
-"dm": false,
-"ar": "Harrow"
-},
-{
-"n": "Parasmani sweet and Indian street food",
-"t": "Restaurant or café",
-"a": "20-22 Headstone Drive, Harrow",
-"pc": "HA3 5QH",
-"mk": "London",
-"d": "",
-"f": "1999819",
 "dm": false,
 "ar": "Harrow"
 },
@@ -19307,17 +18734,6 @@
 "ar": "Camden"
 },
 {
-"n": "CHICKEN VALLEY",
-"t": "Restaurant or café",
-"a": "11 Camden High Street, London",
-"pc": "NW1 7JE",
-"mk": "London",
-"d": "",
-"f": "1998232",
-"dm": false,
-"ar": "Camden"
-},
-{
 "n": "ALFREDO'S GELATO LTD T/A BEN & JERRY'S CAMDEN",
 "t": "Restaurant or café",
 "a": "49-50 Camden Lock Place, London",
@@ -19472,17 +18888,6 @@
 "ar": "Lewisham"
 },
 {
-"n": "Rema Caribbean Vibes",
-"t": "Restaurant or café",
-"a": "Ground Floor Shop, 182 Hither Green Lane, London",
-"pc": "SE13 6QB",
-"mk": "London",
-"d": "",
-"f": "1997970",
-"dm": false,
-"ar": "Lewisham"
-},
-{
 "n": "Henwen's Butchers and Deli",
 "t": "Restaurant or café",
 "a": "77 Malham Road, London",
@@ -19536,17 +18941,6 @@
 "f": "1994415",
 "dm": false,
 "ar": "Ealing"
-},
-{
-"n": "FatBoi Dreamz",
-"t": "Restaurant or café",
-"a": "Unit 37 South Harrow Market Northolt Road, Harrow",
-"pc": "HA2 0EU",
-"mk": "London",
-"d": "",
-"f": "1994150",
-"dm": false,
-"ar": "Harrow"
 },
 {
 "n": "Honest Pure vegetarian Restaurant",
@@ -19715,7 +19109,7 @@
 },
 {
 "n": "ASKI",
-"t": "Pub or bar",
+"t": "Restaurant or café",
 "a": "Unit 12 Level 1, St Nicholas Centre, St Nicholas Way, Sutton",
 "pc": "SM1 1AW",
 "mk": "London",
@@ -19736,17 +19130,6 @@
 "ar": "Wandsworth"
 },
 {
-"n": "Pathaan's Uxbridge",
-"t": "Restaurant or café",
-"a": "5-7 Blenheim Parade, Uxbridge Road, Uxbridge",
-"pc": "UB10 0LX",
-"mk": "London",
-"d": "",
-"f": "1992996",
-"dm": false,
-"ar": "Hillingdon"
-},
-{
 "n": "Esquires Coffee",
 "t": "Restaurant or café",
 "a": "55 Green Lane, Northwood",
@@ -19758,7 +19141,7 @@
 "ar": "Hillingdon"
 },
 {
-"n": "Hajveri Kebab & Grill",
+"n": "Hajveri Kebab & Grill / Kebabish Hayes",
 "t": "Restaurant or café",
 "a": "906 Uxbridge Road, Hayes",
 "pc": "UB4 0RW",
@@ -19811,17 +19194,6 @@
 "f": "1992971",
 "dm": false,
 "ar": "Hillingdon"
-},
-{
-"n": "The Sushi Co",
-"t": "Restaurant or café",
-"a": "363 Mile End Road, London",
-"pc": "E3 4QS",
-"mk": "London",
-"d": "",
-"f": "1992823",
-"dm": false,
-"ar": "Tower Hamlets"
 },
 {
 "n": "Bagel/BagelBuzz",
@@ -19888,17 +19260,6 @@
 "f": "1992191",
 "dm": false,
 "ar": "Southwark"
-},
-{
-"n": "AÉRIS FORM",
-"t": "Restaurant or café",
-"a": "3 Ewell Road, Cheam",
-"pc": "SM3 8BZ",
-"mk": "London",
-"d": "",
-"f": "1992174",
-"dm": false,
-"ar": "Sutton"
 },
 {
 "n": "Mishtiwala Restaurant",
@@ -20308,17 +19669,6 @@
 "ar": "Harrow"
 },
 {
-"n": "Riverside Fish Bar",
-"t": "Restaurant or café",
-"a": "163 Chelmer Crescent, Barking",
-"pc": "IG11 0QA",
-"mk": "London",
-"d": "",
-"f": "1989431",
-"dm": false,
-"ar": "Barking and Dagenham"
-},
-{
 "n": "ADK Halal Food",
 "t": "Restaurant or café",
 "a": "92A Balham High Road, London, Wandsworth",
@@ -20418,17 +19768,6 @@
 "ar": "Hillingdon"
 },
 {
-"n": "Angie's Tiny Treats",
-"t": "Restaurant or café",
-"a": "38 Victoria Road, Ruislip",
-"pc": "HA4 0AG",
-"mk": "London",
-"d": "",
-"f": "1989214",
-"dm": false,
-"ar": "Hillingdon"
-},
-{
 "n": "Phat Flavaz",
 "t": "Restaurant or café",
 "a": "12 Dallas Terrace, Hayes",
@@ -20440,7 +19779,7 @@
 "ar": "Hillingdon"
 },
 {
-"n": "Sisi Bar & Kitchen (open 26 Oct 26)",
+"n": "Sisi Bar & Kitchen",
 "t": "Restaurant or café",
 "a": "163 Field End Road, Eastcote",
 "pc": "HA5 1QL",
@@ -20460,17 +19799,6 @@
 "f": "1988964",
 "dm": false,
 "ar": "Hackney"
-},
-{
-"n": "Raggio Di Sole",
-"t": "Restaurant or café",
-"a": "62 Southbridge Road, Croydon",
-"pc": "CR0 1AE",
-"mk": "London",
-"d": "",
-"f": "1988934",
-"dm": false,
-"ar": "Croydon"
 },
 {
 "n": "Bonkers",
@@ -20649,259 +19977,6 @@
 "ar": "Barking and Dagenham"
 },
 {
-"n": "Ranya cafe",
-"t": "Restaurant or café",
-"a": "314, Walworth Road, London",
-"pc": "SE17 2NA",
-"mk": "London",
-"d": "",
-"f": "1987806",
-"dm": false,
-"ar": "Southwark"
-},
-{
-"n": "Sushi revolution",
-"t": "Restaurant or café",
-"a": "Unit 3, 3, Deal Porters Way, London",
-"pc": "SE16 2FR",
-"mk": "London",
-"d": "",
-"f": "1987803",
-"dm": false,
-"ar": "Southwark"
-},
-{
-"n": "Huddy's",
-"t": "Restaurant or café",
-"a": "311 North Woolwich Road, Silvertown, London",
-"pc": "E16 2BB",
-"mk": "London",
-"d": "",
-"f": "1987670",
-"dm": false,
-"ar": "Newham"
-},
-{
-"n": "High Bakes",
-"t": "Restaurant or café",
-"a": "6 Sundridge Parade Plaistow Lane, Bromley",
-"pc": "BR1 4DT",
-"mk": "London",
-"d": "",
-"f": "1987578",
-"dm": false,
-"ar": "Bromley"
-},
-{
-"n": "ODA CAFE",
-"t": "Restaurant or café",
-"a": "89 Elmers End Road, Beckenham",
-"pc": "BR3 4SY",
-"mk": "London",
-"d": "",
-"f": "1987576",
-"dm": false,
-"ar": "Bromley"
-},
-{
-"n": "Craft Metropolis",
-"t": "Restaurant or café",
-"a": "26B Sydenham Road, London",
-"pc": "SE26 5QW",
-"mk": "London",
-"d": "",
-"f": "1987376",
-"dm": false,
-"ar": "Lewisham"
-},
-{
-"n": "THE WELLS CAFE",
-"t": "Restaurant or café",
-"a": "Sydenham Wells Park, Taylors Lane, London",
-"pc": "SE26 6LA",
-"mk": "London",
-"d": "",
-"f": "1987362",
-"dm": false,
-"ar": "Lewisham"
-},
-{
-"n": "The Bar Beach Grill",
-"t": "Restaurant or café",
-"a": "Unit, 9 Lindsay Court, Loampit Vale, London",
-"pc": "SE13 7LL",
-"mk": "London",
-"d": "",
-"f": "1987361",
-"dm": false,
-"ar": "Lewisham"
-},
-{
-"n": "LYS",
-"t": "Pub or bar",
-"a": "50A Turnham Road, London",
-"pc": "SE4 2JD",
-"mk": "London",
-"d": "",
-"f": "1987354",
-"dm": false,
-"ar": "Lewisham"
-},
-{
-"n": "Cantina Boccone",
-"t": "Restaurant or café",
-"a": "Arch 8, 4 Market Yard, Deptford, London",
-"pc": "SE8 4BX",
-"mk": "London",
-"d": "",
-"f": "1987338",
-"dm": false,
-"ar": "Lewisham"
-},
-{
-"n": "CAFE Southend Lane",
-"t": "Restaurant or café",
-"a": "295 Southend Lane, London",
-"pc": "SE6 3ND",
-"mk": "London",
-"d": "",
-"f": "1987337",
-"dm": false,
-"ar": "Lewisham"
-},
-{
-"n": "Common Pizza",
-"t": "Restaurant or café",
-"a": "55 - 57 Old Town, London",
-"pc": "SW4 0JQ",
-"mk": "London",
-"d": "",
-"f": "1987315",
-"dm": false,
-"ar": "Lambeth"
-},
-{
-"n": "RENEUW- Khatri Corporation Ltd- Unit 2623",
-"t": "Restaurant or café",
-"a": "72 Fourth Way, Wembley, Brent",
-"pc": "HA9 0LH",
-"mk": "London",
-"d": "",
-"f": "1987297",
-"dm": false,
-"ar": "Brent"
-},
-{
-"n": "The Coffee Bloom",
-"t": "Restaurant or café",
-"a": "499 Battersea Park Road, London, Wandsworth",
-"pc": "SW11 4LW",
-"mk": "London",
-"d": "",
-"f": "1987145",
-"dm": false,
-"ar": "Wandsworth"
-},
-{
-"n": "Popeyes",
-"t": "Restaurant or café",
-"a": "79 - 81 Putney High Street, London, Wandsworth",
-"pc": "SW15 1SR",
-"mk": "London",
-"d": "",
-"f": "1987143",
-"dm": false,
-"ar": "Wandsworth"
-},
-{
-"n": "Monte Bianco Coffee ltd",
-"t": "Restaurant or café",
-"a": "141 St Johns Hill, London, Wandsworth",
-"pc": "SW11 1TD",
-"mk": "London",
-"d": "",
-"f": "1987137",
-"dm": false,
-"ar": "Wandsworth"
-},
-{
-"n": "chickevalley",
-"t": "Restaurant or café",
-"a": "240 York Road, London, Wandsworth",
-"pc": "SW11 3SJ",
-"mk": "London",
-"d": "",
-"f": "1987136",
-"dm": false,
-"ar": "Wandsworth"
-},
-{
-"n": "Vaxx Bakery",
-"t": "Restaurant or café",
-"a": "312 - 314 Battersea Park Road, London, Wandsworth",
-"pc": "SW11 3BX",
-"mk": "London",
-"d": "",
-"f": "1987135",
-"dm": false,
-"ar": "Wandsworth"
-},
-{
-"n": "Battersea Sports Centre",
-"t": "Restaurant or café",
-"a": "Battersea Sports Centre Hope Street, London, Wandsworth",
-"pc": "SW11 2DA",
-"mk": "London",
-"d": "",
-"f": "1987127",
-"dm": false,
-"ar": "Wandsworth"
-},
-{
-"n": "Foodiesthan",
-"t": "Restaurant or café",
-"a": "Unit 2 408 Alexandra Avenue, Harrow",
-"pc": "HA2 9TR",
-"mk": "London",
-"d": "",
-"f": "1987043",
-"dm": false,
-"ar": "Harrow"
-},
-{
-"n": "Lebanese Grill House",
-"t": "Restaurant or café",
-"a": "Lebanese Grill House, Ground Floor And Basement, 377 St John Street, London",
-"pc": "EC1V 4LD",
-"mk": "London",
-"d": "",
-"f": "1986672",
-"dm": false,
-"ar": "Islington"
-},
-{
-"n": "Dalson cafe",
-"t": "Restaurant or café",
-"a": "Dalson cafe, Ground Floor, 172 Seven Sisters Road, London",
-"pc": "N7 7PX",
-"mk": "London",
-"d": "",
-"f": "1986653",
-"dm": false,
-"ar": "Islington"
-},
-{
-"n": "Abbevilles Bike Cafe",
-"t": "Restaurant or café",
-"a": "Units 2 And 3, 88 Clapham Park Road, London",
-"pc": "SW4 7BX",
-"mk": "London",
-"d": "",
-"f": "1986519",
-"dm": false,
-"ar": "Lambeth"
-},
-{
 "n": "Bath Community Kitchen",
 "t": "Restaurant or café",
 "a": "Crumbly Fudge, 21 - 22 Milsom Place, City Centre, Bath",
@@ -20909,6 +19984,17 @@
 "mk": "Bath",
 "d": "",
 "f": "2005739",
+"dm": false,
+"ar": ""
+},
+{
+"n": "Atlas pizza",
+"t": "Restaurant or café",
+"a": "203 Upper Newtownards Road, Belfast",
+"pc": "BT4 3JD",
+"mk": "Belfast",
+"d": "",
+"f": "2023518",
 "dm": false,
 "ar": ""
 },
@@ -20997,17 +20083,6 @@
 "mk": "Belfast",
 "d": "",
 "f": "2017213",
-"dm": false,
-"ar": ""
-},
-{
-"n": "Feat4",
-"t": "Restaurant or café",
-"a": "39 Boucher Road, Belfast",
-"pc": "BT12 6HR",
-"mk": "Belfast",
-"d": "",
-"f": "2014304",
 "dm": false,
 "ar": ""
 },
@@ -21155,13 +20230,706 @@
 "ar": ""
 },
 {
-"n": "Afghan darbar",
+"n": "Pepes Peri Peri",
 "t": "Restaurant or café",
-"a": "666A Alum Rock Road, Birmingham",
-"pc": "B8 3NU",
+"a": "2232 Coventry Road, Sheldon, Birmingham",
+"pc": "B26 3JH",
 "mk": "Birmingham",
 "d": "",
-"f": "2018632",
+"f": "2025665",
+"dm": false,
+"ar": ""
+},
+{
+"n": "uk fried chicken",
+"t": "Restaurant or café",
+"a": "UK FRIED CHICKEN, 127  Flaxley Road, Stechford And Yardley North, Birmingham",
+"pc": "B33 9HQ",
+"mk": "Birmingham",
+"d": "",
+"f": "2025664",
+"dm": false,
+"ar": ""
+},
+{
+"n": "Pepppers",
+"t": "Restaurant or café",
+"a": "233 Alum Rock Road, Birmingham",
+"pc": "B8 3BH",
+"mk": "Birmingham",
+"d": "",
+"f": "2025661",
+"dm": false,
+"ar": ""
+},
+{
+"n": "Bell Harborne",
+"t": "Pub or bar",
+"a": "The Bell, 11 Old Church Road, Birmingham",
+"pc": "B17 0BB",
+"mk": "Birmingham",
+"d": "",
+"f": "2025655",
+"dm": false,
+"ar": ""
+},
+{
+"n": "Rooster Bites LTD",
+"t": "Restaurant or café",
+"a": "294-296 Green Lane, Bordesley Green, Birmingham",
+"pc": "B9 5DN",
+"mk": "Birmingham",
+"d": "",
+"f": "2025652",
+"dm": false,
+"ar": ""
+},
+{
+"n": "Escape Hunt",
+"t": "Pub or bar",
+"a": "36-38 Cannon Street, Birmingham",
+"pc": "B2 5EE",
+"mk": "Birmingham",
+"d": "",
+"f": "2025650",
+"dm": false,
+"ar": ""
+},
+{
+"n": "Burger boi",
+"t": "Restaurant or café",
+"a": "1269 Bristol Road South, Northfield, Birmingham",
+"pc": "B31 2SP",
+"mk": "Birmingham",
+"d": "",
+"f": "2025649",
+"dm": false,
+"ar": ""
+},
+{
+"n": "Albion Tavern Bar and Grill",
+"t": "Pub or bar",
+"a": "The Albion, Aston Road North, Birmingham",
+"pc": "B6 4DT",
+"mk": "Birmingham",
+"d": "",
+"f": "2025640",
+"dm": false,
+"ar": ""
+},
+{
+"n": "The Cotteridge Inn (Kitchen)",
+"t": "Restaurant or café",
+"a": "1842 Pershore Road, Bournville, Birmingham",
+"pc": "B30 3AS",
+"mk": "Birmingham",
+"d": "",
+"f": "2025636",
+"dm": false,
+"ar": ""
+},
+{
+"n": "Burger boi",
+"t": "Restaurant or café",
+"a": "197B Hagley Road, Edgbaston, Birmingham",
+"pc": "B16 9RD",
+"mk": "Birmingham",
+"d": "",
+"f": "2025632",
+"dm": false,
+"ar": ""
+},
+{
+"n": "KFC",
+"t": "Restaurant or café",
+"a": "20 Alwold Road, Bartley Green, Birmingham",
+"pc": "B29 5RT",
+"mk": "Birmingham",
+"d": "",
+"f": "2025630",
+"dm": false,
+"ar": ""
+},
+{
+"n": "Houblon / Hop & Scotch",
+"t": "Pub or bar",
+"a": "7 Institute Road, Birmingham",
+"pc": "B14 7EG",
+"mk": "Birmingham",
+"d": "",
+"f": "2025623",
+"dm": false,
+"ar": ""
+},
+{
+"n": "Sol Bistro Ltd",
+"t": "Restaurant or café",
+"a": "1841-1843 Pershore Road, Bournville, Birmingham",
+"pc": "B30 3DJ",
+"mk": "Birmingham",
+"d": "",
+"f": "2025619",
+"dm": false,
+"ar": ""
+},
+{
+"n": "Food Republic",
+"t": "Restaurant or café",
+"a": "Velvet, 200 Broad Street, Birmingham",
+"pc": "B15 1SU",
+"mk": "Birmingham",
+"d": "",
+"f": "2025617",
+"dm": false,
+"ar": ""
+},
+{
+"n": "Faculty Coffee",
+"t": "Restaurant or café",
+"a": "16 Piccadilly Arcade, Birmingham",
+"pc": "B2 4HD",
+"mk": "Birmingham",
+"d": "",
+"f": "2025613",
+"dm": false,
+"ar": ""
+},
+{
+"n": "Air Nation",
+"t": "Restaurant or café",
+"a": "Unit 9, Star City, Watson Road, Birmingham",
+"pc": "B7 5SA",
+"mk": "Birmingham",
+"d": "",
+"f": "2025602",
+"dm": false,
+"ar": ""
+},
+{
+"n": "The Ceylon Flame",
+"t": "Restaurant or café",
+"a": "Yardley Wood Garage, Yardley Wood Road, Billesley, Birmingham",
+"pc": "B14 4BN",
+"mk": "Birmingham",
+"d": "",
+"f": "2025599",
+"dm": false,
+"ar": ""
+},
+{
+"n": "The AUSY's / The AUSY's",
+"t": "Restaurant or café",
+"a": "4 Northfield Shopping Centre, Bristol Road South, Weoley, Birmingham",
+"pc": "B31 2JU",
+"mk": "Birmingham",
+"d": "",
+"f": "2025596",
+"dm": false,
+"ar": ""
+},
+{
+"n": "Bite and juice 2",
+"t": "Restaurant or café",
+"a": "sparkhill, 284 Stratford Place, Sparkbrook, Birmingham",
+"pc": "B11 1AA",
+"mk": "Birmingham",
+"d": "",
+"f": "2025593",
+"dm": false,
+"ar": ""
+},
+{
+"n": "In Time Restaurant & Bar",
+"t": "Restaurant or café",
+"a": "38 Upper Dean Street, Birmingham",
+"pc": "B5 4SG",
+"mk": "Birmingham",
+"d": "",
+"f": "2025592",
+"dm": false,
+"ar": ""
+},
+{
+"n": "Slice and Fry",
+"t": "Restaurant or café",
+"a": "3 All Saints Square, Birmingham",
+"pc": "B34 7AQ",
+"mk": "Birmingham",
+"d": "",
+"f": "2025591",
+"dm": false,
+"ar": ""
+},
+{
+"n": "Chips N Chai",
+"t": "Restaurant or café",
+"a": "1A, 1 Anthony Road, Birmingham",
+"pc": "B8 3AA",
+"mk": "Birmingham",
+"d": "",
+"f": "2025590",
+"dm": false,
+"ar": ""
+},
+{
+"n": "King Fu",
+"t": "Restaurant or café",
+"a": "100  Bromford Lane, Tyburn, Birmingham",
+"pc": "B24 8BY",
+"mk": "Birmingham",
+"d": "",
+"f": "2025589",
+"dm": false,
+"ar": ""
+},
+{
+"n": "Mucho Picante",
+"t": "Restaurant or café",
+"a": "The Britannia, Proctor Street, Birmingham",
+"pc": "B7 4ED",
+"mk": "Birmingham",
+"d": "",
+"f": "2025586",
+"dm": false,
+"ar": ""
+},
+{
+"n": "The Horse Tree Cafe",
+"t": "Restaurant or café",
+"a": "105 Lea Village, Birmingham",
+"pc": "B33 9SQ",
+"mk": "Birmingham",
+"d": "",
+"f": "2025585",
+"dm": false,
+"ar": ""
+},
+{
+"n": "Revive Wellness Club JQ",
+"t": "Restaurant or café",
+"a": "1 Station Way, Birmingham",
+"pc": "B18 6FH",
+"mk": "Birmingham",
+"d": "",
+"f": "2025582",
+"dm": false,
+"ar": ""
+},
+{
+"n": "Hungry For Taste Caribbean Kitchen Ltd",
+"t": "Restaurant or café",
+"a": "218 Ridgacre Road, Birmingham",
+"pc": "B32 1JR",
+"mk": "Birmingham",
+"d": "",
+"f": "2025565",
+"dm": false,
+"ar": ""
+},
+{
+"n": "Hayat Ballroom",
+"t": "Restaurant or café",
+"a": "31 Bullock Street, Birmingham",
+"pc": "B7 4DY",
+"mk": "Birmingham",
+"d": "",
+"f": "2025564",
+"dm": false,
+"ar": ""
+},
+{
+"n": "Youjian tea shop",
+"t": "Restaurant or café",
+"a": "112 Pershore Street, Birmingham",
+"pc": "B5 6PA",
+"mk": "Birmingham",
+"d": "",
+"f": "2025563",
+"dm": false,
+"ar": ""
+},
+{
+"n": "MUTABBAQ By Jabbar",
+"t": "Restaurant or café",
+"a": "389A Coventry Road, Nechells, Birmingham",
+"pc": "B10 0SP",
+"mk": "Birmingham",
+"d": "",
+"f": "2025561",
+"dm": false,
+"ar": ""
+},
+{
+"n": "Midnight Cravings",
+"t": "Restaurant or café",
+"a": "20 Oldfield Road, Birmingham",
+"pc": "B12 8TY",
+"mk": "Birmingham",
+"d": "",
+"f": "2025560",
+"dm": false,
+"ar": ""
+},
+{
+"n": "SULI CAFE LTD",
+"t": "Restaurant or café",
+"a": "345  Soho Road, Birmingham",
+"pc": "B21 9SE",
+"mk": "Birmingham",
+"d": "",
+"f": "2025557",
+"dm": false,
+"ar": ""
+},
+{
+"n": "DAILY%",
+"t": "Restaurant or café",
+"a": "43 Birchfield Road, Birmingham",
+"pc": "B19 1SU",
+"mk": "Birmingham",
+"d": "",
+"f": "2025553",
+"dm": false,
+"ar": ""
+},
+{
+"n": "Cafe midlands",
+"t": "Restaurant or café",
+"a": "The Gatehouse Kiosk The Wharf, 16 Bridge Street, Birmingham",
+"pc": "B1 2JS",
+"mk": "Birmingham",
+"d": "",
+"f": "2025548",
+"dm": false,
+"ar": ""
+},
+{
+"n": "Strami and Steak",
+"t": "Restaurant or café",
+"a": "1-3 Shaws Passage, Birmingham",
+"pc": "B5 5JG",
+"mk": "Birmingham",
+"d": "",
+"f": "2025547",
+"dm": false,
+"ar": ""
+},
+{
+"n": "MUTONG SISTER",
+"t": "Restaurant or café",
+"a": "Unit 2 First Floor Han Dynasty Court, 143 Bromsgrove Street, Birmingham",
+"pc": "B5 6RG",
+"mk": "Birmingham",
+"d": "",
+"f": "2025543",
+"dm": false,
+"ar": ""
+},
+{
+"n": "THE PRODUCT OF ANDHRA",
+"t": "Restaurant or café",
+"a": "Unit 12A Broadway Plaza, 220 Ladywood Middleway, Birmingham",
+"pc": "B16 8LP",
+"mk": "Birmingham",
+"d": "",
+"f": "2025541",
+"dm": false,
+"ar": ""
+},
+{
+"n": "BIA POKE/BIA POKE BOWL",
+"t": "Restaurant or café",
+"a": "1849 Pershore Road, Bournville, Birmingham",
+"pc": "B30 3DJ",
+"mk": "Birmingham",
+"d": "",
+"f": "2025540",
+"dm": false,
+"ar": ""
+},
+{
+"n": "Twist and Bake",
+"t": "Restaurant or café",
+"a": "642A   Bristol Road, Selly Oak, Birmingham",
+"pc": "B29 6BJ",
+"mk": "Birmingham",
+"d": "",
+"f": "2025539",
+"dm": false,
+"ar": ""
+},
+{
+"n": "The Artisan Delicatessen",
+"t": "Restaurant or café",
+"a": "1082-1084  Stratford Road, Hall Green, Birmingham",
+"pc": "B28 8AD",
+"mk": "Birmingham",
+"d": "",
+"f": "2025538",
+"dm": false,
+"ar": ""
+},
+{
+"n": "FLEXIJUICE LIMITED",
+"t": "Restaurant or café",
+"a": "Oliver Street, Birmingham",
+"pc": "B7 4NX",
+"mk": "Birmingham",
+"d": "",
+"f": "2025537",
+"dm": false,
+"ar": ""
+},
+{
+"n": "HOUSEHOLD COFFEE",
+"t": "Restaurant or café",
+"a": "29  Albion Street, Birmingham",
+"pc": "B1 3ED",
+"mk": "Birmingham",
+"d": "",
+"f": "2025536",
+"dm": false,
+"ar": ""
+},
+{
+"n": "A Touch of Zim",
+"t": "Restaurant or café",
+"a": "835-839 Bristol Road South, Weoley, Birmingham",
+"pc": "B31 2PA",
+"mk": "Birmingham",
+"d": "",
+"f": "2025535",
+"dm": false,
+"ar": ""
+},
+{
+"n": "Atlas Fish Bar",
+"t": "Restaurant or café",
+"a": "2146A Coventry Road, Sheldon, Birmingham",
+"pc": "B26 3JB",
+"mk": "Birmingham",
+"d": "",
+"f": "2025533",
+"dm": false,
+"ar": ""
+},
+{
+"n": "Juice House HG Ltd - R/O",
+"t": "Restaurant or café",
+"a": "417A Birmingham Road, Sutton New Hall, Birmingham, Birmingham",
+"pc": "B72 1AU",
+"mk": "Birmingham",
+"d": "",
+"f": "2025523",
+"dm": false,
+"ar": ""
+},
+{
+"n": "Mon Korea",
+"t": "Restaurant or café",
+"a": "2 Heathfield Road, Moseley And Kings Heath, Birmingham",
+"pc": "B14 7DB",
+"mk": "Birmingham",
+"d": "",
+"f": "2025522",
+"dm": false,
+"ar": ""
+},
+{
+"n": "YOKI Korean Soul food Birmingham",
+"t": "Restaurant or café",
+"a": "Unit 4 Part Ground Floor, 1 Colmore Square, Birmingham",
+"pc": "B4 6AJ",
+"mk": "Birmingham",
+"d": "",
+"f": "2025520",
+"dm": false,
+"ar": ""
+},
+{
+"n": "Restaurant 800",
+"t": "Restaurant or café",
+"a": "Unit A, 800 Bristol Road, Bournville, Birmingham",
+"pc": "B29 6NZ",
+"mk": "Birmingham",
+"d": "",
+"f": "2025518",
+"dm": false,
+"ar": ""
+},
+{
+"n": "Poke Shack",
+"t": "Restaurant or café",
+"a": "34    Stephenson Street, Birmingham",
+"pc": "B2 4BH",
+"mk": "Birmingham",
+"d": "",
+"f": "2025516",
+"dm": false,
+"ar": ""
+},
+{
+"n": "Lounge ®",
+"t": "Restaurant or café",
+"a": "6-8 Alcester Road South, Brandwood, Birmingham",
+"pc": "B14 7PU",
+"mk": "Birmingham",
+"d": "",
+"f": "2025514",
+"dm": false,
+"ar": ""
+},
+{
+"n": "Ar Arabi Grill House",
+"t": "Restaurant or café",
+"a": "30 Martineau Place, Birmingham",
+"pc": "B2 4UH",
+"mk": "Birmingham",
+"d": "",
+"f": "2025509",
+"dm": false,
+"ar": ""
+},
+{
+"n": "Avery Good Burger",
+"t": "Restaurant or café",
+"a": "19-23 Pitsford Street, Ladywood, Birmingham",
+"pc": "B18 6LJ",
+"mk": "Birmingham",
+"d": "",
+"f": "2025507",
+"dm": false,
+"ar": ""
+},
+{
+"n": "Cake 4 Ever",
+"t": "Restaurant or café",
+"a": "National Tyre Service Ltd, 212-213 New John Street West, Birmingham",
+"pc": "B19 3UD",
+"mk": "Birmingham",
+"d": "",
+"f": "2025506",
+"dm": false,
+"ar": ""
+},
+{
+"n": "ALS BUBBLE TEA",
+"t": "Restaurant or café",
+"a": "Shop 3 Indoor Market, Pershore Street, Birmingham",
+"pc": "B5 4RW",
+"mk": "Birmingham",
+"d": "",
+"f": "2025501",
+"dm": false,
+"ar": ""
+},
+{
+"n": "Tzitzikas",
+"t": "Restaurant or café",
+"a": "Magnet Centre, Park Approach, Birmingham",
+"pc": "B23 7SJ",
+"mk": "Birmingham",
+"d": "",
+"f": "2025499",
+"dm": false,
+"ar": ""
+},
+{
+"n": "Fat Belly",
+"t": "Restaurant or café",
+"a": "14-15 Allison Street, Birmingham",
+"pc": "B5 5TH",
+"mk": "Birmingham",
+"d": "",
+"f": "2025497",
+"dm": false,
+"ar": ""
+},
+{
+"n": "Slam Burger Alum Rock",
+"t": "Restaurant or café",
+"a": "824-832 Alum Rock Road, Birmingham",
+"pc": "B8 2TX",
+"mk": "Birmingham",
+"d": "",
+"f": "2025493",
+"dm": false,
+"ar": ""
+},
+{
+"n": "Mcdwyers",
+"t": "Pub or bar",
+"a": "Mcdwyers, 79 Warwick Road, Springfield, Birmingham",
+"pc": "B11 4RD",
+"mk": "Birmingham",
+"d": "",
+"f": "2025490",
+"dm": false,
+"ar": ""
+},
+{
+"n": "Lux Bites",
+"t": "Restaurant or café",
+"a": "319 Witton Road, Aston, Birmingham",
+"pc": "B6 6NS",
+"mk": "Birmingham",
+"d": "",
+"f": "2025484",
+"dm": false,
+"ar": ""
+},
+{
+"n": "Parwan restaurant / Kabli House",
+"t": "Restaurant or café",
+"a": "720G Stratford Road, Springfield, Birmingham",
+"pc": "B11 4AT",
+"mk": "Birmingham",
+"d": "",
+"f": "2025482",
+"dm": false,
+"ar": ""
+},
+{
+"n": "MY CODFATHER",
+"t": "Restaurant or café",
+"a": "110 Cockshut Hill, Birmingham",
+"pc": "B26 2HU",
+"mk": "Birmingham",
+"d": "",
+"f": "2025481",
+"dm": false,
+"ar": ""
+},
+{
+"n": "The Matcha Kyoto (Birmingham)",
+"t": "Restaurant or café",
+"a": "Selfridges, Upper Mall East Bullring, Birmingham",
+"pc": "B5 4BP",
+"mk": "Birmingham",
+"d": "",
+"f": "2025476",
+"dm": false,
+"ar": ""
+},
+{
+"n": "Safora flowers",
+"t": "Restaurant or café",
+"a": "24 Handsworth New Road, Birmingham",
+"pc": "B18 4PT",
+"mk": "Birmingham",
+"d": "",
+"f": "2025475",
+"dm": false,
+"ar": ""
+},
+{
+"n": "Spoilers",
+"t": "Pub or bar",
+"a": "81 Digbeth, Birmingham",
+"pc": "B5 6DY",
+"mk": "Birmingham",
+"d": "",
+"f": "2025460",
 "dm": false,
 "ar": ""
 },
@@ -21375,17 +21143,6 @@
 "ar": ""
 },
 {
-"n": "MIDDLE OASIS",
-"t": "Restaurant or café",
-"a": "60  High Street, Moseley And Kings Heath, Birmingham",
-"pc": "B14 7JZ",
-"mk": "Birmingham",
-"d": "",
-"f": "2018559",
-"dm": false,
-"ar": ""
-},
-{
 "n": "Costa Coffee Ltd",
 "t": "Restaurant or café",
 "a": "Unit 2, Birmingham New Street Railway Station, Smallbrook Queensway, Birmingham",
@@ -21437,17 +21194,6 @@
 "mk": "Birmingham",
 "d": "",
 "f": "2018551",
-"dm": false,
-"ar": ""
-},
-{
-"n": "Welcome Change Community Kitchen",
-"t": "Restaurant or café",
-"a": "Welcome Change Community Centre, Ownall Road, Birmingham",
-"pc": "B34 7AJ",
-"mk": "Birmingham",
-"d": "",
-"f": "2018550",
 "dm": false,
 "ar": ""
 },
@@ -21540,17 +21286,6 @@
 "ar": ""
 },
 {
-"n": "The Play Station",
-"t": "Restaurant or café",
-"a": "Unit H, Adderley Road, Saltley, Birmingham",
-"pc": "B8 1ED",
-"mk": "Birmingham",
-"d": "",
-"f": "2011623",
-"dm": false,
-"ar": ""
-},
-{
 "n": "Harborne Stores",
 "t": "Pub or bar",
 "a": "109-111 High Street, Harborne, Birmingham",
@@ -21602,17 +21337,6 @@
 "mk": "Birmingham",
 "d": "",
 "f": "2011612",
-"dm": false,
-"ar": ""
-},
-{
-"n": "Black Sheep Coffee",
-"t": "Restaurant or café",
-"a": "Unit 10A, New Street, Ladywood, Birmingham",
-"pc": "B2 4RQ",
-"mk": "Birmingham",
-"d": "",
-"f": "2011611",
 "dm": false,
 "ar": ""
 },
@@ -21778,17 +21502,6 @@
 "mk": "Birmingham",
 "d": "",
 "f": "2011576",
-"dm": false,
-"ar": ""
-},
-{
-"n": "Habesha corner cafe",
-"t": "Restaurant or café",
-"a": "86 Hospital Street, Aston, Birmingham",
-"pc": "B19 3QS",
-"mk": "Birmingham",
-"d": "",
-"f": "2011572",
 "dm": false,
 "ar": ""
 },
@@ -22090,17 +21803,6 @@
 "ar": ""
 },
 {
-"n": "Liangji Wraps",
-"t": "Restaurant or café",
-"a": "510 Bristol Road, Selly Oak, Birmingham",
-"pc": "B29 6BD",
-"mk": "Birmingham",
-"d": "",
-"f": "2011474",
-"dm": false,
-"ar": ""
-},
-{
 "n": "Sweet House & Arabic Food",
 "t": "Restaurant or café",
 "a": "468 Coventry Road, Nechells, Birmingham",
@@ -22108,17 +21810,6 @@
 "mk": "Birmingham",
 "d": "",
 "f": "2011473",
-"dm": false,
-"ar": ""
-},
-{
-"n": "Thai Express",
-"t": "Restaurant or café",
-"a": "Unit 36 Grand Central (Inside Food Court), 50 Stephenson Street, Birmingham",
-"pc": "B2 4AH",
-"mk": "Birmingham",
-"d": "",
-"f": "2011472",
 "dm": false,
 "ar": ""
 },
@@ -22152,17 +21843,6 @@
 "mk": "Birmingham",
 "d": "",
 "f": "2011463",
-"dm": false,
-"ar": ""
-},
-{
-"n": "Burger King",
-"t": "Restaurant or café",
-"a": "W M Morrisons, Bristol Road South, Longbridge, Birmingham",
-"pc": "B45 9NY",
-"mk": "Birmingham",
-"d": "",
-"f": "2011459",
 "dm": false,
 "ar": ""
 },
@@ -22207,17 +21887,6 @@
 "mk": "Birmingham",
 "d": "",
 "f": "2011424",
-"dm": false,
-"ar": ""
-},
-{
-"n": "BUN & SLICE LIMITED",
-"t": "Restaurant or café",
-"a": "222  St Vincent Street West, Birmingham",
-"pc": "B16 8RP",
-"mk": "Birmingham",
-"d": "",
-"f": "2011422",
 "dm": false,
 "ar": ""
 },
@@ -22288,17 +21957,6 @@
 "ar": ""
 },
 {
-"n": "TAMU",
-"t": "Restaurant or café",
-"a": "23A St Marys Row, Birmingham",
-"pc": "B13 8HW",
-"mk": "Birmingham",
-"d": "",
-"f": "2011400",
-"dm": false,
-"ar": ""
-},
-{
 "n": "Chaiwale",
 "t": "Restaurant or café",
 "a": "561  Coventry Road, South Yardley, Birmingham",
@@ -22306,17 +21964,6 @@
 "mk": "Birmingham",
 "d": "",
 "f": "2011391",
-"dm": false,
-"ar": ""
-},
-{
-"n": "Papa Johns Pizza",
-"t": "Restaurant or café",
-"a": "860 Bristol Road, Selly Oak, Birmingham",
-"pc": "B29 6HW",
-"mk": "Birmingham",
-"d": "",
-"f": "2011389",
 "dm": false,
 "ar": ""
 },
@@ -22343,28 +21990,6 @@
 "ar": ""
 },
 {
-"n": "DAUN",
-"t": "Restaurant or café",
-"a": "1357  Stratford Road, Hall Green, Birmingham",
-"pc": "B28 9HW",
-"mk": "Birmingham",
-"d": "",
-"f": "2011368",
-"dm": false,
-"ar": ""
-},
-{
-"n": "Canalside Cafe Ltd",
-"t": "Pub or bar",
-"a": "35 Worcester Bar, Gas Street, Birmingham",
-"pc": "B1 2JU",
-"mk": "Birmingham",
-"d": "",
-"f": "2011367",
-"dm": false,
-"ar": ""
-},
-{
 "n": "Drip chicken station / Chiczees",
 "t": "Restaurant or café",
 "a": "720G Formans Road, Birmingham",
@@ -22372,28 +21997,6 @@
 "mk": "Birmingham",
 "d": "",
 "f": "2011364",
-"dm": false,
-"ar": ""
-},
-{
-"n": "Vali kitchen",
-"t": "Restaurant or café",
-"a": "1193-1195 Pershore Road, Selly Oak, Birmingham",
-"pc": "B30 2YT",
-"mk": "Birmingham",
-"d": "",
-"f": "2011358",
-"dm": false,
-"ar": ""
-},
-{
-"n": "á table",
-"t": "Pub or bar",
-"a": "1425 Pershore Road, Bournville, Birmingham",
-"pc": "B30 2JL",
-"mk": "Birmingham",
-"d": "",
-"f": "2011355",
 "dm": false,
 "ar": ""
 },
@@ -22574,17 +22177,6 @@
 "ar": ""
 },
 {
-"n": "Flat Iron",
-"t": "Restaurant or café",
-"a": "41-42 Temple Street, Birmingham",
-"pc": "B2 5DP",
-"mk": "Birmingham",
-"d": "",
-"f": "2011323",
-"dm": false,
-"ar": ""
-},
-{
 "n": "karwan sheeryakh ltd",
 "t": "Restaurant or café",
 "a": "759-761 Alum Rock Road, Birmingham",
@@ -22603,28 +22195,6 @@
 "mk": "Birmingham",
 "d": "",
 "f": "2006008",
-"dm": false,
-"ar": ""
-},
-{
-"n": "FLAVOUR BOX",
-"t": "Restaurant or café",
-"a": "112 Boldmere Road, Birmingham",
-"pc": "B73 5UB",
-"mk": "Birmingham",
-"d": "",
-"f": "2006007",
-"dm": false,
-"ar": ""
-},
-{
-"n": "Perizinos",
-"t": "Restaurant or café",
-"a": "30 Chipperfield Road, Birmingham",
-"pc": "B36 8BL",
-"mk": "Birmingham",
-"d": "",
-"f": "2006004",
 "dm": false,
 "ar": ""
 },
@@ -22651,17 +22221,6 @@
 "ar": ""
 },
 {
-"n": "Roscoe's",
-"t": "Restaurant or café",
-"a": "615 Bordesley Green, Bordesley Green, Birmingham",
-"pc": "B9 5XZ",
-"mk": "Birmingham",
-"d": "",
-"f": "2005994",
-"dm": false,
-"ar": ""
-},
-{
 "n": "KAI",
 "t": "Restaurant or café",
 "a": "3 Great Hampton Street, Birmingham",
@@ -22680,17 +22239,6 @@
 "mk": "Birmingham",
 "d": "",
 "f": "2005990",
-"dm": false,
-"ar": ""
-},
-{
-"n": "THE KRAVE HUT",
-"t": "Restaurant or café",
-"a": "433 Bordesley Green, Bordesley Green, Birmingham",
-"pc": "B9 5RA",
-"mk": "Birmingham",
-"d": "",
-"f": "2005989",
 "dm": false,
 "ar": ""
 },
@@ -22750,17 +22298,6 @@
 "ar": ""
 },
 {
-"n": "HOJRA RESTAURANT",
-"t": "Restaurant or café",
-"a": "2 Robin Hood Lane, Birmingham",
-"pc": "B28 0LN",
-"mk": "Birmingham",
-"d": "",
-"f": "2005981",
-"dm": false,
-"ar": ""
-},
-{
 "n": "Costa Coffee",
 "t": "Restaurant or café",
 "a": "237 Holyhead Road, Birmingham",
@@ -22801,17 +22338,6 @@
 "mk": "Birmingham",
 "d": "",
 "f": "2005977",
-"dm": false,
-"ar": ""
-},
-{
-"n": "Teluna",
-"t": "Restaurant or café",
-"a": "267-269  Lichfield Road, Nechells, Birmingham",
-"pc": "B6 7QP",
-"mk": "Birmingham",
-"d": "",
-"f": "2005972",
 "dm": false,
 "ar": ""
 },
@@ -22915,17 +22441,6 @@
 "ar": ""
 },
 {
-"n": "peri and co",
-"t": "Restaurant or café",
-"a": "49 Yardley Green Road, Bordesley Green, Birmingham",
-"pc": "B9 5PU",
-"mk": "Birmingham",
-"d": "",
-"f": "2005927",
-"dm": false,
-"ar": ""
-},
-{
 "n": "Tranquil 1992 Coffee House",
 "t": "Restaurant or café",
 "a": "Unit 10 Caxton Gate, Cannon Street, Birmingham",
@@ -22944,17 +22459,6 @@
 "mk": "Birmingham",
 "d": "",
 "f": "2005923",
-"dm": false,
-"ar": ""
-},
-{
-"n": "Maya Coffee & Co.",
-"t": "Restaurant or café",
-"a": "290 Rookery Road, Handsworth Wood, Birmingham",
-"pc": "B21 9QG",
-"mk": "Birmingham",
-"d": "",
-"f": "2005921",
 "dm": false,
 "ar": ""
 },
@@ -22981,17 +22485,6 @@
 "ar": ""
 },
 {
-"n": "Halawaat events Ltd",
-"t": "Restaurant or café",
-"a": "Selfridges, Upper Mall East Bullring, Birmingham",
-"pc": "B5 4BP",
-"mk": "Birmingham",
-"d": "",
-"f": "2005891",
-"dm": false,
-"ar": ""
-},
-{
 "n": "Karak Chaii",
 "t": "Restaurant or café",
 "a": "1551 Pershore Road, Bournville, Birmingham",
@@ -23014,17 +22507,6 @@
 "ar": ""
 },
 {
-"n": "Crab daddy",
-"t": "Restaurant or café",
-"a": "260 Windsor Street, Birmingham",
-"pc": "B7 4DX",
-"mk": "Birmingham",
-"d": "",
-"f": "2005881",
-"dm": false,
-"ar": ""
-},
-{
 "n": "Cafe Arlo",
 "t": "Restaurant or café",
 "a": "Harcourt House, Harrison Road, Sutton Four Oaks, Birmingham",
@@ -23036,17 +22518,6 @@
 "ar": ""
 },
 {
-"n": "ARDEN CRAVE CORNER LTD",
-"t": "Restaurant or café",
-"a": "93 Arden Road, Washwood Heath, Birmingham",
-"pc": "B8 1DE",
-"mk": "Birmingham",
-"d": "",
-"f": "2005876",
-"dm": false,
-"ar": ""
-},
-{
 "n": "Shawarmos",
 "t": "Restaurant or café",
 "a": "551 Coventry Road, South Yardley, Birmingham",
@@ -23054,17 +22525,6 @@
 "mk": "Birmingham",
 "d": "",
 "f": "2005867",
-"dm": false,
-"ar": ""
-},
-{
-"n": "Ju Ju's Cafe",
-"t": "Restaurant or café",
-"a": "Watermarque, 100 Browning Street, Birmingham",
-"pc": "B16 8GY",
-"mk": "Birmingham",
-"d": "",
-"f": "2005863",
 "dm": false,
 "ar": ""
 },
@@ -23212,50 +22672,6 @@
 "ar": ""
 },
 {
-"n": "Hive in The Park Cafe",
-"t": "Restaurant or café",
-"a": "Cafe Rookery House, 4 Wilberforce Way, Birmingham",
-"pc": "B24 9AT",
-"mk": "Birmingham",
-"d": "",
-"f": "2005802",
-"dm": false,
-"ar": ""
-},
-{
-"n": "Pure Punjabi Kitchen",
-"t": "Restaurant or café",
-"a": "110 Grove Lane, Lozells And East Handsworth, Birmingham",
-"pc": "B21 9HA",
-"mk": "Birmingham",
-"d": "",
-"f": "2005801",
-"dm": false,
-"ar": ""
-},
-{
-"n": "Yasar Restaurant Ltd",
-"t": "Restaurant or café",
-"a": "381 Dudley Road, Birmingham",
-"pc": "B18 4HB",
-"mk": "Birmingham",
-"d": "",
-"f": "2005800",
-"dm": false,
-"ar": ""
-},
-{
-"n": "Wingstop",
-"t": "Restaurant or café",
-"a": "Unit 14b, Star City, Watson Road, Birmingham",
-"pc": "B7 5SA",
-"mk": "Birmingham",
-"d": "",
-"f": "2005792",
-"dm": false,
-"ar": ""
-},
-{
 "n": "Poms sutton coldfield",
 "t": "Restaurant or café",
 "a": "114 Gracechurch Shopping Centre, Parade, Sutton Trinity, Birmingham",
@@ -23263,17 +22679,6 @@
 "mk": "Birmingham",
 "d": "",
 "f": "2005789",
-"dm": false,
-"ar": ""
-},
-{
-"n": "Kulture",
-"t": "Restaurant or café",
-"a": "10 Buckingham Street, Birmingham",
-"pc": "B19 3HT",
-"mk": "Birmingham",
-"d": "",
-"f": "2005783",
 "dm": false,
 "ar": ""
 },
@@ -23333,17 +22738,6 @@
 "ar": ""
 },
 {
-"n": "Chopstix Noodle Bar",
-"t": "Restaurant or café",
-"a": "Unit 91 One Stop Shopping Centre, 2 Walsall Road, Perry Barr, Birmingham",
-"pc": "B42 1AA",
-"mk": "Birmingham",
-"d": "",
-"f": "1993760",
-"dm": false,
-"ar": ""
-},
-{
 "n": "Biryani station",
 "t": "Restaurant or café",
 "a": "1070 Stratford Road, Hall Green, Birmingham",
@@ -23377,28 +22771,6 @@
 "ar": ""
 },
 {
-"n": "Joe & The Juice",
-"t": "Restaurant or café",
-"a": "26-28  Colmore Row, Birmingham",
-"pc": "B3 2QD",
-"mk": "Birmingham",
-"d": "",
-"f": "1993748",
-"dm": false,
-"ar": ""
-},
-{
-"n": "The Best Shawarma",
-"t": "Restaurant or café",
-"a": "626  Bristol Road, Selly Oak, Birmingham",
-"pc": "B29 6BQ",
-"mk": "Birmingham",
-"d": "",
-"f": "1993746",
-"dm": false,
-"ar": ""
-},
-{
 "n": "Indico",
 "t": "Restaurant or café",
 "a": "113-115  Wharfside Street, Birmingham",
@@ -23417,17 +22789,6 @@
 "mk": "Birmingham",
 "d": "",
 "f": "1993713",
-"dm": false,
-"ar": ""
-},
-{
-"n": "Kingston Nights Limited",
-"t": "Restaurant or café",
-"a": "4 Great Western Close, Birmingham",
-"pc": "B18 4QG",
-"mk": "Birmingham",
-"d": "",
-"f": "1993708",
 "dm": false,
 "ar": ""
 },
@@ -23505,17 +22866,6 @@
 "mk": "Birmingham",
 "d": "",
 "f": "1993653",
-"dm": false,
-"ar": ""
-},
-{
-"n": "Mi Amor Birmingham Desserts Ltd",
-"t": "Restaurant or café",
-"a": "392  Walsall Road, Perry Barr, Birmingham",
-"pc": "B42 2LX",
-"mk": "Birmingham",
-"d": "",
-"f": "1993647",
 "dm": false,
 "ar": ""
 },
@@ -23626,281 +22976,6 @@
 "mk": "Birmingham",
 "d": "",
 "f": "1988570",
-"dm": false,
-"ar": ""
-},
-{
-"n": "Riverine Rabbit",
-"t": "Restaurant or café",
-"a": "1464  Pershore Road, Bournville, Birmingham",
-"pc": "B30 2NT",
-"mk": "Birmingham",
-"d": "",
-"f": "1988569",
-"dm": false,
-"ar": ""
-},
-{
-"n": "Istanbul turkish restaurant",
-"t": "Restaurant or café",
-"a": "2220 Coventry Road, Sheldon, Birmingham",
-"pc": "B26 3JH",
-"mk": "Birmingham",
-"d": "",
-"f": "1988565",
-"dm": false,
-"ar": ""
-},
-{
-"n": "motoo's",
-"t": "Restaurant or café",
-"a": "415 Golden Hillock Road, Birmingham",
-"pc": "B11 2QL",
-"mk": "Birmingham",
-"d": "",
-"f": "1988529",
-"dm": false,
-"ar": ""
-},
-{
-"n": "Mimi AFROBITES kitchen",
-"t": "Restaurant or café",
-"a": "189 Gravelly Lane, Erdington, Birmingham",
-"pc": "B23 5SG",
-"mk": "Birmingham",
-"d": "",
-"f": "1988524",
-"dm": false,
-"ar": ""
-},
-{
-"n": "Taste of Brum",
-"t": "Restaurant or café",
-"a": "5 York Road, Erdington, Birmingham",
-"pc": "B23 6TE",
-"mk": "Birmingham",
-"d": "",
-"f": "1988517",
-"dm": false,
-"ar": ""
-},
-{
-"n": "Pepper Chef",
-"t": "Restaurant or café",
-"a": "61-63 Hurst Street, Birmingham",
-"pc": "B5 4TE",
-"mk": "Birmingham",
-"d": "",
-"f": "1988516",
-"dm": false,
-"ar": ""
-},
-{
-"n": "Ocean Pan",
-"t": "Restaurant or café",
-"a": "1 Bath Passage, Birmingham",
-"pc": "B5 4SZ",
-"mk": "Birmingham",
-"d": "",
-"f": "1988498",
-"dm": false,
-"ar": ""
-},
-{
-"n": "Balkan Sister",
-"t": "Restaurant or café",
-"a": "143 Bromsgrove Street, Birmingham",
-"pc": "B5 6RG",
-"mk": "Birmingham",
-"d": "",
-"f": "1988494",
-"dm": false,
-"ar": ""
-},
-{
-"n": "Baresca",
-"t": "Restaurant or café",
-"a": "2  Mere Green Road, Birmingham",
-"pc": "B75 5BP",
-"mk": "Birmingham",
-"d": "",
-"f": "1988485",
-"dm": false,
-"ar": ""
-},
-{
-"n": "Avenue Food",
-"t": "Pub or bar",
-"a": "Avenue Club And Lodge, Weoley Avenue, Birmingham",
-"pc": "B29 6PS",
-"mk": "Birmingham",
-"d": "",
-"f": "1988484",
-"dm": false,
-"ar": ""
-},
-{
-"n": "LILY'S SZECHUAN RESTAURANT",
-"t": "Restaurant or café",
-"a": "28  Horse Fair, Birmingham",
-"pc": "B1 1DD",
-"mk": "Birmingham",
-"d": "",
-"f": "1988475",
-"dm": false,
-"ar": ""
-},
-{
-"n": "Phoenix Live Music Restaurant & Bar",
-"t": "Restaurant or café",
-"a": "2A Masshouse Plaza, Birmingham",
-"pc": "B5 5JE",
-"mk": "Birmingham",
-"d": "",
-"f": "1988462",
-"dm": false,
-"ar": ""
-},
-{
-"n": "XIONGQI",
-"t": "Restaurant or café",
-"a": "Unit 9 Latitude, 155 Bromsgrove Street, Birmingham",
-"pc": "B5 6AE",
-"mk": "Birmingham",
-"d": "",
-"f": "1988460",
-"dm": false,
-"ar": ""
-},
-{
-"n": "Kibou Birmingham",
-"t": "Restaurant or café",
-"a": "61-63 Temple Row, Birmingham",
-"pc": "B2 5LS",
-"mk": "Birmingham",
-"d": "",
-"f": "1988451",
-"dm": false,
-"ar": ""
-},
-{
-"n": "Rasta Caribbean Kitchen",
-"t": "Restaurant or café",
-"a": "289, Icknield Port Road, Birmingham",
-"pc": "B16 0AG",
-"mk": "Birmingham",
-"d": "",
-"f": "1988407",
-"dm": false,
-"ar": ""
-},
-{
-"n": "Crave Central",
-"t": "Restaurant or café",
-"a": "2 Pritchett Street, Birmingham",
-"pc": "B6 4EH",
-"mk": "Birmingham",
-"d": "",
-"f": "1988399",
-"dm": false,
-"ar": ""
-},
-{
-"n": "Cajun Soul",
-"t": "Restaurant or café",
-"a": "The Victoria, 48 John Bright Street, Birmingham",
-"pc": "B1 1BN",
-"mk": "Birmingham",
-"d": "",
-"f": "1982642",
-"dm": false,
-"ar": ""
-},
-{
-"n": "Hajees - Pizza",
-"t": "Restaurant or café",
-"a": "1174A Coventry Road, Birmingham",
-"pc": "B25 8DA",
-"mk": "Birmingham",
-"d": "",
-"f": "1982634",
-"dm": false,
-"ar": ""
-},
-{
-"n": "042 Bar and Restaurant",
-"t": "Restaurant or café",
-"a": "129 Soho Hill, Birmingham",
-"pc": "B19 1AT",
-"mk": "Birmingham",
-"d": "",
-"f": "1982628",
-"dm": false,
-"ar": ""
-},
-{
-"n": "Masovia Craft Bakery",
-"t": "Restaurant or café",
-"a": "217  High Street, Erdington, Birmingham",
-"pc": "B23 6SS",
-"mk": "Birmingham",
-"d": "",
-"f": "1982623",
-"dm": false,
-"ar": ""
-},
-{
-"n": "SUTTON RASOI",
-"t": "Restaurant or café",
-"a": "454 Chester Road North, Birmingham",
-"pc": "B73 6RG",
-"mk": "Birmingham",
-"d": "",
-"f": "1982571",
-"dm": false,
-"ar": ""
-},
-{
-"n": "Baseline Burgers Birmingham ltd",
-"t": "Restaurant or café",
-"a": "Baseline Burgers, 68-70 Heath Mill Lane, Birmingham",
-"pc": "B9 4AR",
-"mk": "Birmingham",
-"d": "",
-"f": "1982545",
-"dm": false,
-"ar": ""
-},
-{
-"n": "Crispy Chicken",
-"t": "Restaurant or café",
-"a": "174 Slade Road, Stockland Green, Birmingham",
-"pc": "B23 7PX",
-"mk": "Birmingham",
-"d": "",
-"f": "1982543",
-"dm": false,
-"ar": ""
-},
-{
-"n": "The anvil Inn",
-"t": "Pub or bar",
-"a": "Anvil Inn, Reddicap Heath Road, Birmingham, Birmingham",
-"pc": "B75 7ET",
-"mk": "Birmingham",
-"d": "",
-"f": "1982522",
-"dm": false,
-"ar": ""
-},
-{
-"n": "Cafe raznur",
-"t": "Restaurant or café",
-"a": "553 Coventry Road, South Yardley, Birmingham",
-"pc": "B10 0LP",
-"mk": "Birmingham",
-"d": "",
-"f": "1982511",
 "dm": false,
 "ar": ""
 },
@@ -24158,17 +23233,6 @@
 "ar": ""
 },
 {
-"n": "Alchymis",
-"t": "Restaurant or café",
-"a": "3 - 7 Preston Circus, Brighton",
-"pc": "BN1 4JQ",
-"mk": "Brighton",
-"d": "",
-"f": "2006701",
-"dm": false,
-"ar": ""
-},
-{
 "n": "The Little Warung",
 "t": "Restaurant or café",
 "a": "St Mary Magdalene Church, 55 Upper North Street, Brighton",
@@ -24242,17 +23306,6 @@
 "mk": "Brighton",
 "d": "",
 "f": "1976633",
-"dm": false,
-"ar": ""
-},
-{
-"n": "Sushi Handrollm (Brighton)",
-"t": "Restaurant or café",
-"a": "28 New Road, Brighton",
-"pc": "BN1 1UG",
-"mk": "Brighton",
-"d": "",
-"f": "1976632",
 "dm": false,
 "ar": ""
 },
@@ -25045,17 +24098,6 @@
 "mk": "Bristol",
 "d": "",
 "f": "1985607",
-"dm": false,
-"ar": ""
-},
-{
-"n": "Kiko’s  / SunRa",
-"t": "Restaurant or café",
-"a": "1a Nelson Parade, Bedminster, Bristol",
-"pc": "BS3 4JA",
-"mk": "Bristol",
-"d": "",
-"f": "1985605",
 "dm": false,
 "ar": ""
 },
@@ -25984,17 +25026,6 @@
 "ar": ""
 },
 {
-"n": "One day",
-"t": "Restaurant or café",
-"a": "91A Cherry Hinton Road, Cambridge, Cambridgeshire",
-"pc": "CB1 7BS",
-"mk": "Cambridge",
-"d": "",
-"f": "1974243",
-"dm": false,
-"ar": ""
-},
-{
 "n": "Cambridge Seafood Kitchen",
 "t": "Restaurant or café",
 "a": "1A Devonshire Road, Cambridge, Cambridgeshire",
@@ -26046,6 +25077,39 @@
 "mk": "Cambridge",
 "d": "",
 "f": "1473318",
+"dm": false,
+"ar": ""
+},
+{
+"n": "Merigo Piri Piri - Cardiff Central",
+"t": "Restaurant or café",
+"a": "124 City Road, Roath, Cardiff",
+"pc": "CF24 3DQ",
+"mk": "Cardiff",
+"d": "",
+"f": "2024083",
+"dm": false,
+"ar": ""
+},
+{
+"n": "Fang’s Bakery Cafe",
+"t": "Restaurant or café",
+"a": "100 St Mary Street, Cathays, Cardiff",
+"pc": "CF10 1DX",
+"mk": "Cardiff",
+"d": "",
+"f": "2024080",
+"dm": false,
+"ar": ""
+},
+{
+"n": "Escape Hunt",
+"t": "Pub or bar",
+"a": "9 St David's Dewi Sant Bridge Street Arcade, Cathays, Cardiff",
+"pc": "CF10 2EF",
+"mk": "Cardiff",
+"d": "",
+"f": "2024077",
 "dm": false,
 "ar": ""
 },
@@ -26391,17 +25455,6 @@
 "ar": ""
 },
 {
-"n": "Vulchi Limited T/A Subway The Pod",
-"t": "Restaurant or café",
-"a": "Subway Capital Retail Park Leckwith Road, Canton, Cardiff",
-"pc": "CF11 8EG",
-"mk": "Cardiff",
-"d": "",
-"f": "2000346",
-"dm": false,
-"ar": ""
-},
-{
 "n": "Da Perfetto",
 "t": "Restaurant or café",
 "a": "Unit 4 The Old Brewery Quarter St Mary Street, Cathays, Cardiff",
@@ -26743,17 +25796,6 @@
 "ar": ""
 },
 {
-"n": "Gather & Gather @ LBG John Street",
-"t": "Restaurant or café",
-"a": "No1 John Street John Street, Butetown, Cardiff",
-"pc": "CF10 5PE",
-"mk": "Cardiff",
-"d": "",
-"f": "1976694",
-"dm": false,
-"ar": ""
-},
-{
 "n": "RBC RAILWAY LTD",
 "t": "Pub or bar",
 "a": "The Railway Hotel 132 Station Road, Llandaff North, Cardiff",
@@ -26893,17 +25935,6 @@
 "mk": "Cardiff",
 "d": "",
 "f": "1964689",
-"dm": false,
-"ar": ""
-},
-{
-"n": "Lew's @ Powerhouse",
-"t": "Restaurant or café",
-"a": "Llanedeyrn Hub At The Powerhouse Round Wood, Llanedeyrn, Cardiff",
-"pc": "CF23 9PN",
-"mk": "Cardiff",
-"d": "",
-"f": "1962826",
 "dm": false,
 "ar": ""
 },
@@ -27062,17 +26093,6 @@
 "ar": ""
 },
 {
-"n": "CHEATMEALS",
-"t": "Restaurant or café",
-"a": "26 Albany Road, Roath, Cardiff",
-"pc": "CF24 3RQ",
-"mk": "Cardiff",
-"d": "",
-"f": "1939173",
-"dm": false,
-"ar": ""
-},
-{
 "n": "Sway",
 "t": "Restaurant or café",
 "a": "13 King's Road, Pontcanna, Cardiff",
@@ -27091,17 +26111,6 @@
 "mk": "Cardiff",
 "d": "",
 "f": "1939167",
-"dm": false,
-"ar": ""
-},
-{
-"n": "Y Meindy",
-"t": "Pub or bar",
-"a": "North Star 131 North Road, Mynachdy, Cardiff",
-"pc": "CF14 3AE",
-"mk": "Cardiff",
-"d": "",
-"f": "1939161",
 "dm": false,
 "ar": ""
 },
@@ -27190,6 +26199,94 @@
 "mk": "Cardiff",
 "d": "",
 "f": "1911512",
+"dm": false,
+"ar": ""
+},
+{
+"n": "Alishaan Stanningley",
+"t": "Restaurant or café",
+"a": "Alishaan Restaurant, 146 - 148 Town Street, Stanningley, Pudsey",
+"pc": "LS28 6ER",
+"mk": "Leeds",
+"d": "",
+"f": "2025365",
+"dm": false,
+"ar": ""
+},
+{
+"n": "Cheffingtons Leeds",
+"t": "Restaurant or café",
+"a": "47 - 49 Brudenell Grove, Hyde Park, Leeds",
+"pc": "LS6 1HR",
+"mk": "Leeds",
+"d": "",
+"f": "2025364",
+"dm": false,
+"ar": ""
+},
+{
+"n": "Mumbai Village",
+"t": "Restaurant or café",
+"a": "4 - 6 The Green, Guiseley, Leeds",
+"pc": "LS20 9BT",
+"mk": "Leeds",
+"d": "",
+"f": "2025362",
+"dm": false,
+"ar": ""
+},
+{
+"n": "Kulla Oruci Ltd",
+"t": "Restaurant or café",
+"a": "354 York Road, Leeds",
+"pc": "LS9 9DN",
+"mk": "Leeds",
+"d": "",
+"f": "2025359",
+"dm": false,
+"ar": ""
+},
+{
+"n": "Habbibi",
+"t": "Restaurant or café",
+"a": "Unit 47, Victoria Gate, George Street, Leeds",
+"pc": "LS2 7AU",
+"mk": "Leeds",
+"d": "",
+"f": "2025356",
+"dm": false,
+"ar": ""
+},
+{
+"n": "White Swan",
+"t": "Pub or bar",
+"a": "Church Street, Rothwell, Leeds",
+"pc": "LS26 0QL",
+"mk": "Leeds",
+"d": "",
+"f": "2025355",
+"dm": false,
+"ar": ""
+},
+{
+"n": "Sorica's Coffee And Bistro",
+"t": "Restaurant or café",
+"a": "HSBC Bank Chambers, Church Lane, Pudsey",
+"pc": "LS28 7DN",
+"mk": "Leeds",
+"d": "",
+"f": "2025354",
+"dm": false,
+"ar": ""
+},
+{
+"n": "KFC Thornbury/Gallagher Leisure Park",
+"t": "Restaurant or café",
+"a": "Gallagher Leisure Park, Dick Lane, Bradford",
+"pc": "BD3 7AT",
+"mk": "Leeds",
+"d": "",
+"f": "2025350",
 "dm": false,
 "ar": ""
 },
@@ -28690,17 +27787,6 @@
 "ar": ""
 },
 {
-"n": "Laughing Mango",
-"t": "Restaurant or café",
-"a": "Old Modernians Association, Cookridge Lane, Cookridge, Leeds",
-"pc": "LS16 7ND",
-"mk": "Leeds",
-"d": "",
-"f": "1988313",
-"dm": false,
-"ar": ""
-},
-{
 "n": "Squeeze Squeeze Squeeze/Squeeze Cubed",
 "t": "Restaurant or café",
 "a": "3 Gateway House, 15 North Lane, Headingley, Leeds",
@@ -29867,79 +28953,90 @@
 "ar": ""
 },
 {
-"n": "Bawdar Kitchen/Clucking HELLLL",
-"t": "Restaurant or café",
-"a": "53 Stanningley Road, Leeds",
-"pc": "LS12 3ND",
-"mk": "Leeds",
+"n": "Jennys Bar",
+"t": "Pub or bar",
+"a": "2 Old Ropery, Liverpool",
+"pc": "L2 7NT",
+"mk": "Liverpool",
 "d": "",
-"f": "1922823",
+"f": "2025126",
 "dm": false,
 "ar": ""
 },
 {
-"n": "IF/IF Cafe/IF Brunch",
+"n": "Inspire Cafe",
 "t": "Restaurant or café",
-"a": "43 Call Lane, Leeds",
-"pc": "LS1 7BT",
-"mk": "Leeds",
+"a": "208 Picton Road, Liverpool",
+"pc": "L15 4LL",
+"mk": "Liverpool",
 "d": "",
-"f": "1921431",
+"f": "2023660",
 "dm": false,
 "ar": ""
 },
 {
-"n": "The Funky Indian & GetFunkd, Funky Cafe",
+"n": "Nom",
 "t": "Restaurant or café",
-"a": "116 - 118 Richardshaw Lane, Stanningley, Pudsey",
-"pc": "LS28 6BN",
-"mk": "Leeds",
+"a": "541 West Derby Road, Liverpool",
+"pc": "L13 8AA",
+"mk": "Liverpool",
 "d": "",
-"f": "1919282",
+"f": "2023655",
 "dm": false,
 "ar": ""
 },
 {
-"n": "The Prospect Inn",
+"n": "Coffee & Crumbs",
 "t": "Restaurant or café",
-"a": "The Prospect, 93 Moor Road, Hunslet, Leeds",
-"pc": "LS10 2JJ",
-"mk": "Leeds",
+"a": "224A Childwall Road, Liverpool",
+"pc": "L15 6UY",
+"mk": "Liverpool",
 "d": "",
-"f": "1917320",
+"f": "2023646",
 "dm": false,
 "ar": ""
 },
 {
-"n": "House Of Koko",
+"n": "Flame & Bean",
 "t": "Restaurant or café",
-"a": "18 Central Road, Leeds",
-"pc": "LS1 6DE",
-"mk": "Leeds",
+"a": "250 Smithdown Road, Liverpool",
+"pc": "L15 5AH",
+"mk": "Liverpool",
 "d": "",
-"f": "1917319",
+"f": "2023644",
 "dm": false,
 "ar": ""
 },
 {
-"n": "Siam Corner",
-"t": "Restaurant or café",
-"a": "Cafe, 1 Station Road, Guiseley, Leeds",
-"pc": "LS20 8BX",
-"mk": "Leeds",
+"n": "The Wheatsheaf",
+"t": "Pub or bar",
+"a": "186 East Prescot Road, Liverpool",
+"pc": "L14 5NG",
+"mk": "Liverpool",
 "d": "",
-"f": "1917318",
+"f": "2023642",
 "dm": false,
 "ar": ""
 },
 {
-"n": "IUTEA",
+"n": "Sundor",
 "t": "Restaurant or café",
-"a": "174 Woodhouse Lane, Woodhouse, Leeds",
-"pc": "LS2 9HB",
-"mk": "Leeds",
+"a": "1 Chelwood Avenue, Liverpool",
+"pc": "L16 3NN",
+"mk": "Liverpool",
 "d": "",
-"f": "1917317",
+"f": "2023636",
+"dm": false,
+"ar": ""
+},
+{
+"n": "Flat Iron",
+"t": "Restaurant or café",
+"a": "25 Castle Street, Liverpool",
+"pc": "L2 4TA",
+"mk": "Liverpool",
+"d": "",
+"f": "2023635",
 "dm": false,
 "ar": ""
 },
@@ -30039,17 +29136,6 @@
 "mk": "Liverpool",
 "d": "",
 "f": "2020173",
-"dm": false,
-"ar": ""
-},
-{
-"n": "The Windsor",
-"t": "Pub or bar",
-"a": "1 Walton Vale, Liverpool",
-"pc": "L9 4RE",
-"mk": "Liverpool",
-"d": "",
-"f": "2019090",
 "dm": false,
 "ar": ""
 },
@@ -31352,17 +30438,6 @@
 "ar": ""
 },
 {
-"n": "Light of Bengal",
-"t": "Restaurant or café",
-"a": "286 - 288 Aigburth Road, Liverpool",
-"pc": "L17 9PW",
-"mk": "Liverpool",
-"d": "",
-"f": "1958879",
-"dm": false,
-"ar": ""
-},
-{
 "n": "The Lane Bar and Kitchen",
 "t": "Restaurant or café",
 "a": "265 - 267 Rice Lane, Liverpool",
@@ -31678,17 +30753,6 @@
 "mk": "Liverpool",
 "d": "",
 "f": "1937650",
-"dm": false,
-"ar": ""
-},
-{
-"n": "Smoke & Pepper - Liverpool",
-"t": "Restaurant or café",
-"a": "38 Bold Street, Liverpool",
-"pc": "L1 4DS",
-"mk": "Liverpool",
-"d": "",
-"f": "1937648",
 "dm": false,
 "ar": ""
 },
@@ -32635,61 +31699,6 @@
 "mk": "Liverpool",
 "d": "",
 "f": "1892490",
-"dm": false,
-"ar": ""
-},
-{
-"n": "La parrilla",
-"t": "Restaurant or café",
-"a": "57 Bold Street, Liverpool",
-"pc": "L1 4EU",
-"mk": "Liverpool",
-"d": "",
-"f": "1892487",
-"dm": false,
-"ar": ""
-},
-{
-"n": "Half Space",
-"t": "Restaurant or café",
-"a": "Unit 2 21 Norfolk Street, Liverpool",
-"pc": "L1 0BE",
-"mk": "Liverpool",
-"d": "",
-"f": "1892484",
-"dm": false,
-"ar": ""
-},
-{
-"n": "Everlast Gyms",
-"t": "Pub or bar",
-"a": "Everlast Gym 35 Church Street, Liverpool",
-"pc": "L1 1DF",
-"mk": "Liverpool",
-"d": "",
-"f": "1890605",
-"dm": false,
-"ar": ""
-},
-{
-"n": "Dishoom Permit Room",
-"t": "Restaurant or café",
-"a": "Permit Room Restaurant 1 Dale Street, Liverpool",
-"pc": "L2 2PP",
-"mk": "Liverpool",
-"d": "",
-"f": "1890604",
-"dm": false,
-"ar": ""
-},
-{
-"n": "Dil wali",
-"t": "Restaurant or café",
-"a": "25 - 27 Seel Street, Liverpool",
-"pc": "L1 4AU",
-"mk": "Liverpool",
-"d": "",
-"f": "1890598",
 "dm": false,
 "ar": ""
 },
@@ -34663,17 +33672,6 @@
 "ar": ""
 },
 {
-"n": "FoodGaff.2026",
-"t": "Restaurant or café",
-"a": "235 CHARLESTOWN ROAD, MANCHESTER",
-"pc": "M9 7BD",
-"mk": "Manchester",
-"d": "",
-"f": "1969014",
-"dm": false,
-"ar": ""
-},
-{
 "n": "Onsite Records",
 "t": "Restaurant or café",
 "a": "81 NEWTON STREET, MANCHESTER",
@@ -35444,6 +34442,94 @@
 "ar": ""
 },
 {
+"n": "That Ziki",
+"t": "Restaurant or café",
+"a": "95 OXFORD STREET, MANCHESTER",
+"pc": "M1 6ET",
+"mk": "Manchester",
+"d": "",
+"f": "1923148",
+"dm": false,
+"ar": ""
+},
+{
+"n": "Maki & Ramen",
+"t": "Restaurant or café",
+"a": "9 Eldon Square, Newcastle Upon Tyne",
+"pc": "NE1 7JG",
+"mk": "Newcastle",
+"d": "",
+"f": "2023836",
+"dm": false,
+"ar": ""
+},
+{
+"n": "Baker Hughes",
+"t": "Restaurant or café",
+"a": "Baker Hughes Walker Riverside Wincomblee Road, Newcastle Upon Tyne",
+"pc": "NE6 3PF",
+"mk": "Newcastle",
+"d": "",
+"f": "2023835",
+"dm": false,
+"ar": ""
+},
+{
+"n": "Taste Cafe",
+"t": "Restaurant or café",
+"a": "J Sainsbury Plc Etherstone Avenue, Newcastle Upon Tyne",
+"pc": "NE7 7JW",
+"mk": "Newcastle",
+"d": "",
+"f": "2023834",
+"dm": false,
+"ar": ""
+},
+{
+"n": "The Gander",
+"t": "Pub or bar",
+"a": "Eldon Garden Percy Street, Newcastle Upon Tyne",
+"pc": "NE1 7RA",
+"mk": "Newcastle",
+"d": "",
+"f": "2023830",
+"dm": false,
+"ar": ""
+},
+{
+"n": "McDonald's",
+"t": "Restaurant or café",
+"a": "Mcdonalds Restaurants Ltd Potts Street, Newcastle Upon Tyne",
+"pc": "NE6 1ED",
+"mk": "Newcastle",
+"d": "",
+"f": "2023829",
+"dm": false,
+"ar": ""
+},
+{
+"n": "Stone fired",
+"t": "Restaurant or café",
+"a": "Unit 2 Branton South Brunton Drive, Newcastle Upon Tyne",
+"pc": "NE13 9DZ",
+"mk": "Newcastle",
+"d": "",
+"f": "2023828",
+"dm": false,
+"ar": ""
+},
+{
+"n": "Barbaras Bier Haus Newcastle",
+"t": "Restaurant or café",
+"a": "1 - 3 Cloth Market, Newcastle Upon Tyne",
+"pc": "NE1 1EE",
+"mk": "Newcastle",
+"d": "",
+"f": "2023827",
+"dm": false,
+"ar": ""
+},
+{
 "n": "The Ivy Newcastle",
 "t": "Restaurant or café",
 "a": "102 Grey Street, Newcastle Upon Tyne",
@@ -35572,17 +34658,6 @@
 "mk": "Newcastle",
 "d": "",
 "f": "2018703",
-"dm": false,
-"ar": ""
-},
-{
-"n": "Smok'd and Smash'd",
-"t": "Restaurant or café",
-"a": "41 West Road, Newcastle Upon Tyne",
-"pc": "NE4 9PX",
-"mk": "Newcastle",
-"d": "",
-"f": "2018702",
 "dm": false,
 "ar": ""
 },
@@ -35862,17 +34937,6 @@
 "ar": ""
 },
 {
-"n": "The Chapel Park Public House",
-"t": "Pub or bar",
-"a": "The Chapel Park Hartburn Drive, Newcastle Upon Tyne",
-"pc": "NE5 1TE",
-"mk": "Newcastle",
-"d": "",
-"f": "1985047",
-"dm": false,
-"ar": ""
-},
-{
 "n": "Parm-O-Rama",
 "t": "Restaurant or café",
 "a": "The Holy Hobo Three Jesmond Three Sixty, Newcastle Upon Tyne",
@@ -35880,17 +34944,6 @@
 "mk": "Newcastle",
 "d": "",
 "f": "1985035",
-"dm": false,
-"ar": ""
-},
-{
-"n": "Fully Loaded",
-"t": "Restaurant or café",
-"a": "Newcastle College John Marley Centre Muscott Grove, Newcastle Upon Tyne",
-"pc": "NE15 6TT",
-"mk": "Newcastle",
-"d": "",
-"f": "1985031",
 "dm": false,
 "ar": ""
 },
@@ -36034,6 +35087,39 @@
 "mk": "Newcastle",
 "d": "",
 "f": "1341188",
+"dm": false,
+"ar": ""
+},
+{
+"n": "Pulp Friction",
+"t": "Restaurant or café",
+"a": "Bestwood Park Methodist Church, Beckhampton Road, Nottingham",
+"pc": "NG5 5NG",
+"mk": "Nottingham",
+"d": "",
+"f": "2025056",
+"dm": false,
+"ar": ""
+},
+{
+"n": "Be at One",
+"t": "Pub or bar",
+"a": "First Floor Part Imperial Buildings, 20 Victoria Street, Nottingham",
+"pc": "NG1 2EX",
+"mk": "Nottingham",
+"d": "",
+"f": "2025054",
+"dm": false,
+"ar": ""
+},
+{
+"n": "Two Sisters Pot",
+"t": "Restaurant or café",
+"a": "82-84 Radford Road, Nottingham",
+"pc": "NG7 5FU",
+"mk": "Nottingham",
+"d": "",
+"f": "2025048",
 "dm": false,
 "ar": ""
 },
@@ -36478,17 +35564,6 @@
 "ar": ""
 },
 {
-"n": "Roll-On-In Sandwich Bar",
-"t": "Restaurant or café",
-"a": "30 Southwark Street, Nottingham",
-"pc": "NG6 0DA",
-"mk": "Nottingham",
-"d": "",
-"f": "1974829",
-"dm": false,
-"ar": ""
-},
-{
 "n": "Two Treasure",
 "t": "Restaurant or café",
 "a": "3-5 Forman Street, Nottingham",
@@ -36599,17 +35674,6 @@
 "ar": ""
 },
 {
-"n": "Portland Kitchen",
-"t": "Restaurant or café",
-"a": "Portland Building University Of Nottingham, University Boulevard, Nottingham",
-"pc": "",
-"mk": "Nottingham",
-"d": "",
-"f": "1920250",
-"dm": false,
-"ar": ""
-},
-{
 "n": "Fayrouz Roastery Ltd",
 "t": "Restaurant or café",
 "a": "578 Mansfield Road, Nottingham",
@@ -36683,6 +35747,83 @@
 "mk": "Nottingham",
 "d": "",
 "f": "1769186",
+"dm": false,
+"ar": ""
+},
+{
+"n": "James Street Tavern",
+"t": "Pub or bar",
+"a": "47-48 James Street, Oxford, Oxfordshire",
+"pc": "OX4 1EU",
+"mk": "Oxford",
+"d": "",
+"f": "2025070",
+"dm": false,
+"ar": ""
+},
+{
+"n": "New Ground Coffee",
+"t": "Restaurant or café",
+"a": "2C Windmill Road, Oxford, Oxfordshire",
+"pc": "OX3 7BX",
+"mk": "Oxford",
+"d": "",
+"f": "2025069",
+"dm": false,
+"ar": ""
+},
+{
+"n": "Oxford Grill \\& Hotdog House",
+"t": "Restaurant or café",
+"a": "Kiosk 4, 108 Gloucester Green, Oxford, Oxfordshire",
+"pc": "OX1 2BU",
+"mk": "Oxford",
+"d": "",
+"f": "2025066",
+"dm": false,
+"ar": ""
+},
+{
+"n": "Angrid Thai",
+"t": "Restaurant or café",
+"a": "Unit D, Threeways House, George Street, Oxford",
+"pc": "OX1 2BJ",
+"mk": "Oxford",
+"d": "",
+"f": "2025065",
+"dm": false,
+"ar": ""
+},
+{
+"n": "KFC",
+"t": "Restaurant or café",
+"a": "35 Cornmarket Street, Oxford, Oxfordshire",
+"pc": "OX1 3EZ",
+"mk": "Oxford",
+"d": "",
+"f": "2025061",
+"dm": false,
+"ar": ""
+},
+{
+"n": "Starbucks",
+"t": "Restaurant or café",
+"a": "102 The Westgate, Queen Street, Oxford, Oxfordshire",
+"pc": "OX1 1PB",
+"mk": "Oxford",
+"d": "",
+"f": "2025060",
+"dm": false,
+"ar": ""
+},
+{
+"n": "Gail's Oxford Westgate",
+"t": "Restaurant or café",
+"a": "147 The Westgate, Queen Street, Oxford, Oxfordshire",
+"pc": "OX1 1PB",
+"mk": "Oxford",
+"d": "",
+"f": "2025059",
 "dm": false,
 "ar": ""
 },
@@ -36848,17 +35989,6 @@
 "mk": "Oxford",
 "d": "",
 "f": "1971340",
-"dm": false,
-"ar": ""
-},
-{
-"n": "OXFORD CITY FALAFEL",
-"t": "Restaurant or café",
-"a": "42A Abingdon Road, Oxford, Oxfordshire",
-"pc": "OX1 4PE",
-"mk": "Oxford",
-"d": "",
-"f": "1965409",
 "dm": false,
 "ar": ""
 },
@@ -37798,6 +36928,17 @@
 "ar": ""
 },
 {
+"n": "Tasty's Peri Peri",
+"t": "Restaurant or café",
+"a": " 30 Bellhouse Road, Sheffield",
+"pc": "S5 6HL",
+"mk": "Sheffield",
+"d": "",
+"f": "591072",
+"dm": false,
+"ar": ""
+},
+{
 "n": "The Sandwichery",
 "t": "Restaurant or café",
 "a": " 480 Retford Road, Sheffield",
@@ -38212,17 +37353,6 @@
 "mk": "York",
 "d": "",
 "f": "245716",
-"dm": false,
-"ar": ""
-},
-{
-"n": "Beckfield Cafe",
-"t": "Restaurant or café",
-"a": "147 Beckfield Lane, York",
-"pc": "YO26 5PJ",
-"mk": "York",
-"d": "",
-"f": "245598",
 "dm": false,
 "ar": ""
 },

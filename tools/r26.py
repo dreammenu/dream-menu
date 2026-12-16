@@ -276,7 +276,7 @@ def about_more():
             'the interview data, the findings, the recommendations or the commercial assessments, or any right of approval or veto. A partner approves the artwork and copy of its own branded elements and nothing else. '
             'Where a partner&rsquo;s commercial interests and the data disagree, the data is published as found. No venue, supplier, operator or brand has paid for inclusion, ranking or endorsement.</p>'
             f'<h3>The data behind it</h3><p>{P["n_all"]:,} interviews with chefs, hospitality people, food writers and food-led diners since September 2025, '
-            f'{len(D["venues"]):,} venues named, a field survey of {P["look"]["n"]} operators (April to May 2026), chef and owner interviews and the Dream Fringe responses. '
+            f'{D["meta"]["venues"]:,} venues named, a field survey of {P["look"]["n"]} operators (April to May 2026), chef and owner interviews and the Dream Fringe responses. '
             'Everything is stated preference, not sales data. The people interviewed are the ones others listen to when deciding where to eat.</p>'
             '</div></section><!--/r26-about-->')
 

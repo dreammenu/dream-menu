@@ -38,6 +38,10 @@ The full build pipeline (sheet export, machine coding, venue matching) is not in
    Since 17 November 2026, run `python3 tools/clean_venues.py` straight after `add_venues.py` (it folds any listed duplicate venues and tidies names; harmless when there is nothing to do), and `python3 tools/build_map_awards.py` after any change to `awards.js`.
    Run each step once per batch: the first two add to the existing counts. `add_venues.py` needs the dwyl UK postcode file (github.com/dwyl/uk-postcodes-latitude-longitude-complete-csv) to place exact UK addresses.
 
+   **Since 16 December 2026 use one command instead of the long line above.** After `add_interviews.py`, `add_venues.py` and `clean_venues.py`:
+   `python3 tools/make_generator_rows.py --add <new sheet rows>.json` then `python3 tools/refresh_all.py`
+   `refresh_all.py` holds the only current build order (`--list` prints it), includes the home page and the insights generator, stops at the first failure and ends with `check_data.py` and `check_consistency.py`. Each new answer that names a place also needs a record in `venue-ledger.json` or `gem-ledger.json`, or `check_data.py` fails. Allow about 6 minutes, so run it in the background.
+
 `build_weights.py` (run first) rebuilds every food trend figure from `tools/data/respondent-rows.json` (one coded row per interview, no names), weighted to the whole-survey mix of respondent groups; unweighted figures are kept as `share_u`, `early_u`, `move_u`, `p_u`, `sig_u`, and `ss` holds the same-season check (September to December, both years). `add_interviews.py` appends each batch to the respondent rows. `add_interviews.py` recovers each quarter's counts exactly from the published shares, adds the new answers, and reruns the two-proportion test, so movers and clear flags stay correct. `refresh_static.py` rewrites every figure that is written into the static pages (home, insights, for business, how it works, partner pages, footer dates and `dm-fresh.js`); the 2026 report pages keep their edition figures on purpose. Counts that the data files do not hold (debates, home course cards) live in `tools/data/static-counts.json`.
 
 ## Added 30 October 2026

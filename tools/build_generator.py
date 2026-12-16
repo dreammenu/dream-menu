@@ -36,6 +36,9 @@ J = lambda fn: json.load(open('tools/data/' + fn, encoding='utf-8'))
 G = J('generator-rows.json')
 gx = {r['row']: r for r in G['rows']}
 R = [dict(r, x=gx.get(r['row'], {})) for r in J('respondent-rows.json')['rows']]
+_miss = [r['row'] for r in R if r['row'] not in gx]
+if _miss:
+    raise SystemExit(f'sheet rows {_miss} are not in generator-rows.json: run tools/make_generator_rows.py --add first')
 by = {r['row']: r for r in R}
 missing = [r['row'] for r in R if r['row'] not in gx]
 if missing:

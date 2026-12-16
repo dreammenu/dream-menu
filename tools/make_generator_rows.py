@@ -3,6 +3,9 @@
 
   python3 tools/make_generator_rows.py menu.json venue.json pulse.json
 
+  python3 tools/make_generator_rows.py --add new.json     (weekly refresh: only the new rows, after add_interviews.py)
+
+new.json   = {"first_row": 1313, "values": values of 'MENU RESPONSES'!H1313:AP1320}; chefs and operators are left as they are
 menu.json  = values of 'MENU RESPONSES'!H1:AP (Google Sheets export), row 1 = headings
 venue.json = values of 'VENUE RESPONSES'!D1:P
 pulse.json = multiple-choice answers of the 2026 Look Ahead survey, one object per operator
@@ -12,7 +15,7 @@ Writes tools/data/generator-rows.json: sheet row, drink codes, guilty pleasure, 
 ingredient and praise words found in the answers. No names, handles or answer text are stored. Venue names are taken
 out of an answer before it is scanned (Crabshakk is not crab) and only whole words count (a milkshake is not hake).
 """
-import json, os, re, sys
+import datetime, json, os, re, sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
 ING = {
@@ -90,9 +93,20 @@ tag = lambda R, t: [k for k, r in R.items() if t and r.search(t)]
 BRANDS = re.compile(r'\S*crab ?sha+c?k+\S*|\S*crab shak\S*|\bthe real food cafe\b|\bhoney (?:and|&) (?:salt|smoke)\b|@\S+', re.I)
 
 
-def main(menu, venue, pulse):
+OUT = 'tools/data/generator-rows.json'
+
+
+def main(menu, venue=None, pulse=None):
+    menu, venue, pulse = (os.path.abspath(f) if f else None for f in (menu, venue, pulse))
     os.chdir(ROOT)
-    M, V, PU = (json.load(open(f, encoding='utf-8')) for f in (menu, venue, pulse))
+    M = json.load(open(menu, encoding='utf-8'))
+    old = None
+    if venue is None:
+        old, first = json.load(open(OUT, encoding='utf-8')), M['first_row']
+        M = {first + i: v for i, v in enumerate(M['values'])}
+    else:
+        M = {i + 1: v for i, v in enumerate(M)}
+        V, PU = (json.load(open(f, encoding='utf-8')) for f in (venue, pulse))
     R = json.load(open('tools/data/respondent-rows.json', encoding='utf-8'))['rows']
     s = open('dm-data.js', encoding='utf-8').read()
     D = json.JSONDecoder().raw_decode(s[s.index('{'):])[0]
@@ -117,7 +131,9 @@ def main(menu, venue, pulse):
     out = []
     for r in R:
         n = r['row']
-        v = (M[n - 1] + [''] * 40)[:40]
+        if old and n not in M:
+            continue
+        v = (M[n] + [''] * 40)[:40]
         v = [str(x).strip() for x in v]
         I, ST, WY = {}, {}, {}
         for k, c in (('s', 0), ('m', 3), ('d', 6), ('p', 9), ('k', 12), ('a', 15)):
@@ -128,6 +144,15 @@ def main(menu, venue, pulse):
         o = dict(row=n, dk=[x for x in (v[14], v[17]) if x], u=v[25], x=v[28], w=v[30], t=v[34],
                  rec=bool(v[31] or v[32]), el=tag(EL_RE, rec), i={k: x for k, x in I.items() if x}, st={k: x for k, x in ST.items() if x}, wy={k: x for k, x in WY.items() if x})
         out.append({k: x for k, x in o.items() if x not in ('', [], {}, False)})
+    if old:
+        rows = sorted({**{r['row']: r for r in old['rows']}, **{r['row']: r for r in out}}.values(), key=lambda r: r['row'])
+        miss = sorted({r['row'] for r in R} - {r['row'] for r in rows})
+        if miss:
+            sys.exit(f'sheet rows still missing from {OUT}: {miss}')
+        old['rows'] = rows
+        json.dump(old, open(OUT, 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
+        print(len(out), 'interviews coded,', len(rows), 'in all')
+        return
     ch = []
     for v in V[1:]:
         v = [str(x) for x in v] + [''] * 14
@@ -138,11 +163,11 @@ def main(menu, venue, pulse):
     import collections
     seg = collections.Counter(p.get('segment') for p in PU)
     pl = sorted(({k: (p.get(k, '') if k != 'segment' or seg[p.get(k)] >= 10 else 'Other') for k in keep} for p in PU), key=lambda x: json.dumps(x))
-    json.dump(dict(source="Dream Menu (Responses) sheet: MENU RESPONSES, VENUE RESPONSES and 2026 Look Ahead, read 16 Dec 2026",
+    json.dump(dict(source="Dream Menu (Responses) sheet: MENU RESPONSES, VENUE RESPONSES and 2026 Look Ahead, read " + datetime.date.today().strftime('%d %b %Y'),
                    note='Codes and matched words only; no names, handles or answer text. Built by tools/make_generator_rows.py.',
                    rows=out, chefs=ch, pulse=pl), open('tools/data/generator-rows.json', 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
     print(len(out), 'interviews,', len(ch), 'venue interviews,', len(pl), 'operators')
 
 
 if __name__ == '__main__':
-    main(*sys.argv[1:4])
+    main(sys.argv[2]) if sys.argv[1] == '--add' else main(*sys.argv[1:4])

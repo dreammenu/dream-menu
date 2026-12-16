@@ -114,7 +114,7 @@
   {
    "principle": "Hold the basics everywhere (Kroc)",
    "measure": "Rated venues guests name that pass their hygiene inspection",
-   "reading": "199 of 219 (90.9%)",
+   "reading": "200 of 220 (90.9%)",
    "verdict": "Strong"
   },
   {
@@ -125,8 +125,8 @@
   }
  ],
  "anchors": {
-  "hygiene_pass": 199,
-  "hygiene_rated": 219,
+  "hygiene_pass": 200,
+  "hygiene_rated": 220,
   "top10_share": 9.7,
   "once_share": 23.2
  },

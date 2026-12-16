@@ -28,9 +28,7 @@ RULES = [
      'The number of guests naming each trend they would happily see go, most named first. Read it as a ranking of fatigue.'),
     ('insights.html', r'<div class="qchart"', 'before',
      'Interviews received each quarter. The latest quarter is still running, so its column will keep growing; findings use quarters with enough answers to be reliable.'),
-    # ---- operator pulse report and one-pager
-    ('report/operator-pulse.html', r'<p>Share naming each as a most significant pressure\.</p>', 'after',
-     'Each bar is the share of operators naming that pressure. Operators could name several, so the bars do not add up to 100%.'),
+    # ---- one-pager
     ('onepager.html', r'<div id="op-scot">', 'before',
      'Each bar is the dish’s share of all answers from guests naming Scottish venues, scaled so the leader fills the bar.'),
     # ---- venue pages
