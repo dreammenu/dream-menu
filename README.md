@@ -436,3 +436,10 @@ copyable as text. No data downloads.
   - Section introductions with empty space to their right (900px and wider), up to 5 per page.
   - The page margins on wide screens (when there are 96px or more each side), alternating sides every ~760px and re-placed when the window is resized.
   - A closing flourish of three doodles above the footer, on every page except the map and the app.
+
+## 16 December 2026: insights generator
+
+* `/generator`: pick a role, a reason and a subject (dish, drink, ingredient, area, kind of venue, what people praise, food trend, trading conditions) and get findings, recommendations and evidence. The page and form are open; results need a sign-in, because the figures are in `partner/generator-data.js`.
+* `tools/build_generator.py` writes the data file and the page; the wording is in `generator.js`, styles in `generator.css`. Run it after `build_venue_pages.py` and before `build_nav.py`. It stops if a dish share or the operator survey differs from `partner-data.js`.
+* `tools/make_generator_rows.py` writes `tools/data/generator-rows.json` (ingredient and praise words, kinds of venue, trends, drinks) from a sheet export. New interviews need this rerun; until then they count in dishes but not in those subjects.
+* Areas show no change over time (it would track where guests live), and ingredient trends use food answers only (the drink question became two in August 2026).

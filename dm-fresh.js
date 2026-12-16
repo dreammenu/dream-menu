@@ -52,6 +52,7 @@
     '/': { chip: ['interviews'] },
     '/insights': { def: 'interviews', all: true, chip: ['interviews'], rules: [[/trade feels|hospitality/i, 'look']] },
     '/briefing': { def: 'interviews', all: true, chip: ['interviews', 'look'], rules: [[/Look Ahead|operators/i, 'look']] },
+    '/generator': { chip: ['interviews', 'look'] },
     '/onepager': { def: 'interviews', chip: ['interviews'] },
     '/partner': { def: 'interviews', chip: ['interviews', 'venues'], rules: [[/Terms of use|partnership includes/i, null]] },
     '/rankings': { def: 'venues', chip: ['venues'] },

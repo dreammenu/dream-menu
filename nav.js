@@ -339,7 +339,7 @@ window.addEventListener('load',function(){setTimeout(window.DM_ONPAGE,600)});   
 (function(){
   var m=doc.cookie.match(/(?:^|; )dm_who=([a-z0-9-]+)/); if(!m)return;
   var p=location.pathname.replace(/\.html$/,'');
-  if(!/^\/(partner|briefing|insights|analysis|operators|tested-ideas|menu-check|case-studies|quarterly|onepager)/.test(p))return;
+  if(!/^\/(partner|generator|briefing|insights|analysis|operators|tested-ideas|menu-check|case-studies|quarterly|onepager)/.test(p))return;
   window.va=window.va||function(){(window.vaq=window.vaq||[]).push(arguments)};
   try{window.va('pageview',{path:'/_partner/'+m[1]+p,route:'/_partner/'+m[1]})}catch(e){}
 })();
