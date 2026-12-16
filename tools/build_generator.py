@@ -184,6 +184,61 @@ for k in 'smdpka':
     ITEMS[k] = sorted(seen.values(), key=lambda x: (-x['n'], lab(x)))
     NAME[k] = {c: lab(it) for c, it in seen.items()}
 
+# ---------------------------------------------------------------- evidence for the charts (everyone interviewed)
+AU, PICK = load('menu-audit-public.js', 'DM_AUDIT'), load('pick-data.js', 'DM_PICK')
+AUR = {(x['course'], x['l']): x for x in AU['rows']}
+CI = {(c['k'], i['l']): i['ci'] for c in PICK['courses'] for i in c['items'] if i.get('ci')}
+QS = T['s']['q']
+DIST = [f'{c[0]}: {a}' for c, lst in AREAS.items() for a, _ in lst]
+PARENT = lambda c: (DML.get(c) or [c, 'Other'])[1]
+
+
+def quarters(base, hit):
+    out = []
+    for q in QS:
+        rows = [r for r in base if q_of(r['mo']) == q]
+        if len(rows) < 30:
+            out.append(None); continue
+        a, n = pool(rows, hit)
+        out.append([round(100 * a, 1), round(n), len(rows)])
+    return out
+
+
+def published_q(k, it):
+    t = T[k]; neff = t.get('neff_q') or t['n_q']
+    return [None if v is None or n < 30 else [v, e, n] for v, e, n in zip(it['share'], neff, t['n_q'])]
+
+
+def ownership(mt, places):
+    c = C(v for r in mt for v in set(places(r)))
+    named = sum(bool(places(r)) for r in mt)
+    return [named, len(c), [[venue_name(a), b] for a, b in top(c, 3)]] if named >= 10 else None
+
+
+def districts(mt, places, base_c):
+    """District index: the subject's share of placed namings in a district against the same for every answer of its kind."""
+    c = C(a for r in mt for a in {x for v in places(r) for x in areas_of(v)} if a in DIST)
+    n, N = sum(c.values()), sum(base_c.values())
+    return [[c[d], round(100 * (c[d] / n) / (base_c[d] / N)) if base_c[d] >= 20 else None] for d in DIST] if n >= 15 else None
+
+
+def meal(mt, skip):
+    """The likeliest pick for every other course among these people, with everyone's share beside it."""
+    out = []
+    for k in 'smdp':
+        if k == skip:
+            continue
+        m, b = [r[k] for r in mt if r.get(k) and r[k] != 'Other'], [r[k] for r in R if r.get(k) and r[k] != 'Other']
+        c, cb = C(x for x in m if x in NAME[k]), C(b)
+        if len(m) < 20 or not c:
+            return None
+        x, n = sorted(c.items(), key=lambda z: (-z[1], z[0]))[0]
+        out.append([COURSE[k], NAME[k][x], pct(n, len(m)), pct(cb[x], len(b)), n])
+    return out
+
+
+# each food group's share of its course and its trend, as published
+GRP = {(k, lab(x)): dict(p=x['pct'], mv=[x['early'], x['late'], x['move'], int(x['sig'])], q=published_q(k, x)) for k in 'smdp' for x in T[k]['groups'] if lab(x) not in ('Other', '')}
 OUT, OPT = {}, []
 def emit(focus, group, key, label, n, per_who, **extra):
     OPT.append([focus, group, key, label, n])
@@ -228,6 +283,9 @@ def finish(per, base, hit, mv='calc'):
 
 
 # ---------------------------------------------------------------- dishes and drinks
+BASE_D = {k: C(a for r in R for (j, c), vs in r['places'].items() if j == k for a in {x for v in vs for x in areas_of(v)} if a in DIST) for k in 'smdpka'}
+BASE_D['*'] = sum(BASE_D.values(), C())
+BASE_D['g'] = C(a for r in R for a in {x for v in r['gems'] for x in areas_of(v)} if a in DIST)
 for k in 'smdp':
     base_f = lambda r, k=k: bool(r.get(k)) and r[k] != 'Other'
     base = [r for r in R if base_f(r)]
@@ -239,7 +297,24 @@ for k in 'smdp':
         w = block(R, base_f, hit, pl, pl, lambda r, k=k, own=own: [t for t in r['x'].get('i', {}).get(k, []) if t.lower() not in own and own not in t.lower()], k, rankf=lambda r, k=k: [r[k]])
         assert w['']['n'] == it['n'] and w['']['b'] == T[k]['n'] and abs(w['']['p'] - it['pct']) < .051, (k, c, w[''], it['n'], it['pct'])
         finish(w, base, hit, [it['early'], it['late'], it['move'], int(it['sig'])] if it.get('early') is not None and it['n'] >= 10 else None)
-        s = slug(lab(it))
+        s, e = slug(lab(it)), w['']
+        mt = [r for r in base if hit(r)]
+        e['q'] = published_q(k, it) if it['n'] >= 10 else None
+        gname = it.get('g') or PARENT(c)
+        if gname and (k, gname) in GRP:
+            e['gr'] = gname
+        e['own'], e['gd'] = ownership(mt, pl), districts(mt, pl, BASE_D[k])
+        e['meal'] = meal(mt, k)
+        if it.get('ss') and it['n'] >= 20:
+            e['ss'] = [it['ss']['s0'], it['ss']['s1'], int(it['ss']['p'] < .05)]
+        a = AUR.get((COURSE[k], lab(it)))
+        if a:
+            e['su'] = [a['demand'], a['menus'], a['read'], a.get('price')]
+        e['ci'] = CI.get((k, lab(it)))
+        kinds = T[k]['cuts'] if lab(it) == 'Steak' and T[k].get('cuts') else (T[k].get('parts') or {}).get(c)
+        if kinds and len(kinds) > 1:
+            e['kd'] = [[lab(x), x['n']] for x in sorted(kinds, key=lambda x: -x['n'])]
+        w[''] = {a: b for a, b in e.items() if b not in (None, [])}
         emit('dish', COURSE[k] + 's', k + '|' + s, lab(it), it['n'], w, c=COURSE[k], u='/trends/' + s if s in DISH_PAGES else '')
 dr_gap = []
 for k in 'ka':
@@ -254,19 +329,27 @@ for k in 'ka':
             w[g[:1]].pop('r', None)
         w[''].update(n=it['n'], b=T[k]['n'], p=it['pct'], r=1 + sum(x['n'] > it['n'] for x in ITEMS[k]), of=len(ITEMS[k]))
         finish(w, [r for r in R if base_f(r)], hit, [it['early'], it['late'], it['move'], int(it['sig'])])
-        s = slug(lab(it))
+        s, e = slug(lab(it)), w['']
+        mt = [r for r in R if hit(r)]
+        e['q'], e['own'], e['gd'], e['meal'] = published_q(k, it), ownership(mt, pl), districts(mt, pl, BASE_D['k'] + BASE_D['a']), meal(mt, '')
+        if c in (T[k].get('parts') or {}):
+            e['kd'] = [[lab(x), x['n']] for x in sorted(T[k]['parts'][c], key=lambda x: -x['n'])]
+        w[''] = {a: b for a, b in e.items() if b not in (None, [])}
         emit('drink', COURSE[k] + 's', k + '|' + s, lab(it), it['n'], w, c=COURSE[k], u='/trends/' + s if s in DISH_PAGES else '')
 
 # ---------------------------------------------------------------- ingredients
 FIELD = dict(s='Starters', m='Mains', d='Sides', p='Desserts', k='Drinks', a='Drinks', u='Guilty pleasures', h='Home cooking')
 cnt = C(t for r in R for t in r['ing'])
+CHEESY = {'Cheese', 'Parmesan', 'Mozzarella', 'Burrata', 'Halloumi', 'Feta', "Goat's cheese", 'Ricotta'}   # cheeses count as cheese, so they always go together
+CELLS = sum(len(r['x'].get('i', {})) for r in R)
+CELLS_T = C(t for r in R for x in r['x'].get('i', {}).values() for t in x)
 for t, n in sorted(cnt.items()):
     if n < 10:
         continue
     hit = lambda r, t=t: t in r['ing']
     def more(rows, mt, t=t):
         wh = C(f for r in mt for f in {FIELD[k] for k, x in r['x'].get('i', {}).items() if t in x})
-        ds = C(NAME[k][r[k]] for r in mt for k in 'smdp' if t in r['x'].get('i', {}).get(k, []) and r.get(k) in NAME[k])
+        ds = C(NAME[k][r[k]] for r in mt for k in 'smdp' if r.get(k) in NAME[k] and t.lower() not in NAME[k][r[k]].lower() and t in r['x'].get('i', {}).get(k, []) and r.get(k) in NAME[k])
         return dict(wh=top(wh), ds=top(ds, 6, 2))
     def pl(r, t=t):
         return {v for (k, c), vs in r['places'].items() if t in r['x'].get('i', {}).get(k, []) and (k in 'ka' or len(vs) == 1) for v in vs}
@@ -276,6 +359,20 @@ for t, n in sorted(cnt.items()):
     fhit = lambda r, t=t: any(t in x for f, x in r['x'].get('i', {}).items() if f not in 'ka')
     fn = sum(map(fhit, R))
     mv = movement(R, fhit) if fn >= 10 and fn >= .9 * n else None
+    e = w['']
+    if mv:
+        e['q'] = quarters(R, fhit)
+    e['own'], e['gd'] = ownership([r for r in R if hit(r)], pl), districts([r for r in R if hit(r)], pl, BASE_D['*'])
+    # how often it comes up per course, and the ingredients it keeps company with in the same answer
+    e['hc'] = [[COURSE[k] if k in COURSE else lb, pct(sum(t in r['x'].get('i', {}).get(k, []) for r in R), nb), sum(t in r['x'].get('i', {}).get(k, []) for r in R)]
+               for k, lb, nb in [(k, '', T[k]['n']) for k in 'smdp'] + [('h', 'Home cooking', len(R)), ('u', 'Guilty pleasure', len(R))]]
+    co = []
+    inn = [set(x) for r in R for f, x in r['x'].get('i', {}).items() if t in x]
+    for o, m in C(o for x in inn for o in x if o != t).items():
+        if m >= 5 and not {o, t} <= CHEESY and m / len(inn) > CELLS_T[o] / CELLS and ztest(CELLS_T[o] / CELLS, CELLS, m / len(inn), len(inn)) < .01:
+            co.append([o, m, round((m / len(inn)) / (CELLS_T[o] / CELLS), 1)])
+    e['co'] = sorted(co, key=lambda x: -x[2] * math.sqrt(x[1]))[:8]
+    w[''] = {a: b for a, b in e.items() if b not in (None, [])}
     emit('ingredient', 'Ingredients', slug(t), t, n, finish(w, R, hit, mv), c='Ingredient')
 
 # ---------------------------------------------------------------- areas
@@ -292,13 +389,37 @@ for a, n in sorted(ac.items(), key=lambda x: (-x[1], x[0])):
         one = [r for r in mt if len(r['gems']) == 1 and inA(r['gems'][0])]
         return dict(ds=top(ds, 6, 2), ty=top(C(r['x']['t'] for r in one if r['x'].get('t', 'Other') != 'Other'), 5, 2), el=top(C(e for r in one for e in r['x'].get('el', [])), 4, 2))
     w = block(R, lambda r: bool(r['ar']), hit, lambda r, inA=inA: [v for v in r['allv'] if inA(v)], more=more, rankf=lambda r, lvl=lvl: [x for x in r['ar'] if lvl(x)])
-    s = slug(a.replace(':', '').replace('’', '-'))
+    s, e = slug(a.replace(':', '').replace('’', '-')), w['']
+    mt = [r for r in R if hit(r)]
+    cred = [(k, c) for r in R for (k, c), vs in r['places'].items() for v in vs]
+    here = [(k, c) for r in R for (k, c), vs in r['places'].items() for v in vs if inA(v)]
+    gh, ga = C(PARENT(c) for k, c in here if k in 'smdp' and c != 'Other'), C(PARENT(c) for k, c in cred if k in 'smdp' and c != 'Other')
+    nh, na = sum(gh.values()), sum(ga.values())
+    if nh >= 30:
+        ix = [[x, round(100 * (gh[x] / nh) / (ga[x] / na)), gh[x]] for x in ga if nh * ga[x] / na >= 4 and x not in ('', 'Other', 'Other answers')]
+        ix.sort(key=lambda x: -x[1])
+        e['gi'] = [x for x in ix if x[2] >= 4][:5] + [x for x in ix[-4:] if x not in ix[:5] and x[1] < 100]
+    ch, ca = C(k if k in 'smdp' else 'a' for k, _ in here), C(k if k in 'smdp' else 'a' for k, _ in cred)
+    if len(here) >= 30:
+        e['cm'] = [[dict(COURSE, a='Drink')[k], pct(ch[k], len(here)), pct(ca[k], len(cred)), ch[k]] for k in 'smdpa']
+    dm = []
+    for k in 'smdp':
+        x = top(C(c for j, c in here if j == k and c in NAME[k]), 1, 2)
+        if x:
+            dm.append([COURSE[k], NAME[k][x[0][0]], x[0][1]])
+    e['dm'] = dm if len(dm) >= 2 else None
+    e['own'] = ownership(mt, lambda r, inA=inA: [v for v in r['allv'] if inA(v)])
+    if ':' in a:
+        e['dz'] = [[d, pct(ac[d], sum(bool(r['ar']) for r in R)), int(d == a)] for d in DIST]
+    w[''] = {x: y for x, y in e.items() if y not in (None, [])}
     u = f'/area/{s}' if ':' in a and os.path.exists(f'area/{s}.html') else f'/city/{s}' if os.path.exists(f'city/{s}.html') else ''
     emit('area', 'Glasgow' if city == 'Glasgow' else 'Edinburgh' if city == 'Edinburgh' else 'Elsewhere', s, a + (' (all)' if a in ('Glasgow', 'Edinburgh') else ''), n,
          finish(w, [r for r in R if r['ar']], hit, None), c='District'   # no movement: it would track where guests live, not demand
          if ':' in a else 'City or town', u=u)
 
 # ---------------------------------------------------------------- kinds of venue, praise, food trends
+ELS = [x for x, n in C(e for r in R for e in r['x'].get('el', [])).items() if n >= 10]
+TYPES = [x for x, n in C(r['x'].get('t') for r in R).items() if x and x != 'Other' and n >= 20]
 onegem = lambda r: r['gems'] if len(r['gems']) == 1 else ()
 for t, n in C(r['x'].get('t') for r in R).most_common():
     if not t or t == 'Other' or n < 10:
@@ -306,7 +427,13 @@ for t, n in C(r['x'].get('t') for r in R).most_common():
     hit = lambda r, t=t: r['x'].get('t') == t
     base_f = lambda r: r['x'].get('t') not in (None, 'Other')
     w = block(R, base_f, hit, onegem, onegem, None, '', rankf=lambda r: [r['x']['t']])
-    emit('venuetype', 'Kinds of venue', slug(t), t, n, finish(w, [r for r in R if base_f(r)], hit), c='Kind of venue')
+    b, e = [r for r in R if base_f(r)], w['']
+    mt = [r for r in b if hit(r)]
+    e['q'], e['gd'], e['meal'] = quarters(b, hit), districts(mt, onegem, BASE_D['g']), meal(mt, '')
+    pr = [[x, pct(sum(x in r['x'].get('el', []) for r in mt), len(mt)), pct(sum(x in r['x'].get('el', []) for r in b), len(b)), sum(x in r['x'].get('el', []) for r in mt)] for x in ELS]
+    e['er'] = sorted([x for x in pr if x[3] >= 2], key=lambda x: -x[1])[:6]
+    w[''] = {x: y for x, y in e.items() if y not in (None, [])}
+    emit('venuetype', 'Kinds of venue', slug(t), t, n, finish(w, b, hit), c='Kind of venue')
 for t, n in C(e for r in R for e in r['x'].get('el', [])).most_common():
     if n < 10:
         continue
@@ -314,8 +441,18 @@ for t, n in C(e for r in R for e in r['x'].get('el', [])).most_common():
     base_f = lambda r: bool(r['x'].get('rec'))
     more = lambda rows, mt: dict(ty=top(C(r['x']['t'] for r in mt if r['x'].get('t', 'Other') != 'Other'), 5, 2))
     w = block(R, base_f, hit, onegem, onegem, more=more, rankf=lambda r: r['x'].get('el', []))
-    emit('element', 'What people praise', slug(t), t, n, finish(w, [r for r in R if base_f(r)], hit), c='What people praise')
+    b, e = [r for r in R if base_f(r)], w['']
+    e['q'], e['gd'] = quarters(b, hit), districts([r for r in b if hit(r)], onegem, BASE_D['g'])
+    tr = [[y, pct(sum(hit(r) for r in b if r['x'].get('t') == y), sum(r['x'].get('t') == y for r in b)), sum(hit(r) for r in b if r['x'].get('t') == y)] for y in TYPES]
+    e['tr'] = sorted([x for x in tr if x[2] >= 2], key=lambda x: -x[1])[:8]
+    e['ce'] = top(C(x for r in b if hit(r) for x in r['x'].get('el', []) if x != t), 5, 2)
+    w[''] = {x: y for x, y in e.items() if y not in (None, [])}
+    emit('element', 'What people praise', slug(t), t, n, finish(w, b, hit), c='What people praise')
 NOT = {'No trend to name', 'Happy with trends generally', 'Other'}
+TV, TVN = {}, {}
+for f in 'xw':
+    c = C(r['x'].get(f) for r in R if r['x'].get(f) and r['x'][f] not in NOT)
+    TVN[f] = sum(c.values()); TV[f] = {t: pct(n, TVN[f]) for t, n in c.items()}
 for f, side, g, lo in (('x', 'stop', 'Trends people want gone', 10), ('w', 'more', 'Trends people want more of', 5)):
     for t, n in C(r['x'].get(f) for r in R).most_common():
         if not t or t in NOT or n < lo:
@@ -323,10 +460,24 @@ for f, side, g, lo in (('x', 'stop', 'Trends people want gone', 10), ('w', 'more
         hit = lambda r, t=t, f=f: r['x'].get(f) == t
         base_f = lambda r, f=f: r['x'].get(f) and r['x'][f] not in NOT
         w = block(R, base_f, hit, rankf=lambda r, f=f: [r['x'][f]])
+        if f == 'x':
+            w['']['q'] = quarters([r for r in R if base_f(r)], hit)
+        w['']['tv'] = [TV['x'].get(t, 0), TV['w'].get(t, 0)]
         emit('trend', g, side + '|' + slug(t), t, n, finish(w, [r for r in R if base_f(r)], hit, 'calc' if f == 'x' else None),
              c='Trend people want gone' if f == 'x' else 'Trend people want more of', side=side)
 
 # ---------------------------------------------------------------- operator survey
+def cross(rows):
+    """Of the operators under each pressure (10 or more), the share who have taken each action."""
+    S = lambda r, k: set(r[k].split('|'))
+    pr = [a for a, b in top(C(x for r in rows for x in S(r, 'pressures') if x), 6, 10)]
+    ac = [a for a, b in top(C(x for r in rows for x in S(r, 'actions') if x), 6, 5)]
+    if len(pr) < 3:
+        return None
+    return [pr, ac, [[round(100 * sum(a in S(r, 'actions') for r in rows if p in S(r, 'pressures')) / sum(p in S(r, 'pressures') for r in rows)) for a in ac] for p in pr],
+            [sum(p in S(r, 'pressures') for r in rows) for p in pr]]
+
+
 def op(rows):
     num = lambda k: [float(r[k]) for r in rows if re.fullmatch(r'\d+(\.\d+)?', str(r[k]).strip()) and float(r[k]) > 0]
     m = lambda x: round(sum(x) / len(x), 1) if x else None
@@ -334,6 +485,10 @@ def op(rows):
     return dict(n=len(rows), worse=round(100 * sum(r['vs_last_year'] in ('Worse', 'Much worse') for r in rows) / len(rows)),
                 better=round(100 * sum(r['vs_last_year'] in ('Better', 'Much better') for r in rows) / len(rows)),
                 fast=round(100 * sum(r['supplier_prices'] == 'Rising fast' for r in rows) / len(rows)),
+                vs=[sum(r['vs_last_year'] == x for r in rows) for x in ('Much worse', 'Worse', 'About the same', 'Better', 'Much better', 'Unsure')],
+                sp=[sum(r['supplier_prices'] == x for r in rows) for x in ('Rising fast', 'Rising slowly', 'Stable')],
+                h3=[num('conf_3m').count(i) for i in range(1, 11)], h12=[num('conf_12m').count(i) for i in range(1, 11)],
+                pa=cross(rows), ps=[[a, round(100 * b / len(rows))] for a, b in multi('pressures', 8)],
                 c3=m(num('conf_3m')), c12=m(num('conf_12m')), press=multi('pressures'), act=multi('actions'), sup=multi('support', 5), sig=multi('signals', 5))
 PU = G['pulse']
 emit('trading', 'Operators', 'all', 'All operators', len(PU), {'': op(PU)}, c='Trading conditions')
@@ -344,7 +499,10 @@ for s, n in C(r['segment'] for r in PU).most_common():
     if n >= 10 and s != 'Other':
         emit('trading', 'By type of business', slug(s), s, n, {'': op([r for r in PU if r['segment'] == s])}, c='Trading conditions')
 
-data = dict(n=len(R), n_all=P['n_all'], last=P['last'], opt=OPT, d=OUT)
+tvs = sorted({*[a for a, b in top(C(TV['x']), 10)], *[a for a, b in top(C(TV['w']), 8)]}, key=lambda t: -(TV['x'].get(t, 0) - TV['w'].get(t, 0)))
+data = dict(gr={COURSE[k] + '|' + g: v for (k, g), v in GRP.items()}, n=len(R), n_all=P['n_all'], last=P['last'], opt=OPT, d=OUT, qs=QS, dist=DIST, markets=PICK['markets'],
+            tv=[[t, TV['x'].get(t, 0), TV['w'].get(t, 0)] for t in tvs], tvn=[TVN['x'], TVN['w']],
+            au={c: [[r['l'], r['demand'], r['menus'], r['read']] for r in AU['rows'] if r['course'] == c] for c in ('Starter', 'Main', 'Side', 'Dessert')}, aun=AU['n'])
 open('partner/generator-data.js', 'w', encoding='utf-8').write('/* Generated by tools/build_generator.py. Partner only (behind sign-in). Aggregates only. */\nwindow.DM_GEN='
     + json.dumps(data, ensure_ascii=False, separators=(',', ':')) + ';\n')
 print('partner/generator-data.js:', len(OPT), 'subjects', dict(C(o[0] for o in OPT)), os.path.getsize('partner/generator-data.js') // 1024, 'KB')
@@ -396,6 +554,7 @@ body = f'''<main class="pg">
 <p class="pg-src">Source: Dream Menu, {NALL} interviews to {LAST_H}; ingredients, areas, kinds of venue and praise from the {len(R):,} on the response sheet. Trading conditions: {len(PU)} operators, 2026 Look Ahead survey. Qualitative fieldwork with a large base, not a representative survey. <a href="/how-it-works">How it works</a></p>
 </div></section>
 <script src="/partner/generator-data.js" defer></script>
+<script src="/generator-charts.js" defer></script>
 <script src="/generator.js" defer></script>
 </main>'''
 open('generator.html', 'w', encoding='utf-8').write(h + body + FOOT)

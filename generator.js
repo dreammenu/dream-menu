@@ -15,7 +15,7 @@
   var and = function (a) { return a.length < 2 ? a[0] || '' : a.slice(0, -1).join(', ') + ' and ' + a[a.length - 1]; };
   var names = function (a, n) { return (a || []).slice(0, n || 2).map(function (x) { return x[0]; }); };
   // lower case for use mid-sentence, keeping names that always take a capital
-  var CAPS = {}; ('Irn Bru Guinness Caesar Scottish British Coke Diet Aperol Negroni Yorkshire Indian Pakistani Italian Chinese Japanese Thai Mexican Middle Eastern Turkish Persian French Vietnamese Spanish African Caribbean Greek Korean Asian Sunday Basque Victoria BBQ BYOB Wellington Parmesan').split(' ').forEach(function (w) { CAPS[w.toLowerCase()] = w; });
+  var CAPS = {}; ('Irn Bru Guinness Caesar Scottish British Coke Diet Aperol Negroni Yorkshire Indian Pakistani Italian Chinese Japanese Thai Mexican Middle Eastern Turkish Persian French Vietnamese Spanish African Caribbean Greek Korean Asian Sunday Basque Victoria Dubai TikTok ASMR AI Michelin Edinburgh Glasgow Basque BBQ BYOB Wellington Parmesan').split(' ').forEach(function (w) { CAPS[w.toLowerCase()] = w; });
   var low = function (s) { return String(s).toLowerCase().replace(/[a-z]+/g, function (w) { return CAPS[w] || w; }); };
   function el(t, c, x) { var e = doc.createElement(t); if (c) e.className = c; if (x != null) e.textContent = x; return e; }
   function state() { var s = {}; for (var k in F) s[k] = F[k].value; return s; }
@@ -74,6 +74,8 @@
         : dir === 'down' ? (stop ? 'The backlash is easing: from ' : 'It is losing ground: from ') + was + ', a clear move.'
         : 'No clear change: from ' + was + ', which is within normal survey variation.');
     } else if (f !== 'area' && !q.w) add('There are not enough answers to say whether it is rising or falling.');
+    var su = !q.w && f === 'dish' && A.su && A.su[2] !== 'Not comparable' && A.su;
+    if (su) add(su[2] === 'Opportunity' ? 'It is under-listed: on ' + Math.round(su[1]) + '% of the ' + S.c.toLowerCase() + ' menus we read' + (su[3] ? ', at a typical £' + su[3].toFixed(2).replace('.00', '') : '') + '.' : 'It is on ' + Math.round(su[1]) + '% of the ' + S.c.toLowerCase() + ' menus we read' + (su[3] ? ', at a typical £' + su[3].toFixed(2).replace('.00', '') : '') + '.');
     var lead = A.lead >= 0 && !q.w ? GN[A.lead].toLowerCase() : '';
     if (lead) add((lead.charAt(0).toUpperCase() + lead.slice(1)) + ' choose it more than others do (' + pc(A.g[A.lead][0]) + ').');
     else if (!q.w && n >= 30 && f !== 'area') add('There is no clear difference between hospitality people, food creators and food lovers.');
@@ -112,6 +114,7 @@
       tourism: [at ? 'Include ' + at + ' in food trails and visitor guides.' : 'Use it in visitor guides alongside better-known names.', ar[0] && f !== 'area' ? 'Feature ' + ar[0][0].replace(/^(.*): (.*)$/, '$2, $1') + ', where it is named most.' : ''],
       lover: [pl[0] ? 'Try ' + pl[0][0] + (pl[1] ? ', then ' + pl[1][0] : '') + '.' : 'Ask your favourite local places about it.', pr ? 'If you love it, try ' + low(pr[0].replace(/ \(.*/, '')) + ' too.' : '']
     };
+    if (su && su[2] === 'Opportunity') rec({ operator: 'Consider adding it: demand is ahead of what menus offer.', supplier: 'Take it to venues that do not list it yet. Most menus do not.', brand: 'Build a venue partnership around it while few menus list it.', investor: 'Treat it as a gap: guests want it and few menus have it.' }[q.p]);
     (P[q.p] || []).forEach(rec);
     var dishy = f === 'dish' || f === 'drink';
     rec({ menu: dishy && !thin ? (strong ? 'Keep it on all year and do it well. Guests expect it.' : 'Run it as a special first and watch how it sells.') : f === 'ingredient' && W.ds ? 'Use it where people already want it: ' + low(and(names(W.ds))) + '.' : '',
@@ -131,46 +134,25 @@
     return { finds: finds, recs: recs, next: next };
   }
 
-  function bars(title, rows, fmt, note, max) {
-    var w = el('div'); w.appendChild(el('h4', null, title));
-    max = max || Math.max.apply(null, rows.map(function (r) { return r[1]; })) || 1;
-    rows.forEach(function (r) {
-      var b = el('div', 'gn-bar'), l = el(r[2] && typeof r[2] === 'string' ? 'a' : 'span', null, r[0]); if (l.tagName === 'A') l.href = r[2];
-      var t = el('i'), x = el('b'); x.style.width = (100 * r[1] / max).toFixed(1) + '%'; t.appendChild(x); t.setAttribute('aria-hidden', 'true');
-      b.appendChild(l); b.appendChild(el('em', null, fmt(r))); b.appendChild(t); w.appendChild(b);
-    });
-    if (note) w.appendChild(el('p', null, note));
-    return w;
-  }
-  var cnt = function (r) { return num(r[1]); };
-
   function show(scroll) {
     var q = state(), S = D.d[q.f + '|' + q.i]; out.textContent = '';
     if (!S) return;
     var A = S.w[''], W = q.f === 'trading' ? A : S.w[q.w] || A, T = read(q, S, W, A), box = el('div', 'gn-res');
     box.appendChild(el('p', 'eyebrow', 'Insights for you')); box.appendChild(el('h2', null, S.l));
     box.appendChild(el('p', 'gn-sub', S.c + (q.f === 'trading' ? ', 2026 Look Ahead survey' : ', views of ' + WHO[q.w])));
-    var K = q.f === 'trading' ? [['Trading worse than a year ago', W.worse + '%', 'of ' + W.n + ' operators'], ['Supplier prices rising fast', W.fast + '%', 'of ' + W.n + ' operators'], ['Confidence, next 3 months', W.c3.toFixed(1), 'average out of 10'], ['Confidence, next 12 months', W.c12.toFixed(1), 'average out of 10']]
-      : [['People', num(W.n), q.f === 'area' ? 'named a place here' : q.f === 'ingredient' || q.f === 'element' ? 'mention it' : 'gave this answer'], ['Share', pc(W.p), 'of ' + num(W.b) + (q.f === 'ingredient' ? ' interviews' : q.f === 'area' ? ' who named a mapped place' : q.f === 'element' ? ' recommendations' : ' answers')]];
-    if (q.f !== 'trading' && W.r) K.push(['Rank', '#' + W.r, 'of ' + W.of]);
-    if (!q.w && W.mv) K.push(['Change', pts(W.mv[2]), 'late 2025 to since April 2026: ' + (W.mv[3] ? 'a clear move' : 'no clear change')]);
-    var k = el('div', 'gn-kpis'); K.forEach(function (x) { var d = el('div'); d.appendChild(el('span', null, x[0])); d.appendChild(el('b', null, x[1])); d.appendChild(el('small', null, x[2])); k.appendChild(d); }); box.appendChild(k);
+    var sg = GNC.signals(q, S, A, D, low); box.appendChild(el('p', 'gn-say', sg.say)); box.appendChild(GNC.strip(sg));
+    if (q.w && q.f !== 'trading') box.appendChild(el('p', 'gn-note', 'The verdict above and the charts use everyone’s answers. The figures and findings below are for ' + WHO[q.w] + ' only.'));
+    if (q.w && q.f !== 'trading') {
+      var K = [['People', num(W.n), 'among ' + WHO[q.w]], ['Share', pc(W.p), 'of ' + num(W.b) + '; everyone: ' + pc(A.p)]]; if (W.r) K.push(['Rank', '#' + W.r, 'of ' + W.of + (A.r ? '; everyone: #' + A.r : '')]);
+      var k = el('div', 'gn-kpis'); K.forEach(function (x) { var d = el('div'); d.appendChild(el('span', null, x[0])); d.appendChild(el('b', null, x[1])); d.appendChild(el('small', null, x[2])); k.appendChild(d); }); box.appendChild(k);
+    }
     var two = el('div', 'gn-two');
     [['What the data says', T.finds, 'ul', ''], ['What to do', T.recs, 'ol', 'gn-recs']].forEach(function (x) {
       if (!x[1].length) return; var d = el('div', x[3]), u = el(x[2]); d.appendChild(el('h3', null, x[0])); x[1].forEach(function (t) { u.appendChild(el('li', null, t)); }); d.appendChild(u); two.appendChild(d);
     }); box.appendChild(two);
 
-    var g = el('div', 'gn-grid'), put = function (key, t, note) { if (W[key] && W[key].length) g.appendChild(bars(t, W[key], cnt, note)); };
-    if (q.f === 'trading') { put('press', 'Biggest pressures'); put('act', 'What operators have done'); put('sup', 'Support they want'); put('sig', 'Warning signs they see'); }
-    else if (W.n) {
-      if (!q.w && W.mv) g.appendChild(bars('Over time', [['Late 2025', W.mv[0]], ['Since April 2026', W.mv[1]]], function (r) { return pc(r[1]); }, 'Share of answers' + (q.f === 'drink' ? ' to the original drink question.' : ', weighted to the same mix of respondents.')));
-      if (A.g) g.appendChild(bars('Who names it', A.g.map(function (x, i) { return [GN[i], x[0]]; }), function (r) { return pc(r[1]); }, q.f === 'drink' ? 'Share of each group who named any drink, soft or alcoholic, so lower than the headline share.' : 'Share within each group.'));
-      put('pl', q.f === 'area' ? 'Places people name here' : q.f === 'element' ? 'Places praised for it' : q.f === 'venuetype' ? 'Places recommended' : 'Where people go for it', 'Number of people. Places named at least twice.');
-      put('ar', 'Areas'); put('wh', 'Where it turns up'); put('ds', q.f === 'area' ? 'What people go there for' : 'Dishes it goes with');
-      put('ig', 'Mentioned with it'); put('ty', 'Kinds of venue'); put('el', 'What people praise here');
-      if (W.pr) g.appendChild(bars('The same people also choose', W.pr, function (r) { return r[1].toFixed(1) + '×'; }, 'How many times as likely as average. Each rests on at least 5 people.'));
-    }
-    if (g.children.length) { var e = el('div', 'gn-ev'); e.appendChild(el('h3', null, 'The evidence')); e.appendChild(g); box.appendChild(e); }
+    var cs = GNC.cards(q, S, W, A, D, low), paint = null;
+    if (cs.length) { var e = el('div', 'gn-ev'); e.appendChild(el('h3', null, 'The evidence')); e.appendChild(el('p', 'gn-sub', cs.length + ' charts, starting with the one that best answers “' + F.r.options[F.r.selectedIndex].text.toLowerCase() + '”.')); paint = GNC.render(e, cs); box.appendChild(e); }
 
     var acts = el('div', 'gn-acts');
     if (S.u) { var a = el('a', 'tl-btn', 'Read more: ' + S.l.replace(' (all)', '')); a.href = S.u; acts.appendChild(a); }
@@ -181,7 +163,7 @@
       var done = function (ok) { c.textContent = ok ? 'Copied' : 'Could not copy'; setTimeout(function () { c.textContent = 'Copy these insights'; }, 2500); };
       if (navigator.clipboard) navigator.clipboard.writeText(t).then(function () { done(true); }, function () { done(false); }); else done(false);
     };
-    acts.appendChild(c); box.appendChild(acts); out.appendChild(box);
+    acts.appendChild(c); box.appendChild(acts); out.appendChild(box); if (paint) paint();
     try { history.replaceState(null, '', url(q)); } catch (x) {}
     if (scroll) out.scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'start' });
   }

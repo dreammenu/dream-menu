@@ -441,5 +441,6 @@ copyable as text. No data downloads.
 
 * `/generator`: pick a role, a reason and a subject (dish, drink, ingredient, area, kind of venue, what people praise, food trend, trading conditions) and get findings, recommendations and evidence. The page and form are open; results need a sign-in, because the figures are in `partner/generator-data.js`.
 * `tools/build_generator.py` writes the data file and the page; the wording is in `generator.js`, styles in `generator.css`. Run it after `build_venue_pages.py` and before `build_nav.py`. It stops if a dish share or the operator survey differs from `partner-data.js`.
+* `generator-charts.js` draws the verdict, the signal strip and the charts. `ORDER` sets which chart leads for each reason; `cards()` holds each chart's headline rule. Claims need enough answers behind them (a venue "owns" a dish only with 5 or more people and 20% of those naming a venue).
 * `tools/make_generator_rows.py` writes `tools/data/generator-rows.json` (ingredient and praise words, kinds of venue, trends, drinks) from a sheet export. New interviews need this rerun; until then they count in dishes but not in those subjects.
 * Areas show no change over time (it would track where guests live), and ingredient trends use food answers only (the drink question became two in August 2026).
