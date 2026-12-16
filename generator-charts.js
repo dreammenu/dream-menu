@@ -249,13 +249,22 @@
   }
 
   /* ---------- the cards ---------- */
-  var ORDER = { menu: ['su', 'gw', 'price', 'meal', 'kd', 'md', 'ex', 'hc', 'gi', 'dm', 'er'], stock: ['su', 'kd', 'md', 'ex', 'fam', 'time', 'co', 'gi'], trends: ['time', 'gtime', 'mom', 'tv', 'su'], content: ['gw', 'wy', 'own', 'kf', 'meal', 'dm', 'tv', 'co'], location: ['dz', 'ms', 'map', 'kf', 'gi', 'ci', 'own'],
+  var ORDER = { sell: ['su', 'own', 'kf', 'gw', 'price', 'meal', 'ds', 'co', 'ps', 'act'], menu: ['su', 'gw', 'price', 'meal', 'kd', 'md', 'ex', 'hc', 'gi', 'dm', 'er'], stock: ['su', 'kd', 'md', 'ex', 'fam', 'time', 'co', 'gi'], trends: ['time', 'gtime', 'mom', 'tv', 'su'], content: ['gw', 'wy', 'own', 'kf', 'meal', 'dm', 'tv', 'co'], location: ['dz', 'ms', 'map', 'kf', 'gi', 'ci', 'own'],
     benchmark: ['kf', 'price', 'own', 'gw', 'rank', 'su', 'er', 'tr'], trading: ['vs', 'pa', 'hist'], eat: ['kf', 'own', 'map', 'dm', 'meal'] };
   function cards(q, S, W, A, D, low, find, B) {       // B: the subject compared with, if any
     var C = [], nm = clean(S.l), f = q.f, me = f + '|' + q.i, add = function (k, kick, claim, sub, draw, head, rows, note, wide) { C.push({ k: k, kick: kick, claim: claim, sub: sub, draw: draw, head: head, rows: rows, note: note, wide: wide }); };
     var cap = function (s) { return s.charAt(0).toUpperCase() + s.slice(1); };
     var peers = D.opt.filter(function (o) { return o[0] === f && (f === 'area' ? D.d[f + '|' + o[2]].c === S.c : D.d[f + '|' + o[2]].c === S.c); }).map(function (o) { return { k: f + '|' + o[2], s: D.d[f + '|' + o[2]] }; });
     var CN = { Starter: 'starters', Main: 'mains', Side: 'sides', Dessert: 'desserts', 'Soft drink': 'soft drinks', 'Alcoholic drink': 'alcoholic drinks', Ingredient: 'ingredients', 'Kind of venue': 'kinds of venue', 'What people praise': 'things people praise', District: 'districts', 'City or town': 'cities and towns', 'Trend people want gone': 'tired trends', 'Trend people want more of': 'wanted trends' }[S.c];
+
+    if ((q.p === 'sales' || q.p === 'supplier') && S.ac) {
+      var kn = S.ac.filter(function (x) { return x[5] === 'k'; }), pi = S.ac.filter(function (x) { return x[5] === 'p'; }), dd = f === 'dish' || f === 'drink' || f === 'ingredient';
+      add('ac', 'Accounts to call', dd && pi.length ? 'Pitch ' + pi.length + (kn.length ? ' and protect ' + kn.length : '') : kn.length + ' account' + (kn.length > 1 ? 's' : '') + ' to start with', dd ? 'From the rep sheet. Tier A is the top 25 accounts, B the next 50' : 'From the rep sheet, best score first. Tier A is the top 25 accounts', function () {
+        var b = el('div', 'gc-acs'), part = function (t, L) { if (!L.length) return; var d = el('div'), u = el('ol', 'gc-ac'); if (t) d.appendChild(el('h5', null, t)); L.forEach(function (x) { var li = el('li'), a = el('a', null, x[0]); a.href = x[1]; li.appendChild(el('i', 't' + x[3], x[3])); var m = el('div'); m.appendChild(a); m.appendChild(el('small', null, x[2] + ' · ' + x[4])); li.appendChild(m); u.appendChild(li); }); d.appendChild(u); b.appendChild(d); };
+        part(dd ? (f === 'ingredient' ? 'Pitch it: named for a dish it suits, not yet for ' + low(nm) : 'Pitch it: named for something similar, not for it') : '', dd ? pi : kn); if (dd) part('Protect it: already named for it', kn);
+        var all = el('a', 'gn-link', 'Open the full rep sheet'); all.href = A.rg ? '/partner/accounts?range=' + encodeURIComponent(A.rg) : '/partner/accounts'; b.appendChild(all); return b;
+      }, ['Account', 'Town', 'Tier', 'Why', 'Type'], S.ac.map(function (x) { return [x[0], x[2], x[3], x[4], dd ? (x[5] === 'p' ? 'Pitch' : 'Protect') : '']; }), dd ? 'Not being named is not proof that a venue does not sell it. Check the menu first.' : null, true);
+    }
 
     if (f === 'trading') {
       var all = D.d['trading|all'].w[''], seg = q.i !== 'all', K = [['k1', 'Much worse'], ['k2', 'Worse'], ['k0', 'About the same'], ['k3', 'Better'], ['k4', 'Much better'], ['kx', 'Unsure']];
@@ -359,7 +368,7 @@
   }
   var BASE = ['time', 'su', 'gw', 'price', 'kf', 'ms', 'own', 'md', 'wy', 'ex', 'gi', 'mom', 'tv', 'map', 'dz', 'meal', 'dm', 'co', 'who', 'rank', 'kd', 'fam', 'gtime', 'hc', 'cm', 'ci', 'er', 'tr', 'vs', 'pa', 'hist', 'ps', 'act', 'sig', 'sup'];
   function sort(C, r) {
-    var o = (ORDER[r] || []).concat(BASE), ix = function (c) { var i = o.indexOf(c.k); return i < 0 ? 99 : i; };
+    var o = ['ac'].concat(ORDER[r] || [], BASE), ix = function (c) { var i = o.indexOf(c.k); return i < 0 ? 99 : i; };
     C.forEach(function (c, i) { c.i = i; }); C.sort(function (a, b) { return ix(a) - ix(b) || a.i - b.i; });
     // lay out without holes: wide cards take a row, the others go in pairs
     var out = [], hold = null; if (C[0]) { C[0].lead = C[0].wide = 1; }

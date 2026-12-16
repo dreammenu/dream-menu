@@ -9,7 +9,7 @@
   var F = { p: $('gn-persona'), r: $('gn-reason'), f: $('gn-focus'), i: $('gn-item'), w: $('gn-who') };
   var WHO = { '': 'everyone interviewed', I: 'hospitality people', C: 'food creators', E: 'food lovers' };
   var GN = ['Hospitality people', 'Food creators', 'Food lovers'];
-  var SUGGEST = { operator: ['menu', 'dish'], supplier: ['stock', 'dish'], brand: ['trends', 'ingredient'], creator: ['content', 'trend'], investor: ['location', 'area'], tourism: ['location', 'area'], lover: ['eat', 'dish'] };
+  var SUGGEST = { operator: ['menu', 'dish'], sales: ['sell', 'dish'], supplier: ['stock', 'dish'], brand: ['trends', 'ingredient'], creator: ['content', 'trend'], investor: ['location', 'area'], tourism: ['location', 'area'], lover: ['eat', 'dish'] };
   var pc = function (x) { return x.toFixed(1) + '%'; }, num = function (x) { return x.toLocaleString('en-GB'); };
   var pts = function (x) { return (x > 0 ? '+' : x < 0 ? '−' : '') + Math.abs(x).toFixed(1) + ' pts'; };
   var and = function (a) { return a.length < 2 ? a[0] || '' : a.slice(0, -1).join(', ') + ' and ' + a[a.length - 1]; };
@@ -122,6 +122,21 @@
     var st = (history.state && history.state.trail) || []; if (!st.length) return null;
     var n = el('nav', 'gn-trail'), b = el('button', null, '← Back to ' + st[st.length - 1]); n.setAttribute('aria-label', 'Back'); b.type = 'button'; b.onclick = function () { history.back(); }; n.appendChild(b); return n;
   }
+  function copier(b, text, label) {
+    b.onclick = function () {
+      var done = function (ok) { b.textContent = ok ? 'Copied' : 'Could not copy'; setTimeout(function () { b.textContent = label; }, 2500); };
+      if (navigator.clipboard) navigator.clipboard.writeText(text()).then(function () { done(true); }, function () { done(false); }); else done(false);
+    };
+  }
+  function script(T) { return T.say.map(function (x) { return x[0] + ': ' + x[1]; }).concat(T.obj.map(function (x) { return 'If they say “' + x[0] + '” ' + x[1]; }), T.team ? ['For the team: ' + T.team] : []); }
+  function pitch(q, S, T) {
+    var s = el('section', 'gn-pitch'), h = el('div', 'gn-ph'), b = el('button', 'tl-btn alt', 'Copy the script'), g = el('div', 'gn-pg'), a = el('dl'), o = el('div', 'gn-ob'); b.type = 'button';
+    h.appendChild(el('h3', null, 'What to say')); h.appendChild(b); s.appendChild(h); copier(b, function () { return script(T).join('\n'); }, 'Copy the script');
+    T.say.forEach(function (x) { a.appendChild(el('dt', null, x[0])); a.appendChild(el('dd', null, x[1])); }); g.appendChild(a);
+    o.appendChild(el('h4', null, 'If they push back')); T.obj.forEach(function (x, i) { var d = el('details'); d.open = !i; d.appendChild(el('summary', null, '“' + x[0] + '”')); d.appendChild(el('p', null, x[1])); o.appendChild(d); }); g.appendChild(o); s.appendChild(g);
+    if (T.team) { var t = el('p', 'gn-team'); t.appendChild(el('b', null, 'For the team: ')); t.appendChild(doc.createTextNode(T.team)); s.appendChild(t); }
+    s.appendChild(el('p', 'gn-sub', 'Figures come from Dream Menu. The wording is a suggestion: put it in your own words.')); return s;
+  }
   function plan(q, S, B) {
     var key = 'dm-plan:' + [q.p, q.f, q.i].join(':'), done = store.get(key), d = el('section', 'gn-plan'), o = el('ol'), h = el('div', 'gn-planh'), n = el('span'), m = el('i'), f = el('b'); m.appendChild(f);
     var tally = function () { n.textContent = done.length + ' of ' + B.plan.length + ' done'; f.style.width = 100 * done.length / B.plan.length + '%'; };
@@ -159,6 +174,7 @@
       li.appendChild(w); ol.appendChild(li);
     }); rs.appendChild(ol);
     var two = el('div', 'gn-two'); two.appendChild(rs); two.appendChild(plan(q, S, G)); box.appendChild(two);
+    if (G.pitch) box.appendChild(pitch(q, S, G.pitch));
     var fd = el('details', 'gn-finds'), ul = el('ul'); fd.open = true; fd.appendChild(el('summary', null, 'What the data says')); T.finds.forEach(function (t) { ul.appendChild(el('li', null, t)); }); fd.appendChild(ul); box.appendChild(fd);
 
     var cs = GNC.cards(q, S, W, A, D, low, find, C), paint = null;
@@ -169,7 +185,7 @@
     T.next.slice(0, 3).forEach(function (n) { var o = D.opt.filter(function (o) { return o[0] === n[0] && o[2].indexOf(n[1]) === 0; })[0]; if (!o) return; var b = el('button', 'tl-btn alt', n[2]); b.type = 'button'; b.setAttribute('data-go', n[0] + '::' + o[2]); acts.appendChild(b); });
     var c = el('button', 'tl-btn alt', 'Copy the plan'); c.type = 'button';
     c.onclick = function () {
-      var t = [S.l + ' (' + S.c + ')', sg.say, '', 'What to do'].concat(G.recs.map(function (x, i) { return (i + 1) + '. ' + x.d + (x.idea ? ' (idea to test)' : ' Why: ' + x.w); }), ['', 'Next steps'], G.plan.map(function (x) { return '• ' + x.t + ': ' + x.d + ' Done when: ' + x.m + '.'; }), ['', 'What the data says'], T.finds.map(function (x) { return '• ' + x; }), ['', 'Source: Dream Menu, www.dream-menu.com']).join('\n');
+      var t = [S.l + ' (' + S.c + ')', sg.say, '', 'What to do'].concat(G.recs.map(function (x, i) { return (i + 1) + '. ' + x.d + (x.idea ? ' (idea to test)' : ' Why: ' + x.w); }), ['', 'Next steps'], G.plan.map(function (x) { return '• ' + x.t + ': ' + x.d + ' Done when: ' + x.m + '.'; }), G.pitch ? ['', 'What to say'].concat(script(G.pitch)) : [], G.pitch && S.ac ? ['', 'Accounts'].concat(S.ac.map(function (x) { return '• ' + x[0] + ', ' + x[2] + ' (tier ' + x[3] + '): ' + x[4]; })) : [], ['', 'What the data says'], T.finds.map(function (x) { return '• ' + x; }), ['', 'Source: Dream Menu, www.dream-menu.com']).join('\n');
       var done = function (ok) { c.textContent = ok ? 'Copied' : 'Could not copy'; setTimeout(function () { c.textContent = 'Copy the plan'; }, 2500); };
       if (navigator.clipboard) navigator.clipboard.writeText(t).then(function () { done(true); }, function () { done(false); }); else done(false);
     };

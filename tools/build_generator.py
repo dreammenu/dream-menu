@@ -295,6 +295,7 @@ def emit(focus, group, key, label, n, per_who, **extra):
     OUT[focus + '|' + key] = dict(extra, l=label, w=per_who)
 
 
+ALLV = {}   # every venue named for a subject, for the sales role's accounts
 def block(allrows, base_f, hit, places=None, ar=None, ing=None, pk=None, more=None, rankf=None):
     """One subject's figures for everyone and for each respondent group."""
     res = {}
@@ -309,6 +310,8 @@ def block(allrows, base_f, hit, places=None, ar=None, ing=None, pk=None, more=No
                 o['r'], o['of'] = 1 + sum(v > len(mt) for v in c.values()), len(c)
         if mt:
             if places:
+                if not g:
+                    ALLV[id(res)] = C(v for r in mt for v in places(r))
                 o['pl'] = [[venue_name(a), b, LINK[a]] for a, b in top(C(v for r in mt for v in places(r)), 6, 2)]
             if ar:
                 c = C(a for r in mt for a in {x for v in ar(r) for x in areas_of(v)} if ':' in a or a not in ('Glasgow', 'Edinburgh'))
@@ -584,6 +587,61 @@ for s, n in C(r['segment'] for r in PU).most_common():
     if n >= 10 and s != 'Other':
         emit('trading', 'By type of business', slug(s), s, n, {'': op([r for r in PU if r['segment'] == s])}, c='Trading conditions')
 
+# ---------------------------------------------------------------- accounts for the sales role (16 Dec 2026), from the rep sheet
+# ac = [name, page, town, tier, reason, kind]: kind k = guests already name it for this, p = strong in the range but not named for it
+SELL = load('partner/sell-data.js', 'DM_SELL')
+_norm = lambda s: re.sub(r' \(all\)$', '', s or '').lower()
+_page = {}
+for _i in VN:
+    if vpage(VN[_i]):
+        _page.setdefault(vpage(VN[_i]).split('/')[-1], _i)
+ACC = []
+for v in SELL['v']:
+    d = [dict(x, r=r) for r, o in v['r'].items() for x in o['s']]
+    ACC.append(dict(v, d=sorted(d, key=lambda x: -x['k']), ar=areas_of(_page.get(v['p'], '')) or [v['c']]))
+_PROPER = {'Irn', 'Guinness', 'Caesar', 'Scottish', 'British', 'Coke', 'Negroni', 'Aperol', 'Yorkshire', 'Sunday', 'Korean', 'Vietnamese', 'Thai', 'Japanese', 'Italian', 'French', 'Greek', 'Turkish', 'Mexican', 'Spanish', 'Basque', 'Indian', 'Old', 'Victoria', 'Cullen', 'Peking', 'Beef'} - {'Beef'}
+_lo = lambda d: d if d.split()[0].strip(',') in _PROPER else d[0].lower() + d[1:]
+def acc(v, why, kind):
+    return [v['n'], '/venue/' + v['p'], v['c'], v['tier'], why + ('. Check it is still open' if v.get('ch') else ''), kind]
+_times = lambda k: 'once' if k == 1 else 'twice' if k == 2 else f'{k} times'
+def accounts(o, rng, cos, label, dishes=(), nk=6, np_=6):
+    allv, ds, known, pitch = {vpage(VN[i]).split('/')[-1]: n for i, n in ALLV.get(id(o['w']), {}).items() if i in VN}, {_norm(x) for x in dishes}, [], []
+    for v in ACC:
+        n = allv.get(v['p']) or (0 if dishes else sum(x['k'] for x in v['d'] if _norm(x['d']) == _norm(o['l'])))
+        if n:
+            known.append((0, n, v['sc'], acc(v, label + ' ' + _times(n), 'k')))
+            continue
+        s = [x for x in v['d'] if (_norm(x['d']) in ds if dishes else x['r'] == rng)]
+        if s:
+            b = sorted(s, key=lambda x: (x['co'] not in cos, -x['k']))[0]
+            pitch.append((b['co'] in cos, b['k'] if dishes else v['r'][rng]['x'], v['sc'], acc(v, 'Named for ' + _lo(b['d']) + ' ' + _times(b['k']), 'p')))
+    f = lambda L, n: [x[3] for x in sorted(L, key=lambda x: (-x[0], -x[1], -x[2], x[3][0]))[:n]]
+    return f(known, nk) + f(pitch, np_)
+_by = {v['n']: v for v in ACC}
+_cut = (__import__('datetime').date.fromisoformat(SELL['status']['extract']) - __import__('datetime').timedelta(days=90)).isoformat()
+for k, o in OUT.items():
+    f, w = k.split('|')[0], o['w']['']
+    if f in ('dish', 'drink'):
+        a = accounts(o, w.get('rg'), (o['c'],) if f == 'dish' else ('Drink', 'Soft drink', 'Alcoholic drink'), 'Named for it')
+    elif f == 'ingredient':
+        a = accounts(o, None, (), 'Named with it', [x[0] for x in (w.get('ds') or [])[:3]] or ['-'])
+    elif f == 'area':
+        here = [v for v in ACC if _norm(o['l']) in [_norm(x) for x in v['ar']]]
+        a = [acc(v, 'Open with ' + _lo(v['d'][0]['d']) + ', named ' + _times(v['d'][0]['k']), 'k') for v in sorted(here, key=lambda v: -v['sc'])[:8]]
+        o['an'] = [len(here), sum(v['tier'] == 'A' for v in here)]
+        mk = o['l'].split(':')[0]
+        nl = sum(x['mk'] == mk and x['d'] >= _cut for x in SELL['leads'])
+        if nl:
+            o['nl'] = [mk, nl]
+    elif f in ('venuetype', 'element'):
+        a = [acc(_by[x[0]], 'Open with ' + _lo(_by[x[0]]['d'][0]['d']), 'k') for x in (w.get('pl') or []) if x[0] in _by]
+    elif f == 'trading':
+        a = [acc(v, 'Open with ' + _lo(v['d'][0]['d']), 'k') for v in sorted(ACC, key=lambda v: -v['sc'])[:8]]
+    else:
+        a = []
+    if a:
+        o['ac'] = a
+
 tvs = sorted({*[a for a, b in top(C(TV['x']), 10)], *[a for a, b in top(C(TV['w']), 8)]}, key=lambda t: -(TV['x'].get(t, 0) - TV['w'].get(t, 0)))
 data = dict(pr={x['course']: [x['median'], x['lo'], x['hi'], x['n']] for x in AU['prices']}, gr={COURSE[k] + '|' + g: v for (k, g), v in GRP.items()}, n=len(R), n_all=P['n_all'], last=P['last'], opt=OPT, d=OUT, qs=QS, dist=DIST, markets=PICK['markets'],
             tv=[[t, TV['x'].get(t, 0), TV['w'].get(t, 0)] for t in tvs], tvn=[TVN['x'], TVN['w']],
@@ -608,15 +666,15 @@ for prop, val in (('name="description"', DESC), ('property="og:description"', DE
 h = re.sub(r'(<link rel="canonical" href=")[^"]*', lambda m: m.group(1) + 'https://www.dream-menu.com/generator', h)
 if '/pages.css' not in h:
     h = h.replace('<link rel="stylesheet" href="/brand.css">', '<link rel="stylesheet" href="/brand.css">\n<link rel="stylesheet" href="/pages.css">', 1)
-h = h.replace('</head>', '<link rel="stylesheet" href="/generator.css?v=20261216b">\n</head>', 1)
+h = h.replace('</head>', '<link rel="stylesheet" href="/generator.css?v=20261216c">\n</head>', 1)
 sel = lambda i, opts: f'<select id="{i}"><option value="">Choose one</option>' + ''.join(f'<option value="{a}">{b}</option>' for a, b in opts) + '</select>'
-PERSONA = [('operator', 'Restaurant owner, chef or manager'), ('supplier', 'Supplier or distributor'), ('brand', 'Food or drink brand'), ('creator', 'Food creator, PR or marketer'),
+PERSONA = [('operator', 'Restaurant owner, chef or manager'), ('sales', 'Sales rep or sales team'), ('supplier', 'Supplier or distributor'), ('brand', 'Food or drink brand'), ('creator', 'Food creator, PR or marketer'),
            ('investor', 'Investor, landlord or opening a venue'), ('tourism', 'Tourism, events or local authority'), ('lover', 'Food lover')]
-REASON = [('menu', 'Plan or refresh a menu'), ('stock', 'Decide what to stock or sell'), ('trends', 'Spot what is rising or falling'), ('content', 'Find content and story ideas'),
+REASON = [('menu', 'Plan or refresh a menu'), ('sell', 'Prepare a sales call or visit'), ('stock', 'Decide what to stock or sell'), ('trends', 'Spot what is rising or falling'), ('content', 'Find content and story ideas'),
           ('location', 'Choose or understand a location'), ('benchmark', 'Benchmark against the best'), ('trading', 'Understand trading conditions'), ('eat', 'Find somewhere great to eat')]
 FOCUS = [('dish', 'A dish'), ('drink', 'A drink'), ('ingredient', 'An ingredient'), ('area', 'An area'), ('venuetype', 'A kind of venue'), ('element', 'What people praise (service, value, vibe)'),
          ('trend', 'A food trend'), ('trading', 'Trading conditions')]
-QUICK = [('supplier|trends|dish|s|scallops', 'Supplier: is scallop demand moving?'), ('operator|menu|ingredient|truffle', 'Chef: should truffle stay on my menu?'),
+QUICK = [('sales|sell|dish|s|scallops', 'Sales rep: who to call about scallops?'), ('supplier|trends|dish|s|scallops', 'Supplier: is scallop demand moving?'), ('operator|menu|ingredient|truffle', 'Chef: should truffle stay on my menu?'),
          ('investor|location|area|glasgow-southside', 'Opening a venue: Glasgow Southside'), ('creator|content|trend|stop|matcha', 'Creator: the matcha backlash'), ('operator|trading|trading|all', 'Operator: how is trading?')]
 for q, _ in QUICK:
     f, key = q.split('|', 3)[2:]
@@ -639,9 +697,9 @@ body = f'''<main class="pg">
 <p class="pg-src">Source: Dream Menu, {NALL} interviews to {LAST_H}; ingredients, areas, kinds of venue and praise from the {len(R):,} on the response sheet. Trading conditions: {len(PU)} operators, 2026 Look Ahead survey. Qualitative fieldwork with a large base, not a representative survey. <a href="/how-it-works">How it works</a></p>
 </div></section>
 <script src="/partner/generator-data.js" defer></script>
-<script src="/generator-charts.js?v=20261216b" defer></script>
-<script src="/generator-plays.js?v=20261216b" defer></script>
-<script src="/generator.js?v=20261216b" defer></script>
+<script src="/generator-charts.js?v=20261216c" defer></script>
+<script src="/generator-plays.js?v=20261216c" defer></script>
+<script src="/generator.js?v=20261216c" defer></script>
 </main>'''
 open('generator.html', 'w', encoding='utf-8').write(h + body + FOOT)
 sm = open('sitemap.xml', encoding='utf-8').read()

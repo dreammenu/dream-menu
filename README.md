@@ -454,3 +454,7 @@ copyable as text. No data downloads.
 ## 16 December 2026: visual fixes
 * `sw.js` now fetches scripts and styles from the network first (the saved copy is only for offline), so a new page never runs with old chart code. Images and fonts are still served from the saved copy.
 * Scatter charts in `build_menus.py` and `quarterly_report.py` are drawn twice: `.sv-wide` and, for phones, `.sv-phone` with full-size type. Other wide drawings on report pages scroll inside their own frame (`case.js`).
+
+## 16 December 2026: sales role in the insights generator
+* Role "Sales rep or sales team" (`sales`) and goal "Prepare a sales call or visit" (`sell`). `sales()` in `generator-plays.js` writes the recommendations, the script ("What to say", "If they push back", "For the team") and the steps.
+* Accounts (`ac` in `partner/generator-data.js`) come from the rep sheet (`partner/sell-data.js`), so `build_playbook.py` must run before `build_generator.py`. "Protect" = guests already name the venue for it; "Pitch" = named for something similar in the range and never for it, checked against every mention.

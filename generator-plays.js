@@ -303,5 +303,124 @@
     if (thin && f !== 'trading') out.forEach(function (c) { c.thin = 1; });
     return { recs: out, plan: P.slice(0, 3) };
   }
-  window.GNP = { build: build };
+
+  /* ---------- sales reps and sales teams (16 Dec 2026): who to call, what to say, what to do next ---------- */
+  function sales(q, S, W, A, H) {
+    var low = H.low, f = q.f, l = S.l.replace(' (all)', ''), it = low(l), D = H.D, num = function (x) { return Number(x).toLocaleString('en-GB'); }, base = build({ p: 'supplier', r: q.r === 'sell' ? 'stock' : q.r, f: f, i: q.i, w: q.w }, S, W, A, H), C = [], P = [], T = { say: [], obj: [] };
+    var R = function (s, d, w, o) { o = o || {}; C.push({ s: s, d: d, w: w || '', idea: o.idea ? 1 : 0, go: o.go, url: o.url }); };
+    var step = function (t, d, m, o) { P.push({ t: t, d: d, m: m, go: (o || {}).go, url: (o || {}).url, lab: (o || {}).lab }); };
+    var say = function (k, t) { if (t) T.say.push([k, t]); }, obj = function (a, b) { T.obj.push([a, b]); };
+    var ac = S.ac || [], kn = ac.filter(function (x) { return x[5] === 'k'; }), pi = ac.filter(function (x) { return x[5] === 'p'; }), two = function (a, n) { return and(a.slice(0, n || 2).map(function (x) { return x[0]; })); };
+    var rep = { url: A.rg ? '/partner/accounts?range=' + encodeURIComponent(A.rg) : '/partner/accounts', lab: 'Open the rep sheet' }, mv = A.mv, clear = mv && mv[3], moved = mv ? pc(mv[0]) + ' in late 2025, ' + pc(mv[1]) + ' since April 2026: ' + (clear ? 'a clear move' : 'no clear change') + '.' : '';
+    var su = A.su && A.su[2] !== 'Not comparable' ? A.su : null, pm = A.pm && A.pm.q ? A.pm : null, p1 = (A.pl || [])[0], cs = S.c.toLowerCase();
+    var st = (A.st || []).filter(function (x) { return x[1] >= 4 && x[2] >= 1.3 * x[3]; }).sort(function (a, b) { return b[2] - a[2]; })[0], prn = (A.pr || [])[0];
+    var supplied = function () { obj('We already have a supplier.', 'Ask for one line, not the whole order: “Try this one beside what you buy now for four weeks, then compare the sales.”'); };
+    var notTrend = function () { if (mv) obj('Is it just a trend?', clear ? (mv[2] > 0 ? 'It has grown: ' : 'Be straight, it has slipped: ') + moved : 'Give the figures and let them judge: ' + moved); };
+
+    if (f === 'dish' || f === 'drink') {
+      var I = f === 'dish' ? dishIdea(l) : DRINK[l], kit = I ? (f === 'dish' ? I[2] : I[1]) : it, who = f === 'dish' ? cs + ' answers' : cs + ' answers';
+      var keep = pm ? pm.q[1] / 1.2 * .7 : 0;
+      if (pi.length) R(10, 'Call ' + two(pi) + ' first.', pi.slice(0, 2).map(function (x) { return x[0] + ' (tier ' + x[3] + '): ' + low(x[4].charAt(0)) + x[4].slice(1); }).join('. ') + '. Neither is named for ' + it + ' by our guests, so check the menu before you go.', { url: pi[0][1] });
+      if (kn.length) R(pi.length ? 8.6 : 10, (kn.length > 1 ? 'Protect and grow ' : 'Start with ') + two(kn) + '.', kn[0][4] + ' by guests' + (kn[1] ? '; ' + kn[1][0] + ': ' + low(kn[1][4].charAt(0)) + kn[1][4].slice(1) : '') + '. Offer a better spec, not a new dish.', { url: kn[0][1] });
+      if (su) R(9.4, su[1] < 50 ? 'Open with the gap: about ' + Math.round(100 - su[1]) + ' in every 100 ' + cs + ' menus do not list ' + it + '.' : 'Sell the upgrade, not the dish: most menus already list ' + it + '.', pc(su[0]) + ' of guests want it. ' + D.aun + ' Scottish menus read.');
+      else R(9, 'Open with demand: ' + pc(A.p) + ' of ' + who + ' name ' + it + '.', 'Number ' + A.r + ' of ' + A.of + '.');
+      if (prn) R(8, 'Sell the pair: ' + it + ' with ' + low(prn[0].replace(/ \((.*)\)$/, '')) + '.', 'People who choose ' + it + ' are ' + prn[1].toFixed(1) + ' times as likely as average to pick it (' + prn[2] + ' people). Two lines on one order.');
+      if (pm) R(7.8, 'Talk about what they keep, not what it costs.', 'At the typical menu price of ' + gbp(pm.q[1]) + ' and a 30% ingredient cost, a kitchen keeps about ' + gbp(Math.round(keep * 100) / 100) + ' a portion after VAT, before staff and rent.');
+      if (I) R(7.2, 'Carry ' + kit + ' in the sample bag.', '', { idea: 1 });
+      say('Open', su && su[2] === 'Opportunity' ? '“' + pc(su[0]) + ' of guests name ' + it + ' as their dream ' + cs + ', but only ' + p0(su[1]) + ' of Scottish menus list it. Is it on yours?”' : su && su[2] === 'Expected' ? '“Guests expect ' + it + ': ' + p0(su[1]) + ' of menus have it. What makes yours the one they name?”' : su && su[2] === 'Crowded' ? '“' + p0(su[1]) + ' of menus list ' + it + ', but only ' + pc(su[0]) + ' of guests dream of it. Is yours earning its place?”' : '“' + pc(A.p) + ' of guests name ' + it + ' as their dream ' + (f === 'dish' ? cs : 'drink') + '. Where does it sit on your menu?”');
+      say('Prove it', p1 ? '“Guests name ' + p1[0] + ' for it more than anywhere else' + (st ? ', and ' + p0(st[2]) + ' of people who want it say “' + low(st[0]) + '”' : '') + '.”' : st ? '“' + p0(st[2]) + ' of people who want it say “' + low(st[0]) + '”.”' : '');
+      say('The money', pm ? '“It sells at around ' + gbp(pm.q[1]) + '. Keep ingredients to 30% and you hold about ' + gbp(Math.round(keep * 100) / 100) + ' a portion after VAT.”' : '');
+      say('Ask', '“Can I bring ' + kit + ' for a four-week trial, and we look at the sales together?”');
+      if (su && su[1] >= 5) obj('My customers do not ask for it.', su[2] === 'Opportunity' || su[2] === 'Expected' ? 'Offer it as a special first and let the sales decide. ' + pc(su[0]) + ' of the guests we asked name it as their dream ' + cs + '.' : 'They may be right: only ' + pc(su[0]) + ' of guests want it. Move to a stronger line.');
+      notTrend(); supplied();
+      step('Before you call', 'Check the menus of ' + (pi.length ? two(pi, 3) : kn.length ? two(kn, 3) : 'five accounts') + ' for ' + it + '.', 'You know who lists it and at what price', rep);
+      step('This week', 'Call or visit those accounts with the opening line' + (I ? ' and samples of ' + kit : '') + '.', 'Two tastings booked');
+      step('Four weeks later', 'Go back with the sales, then ask for the next line' + (prn ? ': ' + low(prn[0].replace(/ \((.*)\)$/, '')) : '') + '.', 'A repeat order, or a clear reason why not', { url: '/tested-ideas#trial', lab: 'Plan the trial' });
+      T.team = 'Give each rep five accounts from the list below. Compare notes on one question each Friday: which opening line got a tasting?';
+    }
+    if (f === 'ingredient') {
+      var ds = (A.ds || [])[0], co = (A.co || []).filter(function (x) { return !ds || low(ds[0]).indexOf(low(x[0])) < 0; }).sort(function (a, b) { return b[2] - a[2]; })[0], mi = A.mi;
+      if (pi.length) R(10, 'Call ' + two(pi) + ' first.', pi[0][0] + ' (tier ' + pi[0][3] + '): ' + low(pi[0][4].charAt(0)) + pi[0][4].slice(1) + ', a dish guests like with ' + it + '. No guest has named it with ' + it + ' there yet.', { url: pi[0][1] });
+      if (kn.length) R(8.2, 'Use ' + two(kn) + ' as your proof.', 'Guests already name ' + it + ' there.', { url: kn[0][1] });
+      if (ds) R(9.4, 'Sell the dish, then the ingredient: ' + low(ds[0]) + '.', ds[1] + ' people name the two together, more than any other dish.', { go: H.find('dish', ds[0]) || H.find('drink', ds[0]) });
+      if (co) R(8.6, 'Offer ' + it + ' and ' + low(co[0]) + ' together.', 'The two turn up together ' + co[2].toFixed(1) + ' times as often as chance (' + co[1] + ' answers).', { go: H.find('ingredient', co[0]) });
+      if (mi) R(8, mi[2] >= 40 ? 'Pitch a better version: most kitchens already buy it.' : 'Pitch it as a way to stand out.', mi[2] + '% of the Scottish menus we read print it at least once. ' + pc(A.p) + ' of people mention it.');
+      say('Open', ds ? '“Guests who want ' + low(ds[0]) + ' often mention ' + it + '. What do you use in yours?”' : '“' + pc(A.p) + ' of guests mention ' + it + ' in their dream menu. Where do you use it?”');
+      say('Prove it', mi ? '“' + (mi[2] < 40 ? 'Only ' : '') + mi[2] + '% of Scottish menus print it' + (st ? ', and guests describe the dish as “' + low(st[0]) + '”' : '') + '.”' : '');
+      say('Ask', '“Can we try it on one dish' + (ds ? ', the ' + low(ds[0]) : '') + ', for four weeks?”');
+      obj('It costs too much.', 'Price the portion, not the pack: work out the cost of one plate with them before you talk about a case.'); notTrend(); supplied();
+      step('Before you call', 'Check which accounts buy ' + it + ' already and which dish it goes on.', 'A list split by use', rep);
+      step('This week', 'Take ' + it + (co ? ' and ' + low(co[0]) : '') + ' to three kitchens and cost one plate with each chef.', 'Three plates costed');
+      step('Four weeks later', 'Compare reorders with the first delivery.', 'Two of the three have reordered', { url: '/tested-ideas#trial', lab: 'Plan the trial' });
+      T.team = 'Agree one pack size and one price per portion, so every rep quotes the same figure.';
+    }
+    if (f === 'area') {
+      var pn = /: /.test(l) ? l.split(': ')[1] : l, gi = (A.gi || [])[0], ms = (A.ms || [])[0], an = S.an || [0, 0];
+      if (kn.length) R(10, 'Plan one route: ' + two(kn, 4) + '.', an[0] + ' account' + (an[0] === 1 ? '' : 's') + ' on the rep sheet ' + (an[0] === 1 ? 'is' : 'are') + ' here' + (an[1] ? ', ' + an[1] + ' of them tier A' : '') + '.', { url: kn[0][1] });
+      else R(10, 'Build your own list here first.', 'No venue in ' + pn + ' has enough mentions to be scored on the rep sheet yet.');
+      if (gi && gi[1] >= 130) R(9.2, 'Lead with ' + low(gi[0]) + '.', 'Named here ' + (gi[1] / 100).toFixed(1) + ' times as often as everywhere else (' + gi[2] + ' mentions).');
+      if (ms) R(8.6, 'Ask about ' + low(ms[0]) + '.', ms[1] + ' mentions, where the citywide mix would give about ' + Math.round(ms[2]) + '. It could be room to sell, or low demand, so ask before you pitch.');
+      if (S.nl) R(8.2, 'Get to new openings early.', num(S.nl[1]) + ' food businesses joined the hygiene register in ' + S.nl[0] + ' in the last 90 days.', { url: '/partner/playbook' });
+      say('Open', kn.length && gi ? '“I look after ' + pn + '. Guests come here for ' + low(gi[0]) + '. What are they asking you for?”' : '“I look after ' + pn + '. What do guests ask you for that you cannot get?”');
+      say('Prove it', kn.length ? '“At ' + kn[0][0] + ', guests name the ' + low(kn[0][4].replace(/^Open with /, '').replace(/, named.*$/, '')) + ' most.”' : '');
+      say('Ask', '“I am here every week. Can I bring one thing to taste next time?”');
+      obj('We are too small to switch.', 'Offer one line with no minimum on the first order, if your terms allow it.'); supplied();
+      step('Before you go', 'Mark which of the accounts below you already serve.', 'You know who you do not serve', rep);
+      step('This week', 'Walk the route in one afternoon, between services.', 'Five conversations', S.u ? { url: S.u, lab: 'Area guide' } : null);
+      step('Next month', 'Go back with one sample each for the three warmest.', 'One new account opened');
+      T.team = 'Give ' + pn + ' to one rep, so venues always see the same face.';
+    }
+    if (f === 'venuetype' || f === 'element') {
+      var K = f === 'venuetype';
+      if (kn.length) R(10, 'Start with ' + two(kn) + '.', 'Guests recommend ' + (kn.length > 1 ? 'them' : 'it') + (K ? ' most for this kind of venue' : ' for this') + ' and ' + (kn.length > 1 ? 'they are' : 'it is') + ' on the rep sheet. ' + kn[0][4] + ' at ' + kn[0][0] + '.', { url: kn[0][1] });
+      var ELS = { 'Value for money': 'Bring a set-menu costing, not a price list.', 'Service and staff': 'Offer ten minutes of product training for the floor team.', 'Fresh, local and seasonal produce': 'Bring the grower or boat name for every line you pitch.', 'Drinks and cocktails': 'Match one drink to their best-selling dish before you walk in.', 'Small plates and sharing': 'Pitch lines that plate quickly and portion cleanly.' };
+      R(9, K ? 'Pitch the range that fits a ' + it + ', not the whole catalogue.' : ELS[l] || 'Show how your product helps with ' + it + '.', '', { idea: 1 });
+      R(8, 'Use what guests praise as your way in.', pc(A.p) + (K ? ' of people name this kind of venue' : ' of recommendations mention it') + ', number ' + A.r + ' of ' + A.of + '.');
+      say('Open', K ? '“' + (p1 ? 'Guests name ' + p1[0] + ' most among places like yours. ' : '') + 'What do you want to be known for?”' : '“When guests recommend a place, ' + it + ' is something they mention. How would your regulars put it?”');
+      say('Ask', '“If I could help with one thing on that list this month, what would it be?”');
+      obj('Just send me your price list.', 'Send three lines that fit the menu, each with a portion cost. Ask for ten minutes to taste them.'); supplied();
+      step('Before you call', 'Read the menu and the last ten reviews.', 'One thing to praise and one to fix', rep);
+      step('This week', 'Visit two accounts at a quiet time and ask the opening question.', 'Two honest answers');
+      step('Next month', 'Bring back one product that answers what they said.', 'One trial agreed');
+      T.team = 'Share the best answer you heard this week with the whole team.';
+    }
+    if (f === 'trend') {
+      var stop = S.side === 'stop', X = stop ? STOP[l] : MORE[l];
+      R(10, stop ? 'Do not lead a call with ' + it + '.' : 'Lead a call with ' + it + '.', pc(A.p) + ' of people ' + (stop ? 'would bin it' : 'want more of it') + ', number ' + A.r + ' of ' + A.of + '.');
+      if (X) R(9, stop ? 'Have an alternative ready: ' + X[0] + '.' : 'Help a venue act on it: ' + X[0].charAt(0).toLowerCase() + X[0].slice(1).replace(/\.$/, '') + '.', '', { idea: 1 });
+      R(8, stop ? 'Ask accounts what still sells before you cut the line.' : 'Ask accounts how they would serve it.', mv ? moved : 'Too few answers to call a direction.');
+      R(7, 'Sell the dish, not the label.', 'Trend words date quickly. Describe what is on the plate.', { idea: 1 });
+      say('Open', stop ? '“Guests tell us they are tired of ' + it + '. Is it still selling for you?”' : '“Guests tell us they want more ' + it + '. Have you been asked for it?”');
+      say('Prove it', '“' + pc(A.p) + ' of ' + num(A.b) + ' people ' + (stop ? 'said they would bin it' : 'asked for more of it') + ' without being prompted.”');
+      say('Ask', X && stop ? '“Could we try ' + X[0] + ' for four weeks?”' : '“Could we try one new line for four weeks?”');
+      obj(stop ? 'It still sells.' : 'It will be gone by summer.', stop ? 'Then keep it. Agree a date to look at the sales together.' : 'Start small: one special, no long contract.'); supplied();
+      step('Before you call', 'List the lines you sell that depend on ' + it + '.', 'You know your exposure', { url: '/partner/accounts', lab: 'Open the rep sheet' });
+      step('This week', 'Ask five accounts the opening question.', 'Five answers noted');
+      step('This month', stop ? 'Move two accounts to the alternative.' : 'Place one trial.', 'One change you can measure');
+      T.team = 'Pool the answers from every rep before you change the range.';
+    }
+    if (f === 'trading') {
+      var ch = (A.act || []).filter(function (x) { return /^Supplier/.test(x[0]); })[0], cut = (A.act || []).filter(function (x) { return /^Menu eng/.test(x[0]); })[0], top = A.ps[0];
+      if (ch) R(10, 'Review every account before they review you.', ch[1] + ' of ' + A.n + ' operators have changed suppliers or renegotiated.');
+      R(9.2, 'Offer a price hold on a short list of staples.', A.fast + '% of operators see supplier prices rising fast.');
+      if (cut) R(8.8, 'Sell lines that do two jobs.', cut[1] + ' of ' + A.n + ' operators have cut or re-engineered their menu.');
+      R(8, 'Bring a saving to every visit: less prep, less waste or fewer deliveries.', top[1] + '% name ' + low(top[0]) + ' as a pressure.');
+      if (q.i === 'all' && kn.length) R(7.6, 'See your best accounts first: ' + two(kn, 3) + '.', 'They score highest on the rep sheet.', { url: kn[0][1] });
+      say('Open', '“' + top[1] + '% of operators tell us ' + low(top[0]).replace(/\//g, ' and ') + ' is a pressure. Where is it hurting you most?”');
+      say('Prove it', '“' + A.worse + '% say trade is worse than a year ago and ' + A.better + '% say better, so you are not alone.”');
+      say('Ask', '“If I hold the price on five lines for you, can we agree the order for the next quarter?”');
+      obj('You are putting prices up again.', 'Own it: say what changed, what did not, and which line costs less per portion.'); obj('I am cutting lines, not adding them.', 'Agree. Ask which two you can replace with one.');
+      step('This week', 'List your ten accounts with the biggest fall in orders.', 'Ten names and one reason each', { url: '/partner/accounts', lab: 'Open the rep sheet' });
+      step('This month', 'Visit each with one saving and one price hold.', 'Ten visits logged');
+      step('Next quarter', 'Compare orders with the quarter before.', 'You can show who you kept');
+      T.team = 'Agree the price-hold list before anyone offers one.';
+    }
+    // the supplier findings fill any space left, apart from stockroom advice
+    var seen = {}, out = [], key = function (d) { return d.toLowerCase().slice(0, 22); };
+    base.recs.filter(function (c) { return !/^(Stock|Order|Hold|Keep orders|Model|Build the order|Offer a price|Bring a saving|Open with the gap|Sell the upgrade|Quote it|Sell it for|Offer it with|Lead with|Ask why|Win |Start with|Stop new)/.test(c.d); }).forEach(function (c, i) { c.s = 3 - i * .1; C.push(c); });
+    C.sort(function (a, b) { return b.s - a.s; }).forEach(function (c) { if (!seen[key(c.d)] && out.length < 5) { seen[key(c.d)] = 1; out.push(c); } });
+    if (A.n < 15 && f !== 'trading') out.forEach(function (c) { c.thin = 1; });
+    return { recs: out, plan: P.slice(0, 3), pitch: T };
+  }
+  window.GNP = { build: function (q, S, W, A, H) { return q.p === 'sales' ? sales(q, S, W, A, H) : build(q, S, W, A, H); } };
 })();
