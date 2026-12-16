@@ -37,22 +37,13 @@
   function read(q, S, W, A) {
     var finds = [], recs = [], next = [], f = q.f, stop = S.side === 'stop', more = S.side === 'more';
     var nm = S.l.replace(' (all)', '').replace(/^(Glasgow|Edinburgh): (.*)$/, '$2, $1'), n = W.n;
-    var add = function (x) { if (x) finds.push(x); }, rec = function (x) { if (x && recs.length < 4) recs.push(x); };
+    var add = function (x) { if (x) finds.push(x); }, _ = 0;
     if (f === 'trading') {
       add(W.worse + '% of operators say trading is worse than a year ago and ' + W.better + '% say it is better.');
       add(W.fast + '% see supplier prices rising fast.');
       if (W.press[0]) add('The pressures named most are ' + and(names(W.press).map(low)) + '.');
       add('Confidence averages ' + W.c3.toFixed(1) + ' out of 10 for the next 3 months and ' + W.c12.toFixed(1) + ' for the next 12.');
       add('Based on ' + n + ' operators surveyed in April and May 2026, so read it as a pulse, not a census.');
-      var act = W.act[0] && low(W.act[0][0]), sup = W.sup[0] && low(W.sup[0][0]);
-      ({ operator: ['The most common move so far is ' + act + '. Check whether you have looked at it too.', 'Compare supplier quotes and terms: ' + W.fast + '% of operators are facing fast price rises.'],
-         supplier: ['Lead with price stability and reliable delivery before new lines. Costs dominate what operators worry about.', 'Open calls by asking about ' + and(names(W.press).map(low)) + '.'],
-         brand: ['Pitch on margin and time saved before novelty.', 'Show how the product cuts prep, waste or energy use.'],
-         creator: ['Tell the operators’ side: ' + W.worse + '% say trading is worse than a year ago.', 'Pair it with places you rate so your audience can back them.'],
-         investor: ['Expect cautious tenants. The support operators want most is ' + sup + '.', 'Test any plan against costs rising faster than spend.'],
-         tourism: ['The support operators want most is ' + sup + '.', 'Footfall schemes and events help most in quiet months.'],
-         lover: ['Book, go midweek and tell friends. It helps independent places now.'] }[q.p] || []).forEach(rec);
-      if (W.sig[0]) rec('Watch for ' + and(names(W.sig).map(low)) + ', the warning signs operators report most.');
       return { finds: finds, recs: recs, next: next };
     }
     if (!n) return { finds: ['None of the ' + WHO[q.w] + ' gave this answer. Choose “Everyone” under “Whose views”, or another subject.'], recs: [], next: [] };
@@ -88,43 +79,11 @@
     if (W.pl) add((pl.length === 1 ? 'The place named most ' : 'The places named most ') + (f === 'area' ? '' : 'for it ') + (pl.length === 1 ? 'is ' : 'are ') + and(names(pl, 3)) + '.');
     if (thin) add('Only ' + n + ' answers sit behind this, so treat it as a lead to explore, not a finding.');
 
-    if (stop) {
-      rec({ operator: 'Do not use it as a selling point. If it is on your menu, let the dish speak without the trend label.', supplier: 'Do not build new lines on it.', brand: 'Avoid campaigns built on it.',
-            creator: 'A post on why people are over it fits the mood. Avoid it as a hook for new content.', investor: 'Avoid a concept that depends on it.', tourism: 'Keep it out of visitor-facing food promotion.', lover: 'You are not alone in being tired of it.' }[q.p]);
-      rec(W.p >= 5 ? 'Take it seriously: this is one of the most common complaints.' : 'Keep it in proportion: most people named something else.');
-      rec('See what people want more of: choose “A food trend” and look under “Trends people want more of”.');
-      next.push(['trend', 'more|', 'Trends people want more of']);
-      return { finds: finds, recs: recs, next: next };
-    }
-    if (more) {
-      rec({ operator: 'Try it as a special before it earns a permanent place.', supplier: 'Ask customers about it before you stock for it.', brand: 'Test the idea with a few venues first.', creator: 'Ask your audience whether they want more of it too.',
-            investor: 'Treat it as a prompt for research, not proof of demand.', tourism: 'Look for local venues already doing it.', lover: 'Ask your favourite places whether they plan to try it.' }[q.p]);
-      rec('This question has only been asked since August 2026, so check back as answers build up.');
-      return { finds: finds, recs: recs, next: next };
-    }
-    var P = {
-      operator: [f === 'area' && at ? 'Visit ' + at + ' to see what people already travel here for.' : pr ? 'Offer it alongside ' + low(pr[0].replace(/ \(.*/, '')) + ', which the same people like.' : at ? 'Study how ' + at + ' handle it, then make yours distinct.' : thin ? 'Test it as a special first. There are too few answers to plan around.' : 'No venue stands out for it, so there is room to be the place known for it.',
-                 'Ask your regulars the same question to check your crowd matches.'],
-      supplier: [f === 'area' && W.ds ? 'Plan calls here around ' + low(and(names(W.ds))) + ', which people already come for.' : at ? 'Start with venues like ' + at + ', where people already go for it.' : 'No venue stands out for it, so use the share above as your opening line.',
-                 ig.length ? 'Check your range covers ' + low(and(names(ig))) + ', which people mention with it.' : ''],
-      brand: [at ? 'Approach ' + at + ' about working together.' : 'Find a venue willing to make it their own.', lead ? 'Aim the message at ' + lead + ', who choose it most.' : 'Aim broadly: no one group stands out.'],
-      creator: [at ? 'Film at ' + at + ', where people already go for it.' : 'Ask your audience who does it best. No venue stands out.', dir === 'up' ? 'Post soon, while it is gaining ground.' : thin ? 'Present it as a niche favourite, not a trend.' : 'Lead with the share above. It is a figure people can react to.'],
-      investor: [f === 'area' ? (W.ty ? 'The kind of place recommended most here is ' + low(W.ty[0][0]) + '. Decide whether you add to it or offer what is missing.' : 'Look at what is missing here as well as what is busy.') : strong ? 'Demand is broad enough to anchor part of a concept.' : 'Demand is narrow, so a concept built on it needs another reason to visit.',
-                 'Check trading conditions before you commit.'],
-      tourism: [at ? 'Include ' + at + ' in food trails and visitor guides.' : 'Use it in visitor guides alongside better-known names.', ar[0] && f !== 'area' ? 'Feature ' + ar[0][0].replace(/^(.*): (.*)$/, '$2, $1') + ', where it is named most.' : ''],
-      lover: [pl[0] ? 'Try ' + pl[0][0] + (pl[1] ? ', then ' + pl[1][0] : '') + '.' : 'Ask your favourite local places about it.', pr ? 'If you love it, try ' + low(pr[0].replace(/ \(.*/, '')) + ' too.' : '']
-    };
-    if (su && su[2] === 'Opportunity') rec({ operator: 'Consider adding it: demand is ahead of what menus offer.', supplier: 'Take it to venues that do not list it yet. Most menus do not.', brand: 'Build a venue partnership around it while few menus list it.', investor: 'Treat it as a gap: guests want it and few menus have it.' }[q.p]);
-    (P[q.p] || []).forEach(rec);
-    var dishy = f === 'dish' || f === 'drink';
-    rec({ menu: dishy && !thin ? (strong ? 'Keep it on all year and do it well. Guests expect it.' : 'Run it as a special first and watch how it sells.') : f === 'ingredient' && W.ds ? 'Use it where people already want it: ' + low(and(names(W.ds))) + '.' : '',
-          stock: dishy || f === 'ingredient' ? (strong || W.p >= 10 ? 'Hold it as a core line.' : 'Stock it to order until you see repeat demand.') : '',
-          trends: dir === 'up' ? 'Act within the next quarter, while it is moving.' : dir === 'down' ? 'Keep it if it sells, but do not build new lines on it.' : mv ? 'Plan on steady demand. The data does not show a trend.' : '',
-          content: 'Plan three posts: who loves it, where to find it and how it is made.',
-          location: f === 'area' ? 'Run the same search for a neighbouring area and compare.' : ar[0] ? 'Start your search in ' + ar[0][0].replace(/^(.*): (.*)$/, '$2, $1') + '.' : '',
-          benchmark: pl[0] ? 'Visit ' + pl[0][0] + ' to see what the most-named place does.' : '',
-          trading: 'Choose “Trading conditions” for what operators say.',
-          eat: pl[0] && q.p !== 'lover' ? 'Book ' + pl[0][0] + ' first.' : '' }[q.r]);
+    if (f === 'dish' && A.pm && A.pm.q && !q.w) add('Half of the ' + A.pm.n + ' printed on Scottish menus cost between ' + GNC.gbp(A.pm.q[0]) + ' and ' + GNC.gbp(A.pm.q[2]) + '.');
+    if (!q.w && A.kd) { var kn = A.kd.filter(function (x) { return !/^Other|not named/i.test(x[0]); })[0]; add('The kind named most is ' + low(kn[0]) + '.'); }
+    if (!q.w && f === 'area' && A.ms && A.ms[0]) add(low(A.ms[0][0]).replace(/^./, function (c) { return c.toUpperCase(); }) + ' is thin on the ground: ' + A.ms[0][1] + ' mentions, where the usual mix would give about ' + Math.round(A.ms[0][2]) + '.');
+    if (stop) { next.push(['trend', 'more|', 'Trends people want more of']); return { finds: finds, recs: recs, next: next }; }
+    if (more) return { finds: finds, recs: recs, next: next };
     var link = function (fo, label, pre) { var o = D.opt.filter(function (o) { return o[0] === fo && o[3].replace(' (all)', '') === label; })[0]; if (o) next.push([fo, o[2], pre + o[3]]); };
     if (ar[0] && f !== 'area') link('area', ar[0][0], 'Area: ');
     if (ig[0]) link('ingredient', ig[0][0], 'Ingredient: ');
@@ -134,39 +93,91 @@
     return { finds: finds, recs: recs, next: next };
   }
 
-  function show(scroll) {
-    var q = state(), S = D.d[q.f + '|' + q.i]; out.textContent = '';
-    if (!S) return;
-    var A = S.w[''], W = q.f === 'trading' ? A : S.w[q.w] || A, T = read(q, S, W, A), box = el('div', 'gn-res');
+  // the key of a subject by its name: find('dish', 'Steak', 'Main') gives 'dish::m|steak'
+  var IX = {}; if (D) D.opt.forEach(function (o) { var c = D.d[o[0] + '|' + o[2]].c.toLowerCase(), l = o[3].replace(' (all)', '').toLowerCase(), k = o[0] + '::' + o[2]; IX[o[0] + '/' + l + '/' + c] = k; if (!IX[o[0] + '/' + l]) IX[o[0] + '/' + l] = k; });
+  function find(f, l, c) { l = String(l || '').replace(' (all)', '').toLowerCase(); return (c ? IX[f + '/' + l + '/' + String(c).toLowerCase()] : IX[f + '/' + l]) || ''; }
+  var H = { low: low, D: D, find: find }, V = null, vs = '';
+  var store = { get: function (k) { try { return JSON.parse(localStorage.getItem(k) || '[]'); } catch (e) { return []; } }, set: function (k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} } };
+  function nameOf(k) { var x = D.d[k.replace('::', '|')]; return x ? x.l : ''; }
+
+  function selector(label, src, cb) {
+    var l = el('label'), s = src.cloneNode(true); s.removeAttribute('id'); s.value = src.value; [].slice.call(s.options).forEach(function (o) { if (!o.value) s.removeChild(o); }); s.value = src.value;
+    s.onchange = function () { src.value = s.value; cb(); }; l.appendChild(el('span', null, label)); l.appendChild(s); return l;
+  }
+  function toolbar(q, S) {
+    var t = el('div', 'gn-bar'), a = el('div', 'gn-sel');
+    a.appendChild(selector('As a', F.p, again)); a.appendChild(selector('I want to', F.r, again));
+    var l = el('label'), s = el('select'), g = null, last = null; l.appendChild(el('span', null, 'Compare with')); s.appendChild(new Option('Nothing', ''));
+    D.opt.forEach(function (o) { if (o[0] !== q.f || o[2] === q.i) return; if (o[1] !== last) { g = el('optgroup'); g.label = last = o[1]; s.appendChild(g); } g.appendChild(new Option(o[3], o[2])); });
+    s.value = vs; s.onchange = function () { vs = s.value; show(false, 'push'); }; l.appendChild(s); a.appendChild(l); t.appendChild(a);
+    if (q.f !== 'trading') {
+      var c = el('div', 'gc-chips'); c.setAttribute('role', 'group'); c.setAttribute('aria-label', 'Whose views'); c.appendChild(el('span', null, 'Whose views'));
+      [['', 'Everyone'], ['I', 'Hospitality people'], ['C', 'Food creators'], ['E', 'Food lovers']].forEach(function (w) { var n = w[0] && S.w[w[0]] ? S.w[w[0]].n : S.w[''].n, b = el('button', null, w[1] + ' (' + num(n) + ')'); b.type = 'button'; b.setAttribute('aria-pressed', q.w === w[0] ? 'true' : 'false'); b.onclick = function () { F.w.value = w[0]; again(); }; c.appendChild(b); });
+      t.appendChild(c);
+    }
+    return t;
+  }
+  function again() { show(false, 'replace'); }
+  function trail(q) {                                  // what you opened before this, newest last
+    var st = (history.state && history.state.trail) || []; if (!st.length) return null;
+    var n = el('nav', 'gn-trail'), b = el('button', null, '← Back to ' + st[st.length - 1]); n.setAttribute('aria-label', 'Back'); b.type = 'button'; b.onclick = function () { history.back(); }; n.appendChild(b); return n;
+  }
+  function plan(q, S, B) {
+    var key = 'dm-plan:' + [q.p, q.f, q.i].join(':'), done = store.get(key), d = el('section', 'gn-plan'), o = el('ol'), h = el('div', 'gn-planh'), n = el('span'), m = el('i'), f = el('b'); m.appendChild(f);
+    var tally = function () { n.textContent = done.length + ' of ' + B.plan.length + ' done'; f.style.width = 100 * done.length / B.plan.length + '%'; };
+    h.appendChild(el('h3', null, 'Your next steps')); h.appendChild(n); h.appendChild(m); d.appendChild(h);
+    B.plan.forEach(function (s, i) {
+      var li = el('li', done.indexOf(i) >= 0 ? 'done' : ''), l = el('label'), c = el('input'), x = el('div'); c.type = 'checkbox'; c.checked = done.indexOf(i) >= 0;
+      c.onchange = function () { done = done.filter(function (y) { return y !== i; }); if (c.checked) done.push(i); li.className = c.checked ? 'done' : ''; store.set(key, done); tally(); };
+      l.appendChild(c); x.appendChild(el('small', null, s.t)); x.appendChild(el('span', null, s.d)); l.appendChild(x); li.appendChild(l); var y = el('p'); y.appendChild(el('b', null, 'Done when: ')); y.appendChild(doc.createTextNode(s.m + '.')); li.appendChild(y);
+      if (s.url || s.go) { var a = el(s.url ? 'a' : 'button', 'gn-link', s.lab); if (s.url) a.href = s.url; else { a.type = 'button'; a.setAttribute('data-go', s.go); } li.appendChild(a); } o.appendChild(li);
+    });
+    tally(); d.appendChild(o); d.appendChild(el('p', 'gn-sub', 'Ticks are saved on this device only.')); return d;
+  }
+
+  function show(scroll, hist) {
+    var q = state(), S = D.d[q.f + '|' + q.i]; if (!S) { out.textContent = ''; return; }
+    var y = window.scrollY, top0 = out.firstChild && !scroll; if (vs === q.i || !D.d[q.f + '|' + vs]) vs = '';
+    if (hist) { var tr = (history.state && history.state.trail) || []; if (hist === 'open' && V) tr = tr.concat(nameOf(V)).slice(-8); if (hist === 'fresh') tr = []; try { history[hist === 'replace' ? 'replaceState' : 'pushState']({ trail: tr }, '', url(q) + (vs ? '&c=' + encodeURIComponent(vs) : '')); } catch (x) {} }
+    V = q.f + '::' + q.i; if (top0) out.style.minHeight = out.offsetHeight + 'px'; out.textContent = '';
+    var A = S.w[''], W = q.f === 'trading' ? A : S.w[q.w] || A, T = read(q, S, W, A), G = GNP.build(q, S, W, A, H), C = vs && D.d[q.f + '|' + vs], box = el('div', 'gn-res'), bk = trail(q);
+    if (bk) box.appendChild(bk);
     box.appendChild(el('p', 'eyebrow', 'Insights for you')); box.appendChild(el('h2', null, S.l));
-    box.appendChild(el('p', 'gn-sub', S.c + (q.f === 'trading' ? ', 2026 Look Ahead survey' : ', views of ' + WHO[q.w])));
+    box.appendChild(el('p', 'gn-sub', S.c + (q.f === 'trading' ? ', 2026 Look Ahead survey' : ', views of ' + WHO[q.w]))); box.appendChild(toolbar(q, S));
     var sg = GNC.signals(q, S, A, D, low); box.appendChild(el('p', 'gn-say', sg.say)); box.appendChild(GNC.strip(sg));
-    if (q.w && q.f !== 'trading') box.appendChild(el('p', 'gn-note', 'The verdict above and the charts use everyone’s answers. The figures and findings below are for ' + WHO[q.w] + ' only.'));
+    if (C) { var cw = el('section', 'gn-cw'); cw.appendChild(el('h3', null, 'Side by side')); cw.appendChild(GNC.compare(S, C, q.f, D, low)); box.appendChild(cw); }
+    if (q.w && q.f !== 'trading') box.appendChild(el('p', 'gn-note', 'The verdict and most charts use everyone’s answers. The figures and findings just below are for ' + WHO[q.w] + ' only.'));
     if (q.w && q.f !== 'trading') {
       var K = [['People', num(W.n), 'among ' + WHO[q.w]], ['Share', pc(W.p), 'of ' + num(W.b) + '; everyone: ' + pc(A.p)]]; if (W.r) K.push(['Rank', '#' + W.r, 'of ' + W.of + (A.r ? '; everyone: #' + A.r : '')]);
       var k = el('div', 'gn-kpis'); K.forEach(function (x) { var d = el('div'); d.appendChild(el('span', null, x[0])); d.appendChild(el('b', null, x[1])); d.appendChild(el('small', null, x[2])); k.appendChild(d); }); box.appendChild(k);
     }
-    var two = el('div', 'gn-two');
-    [['What the data says', T.finds, 'ul', ''], ['What to do', T.recs, 'ol', 'gn-recs']].forEach(function (x) {
-      if (!x[1].length) return; var d = el('div', x[3]), u = el(x[2]); d.appendChild(el('h3', null, x[0])); x[1].forEach(function (t) { u.appendChild(el('li', null, t)); }); d.appendChild(u); two.appendChild(d);
-    }); box.appendChild(two);
+    var rs = el('section', 'gn-recs'), ol = el('ol'); rs.appendChild(el('h3', null, 'What to do about ' + (q.f === 'trading' ? 'trading' : q.f === 'area' ? S.l.replace(' (all)', '').replace(/^(.*?): (.*)$/, '$2') : low(S.l))));
+    if (G.recs[0] && G.recs[0].thin) rs.appendChild(el('p', 'gn-sub', 'Few answers sit behind this one, so try things cheaply before you commit.'));
+    G.recs.forEach(function (c, i) {
+      var li = el('li'); li.setAttribute('data-n', i + 1); li.appendChild(el('b', null, c.d)); var w = el('p'); if (c.idea) { w.appendChild(el('em', 'idea', 'Idea to test')); w.appendChild(doc.createTextNode(c.w || 'Our suggestion, not a finding from the interviews.')); } else { w.appendChild(el('em', null, 'Why')); w.appendChild(doc.createTextNode(c.w)); }
+      if (c.url) { var a = el('a', 'gn-link', 'See the place'); a.href = c.url; w.appendChild(doc.createTextNode(' ')); w.appendChild(a); } else if (c.go) { var b = el('button', 'gn-link', 'Open ' + (/^area/.test(c.go) ? nameOf(c.go) : low(nameOf(c.go)))); b.type = 'button'; b.setAttribute('data-go', c.go); w.appendChild(doc.createTextNode(' ')); w.appendChild(b); }
+      li.appendChild(w); ol.appendChild(li);
+    }); rs.appendChild(ol);
+    var two = el('div', 'gn-two'); two.appendChild(rs); two.appendChild(plan(q, S, G)); box.appendChild(two);
+    var fd = el('details', 'gn-finds'), ul = el('ul'); fd.open = true; fd.appendChild(el('summary', null, 'What the data says')); T.finds.forEach(function (t) { ul.appendChild(el('li', null, t)); }); fd.appendChild(ul); box.appendChild(fd);
 
-    var cs = GNC.cards(q, S, W, A, D, low), paint = null;
-    if (cs.length) { var e = el('div', 'gn-ev'); e.appendChild(el('h3', null, 'The evidence')); e.appendChild(el('p', 'gn-sub', cs.length + ' charts, starting with the one that best answers “' + F.r.options[F.r.selectedIndex].text.toLowerCase() + '”.')); paint = GNC.render(e, cs); box.appendChild(e); }
+    var cs = GNC.cards(q, S, W, A, D, low, find, C), paint = null;
+    if (cs.length) { var e = el('div', 'gn-ev'); e.appendChild(el('h3', null, 'The evidence')); e.appendChild(el('p', 'gn-sub', cs.length + ' charts, starting with the one that best answers “' + F.r.options[F.r.selectedIndex].text.toLowerCase() + '”. Select an item in most charts to open it.')); paint = GNC.render(e, cs); box.appendChild(e); }
 
     var acts = el('div', 'gn-acts');
     if (S.u) { var a = el('a', 'tl-btn', 'Read more: ' + S.l.replace(' (all)', '')); a.href = S.u; acts.appendChild(a); }
-    T.next.slice(0, 3).forEach(function (n) { var b = el('button', 'tl-btn alt', n[2]); b.type = 'button'; b.onclick = function () { F.f.value = n[0]; var o = D.opt.filter(function (o) { return o[0] === n[0] && o[2].indexOf(n[1]) === 0; })[0]; items(n[0], o && o[2]); show(true); }; acts.appendChild(b); });
-    var c = el('button', 'tl-btn alt', 'Copy these insights'); c.type = 'button';
+    T.next.slice(0, 3).forEach(function (n) { var o = D.opt.filter(function (o) { return o[0] === n[0] && o[2].indexOf(n[1]) === 0; })[0]; if (!o) return; var b = el('button', 'tl-btn alt', n[2]); b.type = 'button'; b.setAttribute('data-go', n[0] + '::' + o[2]); acts.appendChild(b); });
+    var c = el('button', 'tl-btn alt', 'Copy the plan'); c.type = 'button';
     c.onclick = function () {
-      var t = [S.l + ' (' + S.c + ')', ''].concat(T.finds.map(function (x) { return '• ' + x; }), T.recs.length ? ['', 'What to do'] : [], T.recs.map(function (x, i) { return (i + 1) + '. ' + x; }), ['', 'Source: Dream Menu, www.dream-menu.com']).join('\n');
-      var done = function (ok) { c.textContent = ok ? 'Copied' : 'Could not copy'; setTimeout(function () { c.textContent = 'Copy these insights'; }, 2500); };
+      var t = [S.l + ' (' + S.c + ')', sg.say, '', 'What to do'].concat(G.recs.map(function (x, i) { return (i + 1) + '. ' + x.d + (x.idea ? ' (idea to test)' : ' Why: ' + x.w); }), ['', 'Next steps'], G.plan.map(function (x) { return '• ' + x.t + ': ' + x.d + ' Done when: ' + x.m + '.'; }), ['', 'What the data says'], T.finds.map(function (x) { return '• ' + x; }), ['', 'Source: Dream Menu, www.dream-menu.com']).join('\n');
+      var done = function (ok) { c.textContent = ok ? 'Copied' : 'Could not copy'; setTimeout(function () { c.textContent = 'Copy the plan'; }, 2500); };
       if (navigator.clipboard) navigator.clipboard.writeText(t).then(function () { done(true); }, function () { done(false); }); else done(false);
     };
-    acts.appendChild(c); box.appendChild(acts); out.appendChild(box); if (paint) paint();
-    try { history.replaceState(null, '', url(q)); } catch (x) {}
-    if (scroll) out.scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'start' });
+    acts.appendChild(c); box.appendChild(acts); out.appendChild(box); if (paint) paint(); out.style.minHeight = '';
+    if (scroll) out.scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'start' }); else window.scrollTo(0, y);
   }
+  if (D) GNC.onopen = function (k) { var x = k.split('::'); if (!D.d[x[0] + '|' + x[1]]) return; F.f.value = x[0]; items(x[0], x[1]); vs = ''; show(true, 'open'); };
+  window.addEventListener('popstate', function () { if (D) load(false); });
 
   function locked(q, scroll) {
     out.textContent = '';
@@ -180,20 +191,23 @@
   F.f.onchange = function () { items(F.f.value); };
   form.onsubmit = function (e) {
     e.preventDefault(); var q = state(), ok = q.p && q.r && (q.i || !D); $('gn-miss').hidden = !!ok; if (!ok) return;
-    if (D) show(true); else locked(q, true);
+    vs = ''; if (D) show(true, 'fresh'); else locked(q, true);
   };
   [].forEach.call(doc.querySelectorAll('[data-q]'), function (b) {
     b.onclick = function () {
       var x = b.getAttribute('data-q').split('|'), q = { p: x[0], r: x[1], f: x[2], i: x.slice(3).join('|'), w: '' };
       F.p.value = q.p; F.r.value = q.r; F.f.value = q.f; F.w.value = ''; $('gn-miss').hidden = true;
-      if (D) { items(q.f, q.i); show(true); } else locked(q, true);
+      vs = ''; if (D) { items(q.f, q.i); show(true, 'fresh'); } else locked(q, true);
     };
   });
-  var u = new URLSearchParams(location.search), q0 = {}; ['p', 'r', 'f', 'i', 'w'].forEach(function (k) { q0[k] = u.get(k) || ''; });
-  ['p', 'r', 'f', 'w'].forEach(function (k) { if (q0[k]) F[k].value = q0[k]; });
-  if (!F.f.value) F.f.value = 'dish';
-  items(F.f.value, q0.i);
-  if (!D) locked(q0.p && q0.r && q0.i ? q0 : null);
-  else if (q0.p && q0.r && q0.i && D.d[q0.f + '|' + q0.i]) show(false);
-  else out.appendChild(el('p', 'gn-empty', 'Your insights will appear here. Fill in the four boxes or pick a quick start.'));
+  var EMPTY = 'Your insights will appear here. Fill in the four boxes or pick a quick start.';
+  function load(first) {
+    var u = new URLSearchParams(location.search), q0 = {}; ['p', 'r', 'f', 'i', 'w', 'c'].forEach(function (k) { q0[k] = u.get(k) || ''; });
+    ['p', 'r', 'f', 'w'].forEach(function (k) { if (q0[k] || !first) F[k].value = q0[k]; }); if (!F.f.value) F.f.value = 'dish';
+    items(F.f.value, q0.i); vs = q0.c;
+    if (!D) locked(q0.p && q0.r && q0.i ? q0 : null);
+    else if (q0.p && q0.r && q0.i && D.d[q0.f + '|' + q0.i]) show(!first);
+    else { out.textContent = ''; out.appendChild(el('p', 'gn-empty', EMPTY)); }
+  }
+  load(true);
 })();

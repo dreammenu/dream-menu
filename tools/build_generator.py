@@ -237,6 +237,53 @@ def meal(mt, skip):
     return out
 
 
+# ---------------------------------------------------------------- what people say about it, and what menus print
+import statistics as st
+sys.path.insert(0, os.path.join(ROOT, 'tools'))
+import make_generator_rows as MG
+from ranges import RANGE_OF
+MA = [v for v in J('menu-audit.json')['venues'] if v.get('dishes') and (VN.get(v['id']) or {}).get('na') == 'Scotland']   # Scottish menus, as in build_menu_audit.py
+assert len(MA) == AU['n'], (len(MA), AU['n'])
+PRINT = collections.defaultdict(list)
+for v in MA:
+    for d in v['dishes']:
+        PRINT[(d.get('course'), d.get('dish'))].append((str(d.get('name') or '').strip(), d.get('price'), v['name'], v.get('city') or ''))
+ALLPRINT = [(k, x) for (k, _), xs in PRINT.items() for x in xs]
+WORDS = {**{k: ('i', k) for k in MG.ING}, **{k: ('s', k) for k in MG.STYLE}}
+ING_M = {t: sum(bool(rx.search(x[0])) for _, x in ALLPRINT) for t, rx in MG.ING_RE.items()}
+
+
+def said(mt, ks, f, own, base):
+    """Words these people use, with the share of them and the share of every answer to the same question."""
+    c = C(t for r in mt for t in {t for k in ks for t in r['x'].get(f, {}).get(k, [])})
+    b = C(t for r in base for t in {t for k in ks for t in r['x'].get(f, {}).get(k, [])})
+    skip = lambda t: any(w in own for w in t.lower().replace(' or ', ' ').split() if len(w) > 3)
+    return [[t, n, pct(n, len(mt)), pct(b[t], len(base))] for t, n in sorted(c.items(), key=lambda x: (-x[1], x[0])) if n >= 3 and not skip(t)][:6] or None
+
+
+def printed(k, label, mt):
+    """How audited menus print and price the dish, and the gap between guests' words and menus' words."""
+    xs = PRINT.get((k, label), [])
+    if len(xs) < 3:
+        return None, None
+    pr = sorted((x for x in xs if x[1]), key=lambda x: x[1])
+    own = label.lower()
+    rows = []
+    for t, (f, _) in WORDS.items():
+        rx = (MG.ING_RE if f == 'i' else MG.ST_RE)[t]
+        if any(w in own for w in t.lower().replace(' and ', ' ').replace(' or ', ' ').split() if len(w) > 3):
+            continue
+        g = sum(t in r['x'].get('i' if f == 'i' else 'st', {}).get(k, []) for r in mt)
+        m = sum(bool(rx.search(x[0])) for x in xs)
+        if g >= 3 or m >= 3:
+            rows.append([t, pct(g, len(mt)), pct(m, len(xs)), g, m])
+    rows.sort(key=lambda x: -max(x[1], x[2]))
+    q = [round(x, 2) for x in st.quantiles([x[1] for x in pr], n=4)] if len(pr) >= 4 else None
+    step = max(1, len(pr) / 60)
+    show = [pr[int(i * step)] for i in range(min(60, len(pr)))]
+    return dict(n=len(xs), nv=len({x[2] for x in xs}), q=q, p=[[x[1], x[0][:70], x[2], x[3]] for x in show]) if pr else None, rows[:9] if len(xs) >= 8 and len(mt) >= 10 else None
+
+
 # each food group's share of its course and its trend, as published
 GRP = {(k, lab(x)): dict(p=x['pct'], mv=[x['early'], x['late'], x['move'], int(x['sig'])], q=published_q(k, x)) for k in 'smdp' for x in T[k]['groups'] if lab(x) not in ('Other', '')}
 OUT, OPT = {}, []
@@ -314,6 +361,9 @@ for k in 'smdp':
         kinds = T[k]['cuts'] if lab(it) == 'Steak' and T[k].get('cuts') else (T[k].get('parts') or {}).get(c)
         if kinds and len(kinds) > 1:
             e['kd'] = [[lab(x), x['n']] for x in sorted(kinds, key=lambda x: -x['n'])]
+        e['st'], e['wy'] = said(mt, k, 'st', lab(it).lower(), base), said(mt, k, 'wy', '', base)
+        e['pm'], e['gw'] = printed(k, lab(it), mt)
+        e['rg'] = RANGE_OF.get(it.get('g') or PARENT(c))
         w[''] = {a: b for a, b in e.items() if b not in (None, [])}
         emit('dish', COURSE[k] + 's', k + '|' + s, lab(it), it['n'], w, c=COURSE[k], u='/trends/' + s if s in DISH_PAGES else '')
 dr_gap = []
@@ -332,6 +382,10 @@ for k in 'ka':
         s, e = slug(lab(it)), w['']
         mt = [r for r in R if hit(r)]
         e['q'], e['own'], e['gd'], e['meal'] = published_q(k, it), ownership(mt, pl), districts(mt, pl, BASE_D['k'] + BASE_D['a']), meal(mt, '')
+        db = [r for r in R if base_f(r)]
+        e['st'], e['wy'] = said(mt, 'ka', 'st', lab(it).lower(), db), said(mt, 'ka', 'wy', '', db)
+        e['ig2'] = said(mt, 'ka', 'i', lab(it).lower(), db)
+        e['rg'] = RANGE_OF.get(it.get('g') or PARENT(c))
         if c in (T[k].get('parts') or {}):
             e['kd'] = [[lab(x), x['n']] for x in sorted(T[k]['parts'][c], key=lambda x: -x['n'])]
         w[''] = {a: b for a, b in e.items() if b not in (None, [])}
@@ -371,6 +425,25 @@ for t, n in sorted(cnt.items()):
     for o, m in C(o for x in inn for o in x if o != t).items():
         if m >= 5 and not {o, t} <= CHEESY and m / len(inn) > CELLS_T[o] / CELLS and ztest(CELLS_T[o] / CELLS, CELLS, m / len(inn), len(inn)) < .01:
             co.append([o, m, round((m / len(inn)) / (CELLS_T[o] / CELLS), 1)])
+    # only the answers that name the ingredient: how they describe it, and how often menus print it
+    sc, wc, bs, bw, cells = C(), C(), C(), C(), 0
+    for r_ in R:
+        for f_, x_ in r_['x'].get('i', {}).items():
+            if f_ in 'smdp':
+                hitc = t in x_; cells += hitc
+                for a_ in r_['x'].get('st', {}).get(f_, []): bs[a_] += 1; sc[a_] += hitc
+                for a_ in r_['x'].get('wy', {}).get(f_, []): bw[a_] += 1; wc[a_] += hitc
+    nb = sum(1 for r_ in R for f_ in r_['x'].get('i', {}) if f_ in 'smdp')
+    if cells >= 10:
+        e['st'] = [[a_, n_, pct(n_, cells), pct(bs[a_], nb)] for a_, n_ in sc.most_common() if n_ >= 3][:6]
+        e['wy'] = [[a_, n_, pct(n_, cells), pct(bw[a_], nb)] for a_, n_ in wc.most_common() if n_ >= 3][:6]
+    e['mi'] = [ING_M[t], len(ALLPRINT), round(100 * len({x[2] for _, x in ALLPRINT if MG.ING_RE[t].search(x[0])}) / len(MA))]
+    md = C(d_ for (k_, d_), xs_ in PRINT.items() for x_ in xs_ if d_ and t.lower() not in d_.lower() and MG.ING_RE[t].search(x_[0]))
+    e['md'] = [[a_, b_] for a_, b_ in md.most_common(6) if b_ >= 2]
+    pr_ = [x for _, x in ALLPRINT if x[1] and MG.ING_RE[t].search(x[0])]
+    if len(pr_) >= 6:
+        pr_.sort(key=lambda x: x[1]); sp = max(1, len(pr_) / 40)
+        e['ex'] = [[x[1], x[0][:70], x[2], x[3]] for x in (pr_[int(i * sp)] for i in range(min(40, len(pr_))))]
     e['co'] = sorted(co, key=lambda x: -x[2] * math.sqrt(x[1]))[:8]
     w[''] = {a: b for a, b in e.items() if b not in (None, [])}
     emit('ingredient', 'Ingredients', slug(t), t, n, finish(w, R, hit, mv), c='Ingredient')
@@ -408,6 +481,15 @@ for a, n in sorted(ac.items(), key=lambda x: (-x[1], x[0])):
         if x:
             dm.append([COURSE[k], NAME[k][x[0][0]], x[0][1]])
     e['dm'] = dm if len(dm) >= 2 else None
+    vc = C(v for r in mt for v in r['allv'] if inA(v))
+    kf = []
+    for v, n_ in top(vc, 8, 2):
+        ds = C(NAME[k][c] for r in R for (k, c), vs in r['places'].items() if v in vs and c in NAME.get(k, {}))
+        kf.append([venue_name(v), n_, LINK[v], [x[0] for x in top(ds, 3, 1)]])
+    e['kf'] = kf
+    if nh >= 30:
+        miss = [[x, gh[x], round(nh * ga[x] / na, 1)] for x in ga if x not in ('', 'Other', 'Other answers') and nh * ga[x] / na >= 4 and gh[x] <= .5 * nh * ga[x] / na]
+        e['ms'] = sorted(miss, key=lambda x: x[1] - x[2])[:4]
     e['own'] = ownership(mt, lambda r, inA=inA: [v for v in r['allv'] if inA(v)])
     if ':' in a:
         e['dz'] = [[d, pct(ac[d], sum(bool(r['ar']) for r in R)), int(d == a)] for d in DIST]
@@ -500,7 +582,7 @@ for s, n in C(r['segment'] for r in PU).most_common():
         emit('trading', 'By type of business', slug(s), s, n, {'': op([r for r in PU if r['segment'] == s])}, c='Trading conditions')
 
 tvs = sorted({*[a for a, b in top(C(TV['x']), 10)], *[a for a, b in top(C(TV['w']), 8)]}, key=lambda t: -(TV['x'].get(t, 0) - TV['w'].get(t, 0)))
-data = dict(gr={COURSE[k] + '|' + g: v for (k, g), v in GRP.items()}, n=len(R), n_all=P['n_all'], last=P['last'], opt=OPT, d=OUT, qs=QS, dist=DIST, markets=PICK['markets'],
+data = dict(pr={x['course']: [x['median'], x['lo'], x['hi'], x['n']] for x in AU['prices']}, gr={COURSE[k] + '|' + g: v for (k, g), v in GRP.items()}, n=len(R), n_all=P['n_all'], last=P['last'], opt=OPT, d=OUT, qs=QS, dist=DIST, markets=PICK['markets'],
             tv=[[t, TV['x'].get(t, 0), TV['w'].get(t, 0)] for t in tvs], tvn=[TVN['x'], TVN['w']],
             au={c: [[r['l'], r['demand'], r['menus'], r['read']] for r in AU['rows'] if r['course'] == c] for c in ('Starter', 'Main', 'Side', 'Dessert')}, aun=AU['n'])
 open('partner/generator-data.js', 'w', encoding='utf-8').write('/* Generated by tools/build_generator.py. Partner only (behind sign-in). Aggregates only. */\nwindow.DM_GEN='
@@ -555,6 +637,7 @@ body = f'''<main class="pg">
 </div></section>
 <script src="/partner/generator-data.js" defer></script>
 <script src="/generator-charts.js" defer></script>
+<script src="/generator-plays.js" defer></script>
 <script src="/generator.js" defer></script>
 </main>'''
 open('generator.html', 'w', encoding='utf-8').write(h + body + FOOT)

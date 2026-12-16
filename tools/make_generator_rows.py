@@ -66,8 +66,26 @@ EL = {
  'Chef and cooking skill': r'chefs?|technique|cooking',
  'Decor and design': r'decor|décor|interiors?|beautiful (?:space|room|place|setting)',
 }
+# how people say they want it, and why it matters to them (words found in the answer; 16 Dec 2026)
+STYLE = {
+ 'Grilled or charred': r'grilled|charred|chargrilled|char-grilled|bbq|barbecued?|flame[- ]grilled|charcoal|wood[- ]fired', 'Seared': r'seared|pan[- ]fried',
+ 'Roasted': r'roast|roasted|roasties', 'Crispy or fried': r'crispy|crisp|crunchy|deep[- ]fried|fried|battered', 'Smoked': r'smoked|smoky|smokey',
+ 'Slow-cooked': r'slow[- ]cooked|braised|pulled|stewed|confit|falls? off the bone|fall[- ]apart|melt[- ]in[- ](?:the|your)[- ]mouth', 'Baked': r'baked', 'Raw or cured': r'raw|cured|tartare|crudo|carpaccio|sashimi|ceviche',
+ 'Spicy': r'spicy|spiced|hot sauce|fiery|heat|kick', 'Creamy': r'creamy|silky|velvety|rich', 'Loaded': r'loaded|topped|smothered|dirty|cheesy', 'Homemade': r'home[- ]?made|hand[- ]?made|from scratch',
+ 'Fresh': r'fresh|fresh(?:ly|est)', 'Local or Scottish': r'scottish|locally|local (?:produce|ingredients|seafood|fish|farm|beef|suppliers|oysters)|fresh local|orkney|shetland|hand[- ]dived|highland|skye|aberdeen angus|west coast|east coast', 'Rare or medium rare': r'medium[- ]rare|(?:served|cooked|nice) rare|rare (?:steak|fillet|sirloin|rib-?eye|venison|beef)|blue steak',
+ 'Gooey or melted': r'gooey|melting|melted|molten|oozing|oozy|soft cent(?:re|er)', 'Light or zesty': r'light|zesty|zingy|tangy|refreshing|citrus|citrusy', 'Sweet': r'sweet(?! potato| chilli| tooth|corn| spot)|sticky|syrupy|indulgent|decadent',
+ 'Big or to share': r'massive|huge(?! fan)|giant|big (?:bowl|plate|slab|portion|slice|glass|platter)|sharing|to share', 'With a sauce': r'sauce|gravy|jus|dip|dressing|mayo|aioli|chimichurri|peppercorn', 'Frozen or ice cold': r'frozen|ice[- ]cold|freezing|icy|iced|chilled',
+ 'Dry': r'dry|extra dry|bone dry', 'Dirty': r'dirty', 'Classic': r'classic|traditional|proper|old[- ]school|old[- ]fashioned way',
+}
+WHY = {
+ 'Family and childhood': r"mum|mums|mum's|mam|mother's|gran|gran's|granny|granny's|nana|nana's|nan's|dad|dad's|grandma|grandma's|childhood|growing up|grew up|nostalgi[ac]|as a kid|when i was (?:wee|young|little|a)",
+ 'A place they travelled to': r"holiday|honeymoon|travell?ing|travell?ed|trip|abroad|visited|(?:in|from) (?:italy|japan|spain|france|thailand|vietnam|greece|portugal|mexico|new york|paris|rome|naples|tokyo|bangkok|lisbon|barcelona|sicily|bologna|india|singapore|korea|seoul|san sebastian|copenhagen|amsterdam)",
+ 'Comfort': r'comfort|comforting|cosy|cozy|warming|hug|hearty|homely', 'Simple and classic': r"simple|simplicity|classic|can['’]?t beat|traditional|no[- ]nonsense|old[- ]school|proper",
+ 'A standout memory': r"still (?:think|dream|thinking|dreaming)|best (?:i['’]?ve|ever|i have|thing)|ever (?:had|eaten|tasted)|unreal|incredible|life[- ]changing|unforgettable|never forget|blew my mind|insane|out of this world|to die for|phenomenal",
+ 'They make it themselves': r"i make|i['’]?d make|my own|my homemade|when i make|i cook|i love making", 'Always order it': r"always (?:order|go for|get|choose|pick|have)|every time|my go[- ]to|if it['’]?s on the menu|whenever|never get sick of|can['’]?t resist|sucker for",
+}
 rx = lambda d: {k: re.compile(r'(?<![\w])(?:' + v + r')(?![\w])', re.I) for k, v in d.items()}
-ING_RE, EL_RE = rx(ING), rx(EL)
+ING_RE, EL_RE, ST_RE, WHY_RE = rx(ING), rx(EL), rx(STYLE), rx(WHY)
 tag = lambda R, t: [k for k, r in R.items() if t and r.search(t)]
 BRANDS = re.compile(r'\S*crab ?sha+c?k+\S*|\S*crab shak\S*|\bthe real food cafe\b|\bhoney (?:and|&) (?:salt|smoke)\b|@\S+', re.I)
 
@@ -101,13 +119,14 @@ def main(menu, venue, pulse):
         n = r['row']
         v = (M[n - 1] + [''] * 40)[:40]
         v = [str(x).strip() for x in v]
-        I = {}
+        I, ST, WY = {}, {}, {}
         for k, c in (('s', 0), ('m', 3), ('d', 6), ('p', 9), ('k', 12), ('a', 15)):
-            I[k] = tag(ING_RE, clean(v[c], n, v[c + 1]))
+            t = clean(v[c], n, v[c + 1])
+            I[k], ST[k], WY[k] = tag(ING_RE, t), tag(ST_RE, t), tag(WHY_RE, t)
         I['h'], I['u'] = tag(ING_RE, clean(v[22], n)), tag(ING_RE, clean(v[24], n))
         rec = clean(v[31], n, v[33]) + ' \n ' + clean(v[32], n, v[33])
         o = dict(row=n, dk=[x for x in (v[14], v[17]) if x], u=v[25], x=v[28], w=v[30], t=v[34],
-                 rec=bool(v[31] or v[32]), el=tag(EL_RE, rec), i={k: x for k, x in I.items() if x})
+                 rec=bool(v[31] or v[32]), el=tag(EL_RE, rec), i={k: x for k, x in I.items() if x}, st={k: x for k, x in ST.items() if x}, wy={k: x for k, x in WY.items() if x})
         out.append({k: x for k, x in o.items() if x not in ('', [], {}, False)})
     ch = []
     for v in V[1:]:
