@@ -784,6 +784,9 @@ table.heat tbody td:first-child{white-space:normal;padding-left:8px!important}
 @media (max-width:640px){table.heat thead th:first-child,table.heat tbody td:first-child{width:40%}table.heat tbody td{padding:9px 3px!important;font-size:12.5px}table.heat thead th{font-size:9px;letter-spacing:0;padding:8px 2px!important}}
 .cs-table-wrap,.ex-data .cs-table-wrap{width:100%;overflow-x:auto}
 .cs-table,.ex-data table,.r26-t,.q-table,.cg-table{width:100%}
+
+/* Google rating and Google Maps link on venues (13 Dec 2026, gplace.js) */
+.gplace{display:inline}.gp-link{font-size:13px;white-space:nowrap}.gp-rated{text-decoration:none}.gp-rated b{color:#b7791f;font-weight:700}.gp-rated span{color:var(--muted);text-decoration:underline}
 /* home-find */
 .an-qs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:16px;margin-top:22px}
 .an-q{display:flex;flex-direction:column;gap:6px;background:var(--card);border:1px solid var(--rule);border-top:4px solid var(--navy);border-radius:10px;padding:18px;text-decoration:none;color:var(--ink);transition:transform .15s,box-shadow .15s}
@@ -836,6 +839,3 @@ table.heat tbody td:first-child{white-space:normal;padding-left:8px!important}
 .hp-pic{display:block;width:100%;border-radius:10px;overflow:hidden;margin-bottom:16px}
 .hp-pic img{display:block;width:100%;height:150px;object-fit:cover}
 /* /home-find */
-
-/* Google rating and Google Maps link on venues (13 Dec 2026, gplace.js) */
-.gplace{display:inline}.gp-link{font-size:13px;white-space:nowrap}.gp-rated{text-decoration:none}.gp-rated b{color:#b7791f;font-weight:700}.gp-rated span{color:var(--muted);text-decoration:underline}

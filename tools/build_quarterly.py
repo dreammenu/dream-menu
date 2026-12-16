@@ -173,6 +173,8 @@ def _wordrow(c, a, pa, b, pb):
     race, gap = _race(pa, pb)
     lead = f'{a} ({pa:.1f}%)'
     if race == 'Close race':
+        if f'{pb:.1f}%' in lead:
+            return f'{c}s are a tie at the top: {lead} level with {b.lower()} ({pb:.1f}%).'
         return f'{c}s are a close race: {lead} just ahead of {b.lower()} ({pb:.1f}%).'
     pl = ' and ' in a or a.endswith('s')
     verb = ('lead' if pl else 'leads') if c == 'Drink' else ('hold' if pl else 'holds')

@@ -195,7 +195,8 @@ if _soup and _soup.get('sig') and _soup['move'] > 0:
         f'Counted as one dish, soup went from {pct(_soup["early"])} of dream starters in {_EARLY} to {pct(_soup["late"])} {_LATE}, a move beyond chance with the respondent mix held constant. '
         + (f'Since April it is the most-named starter, ahead of {_ll.lower()} ({pct(_lead_l["late"])}). ' if _rank_l == 1
            else f'Since April it is number {_rank_l}, behind {_ll.lower()} ({pct(_lead_l["late"])}). ')
-        + f'Across all {PD.get("n_all", 0):,} interviews soup is {pct(_soup["pct"])} of starters, number {_rank}'
+        + f'Across all {PD.get("n_all", 0):,} interviews soup is {pct(_soup["pct"])} of starters, '
+        + (f'level with {(_lead.get("l") or _lead["c"]).lower()} at the top' if _rank == 1 and _lead['n'] == _soup['n'] else f'number {_rank}')
         + (f' behind {(_lead.get("l") or _lead["c"]).lower()} ({pct(_lead["pct"])})' if _rank > 1 else '') + '. '
         f'It was hidden while every soup was counted on its own: {_named[0]} leads, then {_named[1].lower()} and {_named[2]}.'
         + (' It is not just a winter dish: last October to December it was at its lowest.' if _low == '2025-Q4' else ''),
