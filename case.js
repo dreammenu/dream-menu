@@ -178,6 +178,15 @@
       var v = b.getAttribute('data-v'), all = v === 'All';
       rows.forEach(function (r) { r.hidden = !all && (r.cells[col] ? txt(r.cells[col]) : '') !== v; });
       if (hb) [].slice.call(hb.children).forEach(function (li) { var l = li.querySelector('.l'), k = l ? txt(l.firstChild) : ''; li.hidden = !all && labOf[k] !== undefined && labOf[k] !== v; });
+      // scatter charts: fade the dots and names that do not match (the tip ends with the grade, or gives the course in brackets)
+      [].forEach.call(fig.querySelectorAll('svg.mn-sc, svg.qr-scatter'), function (sv) {
+        var on = {}, off = {};
+        [].forEach.call(sv.querySelectorAll('circle[data-tip]'), function (c) {
+          var t = c.getAttribute('data-tip').toLowerCase(), w = v.toLowerCase(), ok = all || t.slice(-w.length - 4) === '<br>' + w || t.indexOf('</b> (' + w + ')') > 0, n = (t.match(/<b>(.*?)<\/b>/) || [])[1];
+          c.style.opacity = ok ? (all ? '' : 1) : .08; c.style.pointerEvents = ok ? '' : 'none'; (ok ? on : off)[n] = 1;
+        });
+        [].forEach.call(sv.querySelectorAll('text'), function (x) { var n = x.textContent.toLowerCase(); x.style.opacity = off[n] && !on[n] ? .12 : ''; });
+      });
     });
   }
 
