@@ -191,7 +191,7 @@ if _soup and _soup.get('sig') and _soup['move'] > 0:
     _sh = _soup.get('share') or []
     _q = PD['trends']['s']['q']
     _low = _q[_sh.index(min(v for v in _sh if v is not None))] if _sh else ''
-    _new.append(('Starters', f'Soup has more than doubled as a dream starter' if _soup['late'] >= 2 * _soup['early'] else 'Soup is the starter on the rise',
+    _new.append(('Starters', f'Soup has more than doubled as a dream starter' if _soup['late'] >= 2 * _soup['early'] else 'Soup has nearly doubled as a dream starter' if _soup['late'] >= 1.8 * _soup['early'] else 'Soup is the starter on the rise',
         f'Counted as one dish, soup went from {pct(_soup["early"])} of dream starters in {_EARLY} to {pct(_soup["late"])} {_LATE}, a move beyond chance with the respondent mix held constant. '
         + (f'Since April it is the most-named starter, ahead of {_ll.lower()} ({pct(_lead_l["late"])}). ' if _rank_l == 1
            else f'Since April it is number {_rank_l}, behind {_ll.lower()} ({pct(_lead_l["late"])}). ')

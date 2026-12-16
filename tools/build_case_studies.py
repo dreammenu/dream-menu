@@ -1826,7 +1826,7 @@ def r_playbooks():
     ch5 = (f'<div class="prose"><p><b>The playbooks.</b> Meyer&rsquo;s staff are taught to always be collecting the dots about each guest, so they can connect them ({L_("meyer_abcd")}). '
            'Conley&rsquo;s pyramid runs from meeting expectations to meeting desires to meeting needs the guest has not yet put into words.</p>'
            f'<p><b>The test.</b> Dream Menu collects the dots at market scale. It shows the expectations (the expected dishes), the desires guests name that menus miss, and the needs that are moving before menus react: '
-           f'soup has more than doubled as a starter, from {f1(soup["early"])}% to {f1(soup["late"])}%, and on the original drink question cocktails fell from {f1(ck["early"])}% to {f1(ck["late"])}% while {" and ".join(gain)} gained. '
+           f'soup has {"more than doubled" if soup["late"] >= 2 * soup["early"] else "nearly doubled"} as a starter, from {f1(soup["early"])}% to {f1(soup["late"])}%, and on the original drink question cocktails fell from {f1(ck["early"])}% to {f1(ck["late"])}% while {" and ".join(gain)} gained. '
            f'The dots connect across the meal, too: a steak guest is predictable from starter to pudding. And guests separate comfort from dream: {re.sub("<[^>]+>", "", next(x["s"] for x in OPJ["findings"] if x["id"] == "comfort"))}</p>'
            '<p><b>The reading.</b> Most menus meet expectations. Fewer meet the desires. Almost none are yet acting on the needs at the top of the pyramid, which is where Conley says loyalty is made.</p></div>'
            + e_pyr

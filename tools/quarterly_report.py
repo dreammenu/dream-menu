@@ -201,7 +201,7 @@ def build(G):
                + (f', while {" as well as ".join(g["c"].lower() for g in gain)} gained.' if gain else '.'))
     ch_move = ('momentum', 'What is moving', 'Two public moves, and the full list for partners',
                'Most of the dream menu is stable from quarter to quarter. Two moves are big enough, and public, to report here.',
-               f'<div class="prose"><p><b>Soup has more than doubled.</b> Counted as one dish, soup went from {pct1(soup["early"])} of starters in late 2025 to {pct1(soup["late"])} since April 2026, and is now {__import__("starter_rank").since_april(P).replace(" since April 2026", " in that period")}. Across every interview it is {pct1(soup["pct"])} of starters, {__import__("starter_rank").ordinal(__import__("starter_rank").rank(P)[0])} behind {__import__("starter_rank").rank(P)[1].lower()}. It was lowest last winter, so this is not the season.</p>'
+               f'<div class="prose"><p><b>Soup has {"more than" if soup["late"] >= 2 * soup["early"] else "nearly"} doubled.</b> Counted as one dish, soup went from {pct1(soup["early"])} of starters in late 2025 to {pct1(soup["late"])} since April 2026, and is now {__import__("starter_rank").since_april(P).replace(" since April 2026", " in that period")}. Across every interview it is {pct1(soup["pct"])} of starters, {__import__("starter_rank").ordinal(__import__("starter_rank").rank(P)[0])} behind {__import__("starter_rank").rank(P)[1].lower()}. It was lowest last winter, so this is not the season.</p>'
                f'<p><b>The drink is moving away from the cocktail.</b> {drx} Cocktails still lead every kind of main, but the gap to wine, beer and spirits is narrowing.</p>'
                f'<p>In all, {len(mv)} dishes and categories pass the significance test, {n_up} chosen more often and {n_dn} less.{__import__("season_check").sentence(__import__("season_check").compute(P))} Partners see each one below with its 95% range and a three-quarter projection, after the quarter-by-quarter line for each course&rsquo;s leader.</p></div>'
                if soup and soup.get('sig') else '<div class="prose"><p>The full list of clear moves is in the partner exhibits below.</p></div>')
@@ -420,7 +420,7 @@ def build(G):
          f'No starter reaches a tenth of answers, but shellfish and squid hold {pct1(seafood_s["pct"])} of them. Guests name a venue for {pct1(tie["s"]["p"])} of starters: reputations are made here.'),
         (num(LIST['p'], 1), 'desserts on the average list', 'Dessert is the under-served course',
          f'Against {num(LIST["m"], 1)} mains. Tiramisu and sticky toffee pudding lead but are each on only {pct1(menu_of("p", "Tiramisu"))} of dessert lists, and only {pct1(tie["p"]["p"])} of dream desserts come with a venue.'),
-        (pct1(soup['late']), 'of starters are soup since April', 'Soup has more than doubled',
+        (pct1(soup['late']), 'of starters are soup since April', 'Soup has ' + ('more than' if soup['late'] >= 2 * soup['early'] else 'nearly') + ' doubled',
          f'From {pct1(soup["early"])} in late 2025: a move beyond chance, and not the season, since it was lowest last winter.'),
         (pct1(ck['late']) if ck else '', f'of drinks are cocktails, from {pct1(ck["early"])}' if ck else '', 'The drink is chosen for itself',
          'Cocktails lead with every kind of main but are losing ground on the original drink question, as wine, beer and spirits gain.'),
