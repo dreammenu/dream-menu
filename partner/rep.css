@@ -33,7 +33,7 @@
 .rp-rest{font-size:14px;margin:10px 0 0;line-height:1.7}
 .rp-link{background:none;border:0;padding:0;font:inherit;font-weight:700;color:var(--ink);text-decoration:underline;text-decoration-color:var(--gold);text-underline-offset:3px;cursor:pointer;text-align:left}
 .rp-tier{display:inline-grid;place-items:center;width:24px;height:24px;border-radius:50%;font:800 12px/1 var(--display);color:#fff;background:var(--rule-strong);flex:none}
-.rp-tier.tA{background:var(--navy)}.rp-tier.tB{background:var(--gold);color:#111}
+.rp-tier.tA{background:var(--navy);color:var(--card)}.rp-tier.tB{background:var(--gold);color:#111}
 .rp-mx-wrap{overflow-x:auto;border:1px solid var(--rule);border-radius:10px}
 .rp-mx{border-collapse:separate;border-spacing:0;width:100%;font-size:12.5px}
 .rp-mx th,.rp-mx td{padding:6px 6px;border-bottom:1px solid var(--rule);text-align:left;vertical-align:middle}
@@ -124,3 +124,4 @@ html.rp-lock{overflow:hidden}
 /* set here too, so it never depends on a cached copy of site.css */
 @media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .rp-talk{background:#3a3214;color:#f3efe2}}
 :root[data-theme="dark"] .rp-talk{background:#3a3214;color:#f3efe2}
+:root[data-theme="dark"] .rp-st.ok{color:#8fd3a0}@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .rp-st.ok{color:#8fd3a0}}

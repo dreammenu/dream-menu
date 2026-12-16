@@ -292,8 +292,9 @@ def cut_card(d):
         parts = (T.get('parts') or {}).get(r.get('c') or d['c'])
         if not parts:
             continue
+        parts = sorted(parts, key=lambda c: -c['n'])   # largest first, so the highlighted bar is the leader
         tot = sum(c['n'] for c in parts) or 1
-        lis = ''.join(f'<li><span class="l">{E(c["l"])}</span><span class="t"><i style="width:{100 * c["n"] / parts[0]["n"]:.1f}%"></i></span><span class="v">{100 * c["n"] / tot:.0f}%</span></li>' for c in parts)
+        lis = ''.join(f'<li><span class="l">{E(c["l"])}</span><span class="t"><i style="width:{100 * c["n"] / max(x["n"] for x in parts):.1f}%"></i></span><span class="v">{100 * c["n"] / tot:.0f}%</span></li>' for c in parts)
         what = 'cut' if d['c'] == 'Steak (unspecified cut)' else 'kind'
         cards.append(f'<div class="card"><h2>Which {what}</h2><ol class="pg-bars">{lis}</ol>'
                      f'<p class="pg-mut">Share of the {fmt(tot)} {E(T["label"].lower())} answers for {E(d["l"].lower())}, by the {what} guests named. Each answer counts once, in this one dish.</p></div>')
@@ -858,7 +859,7 @@ def city_page(c, co):
             over = ('<div class="card"><h2>What ' + E(c) + ' names more than everywhere else</h2>'
                     + _vi(f'Each figure is the gap, in percentage points, between a food’s share of {c}’s venue mentions and its share everywhere else. Plus means {c} names it more.\nShares keep a big city and a small one comparable. Gaps under a point or two are not worth acting on.')
                     + '<ol class="pg-idx">' + ''.join(f'<li>{E(k)}<span>+{d:.1f} pts ({s:.1f}% here)</span></li>' for d, k, s in up) + '</ol>'
-                    + ('<p class="pg-mut">Named less here: ' + ', '.join(f'{E(k).lower()} ({d:.1f} pts)' for d, k, s in dn) + '.</p>' if dn else '') + '</div>')
+                    + ('<p class="pg-mut">Named less here: ' + ', '.join(f'{E(k)} ({d:.1f} pts)'.replace('(-', '(&minus;') for d, k, s in dn) + '.</p>' if dn else '') + '</div>')
     awv = [v for v in vs if v['i'] in AW][:6]
     aw_html = ('<div class="card"><h2>Where guests and guides agree</h2><ol class="pg-list">' + ''.join(f'<li>{vlink(v)} <span class="pg-mut">{E(AW[v["i"]]["a"][0])}</span></li>' for v in awv)
                + '</ol><p class="pg-mut"><a href="/map">All award winners</a></p></div>') if awv else ''
@@ -1039,7 +1040,8 @@ _blk = """/* city */
 .bf-tabs .pg-chip[aria-pressed="true"]{background:var(--ink);color:var(--paper);border-color:var(--ink)}
 .bf-p{border-top:1px solid var(--ink);padding:12px 0 6px;max-width:720px}.js .bf-p:not(.on){display:none}
 .bf-p h3{margin:0 0 2px;font-size:19px}
-.bf-list li{display:flex;justify-content:space-between;gap:12px}.bf-n{color:var(--muted);font-variant-numeric:tabular-nums}
+.bf-list li{display:flex;justify-content:space-between;gap:12px}.bf-n{font-variant-numeric:tabular-nums}.bf-list .bf-n{background:none;color:var(--ink);padding:0;font-size:15px}
+.pg-bars+.pg-mut,.pg-list+.pg-mut,.pg-tbl+.pg-mut,ol+.pg-mut,ul+.pg-mut,table+.pg-mut{margin-top:14px}
 /* /city */
 """
 open('pages.css', 'w', encoding='utf-8').write(re.sub(r'/\* city \*/.*?/\* /city \*/\n', '', _css, flags=re.S) + _blk)

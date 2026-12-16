@@ -1,10 +1,11 @@
 /* Dream Menu app: service worker (28 Nov 2026).
    - Public pages: network first, so visitors always get the newest figures; the last copy is kept for offline use.
-   - Scripts, styles, fonts and images: served from the cache straight away and refreshed in the background.
+   - Scripts and styles: network first too (16 Dec 2026), so a new page never runs with last week's chart code.
+   - Fonts and images: served from the cache straight away and refreshed in the background.
    - Partner and locked pages, sign-in, and partner data are never stored on the device (28 Nov 2026: also the
      signed-in versions of the home page, dish pages, State of the Menu and Specials, sent with no-store).
    Bump VERSION when this file changes so old caches are cleared. */
-var VERSION = 'dm-app-v6';
+var VERSION = 'dm-app-v7';
 var PAGES = VERSION + '-pages', ASSETS = VERSION + '-assets';
 var CORE = ['/', '/offline', '/site.css', '/brand.css', '/home.css', '/pages.css', '/app.css',
   '/nav-data.js', '/nav.js', '/dm-fresh.js', '/app.js', '/logo-128.png', '/app-icon-192.png',
@@ -61,7 +62,14 @@ self.addEventListener('fetch', function (e) {
     return;
   }
 
-  if (/\.(js|css|woff2|png|webp|jpe?g|svg|ico|webmanifest|json)$/.test(path)) {
+  if (/\.(js|css)$/.test(path)) {
+    e.respondWith(fetch(req, { cache: 'no-cache' }).then(function (res) {
+      if (storable(res)) { var copy = res.clone(); caches.open(ASSETS).then(function (c) { c.put(req, copy); }); }
+      return res;
+    }).catch(function () { return caches.match(req).then(function (hit) { return hit || Response.error(); }); }));
+    return;
+  }
+  if (/\.(woff2|png|webp|jpe?g|svg|ico|webmanifest|json)$/.test(path)) {
     e.respondWith(caches.open(ASSETS).then(function (c) {
       return c.match(req).then(function (hit) {
         var net = fetch(req).then(function (res) { if (storable(res)) c.put(req, res.clone()); return res; });

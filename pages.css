@@ -184,7 +184,8 @@ a.pg-chip:hover{border-color:var(--ink)}
 .bf-tabs .pg-chip[aria-pressed="true"]{background:var(--ink);color:var(--paper);border-color:var(--ink)}
 .bf-p{border-top:1px solid var(--ink);padding:12px 0 6px;max-width:720px}.js .bf-p:not(.on){display:none}
 .bf-p h3{margin:0 0 2px;font-size:19px}
-.bf-list li{display:flex;justify-content:space-between;gap:12px}.bf-n{color:var(--muted);font-variant-numeric:tabular-nums}
+.bf-list li{display:flex;justify-content:space-between;gap:12px}.bf-n{font-variant-numeric:tabular-nums}.bf-list .bf-n{background:none;color:var(--ink);padding:0;font-size:15px}
+.pg-bars+.pg-mut,.pg-list+.pg-mut,.pg-tbl+.pg-mut,ol+.pg-mut,ul+.pg-mut,table+.pg-mut{margin-top:14px}
 /* /city */
 /* tools */
 .tl{margin:26px 0 18px}

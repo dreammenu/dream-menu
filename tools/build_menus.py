@@ -43,9 +43,9 @@ def vlink(v):
 
 
 # ---------------------------------------------------------------- demand against supply, one chart per course
-def scatter(course):
+def scatter(course, phone=False):
     R = [r for r in rows if r['course'] == course and r['read'] != 'Not comparable']
-    W, H, L, B, T, RM = 640, 330, 46, 40, 14, 18
+    W, H, L, B, T, RM = (360, 380, 54, 42, 14, 12) if phone else (640, 330, 46, 40, 14, 18)
     xm = max(60, max(r['menus'] for r in R) * 1.05)
     ym = max(r['demand'] for r in R) * 1.12
     X = lambda v: L + (W - L - RM) * v / xm
@@ -73,7 +73,7 @@ def scatter(course):
         for anchor in (('end', 'start') if x > W * 0.6 else ('start', 'end')):
             wl = 7 * len(r['l'])
             x0 = x - 9 - wl if anchor == 'end' else x + 9
-            if x0 < L or x0 + wl > W:
+            if x0 < L or x0 + wl > W + 4:
                 continue
             hit = any(abs(y - py) < 15 and x0 < px1 and px0 < x0 + wl for px0, px1, py in placed)
             hit = hit or any(o is not r and o['read'] != 'Specialist' and abs(Y(o['demand']) - y) < 10 and x0 - 6 < X(o['menus']) < x0 + wl + 6 for o in R)
@@ -83,7 +83,7 @@ def scatter(course):
         if r['l'] in lab and ok:
             placed.append((x0, x0 + wl, y))
             g.append(f'<text x="{x + (-9 if anchor == "end" else 9):.1f}" y="{y + 4:.1f}" text-anchor="{anchor}" class="sv-pt">{esc(r["l"])}</text>')
-    return (f'<svg class="svgc mn-sc" viewBox="0 0 {W} {H}" role="img" aria-label="{esc(course)}s: share of guests who name each dish against share of menus that list it">'
+    return (f'<svg class="svgc mn-sc {"sv-phone" if phone else "sv-wide"}" viewBox="0 0 {W} {H}" role="img" aria-label="{esc(course)}s: share of guests who name each dish against share of menus that list it">'
             + ''.join(g) + '</svg>')
 
 LEG = [('Opportunity: many guests want it, few menus list it', '', 'background:var(--c2)'), ('Expected: many want it, most menus have it', '', 'background:var(--c1)'),
@@ -95,7 +95,7 @@ for k, C, pl in COURSES:
            + (f'Expected: {", ".join(r["l"].lower() for r in stakes[:4])}.' if stakes else ''))
     data = (['Dish', 'Share of guests %', 'Share of menus %', 'Grade'],
             [[r['l'], f'{r["demand"]:.1f}', f'{r["menus"]:.1f}', r['read']] for r in sorted([r for r in rows if r['course'] == C], key=lambda r: -r['demand'])])
-    course_ex.append(ex(f'{C}s: what guests want against what menus list', sub, scatter(C), SRC, data=data, legend=LEG, act=False))
+    course_ex.append(ex(f'{C}s: what guests want against what menus list', sub, scatter(C) + scatter(C, True), SRC, data=data, legend=LEG, act=False))
 
 # ---------------------------------------------------------------- the gap list
 gap_rows = sorted([r for r in rows if r['read'] == 'Opportunity'], key=lambda r: -r['demand'])

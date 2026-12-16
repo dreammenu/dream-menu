@@ -608,7 +608,7 @@ for prop, val in (('name="description"', DESC), ('property="og:description"', DE
 h = re.sub(r'(<link rel="canonical" href=")[^"]*', lambda m: m.group(1) + 'https://www.dream-menu.com/generator', h)
 if '/pages.css' not in h:
     h = h.replace('<link rel="stylesheet" href="/brand.css">', '<link rel="stylesheet" href="/brand.css">\n<link rel="stylesheet" href="/pages.css">', 1)
-h = h.replace('</head>', '<link rel="stylesheet" href="/generator.css">\n</head>', 1)
+h = h.replace('</head>', '<link rel="stylesheet" href="/generator.css?v=20261216b">\n</head>', 1)
 sel = lambda i, opts: f'<select id="{i}"><option value="">Choose one</option>' + ''.join(f'<option value="{a}">{b}</option>' for a, b in opts) + '</select>'
 PERSONA = [('operator', 'Restaurant owner, chef or manager'), ('supplier', 'Supplier or distributor'), ('brand', 'Food or drink brand'), ('creator', 'Food creator, PR or marketer'),
            ('investor', 'Investor, landlord or opening a venue'), ('tourism', 'Tourism, events or local authority'), ('lover', 'Food lover')]
@@ -639,9 +639,9 @@ body = f'''<main class="pg">
 <p class="pg-src">Source: Dream Menu, {NALL} interviews to {LAST_H}; ingredients, areas, kinds of venue and praise from the {len(R):,} on the response sheet. Trading conditions: {len(PU)} operators, 2026 Look Ahead survey. Qualitative fieldwork with a large base, not a representative survey. <a href="/how-it-works">How it works</a></p>
 </div></section>
 <script src="/partner/generator-data.js" defer></script>
-<script src="/generator-charts.js" defer></script>
-<script src="/generator-plays.js" defer></script>
-<script src="/generator.js" defer></script>
+<script src="/generator-charts.js?v=20261216b" defer></script>
+<script src="/generator-plays.js?v=20261216b" defer></script>
+<script src="/generator.js?v=20261216b" defer></script>
 </main>'''
 open('generator.html', 'w', encoding='utf-8').write(h + body + FOOT)
 sm = open('sitemap.xml', encoding='utf-8').read()

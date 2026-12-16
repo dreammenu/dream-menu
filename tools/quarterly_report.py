@@ -213,7 +213,10 @@ def build(G):
 
     # ------------------------------------------------------------ 06 demand against supply
     def scatter(rows):
-        w, h, pl, pr_, pt, pb = 660, 400, 66, 18, 18, 46
+        return scatter1(rows) + scatter1(rows, True)
+
+    def scatter1(rows, phone=False):
+        w, h, pl, pr_, pt, pb = (360, 430, 54, 10, 18, 46) if phone else (660, 400, 66, 18, 18, 46)
         iw, ih = w - pl - pr_, h - pt - pb
         xmax = max(r['demand'] for r in rows) * 1.08
         X = lambda v: pl + iw * math.sqrt(max(v, 0.25)) / math.sqrt(xmax)
@@ -225,13 +228,14 @@ def build(G):
         sty = {'Opportunity': ('k2', 6.5, 1), 'Expected': ('k1', 5.5, 1), 'Crowded': ('k3', 5.5, 1), 'Specialist': ('k0', 3.6, .55)}
         dots, labs = '', ''
         placed = [(X(r['demand']) - 7, X(r['demand']) + 7, Y(r['menus']) + 4) for r in rows if r['l'] in LABEL.get(r['course'], ())]   # labelled dots stay visible
+        placed.append((w - pr_ - 112, w, Y(25) - 6))   # the 'a quarter of menus' label keeps its space
         for r in sorted(rows, key=lambda r: r['read'] != 'Specialist', reverse=False):
             k, rad, op = sty[r['read']]
             x, y = X(r['demand']), Y(r['menus'])
             tip = f'<b>{esc(r["l"])}</b> ({r["course"].lower()})<br>{r["demand"]:.1f}% of {r["course"].lower()} answers<br>on {r["menus"]:.1f}% of menus<br>{r["read"]}'
             dots += f'<circle class="{k} ring" cx="{x:.1f}" cy="{y:.1f}" r="{rad}" opacity="{op}" tabindex="0" data-tip="{esc(tip)}"/>'
             if r['l'] in LABEL.get(r['course'], ()):
-                first = 'end' if x > w - 190 else 'start'
+                first = 'end' if x > w * .7 else 'start'
                 tries = [(dy, first) for dy in (4, -9, 17)] + [(dy, 'start' if first == 'end' else 'end') for dy in (4, -9, 17)]
                 for dy, anchor in tries:
                     ly, dx = y + dy, (-9 if anchor == 'end' else 9)
@@ -242,9 +246,9 @@ def build(G):
                         placed.append((bx0, bx1, ly))
                         labs += f'<text class="lbl2" x="{x + dx:.1f}" y="{ly:.1f}" text-anchor="{anchor}">{esc(r["l"])}</text>'
                         break
-        axes = (f'<text x="{pl + iw / 2:.1f}" y="{h - 6}" text-anchor="middle">Share of the course&rsquo;s dream answers (square-root scale)</text>'
+        axes = (f'<text x="{pl + iw / 2:.1f}" y="{h - 6}" text-anchor="middle">{"Share of answers (square-root scale)" if phone else "Share of the course&rsquo;s dream answers (square-root scale)"}</text>'
                 f'<text x="16" y="{pt + ih / 2:.1f}" text-anchor="middle" transform="rotate(-90 16 {pt + ih / 2:.1f})">Share of menus that list it</text>')
-        return f'<svg class="svgc qr-scatter" viewBox="0 0 {w} {h}" role="img" aria-label="Dream demand against menu listings, by dish">{g}{dots}{labs}{axes}</svg>'
+        return f'<svg class="svgc qr-scatter {"sv-phone" if phone else "sv-wide"}" viewBox="0 0 {w} {h}" role="img" aria-label="Dream demand against menu listings, by dish">{g}{dots}{labs}{axes}</svg>'
     pts_rows = [r for r in AU['rows'] if r['read'] != 'Not comparable']
     LABEL = {}
     for r in sorted(pts_rows, key=lambda r: -r['demand']):   # label the dishes the text names: the biggest gaps and the leaders

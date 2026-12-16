@@ -4,6 +4,7 @@
    tools/build_trends.py output; every value is a share of answers within a course. */
 (function () {
   'use strict';
+  function lowName(t) { return t.toLowerCase().replace(/\b(scottish|british|italian|asian|indian|mexican|latin|mediterranean|middle eastern|american|japanese|spanish|french|sunday)\b/g, function (w) { return w.replace(/\b[a-z]/g, function (c) { return c.toUpperCase(); }); }); }
   var V = window.DMV; if (!V) return;
   var el = V.el, h = V.h, esc = V.esc, lin = V.lin, fmt = V.fmt, pp = V.pp;
   var STAGE_COL = { 'Rising': '--v-up', 'Steady staple': '--v-s3', 'Recovering': '--v-s5', 'Peaked': '--v-s2', 'No clear pattern': '--v-ns', 'Fading': '--v-down' };
@@ -152,7 +153,7 @@
 
   // ------------------------------------------------------------------ lifecycle mix per course
   function stageBar(host, D) {
-    var c = V.card(host, { id: 'tr-stages', claim: (function () { var r = 0, f = 0, t = 0; D.stages.forEach(function (s) { r += s.c.Rising || 0; f += s.c.Fading || 0; for (var k in s.c) t += s.c[k]; }); return 'Of ' + t + ' tracked dishes, ' + r + ' are clearly rising and ' + f + ' clearly fading'; })(), title: 'Where each course’s tracked dishes sit in their life cycle', sub: 'The fourteen most-named dishes in each course, sorted by the shape of their share over six quarters. Only moves that pass a significance test count as rising, fading, peaked or recovering.', src: src(D), fresh: ['interviews'], csv: 'dream-menu-lifecycle-mix',
+    var c = V.card(host, { id: 'tr-stages', claim: (function () { var r = 0, f = 0, t = 0; D.stages.forEach(function (s) { r += s.c.Rising || 0; f += s.c.Fading || 0; for (var k in s.c) t += s.c[k]; }); return 'Of ' + t + ' tracked dishes, ' + r + (r === 1 ? ' is' : ' are') + ' clearly rising and ' + f + ' clearly fading'; })(), title: 'Where each course’s tracked dishes sit in their life cycle', sub: 'The fourteen most-named dishes in each course, sorted by the shape of their share over six quarters. Only moves that pass a significance test count as rising, fading, peaked or recovering.', src: src(D), fresh: ['interviews'], csv: 'dream-menu-lifecycle-mix',
       legend: STAGE_ORDER.map(function (s) { return [s, STAGE_COL[s]]; }) });
     var rows = D.stages;
     V.responsive(c.plot, function (W) {
@@ -213,11 +214,11 @@
   // ------------------------------------------------------------------ where the share went (partner)
   function flows(host, D) {
     var cur = D.flows.slice().sort(function (a, b) { return b.lost - a.lost; })[0].course;
-    var c = V.card(host, { id: 'tr-flows', claim: (function () { var F = D.flows.filter(function (x) { return x.course === cur; })[0], g = F.groups.slice().sort(function (a, b) { return a.move - b.move; }); return 'In ' + F.cl.toLowerCase() + 's, ' + g[0].l.toLowerCase() + ' gave way to ' + g[g.length - 1].l.toLowerCase(); })(), title: 'Where the share went: food-group gains and losses, earlier to recent', sub: 'Losses on the left add up to gains on the right. These are net shifts between two sets of guests, not individual people switching. Solid bars are clear moves.', src: src(D), fresh: ['interviews'], csv: 'dream-menu-share-flows', filters: true,
+    var c = V.card(host, { id: 'tr-flows', claim: (function () { var F = D.flows.filter(function (x) { return x.course === cur; })[0], g = F.groups.slice().sort(function (a, b) { return a.move - b.move; }); return 'In ' + F.cl.toLowerCase() + 's, ' + lowName(g[0].l) + ' gave way to ' + lowName(g[g.length - 1].l); })(), title: 'Where the share went: food-group gains and losses, earlier to recent', sub: 'Losses on the left add up to gains on the right. These are net shifts between two sets of guests, not individual people switching. Solid bars are clear moves.', src: src(D), fresh: ['interviews'], csv: 'dream-menu-share-flows', filters: true,
       legend: [['Clear gain', '--v-up'], ['Clear loss', '--v-down'], ['Not a clear move', '--v-ns']] });
     function draw(k) {
       cur = k; var F = D.flows.filter(function (f) { return f.course === k; })[0];
-      (function () { var g = F.groups.filter(function (x) { return x.l !== 'Everything else'; }).sort(function (a, b) { return a.move - b.move; }), sig = g.filter(function (x) { return x.sig; }), h3 = c.el.querySelector('h3'); if (h3) h3.textContent = sig.length && g[0].move < 0 && g[g.length - 1].move > 0 ? 'In ' + F.cl.toLowerCase() + 's, ' + g[0].l.toLowerCase() + ' gave way to ' + g[g.length - 1].l.toLowerCase() : F.cl + 's: no food group has clearly gained or lost'; })();
+      (function () { var g = F.groups.filter(function (x) { return x.l !== 'Everything else'; }).sort(function (a, b) { return a.move - b.move; }), sig = g.filter(function (x) { return x.sig; }), h3 = c.el.querySelector('h3'); if (h3) h3.textContent = sig.length && g[0].move < 0 && g[g.length - 1].move > 0 ? 'In ' + F.cl.toLowerCase() + 's, ' + lowName(g[0].l) + ' gave way to ' + lowName(g[g.length - 1].l) : F.cl + 's: no food group has clearly gained or lost'; })();
       var rows = F.groups.slice().sort(function (a, b) { return a.move - b.move; });
       V.responsive(c.plot, function (W) {
         var mob = W < 520, rowH = mob ? 48 : 30, m = { t: 30, b: 26, l: mob ? 16 : Math.min(210, W * 0.36), r: mob ? 16 : 20 }, H = m.t + m.b + rows.length * rowH;
@@ -588,7 +589,7 @@
       el('text', { x: x(0) + 8, y: m.t - 12, fill: 'var(--v-ink2)', 'font-weight': 600 }, s, 'chosen more →');
       rows.forEach(function (r, i) {
         var y = m.t + i * rowH + (narrow ? rowH - 12 : rowH / 2), col = COL[r.verdict] || 'var(--v-ns)', lab = r.l + (r.level === 'Group' ? ' (group)' : '') + ', ' + r.course.toLowerCase();
-        if (narrow) el('text', { x: m.l, y: y - 14, fill: 'var(--v-ink)', 'font-weight': 600 }, s, lab);
+        if (narrow) el('text', { x: m.l, y: y - 14, fill: 'var(--v-ink)', 'font-weight': 600, stroke: 'var(--v-card, #fff)', 'stroke-width': 5, 'paint-order': 'stroke', 'stroke-linejoin': 'round' }, s, lab);
         else el('text', { x: m.l - 12, y: y + 4, 'text-anchor': 'end', fill: 'var(--v-ink)', 'font-weight': 600 }, s, lab);
         el('line', { x1: x(r.move), x2: x(r.yoy), y1: y, y2: y, stroke: col, 'stroke-width': 2.5, 'stroke-linecap': 'round', opacity: 0.55 }, s);
         el('circle', { cx: x(r.move), cy: y, r: 6, fill: 'var(--v-card, #fff)', stroke: col, 'stroke-width': 2.5 }, s);

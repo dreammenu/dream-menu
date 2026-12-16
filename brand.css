@@ -337,7 +337,7 @@ details.cl>p:last-child{margin-bottom:16px}
   .signin{font-size:13px}
 }
 @media (max-width:440px){   /* all four sections fit across a phone: the chevron gives way, the open one is shaded */
-  .mnav-top{font-size:14.5px;padding:11px 6px}
+  .mnav-top{font-size:clamp(11px,3.4vw,14.5px);padding:11px clamp(2px,1.2vw,6px)}   /* five names fit every phone (16 Dec 2026) */
   .mnav-top .chev{display:none}
   .mnav-item.open>.mnav-top{box-shadow:inset 0 -3px 0 var(--gold)}
 }
@@ -663,7 +663,7 @@ main table thead th{border-radius:0!important}
 .pg-wrap>.pg-lock{padding:0 2px}
 @media print{.pgate-ghost{display:none}}
 
-@media (max-width:350px){.mnav-top{font-size:13px;padding:11px 3px}}
+
 
 /* home hero dish search (24 Nov 2026) */
 .h-search{margin-top:22px;max-width:460px}

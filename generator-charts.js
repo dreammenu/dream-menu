@@ -46,7 +46,7 @@
     var boxes = [], order = pts_.slice().sort(function (a, b) { return (a.on ? 1 : 0) - (b.on ? 1 : 0); });
     order.forEach(function (p) { s.appendChild(sv('circle', { cx: X(p.x), cy: Y(p.y), r: p.on ? 9 : 5, 'class': p.on ? 'gc-on' : p.key ? 'gc-alt' : 'gc-peer' })); boxes.push([X(p.x) - 5, Y(p.y) - 5, 10, 10, p]); });
     order.slice().sort(function (a, b) { return (b.on ? 1e3 : b.key ? 1e2 + b.x : b.x) - (a.on ? 1e3 : a.key ? 1e2 + a.x : a.x); }).slice(0, w < 480 ? 7 : 12).forEach(function (p) {
-      var t = cut(p.l, p.on ? 30 : 22), tw = t.length * (p.on ? 7.6 : 6.5) + 4, x = X(p.x), y = Y(p.y), r = p.on ? 13 : 9;
+      var t = cut(p.l, 30), tw = t.length * (p.on ? 7.6 : 6.5) + 4, x = X(p.x), y = Y(p.y), r = p.on ? 13 : 9;
       var tries = [[x + r, y - 8], [x - r - tw, y - 8], [x - tw / 2, y - r - 14], [x - tw / 2, y + r - 1]];
       for (var i = 0; i < 4; i++) {
         var b = [tries[i][0], tries[i][1], tw, 15];

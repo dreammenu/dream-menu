@@ -22,7 +22,7 @@
   }
   // the dishes inside one food group, with bars as share of the course's answers
   function list(S) {
-    var max = S.items[0].p || 1;
+    var max = Math.max.apply(null, S.items.map(function (s) { return s.p; })) || 1;
     return '<div class="dx-subs">' + S.items.map(function (s) {
       if (s.parts && s.parts.length > 1) return parts(s, S, max);
       return bar(name(s), s.p, max, s.l + ': ' + s.p + '% of ' + S.label.toLowerCase() + ' answers, ' + Math.round(100 * s.n / S.n) + '% of the group', s.other ? ' dx-other' : '');

@@ -450,3 +450,7 @@ copyable as text. No data downloads.
 * The results update live: role, reason, whose views, and a second item to compare (`&c=` in the address). Chart points open the item they stand for, and "Back to" returns. Ticked steps are kept in the visitor's own browser (`dm-plan:role:focus:item`), nowhere else.
 * `tools/make_generator_rows.py` writes `tools/data/generator-rows.json` (ingredient and praise words, kinds of venue, trends, drinks) from a sheet export. New interviews need this rerun; until then they count in dishes but not in those subjects.
 * Areas show no change over time (it would track where guests live), and ingredient trends use food answers only (the drink question became two in August 2026).
+
+## 16 December 2026: visual fixes
+* `sw.js` now fetches scripts and styles from the network first (the saved copy is only for offline), so a new page never runs with old chart code. Images and fonts are still served from the saved copy.
+* Scatter charts in `build_menus.py` and `quarterly_report.py` are drawn twice: `.sv-wide` and, for phones, `.sv-phone` with full-size type. Other wide drawings on report pages scroll inside their own frame (`case.js`).

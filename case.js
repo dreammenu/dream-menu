@@ -26,6 +26,17 @@
   document.addEventListener('focusout', hide);
   window.addEventListener('scroll', hide, { passive: true });
 
+  // phones: a wide drawing keeps readable type and scrolls inside its own frame (16 Dec 2026)
+  document.addEventListener('DOMContentLoaded', function () {
+    if (window.innerWidth > 600) return;
+    [].forEach.call(document.querySelectorAll('figure.ex > svg.svgc:not(.sv-wide):not(.sv-phone)'), function (s) {
+      var vb = s.viewBox && s.viewBox.baseVal, have = s.getBoundingClientRect().width; if (!vb || !vb.width || !have || have / vb.width > .72) return;
+      var box = document.createElement('div'), hint = document.createElement('p'); box.className = 'svg-scroll'; box.tabIndex = 0; box.setAttribute('role', 'group'); box.setAttribute('aria-label', 'Chart, scrolls sideways');
+      hint.className = 'svg-hint'; hint.textContent = 'Swipe sideways to see the whole chart.';
+      s.parentNode.insertBefore(box, s); s.parentNode.insertBefore(hint, box); box.appendChild(s); s.style.setProperty('min-width', Math.round(vb.width * .85) + 'px');
+    });
+  });
+
   document.addEventListener('DOMContentLoaded', function () {
     // print / save as PDF
     document.querySelectorAll('[data-print]').forEach(function (b) {
