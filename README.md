@@ -85,6 +85,17 @@ Fixed in the same release:
 - Signed-out city pages hid the city's line sketch as if it were a chart, and showed an oversized padlock in its place. `build_gate.py` now leaves `figure.ct-sky` alone: it is a drawing, with no figures.
 - Signed-out `/rankings` raised a script error because the ranking data is not sent; the script now stops quietly.
 
+## Added 18 December 2026, evening: names on the maps and charts that read at a glance (v132)
+
+Built for phones first; desktop keeps the same designs with more room.
+
+- **Names on the local maps.** Venue pages number the eight nearest named places on the map (numbers fan out where neighbours share a street) and list them beside it with their distance, each a link. City and neighbourhood pages label up to ten places. On a touch screen a tap names a light and a second tap opens it. `nx-atlas.js` now also says which venues have a page of their own.
+- **Ranked bars** (`.pg-bars`, the home course cards, the demand chart's `.dx-row`): the name and its figure on one line, a full-width bar beneath, the leader in gold. In `dm-next.css`.
+- **Dials** on percentage tiles (`.pg-facts`): a ring filled to the percentage. Masked figures get none.
+- **Course mix** on venue pages: "For which course" gains one bar split by course, and each row takes its course's colour. Only drawn when the rows add up to the whole.
+- **The quarter-by-quarter chart on dish pages** (`dish-move.js`, `spark()`): a scale, the quarters named, every point labelled with its share, the newest in gold, a soft fill and the trend line.
+- **Fixed:** v131's night theme had flattened the three colours of the small charts on the home findings (earlier figure, the finding, outside source). They are distinct again: grey-blue, gold, striped.
+
 ## Added 18 December 2026, later: the night theme, local maps and motion (v131)
 
 - **Night theme, shown first.** A small script stamped in `<head>` by `tools/build_nav.py` (`THEME_TAG`) sets `data-theme="dark"` unless the visitor has chosen light; their choice is kept in their browser as `dm-theme`. The header carries the switch (sun or moon); on phones it sits in the footer as words. The night palette is the `:root[data-theme="dark"]` block in `dm-next.css`, which also restyles the blocks that were black on white (table headers, fact tiles, buttons, cards, form fields). Printing and Save as PDF switch to the light version and back.

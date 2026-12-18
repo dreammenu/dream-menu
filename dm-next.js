@@ -38,7 +38,7 @@ function themeSwitch(){
 }
 
 /* ---------- 1. bars ---------- */
-var BARS='.hb-t>i,.bt>i,.hv-t>i,.t>i:not([class])';
+var BARS='.hb-t>i,.bt>i,.hv-t>i,.t>i:not([class]),.dx-row>i>b';
 function bars(scope){
   if(calm||!('IntersectionObserver' in window))return;
   var io=new IntersectionObserver(function(es){
@@ -157,7 +157,7 @@ function atlas(){
     for(i=0;i<show;i++){q=P[i]; var ex=A.pts[O[i]][2];
       ctx.fillStyle=ex?'rgba(244,214,74,.95)':'rgba(190,197,240,.7)'; ctx.beginPath(); ctx.arc(q[0],q[1],ex?1.25:1,0,6.283); ctx.fill()}
     /* city names, where there is room */
-    if(k>0.6&&T.two){
+    if(k>0.6&&T.two){      /* phones: the words sit over the map, so city names stay off and the venue call-outs do the naming */
       ctx.font='700 10.5px "League Spartan","Arial Black",Arial,sans-serif'; ctx.textBaseline='middle';
       try{ctx.letterSpacing='1.2px'}catch(e){}
       var placed=[], named=[];
@@ -225,6 +225,12 @@ function atlas(){
     var rt=0; window.addEventListener('resize',function(){clearTimeout(rt);rt=setTimeout(function(){place();tick()},120)});
     if(doc.fonts&&doc.fonts.ready)doc.fonts.ready.then(function(){place();tick()});
     /* the pointer finds the nearest named venue */
+    hero.addEventListener('pointerdown',function(e){
+      if(e.pointerType!=='touch'||e.target.closest('a,button,input,form,summary,label,.h-menu-in'))return;
+      var r=hero.getBoundingClientRect(), x=e.clientX-r.left, y=e.clientY-r.top, best=-1, bd=1600;
+      for(var j=0;j<NAMED.length;j++){var q=P[NAMED[j]], d=(q[0]-x)*(q[0]-x)+(q[1]-y)*(q[1]-y); if(d<bd){bd=d;best=NAMED[j]}}
+      if(best>=0){pulse={i:best,t0:performance.now(),t:0,a:0}; tick()}
+    });
     hero.addEventListener('pointermove',function(e){
       if(e.pointerType==='touch')return;
       var r=hero.getBoundingClientRect(), x=e.clientX-r.left, y=e.clientY-r.top, best=-1, bd=900;
@@ -245,7 +251,7 @@ function atlas(){
         if(!seen||doc.hidden||hot>=0||pulse||!NAMED.length)return;
         var j=NAMED[Math.floor(Math.random()*NAMED.length)];
         pulse={i:j,t0:performance.now(),t:0,a:0}; tick();
-      },3400);
+      },2600);
     }
   }
   loadAtlas(start);
@@ -324,14 +330,42 @@ function localAtlas(){
     if(IN.length<3)return;
     IN.sort(function(a,b){return a.r-b.r});
     function dist(k){return k<1?(k*1000)+' m':k+' km'}
+    /* venue pages: the nearest named places carry a number on the map and their name in a list beside it */
+    var NEAR=[];
+    if(kind==='venue'){
+      IN.forEach(function(o){if(!o.self&&A.v[o.i][3]>=0&&NEAR.length<8){o.num=NEAR.length+1; NEAR.push(o)}});
+    }
+    /* neighbours on the same street sit on top of each other: their numbers fan out, each tied to its light by a short line */
+    function fan(){
+      var c=S/2, min=20;
+      NEAR.forEach(function(o){var q=P(o); o.mx=q[0]; o.my=q[1]});
+      for(var it=0;it<60;it++){
+        NEAR.forEach(function(o,a){
+          var dx=o.mx-c, dy=o.my-c, d=Math.sqrt(dx*dx+dy*dy)||0.01;
+          if(d<19){var ang=d<0.5?(a*2.4):Math.atan2(dy,dx); o.mx=c+Math.cos(ang)*19; o.my=c+Math.sin(ang)*19}
+          for(var b=a+1;b<NEAR.length;b++){var p=NEAR[b], ex=p.mx-o.mx, ey=p.my-o.my, e=Math.sqrt(ex*ex+ey*ey);
+            if(e<min){if(e<0.01){ex=Math.cos(b*2.4);ey=Math.sin(b*2.4);e=1} var push=(min-e)/2; ex/=e; ey/=e; o.mx-=ex*push; o.my-=ey*push; p.mx+=ex*push; p.my+=ey*push}}
+        });
+      }
+    }
+    function linkFor(o){var nm=A.names[A.v[o.i][3]]; return href[o.i]||(nm[3]?'/venue/'+nm[3]:'/map#venue-'+nm[2])}
+    function metres(o){var m=o.r*rk*1000; return m<950?(Math.max(10,Math.round(m/10)*10))+' m':(Math.round(m/100)/10)+' km'}
     var box=doc.createElement('div'); box.className='nx-local';
-    box.innerHTML='<canvas aria-hidden="true"></canvas><p class="nx-local-cap"><i></i>'+(kind==='venue'?'Other places guests named nearby':'Where guests go here')+'. Rings at '+dist(rk/2)+' and '+dist(rk)+'. <a href="'+(kind==='venue'?'/map#venue-'+(self>=0?A.names[A.v[self][3]][2]:''):'/map')+'">Open the map</a></p>';
+    box.innerHTML='<canvas aria-hidden="true"></canvas><p class="nx-local-cap"><i></i>'+(kind==='venue'?'Other places guests named nearby':'Where guests go here')+'. Rings at '+dist(rk/2)+' and '+dist(rk)+'. '+(window.matchMedia&&window.matchMedia('(hover:hover)').matches?'Point at a light for its name':'Tap a light for its name')+'. <a href="'+(kind==='venue'?'/map#venue-'+(self>=0?A.names[A.v[self][3]][2]:''):'/map')+'">Open the map</a></p>';
     var sky=$('.ct-sky',wrap); if(sky)wrap.insertBefore(box,sky); else wrap.appendChild(box);
+    if(NEAR.length){
+      var near=doc.createElement('div'); near.className='nx-near';
+      near.innerHTML='<p>Nearest places guests named</p><ol>'+NEAR.map(function(o){var nm=A.names[A.v[o.i][3]];
+        return '<li><a href="'+linkFor(o)+'" data-n="'+o.num+'"><i>'+o.num+'</i><b>'+nm[0].replace(/&/g,'&amp;').replace(/</g,'&lt;')+'</b><span>'+metres(o)+'</span></a></li>'}).join('')+'</ol>';
+      wrap.appendChild(near);
+      near.addEventListener('pointerover',function(e){var a=e.target.closest('a[data-n]'); if(!a)return; var n=+a.getAttribute('data-n'); for(var j=0;j<IN.length;j++)if(IN[j].num===n){hot=j;tick();break}});
+      near.addEventListener('pointerleave',function(){hot=-1;tick()});
+    }
     hero.classList.add('nx-has-local');
     var tip=doc.createElement('div'); tip.className='nx-tip'; tip.setAttribute('aria-hidden','true'); tip.innerHTML='<b></b><span></span>'; box.appendChild(tip);
     var cv=$('canvas',box), ctx=cv.getContext('2d'), S=0, dpr=1, R=0, hot=-1, t0=performance.now(), raf=0, seen=true;
     var gG=glowSprite(237,202,69), gB=glowSprite(170,179,238);
-    function size(){var w=cv.clientWidth; S=w; dpr=Math.min(window.devicePixelRatio||1,2); cv.width=cv.height=Math.round(w*dpr); R=w/2-14}
+    function size(){var w=cv.clientWidth; S=w; dpr=Math.min(window.devicePixelRatio||1,2); cv.width=cv.height=Math.round(w*dpr); R=w/2-14; fan()}
     function P(o){return [S/2+o.x*R,S/2+o.y*R]}
     function draw(now){
       raf=0; var k=calm?1:Math.min(1,(now-t0)/1500), c=S/2;
@@ -356,13 +390,20 @@ function localAtlas(){
       ctx.restore();
       /* this venue, at the centre */
       if(kind==='venue'){
+        ctx.font='800 10px "League Spartan","Arial Black",Arial,sans-serif'; ctx.textAlign='center'; ctx.textBaseline='middle';
+        NEAR.forEach(function(o){if(k<0.5)return; var q=P(o);
+          ctx.strokeStyle='rgba(237,202,69,.7)'; ctx.lineWidth=1; ctx.beginPath(); ctx.moveTo(q[0],q[1]); ctx.lineTo(o.mx,o.my); ctx.stroke()});
+        NEAR.forEach(function(o){if(k<0.5)return;
+          ctx.fillStyle='#edca45'; ctx.beginPath(); ctx.arc(o.mx,o.my,9,0,6.283); ctx.fill(); ctx.strokeStyle='rgba(13,16,48,.9)'; ctx.lineWidth=1.5; ctx.stroke();
+          ctx.fillStyle='#0b0b0b'; ctx.fillText(String(o.num),o.mx,o.my+0.5)});
+        ctx.textAlign='left';
         var ph=calm?0.4:((now-t0)%2600)/2600;
         ctx.strokeStyle='rgba(244,214,74,'+(0.85*(1-ph))+')'; ctx.lineWidth=1.5; ctx.beginPath(); ctx.arc(c,c,6+ph*26,0,6.283); ctx.stroke();
         ctx.fillStyle='#fff'; ctx.beginPath(); ctx.arc(c,c,4,0,6.283); ctx.fill(); ctx.strokeStyle='rgba(13,16,48,.9)'; ctx.lineWidth=1.5; ctx.stroke();
       }else if(k>0.7){
         /* a city's most-named places carry their names (the page lists them most-named first) */
         ctx.font='600 11px "Public Sans",system-ui,sans-serif'; var placed=[], shown=0;
-        for(var a=0;a<linked.length&&shown<5;a++){
+        for(var a=0;a<linked.length&&shown<10;a++){
           var o=null; for(var b=0;b<IN.length;b++)if(IN[b].i===linked[a]){o=IN[b];break}
           if(!o||o.r>0.86)continue;
           var q=P(o), nm=A.names[A.v[o.i][3]][0]; if(nm.length>22)nm=nm.slice(0,21)+'\u2026';
@@ -375,10 +416,10 @@ function localAtlas(){
         }
       }
       /* the place under the pointer */
-      if(hot>=0&&k>=1){var h=IN[hot], hq=P(h), hn=A.names[A.v[h.i][3]];
-        ctx.strokeStyle='rgba(255,255,255,.9)'; ctx.lineWidth=1.5; ctx.beginPath(); ctx.arc(hq[0],hq[1],7,0,6.283); ctx.stroke();
+      if(hot>=0&&k>=1){var h=IN[hot], hq=h.num?[h.mx,h.my]:P(h), hn=A.names[A.v[h.i][3]];
+        ctx.strokeStyle='rgba(255,255,255,.95)'; ctx.lineWidth=2; ctx.beginPath(); ctx.arc(hq[0],hq[1],h.num?12:7,0,6.283); ctx.stroke();
         if(hn){tip.firstChild.textContent=hn[0]; tip.lastChild.textContent=h.self?'This venue':(hn[1]||''); var bw=tip.offsetWidth, bh=tip.offsetHeight, tx=hq[0]+12, ty=hq[1]-bh-8;
-          if(tx+bw>S+40)tx=hq[0]-bw-12; if(ty<-10)ty=hq[1]+12; tip.style.transform='translate('+Math.round(tx)+'px,'+Math.round(ty)+'px)'; tip.style.opacity='1'}
+          if(tx+bw>S)tx=Math.max(0,hq[0]-bw-12); if(ty<-10)ty=hq[1]+12; tip.style.transform='translate('+Math.round(tx)+'px,'+Math.round(ty)+'px)'; tip.style.opacity='1'}
       }else tip.style.opacity='0';
       if(k<1||(kind==='venue'&&!calm&&seen&&!doc.hidden))raf=requestAnimationFrame(draw);
     }
@@ -387,11 +428,15 @@ function localAtlas(){
     var rt=0; window.addEventListener('resize',function(){clearTimeout(rt);rt=setTimeout(function(){size();tick()},120)});
     if('IntersectionObserver' in window)new IntersectionObserver(function(es){seen=es[0].isIntersecting; if(seen)tick()},{threshold:0.1}).observe(box);
     function find(e){var r=cv.getBoundingClientRect(), x=e.clientX-r.left, y=e.clientY-r.top, best=-1, bd=400;
-      for(var j=0;j<IN.length;j++){if(A.v[IN[j].i][3]<0)continue; var q=P(IN[j]), d=(q[0]-x)*(q[0]-x)+(q[1]-y)*(q[1]-y); if(d<bd){bd=d;best=j}} return best}
+      for(var j=0;j<IN.length;j++){if(A.v[IN[j].i][3]<0)continue; var o=IN[j], q=o.num?[o.mx,o.my]:P(o), d=(q[0]-x)*(q[0]-x)+(q[1]-y)*(q[1]-y); if(o.num)d*=0.5; if(d<bd){bd=d;best=j}} return best}
     cv.addEventListener('pointermove',function(e){var b=find(e); if(b!==hot){hot=b;tick()} cv.style.cursor=(hot>=0&&!IN[hot].self)?'pointer':''});
     cv.addEventListener('pointerleave',function(){if(hot>=0){hot=-1;tick()}});
-    cv.addEventListener('click',function(e){var b=find(e); if(b<0||IN[b].self)return; var o=IN[b], nm=A.names[A.v[o.i][3]];
-      var a=doc.querySelector('main a[href^="/venue/'+nm[2].replace(/-x$/,'')+'"]'); location.href=href[o.i]||(a&&a.getAttribute('href'))||('/map#venue-'+nm[2])});
+    /* a mouse click opens the place; on a touch screen the first tap names it and a second tap opens it */
+    var tapped=-1;
+    cv.addEventListener('click',function(e){var b=find(e); if(b<0||IN[b].self){tapped=-1;hot=-1;tick();return}
+      var touch=window.matchMedia&&!window.matchMedia('(hover:hover)').matches;
+      if(touch&&tapped!==b){tapped=b;hot=b;tick();return}
+      location.href=linkFor(IN[b])});
   });
 }
 
@@ -447,8 +492,42 @@ function lines(scope){
   });
 }
 
+/* ---------- 7. figures you can read at a glance (v132) ---------- */
+/* a percentage tile carries a dial filled to that percentage */
+function dials(){
+  $$('.pg-facts>div').forEach(function(d){
+    if(d.querySelector('.nx-dial'))return;
+    var b=d.querySelector('b'); if(!b)return;
+    var m=/^\s*(\d+(?:\.\d+)?)%\s*$/.exec(b.textContent||''); if(!m)return;      /* masked figures have no number: no dial */
+    var p=Math.max(0,Math.min(100,parseFloat(m[1]))), ic=d.querySelector('.dmi-fact');
+    var svg='<svg class="nx-dial wait" viewBox="0 0 44 44" aria-hidden="true" style="--p:'+Math.max(p,1.5).toFixed(1)+'"><circle class="tr" cx="22" cy="22" r="18"/><circle class="ar" cx="22" cy="22" r="18" pathLength="100"/></svg>';
+    if(ic)ic.outerHTML=svg; else{d.insertAdjacentHTML('afterbegin',svg); d.style.display='grid'}
+  });
+  var ds=$$('.nx-dial.wait'); if(!ds.length)return;
+  if(calm||!('IntersectionObserver' in window)){ds.forEach(function(x){x.classList.remove('wait')});return}
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){io.unobserve(e.target);setTimeout(function(){e.target.classList.remove('wait')},120)}})});
+  ds.forEach(function(x){io.observe(x)});
+}
+/* "For which course" is parts of one whole: one bar split by course, each row below in its colour */
+var COURSE_C=[[/^starter/i,'#5f8ff0'],[/^main/i,'#ef7d4a'],[/^side/i,'#35c08e'],[/^dessert/i,'#ea86b0'],[/^soft/i,'#edb23a'],[/^alcohol|^drink/i,'#a895f5'],[/hidden|next stop/i,'#9aa3c4']];
+function mixes(){
+  $$('main .card').forEach(function(card){
+    var h=card.querySelector('h2'), ol=card.querySelector('ol.pg-bars');
+    if(!h||!ol||ol.classList.contains('nx-mixed')||!/^\s*for which course/i.test(h.textContent||''))return;
+    var rows=$$('li',ol).map(function(li){var l=li.querySelector('.l'), v=li.querySelector('.v'), n=v?parseFloat(v.textContent):NaN, c=null;
+      COURSE_C.forEach(function(k){if(!c&&l&&k[0].test(l.textContent.trim()))c=k[1]}); return {li:li,l:l?l.textContent.trim():'',n:n,c:c}});
+    if(rows.length<2||rows.some(function(r){return isNaN(r.n)||!r.c}))return;
+    var sum=rows.reduce(function(a,r){return a+r.n},0); if(sum<97||sum>103)return;       /* only when the rows really are the whole */
+    var bar=doc.createElement('div'); bar.className='nx-mix'; bar.setAttribute('role','img');
+    bar.setAttribute('aria-label',rows.map(function(r){return r.l+' '+r.n+'%'}).join(', '));
+    bar.innerHTML=rows.map(function(r,i){return '<span style="flex:'+r.n+' 0 0;background:'+r.c+';animation-delay:'+(i*0.07)+'s" title="'+r.l+': '+r.n+'%">'+(r.n>=14?Math.round(r.n)+'%':'')+'</span>'}).join('');
+    rows.forEach(function(r){r.li.style.setProperty('--mc',r.c)});
+    ol.classList.add('nx-mixed'); ol.parentNode.insertBefore(bar,ol);
+  });
+}
+
 function go(){
-  themeSwitch(); dishLinks(); bars(); speculate(); atlas(); localAtlas(); spotlight();
+  themeSwitch(); dishLinks(); mixes(); dials(); bars(); speculate(); atlas(); localAtlas(); spotlight();
   setTimeout(function(){lines()},60);
   /* charts and lists drawn after load (rankings, the generator, partner pages) get the same treatment */
   if(!calm&&'MutationObserver' in window){

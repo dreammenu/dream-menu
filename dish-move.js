@@ -43,23 +43,39 @@
     };
   }
 
+  /* 18 Dec 2026: a chart that reads on a phone: a scale down the side, the quarters along the foot, every point
+     labelled with its share, the newest in gold, a soft fill under the line, and the trend line named. */
+  var sparkN = 0;
   function spark(r, f) {
-    var s = r.share || [], W = 300, H = 90, pad = 8, n = s.length;
+    var s = r.share || [], W = 360, H = 216, L = 38, R = 20, T = 26, B = 30, n = s.length;
     var vals = s.filter(function (v) { return v != null; });
     if (vals.length < 2) return '';
-    var top = Math.max.apply(null, vals.concat([1])) * 1.15;
-    var x = function (i) { return pad + i * (W - 2 * pad) / (n - 1); };
-    var y = function (v) { return H - pad - Math.max(0, Math.min(top, v)) / top * (H - 2 * pad); };
-    var path = '', dots = '', tl = '';
+    var top = Math.max.apply(null, vals.concat([1])) * 1.25;
+    var step = top <= 2.5 ? 0.5 : top <= 5 ? 1 : top <= 12 ? 2 : top <= 25 ? 5 : top <= 60 ? 10 : 20;
+    top = Math.ceil(top / step) * step;
+    var x = function (i) { return L + i * (W - L - R) / (n - 1); };
+    var y = function (v) { return H - B - Math.max(0, Math.min(top, v)) / top * (H - T - B); };
+    var id = 'mvg' + (++sparkN), grid = '', path = '', dots = '', labs = '', xl = '', tl = '', first = -1, last = -1;
+    for (var g = 0; g <= top + 1e-9; g += step) {
+      grid += '<line class="gl" x1="' + L + '" y1="' + y(g).toFixed(1) + '" x2="' + (W - R) + '" y2="' + y(g).toFixed(1) + '"/>' +
+        '<text x="' + (L - 7) + '" y="' + (y(g) + 3.5).toFixed(1) + '" text-anchor="end">' + (step < 1 ? g.toFixed(1) : g) + '%</text>';
+    }
+    s.forEach(function (v, i) { if (v != null) { if (first < 0) first = i; last = i; } });
     s.forEach(function (v, i) {
+      xl += '<text x="' + x(i).toFixed(1) + '" y="' + (H - 9) + '" text-anchor="middle">' + ql(r.q[i]) + '</text>';
       if (v == null) return;
       path += (path ? 'L' : 'M') + x(i).toFixed(1) + ' ' + y(v).toFixed(1);
-      var faint = r.low && r.low[i];
-      dots += '<circle cx="' + x(i).toFixed(1) + '" cy="' + y(v).toFixed(1) + '" r="3.5" class="' + (faint ? 'lo' : '') + '"><title>' + ql(r.q[i]) + ': ' + v.toFixed(1) + '% (' + (r.n_q ? r.n_q[i] : '') + ' answers)</title></circle>';
+      var faint = r.low && r.low[i], cls = (faint ? 'lo' : '') + (i === last ? ' last' : '');
+      dots += '<circle cx="' + x(i).toFixed(1) + '" cy="' + y(v).toFixed(1) + '" r="' + (i === last ? 6 : 4.5) + '" class="' + cls + '"><title>' + ql(r.q[i]) + ': ' + v.toFixed(1) + '% (' + (r.n_q ? r.n_q[i] : '') + ' answers)</title></circle>';
+      labs += '<text class="vl ' + cls + '" x="' + x(i).toFixed(1) + '" y="' + (y(v) - (i === last ? 13 : 10)).toFixed(1) + '" text-anchor="' + (i === n - 1 ? 'end' : i === 0 ? 'start' : 'middle') + '"' + (i === n - 1 ? ' dx="9"' : i === 0 ? ' dx="3"' : '') + '>' + v.toFixed(1) + '%</text>';
     });
+    var area = path + 'L' + x(last).toFixed(1) + ' ' + y(0).toFixed(1) + 'L' + x(first).toFixed(1) + ' ' + y(0).toFixed(1) + 'Z';
     if (f) tl = '<line class="tl" x1="' + x(f.i0).toFixed(1) + '" y1="' + y(f.a + f.b * f.i0).toFixed(1) + '" x2="' + x(f.i1).toFixed(1) + '" y2="' + y(f.a + f.b * f.i1).toFixed(1) + '"><title>Trend line through the quarters with ' + MIN + '+ answers</title></line>';
-    return '<svg class="mv-spark" viewBox="0 0 ' + W + ' ' + H + '" role="img" aria-label="Share by quarter">' + tl + '<path d="' + path + '"/>' + dots + '</svg>';
+    return '<svg class="mv-spark nx-chart" viewBox="0 0 ' + W + ' ' + H + '" role="img" aria-label="Share by quarter, with each quarter labelled">' +
+      '<defs><linearGradient id="' + id + '" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8c98f0" stop-opacity=".42"/><stop offset="1" stop-color="#8c98f0" stop-opacity="0"/></linearGradient></defs>' +
+      grid + xl + '<path class="ar" d="' + area + '" fill="url(#' + id + ')"/>' + tl + '<path class="ln" d="' + path + '"/>' + dots + labs + '</svg>';
   }
+
 
   function scoreBar(r) {
     if (r.score == null) return '<p class="pg-mut mv-noscore">No trend score: soft drinks are not scored because the question changed in August 2026.</p>';

@@ -71,7 +71,10 @@ def main():
         exact = x.get('p') in ('exact', 'street')
         k = -1
         if exact:                                   # a name is only shown where the pin is the real address
-            k = len(names); names.append([x['n'], x.get('c') or '', x['i']])
+            slug = x['i'][:-2] if x['i'].endswith('-x') else x['i']
+            if not os.path.exists(f'venue/{slug}.html'):
+                slug = ''                             # no page of its own (named once): the map opens it instead
+            k = len(names); names.append([x['n'], x.get('c') or '', x['i'], slug])
         v.append([round(la * 1e4), round(lo * 1e4), 1 if exact else 0, k])
         if x.get('c') and LON0 < lo < LON1 and LAT0 < la < LAT1:
             px, py = xy(lo, la)

@@ -252,8 +252,8 @@
 
 /* figures and bars glow */
 :root[data-theme="dark"] .hb-t,:root[data-theme="dark"] .bars .bt,:root[data-theme="dark"] .hv-t,:root[data-theme="dark"] .t{background-color:rgba(170,179,238,.12)}
-:root[data-theme="dark"] .hb-t>i,:root[data-theme="dark"] .bars .bt>i,:root[data-theme="dark"] .hv-t>i{background:linear-gradient(90deg,#6f7be0,#b7bff6);box-shadow:0 0 14px -2px rgba(140,152,240,.75)}
-:root[data-theme="dark"] .hb li:first-child .hb-t>i,:root[data-theme="dark"] .hv-now .hv-t>i{background:linear-gradient(90deg,#c9a416,#f4dc6b);box-shadow:0 0 16px -2px rgba(237,202,69,.85)}
+:root[data-theme="dark"] .hb-t>i,:root[data-theme="dark"] .bars .bt>i{background:linear-gradient(90deg,#6f7be0,#b7bff6);box-shadow:0 0 14px -2px rgba(140,152,240,.75)}
+:root[data-theme="dark"] .hb li:first-child .hb-t>i{background:linear-gradient(90deg,#c9a416,#f4dc6b);box-shadow:0 0 16px -2px rgba(237,202,69,.85)}
 :root[data-theme="dark"] .dmx-strip b,:root[data-theme="dark"] .pg-facts b,:root[data-theme="dark"] .h-stats b{text-shadow:0 0 28px rgba(183,191,246,.35)}
 
 /* the switch */
@@ -309,3 +309,106 @@
 /* movement only: nothing is ever hidden, so a page saved or captured whole still shows everything */
 @keyframes nx-reveal{from{transform:translateY(38px) scale(.972)}to{transform:none}}
 @keyframes nx-drift{to{transform:translateY(70px)}}
+
+/* ---------- v132: names on the local maps ---------- */
+.nx-near{margin:18px 0 0}
+.nx-near p{margin:0 0 8px;font:700 11px/1.2 var(--display);letter-spacing:.1em;text-transform:uppercase;color:var(--nx-gold)}
+.nx-near ol{list-style:none!important;margin:0!important;padding:0!important;display:flex;flex-wrap:wrap;gap:8px;counter-reset:none}
+.nx-near ol>li{margin:0!important;padding:0!important;position:static;display:block}
+.nx-near ol>li::before,.nx-near ol>li::marker{content:none!important;display:none!important}
+.nx-near a{display:inline-flex;align-items:center;gap:8px;padding:6px 12px 6px 6px;border-radius:999px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.18);color:#fff!important;text-decoration:none;font:600 13.5px/1.2 var(--body);transition:background-color .15s ease,border-color .15s ease,transform .18s var(--nx-ease)}
+.nx-near a:hover,.nx-near a:focus-visible{background:rgba(237,202,69,.16);border-color:var(--nx-gold);transform:translateY(-1px)}
+.nx-near i{flex:none;display:inline-grid;place-items:center;width:22px;height:22px;border-radius:50%;background:var(--nx-gold);color:#0b0b0b;font:800 11.5px/1 var(--display);font-style:normal}
+.nx-near b{font-weight:600}
+.nx-near span{color:var(--nx-mist);font-weight:500;font-size:12.5px;white-space:nowrap}
+@media (min-width:1000px){.nx-local{width:400px}.pg-hero.nx-has-local .wrap{min-height:500px}
+  .pg-hero.nx-has-local .wrap>*:not(.nx-local):not(.ct-sky){max-width:calc(100% - 440px)}.pg-hero.nx-has-local h1{max-width:min(22ch,calc(100% - 440px))}}
+@media (max-width:999px){.nx-local{width:min(100%,360px)}}
+@media print{.nx-near{display:none}}
+
+/* ================= v132: charts you can read at a glance (phone first) ================= */
+/* ranked bars: the name and its figure on one line, a full-width bar beneath */
+.pg-bars{gap:15px}
+.pg-bars li,.ct-wide .pg-bars li{grid-template-columns:minmax(0,1fr) auto;grid-template-areas:"l v" "t t";row-gap:7px;column-gap:12px;align-items:baseline;font-size:15.5px;transition:opacity .16s ease}
+.pg-bars .l{grid-area:l;min-width:0;font-weight:600;line-height:1.3}
+.pg-bars .v{grid-area:v;font:800 17px/1 var(--display);letter-spacing:-.01em;font-variant-numeric:tabular-nums}
+.pg-bars .t{grid-area:t;height:14px;border-radius:8px;overflow:hidden;background:color-mix(in srgb,var(--navy) 10%,transparent)}
+.pg-bars .t i{border-radius:8px;min-width:8px;background:linear-gradient(90deg,#3b45b5,#1c2152)}
+.pg-bars li:first-child .t i{background:linear-gradient(90deg,#c9a416,#edca45)}
+.pg-bars li:first-child .v{font-size:23px;color:#8a6d00}
+.pg-bars li:first-child .l{font-size:17px}
+@media (hover:hover){.pg-bars:hover li{opacity:.5}.pg-bars li:hover{opacity:1}}
+:root[data-theme="dark"] .pg-bars .t{background:rgba(170,179,238,.12)}
+:root[data-theme="dark"] .pg-bars .t i{background:linear-gradient(90deg,#5f6bd8,#b7bff6);box-shadow:0 0 16px -2px rgba(140,152,240,.8)}
+:root[data-theme="dark"] .pg-bars li:first-child .t i{background:linear-gradient(90deg,#c9a416,#f6df72);box-shadow:0 0 18px -2px rgba(237,202,69,.9)}
+:root[data-theme="dark"] .pg-bars li:first-child .v{color:var(--nx-gold)}
+/* home course cards and older bar lists: the same weight */
+.ccard .hb-t,.hb-t{height:12px;border-radius:7px}
+.hb-t i{border-radius:7px;min-width:6px}
+.ccard .hb-v{font:800 16px/1 var(--display)}
+.ccard .hb li:first-child .hb-v{font-size:21px}
+.ccard .hb li:first-child .hb-l{font-weight:700;font-size:16.5px}
+.bars .bt{height:13px;border-radius:7px}.bars .bt i{border-radius:7px}
+/* the small then / now / outside-source charts on the home findings keep their three meanings */
+.hv-t{height:12px;border-radius:6px}
+.hv-row b{font-size:14px}
+:root[data-theme="dark"] .hv-t>i{background:#5a6090;box-shadow:none}
+:root[data-theme="dark"] .hv-now .hv-t>i{background:linear-gradient(90deg,#c9a416,#f6df72);box-shadow:0 0 14px -2px rgba(237,202,69,.85)}
+:root[data-theme="dark"] .hv-ext .hv-t>i{background:repeating-linear-gradient(135deg,#8f96c8 0 4px,#b9bfe6 4px 8px);box-shadow:none}
+:root[data-theme="dark"] .hv-now .hv-l,:root[data-theme="dark"] .hv-now b{color:#fff}
+
+/* percentage tiles carry a dial */
+.nx-dial{grid-row:1 / span 2;flex:none;width:52px;height:52px;display:block}
+.nx-dial circle{fill:none;stroke-width:6}
+.nx-dial .tr{stroke:rgba(255,255,255,.16)}
+.nx-dial .ar{stroke:var(--nx-gold);stroke-linecap:round;transform:rotate(-90deg);transform-origin:50% 50%;stroke-dasharray:var(--p) 100;transition:stroke-dasharray 1.2s var(--nx-ease)}
+.nx-dial.wait .ar{stroke-dasharray:0 100}
+@media (prefers-reduced-motion:reduce){.nx-dial .ar{transition:none}}
+@media (max-width:480px){.nx-dial{width:44px;height:44px}}
+
+/* parts of a whole: one bar split by course, and each row below takes its colour */
+.nx-mix{display:flex;height:40px;border-radius:10px;overflow:hidden;margin:6px 0 18px;gap:2px;background:transparent}
+.nx-mix span{display:flex;align-items:center;justify-content:center;min-width:5px;color:#0b0b0b;font:800 13px/1 var(--display);white-space:nowrap;overflow:hidden;transform-origin:left;animation:nx-draw .9s var(--nx-ease) both}
+.nx-mix span:first-child{border-radius:10px 0 0 10px}.nx-mix span:last-child{border-radius:0 10px 10px 0}
+.pg-bars.nx-mixed li .t i,.pg-bars.nx-mixed li:first-child .t i{background:var(--mc)!important;box-shadow:none!important}
+.pg-bars.nx-mixed li .l::before{content:"";display:inline-block;width:10px;height:10px;border-radius:3px;background:var(--mc);margin-right:8px;vertical-align:0}
+.pg-bars.nx-mixed li:first-child .v{color:inherit}
+@media (prefers-reduced-motion:reduce){.nx-mix span{animation:none}}
+
+/* the quarter-by-quarter chart on dish pages */
+.mv-spark.nx-chart{height:auto;max-width:560px;margin:12px 0 8px;overflow:visible}
+.mv-spark.nx-chart .gl{stroke:var(--rule);stroke-width:1;stroke-dasharray:none}
+.mv-spark.nx-chart text{font-family:var(--body);fill:var(--muted);font-size:11px}
+.mv-spark.nx-chart text.vl{font-weight:700;fill:var(--ink);font-size:11.5px;paint-order:stroke;stroke:var(--card);stroke-width:4px;stroke-linejoin:round}
+.mv-spark.nx-chart text.vl.last{font-size:14px;font-weight:800;fill:#8a6d00;font-family:var(--display)}
+.mv-spark.nx-chart text.vl.lo{fill:var(--muted);font-weight:500}
+.mv-spark.nx-chart path.ar{stroke:none}
+.mv-spark.nx-chart path.ln{fill:none;stroke:var(--navy);stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
+.mv-spark.nx-chart circle{fill:var(--navy);stroke:var(--card);stroke-width:2}
+.mv-spark.nx-chart circle.lo{fill:var(--card);stroke:var(--navy);stroke-width:2;opacity:.75}
+.mv-spark.nx-chart circle.last{fill:#edca45;stroke:var(--card);stroke-width:2.5}
+.mv-spark.nx-chart line.tl{stroke:#c98800;stroke-width:2;stroke-dasharray:6 5}
+.mv-spark.nx-chart text.tlb{fill:#b07800;font-weight:700;font-size:10.5px}
+:root[data-theme="dark"] .mv-spark.nx-chart path.ln{stroke:#b7bff6;filter:drop-shadow(0 0 6px rgba(140,152,240,.7))}
+:root[data-theme="dark"] .mv-spark.nx-chart circle{fill:#b7bff6;stroke:#0f1230}
+:root[data-theme="dark"] .mv-spark.nx-chart circle.lo{fill:#0f1230;stroke:#b7bff6}
+:root[data-theme="dark"] .mv-spark.nx-chart circle.last{fill:#edca45;stroke:#0f1230;filter:drop-shadow(0 0 8px rgba(237,202,69,.9))}
+:root[data-theme="dark"] .mv-spark.nx-chart text.vl.last{fill:#edca45}
+:root[data-theme="dark"] .mv-spark.nx-chart line.tl{stroke:#edca45}
+:root[data-theme="dark"] .mv-spark.nx-chart text.tlb{fill:#edca45}
+.pg-hero .pg-facts>div:has(.nx-dial),.pg-facts>div:has(.nx-dial){display:grid;grid-template-columns:auto 1fr;grid-template-rows:auto auto;column-gap:12px;align-items:center}
+:root[data-theme="dark"] .pg-bars.nx-mixed li:first-child .v,.pg-bars.nx-mixed li:first-child .v{color:inherit;font-size:19px}
+
+/* the demand chart on the analysis pages and State of the Menu: the same readable rows */
+.dx-row{grid-template-columns:minmax(0,1fr) auto;grid-template-areas:"l v" "t t";row-gap:5px;column-gap:10px;align-items:baseline;font-size:14.5px;padding:6px 0}
+.dx-row>span{grid-area:l;min-width:0}
+.dx-row>em{grid-area:v;font:800 15.5px/1 var(--display);color:var(--v-ink)}
+.dx-row>i{grid-area:t;height:11px;border-radius:6px;overflow:hidden;background:color-mix(in srgb,var(--v-brand) 12%,transparent)}
+.dx-row>i>b{border-radius:6px;min-width:5px;background:linear-gradient(90deg,#3b45b5,#6f7be0)}
+.dx-row.top>i>b{background:linear-gradient(90deg,#c9a416,#edca45)}
+.dx-row.top>em{font-size:19px}
+.dx-subs .dx-row>i,.dx-parts .dx-row>i,.dx-sub .dx-row>i,.dx-part .dx-row>i{height:7px}
+:root[data-theme="dark"] .dx-row>i{background:rgba(170,179,238,.12)}
+:root[data-theme="dark"] .dx-row>i>b{background:linear-gradient(90deg,#5f6bd8,#b7bff6);box-shadow:0 0 12px -2px rgba(140,152,240,.75)}
+:root[data-theme="dark"] .dx-row.top>i>b{background:linear-gradient(90deg,#c9a416,#f6df72);box-shadow:0 0 14px -2px rgba(237,202,69,.9)}
+:root[data-theme="dark"] .dx-row.top>em{color:var(--nx-gold)}
