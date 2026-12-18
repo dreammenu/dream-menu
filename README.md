@@ -546,3 +546,13 @@ Branch `design/v136`. Gordon: the ingredient items "should all feature in the in
 - **Labels**: the menu entries are now "Prices" and "Ingredients", and both (with "What is on the menu?") carry the sign-in lock mark.
 - **Design layer** (`dm-next.css`, section v136): every card is one rounded panel with a hairline (was a square ruled box beside rounded tiles); one frame for every chart; gold-edged notes; pill buttons with one hover; row hover on tables; balanced headings and tidier paragraphs; readable text inside panels; selection, scroll bar and focus colours. Structure only, no figures changed. It is a polish pass on shared parts, not a page-by-page redesign.
 - Stamp `20261218h`.
+
+## v137 (18 Dec 2026): template rebuild, first family (venue, dish, city and neighbourhood pages)
+
+Branch `design/v137`. Gordon: "do a full rebuild of all pages and make them beautiful". About 1,000 pages share this template, so it went first. All in `dm-next.css`, section v137; no builder or data change.
+
+- **No half-empty boxes.** Where a page has four or more cards, `.pg-grid` packs them in columns (CSS columns, `break-inside:avoid`), each card as tall as its content; full-width cards (`.mv`, `.ct-wide`) still span. Two or three cards share a row but stop at their own height. Before, every card in a row stretched to the tallest, so short cards were mostly empty.
+- **The name carries the page.** The page title on these templates runs up to 84px on wide screens (was 58px).
+- **Venue block in two columns** on desktop: what the venue says and its links on the left, its priced dishes on the right.
+- Stamp `20261218i`.
+- Still on the old layout: the analysis, report and case-study pages, the home page, the hubs (trends, cities, rankings, site index), the generator and the map.

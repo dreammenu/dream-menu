@@ -690,3 +690,30 @@ main :focus-visible{outline:2px solid var(--nx-gold);outline-offset:3px;border-r
 /* 10. words inside panels: a size people can read without leaning in */
 :root .card p:not([class]),:root .card li:not([class]){font-size:15px;line-height:1.55}
 .pg-mut{font-size:13.5px;line-height:1.5}
+
+/* ================= v137 (18 Dec 2026): page templates rebuilt, family by family =================
+   Gordon: "do a full rebuild of all pages and make them beautiful". First family: venue, dish, city and neighbourhood
+   pages (about 1,000 pages share one template). */
+/* 1. no more half-empty boxes: where a page has four or more cards they pack like a magazine page, each card as tall
+      as what is in it, instead of every card in a row stretching to the tallest. Full-width cards still span. */
+@media (min-width:760px){
+  .pg-grid:has(>.card:nth-child(4)){display:block;columns:3 300px;column-gap:16px}
+  .pg-grid:has(>.card:nth-child(4))>*{break-inside:avoid;margin:0 0 16px}
+  .pg-grid:has(>.card:nth-child(4))>.mv,.pg-grid:has(>.card:nth-child(4))>.ct-wide,.pg-grid:has(>.card:nth-child(4))>.wide{column-span:all}
+  .pg-grid:has(>.card:nth-child(4))>.rc-card:empty{display:none}
+}
+@media (min-width:760px) and (max-width:1020px){.pg-grid:has(>.card:nth-child(4)){columns:2 300px}}
+/* two or three cards: they share the row but stop at their own height */
+.pg-grid{align-items:start}
+/* 2. the name carries the page */
+.pg-hero h1{font-size:clamp(40px,6.2vw,84px);line-height:.96;letter-spacing:-.015em;max-width:16ch}
+.pg-hero .lede{font-size:clamp(16.5px,1.5vw,20px);max-width:56ch}
+@media print{.pg-grid{display:grid!important;columns:auto!important}}
+.pg-hero h1{font-size:clamp(40px,6.2vw,84px)!important;line-height:.96!important}
+/* 3. venue pages: what the venue says on the left, its priced dishes on the right, instead of one half-empty column */
+@media (min-width:900px){
+  .vl:has(.vl-menu){display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);column-gap:40px;align-items:start}
+  .vl:has(.vl-menu)>*{grid-column:1}
+  .vl:has(.vl-menu)>.vl-h3{grid-column:2;grid-row:1;margin-top:6px}
+  .vl:has(.vl-menu)>.vl-menu{grid-column:2;grid-row:2/span 4;max-width:none}
+}
