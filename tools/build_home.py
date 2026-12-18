@@ -353,6 +353,7 @@ secs['paths'] = ('<section class="h-sec alt" id="paths"><div class="wrap">\n'
     '<article class="hp hp-trade"><div class="hp-tag">For the hospitality trade</div><h3>The analysis</h3>'
     '<p>What guests want, what is moving, how cities differ and what to do about it. Free to read; partners also see the charts.</p><ul>'
     + _li('/analysis/menus', 'What is on the menu', 'Published menus against what guests want')
+    + _li('/analysis/prices', 'What does it cost', 'The price band of every dish guests want, and a price check')
     + _li('/analysis/demand', 'Demand by course', 'What guests order on every course, and the gaps on menus')
     + _li('/analysis/change', 'Rising and falling dishes', 'What is moving, tested against chance')
     + _li('/analysis/cities', 'City by city differences', 'What each city orders more, and guests against the critics')

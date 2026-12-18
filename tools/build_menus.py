@@ -242,7 +242,7 @@ body = (sec('brief', 1, 'In brief', 'What the menus say', f'From {N} published m
               gap_tbl + sowhat('venues', 'Add one opportunity dish to the course where it sits and name it on the menu and online. Guests already want it, and few venues nearby list it.')
               + sowhat('suppliers', 'The opportunity dishes are the ones to lead with: a venue can add them without competing with every menu in town.'))
         + sec('groups', 4, 'Food groups', 'Which kinds of dish guests want, course by course', 'Bars show the share of guests; notes show the share of menus with at least one dish in the group. Highlighted groups are listed by fewer than twice as many menus as guests who want them.', ''.join(grp_ex))
-        + sec('prices', 5, 'Prices', 'What the dishes guests want cost', 'Printed prices from the menus read; dishes with fewer than four priced lines are left out.', ''.join(pr_ex))
+        + sec('prices', 5, 'Prices', 'What the dishes guests want cost', 'Printed prices from the menus read; dishes with fewer than four priced lines are left out.', ''.join(pr_ex) + '<p class="mn-note"><a href="/analysis/prices"><b>See the full price analysis</b></a>: the price band of every dish, demand against price, Glasgow against Edinburgh, and a price check for your own menu.</p>')
         + sec('shape', 6, 'The shape of a menu', 'How many dishes a menu offers, course by course',
               'The median number of dishes on menus that list the course.',
               table(['Course', 'Median dishes listed', 'Menus listing the course'], [[C, f'{m:g}', str(n)] for C, m, n in shape], num_cols=(1, 2)))
