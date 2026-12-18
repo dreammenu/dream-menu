@@ -132,6 +132,133 @@
    "about": "A bistro at 1155 Argyle Street in Finnieston. Dinner Tuesday to Saturday from 5pm, and lunch Thursday to Saturday.",
    "book": "https://www.sevenrooms.com/reservations/elevenfiftyfive",
    "checked": "2026-12-18"
+  },
+  "ramen-dayo-x": {
+   "about": "Japanese ramen that began in December 2016 as a pop-up in a traditional yatai cart in a lane beside Glasgow Central. It now has restaurants on Ashton Lane and Renfield Street, and delivers across the city.",
+   "book": "https://ramendayo.com/pages/book-a-table",
+   "instagram": "https://www.instagram.com/ramendayo/",
+   "checked": "2026-12-18"
+  },
+  "nonna-said-x": {
+   "about": "Wood-fired, Napoli-style pizza with street food and cocktails at 26 Candleriggs in the Merchant City. There is a foosball table and a photobooth, and it stays open until 1am on Fridays and Saturdays.",
+   "book": "https://nonnasaid.com/book/",
+   "instagram": "https://www.instagram.com/NonnaSaidPizza",
+   "more": [
+    [
+     "Order for collection",
+     "https://nonnasaid.com/order/"
+    ]
+   ],
+   "checked": "2026-12-18"
+  },
+  "sugo-pasta-x": {
+   "about": "Fresh pasta made by hand every day, with each dish served the way it is in its home region of Italy. The city-centre restaurant fills the ground floor of the Lighthouse building on Mitchell Street, and there is a second on Cresswell Lane in the West End.",
+   "checked": "2026-12-18"
+  },
+  "the-palmerston-x": {
+   "about": "A restaurant and bakery whose menu changes daily with what Scottish farmers, growers and fishermen can supply. The kitchen buys whole animals and butchers them in-house, and the bakery makes bread and pastries each day.",
+   "checked": "2026-12-18"
+  },
+  "eleanore-x": {
+   "about": "A small, family-run restaurant on Albert Place, from the team behind The Little Chartroom and Ardfern. It serves set-price lunches and dinners, with a pre-theatre menu midweek.",
+   "checked": "2026-12-18"
+  },
+  "the-caravan-shop-x": {
+   "about": "A neighbourhood bar and restaurant at 364 Great Western Road in the West End, from the team behind Brett. Seasonal plates to share, wine and cocktails from Tuesday to Sunday, with brunch from 10am at the weekend.",
+   "checked": "2026-12-18"
+  },
+  "hawksmoor-edinburgh-x": {
+   "about": "The Edinburgh branch of the British steak and seafood group, set in the Grade A listed former banking hall of the National Bank of Scotland, just off St Andrew Square. It serves beef from British herds, seafood from the Scottish coast and a Sunday roast.",
+   "site": "https://thehawksmoor.com/locations/edinburgh/",
+   "book": "https://thehawksmoor.com/book-a-table/",
+   "checked": "2026-12-18"
+  },
+  "dishoom-x": {
+   "about": "Bombay comfort food in a corner of Glasgow's old Stock Exchange on Nelson Mandela Place, styled after the city in the 1950s. Open all day, every day, from breakfast naan rolls to grills, biryani and evening drinks.",
+   "site": "https://www.dishoom.com/glasgow/",
+   "checked": "2026-12-18"
+  },
+  "mother-india-restaurant-x": {
+   "about": "Opened in 1990 by Monir and Smeena Mohammed and still family run. The idea has stayed the same: Indian home cooking at fair prices, served in a comfortable restaurant.",
+   "site": "https://www.motherindia.co.uk/mother-india",
+   "more": [
+    [
+     "Our story",
+     "https://www.motherindia.co.uk/our-story"
+    ]
+   ],
+   "checked": "2026-12-18"
+  },
+  "mother-india-s-cafe-edinburgh-x": {
+   "about": "The Edinburgh cafe from the family behind Glasgow's Mother India, which Monir and Smeena Mohammed opened in 1990 to serve Indian home cooking at fair prices.",
+   "more": [
+    [
+     "Our story",
+     "https://www.motherindia.co.uk/our-story"
+    ]
+   ],
+   "checked": "2026-12-18"
+  },
+  "maki-ramen-x": {
+   "about": "Ramen and sushi from a group that started in Edinburgh in 2015 and now has restaurants across Scotland and England. In Glasgow it is on Bath Street, Renfield Street and Byres Road.",
+   "site": "https://www.makiramen.com/our-venues/glasgow/",
+   "checked": "2026-12-18"
+  },
+  "gaga-kitchen-bar-x": {
+   "about": "A kitchen and bar at 566 Dumbarton Road serving South East Asian-inspired food and cocktails. The kitchen opens in the evening from Wednesday to Friday and from 1pm at the weekend.",
+   "checked": "2026-12-18"
+  },
+  "non-viet-restaurant-x": {
+   "about": "Vietnamese street food and classic dishes in a bright, modern room. It has restaurants on Sauchiehall Street and Great Western Road, plus one in Edinburgh, with brunch from 10am and a pre-theatre menu.",
+   "instagram": "https://www.instagram.com/nonviet/",
+   "checked": "2026-12-18"
+  },
+  "gleneagles-x": {
+   "about": "The Perthshire hotel at Auchterarder, with three championship golf courses and a spa. Its places to eat include The Strathearn, The Birnam and the Michelin-starred Restaurant Andrew Fairlie.",
+   "instagram": "https://www.instagram.com/thegleneagleshotel/",
+   "more": [
+    [
+     "Eat and drink",
+     "https://gleneagles.com/eat-drink/"
+    ]
+   ],
+   "checked": "2026-12-18"
+  },
+  "gleneagles-townhouse-x": {
+   "about": "The first city hotel from Gleneagles, on St Andrew Square in Edinburgh, with an all-day restaurant and a rooftop bar.",
+   "checked": "2026-12-18"
+  },
+  "the-spence-x": {
+   "about": "The all-day restaurant at Gleneagles Townhouse, the Perthshire hotel's city outpost on St Andrew Square.",
+   "checked": "2026-12-18"
+  },
+  "restaurant-andrew-fairlie-auchterarder": {
+   "about": "The Michelin-starred restaurant inside the Gleneagles hotel at Auchterarder.",
+   "more": [
+    [
+     "On the Gleneagles site",
+     "https://gleneagles.com/eat-drink/andrew-fairlie/"
+    ]
+   ],
+   "checked": "2026-12-18"
+  },
+  "mowgli-street-food-glasgow-x": {
+   "about": "The Glasgow branch of Mowgli Street Food, an Indian street food group with more than twenty restaurants around the UK.",
+   "book": "https://mowglistreetfood.com/book/",
+   "instagram": "https://www.instagram.com/mowglistreetfood/",
+   "checked": "2026-12-18"
+  },
+  "bucks-bar-trongate-x": {
+   "about": "A rock and roll bar and restaurant built around buttermilk fried chicken and Nashville hot chicken, with cocktails, beer and bourbon, and live bands or DJs every night. Trongate is one of its three Glasgow sites.",
+   "book": "https://bucksbar.co.uk/reservation.html",
+   "instagram": "https://www.instagram.com/bucks.bar/",
+   "checked": "2026-12-18"
+  },
+  "sannio-italian-restaurant-bar-x": {
+   "about": "An independent Italian restaurant and bar in a basement on Elmbank Street, opposite the King's Theatre, styled as an indoor Italian rose garden. Its garlic and parmesan pizza bowls are the signature. Access is down 13 steps, with no lift.",
+   "book": "https://www.sannio.co.uk/book",
+   "instagram": "https://www.instagram.com/sannioglasgow/",
+   "checked": "2026-12-18"
   }
  }
 }
