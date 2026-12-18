@@ -684,7 +684,7 @@ for prop, val in (('name="description"', DESC), ('property="og:description"', DE
 h = re.sub(r'(<link rel="canonical" href=")[^"]*', lambda m: m.group(1) + 'https://www.dream-menu.com/generator', h)
 if '/pages.css' not in h:
     h = h.replace('<link rel="stylesheet" href="/brand.css">', '<link rel="stylesheet" href="/brand.css">\n<link rel="stylesheet" href="/pages.css">', 1)
-h = h.replace('</head>', '<link rel="stylesheet" href="/generator.css?v=20261216c">\n</head>', 1)
+h = h.replace('</head>', '<link rel="stylesheet" href="/generator.css?v=20261218a">\n</head>', 1)
 sel = lambda i, opts: f'<select id="{i}"><option value="">Choose one</option>' + ''.join(f'<option value="{a}">{b}</option>' for a, b in opts) + '</select>'
 PERSONA = [('operator', 'Restaurant owner, chef or manager'), ('sales', 'Sales rep or sales team'), ('supplier', 'Supplier or distributor'), ('brand', 'Food or drink brand'), ('creator', 'Food creator, PR or marketer'),
            ('investor', 'Investor, landlord or opening a venue'), ('tourism', 'Tourism, events or local authority'), ('lover', 'Food lover')]
@@ -717,7 +717,7 @@ body = f'''<main class="pg">
 <script src="/partner/generator-data.js" defer></script>
 <script src="/generator-charts.js?v=20261216c" defer></script>
 <script src="/generator-plays.js?v=20261216c" defer></script>
-<script src="/generator.js?v=20261216c" defer></script>
+<script src="/generator.js?v=20261218a" defer></script>
 </main>'''
 open('generator.html', 'w', encoding='utf-8').write(h + body + FOOT)
 sm = open('sitemap.xml', encoding='utf-8').read()
