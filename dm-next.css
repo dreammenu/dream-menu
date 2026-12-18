@@ -603,3 +603,15 @@ details.nx-more[open]>p{animation:nx-tab .4s var(--nx-ease) both}
 :root[data-theme="dark"] ul.dmx-ticks>li::before{background:rgba(222,189,26,.16) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23debd1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 12.5 4 4L18 8.5'/%3E%3C/svg%3E") center/12px no-repeat}
 :root[data-theme="light"] .ivb-tile b{color:#1c2152}
 :root[data-theme="light"] .nx-points>li::before{color:#1c2152}
+
+/* 10. venue pages: what the venue says about itself, with its website, menu and booking links (v134) */
+.vl-sec{padding-top:18px!important;padding-bottom:0!important}
+.vl .vl-about{font-size:clamp(16px,2.2vw,19px);line-height:1.5;margin:6px 0 14px;max-width:62ch}
+.vl-links{display:flex;flex-wrap:wrap;gap:10px;margin:8px 0 4px}
+.vl-b{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 18px;border-radius:999px;border:1.5px solid currentColor;color:inherit;text-decoration:none;font:700 14px/1 var(--body,system-ui);transition:background .25s,color .25s,border-color .25s,transform .3s var(--nx-ease)}
+.vl-b::after{content:"";width:9px;height:9px;border-top:2px solid currentColor;border-right:2px solid currentColor;transform:translateY(1px) rotate(45deg) scale(.8);opacity:.8}
+.vl-b:first-child{background:var(--nx-gold);border-color:var(--nx-gold);color:#0b0b0b}
+.vl-b:hover{transform:translateY(-2px);border-color:var(--nx-gold)}
+.vl-b:focus-visible{outline:2px solid var(--nx-gold);outline-offset:3px}
+@media print{.vl-links{display:none}}
+.vl .pg-mut{margin-top:12px}

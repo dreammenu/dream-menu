@@ -1,0 +1,49 @@
+{
+ "note": "What each venue says about itself, read from the venue's own website and written in our words (never copied), plus the booking and Instagram links found there. Keyed by venue id. 'checked' is the day the site was read. Added by hand or by a research run; tools/build_venue_links.py puts it on the venue page with the website and menu links from tools/data/menu-audit.json.",
+ "venues": {
+  "sebb-s-x": {
+   "about": "A basement bar and restaurant under Margo on Miller Street: food cooked over fire, wine on tap, a kitchen given over to cocktails and a sound system with DJs.",
+   "book": "https://sebbs.com/reservations/",
+   "instagram": "https://www.instagram.com/sebbs_official",
+   "checked": "2026-12-18"
+  },
+  "margo-x": {
+   "about": "A restaurant on Miller Street in Glasgow city centre with tables and seats at the kitchen counter, taking bookings from noon to 10pm every day for parties of up to 20.",
+   "book": "https://www.sevenrooms.com/explore/Margo/reservations/create/search/",
+   "instagram": "https://www.instagram.com/margo.restaurant",
+   "checked": "2026-12-18"
+  },
+  "ka-pao-x": {
+   "about": "Cooking influenced by South East Asia, open every day from noon in the Botanic Gardens Garage on Vinicombe Street in Glasgow's West End. There is a second Ka Pao in St James Quarter, Edinburgh.",
+   "instagram": "https://www.instagram.com/kapaofeeds/",
+   "more": [
+    [
+     "Glasgow restaurant page",
+     "https://ka-pao.com/glasgow/"
+    ]
+   ],
+   "checked": "2026-12-18"
+  },
+  "ox-and-finch-x": {
+   "about": "Contemporary sharing plates in Kelvingrove, at 920 Sauchiehall Street.",
+   "instagram": "https://www.instagram.com/oxandfinch/",
+   "checked": "2026-12-18"
+  },
+  "dogstar-x": {
+   "about": "A Scottish restaurant in Leith from chef James Murray and the people behind Nauticus bar, listed in the MICHELIN Guide. Menus change daily and weekly. Open Thursday evening, and Friday to Sunday for lunch and dinner.",
+   "book": "http://book.dogstarleith.com",
+   "instagram": "https://www.instagram.com/dogstarleith/",
+   "more": [
+    [
+     "Dessert menu",
+     "https://dogstarleith.com/wp-content/uploads/2026/10/dogstar-dessert-menu-2026.pdf"
+    ],
+    [
+     "Drinks menu",
+     "https://dogstarleith.com/wp-content/uploads/2025/12/dogstar-drinks-menuproof.pdf"
+    ]
+   ],
+   "checked": "2026-12-18"
+  }
+ }
+}

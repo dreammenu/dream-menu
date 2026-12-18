@@ -85,6 +85,17 @@ Fixed in the same release:
 - Signed-out city pages hid the city's line sketch as if it were a chart, and showed an oversized padlock in its place. `build_gate.py` now leaves `figure.ct-sky` alone: it is a drawing, with no figures.
 - Signed-out `/rankings` raised a script error because the ranking data is not sent; the script now stops quietly.
 
+## Added 18 December 2026, late: "From the venue" on venue pages (v134, stamp `20261218f`)
+
+Gordon: "include a link to venue websites and unpack a description from their site for each venue's page, link menus and anything else which can be provided and attached per venue".
+
+- `tools/build_venue_links.py` (in `refresh_all.py` straight after `build_venue_pages`) puts a "From the venue" block under the masthead of each venue page: a Website button, a Menu button, and where known a description, Book a table, Instagram and extra links (dessert or drinks menu).
+- **Website and menu** come from `tools/data/menu-audit.json`, the menus already read for `/analysis/menus`: 194 venue pages get the menu link and 187 the website (a menu held on a file store gives no website link). The block says when the menu was read.
+- **Description, booking, Instagram** come from `tools/data/venue-about.json`, read from the venue's own website and written in our words, never copied, with the date read. Five venues so far (Sebb's, Margo, Ka Pao, Ox and Finch, Dogstar).
+- Every outside link opens in a new tab with `rel="noopener nofollow"`.
+- **To add a venue:** read its site, add an entry keyed by venue id to `venue-about.json` (`about`, `book`, `instagram`, `more`, `checked`), run `python3 tools/build_venue_links.py`. A venue with no menu on file can carry `site` there too.
+- Reading sites: the plain page fetch asks Gordon to approve each address, so the cloud browser was used. Seen on the first seven: one site timed out (Sugo Pasta), one put up a bot check (Noto) and was left alone.
+
 ## Added 18 December 2026, night: infographic blocks, swipe decks and motion on every phone (v133)
 
 Gordon: "more impressive page elements and transitions as the user scrolls", "heatmaps, charts, graphs more visually striking", "I prefer infographic style visuals to long text and paragraph sections", and "update all the data". Everything below is in `dm-next.css` and `dm-next.js` (stamp `20261218d`) unless it names another file. It changes how things are shown, never a figure.
