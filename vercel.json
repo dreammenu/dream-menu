@@ -478,11 +478,6 @@
       "permanent": true
     },
     {
-      "source": "/trends/soup",
-      "destination": "/trends",
-      "permanent": true
-    },
-    {
       "source": "/trends/spicy-margarita",
       "destination": "/trends/margarita",
       "permanent": true

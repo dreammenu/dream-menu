@@ -68,6 +68,23 @@ The full build pipeline (sheet export, machine coding, venue matching) is not in
 - **Testimonials** on /for-business come from `tools/data/testimonials.json` (hidden while empty; real quotes with permission only).
 - Structured data: Organization and WebSite on the home page, Dataset on how-it-works, Restaurant on venue pages, Article on dish pages.
 
+## Added 18 December 2026: the experience layer (v130)
+
+One look and one set of behaviours across every page, added without rebuilding the pages' content. Nothing in it reads or changes a figure.
+
+- **Files**: `dm-next.css` and `dm-next.js`, loaded last in `<head>` on every page. `tools/build_nav.py` stamps them (`NEXT_TAGS`); bump `NEXT_V` there when either file changes, so returning visitors get both new files together. `tools/build_gate.py` then carries the stamp into the `/open/` copies.
+- **Page to page**: a short cross-fade between pages with the header held still (CSS view transitions), and links fetched a moment before they are opened (speculation rules; never `/login`, `/logout` or `/partner/`). Browsers without these simply change page as before.
+- **Mastheads**: every page opens on the same navy band as the home page, the analysis and the reports (`.pg-hero`, `main>.hero`, `.navyband`, `.iv-hero`). It works by resetting the colour tokens inside the band, so tiles, links, sketches and masked figures follow. It is wrapped in `@media screen`: print and Save as PDF keep the white version.
+- **The home atlas**: the hero draws every venue guests have named in Britain and Ireland as points of light, names the larger cities, shows a venue's name under the pointer and opens it on the map on a click. Data comes from `nx-atlas.js`, written by `tools/build_next.py` from `dm-data.js` (now in `refresh_all.py`, before `build_nav`). It shows only what the public map shows: a name and link only where the pin is an exact address, and no counts, shares or ranks. Approximate pins are scattered a few pixels around their town so a city reads as a cluster.
+- **Bars** draw from the left when they come into view (`.hb-t>i`, `.bt>i`, `.hv-t>i`, `.t>i`). A bar already on screen draws at once; print and reduced-motion settings show them complete.
+- **Dish names** on the home page's menu card and course cards open that dish's page (matched by name against the dish list in `nav-data.js`).
+- **Motion** is off for anyone whose device asks for reduced motion.
+
+Fixed in the same release:
+- `/trends/soup` was sent to `/trends` by an old redirect in `vercel.json`, so the soup page (linked from the home page's first finding and 15 other pages) could not be opened. The redirect is removed.
+- Signed-out city pages hid the city's line sketch as if it were a chart, and showed an oversized padlock in its place. `build_gate.py` now leaves `figure.ct-sky` alone: it is a drawing, with no figures.
+- Signed-out `/rankings` raised a script error because the ranking data is not sent; the script now stops quietly.
+
 ## Added 11 November 2026: shares, not volumes
 
 Markets have very different numbers of answers (Glasgow holds most venue mentions), so comparisons between places are shown as percentages, not counts: the home market tabs (dish chips "vs x%" and "Most-named venues" as a share of that market's mentions), the /analysis city chart (cells show the share of the market's mentions, coloured against the share everywhere), dish pages ("By market": share here vs all markets) and the press kit facts. Raw counts stay in tooltips and CSV downloads. Keep new comparisons in the same form.

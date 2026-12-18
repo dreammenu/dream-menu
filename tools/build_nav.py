@@ -390,6 +390,10 @@ APP_TAGS = ('<link rel="manifest" href="/manifest.webmanifest"><meta name="mobil
             '<meta name="apple-mobile-web-app-status-bar-style" content="default">'
             '<link rel="stylesheet" href="/app.css"><script src="/app.js" defer></script>')
 VIS_TAGS = '<link rel="stylesheet" href="/dm-visual.css"><script src="/dm-visual.js" defer></script>'
+# the experience layer (18 Dec 2026): page transitions, navy mastheads, bars that draw, the home atlas. Loaded last.
+# Bump NEXT_V when dm-next.css or dm-next.js changes, so returning visitors get the new files together.
+NEXT_V = '20261218a'
+NEXT_TAGS = f'<link rel="stylesheet" href="/dm-next.css?v={NEXT_V}"><script src="/dm-next.js?v={NEXT_V}" defer></script>'
 HEAD_TAGS = '<script>document.documentElement.classList.add("js")</script><script src="/nav-data.js" defer></script><script src="/nav.js" defer></script><script src="/dm-fresh.js" defer></script>'
 
 def check_coverage():
@@ -475,6 +479,8 @@ def main():
             s = s.replace('</head>', APP_TAGS + '\n</head>', 1)
         if 'dm-visual.js' not in s:   # icons and count-up figures across the site (28 Nov 2026)
             s = s.replace('</head>', VIS_TAGS + '\n</head>', 1)
+        s = re.sub(r'<link rel="stylesheet" href="/dm-next\.css[^>]*><script src="/dm-next\.js[^>]*></script>\n?', '', s)
+        s = s.replace('</head>', NEXT_TAGS + '\n</head>', 1)   # always last in <head>, so it has the final say
         if '/_vercel/insights/script.js' not in s:   # Vercel Web Analytics (cookie-free); switch it on in the Vercel dashboard
             s = s.replace('</head>', '<script defer src="/_vercel/insights/script.js"></script>\n</head>', 1)
         if False and fn == 'index.html' and 'class="audband"' not in s:   # the home page no longer carries the audience band (tools/build_home.py)

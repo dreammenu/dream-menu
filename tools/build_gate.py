@@ -132,7 +132,7 @@ TOOLS = {'operators.html'}   # the toolkit's tables are worked guidance, not pan
 def wanted(name, c, body, inside_fig, path=''):
     """Is this element a chart or a data table that partners keep?"""
     if name == 'figure':
-        return 'hq' not in c   # a guest quote on the home page is words, not a chart
+        return 'hq' not in c and 'ct-sky' not in c   # a guest quote is words and a city's line sketch is a drawing: neither is a chart
     if inside_fig:
         return False
     if name in ('ul', 'ol') and ({'bars', 'hb'} & set(c)):

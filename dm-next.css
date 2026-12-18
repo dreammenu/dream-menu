@@ -1,0 +1,208 @@
+/* Dream Menu: the experience layer (v130, 18 Dec 2026). Loaded last on every page, with dm-next.js.
+   One look across all pages without rebuilding them:
+   - pages change with a short cross-fade, and the header stays put
+   - every page opens on the same navy masthead as the home page, analysis and reports
+   - the home hero carries the atlas: every venue guests have named in Britain and Ireland
+   - bars draw when they come into view; menus, cards and buttons answer the pointer
+   Motion is switched off for visitors who ask their device for less of it. Nothing here changes a figure. */
+:root{
+  --nx-navy:#1c2152; --nx-deep:#141840; --nx-night:#0d1030; --nx-gold:#debd1a; --nx-mist:#c9cde6; --nx-cream:#fbfaf6;
+  --nx-ease:cubic-bezier(.2,.7,.2,1);
+  --nx-lift:0 1px 0 rgba(11,11,11,.03),0 14px 34px -16px rgba(20,24,64,.28);
+}
+::selection{background:var(--nx-gold);color:#0b0b0b}
+
+/* ---------- page to page ---------- */
+@media (prefers-reduced-motion:no-preference){
+  @view-transition{navigation:auto}
+  ::view-transition-old(root){animation:nx-leave .14s ease-in both}
+  ::view-transition-new(root){animation:nx-arrive .36s var(--nx-ease) both}
+  header.top{view-transition-name:nx-top}
+  ::view-transition-old(nx-top),::view-transition-new(nx-top){animation:none;mix-blend-mode:normal}
+  ::view-transition-old(nx-top){display:none}
+}
+@keyframes nx-leave{to{opacity:0}}
+@keyframes nx-arrive{from{opacity:0;transform:translateY(12px)}}
+
+/* ---------- header ---------- */
+.top{border-bottom:1px solid var(--rule)}
+/* solid, with a soft shadow that arrives once the page has moved */
+@supports (animation-timeline:scroll()){
+  @media (prefers-reduced-motion:no-preference){
+    .nav-sticky header.top{animation:nx-top-shadow linear both;animation-timeline:scroll(root);animation-range:0 140px}
+  }
+}
+@keyframes nx-top-shadow{to{box-shadow:0 14px 34px -20px rgba(13,16,48,.55)}}
+.mark img{transition:transform .5s var(--nx-ease)}
+.mark:hover img{transform:rotate(-8deg) scale(1.05)}
+.mnav-top{transition:background-color .16s ease,color .16s ease}
+.mnav-top .chev{transition:transform .22s var(--nx-ease)}
+.top .takepart,.htake{transition:transform .16s var(--nx-ease),box-shadow .16s ease,background-color .16s ease}
+@media (hover:hover){.top .takepart:hover,.htake:hover{transform:translateY(-1px);box-shadow:0 8px 18px -8px rgba(222,189,26,.9)}}
+@media (min-width:1081px){
+  .mpanel{border-top:0;border-bottom:0;border-radius:0 0 22px 22px;box-shadow:0 1px 0 var(--rule) inset,0 40px 70px -30px rgba(13,16,48,.45)}
+  .mnav-item.open>.mpanel{opacity:1;transform:none;transition:opacity .18s ease,transform .3s var(--nx-ease)}
+  @starting-style{.mnav-item.open>.mpanel{opacity:0;transform:translateY(-10px)}}
+  .mp-p{position:relative;transition:background-color .14s ease,transform .2s var(--nx-ease)}
+  .mp-p::before{content:"";position:absolute;left:0;top:12px;bottom:12px;width:3px;border-radius:3px;background:var(--nx-gold);transform:scaleY(0);transition:transform .2s var(--nx-ease)}
+  .mp-p:hover{transform:translateX(3px)}
+  .mp-p:hover::before{transform:scaleY(1)}
+  .mp-gh{border-bottom-width:1px;border-bottom-color:var(--rule)}
+  .mp-gh::after{content:"";display:block;width:28px;height:3px;background:var(--nx-gold);margin:6px 0 -7px}
+}
+@media (prefers-reduced-motion:reduce){.mnav-item.open>.mpanel,.mp-p,.mp-p::before,.mark img{transition:none}}
+
+/* ---------- mastheads: one navy opening on every page ---------- */
+@media screen{
+  .pg-hero,main>section.hero,main>.hero{
+    --ink:#ffffff; --muted:var(--nx-mist); --navy:var(--nx-gold); --accent:var(--nx-gold); --gold:var(--nx-gold);
+    --card:rgba(255,255,255,.07); --panel:rgba(255,255,255,.09); --rule:rgba(255,255,255,.16); --rule-strong:rgba(255,255,255,.3);
+    --accent-soft:rgba(222,189,26,.16); --paper:var(--nx-navy);
+    position:relative;isolation:isolate;overflow:hidden;color:#fff;border-bottom:0;color-scheme:dark;
+    background:
+      radial-gradient(900px 420px at 92% -30%,rgba(86,96,196,.55),transparent 62%),
+      radial-gradient(520px 300px at 8% 130%,rgba(222,189,26,.13),transparent 65%),
+      linear-gradient(180deg,var(--nx-deep),var(--nx-navy));
+  }
+  /* a field of points, as on the atlas: fades out towards the words */
+  .pg-hero::before,main>section.hero::before,main>.hero::before{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;
+    background-image:radial-gradient(circle at 1px 1px,rgba(201,205,230,.5) 1px,transparent 1.6px),radial-gradient(circle at 1px 1px,rgba(222,189,26,.75) 1px,transparent 1.7px);
+    background-size:22px 22px,110px 88px;background-position:0 0,37px 19px;
+    -webkit-mask-image:radial-gradient(70% 120% at 100% 0,#000,transparent 68%);mask-image:radial-gradient(70% 120% at 100% 0,#000,transparent 68%);opacity:.5}
+  .pg-hero .wrap,main>section.hero .wrap,main>.hero .wrap{padding-top:clamp(30px,4.4vw,52px);padding-bottom:clamp(28px,4vw,46px)}
+  .pg-hero h1,main>section.hero h1,main>.hero h1{color:#fff;font-size:clamp(32px,5vw,58px)!important;margin:8px 0 12px;max-width:22ch}
+  .pg-hero h1 em,main>section.hero h1 em,main>.hero h1 em{color:var(--nx-gold)}
+  .pg-hero .lede,main>section.hero .lede,main>.hero .lede{color:var(--nx-mist);font-size:clamp(16px,1.4vw,18px);line-height:1.55;max-width:68ch}
+  .pg-hero .eyebrow,main>section.hero .eyebrow,main>.hero .eyebrow{color:var(--nx-gold)!important}
+  .pg-hero a:not(.btn):not(.cta),main>section.hero a:not(.btn):not(.cta){color:inherit}
+  .pg-hero .pg-mut,.pg-hero .note,main>section.hero .note{color:var(--nx-mist)}
+  .pg-hero .dd,main>section.hero .dd,.pg-hero .ct-sky{color:rgba(201,205,230,.7)}
+  /* fact tiles sit on the navy as glass, not white boxes */
+  .pg-hero .pg-facts div,main>section.hero .facts div,.pg-hero .facts div{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.16);border-left:3px solid var(--nx-gold);border-radius:10px;box-shadow:none;color:#fff}
+  .pg-hero .pg-facts b,main>section.hero .facts b,.pg-hero .facts b{color:#fff!important}
+  .pg-hero .pg-facts span,main>section.hero .facts span,.pg-hero .facts span{color:var(--nx-mist)!important;opacity:1}
+  .pg-hero .pg-facts .dmi-fact{background:rgba(222,189,26,.16);color:var(--nx-gold)}
+  .pg-hero .dm-ins{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.16);border-radius:14px;color:#fff;box-shadow:none}
+  .pg-hero .dm-ins h2{color:var(--nx-gold)}
+  .pg-hero .btn.ghost,main>section.hero .btn.ghost{border-color:rgba(255,255,255,.55)}
+  .pg-hero .btn.ghost:hover,main>section.hero .btn.ghost:hover{background:#fff;color:var(--nx-navy);border-color:#fff}
+  .pg-hero .cta,main>section.hero .cta{background:#fff!important;color:var(--nx-navy)!important;border-color:#fff!important}
+  .pg-hero .dmx-rt,main>section.hero .dmx-rt{color:var(--nx-mist)}
+  .pg-hero .ct-fact{color:var(--nx-mist)}.pg-hero .ct-fact b{color:var(--nx-gold)}
+  .pg-hero mark.dmx-num,main>section.hero mark.dmx-num{background:none;color:#fff}
+  .pg-hero .vinfo summary,.pg-hero details summary{color:var(--nx-mist)}
+  .pg-hero .pgate,main>section.hero .pgate{background:rgba(255,255,255,.06);border-color:rgba(255,255,255,.16)}
+  .pg-hero .pgate-bar,main>section.hero .pgate-bar{color:#fff!important;background:rgba(255,255,255,.1)}
+  .pg-hero .pmask{background:rgba(255,255,255,.2);color:transparent}
+  .pg-hero .chip,main>section.hero .chip{background:rgba(255,255,255,.12);color:#fff}
+  .pg-hero input,.pg-hero select{color:#0b0b0b;color-scheme:light}
+}
+
+/* the older navy bands (reports, toolkit, press kit, the analysis questions) take the same backdrop and tiles */
+@media screen{
+  .navyband,.iv-hero{position:relative;isolation:isolate;overflow:hidden;border-bottom:0;
+    background:radial-gradient(900px 420px at 92% -30%,rgba(86,96,196,.55),transparent 62%),radial-gradient(520px 300px at 8% 130%,rgba(222,189,26,.13),transparent 65%),linear-gradient(180deg,var(--nx-deep),var(--nx-navy))}
+  .navyband::before,.iv-hero::before{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;
+    background-image:radial-gradient(circle at 1px 1px,rgba(201,205,230,.5) 1px,transparent 1.6px),radial-gradient(circle at 1px 1px,rgba(222,189,26,.75) 1px,transparent 1.7px);
+    background-size:22px 22px,110px 88px;background-position:0 0,37px 19px;
+    -webkit-mask-image:radial-gradient(70% 120% at 100% 0,#000,transparent 68%);mask-image:radial-gradient(70% 120% at 100% 0,#000,transparent 68%);opacity:.5}
+  .navyband .eyebrow{color:var(--nx-gold)!important}
+  .navyband .lede{color:var(--nx-mist)}
+  .navyband .facts div{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.16);border-left:3px solid var(--nx-gold);border-radius:10px;color:#fff}
+  .navyband .facts b{color:#fff!important}
+  .navyband .facts span{color:var(--nx-mist)!important;opacity:1}
+}
+
+/* ---------- home hero and the atlas ---------- */
+.h-hero{border-bottom:0;background:
+  radial-gradient(1100px 620px at 78% -12%,rgba(86,96,196,.5),transparent 62%),
+  radial-gradient(700px 420px at -6% 110%,rgba(222,189,26,.1),transparent 62%),
+  linear-gradient(180deg,var(--nx-deep),var(--nx-navy) 58%,var(--nx-night))}
+.h-hero::after{display:none}
+.nx-atlas{position:absolute;inset:0;width:100%;height:100%;z-index:0;pointer-events:none;opacity:0;transition:opacity 1.1s ease}
+.nx-atlas.on{opacity:1}
+.h-hero .wrap{z-index:1}
+.h-hero h1{letter-spacing:-.02em!important}
+.h-hero .lede{color:var(--nx-mist)}
+.h-hero .h-about{color:#fff}
+.h-menu-in{border-radius:10px;box-shadow:0 1px 0 rgba(255,255,255,.6) inset,0 40px 80px -24px rgba(5,7,26,.75),0 12px 28px -12px rgba(5,7,26,.6);
+  transform:perspective(900px) rotate(1.2deg) rotateX(var(--nx-rx,0deg)) rotateY(var(--nx-ry,0deg));transition:transform .5s var(--nx-ease);will-change:transform}
+.h-menu-in::before{content:"";position:absolute;left:14px;right:14px;top:14px;bottom:14px;border:1px solid rgba(28,33,82,.16);border-radius:5px;pointer-events:none}
+.h-menu-in{position:relative}
+.nx-cap{position:absolute;z-index:1;margin:0;font:500 12.5px/1.35 var(--body);color:rgba(201,205,230,.92);pointer-events:auto;white-space:nowrap;padding:8px 14px 8px 12px;border-radius:999px;background:rgba(13,16,48,.72);border:1px solid rgba(255,255,255,.14);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)}
+.nx-tip{position:absolute;left:0;top:0;z-index:3;pointer-events:none;opacity:0;padding:8px 12px 9px;border-radius:9px;background:rgba(13,16,48,.94);border:1px solid rgba(255,255,255,.22);
+  box-shadow:0 12px 28px -10px rgba(0,0,0,.6);color:#fff;font:600 13px/1.25 var(--body);white-space:nowrap;max-width:min(300px,80vw);overflow:hidden;text-overflow:ellipsis}
+.nx-tip b{display:block;font-weight:600;overflow:hidden;text-overflow:ellipsis}
+.nx-tip span{display:block;font-weight:400;font-size:12px;color:var(--nx-mist);margin-top:2px}
+.nx-cap a{color:#fff;font-weight:600;white-space:nowrap}
+.nx-cap i{display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--nx-gold);box-shadow:0 0 0 4px rgba(222,189,26,.22);margin-right:9px;vertical-align:1px}
+@media (min-width:761px){
+  .h-hero .wrap{grid-template-columns:minmax(0,1.12fr) minmax(0,1fr);gap:28px;padding-top:clamp(44px,5vw,64px);padding-bottom:clamp(64px,6vw,84px)}
+  .nx-atlas{-webkit-mask-image:linear-gradient(90deg,rgba(0,0,0,.12) 0,rgba(0,0,0,.2) 34%,#000 54%);mask-image:linear-gradient(90deg,rgba(0,0,0,.12) 0,rgba(0,0,0,.2) 34%,#000 54%)}
+  .h-menu{max-width:330px}
+  .h-menu-in{padding:26px 26px 20px}
+}
+@media (prefers-reduced-motion:no-preference){
+  .h-menu li{animation:nx-ticket .5s var(--nx-ease) both}
+  .h-menu li:nth-child(1){animation-delay:.25s}.h-menu li:nth-child(2){animation-delay:.37s}.h-menu li:nth-child(3){animation-delay:.49s}
+  .h-menu li:nth-child(4){animation-delay:.61s}.h-menu li:nth-child(5){animation-delay:.73s}
+  .h-hero h1{animation:nx-rise .7s var(--nx-ease) both}
+  .h-hero .lede{animation:nx-rise .7s .08s var(--nx-ease) both}
+  .h-hero .h-ctas,.h-hero .h-search{animation:nx-rise .7s .16s var(--nx-ease) both}
+}
+@media (max-width:760px){.nx-atlas{-webkit-mask-image:linear-gradient(180deg,#000 0,#000 250px,rgba(0,0,0,.16) 350px);mask-image:linear-gradient(180deg,#000 0,#000 250px,rgba(0,0,0,.16) 350px)}}
+@keyframes nx-ticket{from{opacity:0;transform:translateX(-10px)}}
+@keyframes nx-rise{from{opacity:0;transform:translateY(14px)}}
+
+/* the figures band reads as the foot of the hero */
+.h-stats{background:var(--nx-night);color:#fff;border-top:1px solid rgba(255,255,255,.1);box-shadow:none}
+.h-stats::after{content:"";display:block;height:3px;background:linear-gradient(90deg,var(--nx-gold),rgba(222,189,26,.0) 70%)}
+.h-stats div{border-left-color:rgba(255,255,255,.12)!important;border-top-color:rgba(255,255,255,.12)!important}
+.h-stats b{letter-spacing:-.01em}
+.h-stats span{color:var(--nx-mist);opacity:1}
+
+/* ---------- buttons, cards, tables: small answers to the pointer ---------- */
+.btn{transition:transform .16s var(--nx-ease),background-color .16s ease,color .16s ease,box-shadow .16s ease,border-color .16s ease}
+.btn:active,.cta:active{transform:translateY(1px) scale(.985)}
+@media (hover:hover){
+  .btn.gold:hover{box-shadow:0 10px 24px -10px rgba(222,189,26,.95)}
+  .btn.dark:hover{background:var(--nx-navy)}
+  a.hb-card,.hb-card,.ccard,.hp-card,a.card,.lib-card{transition:transform .22s var(--nx-ease),box-shadow .22s ease,border-color .2s ease}
+  .hb-card:hover,.ccard:hover,a.card:hover,.lib-card:hover{transform:translateY(-3px);box-shadow:var(--nx-lift)}
+  main table:not(.heat):not(.rp-mx) tbody tr{transition:background-color .12s ease}
+  main table:not(.heat):not(.rp-mx) tbody tr:hover>td{background-color:color-mix(in srgb,var(--accent-soft) 55%,transparent)}
+}
+.hb-pic img{transition:transform .6s var(--nx-ease)}
+@media (hover:hover){.hb-card:hover .hb-pic img{transform:scale(1.035)}}
+.hb-pic{overflow:hidden}
+:focus-visible{outline:2px solid var(--nx-gold);outline-offset:3px}
+
+/* bars draw from the left when they come into view (dm-next.js) */
+.nx-wait{transform:scaleX(0)!important;transform-origin:left center}
+.nx-draw{transform-origin:left center;animation:nx-draw .95s var(--nx-ease) both;animation-delay:var(--nx-d,0s)}
+@keyframes nx-draw{from{transform:scaleX(0)}}
+@media print{.nx-wait{transform:none!important}}
+@media (prefers-reduced-motion:reduce){.nx-wait{transform:none!important}.nx-draw{animation:none}}
+
+/* signed-out placeholders: quieter, and clearly a door rather than a wall */
+.pgate{border-radius:14px;border-color:var(--rule);overflow:hidden;box-shadow:0 1px 0 rgba(11,11,11,.03)}
+.pgate-bar{background:linear-gradient(90deg,var(--nx-night),var(--nx-navy));padding:11px 16px;transition:filter .16s ease}
+.pgate-bar:hover{filter:brightness(1.18)}
+.pgate-bar b{transition:transform .2s var(--nx-ease);display:inline-block}
+.pgate-bar:hover b{transform:translateX(3px);text-decoration:none}
+
+/* "On this page" and section bars: lighter rules, same job */
+.jump.onpage a,.secnav a,.subnav a{transition:color .14s ease,box-shadow .2s ease}
+
+/* footer */
+.foot{position:relative;background:linear-gradient(180deg,#0b0b0b,#090a14)}
+.foot::before{content:"";position:absolute;left:0;right:0;top:0;height:3px;background:linear-gradient(90deg,transparent,var(--nx-gold) 30%,var(--nx-gold) 70%,transparent)}
+.footcols a{transition:opacity .14s ease,transform .18s var(--nx-ease);display:inline-block}
+@media (hover:hover){.footcols a:hover{transform:translateX(2px)}}
+
+/* scroll progress: gold on every page that has it */
+.dmx-prog i{background:linear-gradient(90deg,var(--nx-gold),#f1d95a)}
+
+/* dish names that open their page */
+.nx-dish{color:inherit;text-decoration:none;background:linear-gradient(var(--nx-gold),var(--nx-gold)) 0 100%/0 2px no-repeat;transition:background-size .25s var(--nx-ease)}
+.nx-dish:hover,.nx-dish:focus-visible{background-size:100% 2px}
