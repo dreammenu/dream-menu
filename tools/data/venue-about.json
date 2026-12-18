@@ -44,6 +44,72 @@
     ]
    ],
    "checked": "2026-12-18"
+  },
+  "malocchio-x": {
+   "about": "An Italian restaurant on Ingram Street in the Merchant City. Pasta is rolled in the kitchen each day, alongside pizzette, cicchetti, milanese and flat iron steaks, and dishes come out as they are ready, for sharing. Open daily from noon; walk-ins welcome.",
+   "book": "https://malocchio.co.uk/#reserve",
+   "instagram": "https://www.instagram.com/malocchioglasgow/",
+   "more": [
+    [
+     "Drinks menu",
+     "https://malocchio.co.uk/drink"
+    ],
+    [
+     "Allergens",
+     "https://malocchio.co.uk/allergens"
+    ]
+   ],
+   "checked": "2026-12-18"
+  },
+  "roya-x": {
+   "about": "A modern Middle Eastern restaurant and cocktail bar on Elmbank Street, opposite the King's Theatre: mezze to share and dishes from the charcoal grill, drawing on Iranian, Arabic and Turkish cooking. Pre-theatre, gluten-free and vegan menus; open every day from noon.",
+   "book": "https://www.sevenrooms.com/explore/roya/reservations/create/search",
+   "instagram": "https://www.instagram.com/roya.gla/",
+   "more": [
+    [
+     "All menus",
+     "https://www.royarestaurant.co.uk/menus"
+    ],
+    [
+     "Gluten-free menu",
+     "https://www.royarestaurant.co.uk/gluten-free-menu-glasgow"
+    ],
+    [
+     "Vegan menu",
+     "https://www.royarestaurant.co.uk/vegan-middle-eastern-glasgow"
+    ]
+   ],
+   "checked": "2026-12-18"
+  },
+  "chez-jules-x": {
+   "about": "A French bistro in Edinburgh city centre that is proudest of its steak, with seafood platters, snails and frogs' legs also on the list. Book by email or phone, or walk in.",
+   "more": [
+    [
+     "Wine list",
+     "https://www.chezjulesbistro.com/wines"
+    ],
+    [
+     "Specials",
+     "https://www.chezjulesbistro.com/specials"
+    ]
+   ],
+   "checked": "2026-12-18"
+  },
+  "ardfern-x": {
+   "about": "An all-day cafe, bar and bottle shop in Leith from chef Roberta Hall-McCarron and the team behind The Little Chartroom and Eleanore: brunch, snacks, cocktails and more than 100 wines to drink in or take away. Open from 9am until late, seven days a week.",
+   "book": "https://ardfern.uk/pages/reservations",
+   "instagram": "https://instagram.com/ardfern_edinburgh",
+   "more": [
+    [
+     "Brunch menu",
+     "https://ardfern.uk/pages/brunch"
+    ],
+    [
+     "Bar snacks",
+     "https://ardfern.uk/pages/bar-snacks"
+    ]
+   ],
+   "checked": "2026-12-18"
   }
  }
 }

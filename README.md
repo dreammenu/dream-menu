@@ -91,10 +91,10 @@ Gordon: "include a link to venue websites and unpack a description from their si
 
 - `tools/build_venue_links.py` (in `refresh_all.py` straight after `build_venue_pages`) puts a "From the venue" block under the masthead of each venue page: a Website button, a Menu button, and where known a description, Book a table, Instagram and extra links (dessert or drinks menu).
 - **Website and menu** come from `tools/data/menu-audit.json`, the menus already read for `/analysis/menus`: 194 venue pages get the menu link and 187 the website (a menu held on a file store gives no website link). The block says when the menu was read.
-- **Description, booking, Instagram** come from `tools/data/venue-about.json`, read from the venue's own website and written in our words, never copied, with the date read. Five venues so far (Sebb's, Margo, Ka Pao, Ox and Finch, Dogstar).
+- **Description, booking, Instagram** come from `tools/data/venue-about.json`, read from the venue's own website and written in our words, never copied, with the date read. Nine venues so far (Sebb's, Margo, Ka Pao, Ox and Finch, Dogstar, Malocchio, Royâ, Chez Jules, Ardfern).
 - Every outside link opens in a new tab with `rel="noopener nofollow"`.
 - **To add a venue:** read its site, add an entry keyed by venue id to `venue-about.json` (`about`, `book`, `instagram`, `more`, `checked`), run `python3 tools/build_venue_links.py`. A venue with no menu on file can carry `site` there too.
-- Reading sites: the plain page fetch asks Gordon to approve each address, so the cloud browser was used. Seen on the first seven: one site timed out (Sugo Pasta), one put up a bot check (Noto) and was left alone.
+- Reading sites: the plain page fetch asks Gordon to approve each address, so the cloud browser was used. Seen on the first twelve: one site timed out (Sugo Pasta), two put up a bot check (Noto, Five March) and were left alone. A full homepage read can run to several thousand words, so about five sites fit in one browser call.
 
 ## Added 18 December 2026, night: infographic blocks, swipe decks and motion on every phone (v133)
 
