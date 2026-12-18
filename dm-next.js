@@ -670,7 +670,7 @@ function reveal(){
 function countUp(el){
   if(el._nxC||calm)return; el._nxC=1;
   var txt=el.textContent, m=/^(\s*)(\d{1,3}(?:,\d{3})*|\d+)(\.\d+)?(%?)(\s*)$/.exec(txt); if(!m)return;      /* masked figures carry no number */
-  var end=parseFloat((m[2]+(m[3]||'')).replace(/,/g,'')), dec=m[3]?m[3].length-1:0, t0=0, dur=900+Math.min(600,end);
+  var end=parseFloat((m[2]+(m[3]||'')).replace(/,/g,'')), dec=m[3]?m[3].length-1:0, t0=0, dur=600;       /* short, so a figure is never on screen half-counted for long */
   if(!(end>0))return; el.classList.add('nx-count-up');
   function fmt(v){var s=v.toFixed(dec); if(m[2].indexOf(',')>0)s=s.replace(/\B(?=(\d{3})+(?!\d))/g,','); return m[1]+s+m[4]+m[5]}
   function step(t){if(!t0)t0=t; var k=Math.min(1,(t-t0)/dur), e=1-Math.pow(1-k,4); if(k<1){el.textContent=fmt(end*e);requestAnimationFrame(step)}else el.textContent=txt}
