@@ -419,6 +419,7 @@ os.makedirs('analysis', exist_ok=True)
 open('analysis/prices.html', 'w', encoding='utf-8').write(h + '<main class="mn pr">\n' + cover + f'<div class="wrap cs-body">{toc}<article class="cs-art">{body}</article></div>\n</main>' + FOOT)
 json.dump(dict(prices=n_priced, bands=len(BAND), main=med_main, lead=lead and dict(l=lead['l'], med=lead['med'], q1=lead['q1'], q3=lead['q3'], demand=lead['demand']),
                city=[dict(l=r['b']['l'], c=r['b']['k'], g=r['g'], e=r['e'], d=round(r['d'], 1)) for r in CITY],
+               course={k: dict(a=course_med(k)[0], g=course_med(k, 'Glasgow')[0], e=course_med(k, 'Edinburgh')[0]) for k, _, _ in COURSES},
                bands_by={f'{b["k"]}|{b["l"]}': dict(med=b['med'], q1=b['q1'], q3=b['q3'], n=b['n'], v=b['v']) for b in BAND}),
           open('tools/data/prices-summary.json', 'w', encoding='utf-8'), indent=1)
 print(f'analysis/prices.html: {n_priced} prices, {len(BAND)} dishes with a band, {len(CITY)} city comparisons')

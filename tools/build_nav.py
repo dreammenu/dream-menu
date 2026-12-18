@@ -62,7 +62,7 @@ ITAGS = {
  'b1': 'about', 'b9': 'about sales', 'b10': 'costs drinks', 'b11': 'places', 'b12': 'food menu', 'b13': 'food menu',
  'b14': 'drinks', 'b15': 'menu food', 'b16': 'places', 'b17': 'places', 'b18': 'food menu', 'b19': 'food places',
  'b20': 'costs', 'b21': 'places sales', 'b22': 'places', 'b23': 'menu costs sales', 'b24': 'menu food drinks', 'b25': 'sales menu food drinks',
- 'b2': 'about menu sales', 'b6': 'about sales', 'b7': 'sales places about', 'b8': 'sales about', 'b26': 'menu sales about', 'a0': 'about', 'a1': 'about', 'a3': 'about', 'a2': 'about', 'a4': 'about',
+ 'b2': 'about menu sales', 'b27': 'about menu sales costs', 'b6': 'about sales', 'b7': 'sales places about', 'b8': 'sales about', 'b26': 'menu sales about', 'a0': 'about', 'a1': 'about', 'a3': 'about', 'a2': 'about', 'a4': 'about',
 }
 # Pages that are not destinations (sign-in, errors, internal tools, redirects); everything else on disk must be in ITEMS.
 NOT_PAGES = {'/investor-brief-2026',   # private overview, shared by link only (18 Dec 2026): kept out of the menus, search and site index on purpose
@@ -112,14 +112,14 @@ GROUPS = [  # key, label, landing page, one-line summary. Two pillars first (2 D
 # Four sections (24 Nov 2026): no separate partner menu. The briefing sits with the findings, working with us and
 # the press kit with About; the rep sheet (venues to call) is reached from the briefing.
 SEC = {'analysis': ['h1', 'f32', 'f35', 'f24', 'f34', 'f36', 'f37', 'f21', 'f17', 'f33', 'f22', 'h6', 'f19'],
-       'reports': ['f20', 'b9', 'r1', 'b2', 'b7', 'b8'],
+       'reports': ['f20', 'b9', 'r1', 'b27', 'b2', 'b7', 'b8'],
        'trends': ['h2', 'f6', 'f30', 'f7', 'h3', 'f31', 'f9', 'f13', 'f15'],
        'venues': ['o30', 'o1', 'o8'],
        'about': ['a0', 'a1', 'a4', 'a2', 'x1', 'b1', 'a3']}
 # Each section is split into short labelled groups: the dropdown shows them as titled columns, a short page's tab bar
 # shows only its own group, and the footer uses the same titles. Each pillar opens with its overview hub (2 Dec 2026).
 SUB = {'analysis': [('Start here', ['h1', 'f32', 'f35']), ('The questions', ['f24', 'f34', 'f36', 'f37', 'f21', 'f17', 'f33', 'f22']), ('Looking ahead', ['h6', 'f19'])],
-       'reports': [('Publications', ['f20', 'b9', 'r1']), ('For partners (sign in)', ['b2', 'b7', 'b8'])],
+       'reports': [('Publications', ['f20', 'b9', 'r1']), ('For partners (sign in)', ['b27', 'b2', 'b7', 'b8'])],
        'trends': [('Find a place', ['h2', 'f6', 'f30', 'f7']), ('Contribute', ['h3', 'f31', 'f9', 'f13', 'f15'])],
        'venues': [('Tools for your venue', ['o30', 'o1', 'o8'])],
        'about': [('About Dream Menu', ['a0', 'a1', 'a4', 'a2', 'x1']), ('Work with us', ['b1', 'a3'])]}
@@ -139,7 +139,7 @@ PLACE = {'b7': 'reports', 'f1': 'trends', 'f19': 'analysis', 'f9': 'trends', 'f3
          'f6': 'trends', 'f30': 'trends', 'f7': 'trends',
          'f16': 'analysis', 'f34': 'analysis', 'f36': 'analysis', 'f37': 'analysis', 'f35': 'analysis', 'r0': 'reports', 'f20': 'reports', 'r1': 'reports', 'r4': 'analysis', 'r7': 'analysis', 'r12': 'analysis', 'r15': 'analysis', 'b9': 'reports',
          'o1': 'venues', 'o30': 'venues', 'o8': 'venues',
-         'b1': 'about', 'b2': 'reports', 'h1': 'analysis', 'h2': 'trends', 'h3': 'trends', 'h6': 'analysis', 'x1': 'about', 'f22': 'analysis',
+         'b1': 'about', 'b2': 'reports', 'b27': 'reports', 'h1': 'analysis', 'h2': 'trends', 'h3': 'trends', 'h6': 'analysis', 'x1': 'about', 'f22': 'analysis',
          'a0': 'about', 'a1': 'about', 'a3': 'about', 'a2': 'about', 'a4': 'about', 'f15': 'trends'}
 MENU = [i for g in SEC.values() for i in g]
 RETITLE = {'h1': 'Overview', 'h2': 'Overview', 'f22': 'Can we trust it?', 'f34': 'What is on the menu?', 'f36': 'What does it cost?', 'f37': 'What is in it?', 'f32': 'This quarter in brief', 'b7': 'Rep sheet: venues to call', 'f24': 'What do guests want?',
@@ -246,6 +246,7 @@ ITEMS = [
  ('b25', 'The festive night out', '/case-studies/festive', 'December question: going out more, food and drink together, friends or office, turkey on a set menu', 'biz', 'supplier venue press food', 0, 'b9'),
  ('b26', 'The hospitality playbooks, tested', '/case-studies/playbooks', 'Danny Meyer, Will Guidara, the Ritz-Carlton, Four Seasons, Chip Conley, Marriott and Disney, benchmarked against guests', 'biz', 'venue supplier press chef', 0, 'b9'),
  ('b2', 'Partner calls and scores', '/quarterly#partner', 'Clear movers, buying calls, dish scores and partnership dates, read on the site. Charts unlock at sign-in', 'biz', 'supplier', 0, None),
+ ('b27', 'Partner dashboard', '/partner/dashboard', 'Your quarter on one screen: three moves for venues, suppliers and investors, the figure behind each, and every partner tool', 'biz', 'supplier venue investor new chef', 0, 'b2'),
  ('b6', 'Partner one-pager', '/onepager', 'One page to share with your team', 'biz', 'supplier', 0, 'b2'),
  ('b7', 'Rep sheet: venues to call', '/partner/accounts', 'Every Scottish venue to call for supplier ranges: tiers, a map, the dish to open with and the play for each account', 'biz', 'supplier', 0, None),
  ('b8', 'Account playbook', '/partner/playbook', 'Who to call and what to say: six sales plays, new openings, accounts to protect and actions for every team', 'biz', 'supplier', 0, 'b7'),
