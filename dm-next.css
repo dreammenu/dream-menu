@@ -206,3 +206,106 @@
 /* dish names that open their page */
 .nx-dish{color:inherit;text-decoration:none;background:linear-gradient(var(--nx-gold),var(--nx-gold)) 0 100%/0 2px no-repeat;transition:background-size .25s var(--nx-ease)}
 .nx-dish:hover,.nx-dish:focus-visible{background-size:100% 2px}
+
+/* ================= v131: the night theme (shown first; the header switch gives the light one) ================= */
+:root[data-theme="dark"]{
+  --paper:#080a1b; --card:#0f1230; --panel:#14183a; --ink:#f4f4f1; --muted:#a8adcc; --rule:rgba(170,179,238,.15); --rule-strong:rgba(170,179,238,.36);
+  --navy:#b7bff6; --gold:#edca45; --accent:#b7bff6; --accent-soft:rgba(170,179,238,.13); --good:#7fd69a; --warn:#ff9086; --hl:rgba(237,202,69,.2);
+  --sea:#060817; --land:#14183a; --coast:#3b4274; --pin:#f4f4f1; --pin-ring:#080a1b; --area:#b7bff6; --area-fill:rgba(170,179,238,.16); --aw-ring:#080a1b;
+  --v-surface:#0f1230; --v-plane:#0b0d24; --v-ink:#f4f4f1; --v-ink2:#c9cde6; --v-muted:#9a9fc0; --v-grid:rgba(170,179,238,.13); --v-axis:rgba(170,179,238,.32);
+  --v-ring:#0f1230; --v-hair:rgba(255,255,255,.1); --v-brand:#b7bff6; --v-gold:#edca45; --v-d0:#1b1f45; --v-ns:#5d638c;
+  --tint:#0d1030; --track:rgba(170,179,238,.12);
+  --nx-glow:0 0 0 1px rgba(170,179,238,.14),0 24px 60px -30px rgba(0,0,0,.9);
+  color-scheme:dark;
+}
+:root[data-theme="dark"] body{background:var(--paper)}
+/* a slow ambient light behind every page */
+:root[data-theme="dark"] body::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;
+  background:radial-gradient(1100px 640px at 88% -8%,rgba(72,84,190,.3),transparent 62%),radial-gradient(900px 600px at -10% 108%,rgba(237,202,69,.07),transparent 60%)}
+@media print{:root[data-theme="dark"] body::before{display:none}}
+
+/* header, bars and menus at night */
+:root[data-theme="dark"] .top{background:rgba(8,10,27,.92);border-bottom-color:rgba(170,179,238,.16)}
+:root[data-theme="dark"] .mpanel{background:#0d102b;box-shadow:0 1px 0 rgba(170,179,238,.14) inset,0 50px 90px -30px rgba(0,0,0,.95)}
+:root[data-theme="dark"] .subnav,:root[data-theme="dark"] .secnav,:root[data-theme="dark"] .crumbs{background:#0a0c22;border-bottom-color:rgba(170,179,238,.12)}
+:root[data-theme="dark"] .jump.onpage{background:#0c0f27;border-bottom-color:rgba(170,179,238,.12)}
+:root[data-theme="dark"] .mark img,:root[data-theme="dark"] .footband img{box-shadow:0 0 0 1px rgba(255,255,255,.3)}
+:root[data-theme="dark"] .foot{background:linear-gradient(180deg,#060714,#04050e)}
+
+/* blocks that were black-on-white become glass on night */
+:root[data-theme="dark"] thead th{background:#171b40!important;color:#e9ebf8!important}
+:root[data-theme="dark"] .card,:root[data-theme="dark"] .ccard,:root[data-theme="dark"] .hf-card,:root[data-theme="dark"] .hb-card,:root[data-theme="dark"] .dmx-strip li,
+:root[data-theme="dark"] .tablewrap,:root[data-theme="dark"] .hp-food{background:radial-gradient(380px circle at var(--mx,-999px) var(--my,-999px),rgba(183,191,246,.13),transparent 62%),linear-gradient(180deg,rgba(21,25,60,.92),rgba(13,16,43,.92));border-color:rgba(170,179,238,.16);box-shadow:var(--nx-glow)}
+:root[data-theme="dark"] .card{border-width:1px}
+:root[data-theme="dark"] .h-sec.alt,:root[data-theme="dark"] .dmx-facts{background:linear-gradient(180deg,rgba(20,24,58,.55),transparent)}
+:root[data-theme="dark"] .facts div{background:rgba(255,255,255,.07);color:#fff;border:1px solid rgba(255,255,255,.14)}
+:root[data-theme="dark"] .facts b{color:#fff!important}
+:root[data-theme="dark"] .facts span{color:var(--nx-mist)!important}
+:root[data-theme="dark"] .cta,:root[data-theme="dark"] a.cta,:root[data-theme="dark"] button.cta{background:var(--nx-gold)!important;border-color:var(--nx-gold)!important;color:#0b0b0b!important}
+:root[data-theme="dark"] .btn.dark{background:var(--nx-gold);color:#0b0b0b}
+:root[data-theme="dark"] .pill,:root[data-theme="dark"] .jump a{background:transparent;border-color:rgba(170,179,238,.4);color:var(--ink)}
+:root[data-theme="dark"] select,:root[data-theme="dark"] input[type="search"],:root[data-theme="dark"] input[type="text"],:root[data-theme="dark"] input[type="password"],:root[data-theme="dark"] textarea{background:#0c0f29;border-color:rgba(170,179,238,.34);color:var(--ink)}
+:root[data-theme="dark"] .seg button{background:#0c0f29;color:var(--ink)}
+:root[data-theme="dark"] .seg button[aria-pressed="true"]{background:var(--nx-gold);color:#0b0b0b}
+:root[data-theme="dark"] mark.dmx-num{background:linear-gradient(180deg,transparent 58%,rgba(237,202,69,.3) 58%)}
+:root[data-theme="dark"] .pgate{background:linear-gradient(180deg,rgba(21,25,60,.8),rgba(13,16,43,.8))}
+
+/* figures and bars glow */
+:root[data-theme="dark"] .hb-t,:root[data-theme="dark"] .bars .bt,:root[data-theme="dark"] .hv-t,:root[data-theme="dark"] .t{background-color:rgba(170,179,238,.12)}
+:root[data-theme="dark"] .hb-t>i,:root[data-theme="dark"] .bars .bt>i,:root[data-theme="dark"] .hv-t>i{background:linear-gradient(90deg,#6f7be0,#b7bff6);box-shadow:0 0 14px -2px rgba(140,152,240,.75)}
+:root[data-theme="dark"] .hb li:first-child .hb-t>i,:root[data-theme="dark"] .hv-now .hv-t>i{background:linear-gradient(90deg,#c9a416,#f4dc6b);box-shadow:0 0 16px -2px rgba(237,202,69,.85)}
+:root[data-theme="dark"] .dmx-strip b,:root[data-theme="dark"] .pg-facts b,:root[data-theme="dark"] .h-stats b{text-shadow:0 0 28px rgba(183,191,246,.35)}
+
+/* the switch */
+.nx-theme{flex:none;display:inline-grid;place-items:center;width:38px;height:38px;border-radius:50%;border:1px solid var(--rule-strong);background:transparent;color:var(--ink);cursor:pointer;padding:0;margin-left:2px;
+  transition:transform .3s var(--nx-ease),background-color .16s ease,border-color .16s ease}
+.nx-theme:hover{border-color:var(--nx-gold);transform:rotate(18deg)}
+.nx-theme svg{width:18px;height:18px}
+.nx-theme .sun{display:none}
+:root[data-theme="dark"] .nx-theme .sun{display:block}
+:root[data-theme="dark"] .nx-theme .moon{display:none}
+.nx-theme-foot{display:none;margin:2px auto 0;padding:9px 16px;border-radius:999px;border:1px solid rgba(255,255,255,.3);background:transparent;color:#f3f3f1;font:600 13px/1 var(--body);cursor:pointer}
+@media (max-width:640px){header.top .nx-theme{display:none}.nx-theme-foot{display:inline-block}}
+@media print{.nx-theme{display:none}}
+/* changing theme: one soft fade, not a flash */
+::view-transition-old(root),::view-transition-new(root){animation-timing-function:var(--nx-ease)}
+
+/* ---------- v131: the local map on venue, city and neighbourhood pages ---------- */
+.nx-local{position:relative;width:min(100%,300px);margin:22px auto 0}
+.nx-local canvas{display:block;width:100%;aspect-ratio:1;touch-action:pan-y}
+.nx-local-cap{margin:8px 0 0;text-align:center;font:500 12px/1.4 var(--body);color:var(--nx-mist)}
+.nx-local-cap i{display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--nx-gold);box-shadow:0 0 0 4px rgba(222,189,26,.22);margin-right:8px;vertical-align:1px}
+.nx-local-cap a{color:#fff!important;font-weight:600;white-space:nowrap}
+@media (min-width:1000px){
+  .pg-hero.nx-has-local .wrap{position:relative}
+  .pg-hero.nx-has-local .wrap>*:not(.nx-local):not(.ct-sky){max-width:calc(100% - 400px)}
+  .pg-hero.nx-has-local h1{max-width:min(22ch,calc(100% - 400px))}
+  .nx-local{position:absolute;right:max(16px,env(safe-area-inset-right,0px));top:clamp(20px,2.6vw,34px);width:360px;margin:0}
+  .pg-hero.nx-has-local .wrap{min-height:452px}
+  .pg-hero.nx-has-local .dm-doodle{display:none}
+}
+@media print{.nx-local{display:none}}
+
+/* night: the menu card stays cream paper, so it keeps its daytime inks */
+:root[data-theme="dark"] .h-menu-in{--navy:#1c2152;--ink:#0b0b0b;--muted:#5b5b5f;--gold:#debd1a;--accent-soft:#e7e9f3;--rule:#e1e1df;--rule-strong:#9b9b9f;--card:#fff;--panel:#f3f3f1;color:#0b0b0b;color-scheme:light}
+:root[data-theme="dark"] .h-menu-in .vinfo summary{color:#5b5b5f}
+:root[data-theme="dark"] .h-search div{background:rgba(8,10,27,.7);border:1px solid rgba(255,255,255,.28);box-shadow:0 10px 30px -12px rgba(0,0,0,.8)}
+:root[data-theme="dark"] .h-search input{color:#fff}
+:root[data-theme="dark"] .cs-strip{background:linear-gradient(90deg,#0d102b,#171b40);color:#e9ebf8}
+:root[data-theme="dark"] .ti-stats div{background:rgba(255,255,255,.08);color:#fff;border:1px solid rgba(255,255,255,.16)}
+:root[data-theme="dark"] .ti-stats div:nth-child(2){background:var(--nx-gold);color:#0b0b0b;border-color:var(--nx-gold)}
+:root[data-theme="dark"] .tl-btn{background:var(--nx-gold);color:#0b0b0b;border-color:var(--nx-gold)}
+
+/* ---------- v131: blocks arrive as the page scrolls (where the browser can tie motion to the scroll) ---------- */
+@media screen and (prefers-reduced-motion:no-preference){
+  @supports (animation-timeline:view()){
+    main .card,main .ccard,main .hf-card,main .hb-card,main .hq,main .cs-kpi,main figure:not(.ct-sky):not(.hf-viz),main .tablewrap,main .cs-table-wrap,main .hw-steps>*,main .hp-grid>*,main .ct-menu>article{
+      animation:nx-reveal linear both;animation-timeline:view();animation-range:entry 0% entry 60%}
+    .h-stats .wrap>div{animation:nx-reveal linear both;animation-timeline:view();animation-range:entry 0% entry 90%}
+    /* the masthead drifts a little slower than the page */
+    .pg-hero::before,main>section.hero::before,.navyband::before,.iv-hero::before{animation:nx-drift linear both;animation-timeline:scroll(root);animation-range:0 700px}
+  }
+}
+/* movement only: nothing is ever hidden, so a page saved or captured whole still shows everything */
+@keyframes nx-reveal{from{transform:translateY(38px) scale(.972)}to{transform:none}}
+@keyframes nx-drift{to{transform:translateY(70px)}}

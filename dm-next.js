@@ -11,6 +11,32 @@ var calm=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').match
 function $(s,c){return (c||doc).querySelector(s)}
 function $$(s,c){return Array.prototype.slice.call((c||doc).querySelectorAll(s))}
 
+
+/* ---------- 0. night and light (v131) ---------- */
+function themeSwitch(){
+  var wrap=$('header.top .wrap'); if(!wrap||$('.nx-theme'))return;
+  var b=doc.createElement('button'); b.type='button'; b.className='nx-theme';
+  b.innerHTML='<svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6"/></svg>'+
+    '<svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z"/></svg>';
+  function label(){var d=root.getAttribute('data-theme')!=='light'; b.setAttribute('aria-label',d?'Switch to the light version':'Switch to the night version'); b.title=b.getAttribute('aria-label'); b.setAttribute('aria-pressed',d?'false':'true')}
+  function set(t){root.setAttribute('data-theme',t); try{localStorage.setItem('dm-theme',t)}catch(e){} label(); window.dispatchEvent(new Event('dm-theme'))}
+  b.addEventListener('click',function(){
+    var t=root.getAttribute('data-theme')==='light'?'dark':'light';
+    if(doc.startViewTransition&&!calm)doc.startViewTransition(function(){set(t)}); else set(t);
+  });
+  label();
+  var search=$('.msearch',wrap); if(search&&search.parentNode===wrap)wrap.insertBefore(b,search.nextSibling); else wrap.appendChild(b);
+  /* phones have no room in the header: the same switch sits in the footer as words */
+  var fb=$('.footband');
+  if(fb){var f=doc.createElement('button'); f.type='button'; f.className='nx-theme-foot';
+    var words=function(){f.textContent=root.getAttribute('data-theme')==='light'?'Switch to the night version':'Switch to the light version'};
+    f.addEventListener('click',function(){b.click()}); window.addEventListener('dm-theme',words); words(); fb.appendChild(f)}
+  /* paper stays white: printing and Save as PDF use the light version, then the visitor's choice comes back */
+  var was=null;
+  window.addEventListener('beforeprint',function(){was=root.getAttribute('data-theme'); root.setAttribute('data-theme','light')});
+  window.addEventListener('afterprint',function(){if(was)root.setAttribute('data-theme',was); was=null});
+}
+
 /* ---------- 1. bars ---------- */
 var BARS='.hb-t>i,.bt>i,.hv-t>i,.t>i:not([class])';
 function bars(scope){
@@ -18,7 +44,7 @@ function bars(scope){
   var io=new IntersectionObserver(function(es){
     es.forEach(function(e){
       if(!e.isIntersecting)return;
-      var el=e.target; io.unobserve(el);
+      var tr=e.target, el=tr._nxBar; io.unobserve(tr); if(!el)return;
       el.classList.remove('nx-wait'); el.classList.add('nx-draw');
     });
   },{rootMargin:'0px 0px -6% 0px'});
@@ -31,7 +57,8 @@ function bars(scope){
     if(Math.abs(r.top-lastTop)>2){row=(r.top-lastTop<120&&lastTop>=0)?row+1:0;lastTop=r.top}
     el.style.setProperty('--nx-d',Math.min(row,8)*0.05+'s');
     if(r.top<vh*0.94){el.classList.add('nx-draw');return}             /* already on screen: draw now */
-    el.classList.add('nx-wait'); io.observe(el);
+    /* watch the track, not the bar: a bar squeezed to nothing has no area for the browser to see arriving */
+    el.classList.add('nx-wait'); var tr=el.parentNode; tr._nxBar=el; io.observe(tr);
   });
 }
 
@@ -77,14 +104,8 @@ function atlas(){
     tip.style.transform='translate('+Math.round(bx)+'px,'+Math.round(by)+'px)'; tip.style.opacity=String(a);
   }
   var A=null, ctx=cv.getContext('2d'), W=0, H=0, dpr=1, T=null, hot=-1, pulse=null, raf=0, seen=false, t0=0;
-  var glowG=sprite(222,189,26), glowB=sprite(170,179,238);
+  var glowG=glowSprite(222,189,26), glowB=glowSprite(170,179,238);
 
-  function sprite(r,g,b){
-    var c=doc.createElement('canvas'); c.width=c.height=64; var x=c.getContext('2d');
-    var gr=x.createRadialGradient(32,32,0,32,32,32);
-    gr.addColorStop(0,'rgba('+r+','+g+','+b+',.55)'); gr.addColorStop(.25,'rgba('+r+','+g+','+b+',.16)'); gr.addColorStop(1,'rgba('+r+','+g+','+b+',0)');
-    x.fillStyle=gr; x.fillRect(0,0,64,64); return c;
-  }
   function hash(i){var x=Math.sin(i*127.1+311.7)*43758.5453; return x-Math.floor(x)}
 
   /* where Britain sits: on wide screens between the words and the menu card, on phones behind the card */
@@ -227,7 +248,7 @@ function atlas(){
       },3400);
     }
   }
-  var s=doc.createElement('script'); s.src='/nx-atlas.js'; s.async=true; s.onload=start; doc.head.appendChild(s);
+  loadAtlas(start);
 
   /* the menu card leans a little towards the pointer */
   if(!calm&&window.matchMedia('(hover:hover)').matches){
@@ -240,12 +261,199 @@ function atlas(){
   }
 }
 
+/* ---------- the atlas data: loaded once, shared by the home hero and the local maps ---------- */
+function loadAtlas(cb){
+  if(window.DM_ATLAS&&window.DM_ATLAS.pts)return cb(window.DM_ATLAS);
+  if(loadAtlas.q){loadAtlas.q.push(cb);return}
+  loadAtlas.q=[cb];
+  var s=doc.createElement('script'); s.src='/nx-atlas.js'; s.async=true;
+  s.onload=function(){
+    var A=window.DM_ATLAS; if(!A||!A.v)return;
+    var f=A.f; A.pts=[];           /* the national drawing: venues inside its frame, placed on its grid */
+    A.v.forEach(function(p){var la=p[0]/1e4, lo=p[1]/1e4; if(lo>f[0]&&lo<f[4]&&la>f[5]&&la<f[1])A.pts.push([Math.round((lo-f[0])*f[2]/f[3]*1000),Math.round((f[1]-la)/f[3]*1000),p[2],p[3]])});
+    loadAtlas.q.forEach(function(c){try{c(A)}catch(e){}});
+  };
+  doc.head.appendChild(s);
+}
+function glowSprite(r,g,b){
+  var c=doc.createElement('canvas'); c.width=c.height=64; var x=c.getContext('2d');
+  var gr=x.createRadialGradient(32,32,0,32,32,32);
+  gr.addColorStop(0,'rgba('+r+','+g+','+b+',.55)'); gr.addColorStop(.25,'rgba('+r+','+g+','+b+',.16)'); gr.addColorStop(1,'rgba('+r+','+g+','+b+',0)');
+  x.fillStyle=gr; x.fillRect(0,0,64,64); return c;
+}
+
+/* ---------- 4. the local map: what is around a venue, and where a city's or neighbourhood's places are ---------- */
+function localAtlas(){
+  var hero=$('main>.pg-hero'), path=location.pathname.replace(/\.html$/,'');
+  var kind=/^\/venue\/[^/]+$/.test(path)?'venue':(/^\/(city|area)\/[^/]+$/.test(path)?'place':null);
+  if(!hero||!kind||!window.CanvasRenderingContext2D)return;
+  var wrap=$('.wrap',hero); if(!wrap||$('.has-ins',hero))return;
+  loadAtlas(function(A){
+    var byId={}; A.names.forEach(function(n,i){byId[n[2]]=i});
+    var nameOf={}; A.v.forEach(function(p,i){if(p[3]>=0)nameOf[p[3]]=i});
+    function vOf(slug){var k=byId[slug+'-x']; if(k==null)k=byId[slug]; return k==null?-1:nameOf[k]}
+    var KM=111.32, c0=null, rk=1, self=-1, linked=[], href={};
+    function km(a,b){var dy=(a[0]-b[0])/1e4*110.57, dx=(a[1]-b[1])/1e4*KM*Math.cos(b[0]/1e4*Math.PI/180); return Math.sqrt(dx*dx+dy*dy)}
+    var NICE=[0.25,0.5,1,2,3,5,10,20,30,50];
+    if(kind==='venue'){
+      var g=$('.gplace[data-la]',hero); self=vOf(path.split('/').pop());
+      if(g)c0=[Math.round(parseFloat(g.getAttribute('data-la'))*1e4),Math.round(parseFloat(g.getAttribute('data-lo'))*1e4)];
+      else if(self>=0)c0=[A.v[self][0],A.v[self][1]];
+      if(!c0||isNaN(c0[0]))return;
+      var ds=[]; A.v.forEach(function(p,i){if(p[2]&&i!==self){var d=km(p,c0); if(d<=50)ds.push(d)}}); ds.sort(function(a,b){return a-b});
+      if(ds.length<3)return;                       /* nothing else nearby to show */
+      var want=ds[Math.min(ds.length-1,11)]; rk=NICE[NICE.length-1];
+      for(var n=0;n<NICE.length;n++)if(NICE[n]>=want){rk=NICE[n];break}
+      if(rk<0.5)rk=0.5;
+    }else{
+      $$('main a[href^="/venue/"]').forEach(function(a){var sl=a.getAttribute('href').split('/').pop().split('#')[0].split('?')[0], i=vOf(sl); if(i>=0&&linked.indexOf(i)<0){linked.push(i);href[i]=a.getAttribute('href')}});
+      if(linked.length<3)return;
+      var las=linked.map(function(i){return A.v[i][0]}).sort(function(a,b){return a-b}), los=linked.map(function(i){return A.v[i][1]}).sort(function(a,b){return a-b});
+      c0=[las[las.length>>1],los[los.length>>1]];
+      var dd=linked.map(function(i){return km(A.v[i],c0)}).sort(function(a,b){return a-b}), w=dd[Math.min(dd.length-1,Math.floor(dd.length*0.85))]*1.12;
+      rk=NICE[NICE.length-1]; for(var m=0;m<NICE.length;m++)if(NICE[m]>=w){rk=NICE[m];break}
+      if(rk<0.5)rk=0.5;
+    }
+    /* the venues in view */
+    var cosl=Math.cos(c0[0]/1e4*Math.PI/180), IN=[];
+    A.v.forEach(function(p,i){
+      if(!p[2]&&i!==self)return;                  /* approximate pins sit on a town centre: left out of a close view */
+      var x=(p[1]-c0[1])/1e4*KM*cosl/rk, y=(c0[0]-p[0])/1e4*110.57/rk, r=Math.sqrt(x*x+y*y);
+      if(r<=1.0)IN.push({i:i,x:x,y:y,r:r,hi:linked.indexOf(i)>=0,self:i===self});
+    });
+    if(IN.length<3)return;
+    IN.sort(function(a,b){return a.r-b.r});
+    function dist(k){return k<1?(k*1000)+' m':k+' km'}
+    var box=doc.createElement('div'); box.className='nx-local';
+    box.innerHTML='<canvas aria-hidden="true"></canvas><p class="nx-local-cap"><i></i>'+(kind==='venue'?'Other places guests named nearby':'Where guests go here')+'. Rings at '+dist(rk/2)+' and '+dist(rk)+'. <a href="'+(kind==='venue'?'/map#venue-'+(self>=0?A.names[A.v[self][3]][2]:''):'/map')+'">Open the map</a></p>';
+    var sky=$('.ct-sky',wrap); if(sky)wrap.insertBefore(box,sky); else wrap.appendChild(box);
+    hero.classList.add('nx-has-local');
+    var tip=doc.createElement('div'); tip.className='nx-tip'; tip.setAttribute('aria-hidden','true'); tip.innerHTML='<b></b><span></span>'; box.appendChild(tip);
+    var cv=$('canvas',box), ctx=cv.getContext('2d'), S=0, dpr=1, R=0, hot=-1, t0=performance.now(), raf=0, seen=true;
+    var gG=glowSprite(237,202,69), gB=glowSprite(170,179,238);
+    function size(){var w=cv.clientWidth; S=w; dpr=Math.min(window.devicePixelRatio||1,2); cv.width=cv.height=Math.round(w*dpr); R=w/2-14}
+    function P(o){return [S/2+o.x*R,S/2+o.y*R]}
+    function draw(now){
+      raf=0; var k=calm?1:Math.min(1,(now-t0)/1500), c=S/2;
+      ctx.setTransform(dpr,0,0,dpr,0,0); ctx.clearRect(0,0,S,S);
+      /* the scope */
+      var bg=ctx.createRadialGradient(c,c,0,c,c,R); bg.addColorStop(0,'rgba(86,96,196,.34)'); bg.addColorStop(.7,'rgba(40,46,120,.2)'); bg.addColorStop(1,'rgba(13,16,48,.05)');
+      ctx.fillStyle=bg; ctx.beginPath(); ctx.arc(c,c,R,0,6.283); ctx.fill();
+      ctx.lineWidth=1; ctx.strokeStyle='rgba(201,205,230,.34)'; ctx.beginPath(); ctx.arc(c,c,R,0,6.283); ctx.stroke();
+      ctx.setLineDash([2,5]); ctx.strokeStyle='rgba(201,205,230,.3)'; ctx.beginPath(); ctx.arc(c,c,R/2,0,6.283); ctx.stroke(); ctx.setLineDash([]);
+      ctx.strokeStyle='rgba(201,205,230,.14)'; ctx.beginPath(); ctx.moveTo(c-R,c); ctx.lineTo(c+R,c); ctx.moveTo(c,c-R); ctx.lineTo(c,c+R); ctx.stroke();
+      ctx.font='700 9.5px "League Spartan","Arial Black",Arial,sans-serif'; ctx.fillStyle='rgba(201,205,230,.8)'; ctx.textBaseline='middle'; ctx.textAlign='center';
+      ctx.fillText('N',c,c-R+9); ctx.textAlign='left';
+      ctx.fillText(dist(rk/2).toUpperCase(),c+R/2*0.72+4,c-R/2*0.72-6); ctx.fillText(dist(rk).toUpperCase(),c+R*0.72+2,c-R*0.72-8);
+      /* the lights arrive from the centre outwards */
+      ctx.save(); ctx.beginPath(); ctx.arc(c,c,R,0,6.283); ctx.clip();
+      ctx.globalCompositeOperation='lighter';
+      IN.forEach(function(o){if(o.r>k*1.05)return; var q=P(o), big=o.hi||o.self, r=big?16:10; ctx.globalAlpha=big?0.75:0.42; ctx.drawImage(big?gG:(kind==='place'?gB:gG),q[0]-r,q[1]-r,r*2,r*2)});
+      ctx.globalAlpha=1; ctx.globalCompositeOperation='source-over';
+      IN.forEach(function(o){if(o.r>k*1.05)return; var q=P(o);
+        if(o.self)return;
+        ctx.fillStyle=(kind==='place'&&!o.hi)?'rgba(190,197,240,.8)':'rgba(244,214,74,.96)'; ctx.beginPath(); ctx.arc(q[0],q[1],o.hi?2.6:1.7,0,6.283); ctx.fill()});
+      ctx.restore();
+      /* this venue, at the centre */
+      if(kind==='venue'){
+        var ph=calm?0.4:((now-t0)%2600)/2600;
+        ctx.strokeStyle='rgba(244,214,74,'+(0.85*(1-ph))+')'; ctx.lineWidth=1.5; ctx.beginPath(); ctx.arc(c,c,6+ph*26,0,6.283); ctx.stroke();
+        ctx.fillStyle='#fff'; ctx.beginPath(); ctx.arc(c,c,4,0,6.283); ctx.fill(); ctx.strokeStyle='rgba(13,16,48,.9)'; ctx.lineWidth=1.5; ctx.stroke();
+      }else if(k>0.7){
+        /* a city's most-named places carry their names (the page lists them most-named first) */
+        ctx.font='600 11px "Public Sans",system-ui,sans-serif'; var placed=[], shown=0;
+        for(var a=0;a<linked.length&&shown<5;a++){
+          var o=null; for(var b=0;b<IN.length;b++)if(IN[b].i===linked[a]){o=IN[b];break}
+          if(!o||o.r>0.86)continue;
+          var q=P(o), nm=A.names[A.v[o.i][3]][0]; if(nm.length>22)nm=nm.slice(0,21)+'\u2026';
+          var tw=ctx.measureText(nm).width, tries=[[q[0]+8,q[1]],[q[0]-8-tw,q[1]],[q[0]-tw/2,q[1]-13],[q[0]-tw/2,q[1]+13]], hit=null;
+          for(var t=0;t<tries.length&&!hit;t++){var bx={l:tries[t][0]-3,r:tries[t][0]+tw+3,t:tries[t][1]-8,b:tries[t][1]+8}, ok=bx.l>4&&bx.r<S-4&&bx.t>4&&bx.b<S-4;
+            for(var j=0;ok&&j<placed.length;j++){var z=placed[j]; if(bx.l<z.r&&bx.r>z.l&&bx.t<z.b&&bx.b>z.t)ok=false}
+            if(ok)hit=[tries[t],bx]}
+          if(!hit)continue; placed.push(hit[1]); shown++;
+          ctx.globalAlpha=(k-0.7)/0.3; ctx.lineWidth=3; ctx.strokeStyle='rgba(13,16,48,.85)'; ctx.strokeText(nm,hit[0][0],hit[0][1]); ctx.fillStyle='#fff'; ctx.fillText(nm,hit[0][0],hit[0][1]); ctx.globalAlpha=1;
+        }
+      }
+      /* the place under the pointer */
+      if(hot>=0&&k>=1){var h=IN[hot], hq=P(h), hn=A.names[A.v[h.i][3]];
+        ctx.strokeStyle='rgba(255,255,255,.9)'; ctx.lineWidth=1.5; ctx.beginPath(); ctx.arc(hq[0],hq[1],7,0,6.283); ctx.stroke();
+        if(hn){tip.firstChild.textContent=hn[0]; tip.lastChild.textContent=h.self?'This venue':(hn[1]||''); var bw=tip.offsetWidth, bh=tip.offsetHeight, tx=hq[0]+12, ty=hq[1]-bh-8;
+          if(tx+bw>S+40)tx=hq[0]-bw-12; if(ty<-10)ty=hq[1]+12; tip.style.transform='translate('+Math.round(tx)+'px,'+Math.round(ty)+'px)'; tip.style.opacity='1'}
+      }else tip.style.opacity='0';
+      if(k<1||(kind==='venue'&&!calm&&seen&&!doc.hidden))raf=requestAnimationFrame(draw);
+    }
+    function tick(){if(!raf)raf=requestAnimationFrame(draw)}
+    size(); tick();
+    var rt=0; window.addEventListener('resize',function(){clearTimeout(rt);rt=setTimeout(function(){size();tick()},120)});
+    if('IntersectionObserver' in window)new IntersectionObserver(function(es){seen=es[0].isIntersecting; if(seen)tick()},{threshold:0.1}).observe(box);
+    function find(e){var r=cv.getBoundingClientRect(), x=e.clientX-r.left, y=e.clientY-r.top, best=-1, bd=400;
+      for(var j=0;j<IN.length;j++){if(A.v[IN[j].i][3]<0)continue; var q=P(IN[j]), d=(q[0]-x)*(q[0]-x)+(q[1]-y)*(q[1]-y); if(d<bd){bd=d;best=j}} return best}
+    cv.addEventListener('pointermove',function(e){var b=find(e); if(b!==hot){hot=b;tick()} cv.style.cursor=(hot>=0&&!IN[hot].self)?'pointer':''});
+    cv.addEventListener('pointerleave',function(){if(hot>=0){hot=-1;tick()}});
+    cv.addEventListener('click',function(e){var b=find(e); if(b<0||IN[b].self)return; var o=IN[b], nm=A.names[A.v[o.i][3]];
+      var a=doc.querySelector('main a[href^="/venue/'+nm[2].replace(/-x$/,'')+'"]'); location.href=href[o.i]||(a&&a.getAttribute('href'))||('/map#venue-'+nm[2])});
+  });
+}
+
+/* ---------- 5. cards catch the light of the pointer (night theme) ---------- */
+function spotlight(){
+  if(!window.matchMedia('(hover:hover)').matches)return;
+  var SPOT='.card,.ccard,.hf-card,.hb-card,.dmx-strip li,.tablewrap,.hp-food', cur=null;
+  doc.addEventListener('pointermove',function(e){
+    var el=e.target.closest?e.target.closest(SPOT):null;
+    if(cur&&cur!==el){cur.style.removeProperty('--mx');cur.style.removeProperty('--my')}
+    cur=el; if(!el)return;
+    var r=el.getBoundingClientRect(); el.style.setProperty('--mx',(e.clientX-r.left)+'px'); el.style.setProperty('--my',(e.clientY-r.top)+'px');
+  },{passive:true});
+}
+
+/* ---------- 6. lines draw themselves: chart lines, the city sketches and the small drawings ---------- */
+function lines(scope){
+  if(calm||!('IntersectionObserver' in window)||!Element.prototype.animate)return;
+  if(!lines.io){
+    lines.pending=[];
+    lines.io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){lines.io.unobserve(e.target);run(e.target)}})},{rootMargin:'0px 0px -8% 0px'});
+    window.addEventListener('beforeprint',function(){lines.pending.forEach(clear);lines.pending=[]});
+  }
+  function clear(p){p.style.removeProperty('stroke-dasharray');p.style.removeProperty('stroke-dashoffset')}
+  function parts(svg){
+    return $$('path,polyline,line',svg).filter(function(p){
+      if(p.closest('defs,marker,clipPath,pattern')||p.hasAttribute('pathLength')||p.getAttribute('stroke-dasharray'))return false;
+      var cs=getComputedStyle(p); if(cs.stroke==='none'||(cs.fill!=='none'&&cs.fill!=='rgba(0, 0, 0, 0)')||cs.strokeDasharray!=='none'||cs.display==='none')return false;
+      return true;
+    });
+  }
+  function run(svg){
+    var ps=svg._nx||[], n=ps.length;
+    ps.forEach(function(o,i){
+      var a=o.p.animate([{strokeDashoffset:o.len},{strokeDashoffset:0}],{duration:Math.min(1900,700+o.len*1.1),delay:Math.min(i,24)*(n>12?28:90),easing:'cubic-bezier(.3,.6,.2,1)',fill:'backwards'});
+      o.p.style.strokeDashoffset='0';
+      a.onfinish=a.oncancel=function(){clear(o.p)};
+    });
+    setTimeout(function(){ps.forEach(function(o){clear(o.p)})},5200);
+    svg._nx=null;
+  }
+  var vh=window.innerHeight;
+  $$('svg',scope||$('main')||doc).forEach(function(svg){
+    if(svg._nxSeen||svg.closest('.dmi-badge,.pgate,button,a.btn,.mnav'))return; svg._nxSeen=1;
+    if(svg.classList.contains('dmi'))return;
+    var r=svg.getBoundingClientRect(); if(r.width<90||r.height<24)return;
+    var ps=parts(svg).slice(0,90), list=[];
+    ps.forEach(function(p){var len=0; try{len=p.getTotalLength()}catch(e){} if(len<30)return; list.push({p:p,len:len})});
+    if(!list.length)return;
+    list.forEach(function(o){o.p.style.strokeDasharray=o.len+' '+o.len; o.p.style.strokeDashoffset=String(o.len); lines.pending.push(o.p)});
+    svg._nx=list;
+    if(r.top<vh*0.92&&r.bottom>0)run(svg); else lines.io.observe(svg);
+  });
+}
+
 function go(){
-  dishLinks(); bars(); speculate(); atlas();
+  themeSwitch(); dishLinks(); bars(); speculate(); atlas(); localAtlas(); spotlight();
+  setTimeout(function(){lines()},60);
   /* charts and lists drawn after load (rankings, the generator, partner pages) get the same treatment */
   if(!calm&&'MutationObserver' in window){
     var main=$('main'), t=0;
-    if(main)new MutationObserver(function(){clearTimeout(t);t=setTimeout(function(){bars()},180)}).observe(main,{childList:true,subtree:true});
+    if(main)new MutationObserver(function(){clearTimeout(t);t=setTimeout(function(){bars();lines()},180)}).observe(main,{childList:true,subtree:true});
   }
 }
 if(doc.readyState==='loading')doc.addEventListener('DOMContentLoaded',go); else go();

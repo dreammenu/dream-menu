@@ -392,8 +392,11 @@ APP_TAGS = ('<link rel="manifest" href="/manifest.webmanifest"><meta name="mobil
 VIS_TAGS = '<link rel="stylesheet" href="/dm-visual.css"><script src="/dm-visual.js" defer></script>'
 # the experience layer (18 Dec 2026): page transitions, navy mastheads, bars that draw, the home atlas. Loaded last.
 # Bump NEXT_V when dm-next.css or dm-next.js changes, so returning visitors get the new files together.
-NEXT_V = '20261218a'
-NEXT_TAGS = f'<link rel="stylesheet" href="/dm-next.css?v={NEXT_V}"><script src="/dm-next.js?v={NEXT_V}" defer></script>'
+NEXT_V = '20261218b'
+# v131: the night theme is shown first; a visitor's own choice (the header switch) is kept in their browser as dm-theme.
+# The small script runs before the page is drawn, so nobody sees a flash of the other theme.
+THEME_TAG = '<script>(function(){var t="dark";try{t=localStorage.getItem("dm-theme")||"dark"}catch(e){}document.documentElement.setAttribute("data-theme",t==="light"?"light":"dark")})()</script>'
+NEXT_TAGS = THEME_TAG + f'<link rel="stylesheet" href="/dm-next.css?v={NEXT_V}"><script src="/dm-next.js?v={NEXT_V}" defer></script>'
 HEAD_TAGS = '<script>document.documentElement.classList.add("js")</script><script src="/nav-data.js" defer></script><script src="/nav.js" defer></script><script src="/dm-fresh.js" defer></script>'
 
 def check_coverage():
@@ -479,7 +482,7 @@ def main():
             s = s.replace('</head>', APP_TAGS + '\n</head>', 1)
         if 'dm-visual.js' not in s:   # icons and count-up figures across the site (28 Nov 2026)
             s = s.replace('</head>', VIS_TAGS + '\n</head>', 1)
-        s = re.sub(r'<link rel="stylesheet" href="/dm-next\.css[^>]*><script src="/dm-next\.js[^>]*></script>\n?', '', s)
+        s = re.sub(r'(?:<script>\(function\(\)\{var t="dark".*?</script>)?<link rel="stylesheet" href="/dm-next\.css[^>]*><script src="/dm-next\.js[^>]*></script>\n?', '', s)
         s = s.replace('</head>', NEXT_TAGS + '\n</head>', 1)   # always last in <head>, so it has the final say
         if '/_vercel/insights/script.js' not in s:   # Vercel Web Analytics (cookie-free); switch it on in the Vercel dashboard
             s = s.replace('</head>', '<script defer src="/_vercel/insights/script.js"></script>\n</head>', 1)

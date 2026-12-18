@@ -85,6 +85,13 @@ Fixed in the same release:
 - Signed-out city pages hid the city's line sketch as if it were a chart, and showed an oversized padlock in its place. `build_gate.py` now leaves `figure.ct-sky` alone: it is a drawing, with no figures.
 - Signed-out `/rankings` raised a script error because the ranking data is not sent; the script now stops quietly.
 
+## Added 18 December 2026, later: the night theme, local maps and motion (v131)
+
+- **Night theme, shown first.** A small script stamped in `<head>` by `tools/build_nav.py` (`THEME_TAG`) sets `data-theme="dark"` unless the visitor has chosen light; their choice is kept in their browser as `dm-theme`. The header carries the switch (sun or moon); on phones it sits in the footer as words. The night palette is the `:root[data-theme="dark"]` block in `dm-next.css`, which also restyles the blocks that were black on white (table headers, fact tiles, buttons, cards, form fields). Printing and Save as PDF switch to the light version and back.
+- **Local maps.** Venue pages show the other places guests named nearby, with the venue at the centre; city and neighbourhood pages show where their places are, with the most-named ones labelled. Hover names a place, a click opens its page or the map. `nx-atlas.js` now holds every named venue worldwide (`tools/build_next.py`). Only venues with an exact address are drawn in these close views, and no counts are shown.
+- **Motion.** Chart lines, the city sketches and the small drawings draw themselves as they come into view; blocks rise into place as the page scrolls (movement only, nothing is hidden, so a page captured whole is complete); cards catch the light of the pointer at night; mastheads drift slightly slower than the page. All of it is off for reduced-motion visitors.
+- **Fixed:** bars below the first screen did not draw in v130 (the page watched a bar squeezed to zero width, which the browser never reports as arriving). It now watches the bar's track. This fix went live on its own on 18 December (commit 024f17b).
+
 ## Added 11 November 2026: shares, not volumes
 
 Markets have very different numbers of answers (Glasgow holds most venue mentions), so comparisons between places are shown as percentages, not counts: the home market tabs (dish chips "vs x%" and "Most-named venues" as a share of that market's mentions), the /analysis city chart (cells show the share of the market's mentions, coloured against the share everywhere), dish pages ("By market": share here vs all markets) and the press kit facts. Raw counts stay in tooltips and CSV downloads. Keep new comparisons in the same form.
