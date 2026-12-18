@@ -18,7 +18,7 @@ function bars(scope){
   var io=new IntersectionObserver(function(es){
     es.forEach(function(e){
       if(!e.isIntersecting)return;
-      var el=e.target; io.unobserve(el);
+      var tr=e.target, el=tr._nxBar; io.unobserve(tr); if(!el)return;
       el.classList.remove('nx-wait'); el.classList.add('nx-draw');
     });
   },{rootMargin:'0px 0px -6% 0px'});
@@ -31,7 +31,8 @@ function bars(scope){
     if(Math.abs(r.top-lastTop)>2){row=(r.top-lastTop<120&&lastTop>=0)?row+1:0;lastTop=r.top}
     el.style.setProperty('--nx-d',Math.min(row,8)*0.05+'s');
     if(r.top<vh*0.94){el.classList.add('nx-draw');return}             /* already on screen: draw now */
-    el.classList.add('nx-wait'); io.observe(el);
+    /* watch the track, not the bar: a bar squeezed to nothing has no area for the browser to see arriving */
+    el.classList.add('nx-wait'); var tr=el.parentNode; tr._nxBar=el; io.observe(tr);
   });
 }
 
