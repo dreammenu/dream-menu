@@ -89,15 +89,15 @@
      2.0
     ],
     [
+     "cheese",
+     2.0
+    ],
+    [
      "cured pork",
      2.0
     ],
     [
      "potato",
-     2.0
-    ],
-    [
-     "cheese",
      2.0
     ],
     [
@@ -543,11 +543,11 @@
      7.9
     ],
     [
-     "berries",
+     "root veg",
      2.1
     ],
     [
-     "root veg",
+     "berries",
      2.1
     ],
     [
@@ -971,7 +971,7 @@
      6.4
     ],
     [
-     "milk",
+     "pasta",
      6.4
     ]
    ],
@@ -989,11 +989,11 @@
      1.9
     ],
     [
-     "rice",
+     "cabbage",
      1.3
     ],
     [
-     "cabbage",
+     "rice",
      1.3
     ]
    ],
@@ -1349,11 +1349,11 @@
      14.6
     ],
     [
-     "sponge fingers",
+     "mascarpone",
      14.6
     ],
     [
-     "mascarpone",
+     "sponge fingers",
      14.6
     ],
     [
