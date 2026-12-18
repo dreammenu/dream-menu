@@ -697,11 +697,12 @@ function heat(){
 }
 
 /* ---------- 10. straight to the right part of a page (v133) ---------- */
-/* Every long page gets a "Jump to" control built from its own headings: a pill and a sheet on phones and narrow
-   windows, a rail of dots down the right edge on wide screens. It names where you are and takes you anywhere on the
-   page in one tap, so nobody has to scroll to find a section. */
+/* The site's own "On this page" strip (nav.js) lists the main sections across the top. Its label becomes a button
+   that opens the full list of the page: every section and chart, numbered, searchable past eight, with where you
+   are marked. One control, in one place: v133 first shipped a floating pill and a rail of dots as well, which
+   doubled the strip and sat on top of content, so both were removed the same evening. */
 function jump(){
-  var main=$('main'); if(!main||$('.nx-jump'))return;
+  var main=$('main'), strip=$('nav.jump.onpage'); if(!main||!strip||$('.nx-idx'))return;
   var items=[], used={};
   function add(h,target,lvl){
     if(!h||!target||target.offsetParent===null)return;
@@ -727,29 +728,33 @@ function jump(){
   root.style.setProperty('--nx-top',off+'px');
   function goTo(i){var it=items[i]; if(!it)return; var p=it.el.closest('.nx-pre'); if(p)rshow(p); it.el.scrollIntoView({behavior:calm?'auto':'smooth',block:'start'}); try{history.replaceState(null,'','#'+it.el.id)}catch(e){}}
   /* where am I */
-  var cur=-1, pillC=null, railA=[], sheetB=[];
-  function mark(i){ if(i===cur)return; cur=i;
-    if(pillC)pillC.textContent=i<0?'On this page':items[i].t;
-    railA.forEach(function(a,j){a.classList.toggle('on',j===i)}); sheetB.forEach(function(b,j){if(j===i)b.setAttribute('aria-current','true');else b.removeAttribute('aria-current')}) }
+  var cur=-1, sheetB=[];
+  function mark(i){ if(i===cur)return; cur=i; sheetB.forEach(function(b,j){if(j===i)b.setAttribute('aria-current','true');else b.removeAttribute('aria-current')}) }
   var tick=0;
   function spy(){ if(tick)return; tick=requestAnimationFrame(function(){tick=0;
     var y=off+window.innerHeight*0.25, best=-1;
-    for(var i=0;i<items.length;i++){var r=items[i].el.getBoundingClientRect(); if(r.top<=y&&r.height>0)best=i}
-    mark(best);
-    pill.classList.toggle('show',window.scrollY>window.innerHeight*0.5) }) }
-  /* the pill and its sheet */
-  var pill=doc.createElement('button'); pill.type='button'; pill.className='nx-jump'; pill.setAttribute('aria-haspopup','dialog'); pill.setAttribute('aria-expanded','false');
-  pill.innerHTML='<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M4 6h16M4 12h10M4 18h13"/></svg><span><small>Jump to</small><b></b></span>';
-  pillC=$('b',pill); pillC.textContent='On this page';
+    var bt=-1e9;
+    for(var i=0;i<items.length;i++){var r=items[i].el.getBoundingClientRect(); if(r.top<=y&&r.height>0&&r.top>bt+4){best=i;bt=r.top}}       /* cards side by side: the first one counts */
+    mark(best) }) }
+  /* the button lives in the "On this page" strip the site already has; it opens the full list */
+  var pill=doc.createElement('button'); pill.type='button'; pill.className='nx-idx'; pill.setAttribute('aria-haspopup','dialog'); pill.setAttribute('aria-expanded','false');
+  pill.innerHTML='<svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M4 6h16M4 12h10M4 18h13"/></svg><span>On this page</span><i aria-hidden="true">'+items.length+'</i>';
+  var sbg=getComputedStyle(strip).backgroundColor; if(sbg&&sbg!=='rgba(0, 0, 0, 0)'&&sbg!=='transparent')pill.style.setProperty('--nx-strip',sbg);
+  var lab=$('.onpage-l',strip); if(lab){lab.parentNode.replaceChild(pill,lab)} else {var w=$('.wrap',strip)||strip; w.insertBefore(pill,w.firstChild)}
   var sheet=doc.createElement('div'); sheet.className='nx-sheet'; sheet.hidden=true; sheet.setAttribute('role','dialog'); sheet.setAttribute('aria-modal','true'); sheet.setAttribute('aria-label','Jump to a part of this page');
   sheet.innerHTML='<div class="nx-sheet-in"><div class="nx-sheet-h"><strong>On this page</strong><button type="button" class="nx-sheet-x" aria-label="Close">Close</button></div>'+
     (items.length>8?'<input class="nx-sheet-f" type="search" placeholder="Find a section" aria-label="Find a section" autocomplete="off">':'')+
     '<ol class="nx-sheet-l">'+items.map(function(it,i){return '<li class="l'+it.l+'"><button type="button" data-i="'+i+'"><i aria-hidden="true">'+(i+1)+'</i><span>'+it.t.replace(/&/g,'&amp;').replace(/</g,'&lt;')+'</span></button></li>'}).join('')+'</ol>'+
     '<p class="nx-sheet-n"><a href="#top-of-page" data-top>Back to the top</a></p></div>';
-  doc.body.appendChild(pill); doc.body.appendChild(sheet);
+  doc.body.appendChild(sheet);
   sheetB=$$('.nx-sheet-l button',sheet);
-  function open(){sheet.hidden=false; pill.setAttribute('aria-expanded','true'); root.classList.add('nx-sheet-open'); requestAnimationFrame(function(){sheet.classList.add('in'); var c=sheetB[Math.max(0,cur)]; if(c){c.scrollIntoView({block:'center'}); if(!PHONE.matches)c.focus()}})}
-  function close(back){sheet.classList.remove('in'); pill.setAttribute('aria-expanded','false'); root.classList.remove('nx-sheet-open'); setTimeout(function(){sheet.hidden=true},calm?0:260); if(back)pill.focus()}
+  var box=$('.nx-sheet-in',sheet);
+  function open(){
+    if(!PHONE.matches){var r=pill.getBoundingClientRect(); box.style.left=Math.max(12,Math.min(r.left,window.innerWidth-452))+'px'; box.style.top=(r.bottom+10)+'px'; box.style.maxHeight=Math.max(240,window.innerHeight-r.bottom-34)+'px'}
+    else{box.style.left='';box.style.top='';box.style.maxHeight=''}
+    sheet.hidden=false; pill.setAttribute('aria-expanded','true'); spy();
+    requestAnimationFrame(function(){sheet.classList.add('in'); var c=sheetB[Math.max(0,cur)]; if(c){c.scrollIntoView({block:'center'}); if(!PHONE.matches)c.focus()}})}
+  function close(back){sheet.classList.remove('in'); pill.setAttribute('aria-expanded','false'); setTimeout(function(){sheet.hidden=true},calm?0:260); if(back)pill.focus()}
   pill.addEventListener('click',function(){sheet.hidden?open():close(true)});
   sheet.addEventListener('click',function(e){
     var b=e.target.closest('button[data-i]');
@@ -760,17 +765,7 @@ function jump(){
   doc.addEventListener('keydown',function(e){if(e.key==='Escape'&&!sheet.hidden)close(true)});
   var f=$('.nx-sheet-f',sheet);
   if(f)f.addEventListener('input',function(){var q=f.value.trim().toLowerCase(); sheetB.forEach(function(b,i){b.parentNode.hidden=!!q&&items[i].t.toLowerCase().indexOf(q)<0})});
-  /* the rail (wide screens): one dot per main section, its name on hover or focus */
-  var mainItems=items.map(function(it,i){return {it:it,i:i}}).filter(function(x){return x.it.l===1});
-  if(mainItems.length>=3&&mainItems.length<=14){
-    var rail=doc.createElement('nav'); rail.className='nx-rail'; rail.setAttribute('aria-label','On this page');
-    rail.innerHTML=mainItems.map(function(x){return '<a href="#'+x.it.el.id+'" data-i="'+x.i+'"><span>'+x.it.t.replace(/&/g,'&amp;').replace(/</g,'&lt;')+'</span></a>'}).join('');
-    doc.body.appendChild(rail); root.classList.add('nx-has-rail');
-    railA=[]; $$('a',rail).forEach(function(a){railA[+a.getAttribute('data-i')]=a; a.addEventListener('click',function(e){e.preventDefault(); goTo(+a.getAttribute('data-i'))})});
-    /* a sub-section lights its parent's dot */
-    var parent=-1; items.forEach(function(it,i){if(it.l===1)parent=i; else if(parent>=0&&!railA[i])railA[i]=railA[parent]});
-  }
-  window.addEventListener('scroll',spy,{passive:true}); window.addEventListener('resize',spy); spy();
+  window.addEventListener('scroll',spy,{passive:true}); spy();
 }
 /* long lists of links show their first rows; the rest opens in place, and a long list can be searched */
 function tame(){

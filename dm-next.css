@@ -553,15 +553,12 @@ details.nx-more[open]>p{animation:nx-tab .4s var(--nx-ease) both}
 
 /* ================= v133b: straight to the right part of a page ================= */
 [data-nx-j]{scroll-margin-top:var(--nx-top,96px)}
-.nx-jump{all:unset;box-sizing:border-box;position:fixed;left:14px;bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:1300;display:flex;align-items:center;gap:10px;max-width:min(72vw,340px);min-height:48px;padding:6px 16px 6px 12px;border-radius:999px;cursor:pointer;
-  background:var(--nx-gold);color:#0b0b0b;box-shadow:0 10px 30px -8px rgba(0,0,0,.55),0 0 0 1px rgba(0,0,0,.12);transform:translateY(140%);opacity:0;transition:transform .45s var(--nx-ease),opacity .3s;-webkit-tap-highlight-color:transparent}
-.nx-jump.show,.nx-sheet-open .nx-jump{transform:none;opacity:1}
-.nx-jump:focus-visible{outline:3px solid #fff;outline-offset:2px}
-.nx-jump svg{flex:0 0 auto}
-.nx-jump span{display:flex;flex-direction:column;min-width:0;line-height:1.15}
-.nx-jump small{font:700 10px/1.1 var(--body,system-ui);letter-spacing:.09em;text-transform:uppercase;opacity:.7}
-.nx-jump b{font:800 13.5px/1.2 var(--body,system-ui);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.is-app .nx-jump{bottom:calc(80px + env(safe-area-inset-bottom,0px))}
+.nx-idx{all:unset;box-sizing:border-box;position:sticky;left:0;z-index:2;flex:0 0 auto;display:inline-flex;align-items:center;gap:7px;min-height:32px;margin-right:6px;padding:0 10px 0 9px;border-radius:999px;cursor:pointer;
+  background:var(--nx-gold);color:#0b0b0b;font:800 11px/1 var(--display,var(--body,system-ui));letter-spacing:.1em;text-transform:uppercase;white-space:nowrap;box-shadow:0 0 0 5px var(--nx-strip,var(--paper,#0d1030));-webkit-tap-highlight-color:transparent}
+.nx-idx::before{content:"";position:absolute;right:100%;top:-10px;bottom:-10px;width:120px;background:var(--nx-strip,var(--paper,#0d1030))}
+.nx-idx i{font:800 11px/1 var(--body,system-ui);font-style:normal;letter-spacing:0;min-width:18px;height:18px;padding:0 5px;border-radius:99px;display:grid;place-items:center;background:rgba(0,0,0,.16)}
+.nx-idx:focus-visible{outline:2px solid #fff;outline-offset:2px}
+@media (max-width:420px){.nx-idx span{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}.nx-idx{padding:0 8px}}
 .nx-sheet{position:fixed;inset:0;z-index:1600;display:flex;align-items:flex-end;justify-content:flex-start;background:rgba(6,8,24,0);transition:background .26s}
 .nx-sheet[hidden]{display:none}
 .nx-sheet.in{background:rgba(6,8,24,.62)}
@@ -569,7 +566,6 @@ details.nx-more[open]>p{animation:nx-tab .4s var(--nx-ease) both}
   padding:14px 14px calc(14px + env(safe-area-inset-bottom,0px));transform:translateY(102%);transition:transform .34s var(--nx-ease)}
 .nx-sheet.in .nx-sheet-in{transform:none}
 :root[data-theme="light"] .nx-sheet-in{background:#fff;color:#0b0b0b;border-color:rgba(0,0,0,.14)}
-@media (min-width:761px){.nx-sheet{align-items:flex-end;padding:0 0 76px 14px}.nx-sheet-in{border-radius:20px;border-bottom:1px solid rgba(255,255,255,.14);max-height:min(70vh,620px)}}
 .nx-sheet-h{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:2px 6px 10px}
 .nx-sheet-h strong{font:800 12px/1 var(--body,system-ui);letter-spacing:.1em;text-transform:uppercase;opacity:.75}
 .nx-sheet-x{all:unset;cursor:pointer;min-height:40px;padding:0 12px;border-radius:999px;font:700 13px/40px var(--body,system-ui);border:1px solid currentColor;opacity:.8}
@@ -587,24 +583,23 @@ details.nx-more[open]>p{animation:nx-tab .4s var(--nx-ease) both}
 .nx-sheet-l button[aria-current="true"] i{background:var(--nx-gold);color:#0b0b0b}
 .nx-sheet-n{margin:8px 6px 0;font:600 13px/1.4 var(--body,system-ui)}
 .nx-sheet-n a{color:inherit}
-/* wide screens: the rail of dots replaces the pill */
-.nx-rail{display:none}
-@media (min-width:1340px){
-  .nx-has-rail .nx-jump{display:none}
-  .nx-rail{position:fixed;right:14px;top:50%;transform:translateY(-50%);z-index:900;display:flex;flex-direction:column;gap:2px;align-items:flex-end}
-  .nx-rail a{position:relative;display:flex;align-items:center;justify-content:flex-end;height:22px;min-width:22px;text-decoration:none;color:inherit}
-  .nx-rail a::after{content:"";width:8px;height:8px;margin-right:7px;border-radius:99px;background:currentColor;opacity:.35;transition:height .35s var(--nx-ease),opacity .3s,background .3s}
-  .nx-rail a.on::after{height:22px;opacity:1;background:var(--nx-gold)}
-  .nx-rail a span{position:absolute;right:26px;top:50%;transform:translate(8px,-50%);white-space:nowrap;padding:6px 12px;border-radius:999px;background:#12163c;color:#fff;border:1px solid rgba(255,255,255,.16);font:600 12.5px/1 var(--body,system-ui);opacity:0;pointer-events:none;transition:opacity .2s,transform .3s var(--nx-ease)}
-  .nx-rail:hover a span,.nx-rail a:focus-visible span{opacity:1;transform:translate(0,-50%)}
-  .nx-rail:hover a:not(:hover):not(.on) span{opacity:.72}
-  .nx-rail a:focus-visible{outline:2px solid var(--nx-gold);outline-offset:2px;border-radius:99px}
+/* wider screens: the list drops down from the button instead of rising from the bottom */
+@media (min-width:761px){
+  .nx-sheet{display:block;padding:0;background:rgba(6,8,24,0)}
+  .nx-sheet.in{background:rgba(6,8,24,.38)}
+  .nx-sheet-in{position:absolute;width:440px;border-radius:18px;border:1px solid rgba(255,255,255,.16);padding:14px;transform:translateY(-10px);opacity:0;transition:transform .28s var(--nx-ease),opacity .2s}
+  .nx-sheet.in .nx-sheet-in{transform:none;opacity:1}
 }
-@media print{.nx-jump,.nx-sheet,.nx-rail,.nx-cut-bar{display:none!important}}
-@media (prefers-reduced-motion:reduce){.nx-jump,.nx-sheet,.nx-sheet-in{transition:none}}
+@media print{.nx-sheet,.nx-cut-bar{display:none!important}}
+@media (prefers-reduced-motion:reduce){.nx-sheet,.nx-sheet-in{transition:none}}
 /* long lists: the first rows, then the rest on request */
 .nx-cut:not(.nx-finding)>li.nx-over{display:none!important}
 .nx-finding>li.nx-miss{display:none!important}
 .nx-cut-bar{display:flex;flex-wrap:wrap;align-items:center;gap:10px 16px;margin:10px 0 4px}
 .nx-cut-bar .nx-find{flex:1 1 220px;max-width:340px;margin:0}
 @media print{.nx-cut>li.nx-over{display:list-item!important}}
+
+/* v133c: the ticks beside index and list links were navy on the night background (invisible since v131) */
+:root[data-theme="dark"] ul.dmx-ticks>li::before{background:rgba(222,189,26,.16) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23debd1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 12.5 4 4L18 8.5'/%3E%3C/svg%3E") center/12px no-repeat}
+:root[data-theme="light"] .ivb-tile b{color:#1c2152}
+:root[data-theme="light"] .nx-points>li::before{color:#1c2152}
