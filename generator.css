@@ -131,3 +131,4 @@
 .gn-ptrack i{position:absolute;top:0;bottom:0;border-radius:7px;background:var(--c1,#6b6bf0)}
 .gn-ptrack em{position:absolute;top:-3px;width:20px;height:20px;margin-left:-10px;border-radius:50%;background:var(--ink);border:3px solid var(--bg,#0b0b1e);box-sizing:border-box}
 .gn-mfoot{font-size:12.5px;line-height:1.45;color:var(--muted);margin:14px 0 0}.gn-mfoot a{font-weight:700}
+.gn-made>.dm-div{display:none}
