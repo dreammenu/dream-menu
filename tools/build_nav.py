@@ -46,7 +46,7 @@ INTERESTS = [  # key, label, one line, item ids best first. Drives the "I'm inte
 ITAGS = {
  'h6': 'food drinks menu places sales',
  'h1': 'food drinks sales costs menu places', 'f35': 'food drinks sales costs menu places', 'h2': 'places food drinks', 'h3': 'food drinks', 'h4': 'places', 'h5': 'places food', 'x1': 'about',
- 'f1': 'food drinks', 'f16': 'food drinks sales costs menu places', 'f34': 'food menu sales costs', 'f36': 'food menu sales costs', 'f17': 'places food', 'f33': 'food menu sales costs places', 'f18': 'places', 'f21': 'food drinks menu',
+ 'f1': 'food drinks', 'f16': 'food drinks sales costs menu places', 'f34': 'food menu sales costs', 'f36': 'food menu sales costs', 'f37': 'food menu sales costs', 'f17': 'places food', 'f33': 'food menu sales costs places', 'f18': 'places', 'f21': 'food drinks menu',
  'f22': 'food drinks', 'f24': 'food menu sales', 'f25': 'drinks', 'f26': 'sales costs menu', 'f27': 'menu food costs',
  'f28': 'sales menu drinks food', 'f29': 'costs sales', 'f2': 'food menu', 'f4': 'drinks food', 'f5': 'food menu',
  'f6': 'places', 'f20': 'food drinks', 'f19': 'food drinks menu', 'f30': 'places', 'f7': 'places sales',
@@ -74,7 +74,7 @@ KEYWORDS = {
  'f1': 'dishes trends starters mains desserts drinks sides course', 'f4': 'irn-bru coke coffee tea pineapple pizza water', 'f5': 'comfort food matcha dubai chocolate tired',
  'f20': 'quarterly edition newsletter email state of the menu headlines', 'f19': 'dish trends tiramisu scallops steak negroni margarita dessert starter page',
  'f35': 'insight tool recommendations advice for my role ingredient area trend operator supplier creator investor generator',
- 'f16': 'analysis index city glasgow edinburgh critics michelin awards concentration data', 'f34': 'menus audit supply gaps opportunities expected crowded prices price', 'f36': 'prices price pricing cost band median range edinburgh glasgow price check ladder', 'f23': 'partner intelligence dashboard momentum matrix opportunity score confidence segments forecast projection operator pulse', 'f22': 'benchmark compare yougov poll market data sources challenge',
+ 'f16': 'analysis index city glasgow edinburgh critics michelin awards concentration data', 'f34': 'menus audit supply gaps opportunities expected crowded prices price', 'f36': 'prices price pricing cost band median range edinburgh glasgow price check ladder', 'f37': 'ingredients ingredient butter fryer frying allergens ranges wholesale kitchen method recipe stock', 'f23': 'partner intelligence dashboard momentum matrix opportunity score confidence segments forecast projection operator pulse', 'f22': 'benchmark compare yougov poll market data sources challenge',
  'f6': 'map restaurants bars cafes venues near me city country', 'f7': 'best restaurants top venues most named', 'f30': 'city guide glasgow edinburgh london best restaurants where to eat', 'f8': 'michelin stars 50 best bib gourmand guides',
  'f9': 'fringe cocktail sandwich edinburgh festival', 'f11': 'cocktails drinks bar bartender', 'f15': 'interview submit share my menu',
  'r2': 'headline summary key findings opportunities risks', 'r4': 'survey operators costs confidence trading energy labour', 'r8': 'finnieston southside shawlands barras west end rents sites location',
@@ -111,14 +111,14 @@ GROUPS = [  # key, label, landing page, one-line summary. Two pillars first (2 D
 # pages all list the same pages, with the same names, in the same order. Five sections.
 # Four sections (24 Nov 2026): no separate partner menu. The briefing sits with the findings, working with us and
 # the press kit with About; the rep sheet (venues to call) is reached from the briefing.
-SEC = {'analysis': ['h1', 'f32', 'f35', 'f24', 'f34', 'f36', 'f21', 'f17', 'f33', 'f22', 'h6', 'f19'],
+SEC = {'analysis': ['h1', 'f32', 'f35', 'f24', 'f34', 'f36', 'f37', 'f21', 'f17', 'f33', 'f22', 'h6', 'f19'],
        'reports': ['f20', 'b9', 'r1', 'b2', 'b7', 'b8'],
        'trends': ['h2', 'f6', 'f30', 'f7', 'h3', 'f31', 'f9', 'f13', 'f15'],
        'venues': ['o30', 'o1', 'o8'],
        'about': ['a0', 'a1', 'a4', 'a2', 'x1', 'b1', 'a3']}
 # Each section is split into short labelled groups: the dropdown shows them as titled columns, a short page's tab bar
 # shows only its own group, and the footer uses the same titles. Each pillar opens with its overview hub (2 Dec 2026).
-SUB = {'analysis': [('Start here', ['h1', 'f32', 'f35']), ('The questions', ['f24', 'f34', 'f36', 'f21', 'f17', 'f33', 'f22']), ('Looking ahead', ['h6', 'f19'])],
+SUB = {'analysis': [('Start here', ['h1', 'f32', 'f35']), ('The questions', ['f24', 'f34', 'f36', 'f37', 'f21', 'f17', 'f33', 'f22']), ('Looking ahead', ['h6', 'f19'])],
        'reports': [('Publications', ['f20', 'b9', 'r1']), ('For partners (sign in)', ['b2', 'b7', 'b8'])],
        'trends': [('Find a place', ['h2', 'f6', 'f30', 'f7']), ('Contribute', ['h3', 'f31', 'f9', 'f13', 'f15'])],
        'venues': [('Tools for your venue', ['o30', 'o1', 'o8'])],
@@ -137,12 +137,12 @@ EYEBROW = {'/generator': 'Insights generator · Partner results', '/report': 'Re
 # everything else is one click away on /explore and in search.
 PLACE = {'b7': 'reports', 'f1': 'trends', 'f19': 'analysis', 'f9': 'trends', 'f31': 'trends', 'f13': 'trends',
          'f6': 'trends', 'f30': 'trends', 'f7': 'trends',
-         'f16': 'analysis', 'f34': 'analysis', 'f36': 'analysis', 'f35': 'analysis', 'r0': 'reports', 'f20': 'reports', 'r1': 'reports', 'r4': 'analysis', 'r7': 'analysis', 'r12': 'analysis', 'r15': 'analysis', 'b9': 'reports',
+         'f16': 'analysis', 'f34': 'analysis', 'f36': 'analysis', 'f37': 'analysis', 'f35': 'analysis', 'r0': 'reports', 'f20': 'reports', 'r1': 'reports', 'r4': 'analysis', 'r7': 'analysis', 'r12': 'analysis', 'r15': 'analysis', 'b9': 'reports',
          'o1': 'venues', 'o30': 'venues', 'o8': 'venues',
          'b1': 'about', 'b2': 'reports', 'h1': 'analysis', 'h2': 'trends', 'h3': 'trends', 'h6': 'analysis', 'x1': 'about', 'f22': 'analysis',
          'a0': 'about', 'a1': 'about', 'a3': 'about', 'a2': 'about', 'a4': 'about', 'f15': 'trends'}
 MENU = [i for g in SEC.values() for i in g]
-RETITLE = {'h1': 'Overview', 'h2': 'Overview', 'f22': 'Can we trust it?', 'f34': 'What is on the menu?', 'f36': 'What does it cost?', 'f32': 'This quarter in brief', 'b7': 'Rep sheet: venues to call', 'f24': 'What do guests want?',
+RETITLE = {'h1': 'Overview', 'h2': 'Overview', 'f22': 'Can we trust it?', 'f34': 'What is on the menu?', 'f36': 'What does it cost?', 'f37': 'What is in it?', 'f32': 'This quarter in brief', 'b7': 'Rep sheet: venues to call', 'f24': 'What do guests want?',
            'f21': 'What is changing?', 'f17': 'Where does it differ?', 'f33': 'Where are the openings?', 'h6': 'Forecasts to 2031',
            'r0': 'All reports', 'f1': 'The dream menu', 'r1': 'All reports', 'b2': 'Partner calls and scores',
            'b1': 'Ways to work with us', 'f16': 'The analysis', 'b9': 'Insight Series (17 reports)', 'f19': 'Dish-by-dish trends',
@@ -162,6 +162,7 @@ ITEMS = [
  ('f16', 'The findings', '/analysis/demand', 'What guests want, what is changing, how cities differ, where the openings are, how it compares, and what to do', 'food', 'food investor press supplier', 1, None),
  ('f34', 'What is on the menu', '/analysis/menus', 'Published menus read line by line against what guests want: the opportunities, the expected dishes and what dishes cost', 'food', 'venue new chef supplier investor press', 1, 'f16'),
  ('f36', 'What does it cost', '/analysis/prices', 'Printed prices from the menus read: the price band of every dish guests want, demand against price, Glasgow against Edinburgh, and a price check', 'food', 'venue new chef supplier investor', 1, 'f16'),
+ ('f37', 'What is in it', '/analysis/ingredients', 'The 124 most-named dishes broken into ingredients, cooking methods, wholesale ranges and allergens, with what is moving and a dish look-up', 'food', 'supplier chef venue new investor', 1, 'f16'),
  ('f35', 'Insights generator', '/generator', 'Say who you are and what you need, pick a dish, area or trend, and get findings and recommendations. Results unlock at sign-in', 'food', 'venue new chef supplier investor press food', 1, None),
  ('f32', 'The short version', '/#now', 'What the data says this quarter, in a few lines', 'food', 'food venue new chef supplier investor press', 0, 'f16'),
  ('f17', "Every city's appetite", '/analysis/cities', 'Which dishes take a bigger share in each market than everywhere else', 'food', 'investor new supplier', 0, 'f16'),

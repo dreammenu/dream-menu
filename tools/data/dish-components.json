@@ -1,0 +1,1318 @@
+{
+"s|Scallops": {
+"core": [
+"scallops",
+"butter",
+"garlic",
+"lemon"
+],
+"usual": [],
+"method": "pan"
+},
+"s|Soup (other)": {
+"core": [
+"onion",
+"stock"
+],
+"usual": [
+"bread"
+],
+"method": "simmer"
+},
+"s|Prawns / langoustines": {
+"core": [
+"prawns",
+"butter",
+"garlic",
+"lemon"
+],
+"usual": [],
+"method": "grill"
+},
+"s|Oysters": {
+"core": [
+"oysters",
+"lemon",
+"vinegar"
+],
+"usual": [],
+"method": "raw"
+},
+"s|Steak tartare / carpaccio": {
+"core": [
+"beef",
+"eggs",
+"mustard"
+],
+"usual": [
+"bread"
+],
+"method": "raw"
+},
+"s|Haggis bon bons / haggis": {
+"core": [
+"offal",
+"oats",
+"breadcrumbs",
+"frying oil"
+],
+"usual": [
+"cream"
+],
+"method": "deep-fry"
+},
+"s|Bruschetta / toast": {
+"core": [
+"bread",
+"tomato",
+"garlic",
+"olive oil",
+"herbs"
+],
+"usual": [],
+"method": "assemble"
+},
+"s|Dumplings / gyoza / dim sum": {
+"core": [
+"flour",
+"pork",
+"cabbage",
+"soy sauce",
+"ginger"
+],
+"usual": [],
+"method": "steam"
+},
+"s|Mussels / clams": {
+"core": [
+"mussels",
+"wine",
+"garlic",
+"onion"
+],
+"usual": [
+"cream",
+"bread"
+],
+"method": "steam"
+},
+"s|Crab": {
+"core": [
+"crab",
+"mayonnaise",
+"lemon"
+],
+"usual": [
+"bread"
+],
+"method": "assemble"
+},
+"s|Sourdough / bread and butter": {
+"core": [
+"bread",
+"butter"
+],
+"usual": [],
+"method": "bake"
+},
+"s|Squid / calamari / octopus": {
+"core": [
+"squid",
+"flour",
+"frying oil",
+"lemon"
+],
+"usual": [
+"mayonnaise"
+],
+"method": "deep-fry"
+},
+"s|Ceviche / crudo / raw fish": {
+"core": [
+"raw fish",
+"lemon",
+"chillies",
+"onion",
+"herbs"
+],
+"usual": [],
+"method": "raw"
+},
+"s|Hummus / dips / falafel": {
+"core": [
+"chickpeas",
+"sesame",
+"garlic",
+"lemon",
+"olive oil"
+],
+"usual": [
+"bread"
+],
+"method": "assemble"
+},
+"s|Pate / terrine / foie gras": {
+"core": [
+"liver",
+"butter"
+],
+"usual": [
+"bread"
+],
+"method": "chill"
+},
+"s|Prawn cocktail": {
+"core": [
+"prawns",
+"mayonnaise",
+"salad leaves",
+"tomato",
+"lemon"
+],
+"usual": [],
+"method": "assemble"
+},
+"s|Arancini": {
+"core": [
+"rice",
+"cheese",
+"breadcrumbs",
+"eggs",
+"frying oil"
+],
+"usual": [],
+"method": "deep-fry"
+},
+"s|Tapas / small plates selection": {
+"core": [],
+"usual": [
+"cured pork",
+"cheese",
+"potato",
+"olives",
+"bread"
+],
+"method": "assemble"
+},
+"s|Pakora / bhaji": {
+"core": [
+"onion",
+"chickpeas",
+"spices",
+"frying oil"
+],
+"usual": [],
+"method": "deep-fry"
+},
+"s|Burrata / stracciatella": {
+"core": [
+"soft cheese",
+"tomato",
+"olive oil",
+"herbs"
+],
+"usual": [
+"bread"
+],
+"method": "assemble"
+},
+"s|Chicken wings": {
+"core": [
+"chicken",
+"frying oil",
+"chillies",
+"butter"
+],
+"usual": [],
+"method": "deep-fry"
+},
+"s|Sushi": {
+"core": [
+"rice",
+"raw fish",
+"soy sauce",
+"seaweed"
+],
+"usual": [],
+"method": "raw"
+},
+"s|Mushrooms": {
+"core": [
+"mushrooms",
+"garlic",
+"butter"
+],
+"usual": [
+"bread"
+],
+"method": "pan"
+},
+"s|Game (venison, pigeon, quail, duck)": {
+"core": [
+"game"
+],
+"usual": [
+"berries"
+],
+"method": "roast"
+},
+"s|Cheese (other)": {
+"core": [
+"cheese"
+],
+"usual": [
+"bread"
+],
+"method": "assemble"
+},
+"s|Mozzarella sticks / fried cheese": {
+"core": [
+"soft cheese",
+"breadcrumbs",
+"eggs",
+"frying oil"
+],
+"usual": [],
+"method": "deep-fry"
+},
+"s|Fish (other)": {
+"core": [
+"white fish",
+"butter",
+"lemon"
+],
+"usual": [],
+"method": "pan"
+},
+"s|Charcuterie / antipasti board": {
+"core": [
+"cured pork",
+"cheese",
+"olives",
+"bread"
+],
+"usual": [],
+"method": "assemble"
+},
+"s|Fried chicken / tenders / karaage": {
+"core": [
+"chicken",
+"flour",
+"frying oil"
+],
+"usual": [],
+"method": "deep-fry"
+},
+"s|Fried potatoes / chips": {
+"core": [
+"potato",
+"frying oil"
+],
+"usual": [],
+"method": "deep-fry"
+},
+"s|Caprese / tomato salad": {
+"core": [
+"tomato",
+"soft cheese",
+"olive oil",
+"herbs"
+],
+"usual": [],
+"method": "assemble"
+},
+"s|Ribs": {
+"core": [
+"pork",
+"sugar",
+"tomato",
+"spices"
+],
+"usual": [],
+"method": "slow-cook"
+},
+"s|Nachos": {
+"core": [
+"corn chips",
+"cheese",
+"tomato",
+"chillies"
+],
+"usual": [
+"avocado",
+"cream"
+],
+"method": "bake"
+},
+"s|Smoked salmon / cured fish": {
+"core": [
+"smoked fish",
+"lemon"
+],
+"usual": [
+"bread"
+],
+"method": "assemble"
+},
+"s|Vegetable starters (other)": {
+"core": [
+"root veg",
+"olive oil"
+],
+"usual": [],
+"method": "roast"
+},
+"s|Tempura": {
+"core": [
+"flour",
+"frying oil",
+"soy sauce"
+],
+"usual": [
+"prawns"
+],
+"method": "deep-fry"
+},
+"s|Focaccia": {
+"core": [
+"bread",
+"olive oil",
+"herbs"
+],
+"usual": [],
+"method": "bake"
+},
+"s|Pork belly / pork bites": {
+"core": [
+"pork",
+"soy sauce",
+"sugar"
+],
+"usual": [],
+"method": "slow-cook"
+},
+"m|Steak (unspecified cut)": {
+"core": [
+"beef",
+"butter"
+],
+"usual": [
+"potato",
+"frying oil"
+],
+"method": "grill"
+},
+"m|Pasta (other)": {
+"core": [
+"pasta",
+"garlic",
+"olive oil"
+],
+"usual": [
+"hard cheese"
+],
+"method": "boil"
+},
+"m|Noodles (other)": {
+"core": [
+"noodles",
+"soy sauce",
+"stock"
+],
+"usual": [],
+"method": "simmer"
+},
+"m|Curry (other)": {
+"core": [
+"onion",
+"tomato",
+"spices",
+"garlic",
+"ginger"
+],
+"usual": [
+"rice",
+"bread"
+],
+"method": "simmer"
+},
+"m|Pizza (other)": {
+"core": [
+"flour",
+"tomato",
+"soft cheese",
+"olive oil"
+],
+"usual": [],
+"method": "bake"
+},
+"m|Cod / hake / white fish": {
+"core": [
+"white fish",
+"butter",
+"lemon"
+],
+"usual": [
+"potato"
+],
+"method": "pan"
+},
+"m|Sunday roast / roast dinner": {
+"core": [
+"beef",
+"potato",
+"root veg",
+"flour",
+"eggs",
+"stock",
+"greens"
+],
+"usual": [],
+"method": "roast"
+},
+"m|Burger (other)": {
+"core": [
+"beef",
+"bread",
+"cheese",
+"salad leaves",
+"tomato"
+],
+"usual": [
+"potato",
+"frying oil"
+],
+"method": "grill"
+},
+"m|Lamb (other)": {
+"core": [
+"lamb",
+"garlic",
+"herbs"
+],
+"usual": [
+"potato"
+],
+"method": "roast"
+},
+"m|Sushi / sashimi": {
+"core": [
+"rice",
+"raw fish",
+"soy sauce",
+"seaweed"
+],
+"usual": [],
+"method": "raw"
+},
+"m|Steak pie / pies": {
+"core": [
+"beef",
+"pastry",
+"stock",
+"onion"
+],
+"usual": [
+"potato"
+],
+"method": "bake"
+},
+"m|Tacos": {
+"core": [
+"tortilla",
+"onion",
+"herbs",
+"lemon",
+"chillies"
+],
+"usual": [],
+"method": "grill"
+},
+"m|Venison": {
+"core": [
+"game",
+"stock",
+"wine"
+],
+"usual": [
+"root veg",
+"berries"
+],
+"method": "roast"
+},
+"m|Kebab / souvlaki / gyros": {
+"core": [
+"lamb",
+"bread",
+"salad leaves",
+"tomato",
+"onion",
+"yoghurt"
+],
+"usual": [],
+"method": "grill"
+},
+"m|Short rib / braised beef": {
+"core": [
+"beef",
+"wine",
+"stock",
+"onion"
+],
+"usual": [
+"potato",
+"butter"
+],
+"method": "slow-cook"
+},
+"m|Duck": {
+"core": [
+"duck",
+"stock"
+],
+"usual": [
+"potato",
+"other fruit"
+],
+"method": "roast"
+},
+"m|Tapas / small plates": {
+"core": [
+"olive oil"
+],
+"usual": [
+"cured pork",
+"potato",
+"prawns",
+"cheese",
+"bread"
+],
+"method": "assemble"
+},
+"m|Pulled pork / BBQ ribs": {
+"core": [
+"pork",
+"sugar",
+"tomato",
+"spices"
+],
+"usual": [
+"bread",
+"cabbage"
+],
+"method": "slow-cook"
+},
+"m|Fish (other)": {
+"core": [
+"white fish",
+"butter",
+"lemon"
+],
+"usual": [],
+"method": "pan"
+},
+"m|Roast chicken": {
+"core": [
+"chicken",
+"butter",
+"herbs",
+"stock"
+],
+"usual": [
+"potato"
+],
+"method": "roast"
+},
+"m|Chicken (other)": {
+"core": [
+"chicken",
+"garlic"
+],
+"usual": [
+"potato"
+],
+"method": "roast"
+},
+"m|Chicken parmigiana / schnitzel": {
+"core": [
+"chicken",
+"breadcrumbs",
+"eggs",
+"frying oil"
+],
+"usual": [
+"tomato",
+"soft cheese",
+"potato"
+],
+"method": "deep-fry"
+},
+"m|Thai curry (green, red, massaman)": {
+"core": [
+"coconut milk",
+"spices",
+"chillies",
+"herbs",
+"fish sauce"
+],
+"usual": [
+"rice"
+],
+"method": "simmer"
+},
+"m|Pork (other)": {
+"core": [
+"pork",
+"stock"
+],
+"usual": [
+"apple",
+"potato"
+],
+"method": "roast"
+},
+"m|Chinese dishes (other)": {
+"core": [
+"soy sauce",
+"garlic",
+"ginger"
+],
+"usual": [
+"rice"
+],
+"method": "stir-fry"
+},
+"m|Fish and chips": {
+"core": [
+"white fish",
+"flour",
+"potato",
+"frying oil"
+],
+"usual": [
+"peas",
+"mayonnaise"
+],
+"method": "deep-fry"
+},
+"m|Beef Wellington": {
+"core": [
+"beef",
+"pastry",
+"mushrooms",
+"cured pork",
+"eggs"
+],
+"usual": [],
+"method": "bake"
+},
+"m|Vegetarian / vegan main": {
+"core": [
+"root veg",
+"pulses"
+],
+"usual": [],
+"method": "varies"
+},
+"m|Fried chicken": {
+"core": [
+"chicken",
+"flour",
+"frying oil",
+"spices"
+],
+"usual": [
+"potato"
+],
+"method": "deep-fry"
+},
+"m|Beef (other)": {
+"core": [
+"beef",
+"stock",
+"onion"
+],
+"usual": [],
+"method": "slow-cook"
+},
+"m|Lobster": {
+"core": [
+"lobster",
+"butter",
+"garlic",
+"lemon"
+],
+"usual": [
+"potato"
+],
+"method": "grill"
+},
+"d|Skinny / French fries": {
+"core": [
+"potato",
+"frying oil"
+],
+"usual": [],
+"method": "deep-fry"
+},
+"d|Creamed spinach / greens": {
+"core": [
+"greens",
+"butter",
+"garlic"
+],
+"usual": [],
+"method": "pan"
+},
+"d|Mac and cheese": {
+"core": [
+"pasta",
+"cheese",
+"milk",
+"butter",
+"flour"
+],
+"usual": [],
+"method": "bake"
+},
+"d|Side / house salad": {
+"core": [
+"salad leaves",
+"tomato",
+"cucumber",
+"olive oil",
+"vinegar"
+],
+"usual": [],
+"method": "assemble"
+},
+"d|Crispy / smashed potatoes": {
+"core": [
+"potato",
+"frying oil",
+"garlic",
+"herbs"
+],
+"usual": [],
+"method": "roast"
+},
+"d|Potatoes (other)": {
+"core": [
+"potato",
+"butter"
+],
+"usual": [],
+"method": "boil"
+},
+"d|Sourdough / bread and butter": {
+"core": [
+"bread",
+"butter"
+],
+"usual": [],
+"method": "bake"
+},
+"d|Mash / pomme puree": {
+"core": [
+"potato",
+"butter",
+"cream"
+],
+"usual": [],
+"method": "boil"
+},
+"d|Chicken tenders / popcorn chicken": {
+"core": [
+"chicken",
+"breadcrumbs",
+"frying oil"
+],
+"usual": [],
+"method": "deep-fry"
+},
+"d|Dauphinoise / gratin": {
+"core": [
+"potato",
+"cream",
+"garlic"
+],
+"usual": [
+"cheese"
+],
+"method": "bake"
+},
+"d|Onion rings": {
+"core": [
+"onion",
+"flour",
+"frying oil"
+],
+"usual": [],
+"method": "deep-fry"
+},
+"d|Garlic bread": {
+"core": [
+"bread",
+"butter",
+"garlic"
+],
+"usual": [],
+"method": "bake"
+},
+"d|Hummus / dips": {
+"core": [
+"chickpeas",
+"sesame",
+"garlic",
+"lemon",
+"olive oil"
+],
+"usual": [
+"bread"
+],
+"method": "assemble"
+},
+"d|Chicken wings": {
+"core": [
+"chicken",
+"frying oil",
+"chillies",
+"butter"
+],
+"usual": [],
+"method": "deep-fry"
+},
+"d|Dumplings / gyoza / wontons": {
+"core": [
+"flour",
+"pork",
+"cabbage",
+"soy sauce"
+],
+"usual": [],
+"method": "steam"
+},
+"d|Carrots / roasted veg": {
+"core": [
+"root veg",
+"butter",
+"herbs"
+],
+"usual": [],
+"method": "roast"
+},
+"d|Corn ribs / elote": {
+"core": [
+"sweetcorn",
+"butter",
+"chillies"
+],
+"usual": [
+"cheese",
+"mayonnaise"
+],
+"method": "grill"
+},
+"d|Roast potatoes": {
+"core": [
+"potato",
+"frying oil",
+"herbs"
+],
+"usual": [],
+"method": "roast"
+},
+"d|Mozzarella sticks / fried cheese": {
+"core": [
+"soft cheese",
+"breadcrumbs",
+"eggs",
+"frying oil"
+],
+"usual": [],
+"method": "deep-fry"
+},
+"d|Greek / tomato salad": {
+"core": [
+"tomato",
+"cucumber",
+"soft cheese",
+"olives",
+"onion",
+"olive oil"
+],
+"usual": [],
+"method": "assemble"
+},
+"d|Olives": {
+"core": [
+"olives"
+],
+"usual": [],
+"method": "assemble"
+},
+"d|Focaccia": {
+"core": [
+"bread",
+"olive oil",
+"herbs"
+],
+"usual": [],
+"method": "bake"
+},
+"d|Padron peppers": {
+"core": [
+"peppers",
+"olive oil"
+],
+"usual": [],
+"method": "pan"
+},
+"d|Crab / lobster": {
+"core": [
+"crab",
+"butter",
+"lemon"
+],
+"usual": [],
+"method": "assemble"
+},
+"d|Caesar salad": {
+"core": [
+"salad leaves",
+"hard cheese",
+"bread",
+"eggs",
+"cured fish",
+"garlic"
+],
+"usual": [],
+"method": "assemble"
+},
+"d|Korean / Japanese small dishes": {
+"core": [
+"soy sauce",
+"sesame"
+],
+"usual": [
+"rice",
+"cabbage"
+],
+"method": "varies"
+},
+"d|Salt and chilli (chicken, squid)": {
+"core": [
+"flour",
+"frying oil",
+"chillies",
+"onion",
+"garlic"
+],
+"usual": [],
+"method": "deep-fry"
+},
+"d|Meat on the side (steak, venison, bone marrow)": {
+"core": [
+"beef"
+],
+"usual": [],
+"method": "grill"
+},
+"d|Kimchi / pickles": {
+"core": [
+"cabbage",
+"chillies",
+"vinegar",
+"garlic"
+],
+"usual": [],
+"method": "ferment"
+},
+"p|Tiramisu": {
+"core": [
+"mascarpone",
+"coffee",
+"sponge fingers",
+"eggs",
+"sugar",
+"chocolate",
+"spirits"
+],
+"usual": [],
+"method": "chill"
+},
+"p|Sticky toffee pudding": {
+"core": [
+"dates",
+"flour",
+"butter",
+"sugar",
+"eggs",
+"cream"
+],
+"usual": [
+"ice cream"
+],
+"method": "bake"
+},
+"p|Ice cream (other)": {
+"core": [
+"ice cream"
+],
+"usual": [],
+"method": "freeze"
+},
+"p|Baked / New York cheesecake": {
+"core": [
+"cream cheese",
+"biscuits",
+"butter",
+"eggs",
+"sugar"
+],
+"usual": [],
+"method": "bake"
+},
+"p|Cheese board": {
+"core": [
+"cheese",
+"biscuits"
+],
+"usual": [
+"other fruit"
+],
+"method": "assemble"
+},
+"p|Victoria sponge / sponge cake": {
+"core": [
+"flour",
+"butter",
+"sugar",
+"eggs",
+"cream",
+"berries"
+],
+"usual": [],
+"method": "bake"
+},
+"p|Chocolate cake / fudge cake": {
+"core": [
+"chocolate",
+"flour",
+"butter",
+"sugar",
+"eggs"
+],
+"usual": [],
+"method": "bake"
+},
+"p|Creme brulee / crema catalana": {
+"core": [
+"cream",
+"eggs",
+"sugar",
+"vanilla"
+],
+"usual": [],
+"method": "bake"
+},
+"p|Meringue": {
+"core": [
+"eggs",
+"sugar",
+"cream",
+"berries"
+],
+"usual": [],
+"method": "bake"
+},
+"p|Chocolate (other)": {
+"core": [
+"chocolate",
+"sugar"
+],
+"usual": [
+"cream"
+],
+"method": "varies"
+},
+"p|Cookies / cookie dough": {
+"core": [
+"flour",
+"butter",
+"sugar",
+"chocolate",
+"eggs"
+],
+"usual": [
+"ice cream"
+],
+"method": "bake"
+},
+"p|Affogato": {
+"core": [
+"ice cream",
+"coffee"
+],
+"usual": [],
+"method": "assemble"
+},
+"p|Brownie": {
+"core": [
+"chocolate",
+"butter",
+"sugar",
+"eggs",
+"flour"
+],
+"usual": [
+"ice cream"
+],
+"method": "bake"
+},
+"p|Fruit / berries": {
+"core": [
+"berries"
+],
+"usual": [
+"cream"
+],
+"method": "assemble"
+},
+"p|Crumble / cobbler": {
+"core": [
+"apple",
+"flour",
+"butter",
+"sugar",
+"oats"
+],
+"usual": [
+"cream"
+],
+"method": "bake"
+},
+"p|Traybakes / slices / Scottish bakes": {
+"core": [
+"flour",
+"butter",
+"sugar"
+],
+"usual": [
+"chocolate",
+"caramel"
+],
+"method": "bake"
+},
+"p|Chocolate fondant / lava cake": {
+"core": [
+"chocolate",
+"butter",
+"eggs",
+"sugar",
+"flour"
+],
+"usual": [
+"ice cream"
+],
+"method": "bake"
+},
+"p|Lemon tart": {
+"core": [
+"lemon",
+"pastry",
+"eggs",
+"cream",
+"sugar"
+],
+"usual": [],
+"method": "bake"
+},
+"p|Pancakes / crepes": {
+"core": [
+"flour",
+"eggs",
+"milk",
+"butter"
+],
+"usual": [
+"sugar",
+"berries"
+],
+"method": "pan"
+},
+"p|Banoffee pie": {
+"core": [
+"banana",
+"caramel",
+"cream",
+"biscuits",
+"butter"
+],
+"usual": [],
+"method": "chill"
+},
+"p|Bingsu / Asian desserts": {
+"core": [
+"milk",
+"sugar"
+],
+"usual": [
+"other fruit"
+],
+"method": "varies"
+},
+"p|Croissants / pastries / cinnamon buns": {
+"core": [
+"pastry",
+"sugar"
+],
+"usual": [],
+"method": "bake"
+},
+"p|Panna cotta": {
+"core": [
+"cream",
+"sugar",
+"gelatine",
+"vanilla"
+],
+"usual": [
+"berries"
+],
+"method": "chill"
+},
+"p|Chocolate mousse / pot": {
+"core": [
+"chocolate",
+"eggs",
+"cream",
+"sugar"
+],
+"usual": [],
+"method": "chill"
+},
+"p|Key lime pie / lemon posset": {
+"core": [
+"lemon",
+"cream",
+"sugar"
+],
+"usual": [
+"biscuits"
+],
+"method": "chill"
+},
+"p|Cannoli / Italian pastries": {
+"core": [
+"pastry",
+"soft cheese",
+"sugar"
+],
+"usual": [
+"chocolate",
+"nuts"
+],
+"method": "deep-fry"
+}
+}
