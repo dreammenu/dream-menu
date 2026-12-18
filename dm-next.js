@@ -789,10 +789,68 @@ function tame(){
   });
 }
 
+/* v135 State of the Menu as chapters: each chapter keeps its headline, its lede and its key chart; the rest opens in
+   place. Collapsed parts keep their width (height 0, not display none) so charts drawn by script still measure right.
+   A link or address that points inside a closed chapter opens it. Print opens everything. */
+var chMade=[], chUI=0;
+function chapters(){
+  var main=$('main'); if(!main)return;
+  var path=location.pathname.replace(/\.html$/,'').replace(/^\/open/,'');
+  if(path!=='/quarterly'&&!main.hasAttribute('data-nx-chapters'))return;
+  var SKIP={summary:1,next:1,signup:1,'partner-part':1,evidence:1,terms:1}, made=chMade, before=made.length;
+  $$('section[id]',main).forEach(function(sec0){
+    if(SKIP[sec0.id]||sec0._nxC)return;
+    /* part one keeps its headings on the section; the partner part wraps them in one inner block */
+    var sec=$(':scope>h2',sec0)?sec0:$(':scope>.wrap,:scope>.iv-wrap',sec0); if(!sec)return;
+    var h=$(':scope>h2',sec); if(!h)return;
+    var kids=$$(':scope>*',sec), fig=kids.filter(function(k){return k.matches('figure.ex')})[0];
+    var rest=kids.filter(function(k){return k!==h&&k!==fig&&!k.matches('.cs-kicker,.cs-lede,.iv-eyebrow,.iv-sub,.dm-div')});
+    var figs=rest.filter(function(k){return k.matches('figure.ex')}).length;
+    var text=rest.reduce(function(n,k){return n+(k.textContent||'').length},0);
+    if(!figs&&text<700)return;
+    sec0._nxC=1;
+    var box=doc.createElement('div'); box.className='nx-ch-more'; box.id='nx-ch-'+sec0.id;
+    rest.forEach(function(k){box.appendChild(k)});
+    var b=doc.createElement('button'); b.type='button'; b.className='nx-ch-b'; b.setAttribute('aria-controls',box.id);
+    var note=figs?figs+' more chart'+(figs>1?'s':''):'the detail';
+    function set(open){
+      sec.classList.toggle('nx-ch-open',open); b.setAttribute('aria-expanded',open?'true':'false');
+      b.innerHTML=open?'Close the chapter':'Read the chapter <small>'+note+'</small>';
+      if(open){$$('.nx-pre',box).forEach(rshow); setTimeout(function(){bars(box);lines(box)},60)}
+    }
+    b.addEventListener('click',function(){
+      var open=!sec.classList.contains('nx-ch-open'); set(open);
+      if(!open){var r=sec.getBoundingClientRect(); if(r.top<0)window.scrollTo(0,window.pageYOffset+r.top-96)}
+    });
+    sec.appendChild(b); sec.appendChild(box); set(false); made.push({set:set,box:box,sec:sec});
+  });
+  if(!made.length||chUI){if(chUI&&made.length>before){var c=$('.nx-ch-all b');if(c)c.textContent=made.length+' chapters.'}return}
+  chUI=1;
+  function openFor(id){
+    if(!id)return; var el; try{el=doc.getElementById(decodeURIComponent(id))}catch(e){}
+    if(!el)return;
+    made.forEach(function(m){if(m.box.contains(el)&&!m.sec.classList.contains('nx-ch-open')){m.set(true); setTimeout(function(){el.scrollIntoView()},90)}});
+  }
+  openFor(location.hash.slice(1));
+  window.addEventListener('hashchange',function(){openFor(location.hash.slice(1))});
+  doc.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href*="#"]'); if(a)openFor((a.getAttribute('href').split('#')[1]||''))},true);
+  window.addEventListener('beforeprint',function(){made.forEach(function(m){m.set(true)})});
+  var bar=doc.createElement('div'), all=doc.createElement('button'), st=false; bar.className='nx-ch-all'; all.type='button'; all.className='nx-ch-allb';
+  function lab(){all.textContent=st?'Close every chapter':'Open every chapter'; all.setAttribute('aria-pressed',st?'true':'false')}
+  all.addEventListener('click',function(){st=!st; made.forEach(function(m){m.set(st)}); lab()}); lab();
+  bar.innerHTML='<span><b>'+made.length+' chapters.</b> Each shows its headline and its key chart. Open one for the detail.</span>'; bar.appendChild(all);
+  made[0].sec.parentNode.insertBefore(bar,made[0].sec);
+  var pr=doc.createElement('div'), pt=0; pr.className='nx-prog'; pr.setAttribute('aria-hidden','true'); pr.innerHTML='<i></i>'; doc.body.appendChild(pr);
+  function upd(){pt=0; var hh=doc.documentElement.scrollHeight-window.innerHeight; pr.firstChild.style.transform='scaleX('+(hh>0?Math.min(1,window.pageYOffset/hh):0)+')'}
+  window.addEventListener('scroll',function(){if(!pt)pt=requestAnimationFrame(upd)},{passive:true}); upd();
+}
+
 function go(){
   themeSwitch(); dishLinks(); mixes(); dials(); infographics(); bars(); speculate(); atlas(); localAtlas(); spotlight();
-  tame(); counters(); heat(); reveal();
+  chapters(); tame(); counters(); heat(); reveal();
   if(doc.readyState==='complete')setTimeout(jump,300); else window.addEventListener('load',function(){setTimeout(jump,700)});
+  /* the partner part of State of the Menu is drawn after load: give its sections the same chapter treatment */
+  window.addEventListener('load',function(){setTimeout(chapters,900);setTimeout(chapters,3200)});
   setTimeout(function(){lines()},60);
   /* charts and lists drawn after load (rankings, the generator, partner pages) get the same treatment */
   if(!calm&&'MutationObserver' in window){
