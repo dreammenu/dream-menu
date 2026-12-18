@@ -13,6 +13,7 @@
   var pc = function (x) { return x.toFixed(1) + '%'; }, num = function (x) { return x.toLocaleString('en-GB'); };
   var pts = function (x) { return (x > 0 ? '+' : x < 0 ? '−' : '') + Math.abs(x).toFixed(1) + ' pts'; };
   var and = function (a) { return a.length < 2 ? a[0] || '' : a.slice(0, -1).join(', ') + ' and ' + a[a.length - 1]; };
+  var HOW = { grill: 'usually grilled', bake: 'usually baked', 'deep-fry': 'usually deep-fried', roast: 'usually roasted', boil: 'usually boiled', simmer: 'usually simmered', pan: 'usually cooked in a pan', steam: 'usually steamed', chill: 'usually chilled', freeze: 'usually frozen', raw: 'usually served raw', assemble: 'usually assembled rather than cooked' };
   var names = function (a, n) { return (a || []).slice(0, n || 2).map(function (x) { return x[0]; }); };
   // lower case for use mid-sentence, keeping names that always take a capital
   var CAPS = {}; ('Irn Bru Guinness Caesar Scottish British Coke Diet Aperol Negroni Yorkshire Indian Pakistani Italian Chinese Japanese Thai Mexican Middle Eastern Turkish Persian French Vietnamese Spanish African Caribbean Greek Korean Asian Sunday Basque Victoria Dubai TikTok ASMR AI Michelin Edinburgh Glasgow Basque BBQ BYOB Wellington Parmesan').split(' ').forEach(function (w) { CAPS[w.toLowerCase()] = w; });
@@ -80,6 +81,11 @@
     if (thin) add('Only ' + n + ' answers sit behind this, so treat it as a lead to explore, not a finding.');
 
     if (f === 'dish' && A.pm && A.pm.q && !q.w) add('Half of the ' + A.pm.n + ' printed on Scottish menus cost between ' + GNC.gbp(A.pm.q[0]) + ' and ' + GNC.gbp(A.pm.q[2]) + '.');
+    if (f === 'dish' && A.cg && !q.w) add('Edinburgh menus price it ' + Math.abs(A.cg[2]) + '% ' + (A.cg[2] >= 0 ? 'above' : 'below') + ' Glasgow: ' + GNC.gbp(A.cg[1]) + ' against ' + GNC.gbp(A.cg[0]) + '.');
+    if (f === 'dish' && A.tr && !q.w) {
+      add('A typical version is made with ' + and(A.tr.core) + ', and is ' + (HOW[A.tr.m] || 'cooked in more than one way') + (A.tr.rg.length ? '. It draws on ' + and(A.tr.rg.map(function (x) { return x.toLowerCase(); })) : '') + '.');
+      if (A.tr.al.length) add('It usually carries ' + and(A.tr.al) + '. That is for planning a range, never for labelling a menu.');
+    }
     if (!q.w && A.kd) { var kn = A.kd.filter(function (x) { return !/^Other|not named/i.test(x[0]); })[0]; add('The kind named most is ' + low(kn[0]) + '.'); }
     if (!q.w && f === 'area' && A.ms && A.ms[0]) add(low(A.ms[0][0]).replace(/^./, function (c) { return c.toUpperCase(); }) + ' is thin on the ground: ' + A.ms[0][1] + ' mentions, where the usual mix would give about ' + Math.round(A.ms[0][2]) + '.');
     if (stop) { next.push(['trend', 'more|', 'Trends people want more of']); return { finds: finds, recs: recs, next: next }; }
@@ -150,6 +156,30 @@
     tally(); d.appendChild(o); d.appendChild(el('p', 'gn-sub', 'Ticks are saved on this device only.')); return d;
   }
 
+  // what a dish is usually made of and what menus charge for it: the ingredient and price layers, in one panel
+  function made(S, A) {
+    var s = el('div', 'gn-made'), cap = function (x) { return x.charAt(0).toUpperCase() + x.slice(1); };
+    var chips = function (title, xs, cls) { if (!xs || !xs.length) return; var d = el('div', 'gn-mcol'); d.appendChild(el('h4', null, title)); var u = el('ul', 'gn-chips' + (cls ? ' ' + cls : '')); xs.forEach(function (x) { u.appendChild(el('li', null, cap(x))); }); d.appendChild(u); g.appendChild(d); };
+    s.appendChild(el('h3', null, 'What is in it, and what it costs'));
+    var g = el('div', 'gn-mgrid');
+    if (A.tr) {
+      chips('Usually made with', A.tr.core, 'core'); chips('Usually served with', A.tr.usual);
+      chips('How it is cooked', [(HOW[A.tr.m] || 'more than one way').replace(/^usually /, '')]); chips('Ranges it draws on', A.tr.rg);
+      chips('Allergens it usually carries', A.tr.al.concat((A.tr.alu || []).map(function (a) { return a + ' (from what it is served with)'; })), 'al');
+    }
+    if (A.pm && A.pm.q) {
+      var d = el('div', 'gn-mcol gn-price'), q = A.pm.q, lo = q[0] * 0.75, hi = q[2] * 1.2, X = function (v) { return Math.max(0, Math.min(100, 100 * (v - lo) / (hi - lo))); };
+      d.appendChild(el('h4', null, 'What Scottish menus charge'));
+      var b = el('b', 'gn-pbig', GNC.gbp(q[1])); d.appendChild(b); d.appendChild(el('span', 'gn-pcap', 'typical price across ' + A.pm.n + ' menu lines'));
+      var tr = el('div', 'gn-ptrack'), band = el('i'), dot = el('em'); band.style.left = X(q[0]) + '%'; band.style.width = (X(q[2]) - X(q[0])) + '%'; dot.style.left = X(q[1]) + '%'; tr.appendChild(band); tr.appendChild(dot); d.appendChild(tr);
+      d.appendChild(el('span', 'gn-pcap', 'Half cost between ' + GNC.gbp(q[0]) + ' and ' + GNC.gbp(q[2]) + (A.cg ? '. Edinburgh is ' + Math.abs(A.cg[2]) + '% ' + (A.cg[2] >= 0 ? 'dearer' : 'cheaper') + ' than Glasgow' : '') + '.'));
+      g.appendChild(d);
+    }
+    s.appendChild(g);
+    var f = el('p', 'gn-mfoot'); f.appendChild(doc.createTextNode(A.tr ? 'The recipe is a typical one, for planning a range. It does not describe any venue’s dish and must not be used to label a menu. ' : ''));
+    var a1 = el('a', null, 'All ingredients'), a2 = el('a', null, 'All prices'); a1.href = '/analysis/ingredients'; a2.href = '/analysis/prices'; f.appendChild(a1); f.appendChild(doc.createTextNode(' · ')); f.appendChild(a2); s.appendChild(f);
+    return s;
+  }
   function show(scroll, hist) {
     var q = state(), S = D.d[q.f + '|' + q.i]; if (!S) { out.textContent = ''; return; }
     var y = window.scrollY, top0 = out.firstChild && !scroll; if (vs === q.i || !D.d[q.f + '|' + vs]) vs = '';
@@ -175,6 +205,7 @@
     }); rs.appendChild(ol);
     var two = el('div', 'gn-two'); two.appendChild(rs); two.appendChild(plan(q, S, G)); box.appendChild(two);
     if (G.pitch) box.appendChild(pitch(q, S, G.pitch));
+    if (q.f === 'dish' && (A.tr || (A.pm && A.pm.q))) box.appendChild(made(S, A));
     var fd = el('details', 'gn-finds'), ul = el('ul'); fd.open = true; fd.appendChild(el('summary', null, 'What the data says')); T.finds.forEach(function (t) { ul.appendChild(el('li', null, t)); }); fd.appendChild(ul); box.appendChild(fd);
 
     var cs = GNC.cards(q, S, W, A, D, low, find, C), paint = null;

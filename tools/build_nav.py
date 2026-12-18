@@ -142,7 +142,7 @@ PLACE = {'b7': 'reports', 'f1': 'trends', 'f19': 'analysis', 'f9': 'trends', 'f3
          'b1': 'about', 'b2': 'reports', 'b27': 'reports', 'h1': 'analysis', 'h2': 'trends', 'h3': 'trends', 'h6': 'analysis', 'x1': 'about', 'f22': 'analysis',
          'a0': 'about', 'a1': 'about', 'a3': 'about', 'a2': 'about', 'a4': 'about', 'f15': 'trends'}
 MENU = [i for g in SEC.values() for i in g]
-RETITLE = {'h1': 'Overview', 'h2': 'Overview', 'f22': 'Can we trust it?', 'f34': 'What is on the menu?', 'f36': 'What does it cost?', 'f37': 'What is in it?', 'f32': 'This quarter in brief', 'b7': 'Rep sheet: venues to call', 'f24': 'What do guests want?',
+RETITLE = {'h1': 'Overview', 'h2': 'Overview', 'f22': 'Can we trust it?', 'f34': 'What is on the menu?', 'f36': 'Prices', 'f37': 'Ingredients', 'f32': 'This quarter in brief', 'b7': 'Rep sheet: venues to call', 'f24': 'What do guests want?',
            'f21': 'What is changing?', 'f17': 'Where does it differ?', 'f33': 'Where are the openings?', 'h6': 'Forecasts to 2031',
            'r0': 'All reports', 'f1': 'The dream menu', 'r1': 'All reports', 'b2': 'Partner calls and scores',
            'b1': 'Ways to work with us', 'f16': 'The analysis', 'b9': 'Insight Series (17 reports)', 'f19': 'Dish-by-dish trends',
@@ -161,8 +161,8 @@ ITEMS = [
  ('f1', 'Food trends', '/', f'What {N_ALL} guests dream of eating, course by course and city by city', 'food', 'food chef supplier press', 1, None),
  ('f16', 'The findings', '/analysis/demand', 'What guests want, what is changing, how cities differ, where the openings are, how it compares, and what to do', 'food', 'food investor press supplier', 1, None),
  ('f34', 'What is on the menu', '/analysis/menus', 'Published menus read line by line against what guests want: the opportunities, the expected dishes and what dishes cost', 'food', 'venue new chef supplier investor press', 1, 'f16'),
- ('f36', 'What does it cost', '/analysis/prices', 'Printed prices from the menus read: the price band of every dish guests want, demand against price, Glasgow against Edinburgh, and a price check', 'food', 'venue new chef supplier investor', 1, 'f16'),
- ('f37', 'What is in it', '/analysis/ingredients', 'The 124 most-named dishes broken into ingredients, cooking methods, wholesale ranges and allergens, with what is moving and a dish look-up', 'food', 'supplier chef venue new investor', 1, 'f16'),
+ ('f36', 'Prices: what it costs', '/analysis/prices', 'Printed prices from the menus read: the price band of every dish guests want, demand against price, Glasgow against Edinburgh, and a price check', 'food', 'venue new chef supplier investor', 1, 'f16'),
+ ('f37', 'Ingredients: what is in it', '/analysis/ingredients', 'The 124 most-named dishes broken into ingredients, cooking methods, wholesale ranges and allergens, with what is moving and a dish look-up', 'food', 'supplier chef venue new investor', 1, 'f16'),
  ('f35', 'Insights generator', '/generator', 'Say who you are and what you need, pick a dish, area or trend, and get findings and recommendations. Results unlock at sign-in', 'food', 'venue new chef supplier investor press food', 1, None),
  ('f32', 'The short version', '/#now', 'What the data says this quarter, in a few lines', 'food', 'food venue new chef supplier investor press', 0, 'f16'),
  ('f17', "Every city's appetite", '/analysis/cities', 'Which dishes take a bigger share in each market than everywhere else', 'food', 'investor new supplier', 0, 'f16'),
@@ -264,7 +264,7 @@ for row in ITEMS:
     i, t, u, d, g, a, s, p = row
     g = PLACE[p or i] if (p or i) in PLACE else PLACE[_parent[p]]
     t = RETITLE.get(i, t)
-    IT[i] = dict(id=i, t=t, u=u, d=d, g=g, a=a.split(), s=bool(s), p=p, n=ITAGS.get(i, '').split(), lock=(u.startswith(LOCKED) and u not in PUBLIC) or i in ('f23', 'b2', 'f27', 'f28', 'f29'), k=KEYWORDS.get(i, ''))
+    IT[i] = dict(id=i, t=t, u=u, d=d, g=g, a=a.split(), s=bool(s), p=p, n=ITAGS.get(i, '').split(), lock=(u.startswith(LOCKED) and u not in PUBLIC) or i in ('f23', 'b2', 'f27', 'f28', 'f29', 'f34', 'f36', 'f37'), k=KEYWORDS.get(i, ''))
 
 E = lambda x: html.escape(x, quote=True)
 LOCK = '<svg class="lock" viewBox="0 0 16 16" width="12" height="12" aria-label="Sign in needed" role="img"><path fill="currentColor" d="M4 7V5a4 4 0 1 1 8 0v2h1v8H3V7h1Zm2 0h4V5a2 2 0 1 0-4 0v2Z"/></svg>'
@@ -396,7 +396,7 @@ APP_TAGS = ('<link rel="manifest" href="/manifest.webmanifest"><meta name="mobil
 VIS_TAGS = '<link rel="stylesheet" href="/dm-visual.css"><script src="/dm-visual.js" defer></script>'
 # the experience layer (18 Dec 2026): page transitions, navy mastheads, bars that draw, the home atlas. Loaded last.
 # Bump NEXT_V when dm-next.css or dm-next.js changes, so returning visitors get the new files together.
-NEXT_V = '20261218g'
+NEXT_V = '20261218h'
 # v131: the night theme is shown first; a visitor's own choice (the header switch) is kept in their browser as dm-theme.
 # The small script runs before the page is drawn, so nobody sees a flash of the other theme.
 THEME_TAG = '<script>(function(){var t="dark";try{t=localStorage.getItem("dm-theme")||"dark"}catch(e){}document.documentElement.setAttribute("data-theme",t==="light"?"light":"dark")})()</script>'

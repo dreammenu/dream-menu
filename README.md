@@ -537,3 +537,12 @@ Branch `feature/insight-layers`. Gordon: "Yes and do all of this" to a six-item 
 - **Gating**: the three new pages sit under /analysis/ and /partner/, which `middleware.js` already protects (untouched). Checked on the Vercel preview signed out: all three return the sign-in page and `partner/price-data.js` returns 401. The local "open" server does not copy that rule, so always check on a preview.
 - **Browser testing**: Chrome as before, plus the WebKit engine (WebKitGTK 2.52, `/home/claude/work/webkit_test.py` under `xvfb-run`): 11 page types, no script errors, no overflow at 520px and 1280px. Its window cannot go below about 447px wide, so true phone width in WebKit is untested. Firefox could not be installed here. No real phone.
 - Stamp `20261218g`.
+
+## v136 (18 Dec 2026): ingredients and prices in the generator, clearer labels, one design material
+
+Branch `design/v136`. Gordon: the ingredient items "should all feature in the insights generator and be clearer", and "go further with the visuals across every page".
+
+- **Generator**: a dish result now has a panel "What is in it, and what it costs" (typical recipe, served with, method, ranges, allergens, typical price with its middle half, Glasgow to Edinburgh gap) and three more lines under "What the data says". `build_generator.py` reads `dish-components.json` and `prices-summary.json` (both built earlier in the order) into `tr` and `cg` on each dish; `generator.js` has `made()`. 114 of 194 dishes have a recipe, 40 a city gap. The data stays in `partner/generator-data.js`.
+- **Labels**: the menu entries are now "Prices" and "Ingredients", and both (with "What is on the menu?") carry the sign-in lock mark.
+- **Design layer** (`dm-next.css`, section v136): every card is one rounded panel with a hairline (was a square ruled box beside rounded tiles); one frame for every chart; gold-edged notes; pill buttons with one hover; row hover on tables; balanced headings and tidier paragraphs; readable text inside panels; selection, scroll bar and focus colours. Structure only, no figures changed. It is a polish pass on shared parts, not a page-by-page redesign.
+- Stamp `20261218h`.

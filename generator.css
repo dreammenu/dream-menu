@@ -114,3 +114,20 @@
 .gc-acs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:18px 34px}.gc-acs h5{font:700 15px/1.35 var(--body);margin:0 0 4px}.gc-acs>.gn-link{grid-column:1/-1;justify-self:start}.gc-ac{list-style:none;margin:0;padding:0}.gc-ac li{display:grid;grid-template-columns:28px minmax(0,1fr);gap:12px;padding:11px 0;border-top:1px solid var(--rule);margin:0}.gc-ac i{width:26px;height:26px;border-radius:50%;display:grid;place-items:center;font:800 12.5px/1 var(--display);font-style:normal;background:var(--rule);color:var(--ink)}.gc-ac i.tA{background:var(--navy);color:var(--card)}.gc-ac i.tB{background:var(--gold);color:#111}.gc-ac a{font-weight:700;font-size:16px;line-height:1.3}.gc-ac small{display:block;font-size:13.5px;line-height:1.4;color:var(--muted);margin-top:2px}
 @media (max-width:760px){.gn-pg{grid-template-columns:1fr}.gn-pitch{padding:16px}.gn-pitch dl{grid-template-columns:1fr}.gn-pitch dt{padding:12px 0 0}.gn-pitch dd{padding:2px 0 10px;border-top:0}}
 .gn-pitch>.gn-sub,.gn-plan>.gn-sub{margin-top:12px}
+
+/* 18 Dec 2026: what a dish is made of and what it costs (the ingredient and price layers in a result) */
+.gn-made{margin-top:26px;border:1px solid var(--rule);border-radius:16px;padding:20px 20px 16px}
+.gn-made h3{font:800 20px/1.25 var(--display);margin:0 0 14px}
+.gn-mgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:16px 22px}
+.gn-mcol{border-top:2px solid var(--rule-strong);padding-top:9px}.gn-mcol h4{font:600 12.5px/1.3 var(--body);color:var(--muted);margin:0 0 8px}
+.gn-chips{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:6px}
+.gn-chips li{font-size:13.5px;line-height:1.2;padding:5px 11px;border-radius:999px;border:1px solid var(--rule-strong)}
+.gn-chips.core li{background:color-mix(in srgb,var(--c1,#6b6bf0) 22%,transparent);border-color:transparent}
+.gn-chips.al li{background:color-mix(in srgb,var(--c2,#d99a1a) 22%,transparent);border-color:transparent}
+.gn-price{grid-column:span 2;min-width:0}@media (max-width:520px){.gn-price{grid-column:auto}}
+.gn-pbig{display:block;font:800 34px/1 var(--display);font-variant-numeric:tabular-nums}
+.gn-pcap{display:block;font-size:13px;line-height:1.4;color:var(--muted);margin-top:5px}
+.gn-ptrack{position:relative;height:14px;margin:12px 0 4px;border-radius:7px;background:color-mix(in srgb,currentColor 12%,transparent)}
+.gn-ptrack i{position:absolute;top:0;bottom:0;border-radius:7px;background:var(--c1,#6b6bf0)}
+.gn-ptrack em{position:absolute;top:-3px;width:20px;height:20px;margin-left:-10px;border-radius:50%;background:var(--ink);border:3px solid var(--bg,#0b0b1e);box-sizing:border-box}
+.gn-mfoot{font-size:12.5px;line-height:1.45;color:var(--muted);margin:14px 0 0}.gn-mfoot a{font-weight:700}

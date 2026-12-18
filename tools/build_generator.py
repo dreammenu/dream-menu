@@ -287,6 +287,22 @@ def printed(k, label, mt):
     return dict(n=len(xs), nv=len({x[2] for x in xs}), q=q, p=[[x[1], x[0][:70], x[2], x[3]] for x in show]) if pr else None, rows[:9] if len(xs) >= 8 and len(mt) >= 10 else None
 
 
+# 18 Dec 2026 (Gordon: the ingredient and price layers "should all feature in the insights generator"). A dish result now
+# carries its typical recipe (what it is usually made of, how it is cooked, the ranges and allergens that follow) and the
+# Glasgow to Edinburgh price gap. Both files are written earlier in tools/refresh_all.py; without them a dish simply has neither.
+TR, CG = {}, {}
+if os.path.exists('tools/data/dish-components.json'):
+    sys.path.insert(0, os.path.join(ROOT, 'tools'))
+    import build_components as _BC
+    for _key, _t in J('dish-components.json').items():
+        _k, _code = _key.split('|', 1)
+        _core = list(_t['core']); _us = [u for u in _t['usual'] if u not in _core]
+        _al = sorted({a for i in _core for a in _BC.V.get(i, ('', '', []))[2]})
+        TR[(_k, _code)] = dict(core=_core, usual=_us, m=_t['method'], al=_al,
+                               alu=sorted({a for i in _us for a in _BC.V.get(i, ('', '', []))[2]} - set(_al)), rg=sorted({_BC.V[i][0] for i in _core if i in _BC.V}))
+if os.path.exists('tools/data/prices-summary.json'):
+    CG = {(x['c'], x['l']): [round(x['g'], 2), round(x['e'], 2), round(x['d'])] for x in J('prices-summary.json').get('city', [])}
+
 # each food group's share of its course and its trend, as published
 GRP = {(k, lab(x)): dict(p=x['pct'], mv=[x['early'], x['late'], x['move'], int(x['sig'])], q=published_q(k, x)) for k in 'smdp' for x in T[k]['groups'] if lab(x) not in ('Other', '')}
 OUT, OPT = {}, []
@@ -369,6 +385,8 @@ for k in 'smdp':
             e['kd'] = [[lab(x), x['n']] for x in sorted(kinds, key=lambda x: -x['n'])]
         e['st'], e['wy'] = said(mt, k, 'st', lab(it).lower(), base), said(mt, k, 'wy', '', base)
         e['pm'], e['gw'] = printed(k, lab(it), mt)
+        e['tr'] = TR.get((k, c))                       # the typical recipe behind the dish (tools/build_components.py)
+        e['cg'] = CG.get((k, lab(it)))                 # Glasgow against Edinburgh on the printed price (tools/build_prices.py)
         e['rg'] = RANGE_OF.get(it.get('g') or PARENT(c))
         w[''] = {a: b for a, b in e.items() if b not in (None, [])}
         emit('dish', COURSE[k] + 's', k + '|' + s, lab(it), it['n'], w, c=COURSE[k], u='/trends/' + s if s in DISH_PAGES else '')
