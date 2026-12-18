@@ -110,6 +110,28 @@
     ]
    ],
    "checked": "2026-12-18"
+  },
+  "lobo-x": {
+   "about": "Mediterranean-inspired sharing plates on Pollokshaws Road in Glasgow's South Side. Open Wednesday to Sunday from noon.",
+   "book": "https://www.sevenrooms.com/explore/loboglasgow/reservations/create/search/",
+   "instagram": "https://www.instagram.com/loboglasgow/",
+   "checked": "2026-12-18"
+  },
+  "el-santo-bar-and-restaurant-x": {
+   "about": "A Latin American restaurant and bar on Miller Street in the Merchant City: Brazilian barbecue, Peruvian ceviche, tacos and charcoal-grilled meats. Its cocktail bar, El Santito, keeps a wide range of tequila, mezcal and other agave spirits.",
+   "book": "https://www.sevenrooms.com/explore/elsantouk/reservations/create/search/",
+   "instagram": "https://www.instagram.com/elsantoglasgow/",
+   "checked": "2026-12-18"
+  },
+  "mirin-edinburgh": {
+   "about": "An owner-run restaurant on Albert Place in Leith serving small plates, dumplings and noodles with Asian flavours. By its own account it is laid back and deliberately inauthentic, with low-intervention wine. Dinner Wednesday to Monday.",
+   "book": "https://www.mirin.uk/reservations",
+   "checked": "2026-12-18"
+  },
+  "eleven-fifty-five-glasgow": {
+   "about": "A bistro at 1155 Argyle Street in Finnieston. Dinner Tuesday to Saturday from 5pm, and lunch Thursday to Saturday.",
+   "book": "https://www.sevenrooms.com/reservations/elevenfiftyfive",
+   "checked": "2026-12-18"
   }
  }
 }
