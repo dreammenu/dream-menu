@@ -85,11 +85,11 @@
      2.6
     ],
     [
-     "cured pork",
+     "olives",
      2.0
     ],
     [
-     "cheese",
+     "cured pork",
      2.0
     ],
     [
@@ -97,7 +97,7 @@
      2.0
     ],
     [
-     "olives",
+     "cheese",
      2.0
     ],
     [
@@ -741,13 +741,13 @@
    "late_n": 528,
    "movers": [
     [
-     "bread",
+     "salad leaves",
      9.3,
      3.8,
      0.002
     ],
     [
-     "salad leaves",
+     "bread",
      9.3,
      3.8,
      0.002
@@ -951,11 +951,11 @@
      8.4
     ],
     [
-     "cucumber",
+     "tomato",
      6.9
     ],
     [
-     "tomato",
+     "cucumber",
      6.9
     ],
     [
@@ -971,7 +971,7 @@
      6.4
     ],
     [
-     "pasta",
+     "milk",
      6.4
     ]
    ],
