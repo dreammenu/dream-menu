@@ -1,4 +1,4 @@
-/* Dream Menu: the experience layer (v130, 18 Dec 2026). See dm-next.css.
+/* Dream Menu: the experience layer (v130 to v133, 18 Dec 2026). See dm-next.css.
    1. Bars draw when they come into view.
    2. Links are fetched a moment before they are opened, so pages change quickly.
    3. The home hero carries the atlas: every venue guests have named in Britain and Ireland (nx-atlas.js,
@@ -526,13 +526,283 @@ function mixes(){
   });
 }
 
+/* ---------- 8. infographic blocks (v133): less to read, more to see and touch ---------- */
+var PHONE=window.matchMedia?matchMedia('(max-width:760px)'):{matches:false};
+/* a row of cards becomes a swipe deck on phones, with a place marker; desktop keeps its grid */
+function deck(el,opts){
+  if(!el||el.classList.contains('nx-deck')||el.children.length<2)return;
+  opts=opts||{};
+  var wrap=el.closest('.wrap,.iv-wrap')||el.parentNode, pad=wrap?parseFloat(getComputedStyle(wrap).paddingLeft)||20:20;
+  el.classList.add('nx-deck'); el.style.setProperty('--nx-pad',pad+'px'); if(opts.card)el.style.setProperty('--nx-card',opts.card);
+  el.setAttribute('data-nx-one','');
+  var kids=$$(':scope>*',el), dots=doc.createElement('div'); dots.className='nx-dots'; dots.setAttribute('role','group'); dots.setAttribute('aria-label',opts.label||'Cards');
+  dots.innerHTML=kids.map(function(_,i){return '<button type="button" aria-label="Card '+(i+1)+' of '+kids.length+'"'+(i?'':' aria-current="true"')+'></button>'}).join('')+
+    '<span class="nx-count" aria-hidden="true">1 / '+kids.length+'</span>';
+  var host=opts.after||el; host.parentNode.insertBefore(dots,host.nextSibling);
+  var btns=$$('button',dots), count=$('.nx-count',dots), cur=0, t=0;
+  function mark(i){if(i===cur)return;cur=i;btns.forEach(function(b,j){if(j===i)b.setAttribute('aria-current','true');else b.removeAttribute('aria-current')});count.textContent=(i+1)+' / '+kids.length}
+  el.addEventListener('scroll',function(){
+    if(t)return; t=requestAnimationFrame(function(){t=0;
+      var x=el.scrollLeft+pad, best=0, d=1e9;
+      kids.forEach(function(k,i){var dd=Math.abs(k.offsetLeft-x); if(dd<d){d=dd;best=i}});
+      if(el.scrollLeft+el.clientWidth>=el.scrollWidth-4)best=kids.length-1;
+      mark(best)})},{passive:true});
+  btns.forEach(function(b,i){b.addEventListener('click',function(){el.scrollTo({left:kids[i].offsetLeft-pad,behavior:calm?'auto':'smooth'})})});
+}
+/* blocks that are alternatives to each other show one at a time on phones, behind a row of tabs */
+function tabset(el,labelOf,name){
+  if(!el||el.classList.contains('nx-tabbed'))return;
+  var kids=$$(':scope>*',el); if(kids.length<2)return;
+  var labs=kids.map(labelOf); if(labs.some(function(l){return !l}))return;
+  var seg=doc.createElement('div'); seg.className='nx-seg'; seg.setAttribute('role','tablist'); seg.setAttribute('aria-label',name);
+  seg.innerHTML=labs.map(function(l,i){return '<button type="button" role="tab" aria-selected="'+(i?'false':'true')+'">'+l+'</button>'}).join('');
+  el.parentNode.insertBefore(seg,el); el.classList.add('nx-tabbed'); el.setAttribute('data-nx-one','');
+  kids.forEach(function(k,i){k.setAttribute('data-nx-tab','');if(!i)k.classList.add('nx-on')});
+  $$('button',seg).forEach(function(b,i){b.addEventListener('click',function(){
+    $$('button',seg).forEach(function(x,j){x.setAttribute('aria-selected',j===i?'true':'false')});
+    kids.forEach(function(k,j){k.classList.toggle('nx-on',j===i)});
+    /* the bars in the newly shown card draw again */
+    $$('.nx-draw',kids[i]).forEach(function(x){x.classList.remove('nx-draw');void x.offsetWidth;x.classList.add('nx-draw')});
+    bars(kids[i]);
+  })});
+}
+/* the long explanation waits behind one tap, so the chart and the action lead */
+function tuck(card,label){
+  if(card.querySelector(':scope>details.nx-more'))return;
+  var ps=$$(':scope>p',card).filter(function(p){return !p.className&&(p.textContent||'').length>140}); if(!ps.length)return;
+  var d=doc.createElement('details'); d.className='nx-more'; d.innerHTML='<summary>'+label+'</summary>';
+  ps[0].parentNode.insertBefore(d,ps[0]); ps.forEach(function(p){d.appendChild(p)});
+}
+/* long paragraphs on chart pages show their first lines; the rest opens in place */
+function fold(){
+  var path=location.pathname.replace(/\.html$/,'');
+  if(!(path==='/'||/^\/(analysis|trends|city|area|venue|quarterly)(\/|$)/.test(path)||/^\/(cities|eat|findings|forecasts|rankings|trends)$/.test(path)))return;
+  var min=PHONE.matches?250:520, lines=PHONE.matches?3:4;
+  $$('main p.iv-sub, main .card>p:not([class]), main .an-chap p:not([class]), main .ct-fact, main section>.wrap>p:not([class])').forEach(function(p){
+    if(p.classList.contains('nx-clamp')||p._nxF||p.closest('details,figure,blockquote,.pg-hero,.iv-hero,.hf-card'))return;
+    if((p.textContent||'').length<min)return; p._nxF=1;
+    p.classList.add('nx-clamp'); p.style.setProperty('--nx-lines',lines);
+    if(p.scrollHeight<=p.clientHeight+4){p.classList.remove('nx-clamp');return}       /* it already fits */
+    var b=doc.createElement('button'); b.type='button'; b.className='nx-more-b'; b.setAttribute('aria-expanded','false'); b.textContent='Read more';
+    b.addEventListener('click',function(){var open=p.classList.toggle('nx-clamp')===false; b.setAttribute('aria-expanded',open?'true':'false'); b.textContent=open?'Show less':'Read more'});
+    p.parentNode.insertBefore(b,p.nextSibling);
+  });
+}
+function infographics(){
+  /* home page */
+  $$('.hf-card').forEach(function(c){tuck(c,'The detail behind this')});
+  $$('.hf-grid').forEach(function(g){deck(g,{label:'Findings this quarter',card:'88%'})});
+  var qs=$('.an-qs'); if(qs)qs.classList.add('nx-tiles');
+  var hw=$('.hw-steps'); if(hw){hw.classList.add('nx-flow'); deck(hw,{label:'How Dream Menu works',card:'82%'})}
+  var hq=$('.hq-grid'); if(hq)deck(hq,{label:'What the answers sound like',card:'86%'});
+  var cg=$('#courses .cgrid'); if(cg)tabset(cg,function(k){var e=k.querySelector('header .eyebrow');return e?e.textContent.trim():''},'Course');
+  var hp=$('.hp-grid'); if(hp)tabset(hp,function(k){var e=k.querySelector('h3');return e?e.textContent.trim():''},'Two ways in');
+  /* city and area pages: the guest menu cards and quotes move sideways on phones instead of stacking */
+  $$('main .pg-quotes').forEach(function(q){if(q.children.length>=3)deck(q,{label:'What guests said',card:'84%'})});
+  $$('main .hb-grid.hb-3').forEach(function(g){if(g.children.length>=3&&g.offsetHeight>700)deck(g,{label:'Ways in',card:'80%'})});
+  /* city and area guides: case studies and lists of findings become cards to swipe through on phones */
+  $$('main .r26-cases').forEach(function(c){deck(c,{label:'Case studies',card:'86%'})});
+  $$('main .card>ul, main .card>ol').forEach(function(l){
+    if(l.className&&!/r26-ol/.test(l.className))return;
+    var li=$$(':scope>li',l); if(li.length<4||li.length>12||l.querySelector('ul,ol'))return;
+    var len=li.reduce(function(a,x){return a+(x.textContent||'').length},0)/li.length; if(len<90)return;
+    l.classList.add('nx-points'); deck(l,{label:'Findings',card:'84%'});
+  });
+  /* long reference tables in the guides are already cards on phones (dm-fresh.js stacks them): lay those cards side by side */
+  window.addEventListener('load',function(){setTimeout(function(){
+    if(!PHONE.matches)return;
+    $$('main table.tstack.r26-t').forEach(function(t){var tb=t.tBodies[0]; if(tb&&tb.rows.length>=3&&!t.closest('details'))deck(tb,{label:'Rows',card:'84%',after:t.closest('.tablewrap')||t})});
+  },500)});
+  fold();
+  /* the playbook note under a chart shows two lines; a tap opens it */
+  doc.addEventListener('click',function(e){var p=e.target.closest&&e.target.closest('.dmv-lens'); if(p&&!e.target.closest('a'))p.classList.toggle('nx-open')});
+  window.addEventListener('beforeprint',function(){$$('details.nx-more').forEach(function(d){d._nxO=d.open;d.open=true})});
+  window.addEventListener('afterprint',function(){$$('details.nx-more').forEach(function(d){d.open=!!d._nxO})});
+}
+
+/* ---------- 9. scroll choreography that every phone can run (v133) ---------- */
+/* Blocks below the fold wait, then arrive as they come into view; groups of cards arrive one after another.
+   IntersectionObserver, not scroll-timeline CSS, so older iPhones get it too. Nothing above the fold is touched,
+   zero-height blocks are never hidden (they would never report in), and print and reduced motion skip it all. */
+var rio=null, rseen=(typeof WeakSet!=='undefined')?new WeakSet():null;
+function rshow(el){
+  if(!el.classList.contains('nx-pre'))return;
+  el.classList.add('nx-in'); el.classList.remove('nx-pre');
+  setTimeout(function(){el.classList.remove('nx-in','nx-side'); el.style.removeProperty('--d')},1500);
+  $$('.nx-num',el).concat(el.classList.contains('nx-num')?[el]:[]).forEach(countUp);
+}
+function reveal(){
+  if(calm||!rseen||!('IntersectionObserver' in window))return;
+  if(!rio){
+    rio=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){rio.unobserve(e.target);rshow(e.target)}})},{rootMargin:'0px 0px -6% 0px'});
+    window.addEventListener('beforeprint',function(){$$('.nx-pre').forEach(function(x){x.classList.remove('nx-pre')})});
+    doc.addEventListener('focusin',function(e){var p=e.target.closest&&e.target.closest('.nx-pre');if(p)rshow(p)});
+    window.addEventListener('hashchange',function(){setTimeout(function(){$$('.nx-pre').forEach(function(x){var r=x.getBoundingClientRect();if(r.top<innerHeight&&r.bottom>0)rshow(x)})},60)});
+    /* belt and braces: a block the observer cannot see (clipped by a scrolling parent, say) still appears once the
+       page has scrolled to it or past it */
+    var rt=0; window.addEventListener('scroll',function(){ if(rt)return; rt=setTimeout(function(){rt=0;
+      $$('.nx-pre').forEach(function(x){if(x.getBoundingClientRect().top<window.innerHeight*0.9)rshow(x)})},350)},{passive:true});
+  }
+  var vh=window.innerHeight;
+  function take(el,i,side){
+    if(rseen.has(el))return; rseen.add(el);
+    if(el.matches('script,style,template,[hidden],.dm-fresh,.nx-dots,.nx-seg,nav,.subnav'))return;
+    var r=el.getBoundingClientRect(); if(r.height<8||r.width<8||r.top<vh*0.92)return;
+    var pos=getComputedStyle(el).position; if(pos==='sticky'||pos==='fixed')return;
+    if(i)el.style.setProperty('--d',Math.min(i,6)*0.07+'s');
+    if(side)el.classList.add('nx-side');
+    el.classList.add('nx-pre'); rio.observe(el);
+  }
+  $$('main section').forEach(function(sec){
+    if(sec.matches('.pg-hero,.h-hero,.iv-hero,.navyband,.hero,.h-stats'))return;
+    var box=$(':scope>.wrap, :scope>.iv-wrap',sec)||sec;
+    $$(':scope>*',box).forEach(function(el){
+      var kids=el.children, n=kids.length;
+      var group=!el.hasAttribute('data-nx-one')&&n>=2&&n<=24&&/(^|[\s-])(grid|qs|steps|quotes|facts|areas|own|menu|lists|kpis|cards)(\s|$|-)/.test(el.className||'')&&el.offsetHeight>160;
+      if(group){for(var i=0;i<n;i++)take(kids[i],i%4,false)}
+      else take(el,0,false);
+      if(/^H[23]$/.test(el.tagName))el.classList.add('nx-rule');
+      else{var h=el.matches('.h-head')?$('h2',el):null; if(h)h.classList.add('nx-rule')}
+    });
+  });
+}
+/* a whole number or a percentage counts up to its figure once, then shows exactly what was written */
+function countUp(el){
+  if(el._nxC||calm)return; el._nxC=1;
+  var txt=el.textContent, m=/^(\s*)(\d{1,3}(?:,\d{3})*|\d+)(\.\d+)?(%?)(\s*)$/.exec(txt); if(!m)return;      /* masked figures carry no number */
+  var end=parseFloat((m[2]+(m[3]||'')).replace(/,/g,'')), dec=m[3]?m[3].length-1:0, t0=0, dur=900+Math.min(600,end);
+  if(!(end>0))return; el.classList.add('nx-count-up');
+  function fmt(v){var s=v.toFixed(dec); if(m[2].indexOf(',')>0)s=s.replace(/\B(?=(\d{3})+(?!\d))/g,','); return m[1]+s+m[4]+m[5]}
+  function step(t){if(!t0)t0=t; var k=Math.min(1,(t-t0)/dur), e=1-Math.pow(1-k,4); if(k<1){el.textContent=fmt(end*e);requestAnimationFrame(step)}else el.textContent=txt}
+  requestAnimationFrame(step);
+}
+function counters(){
+  if(calm||!('IntersectionObserver' in window))return;
+  var els=$$('.h-stats b, .pg-facts b, .facts b, .cs-kpi b, .hv-row>b, .ivb-tile b, .ivb-col b').filter(function(b){return !b._nxC&&!b.children.length&&/^\s*[\d,]+(\.\d+)?%?\s*$/.test(b.textContent||'')});
+  if(!els.length)return;
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){io.unobserve(e.target);countUp(e.target)}})},{threshold:0.6});
+  els.forEach(function(b){io.observe(b)});
+}
+/* heat maps: cells arrive as a wave from the top left corner, each time the chart is drawn */
+function heat(){
+  $$('.heat').forEach(function(h){
+    var cells=$$('.hc',h); if(!cells.length||cells[0].style.getPropertyValue('--w'))return;
+    var cols=0; cells.forEach(function(c){if(c.getAttribute('data-r')==='0')cols++}); cols=cols||1;
+    cells.forEach(function(c,i){c.style.setProperty('--w',Math.min(40,(+c.getAttribute('data-r')||0)+(i%cols)))});
+    if(h._nxH)return; h._nxH=1;
+    if(!('IntersectionObserver' in window)){h.classList.add('nx-live');return}
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){io.disconnect();h.classList.add('nx-live')}})},{threshold:0.05});
+    io.observe(h);
+  });
+}
+
+/* ---------- 10. straight to the right part of a page (v133) ---------- */
+/* Every long page gets a "Jump to" control built from its own headings: a pill and a sheet on phones and narrow
+   windows, a rail of dots down the right edge on wide screens. It names where you are and takes you anywhere on the
+   page in one tap, so nobody has to scroll to find a section. */
+function jump(){
+  var main=$('main'); if(!main||$('.nx-jump'))return;
+  var items=[], used={};
+  function add(h,target,lvl){
+    if(!h||!target||target.offsetParent===null)return;
+    var t=(h.getAttribute('data-short')||h.textContent||'').replace(/\s+/g,' ').trim(); if(!t||t.length<3)return;
+    if(t.length>58)t=t.slice(0,56).replace(/\s+\S*$/,'')+'…';
+    if(used[t])return; used[t]=1;
+    if(!target.id)target.id='nx-s'+(items.length+1);
+    target.setAttribute('data-nx-j','');
+    items.push({t:t,el:target,l:lvl});
+  }
+  var firstIn=(typeof WeakSet!=='undefined')?new WeakSet():null, any1=false;
+  $$('h2, .dmv-card .dmv-head h3, h3.iv-h3, h3.hb-h3',main).forEach(function(h){
+    if(h.closest('.pg-hero,.h-hero,.iv-hero,.navyband,.hero,.h-stats,details,aside,.nx-sheet,[hidden]'))return;
+    var sec=h.closest('section')||main, card=h.closest('.card,.dmv-card,article');
+    if(h.tagName==='H2'){
+      var target=card||h;
+      if(!card&&firstIn&&sec!==main&&!firstIn.has(sec)){firstIn.add(sec);target=sec}
+      add(h,target,1); any1=true;
+    }else add(h,card||h,any1?2:1);
+  });
+  if(items.length<3||doc.documentElement.scrollHeight<window.innerHeight*2.2)return;
+  var top=$('header.top'), sub=$('nav.subnav'), off=(top?top.offsetHeight:0)+((sub&&getComputedStyle(sub).position==='sticky')?sub.offsetHeight:0)+12;
+  root.style.setProperty('--nx-top',off+'px');
+  function goTo(i){var it=items[i]; if(!it)return; var p=it.el.closest('.nx-pre'); if(p)rshow(p); it.el.scrollIntoView({behavior:calm?'auto':'smooth',block:'start'}); try{history.replaceState(null,'','#'+it.el.id)}catch(e){}}
+  /* where am I */
+  var cur=-1, pillC=null, railA=[], sheetB=[];
+  function mark(i){ if(i===cur)return; cur=i;
+    if(pillC)pillC.textContent=i<0?'On this page':items[i].t;
+    railA.forEach(function(a,j){a.classList.toggle('on',j===i)}); sheetB.forEach(function(b,j){if(j===i)b.setAttribute('aria-current','true');else b.removeAttribute('aria-current')}) }
+  var tick=0;
+  function spy(){ if(tick)return; tick=requestAnimationFrame(function(){tick=0;
+    var y=off+window.innerHeight*0.25, best=-1;
+    for(var i=0;i<items.length;i++){var r=items[i].el.getBoundingClientRect(); if(r.top<=y&&r.height>0)best=i}
+    mark(best);
+    pill.classList.toggle('show',window.scrollY>window.innerHeight*0.5) }) }
+  /* the pill and its sheet */
+  var pill=doc.createElement('button'); pill.type='button'; pill.className='nx-jump'; pill.setAttribute('aria-haspopup','dialog'); pill.setAttribute('aria-expanded','false');
+  pill.innerHTML='<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M4 6h16M4 12h10M4 18h13"/></svg><span><small>Jump to</small><b></b></span>';
+  pillC=$('b',pill); pillC.textContent='On this page';
+  var sheet=doc.createElement('div'); sheet.className='nx-sheet'; sheet.hidden=true; sheet.setAttribute('role','dialog'); sheet.setAttribute('aria-modal','true'); sheet.setAttribute('aria-label','Jump to a part of this page');
+  sheet.innerHTML='<div class="nx-sheet-in"><div class="nx-sheet-h"><strong>On this page</strong><button type="button" class="nx-sheet-x" aria-label="Close">Close</button></div>'+
+    (items.length>8?'<input class="nx-sheet-f" type="search" placeholder="Find a section" aria-label="Find a section" autocomplete="off">':'')+
+    '<ol class="nx-sheet-l">'+items.map(function(it,i){return '<li class="l'+it.l+'"><button type="button" data-i="'+i+'"><i aria-hidden="true">'+(i+1)+'</i><span>'+it.t.replace(/&/g,'&amp;').replace(/</g,'&lt;')+'</span></button></li>'}).join('')+'</ol>'+
+    '<p class="nx-sheet-n"><a href="#top-of-page" data-top>Back to the top</a></p></div>';
+  doc.body.appendChild(pill); doc.body.appendChild(sheet);
+  sheetB=$$('.nx-sheet-l button',sheet);
+  function open(){sheet.hidden=false; pill.setAttribute('aria-expanded','true'); root.classList.add('nx-sheet-open'); requestAnimationFrame(function(){sheet.classList.add('in'); var c=sheetB[Math.max(0,cur)]; if(c){c.scrollIntoView({block:'center'}); if(!PHONE.matches)c.focus()}})}
+  function close(back){sheet.classList.remove('in'); pill.setAttribute('aria-expanded','false'); root.classList.remove('nx-sheet-open'); setTimeout(function(){sheet.hidden=true},calm?0:260); if(back)pill.focus()}
+  pill.addEventListener('click',function(){sheet.hidden?open():close(true)});
+  sheet.addEventListener('click',function(e){
+    var b=e.target.closest('button[data-i]');
+    if(b){close(false); goTo(+b.getAttribute('data-i')); return}
+    if(e.target.closest('[data-top]')){e.preventDefault(); close(false); window.scrollTo({top:0,behavior:calm?'auto':'smooth'}); return}
+    if(e.target===sheet||e.target.closest('.nx-sheet-x'))close(true);
+  });
+  doc.addEventListener('keydown',function(e){if(e.key==='Escape'&&!sheet.hidden)close(true)});
+  var f=$('.nx-sheet-f',sheet);
+  if(f)f.addEventListener('input',function(){var q=f.value.trim().toLowerCase(); sheetB.forEach(function(b,i){b.parentNode.hidden=!!q&&items[i].t.toLowerCase().indexOf(q)<0})});
+  /* the rail (wide screens): one dot per main section, its name on hover or focus */
+  var mainItems=items.map(function(it,i){return {it:it,i:i}}).filter(function(x){return x.it.l===1});
+  if(mainItems.length>=3&&mainItems.length<=14){
+    var rail=doc.createElement('nav'); rail.className='nx-rail'; rail.setAttribute('aria-label','On this page');
+    rail.innerHTML=mainItems.map(function(x){return '<a href="#'+x.it.el.id+'" data-i="'+x.i+'"><span>'+x.it.t.replace(/&/g,'&amp;').replace(/</g,'&lt;')+'</span></a>'}).join('');
+    doc.body.appendChild(rail); root.classList.add('nx-has-rail');
+    railA=[]; $$('a',rail).forEach(function(a){railA[+a.getAttribute('data-i')]=a; a.addEventListener('click',function(e){e.preventDefault(); goTo(+a.getAttribute('data-i'))})});
+    /* a sub-section lights its parent's dot */
+    var parent=-1; items.forEach(function(it,i){if(it.l===1)parent=i; else if(parent>=0&&!railA[i])railA[i]=railA[parent]});
+  }
+  window.addEventListener('scroll',spy,{passive:true}); window.addEventListener('resize',spy); spy();
+}
+/* long lists of links show their first rows; the rest opens in place, and a long list can be searched */
+function tame(){
+  $$('main ul, main ol').forEach(function(l){
+    if(l._nxT||l.closest('nav,details,figure,.nx-sheet,.nx-deck,.hw-steps,.mnav,.leaflet-container,[data-nx-keep]')||l.classList.contains('nx-deck')||l.classList.contains('nx-points'))return;
+    var li=$$(':scope>li',l), n=li.length; if(n<14)return;
+    if(l.offsetParent===null||l.offsetHeight<520)return;                       /* already compact (chips, columns) */
+    l._nxT=1;
+    var keep=l.matches('.pg-bars,.hb,.rk')?10:8;
+    l.classList.add('nx-cut'); li.forEach(function(x,i){if(i>=keep)x.classList.add('nx-over')});
+    var bar=doc.createElement('div'); bar.className='nx-cut-bar';
+    var b=doc.createElement('button'); b.type='button'; b.className='nx-more-b'; b.setAttribute('aria-expanded','false'); b.textContent='Show all '+n;
+    b.addEventListener('click',function(){var open=l.classList.toggle('nx-cut')===false; b.setAttribute('aria-expanded',open?'true':'false'); b.textContent=open?'Show fewer':'Show all '+n; if(open)bars(l)});
+    if(n>=24){
+      var f=doc.createElement('input'); f.type='search'; f.className='nx-find'; f.placeholder='Find in these '+n; f.setAttribute('aria-label','Find in this list of '+n); f.autocomplete='off';
+      f.addEventListener('input',function(){var q=f.value.trim().toLowerCase(); l.classList.toggle('nx-finding',!!q);
+        li.forEach(function(x){x.classList.toggle('nx-miss',!!q&&(x.textContent||'').toLowerCase().indexOf(q)<0)}); if(q)bars(l)});
+      bar.appendChild(f);
+    }
+    bar.appendChild(b); l.parentNode.insertBefore(bar,l.nextSibling);
+  });
+}
+
 function go(){
-  themeSwitch(); dishLinks(); mixes(); dials(); bars(); speculate(); atlas(); localAtlas(); spotlight();
+  themeSwitch(); dishLinks(); mixes(); dials(); infographics(); bars(); speculate(); atlas(); localAtlas(); spotlight();
+  tame(); counters(); heat(); reveal();
+  if(doc.readyState==='complete')setTimeout(jump,300); else window.addEventListener('load',function(){setTimeout(jump,700)});
   setTimeout(function(){lines()},60);
   /* charts and lists drawn after load (rankings, the generator, partner pages) get the same treatment */
   if(!calm&&'MutationObserver' in window){
     var main=$('main'), t=0;
-    if(main)new MutationObserver(function(){clearTimeout(t);t=setTimeout(function(){bars();lines()},180)}).observe(main,{childList:true,subtree:true});
+    if(main)new MutationObserver(function(){clearTimeout(t);t=setTimeout(function(){bars();lines();heat()},180)}).observe(main,{childList:true,subtree:true});
   }
 }
 if(doc.readyState==='loading')doc.addEventListener('DOMContentLoaded',go); else go();

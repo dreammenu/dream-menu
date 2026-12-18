@@ -11,7 +11,7 @@ import os, subprocess, sys, time
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 ORDER = '''build_weights refresh_static build_other_awards build_intel build_trends build_benchmarks build_drinks build_partner
 build_pages build_case_studies build_press build_briefing_extras build_venue_pages build_menus build_quarterly build_playbook
-build_alert build_og build_evidence build_reports build_generator build_home build_digest build_hubs build_info build_next build_nav
+build_alert build_og build_evidence build_reports build_generator build_home build_digest build_hubs build_info build_investor build_next build_nav
 build_gate'''.split()
 CHECKS = ['check_data', 'check_consistency']
 

@@ -476,7 +476,7 @@ edit('map.html', [(r"(dream-menu interviews to )[^.]+\. Venues mapped from (?:ev
                    rf"\g<1>{LAST_H}. Venues mapped from every interview to {LAST_H},"),
                   # 6 Dec 2026: the headline's text before the script runs (and what search engines read) said 32
                   (r'(<em id="hCountries">)\d+(</em>)', rf'\g<1>{M["countries"]}\g<2>')])
-for fn in glob.glob('*.html') + glob.glob('report/*.html'):
+for fn in glob.glob('*.html') + glob.glob('report/*.html') + ['tools/data/page-shell.html']:   # the shell too (18 Dec 2026): pages built from it carry its footer
     edit(fn, [(r'(<span>Dream Menu, Glasgow\. Data to )[^.]+(\.</span>)', rf'\g<1>{LAST_H}\g<2>')], required=False)
 
 # ---------------------------------------------------------------- dm-fresh.js
