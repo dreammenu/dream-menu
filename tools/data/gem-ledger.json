@@ -1,5 +1,5 @@
 {
-"note": "Checked hidden-gem ledger (13 Dec 2026): one record per sheet row (MENU RESPONSES, 9a next stop / 9b hidden gem) and place it names. venue = site venue id, or NEW:<name> for a place not on the map. Duplicate submissions (rows 70, 971) left out. Row 1018: \"Medium rare.\" describes the Mini Grill steak, so Medium Rare (Ayr) is not credited (11 Dec 2026).",
+"note": "Checked hidden-gem ledger (13 Dec 2026): one record per sheet row (MENU RESPONSES, 9a next stop / 9b hidden gem) and place it names. venue = site venue id, or NEW:<name> for a place not on the map. Duplicate submissions (rows 70, 971) left out. Row 1018: \"Medium rare.\" describes the Mini Grill steak, so Medium Rare (Ayr) is not credited (11 Dec 2026). Rows 1313-1318 (interviews 1372-1377) added 18 Dec 2026.",
 "records": [
 {
 "row": 2,
@@ -12984,6 +12984,94 @@
 "source": "queue",
 "hidden_gem": "Partenope in Shawlands host a monthly supper club that my friends and I have been going to for years. Set menu, BYOB, intimate - win!",
 "next_stop": "Not a restaurant but Lannan in Stockbridge. Coffee, pastries and their pantry next door for savoury options at home is to die for!"
+},
+{
+"row": 1313,
+"venue": "bar-dani-glasgow",
+"new_place": null,
+"source": "queue",
+"hidden_gem": "Angeethi by Sagar Massey",
+"next_stop": "Bar Dani....its everything i love about travelling but just down the road. Unfussy excellence, the ideal place for a lunch that accidentally turns into a dinner"
+},
+{
+"row": 1313,
+"venue": "angeethi-by-sagar-massey-glasgow",
+"new_place": null,
+"source": "queue",
+"hidden_gem": "Angeethi by Sagar Massey",
+"next_stop": "Bar Dani....its everything i love about travelling but just down the road. Unfussy excellence, the ideal place for a lunch that accidentally turns into a dinner"
+},
+{
+"row": 1314,
+"venue": "l-escargot-bleu-edinburgh",
+"new_place": null,
+"source": "queue",
+"hidden_gem": "Mercato Ballarò, Street food Market in Palermo",
+"next_stop": "Lescargot Bleu, Edinburgh"
+},
+{
+"row": 1314,
+"venue": "mercato-ballaro-palermo",
+"new_place": null,
+"source": "queue",
+"hidden_gem": "Mercato Ballarò, Street food Market in Palermo",
+"next_stop": "Lescargot Bleu, Edinburgh"
+},
+{
+"row": 1315,
+"venue": "el-perro-negro-woodlands-x",
+"new_place": null,
+"source": "queue",
+"hidden_gem": "Josie Pops Filipino Kitchen at the Barras, Glasgow – try the chicken pastil!",
+"next_stop": "I haven't been to El Perro Negro yet and would love to try it!"
+},
+{
+"row": 1315,
+"venue": "josie-pops-kitchen-glasgow",
+"new_place": null,
+"source": "queue",
+"hidden_gem": "Josie Pops Filipino Kitchen at the Barras, Glasgow – try the chicken pastil!",
+"next_stop": "I haven't been to El Perro Negro yet and would love to try it!"
+},
+{
+"row": 1316,
+"venue": "plaza-khao-gaeng-covent-garden-london",
+"new_place": null,
+"source": "queue",
+"hidden_gem": "It would be in Thailand! Street food market for London borough market is great",
+"next_stop": "Plaza Koa geang - Covent Garden my fav spot for southern Thai"
+},
+{
+"row": 1316,
+"venue": "borough-market-london",
+"new_place": null,
+"source": "queue",
+"hidden_gem": "It would be in Thailand! Street food market for London borough market is great",
+"next_stop": "Plaza Koa geang - Covent Garden my fav spot for southern Thai"
+},
+{
+"row": 1317,
+"venue": "obsession-of-india-glasgow",
+"new_place": null,
+"source": "queue",
+"hidden_gem": "Bahn Mi and Tea in Patrick, not too sure how hidden it is though.",
+"next_stop": "Obsession of India on the High Street Glasgow"
+},
+{
+"row": 1317,
+"venue": "banh-mi-tea-x",
+"new_place": null,
+"source": "queue",
+"hidden_gem": "Bahn Mi and Tea in Patrick, not too sure how hidden it is though.",
+"next_stop": "Obsession of India on the High Street Glasgow"
+},
+{
+"row": 1318,
+"venue": "dogstar-x",
+"new_place": null,
+"source": "queue",
+"hidden_gem": "There's a little Chinese place in Ocean Terminal that's surprisingly good and really affordable.  It's probably somewhere a lot of people overlook, but sometimes those are exactly the places worth knowing about. Nothing fancy, just tasty food at a decent price.",
+"next_stop": "DogStar in Leith. It's somewhere I've been meaning to get to but haven't managed to make it along yet."
 }
 ]
 }

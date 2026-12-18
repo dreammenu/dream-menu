@@ -1,11 +1,11 @@
 {
- "built": "2026-12-10",
+ "built": "2026-12-17",
  "headline": "Dessert is the course nobody owns, and most favourite dishes are still up for grabs",
  "findings": [
   {
    "id": "dessert",
    "t": "Dessert is the course nobody owns",
-   "s": "49.8% of dream starters name a venue, only 34.5% of desserts. 139 guests dream of sticky toffee pudding; 24.1% say where."
+   "s": "49.8% of dream starters name a venue, only 34.5% of desserts. 140 guests dream of sticky toffee pudding; 24.1% say where."
   },
   {
    "id": "owners",
@@ -15,7 +15,7 @@
   {
    "id": "comfort",
    "t": "Comfort food and dream food are different dishes",
-   "s": "Pizza is a guilty pleasure for 8.5% but a dream main for 4.0%. Pasta crosses over: 11.1% dream of it."
+   "s": "Pizza is a guilty pleasure for 8.6% but a dream main for 4.0%. Pasta crosses over: 11.2% dream of it."
   },
   {
    "id": "price",
@@ -54,7 +54,7 @@
   },
   {
    "l": "Steak",
-   "ans": 232,
+   "ans": 233,
    "tie": 48,
    "nv": 63,
    "lead": "Porter & Rye",
@@ -72,16 +72,16 @@
   },
   {
    "l": "Pasta",
-   "ans": 143,
+   "ans": 144,
    "tie": 48,
-   "nv": 51,
+   "nv": 52,
    "lead": "Sugo Pasta",
    "lead_c": "Glasgow",
    "lead_s": 18
   },
   {
    "l": "Sticky toffee pudding",
-   "ans": 139,
+   "ans": 140,
    "tie": 24,
    "nv": 28,
    "lead": "Hawksmoor Edinburgh",
@@ -90,7 +90,7 @@
   },
   {
    "l": "Ice cream, gelato and sorbet",
-   "ans": 137,
+   "ans": 138,
    "tie": 46,
    "nv": 54,
    "lead": "La Gelatessa",
@@ -108,9 +108,9 @@
   },
   {
    "l": "Scallops",
-   "ans": 98,
+   "ans": 100,
    "tie": 54,
-   "nv": 37,
+   "nv": 38,
    "lead": "Crabshakk Finnieston",
    "lead_c": "Glasgow",
    "lead_s": 38
@@ -135,7 +135,7 @@
   },
   {
    "l": "Prawns and langoustines",
-   "ans": 77,
+   "ans": 78,
    "tie": 47,
    "nv": 35,
    "lead": "GaGa kitchen + bar",
@@ -144,9 +144,9 @@
   },
   {
    "l": "Noodles and ramen",
-   "ans": 72,
+   "ans": 73,
    "tie": 58,
-   "nv": 29,
+   "nv": 30,
    "lead": "Ramen Dayo",
    "lead_c": "Glasgow",
    "lead_s": 15

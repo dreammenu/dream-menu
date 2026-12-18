@@ -1,21 +1,21 @@
 {
-"extract": "2026-12-16",
-"built": "2026-12-16",
+"extract": "2026-12-18",
+"built": "2026-12-18",
 "source": "Food Standards Agency, Food Hygiene Information Scheme open data (Open Government Licence v3.0)",
-"n_scot": 1422,
-"n_exact": 849,
-"n_listed": 814,
+"n_scot": 1425,
+"n_exact": 851,
+"n_listed": 815,
 "n_new": 25,
-"n_check": 159,
+"n_check": 160,
 "ir_named": 11.3,
-"ir_all": 9.1,
+"ir_all": 9.0,
 "lic": {
 "n": 0,
 "matched": 0,
 "latest": ""
 },
 "n_rated": 768,
-"n_pool": 13597,
+"n_pool": 13598,
 "v": {
 "crabshakk-finnieston-x": {
 "s": "listed",
@@ -5323,13 +5323,13 @@
 },
 "oiishi-japanese-restaurant-takeaway-x": {
 "s": "listed",
-"r": "Improvement Required",
-"d": "2026-09-24",
+"r": "Awaiting Inspection",
+"d": "",
 "t": "Restaurant/Cafe/Canteen",
-"f": "1917444",
+"f": "2026494",
 "q": "postcode",
-"c": 0.97,
-"rn": "Oiishi Japanese Restaurant"
+"c": 1.0,
+"rn": "Oiishi Japanese Restaurant & Takeaway"
 },
 "old-course-glasgow": {
 "s": "listed",
@@ -8513,7 +8513,7 @@
 },
 "the-fish-shop-ballater": {
 "s": "listed",
-"r": "Pass",
+"r": "Improvement Required",
 "d": "2025-09-17",
 "t": "Mobile caterer",
 "f": "1725623",
@@ -8883,6 +8883,19 @@
 "q": "near",
 "c": 0.95,
 "rn": "Bad Girl Bakery"
+},
+"angeethi-by-sagar-massey-glasgow": {
+"s": "check"
+},
+"obsession-of-india-glasgow": {
+"s": "listed",
+"r": "Pass",
+"d": "2026-03-09",
+"t": "Restaurant/Cafe/Canteen",
+"f": "845062",
+"q": "postcode",
+"c": 1.0,
+"rn": "Obsession Of India"
 }
 },
 "leads": [
@@ -11727,6 +11740,303 @@
 "dm": false
 },
 {
+"n": "Balakona Lebanese Restaurant & Shisha Lounge",
+"t": "Restaurant or café",
+"a": "138-140 Cromwell Road, LONDON",
+"pc": "",
+"mk": "London",
+"d": "",
+"f": "2026683",
+"dm": false,
+"ar": "Kensington and Chelsea"
+},
+{
+"n": "Madura Canteen",
+"t": "Restaurant or café",
+"a": "172-174 Kensington High Street, LONDON",
+"pc": "W8 7RG",
+"mk": "London",
+"d": "",
+"f": "2026682",
+"dm": false,
+"ar": "Kensington and Chelsea"
+},
+{
+"n": "Vitis Vivendum",
+"t": "Restaurant or café",
+"a": "70 Gloucester Road, LONDON",
+"pc": "SW7 4QT",
+"mk": "London",
+"d": "",
+"f": "2026678",
+"dm": false,
+"ar": "Kensington and Chelsea"
+},
+{
+"n": "Guinness World Records London",
+"t": "Restaurant or café",
+"a": "Unit 7.0.8 The O2 Centre Peninsula Square, Greenwich",
+"pc": "SE10 0DX",
+"mk": "London",
+"d": "",
+"f": "2026599",
+"dm": false,
+"ar": "Greenwich"
+},
+{
+"n": "IMMERSE SOCIAL CLUB",
+"t": "Restaurant or café",
+"a": "14 Leopold Road, Wimbledon, Merton",
+"pc": "SW19 7BD",
+"mk": "London",
+"d": "",
+"f": "2026483",
+"dm": false,
+"ar": "Merton"
+},
+{
+"n": "Cafe 110",
+"t": "Restaurant or café",
+"a": "110 Haydons Road, Wimbledon, Merton",
+"pc": "SW19 1AW",
+"mk": "London",
+"d": "",
+"f": "2026480",
+"dm": false,
+"ar": "Merton"
+},
+{
+"n": "Kaya’s Cafe",
+"t": "Restaurant or café",
+"a": "Unit 23 Mitcham Industrial Estate 117 Streatham Road, Mitcham, Merton",
+"pc": "CR4 2AP",
+"mk": "London",
+"d": "",
+"f": "2026478",
+"dm": false,
+"ar": "Merton"
+},
+{
+"n": "10 FBG UK Ltd t/a Meet Up",
+"t": "Restaurant or café",
+"a": "28 Vallance Road, London",
+"pc": "E1 5HR",
+"mk": "London",
+"d": "",
+"f": "2026452",
+"dm": false,
+"ar": "Tower Hamlets"
+},
+{
+"n": "Yomi Cake Ltd",
+"t": "Restaurant or café",
+"a": "74 Cheshire Street, London",
+"pc": "E2 6EH",
+"mk": "London",
+"d": "",
+"f": "2026451",
+"dm": false,
+"ar": "Tower Hamlets"
+},
+{
+"n": "Asaga Noodle bar",
+"t": "Restaurant or café",
+"a": "75 High Street, Bromley",
+"pc": "BR1 1JT",
+"mk": "London",
+"d": "",
+"f": "2026280",
+"dm": false,
+"ar": "Bromley"
+},
+{
+"n": "Best kebab and burgers",
+"t": "Restaurant or café",
+"a": "211 Garratt Lane, London",
+"pc": "SW18 4DS",
+"mk": "London",
+"d": "",
+"f": "2026276",
+"dm": false,
+"ar": "Wandsworth"
+},
+{
+"n": "QUINOA AREPA",
+"t": "Restaurant or café",
+"a": "253 Wimbledon Park Road, London, Wandsworth",
+"pc": "SW19 6NW",
+"mk": "London",
+"d": "",
+"f": "2026263",
+"dm": false,
+"ar": "Wandsworth"
+},
+{
+"n": "New Morly",
+"t": "Restaurant or café",
+"a": "164 Garratt Lane, London, Wandsworth",
+"pc": "SW18 4DA",
+"mk": "London",
+"d": "",
+"f": "2026258",
+"dm": false,
+"ar": "Wandsworth"
+},
+{
+"n": "Feel Good Coffee House",
+"t": "Restaurant or café",
+"a": "86 Mitcham Road, London",
+"pc": "SW17 9NG",
+"mk": "London",
+"d": "",
+"f": "2026245",
+"dm": false,
+"ar": "Wandsworth"
+},
+{
+"n": "Pitta forge",
+"t": "Restaurant or café",
+"a": "Putney Hotel 214 Upper Richmond Road, London, Wandsworth",
+"pc": "SW15 6TD",
+"mk": "London",
+"d": "",
+"f": "2026241",
+"dm": false,
+"ar": "Wandsworth"
+},
+{
+"n": "Las Pampas Argentine Steakhouse",
+"t": "Restaurant or café",
+"a": "22 Putney High Street, London, Wandsworth",
+"pc": "SW15 1SL",
+"mk": "London",
+"d": "",
+"f": "2026237",
+"dm": false,
+"ar": "Wandsworth"
+},
+{
+"n": "Ozen firin",
+"t": "Restaurant or café",
+"a": "Ozen Firin, 47a Chase Side, Southgate",
+"pc": "N14 5BP",
+"mk": "London",
+"d": "",
+"f": "2026236",
+"dm": false,
+"ar": "Enfield"
+},
+{
+"n": "PHO Seasons",
+"t": "Restaurant or café",
+"a": "108 Heath Road, Twickenham, Richmond Upon Thames",
+"pc": "TW1 4BW",
+"mk": "London",
+"d": "",
+"f": "2026012",
+"dm": false,
+"ar": "Richmond-Upon-Thames"
+},
+{
+"n": "Turkish Kitchen TW1",
+"t": "Restaurant or café",
+"a": "110 Heath Road, Twickenham, Richmond Upon Thames",
+"pc": "TW1 4BW",
+"mk": "London",
+"d": "",
+"f": "2026011",
+"dm": false,
+"ar": "Richmond-Upon-Thames"
+},
+{
+"n": "Lal bagh",
+"t": "Restaurant or café",
+"a": "374 Upper Richmond Road West, East Sheen, Richmond Upon Thames",
+"pc": "SW14 7JU",
+"mk": "London",
+"d": "",
+"f": "2026009",
+"dm": false,
+"ar": "Richmond-Upon-Thames"
+},
+{
+"n": "Little Tibet",
+"t": "Restaurant or café",
+"a": "169B High Street, Hampton Hill, Richmond Upon Thames",
+"pc": "TW12 1NL",
+"mk": "London",
+"d": "",
+"f": "2026006",
+"dm": false,
+"ar": "Richmond-Upon-Thames"
+},
+{
+"n": "biters twickenham limited",
+"t": "Restaurant or café",
+"a": "8 Whitton Road, Twickenham, Richmond Upon Thames",
+"pc": "TW1 1BJ",
+"mk": "London",
+"d": "",
+"f": "2026003",
+"dm": false,
+"ar": "Richmond-Upon-Thames"
+},
+{
+"n": "Old City Arms",
+"t": "Restaurant or café",
+"a": "107 Hammersmith Bridge Road, London, W6 9DA",
+"pc": "W6 9DA",
+"mk": "London",
+"d": "",
+"f": "2025886",
+"dm": false,
+"ar": "Hammersmith and Fulham"
+},
+{
+"n": "Chicken Valley  Hammersmith",
+"t": "Restaurant or café",
+"a": "184 King Street, London",
+"pc": "W6 0RA",
+"mk": "London",
+"d": "",
+"f": "2025883",
+"dm": false,
+"ar": "Hammersmith and Fulham"
+},
+{
+"n": "German Doner Kebab",
+"t": "Restaurant or café",
+"a": "67 High Street, New Malden",
+"pc": "KT3 4BT",
+"mk": "London",
+"d": "",
+"f": "2025871",
+"dm": false,
+"ar": "Kingston-Upon-Thames"
+},
+{
+"n": "Escape Hunt",
+"t": "Pub or bar",
+"a": "2 - 6 Alderman Judge Mall, Kingston Upon Thames",
+"pc": "KT1 1BS",
+"mk": "London",
+"d": "",
+"f": "2025870",
+"dm": false,
+"ar": "Kingston-Upon-Thames"
+},
+{
+"n": "The Royal Standard",
+"t": "Pub or bar",
+"a": "Royal Standard Hotel, 116 Albert Road, North Woolwich, London",
+"pc": "E16 2NQ",
+"mk": "London",
+"d": "",
+"f": "2025756",
+"dm": false,
+"ar": "Newham"
+},
+{
 "n": "Thali house ltd",
 "t": "Restaurant or café",
 "a": "420 Green Lane, Seven Kings",
@@ -11980,17 +12290,6 @@
 "ar": "Tower Hamlets"
 },
 {
-"n": "Subway",
-"t": "Restaurant or café",
-"a": "11-12 Harbour Exchange Square, London",
-"pc": "E14 9GE",
-"mk": "London",
-"d": "",
-"f": "2024040",
-"dm": false,
-"ar": "Tower Hamlets"
-},
-{
 "n": "Jhal Point",
 "t": "Restaurant or café",
 "a": "116 Mile End Road, London",
@@ -11998,17 +12297,6 @@
 "mk": "London",
 "d": "",
 "f": "2024036",
-"dm": false,
-"ar": "Tower Hamlets"
-},
-{
-"n": "Imad's Syrian Kitchen",
-"t": "Restaurant or café",
-"a": "Imad's Syrian Kitchen, 14 Blossom Street, London",
-"pc": "E1 6PL",
-"mk": "London",
-"d": "",
-"f": "2024033",
 "dm": false,
 "ar": "Tower Hamlets"
 },
@@ -13175,17 +13463,6 @@
 "mk": "London",
 "d": "",
 "f": "2022292",
-"dm": false,
-"ar": "Camden"
-},
-{
-"n": "8 Chinese",
-"t": "Restaurant or café",
-"a": "94 Fortune Green Road, London",
-"pc": "NW6 1DS",
-"mk": "London",
-"d": "",
-"f": "2022291",
 "dm": false,
 "ar": "Camden"
 },
@@ -14664,17 +14941,6 @@
 "ar": "Lambeth"
 },
 {
-"n": "Muhiim",
-"t": "Restaurant or café",
-"a": "Shop, 338 Streatham High Road, London",
-"pc": "SW16 6HH",
-"mk": "London",
-"d": "",
-"f": "2019596",
-"dm": false,
-"ar": "Lambeth"
-},
-{
 "n": "Calia",
 "t": "Restaurant or café",
 "a": "28 Streatham High Road, London",
@@ -16127,17 +16393,6 @@
 "ar": "Kingston-Upon-Thames"
 },
 {
-"n": "Big Juicy Burgers Kensington Ltd",
-"t": "Restaurant or café",
-"a": "7 Kenway Road, LONDON",
-"pc": "",
-"mk": "London",
-"d": "",
-"f": "2013240",
-"dm": false,
-"ar": "Kensington and Chelsea"
-},
-{
 "n": "REEMIES CAKES",
 "t": "Restaurant or café",
 "a": "38B Ledbury Road, LONDON",
@@ -16728,17 +16983,6 @@
 "mk": "London",
 "d": "",
 "f": "2009953",
-"dm": false,
-"ar": "Bromley"
-},
-{
-"n": "The Belmont Tap",
-"t": "Restaurant or café",
-"a": "2 Belmont Parade Green Lane, Chislehurst",
-"pc": "BR7 6AN",
-"mk": "London",
-"d": "",
-"f": "2009952",
 "dm": false,
 "ar": "Bromley"
 },
@@ -17898,17 +18142,6 @@
 "ar": "Bromley"
 },
 {
-"n": "Love A Slice",
-"t": "Restaurant or café",
-"a": "260 High Street, Beckenham",
-"pc": "BR3 1DZ",
-"mk": "London",
-"d": "",
-"f": "2002081",
-"dm": false,
-"ar": "Bromley"
-},
-{
 "n": "Restaurant Associates at Bank of America",
 "t": "Restaurant or café",
 "a": "26 Elmfield Road, Bromley",
@@ -17993,17 +18226,6 @@
 "mk": "London",
 "d": "",
 "f": "2002012",
-"dm": false,
-"ar": "Merton"
-},
-{
-"n": "Dishoom Permit Room",
-"t": "Restaurant or café",
-"a": "41 Wimbledon Hill Road, Wimbledon, Merton",
-"pc": "SW19 7NA",
-"mk": "London",
-"d": "",
-"f": "2002002",
 "dm": false,
 "ar": "Merton"
 },
@@ -18182,17 +18404,6 @@
 "f": "2001322",
 "dm": false,
 "ar": "Westminster"
-},
-{
-"n": "Swiss Butter",
-"t": "Restaurant or café",
-"a": "Unit 25 To 26  Gloucester Road Arcade, 128 Gloucester Road, LONDON",
-"pc": "SW7 4SF",
-"mk": "London",
-"d": "",
-"f": "2001275",
-"dm": false,
-"ar": "Kensington and Chelsea"
 },
 {
 "n": "eyeam world",
@@ -19130,17 +19341,6 @@
 "ar": "Wandsworth"
 },
 {
-"n": "Esquires Coffee",
-"t": "Restaurant or café",
-"a": "55 Green Lane, Northwood",
-"pc": "HA6 3AG",
-"mk": "London",
-"d": "",
-"f": "1992993",
-"dm": false,
-"ar": "Hillingdon"
-},
-{
 "n": "Hajveri Kebab & Grill / Kebabish Hayes",
 "t": "Restaurant or café",
 "a": "906 Uxbridge Road, Hayes",
@@ -19170,17 +19370,6 @@
 "mk": "London",
 "d": "",
 "f": "1992977",
-"dm": false,
-"ar": "Hillingdon"
-},
-{
-"n": "Khorshid Restaurant",
-"t": "Restaurant or café",
-"a": "81 High Street, Yiewsley",
-"pc": "UB7 7QH",
-"mk": "London",
-"d": "",
-"f": "1992972",
 "dm": false,
 "ar": "Hillingdon"
 },
@@ -19394,28 +19583,6 @@
 "ar": "Wandsworth"
 },
 {
-"n": "SYMPOSIO",
-"t": "Restaurant or café",
-"a": "45 London Road, Twickenham, Richmond Upon Thames",
-"pc": "TW1 3SZ",
-"mk": "London",
-"d": "",
-"f": "1991520",
-"dm": false,
-"ar": "Richmond-Upon-Thames"
-},
-{
-"n": "La Luna Di Luca - Casa Sarda",
-"t": "Restaurant or café",
-"a": "19 Friars Stile Road, Richmond, Richmond Upon Thames",
-"pc": "TW10 6NH",
-"mk": "London",
-"d": "",
-"f": "1991519",
-"dm": false,
-"ar": "Richmond-Upon-Thames"
-},
-{
 "n": "Headstone's clubhouse cafe",
 "t": "Restaurant or café",
 "a": "Museum Store And Office Headstone Manor Recreation Ground Pinner View, Harrow",
@@ -19436,17 +19603,6 @@
 "f": "1991035",
 "dm": false,
 "ar": "Islington"
-},
-{
-"n": "Mangobajito",
-"t": "Restaurant or café",
-"a": "Unit 8  Latimer Industrial Estate, 343-453 Latimer Road, LONDON",
-"pc": "W10 6RQ",
-"mk": "London",
-"d": "",
-"f": "1990997",
-"dm": false,
-"ar": "Kensington and Chelsea"
 },
 {
 "n": "The Rochester Cafe - Vauxhall",
@@ -19713,17 +19869,6 @@
 "ar": "Lambeth"
 },
 {
-"n": "Chestnut Cafe",
-"t": "Restaurant or café",
-"a": "13 Lewisham Road, Lewisham, Greenwich",
-"pc": "SE13 7QS",
-"mk": "London",
-"d": "",
-"f": "1989297",
-"dm": false,
-"ar": "Greenwich"
-},
-{
 "n": "The Duke/Tutti",
 "t": "Pub or bar",
 "a": "The Duke 125 Creek Road, Deptford, Greenwich",
@@ -19744,17 +19889,6 @@
 "f": "1989294",
 "dm": false,
 "ar": "Greenwich"
-},
-{
-"n": "Shahs Halal Food",
-"t": "Restaurant or café",
-"a": "86a Victoria Road, Ruislip",
-"pc": "HA4 0AL",
-"mk": "London",
-"d": "",
-"f": "1989218",
-"dm": false,
-"ar": "Hillingdon"
 },
 {
 "n": "The Sarnie Shack LTD",
@@ -19834,17 +19968,6 @@
 "ar": "Richmond-Upon-Thames"
 },
 {
-"n": "Millstone Cafe",
-"t": "Restaurant or café",
-"a": "39 Hampton Road, Twickenham, Richmond Upon Thames",
-"pc": "TW2 5QE",
-"mk": "London",
-"d": "",
-"f": "1988123",
-"dm": false,
-"ar": "Richmond-Upon-Thames"
-},
-{
 "n": "Pixie Thai Kitchen",
 "t": "Restaurant or café",
 "a": "The Hand And Flower Upper Ham Road, Ham, Richmond Upon Thames",
@@ -19865,116 +19988,6 @@
 "f": "1988116",
 "dm": false,
 "ar": "Richmond-Upon-Thames"
-},
-{
-"n": "The Railway Bell",
-"t": "Pub or bar",
-"a": "The Railway Bell Station Road Hampton",
-"pc": "TW12 2AP",
-"mk": "London",
-"d": "",
-"f": "1988115",
-"dm": false,
-"ar": "Richmond-Upon-Thames"
-},
-{
-"n": "Olympic Studios",
-"t": "Restaurant or café",
-"a": "117 - 123 Church Road, Barnes, Richmond Upon Thames",
-"pc": "SW13 9HL",
-"mk": "London",
-"d": "",
-"f": "1988114",
-"dm": false,
-"ar": "Richmond-Upon-Thames"
-},
-{
-"n": "The Hand and Flower",
-"t": "Pub or bar",
-"a": "Ground Floor Saint Andrews House Upper Ham Road, Ham, Richmond Upon Thames",
-"pc": "TW10 5LA",
-"mk": "London",
-"d": "",
-"f": "1988110",
-"dm": false,
-"ar": "Richmond-Upon-Thames"
-},
-{
-"n": "Daisy",
-"t": "Restaurant or café",
-"a": "18 Coombe Lane, Raynes Park, Merton",
-"pc": "SW20 8ND",
-"mk": "London",
-"d": "",
-"f": "1988106",
-"dm": false,
-"ar": "Merton"
-},
-{
-"n": "SushiDog Wimbledon",
-"t": "Restaurant or café",
-"a": "7 Wimbledon Bridge, Wimbledon, Merton",
-"pc": "SW19 7NH",
-"mk": "London",
-"d": "",
-"f": "1988103",
-"dm": false,
-"ar": "Merton"
-},
-{
-"n": "MOJU SPICE",
-"t": "Restaurant or café",
-"a": "222 Merton High Street, Colliers Wood, Merton",
-"pc": "SW19 1AU",
-"mk": "London",
-"d": "",
-"f": "1988101",
-"dm": false,
-"ar": "Merton"
-},
-{
-"n": "Papa Johns Pizza",
-"t": "Restaurant or café",
-"a": "25 London Road, Morden, Merton",
-"pc": "SM4 5HT",
-"mk": "London",
-"d": "",
-"f": "1988097",
-"dm": false,
-"ar": "Merton"
-},
-{
-"n": "Lexington @ State Street London",
-"t": "Restaurant or café",
-"a": "20 Churchill Place, London",
-"pc": "E14 5HJ",
-"mk": "London",
-"d": "",
-"f": "1987973",
-"dm": false,
-"ar": "Tower Hamlets"
-},
-{
-"n": "H&W Catering Ltd",
-"t": "Restaurant or café",
-"a": "Ensign House, Admirals Way, London",
-"pc": "E14 9XQ",
-"mk": "London",
-"d": "",
-"f": "1987970",
-"dm": false,
-"ar": "Tower Hamlets"
-},
-{
-"n": "Sugaroholic / Layali Laban",
-"t": "Restaurant or café",
-"a": "7 The Mall, Heathway, Dagenham",
-"pc": "RM10 8RE",
-"mk": "London",
-"d": "",
-"f": "1987831",
-"dm": false,
-"ar": "Barking and Dagenham"
 },
 {
 "n": "Bath Community Kitchen",
@@ -22221,17 +22234,6 @@
 "ar": ""
 },
 {
-"n": "KAI",
-"t": "Restaurant or café",
-"a": "3 Great Hampton Street, Birmingham",
-"pc": "B18 6AQ",
-"mk": "Birmingham",
-"d": "",
-"f": "2005993",
-"dm": false,
-"ar": ""
-},
-{
 "n": "Kumaya Izakaya",
 "t": "Restaurant or café",
 "a": "Unit 5 The Wing Yip Centre, 278 Thimble Mill Lane, Birmingham",
@@ -22738,17 +22740,6 @@
 "ar": ""
 },
 {
-"n": "Biryani station",
-"t": "Restaurant or café",
-"a": "1070 Stratford Road, Hall Green, Birmingham",
-"pc": "B28 8AD",
-"mk": "Birmingham",
-"d": "",
-"f": "1993756",
-"dm": false,
-"ar": ""
-},
-{
 "n": "Westmid Foods Services Ltd",
 "t": "Restaurant or café",
 "a": "2 York Road, Hall Green, Birmingham",
@@ -22976,6 +22967,28 @@
 "mk": "Birmingham",
 "d": "",
 "f": "1988570",
+"dm": false,
+"ar": ""
+},
+{
+"n": "Riverine Rabbit",
+"t": "Restaurant or café",
+"a": "1464  Pershore Road, Bournville, Birmingham",
+"pc": "B30 2NT",
+"mk": "Birmingham",
+"d": "",
+"f": "1988569",
+"dm": false,
+"ar": ""
+},
+{
+"n": "motoo's",
+"t": "Restaurant or café",
+"a": "415 Golden Hillock Road, Birmingham",
+"pc": "B11 2QL",
+"mk": "Birmingham",
+"d": "",
+"f": "1988529",
 "dm": false,
 "ar": ""
 },
@@ -26027,28 +26040,6 @@
 "ar": ""
 },
 {
-"n": "CROESO COFFEE",
-"t": "Restaurant or café",
-"a": "24 Penarth Road, Butetown, Cardiff",
-"pc": "CF10 5DN",
-"mk": "Cardiff",
-"d": "",
-"f": "1944210",
-"dm": false,
-"ar": ""
-},
-{
-"n": "Zone play",
-"t": "Restaurant or café",
-"a": "5 Stadium Close, Leckwith, Cardiff",
-"pc": "CF11 8TS",
-"mk": "Cardiff",
-"d": "",
-"f": "1944200",
-"dm": false,
-"ar": ""
-},
-{
 "n": "Caffanova",
 "t": "Restaurant or café",
 "a": "56 North Road, Cathays, Cardiff",
@@ -27343,17 +27334,6 @@
 "mk": "Leeds",
 "d": "",
 "f": "2007053",
-"dm": false,
-"ar": ""
-},
-{
-"n": "Buttercups",
-"t": "Restaurant or café",
-"a": "Unit 2, Westgate Arcade, 11 Westgate, Otley",
-"pc": "LS21 3AT",
-"mk": "Leeds",
-"d": "",
-"f": "2006823",
 "dm": false,
 "ar": ""
 },
@@ -28949,6 +28929,17 @@
 "mk": "Leeds",
 "d": "",
 "f": "1923682",
+"dm": false,
+"ar": ""
+},
+{
+"n": "Bawdar Kitchen/Clucking HELLLL",
+"t": "Restaurant or café",
+"a": "53 Stanningley Road, Leeds",
+"pc": "LS12 3ND",
+"mk": "Leeds",
+"d": "",
+"f": "1922823",
 "dm": false,
 "ar": ""
 },
@@ -36004,17 +35995,6 @@
 "ar": ""
 },
 {
-"n": "Megans By The Spires",
-"t": "Restaurant or café",
-"a": "24 - 26 George Street, Oxford, Oxfordshire",
-"pc": "OX1 2AE",
-"mk": "Oxford",
-"d": "",
-"f": "1941711",
-"dm": false,
-"ar": ""
-},
-{
 "n": "Gatineau",
 "t": "Restaurant or café",
 "a": "University Church Of St Mary The Virgin, High Street, Oxford, Oxfordshire",
@@ -36033,6 +36013,28 @@
 "mk": "Oxford",
 "d": "",
 "f": "1904924",
+"dm": false,
+"ar": ""
+},
+{
+"n": "Unity Underground",
+"t": "Pub or bar",
+"a": " 547 Ecclesall Road, Sheffield",
+"pc": "S11 8PR",
+"mk": "Sheffield",
+"d": "",
+"f": "2025962",
+"dm": false,
+"ar": ""
+},
+{
+"n": "Elios Lounge & Bar",
+"t": "Pub or bar",
+"a": " 732 Attercliffe Road, Sheffield",
+"pc": "S9 3RQ",
+"mk": "Sheffield",
+"d": "",
+"f": "2025949",
 "dm": false,
 "ar": ""
 },
@@ -36059,17 +36061,6 @@
 "ar": ""
 },
 {
-"n": "Gönn Café",
-"t": "Restaurant or café",
-"a": " 863 Ecclesall Road, Sheffield",
-"pc": "S11 8TJ",
-"mk": "Sheffield",
-"d": "",
-"f": "2016996",
-"dm": false,
-"ar": ""
-},
-{
 "n": "Manfred's",
 "t": "Restaurant or café",
 "a": " 1 Rustlings Road, Sheffield",
@@ -36077,17 +36068,6 @@
 "mk": "Sheffield",
 "d": "",
 "f": "2016995",
-"dm": false,
-"ar": ""
-},
-{
-"n": "Gooey",
-"t": "Restaurant or café",
-"a": "Unit 162 75 High Street, The Meadowhall Centre, Sheffield",
-"pc": "S9 1EP",
-"mk": "Sheffield",
-"d": "",
-"f": "2016990",
 "dm": false,
 "ar": ""
 },
@@ -36235,7 +36215,7 @@
 "ar": ""
 },
 {
-"n": "KolAM house",
+"n": "Kolam House",
 "t": "Restaurant or café",
 "a": " 28 Snig Hill, Sheffield",
 "pc": "S3 8NB",
@@ -36543,17 +36523,6 @@
 "ar": ""
 },
 {
-"n": "Pat Midgley Community Cafe",
-"t": "Restaurant or café",
-"a": " 331 Manor Oaks Road, Sheffield",
-"pc": "S2 5EE",
-"mk": "Sheffield",
-"d": "",
-"f": "1939222",
-"dm": false,
-"ar": ""
-},
-{
 "n": "Watt Bar & Kitchen (Dual use cafe & Bar)",
 "t": "Restaurant or café",
 "a": " 150 Charles Street, Sheffield",
@@ -36704,17 +36673,6 @@
 "mk": "Sheffield",
 "d": "",
 "f": "1842784",
-"dm": false,
-"ar": ""
-},
-{
-"n": "The Hide Studios",
-"t": "Restaurant or café",
-"a": " Scotland Street, Sheffield",
-"pc": "S3 7AA",
-"mk": "Sheffield",
-"d": "",
-"f": "1842773",
 "dm": false,
 "ar": ""
 },
@@ -36873,6 +36831,17 @@
 "ar": ""
 },
 {
+"n": "Sheffield Dragons (Martial Arts Club)",
+"t": "Restaurant or café",
+"a": " 8 Orgreave Drive, Sheffield",
+"pc": "S13 9NR",
+"mk": "Sheffield",
+"d": "",
+"f": "948592",
+"dm": false,
+"ar": ""
+},
+{
 "n": "The Strad",
 "t": "Pub or bar",
 "a": " 101 Stradbroke Drive, Sheffield",
@@ -36917,28 +36886,6 @@
 "ar": ""
 },
 {
-"n": "Big Tree",
-"t": "Restaurant or café",
-"a": " 842 Chesterfield Road, Sheffield",
-"pc": "S8 0SF",
-"mk": "Sheffield",
-"d": "",
-"f": "711928",
-"dm": false,
-"ar": ""
-},
-{
-"n": "Tasty's Peri Peri",
-"t": "Restaurant or café",
-"a": " 30 Bellhouse Road, Sheffield",
-"pc": "S5 6HL",
-"mk": "Sheffield",
-"d": "",
-"f": "591072",
-"dm": false,
-"ar": ""
-},
-{
 "n": "The Sandwichery",
 "t": "Restaurant or café",
 "a": " 480 Retford Road, Sheffield",
@@ -36946,28 +36893,6 @@
 "mk": "Sheffield",
 "d": "",
 "f": "578746",
-"dm": false,
-"ar": ""
-},
-{
-"n": "Noodle Inn",
-"t": "Restaurant or café",
-"a": " 156 London Road, Sheffield",
-"pc": "S2 4LT",
-"mk": "Sheffield",
-"d": "",
-"f": "505691",
-"dm": false,
-"ar": ""
-},
-{
-"n": "Kurdistan Restaurant",
-"t": "Restaurant or café",
-"a": "34-36 Spital Hill, Sheffield",
-"pc": "S4 7LG",
-"mk": "Sheffield",
-"d": "",
-"f": "481244",
 "dm": false,
 "ar": ""
 },
@@ -37001,17 +36926,6 @@
 "mk": "Sheffield",
 "d": "",
 "f": "451898",
-"dm": false,
-"ar": ""
-},
-{
-"n": "Walkley Cottage",
-"t": "Restaurant or café",
-"a": " 46 Bole Hill Road, Sheffield",
-"pc": "S6 5DD",
-"mk": "Sheffield",
-"d": "",
-"f": "438241",
 "dm": false,
 "ar": ""
 },
@@ -37320,17 +37234,6 @@
 "mk": "York",
 "d": "",
 "f": "246354",
-"dm": false,
-"ar": ""
-},
-{
-"n": "Shi Shang Restaurant",
-"t": "Restaurant or café",
-"a": "2 Fawcett Street, York",
-"pc": "YO10 4AH",
-"mk": "York",
-"d": "",
-"f": "245980",
 "dm": false,
 "ar": ""
 },

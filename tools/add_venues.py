@@ -61,7 +61,7 @@ COARSE = {
 CC = {'United Kingdom': 'GB', 'Ireland': 'IE', 'Netherlands': 'NL', 'Mexico': 'MX', 'Italy': 'IT', 'Australia': 'AU',
       'United States': 'US', 'France': 'FR', 'Spain': 'ES', 'Greece': 'GR', 'Barbados': 'BB', 'New Zealand': 'NZ',
       'Czech Republic': 'CZ', 'Iceland': 'IS', 'Denmark': 'DK', 'Jamaica': 'JM', 'Thailand': 'TH', 'Japan': 'JP',
-      'India': 'IN', 'Portugal': 'PT', 'Singapore': 'SG', 'Germany': 'DE'}
+      'India': 'IN', 'Portugal': 'PT', 'Singapore': 'SG', 'Germany': 'DE', 'Cuba': 'CU'}
 
 
 def load(fn, var):
@@ -113,7 +113,7 @@ def main(vfn, ifn, pcfn=None):
         if v['co'] and v['r']:
             region_of.setdefault(v['co'], v['r'])
     region_of.setdefault('Netherlands', 'Europe')
-    for _co, _r in (('Czech Republic', 'Europe'), ('Iceland', 'Europe'), ('Jamaica', 'North America')):
+    for _co, _r in (('Czech Republic', 'Europe'), ('Iceland', 'Europe'), ('Jamaica', 'North America'), ('Cuba', 'North America')):
         region_of.setdefault(_co, _r)
 
     # postcodes for exact addresses

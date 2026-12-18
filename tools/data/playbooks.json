@@ -90,7 +90,7 @@
   {
    "principle": "Scale the essential (Meyer 2026)",
    "measure": "Mains listed against mains that cover half of demand",
-   "reading": "16.4 against 8",
+   "reading": "16.4 against 7",
    "verdict": "Gap"
   },
   {
@@ -108,7 +108,7 @@
   {
    "principle": "Meet the unrecognised need (Conley)",
    "measure": "Clear moves menus have not yet caught up with",
-   "reading": "Soup 4.6% to 8.9%; alcohol-free 12.0% of soft drinks",
+   "reading": "Soup 4.6% to 8.8%; alcohol-free 12.0% of soft drinks",
    "verdict": "Emerging"
   },
   {
@@ -120,7 +120,7 @@
   {
    "principle": "Earn the recommendation (Reichheld, Pine and Gilmore)",
    "measure": "Share of venue mentions held by the ten most-named venues",
-   "reading": "9.7%; 23.2% go to venues named once",
+   "reading": "9.7%; 23.3% go to venues named once",
    "verdict": "Mixed"
   }
  ],
@@ -128,7 +128,7 @@
   "hygiene_pass": 200,
   "hygiene_rated": 220,
   "top10_share": 9.7,
-  "once_share": 23.2
+  "once_share": 23.3
  },
  "lens": {
   "dessert": "last",

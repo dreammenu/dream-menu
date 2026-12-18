@@ -1,0 +1,401 @@
+{
+ "note": "Venue mentions for interviews 1372-1377 (sheet rows 1313-1318), coded by Claude on 18 Dec 2026 from the answers; the sheet venue columns were empty. Left out: places named by their own owner as his workplace (Brasas by The Peruvian, The Bonnington), unnamed places (a Chinese place in Ocean Terminal, juice by a pool in the UAE, gelato in Taormina, a street food market in Thailand). Crabshakk with no branch named is the Finnieston original, as in earlier rows (the scallops in anchovy butter); El Perro Negro with no branch named is the listed Woodlands venue, as in earlier rows. Plaza Khao Gaeng is pinned at the Covent Garden site the guest named. Khao Soi Maesai is credited under the answer's code (laksa, published as noodles), by the one-venue rule.",
+ "new_venues": [
+  {
+   "i": "bar-del-pla-barcelona",
+   "n": "Bar del Pla",
+   "c": "Barcelona",
+   "tw": "",
+   "co": "Spain",
+   "na": "",
+   "p": "city",
+   "la": 41.3851,
+   "lo": 2.1802,
+   "ad": "Barcelona",
+   "no": "Placed in the city named by the guest; exact spot not known."
+  },
+  {
+   "i": "khao-soi-maesai-chiang-mai",
+   "n": "Khao Soi Maesai",
+   "c": "Chiang Mai",
+   "tw": "",
+   "co": "Thailand",
+   "na": "",
+   "p": "city",
+   "la": 18.7953,
+   "lo": 98.979,
+   "ad": "Chiang Mai",
+   "no": "Placed in the city named by the guest; exact spot not known. The guest wrote Khao Soi Maesi."
+  },
+  {
+   "i": "angeethi-by-sagar-massey-glasgow",
+   "n": "Angeethi by Sagar Massey",
+   "c": "Glasgow",
+   "tw": "",
+   "co": "United Kingdom",
+   "na": "Scotland",
+   "p": "street",
+   "la": 55.8459,
+   "lo": -4.3415,
+   "ad": "1835 Paisley Road West, Glasgow G52 3SX",
+   "no": "Address found online (Paisley Road West, Cardonald); pin placed on the street."
+  },
+  {
+   "i": "i-sapori-di-parthenope-naples",
+   "n": "I Sapori di Parthenope",
+   "c": "Naples",
+   "tw": "",
+   "co": "Italy",
+   "na": "",
+   "p": "street",
+   "la": 40.8518,
+   "lo": 14.27,
+   "ad": "Piazza Garibaldi, Naples",
+   "no": "Placed on Piazza Garibaldi as the guest named; exact spot not known."
+  },
+  {
+   "i": "ostaria-pignatelli-naples",
+   "n": "Ostaria Pignatelli",
+   "c": "Naples",
+   "tw": "",
+   "co": "Italy",
+   "na": "",
+   "p": "street",
+   "la": 40.8338,
+   "lo": 14.2296,
+   "ad": "Riviera di Chiaia 216, Naples",
+   "no": "Address found online (Riviera di Chiaia); pin placed on the street."
+  },
+  {
+   "i": "pasticceria-poppella-naples",
+   "n": "Pasticceria Poppella",
+   "c": "Naples",
+   "tw": "",
+   "co": "Italy",
+   "na": "",
+   "p": "street",
+   "la": 40.8601,
+   "lo": 14.2494,
+   "ad": "Via Arena della Sanità, Naples",
+   "no": "Address found online (the original shop in the Sanità quarter); pin placed on the street."
+  },
+  {
+   "i": "el-floridita-havana",
+   "n": "El Floridita",
+   "c": "Havana",
+   "tw": "",
+   "co": "Cuba",
+   "na": "",
+   "p": "city",
+   "la": 23.1367,
+   "lo": -82.3589,
+   "ad": "Havana",
+   "no": "Placed in the city named by the guest; exact spot not known."
+  },
+  {
+   "i": "mercato-ballaro-palermo",
+   "n": "Mercato Ballarò",
+   "c": "Palermo",
+   "tw": "",
+   "co": "Italy",
+   "na": "",
+   "p": "city",
+   "la": 38.1112,
+   "lo": 13.36,
+   "ad": "Palermo",
+   "no": "Street food market. Placed in the city named by the guest; exact spot not known."
+  },
+  {
+   "i": "the-whitehouse-restaurant-lochaline",
+   "n": "The Whitehouse Restaurant",
+   "c": "Lochaline",
+   "tw": "",
+   "co": "United Kingdom",
+   "na": "Scotland",
+   "p": "town",
+   "la": 56.5365,
+   "lo": -5.7763,
+   "ad": "Lochaline, Morvern",
+   "no": "Placed in the village named by the guest; exact spot not known."
+  },
+  {
+   "i": "plaza-khao-gaeng-covent-garden-london",
+   "n": "Plaza Khao Gaeng Covent Garden",
+   "c": "London",
+   "tw": "Covent Garden",
+   "co": "United Kingdom",
+   "na": "England",
+   "p": "street",
+   "la": 51.5103,
+   "lo": -0.1249,
+   "ad": "6 Bedford Street, London WC2E 9HZ",
+   "no": "Address found online (Bedford Street, Covent Garden); pin placed on the street. The guest wrote Plaza Koa geang."
+  },
+  {
+   "i": "borough-market-london",
+   "n": "Borough Market",
+   "c": "London",
+   "tw": "Borough",
+   "co": "United Kingdom",
+   "na": "England",
+   "p": "street",
+   "la": 51.5055,
+   "lo": -0.0905,
+   "ad": "Southwark Street, London",
+   "no": "Food market. Placed on Southwark Street; exact spot not known."
+  },
+  {
+   "i": "au-pied-de-cochon-paris",
+   "n": "Au Pied de Cochon",
+   "c": "Paris",
+   "tw": "",
+   "co": "France",
+   "na": "",
+   "p": "city",
+   "la": 48.8632,
+   "lo": 2.3431,
+   "ad": "Paris",
+   "no": "Placed in the city named by the guest; exact spot not known."
+  },
+  {
+   "i": "obsession-of-india-glasgow",
+   "n": "Obsession of India",
+   "c": "Glasgow",
+   "tw": "",
+   "co": "United Kingdom",
+   "na": "Scotland",
+   "p": "street",
+   "la": 55.8572,
+   "lo": -4.244,
+   "ad": "25 High Street, Glasgow G1 1LX",
+   "no": "Address found online (High Street, by Glasgow Cross); pin placed on the street."
+  }
+ ],
+ "fix_venues": {},
+ "mentions": [
+  {
+   "row": "1313",
+   "v": "bar-del-pla-barcelona",
+   "course": "s",
+   "dish": "Wasabi mushrooms",
+   "cat": "Mushrooms",
+   "q": "Wasabi mushrooms from Bar del Pla in Barcelona"
+  },
+  {
+   "row": "1313",
+   "v": "khao-soi-maesai-chiang-mai",
+   "course": "m",
+   "dish": "Khao soi",
+   "cat": "Laksa",
+   "q": "Khao soi, in a dream world from Khao Soi Maesai in Chiang Mai"
+  },
+  {
+   "row": "1313",
+   "v": "bar-dani-glasgow",
+   "course": "h",
+   "dish": "",
+   "cat": null,
+   "q": "Bar Dani: unfussy excellence, the ideal place for a lunch that accidentally turns into a dinner"
+  },
+  {
+   "row": "1313",
+   "v": "angeethi-by-sagar-massey-glasgow",
+   "course": "h",
+   "dish": "",
+   "cat": null,
+   "q": "Angeethi by Sagar Massey"
+  },
+  {
+   "row": "1314",
+   "v": "l-escargot-bleu-edinburgh",
+   "course": "s",
+   "dish": "Tartare",
+   "cat": "Steak tartare / carpaccio",
+   "q": "Tartare at L'Escargot Bleu: punchy and seasoned just right"
+  },
+  {
+   "row": "1314",
+   "v": "i-sapori-di-parthenope-naples",
+   "course": "m",
+   "dish": "Spaghetti with 'o suffritto",
+   "cat": "Pasta (other)",
+   "q": "Spaghetti with 'o suffritto at Sapori di Parthenope: old-school Naples"
+  },
+  {
+   "row": "1314",
+   "v": "ostaria-pignatelli-naples",
+   "course": "d",
+   "dish": "Melanzane alla parmigiana",
+   "cat": "Aubergine",
+   "q": "Melanzane alla parmigiana; eating out, my best was in Ostaria Pignatelli"
+  },
+  {
+   "row": "1314",
+   "v": "pasticceria-poppella-naples",
+   "course": "p",
+   "dish": "Fiocchi di neve",
+   "cat": "Cannoli / Italian pastries",
+   "q": "Fiocchi di neve in Pasticceria Poppella. The classic cream-filled ones, every time"
+  },
+  {
+   "row": "1314",
+   "v": "el-floridita-havana",
+   "course": "a",
+   "dish": "Strawberry daiquiri",
+   "cat": "Daiquiri",
+   "q": "Strawberry daiquiri at El Floridita, Havana, with the live music and the buzz of the room"
+  },
+  {
+   "row": "1314",
+   "v": "l-escargot-bleu-edinburgh",
+   "course": "h",
+   "dish": "",
+   "cat": null,
+   "q": "L'Escargot Bleu, Edinburgh"
+  },
+  {
+   "row": "1314",
+   "v": "mercato-ballaro-palermo",
+   "course": "h",
+   "dish": "",
+   "cat": null,
+   "q": "Mercato Ballarò, street food market in Palermo"
+  },
+  {
+   "row": "1315",
+   "v": "edinbane-lodge-x",
+   "course": "s",
+   "dish": "Hand-dived scallop with smoked dulse and cucumber",
+   "cat": "Scallops",
+   "q": "Hand-dived scallop with smoked dulse and cucumber, Edinbane Lodge, Skye"
+  },
+  {
+   "row": "1315",
+   "v": "swadish-glasgow",
+   "course": "m",
+   "dish": "Butter chicken",
+   "cat": "Butter chicken",
+   "q": "Butter chicken at Swadish, Merchant City"
+  },
+  {
+   "row": "1315",
+   "v": "ka-pao-x",
+   "course": "d",
+   "dish": "Corn ribs",
+   "cat": "Corn ribs / elote",
+   "q": "Corn ribs at Ka Pao, West End"
+  },
+  {
+   "row": "1315",
+   "v": "the-whitehouse-restaurant-lochaline",
+   "course": "p",
+   "dish": "Yogurt panna cotta with dark chocolate delice and blackberries",
+   "cat": "Panna cotta",
+   "q": "Yogurt panna cotta with dark chocolate delice and blackberries, The Whitehouse Restaurant, Lochaline"
+  },
+  {
+   "row": "1315",
+   "v": "cafe-cuil-x",
+   "course": "k",
+   "dish": "Cùil-Aid",
+   "cat": "Italian / craft soda",
+   "q": "Cùil-Aid (plum, ginger and bog myrtle), Café Cùil, Skye"
+  },
+  {
+   "row": "1315",
+   "v": "cardinal-edinburgh",
+   "course": "a",
+   "dish": "Late Harvest",
+   "cat": "Cocktail (other / named house cocktail)",
+   "q": "Late Harvest (crab apple whisky, honey, peach, muscat), Cardinal"
+  },
+  {
+   "row": "1315",
+   "v": "el-perro-negro-woodlands-x",
+   "course": "h",
+   "dish": "",
+   "cat": null,
+   "q": "I haven't been to El Perro Negro yet and would love to try it"
+  },
+  {
+   "row": "1315",
+   "v": "josie-pops-kitchen-glasgow",
+   "course": "h",
+   "dish": "",
+   "cat": null,
+   "q": "Josie Pops Filipino Kitchen at the Barras: try the chicken pastil"
+  },
+  {
+   "row": "1316",
+   "v": "plaza-khao-gaeng-covent-garden-london",
+   "course": "h",
+   "dish": "",
+   "cat": null,
+   "q": "Plaza Khao Gaeng, Covent Garden: my favourite spot for southern Thai"
+  },
+  {
+   "row": "1316",
+   "v": "borough-market-london",
+   "course": "h",
+   "dish": "",
+   "cat": null,
+   "q": "For London, Borough Market is great"
+  },
+  {
+   "row": "1317",
+   "v": "crabshakk-finnieston-x",
+   "course": "s",
+   "dish": "Anchovy scallops",
+   "cat": "Scallops",
+   "q": "The anchovy scallops from Crabshakk, possibly the finest starter I have ever eaten"
+  },
+  {
+   "row": "1317",
+   "v": "au-pied-de-cochon-paris",
+   "course": "m",
+   "dish": "The Temptation of Saint Anthony",
+   "cat": "Pork (other)",
+   "q": "\"The Temptation of Saint Anthony\" from Au Pied de Cochon in Paris: an unreal celebration of pork"
+  },
+  {
+   "row": "1317",
+   "v": "obsession-of-india-glasgow",
+   "course": "h",
+   "dish": "",
+   "cat": null,
+   "q": "Obsession of India on the High Street, Glasgow"
+  },
+  {
+   "row": "1317",
+   "v": "banh-mi-tea-x",
+   "course": "h",
+   "dish": "",
+   "cat": null,
+   "q": "Banh Mi and Tea in Partick"
+  },
+  {
+   "row": "1318",
+   "v": "kyloe-x",
+   "course": "m",
+   "dish": "Steak",
+   "cat": "Steak (unspecified cut)",
+   "q": "A really good steak from Kyloe in Edinburgh: good-quality meat, simply cooked"
+  },
+  {
+   "row": "1318",
+   "v": "nauticus-x",
+   "course": "a",
+   "dish": "Old Fashioned",
+   "cat": "Old Fashioned",
+   "q": "A good Old Fashioned from Nauticus in Leith"
+  },
+  {
+   "row": "1318",
+   "v": "dogstar-x",
+   "course": "h",
+   "dish": "",
+   "cat": null,
+   "q": "Dogstar in Leith: somewhere I've been meaning to get to"
+  }
+ ]
+}

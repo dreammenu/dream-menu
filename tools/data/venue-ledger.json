@@ -1,5 +1,5 @@
 {
-"note": "Checked venue ledger (12 Dec 2026): one record per sheet answer (MENU RESPONSES, columns H:Y) and venue it names. venue = site venue id; new_place = a place the guest named that is not on the map yet. source: auto (venue cell matched the answer), queue (read by hand), queue+ (a second place in the same answer), added (hand-checked extra). Duplicate submissions (rows 70, 971) excluded. source audit: added by the 13 Dec 2026 completeness check (a venue the answer names that the first read missed). Corner Shop check (11 Dec 2026): row 1067 (cream soda from 'your local Scottish corner shop') names no venue and is removed; rows 345 and 623 (chorizo toast) recoded Chorizo. Coding consistency audit (11 Dec 2026): every record's dish now uses the same code as the food or drink data for that answer (single-venue answers) or a code from the same course list (answers naming several venues); see tools/fix_coding_2026_12_14.py. Follow-up (11 Dec 2026): rows 1028 (Table 2) and 805 (a pastry section) name no venue; row 996 dish is Other (tools/fix_coding_2026_12_14b.py). Follow-up (11 Dec 2026): rows 181, 448, 1288 and 1149 credited with a code from their own course (tools/fix_coding_2026_12_14c.py). 11 Dec 2026 sheet alignment: rows 280 (Spoon Me), 367 (Trees Restaurant) and 943 (Giovanni's) name places not on the map, recorded as new_place.",
+"note": "Checked venue ledger (12 Dec 2026): one record per sheet answer (MENU RESPONSES, columns H:Y) and venue it names. venue = site venue id; new_place = a place the guest named that is not on the map yet. source: auto (venue cell matched the answer), queue (read by hand), queue+ (a second place in the same answer), added (hand-checked extra). Duplicate submissions (rows 70, 971) excluded. source audit: added by the 13 Dec 2026 completeness check (a venue the answer names that the first read missed). Corner Shop check (11 Dec 2026): row 1067 (cream soda from 'your local Scottish corner shop') names no venue and is removed; rows 345 and 623 (chorizo toast) recoded Chorizo. Coding consistency audit (11 Dec 2026): every record's dish now uses the same code as the food or drink data for that answer (single-venue answers) or a code from the same course list (answers naming several venues); see tools/fix_coding_2026_12_14.py. Follow-up (11 Dec 2026): rows 1028 (Table 2) and 805 (a pastry section) name no venue; row 996 dish is Other (tools/fix_coding_2026_12_14b.py). Follow-up (11 Dec 2026): rows 181, 448, 1288 and 1149 credited with a code from their own course (tools/fix_coding_2026_12_14c.py). 11 Dec 2026 sheet alignment: rows 280 (Spoon Me), 367 (Trees Restaurant) and 943 (Giovanni's) name places not on the map, recorded as new_place. Rows 1313-1318 (interviews 1372-1377) added 18 Dec 2026 from tools/data/new-venues-2026-12-18.json.",
 "records": [
 {
 "row": 2,
@@ -32710,6 +32710,176 @@
 "new_place": "Giovanni's (Royal Caribbean cruises)",
 "source": "audit",
 "evidence": "Spaghetti Carbonara from Giovanni's on Royal Caribbean Cruises"
+},
+{
+"row": 1313,
+"course": "s",
+"dish": "Mushrooms",
+"dish_label": "Mushrooms",
+"venue": "bar-del-pla-barcelona",
+"new_place": null,
+"source": "queue",
+"evidence": "Wasabi mushrooms from Bar del Pla in Barcelona"
+},
+{
+"row": 1313,
+"course": "m",
+"dish": "Laksa",
+"dish_label": "Noodles and ramen",
+"venue": "khao-soi-maesai-chiang-mai",
+"new_place": null,
+"source": "queue",
+"evidence": "Malaysian Curry Laksa or Khao Soi (in glasgow from anywhere i can get it but in a dream world from Khao Soi Maesi in Chiang Mai. You know its good if they literally only sell one dish!)"
+},
+{
+"row": 1314,
+"course": "s",
+"dish": "Steak tartare / carpaccio",
+"dish_label": "Steak tartare and carpaccio",
+"venue": "l-escargot-bleu-edinburgh",
+"new_place": null,
+"source": "queue",
+"evidence": "Tartare — L’Escargot Bleu, Edinburgh. Punchy and seasoned just right. In my younger days, I’d have ordered two."
+},
+{
+"row": 1314,
+"course": "m",
+"dish": "Pasta (other)",
+"dish_label": "Pasta",
+"venue": "i-sapori-di-parthenope-naples",
+"new_place": null,
+"source": "queue",
+"evidence": "Spaghetti with ’o suffritto Sapori di Parthenope in Piazza Garibaldi, Naples, It’s old-school Naples. Pork offal cooked down with tomato and chilli until the sauce is rich and fiery. That’s my kind of pasta."
+},
+{
+"row": 1314,
+"course": "d",
+"dish": "Aubergine",
+"dish_label": "Aubergine",
+"venue": "ostaria-pignatelli-naples",
+"new_place": null,
+"source": "queue",
+"evidence": "Melanzane alla parmigiana, usually in my house, and if eating out, my best was in Ostaria Pignatelli, Naples. Layers of fried aubergine, tomato, basil and melted cheese. Give me the corner piece. That’s where the good crispy bits are."
+},
+{
+"row": 1314,
+"course": "p",
+"dish": "Cannoli / Italian pastries",
+"dish_label": "Cannoli and Italian pastries",
+"venue": "pasticceria-poppella-naples",
+"new_place": null,
+"source": "queue",
+"evidence": "Fiocchi di neve in Pasticceria Poppella, Naples. The classic cream-filled ones, every time."
+},
+{
+"row": 1314,
+"course": "a",
+"dish": "Daiquiri",
+"dish_label": "Daiquiri",
+"venue": "el-floridita-havana",
+"new_place": null,
+"source": "queue",
+"evidence": "Strawberry daiquiri — El Floridita, Havana. Hemingway used to drink his daiquiris there, and there’s a bronze statue in his usual spot at the bar. Give me the live music and the buzz of the room with it. That’s part of the flavour for me."
+},
+{
+"row": 1315,
+"course": "s",
+"dish": "Scallops",
+"dish_label": "Scallops",
+"venue": "edinbane-lodge-x",
+"new_place": null,
+"source": "queue",
+"evidence": "Hand-dived scallop with smoked dulse and cucumber, Edinbane Lodge, Skye"
+},
+{
+"row": 1315,
+"course": "m",
+"dish": "Butter chicken",
+"dish_label": "Curry",
+"venue": "swadish-glasgow",
+"new_place": null,
+"source": "queue",
+"evidence": "Butter chicken – Swadish, Merchant City, Glasgow"
+},
+{
+"row": 1315,
+"course": "d",
+"dish": "Corn ribs / elote",
+"dish_label": "Corn ribs and elote",
+"venue": "ka-pao-x",
+"new_place": null,
+"source": "queue",
+"evidence": "Corn ribs – Ka Pao, West End, Glasgow"
+},
+{
+"row": 1315,
+"course": "p",
+"dish": "Panna cotta",
+"dish_label": "Panna cotta",
+"venue": "the-whitehouse-restaurant-lochaline",
+"new_place": null,
+"source": "queue",
+"evidence": "Yogurt panna cotta with dark chocolate delice and blackberries, The Whitehouse Restaurant, Lochaline"
+},
+{
+"row": 1315,
+"course": "k",
+"dish": "Italian / craft soda",
+"dish_label": "Italian and craft soda",
+"venue": "cafe-cuil-x",
+"new_place": null,
+"source": "queue",
+"evidence": "Cùil-Aid (plum, ginger and bog myrtle), Café Cùil, Skye"
+},
+{
+"row": 1315,
+"course": "a",
+"dish": "Cocktail (other / named house cocktail)",
+"dish_label": "House and other cocktails",
+"venue": "cardinal-edinburgh",
+"new_place": null,
+"source": "queue",
+"evidence": "Late Harvest (crab apple whisky, honey, peach, muscat), Cardinal, Edinburgh"
+},
+{
+"row": 1317,
+"course": "s",
+"dish": "Scallops",
+"dish_label": "Scallops",
+"venue": "crabshakk-finnieston-x",
+"new_place": null,
+"source": "queue",
+"evidence": "Probably very unoriginal but it has to be the anchovy scallops from the crabdshakk, possibly the finest starter I have ever eaten absolute perfection!"
+},
+{
+"row": 1317,
+"course": "m",
+"dish": "Pork (other)",
+"dish_label": "Other pork",
+"venue": "au-pied-de-cochon-paris",
+"new_place": null,
+"source": "queue",
+"evidence": "It has to be \"the temptation of Saint Anthony\" from.Au Pied de Cochon in Paris. It is an unreal celebration of pork with crispy snout, ears, tails and pigs foot. It is sheer decadence in indulgence."
+},
+{
+"row": 1318,
+"course": "m",
+"dish": "Steak (unspecified cut)",
+"dish_label": "Steak",
+"venue": "kyloe-x",
+"new_place": null,
+"source": "queue",
+"evidence": "A really good steak from Kyloe in Edinburgh. I was there recently with a friend and the quality of the meat was phenomenal. I'm a big believer that when you have really good ingredients, you don't need to overcomplicate things. Good-quality meat, simply cooked. For me, that's perfection."
+},
+{
+"row": 1318,
+"course": "a",
+"dish": "Old Fashioned",
+"dish_label": "Old Fashioned",
+"venue": "nauticus-x",
+"new_place": null,
+"source": "queue",
+"evidence": "A good Old Fashioned from Nauticus in Leith.  Although, to be fair, I'm not particularly difficult to please when it comes to alcoholic drinks."
 }
 ]
 }
