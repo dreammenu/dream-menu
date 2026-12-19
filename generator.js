@@ -83,7 +83,7 @@
     if (f === 'dish' && A.pm && A.pm.q && !q.w) add('Half of the ' + A.pm.n + ' printed on Scottish menus cost between ' + GNC.gbp(A.pm.q[0]) + ' and ' + GNC.gbp(A.pm.q[2]) + '.');
     if (f === 'dish' && A.cg && !q.w) add('Edinburgh menus price it ' + Math.abs(A.cg[2]) + '% ' + (A.cg[2] >= 0 ? 'above' : 'below') + ' Glasgow: ' + GNC.gbp(A.cg[1]) + ' against ' + GNC.gbp(A.cg[0]) + '.');
     if (f === 'dish' && A.tr && !q.w) {
-      add('A typical version is made with ' + and(A.tr.core) + ', and is ' + (HOW[A.tr.m] || 'cooked in more than one way') + (A.tr.rg.length ? '. It draws on ' + and(A.tr.rg.map(function (x) { return x.toLowerCase(); })) : '') + '.');
+      add('A typical version is built on ' + and(A.tr.mn || A.tr.core) + ', and is ' + (HOW[A.tr.m] || 'cooked in more than one way') + (A.tr.rg.length ? '. It draws on ' + and(A.tr.rg.map(function (x) { return x.toLowerCase(); })) : '') + '.');
       if (A.tr.al.length) add('It usually carries ' + and(A.tr.al) + '. That is for planning a range, never for labelling a menu.');
     }
     if (!q.w && A.kd) { var kn = A.kd.filter(function (x) { return !/^Other|not named/i.test(x[0]); })[0]; add('The kind named most is ' + low(kn[0]) + '.'); }
@@ -163,7 +163,7 @@
     s.appendChild(el('h3', null, 'What is in it, and what it costs'));
     var g = el('div', 'gn-mgrid');
     if (A.tr) {
-      chips('Usually made with', A.tr.core, 'core'); chips('Usually served with', A.tr.usual);
+      chips('Built on', A.tr.mn || A.tr.core, 'core'); if (A.tr.mn) chips('Kitchen basics it needs', A.tr.core.filter(function (i) { return A.tr.mn.indexOf(i) < 0; })); chips('Often served with', A.tr.usual);
       chips('How it is cooked', [(HOW[A.tr.m] || 'more than one way').replace(/^usually /, '')]); chips('Ranges it draws on', A.tr.rg);
       chips('Allergens it usually carries', A.tr.al.concat((A.tr.alu || []).map(function (a) { return a + ' (from what it is served with)'; })), 'al');
     }

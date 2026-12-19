@@ -23,6 +23,10 @@
 "coffee"
 ],
 "m": "assemble",
+"mn": [
+"ice cream",
+"coffee"
+],
 "rg": [
 "Dry goods",
 "Frozen"
@@ -58,6 +62,10 @@
 "frying oil"
 ],
 "m": "deep-fry",
+"mn": [
+"rice",
+"cheese"
+],
 "rg": [
 "Dairy and eggs",
 "Dry goods"
@@ -101,6 +109,11 @@
 "butter"
 ],
 "m": "chill",
+"mn": [
+"banana",
+"caramel",
+"biscuits"
+],
 "rg": [
 "Bakery",
 "Dairy and eggs",
@@ -133,6 +146,12 @@
 "eggs"
 ],
 "m": "bake",
+"mn": [
+"beef",
+"pastry",
+"mushrooms",
+"cured pork"
+],
 "rg": [
 "Bakery",
 "Dairy and eggs",
@@ -165,6 +184,9 @@
 "sugar"
 ],
 "m": "varies",
+"mn": [
+"milk"
+],
 "rg": [
 "Dairy and eggs",
 "Dry goods"
@@ -196,6 +218,9 @@
 "flour"
 ],
 "m": "bake",
+"mn": [
+"chocolate"
+],
 "rg": [
 "Dairy and eggs",
 "Dry goods"
@@ -231,6 +256,10 @@
 "herbs"
 ],
 "m": "assemble",
+"mn": [
+"bread",
+"tomato"
+],
 "rg": [
 "Bakery",
 "Dry goods",
@@ -270,6 +299,13 @@
 "tomato"
 ],
 "m": "grill",
+"mn": [
+"beef",
+"bread",
+"cheese",
+"salad leaves",
+"tomato"
+],
 "rg": [
 "Bakery",
 "Dairy and eggs",
@@ -277,8 +313,7 @@
 "Fruit and veg"
 ],
 "usual": [
-"potato",
-"frying oil"
+"potato"
 ]
 }
 },
@@ -313,6 +348,10 @@
 "herbs"
 ],
 "m": "assemble",
+"mn": [
+"soft cheese",
+"tomato"
+],
 "rg": [
 "Dairy and eggs",
 "Dry goods",
@@ -353,6 +392,12 @@
 "garlic"
 ],
 "m": "assemble",
+"mn": [
+"salad leaves",
+"hard cheese",
+"bread",
+"cured fish"
+],
 "rg": [
 "Bakery",
 "Dairy and eggs",
@@ -383,6 +428,10 @@
 "sugar"
 ],
 "m": "deep-fry",
+"mn": [
+"pastry",
+"soft cheese"
+],
 "rg": [
 "Bakery",
 "Dairy and eggs",
@@ -419,6 +468,10 @@
 "herbs"
 ],
 "m": "assemble",
+"mn": [
+"tomato",
+"soft cheese"
+],
 "rg": [
 "Dairy and eggs",
 "Dry goods",
@@ -457,6 +510,9 @@
 "herbs"
 ],
 "m": "raw",
+"mn": [
+"raw fish"
+],
 "rg": [
 "Fish and seafood",
 "Fruit and veg"
@@ -510,6 +566,12 @@
 "bread"
 ],
 "m": "assemble",
+"mn": [
+"cured pork",
+"cheese",
+"olives",
+"bread"
+],
 "rg": [
 "Bakery",
 "Dairy and eggs",
@@ -547,6 +609,10 @@
 "biscuits"
 ],
 "m": "assemble",
+"mn": [
+"cheese",
+"biscuits"
+],
 "rg": [
 "Bakery",
 "Dairy and eggs"
@@ -584,6 +650,10 @@
 "sugar"
 ],
 "m": "bake",
+"mn": [
+"cream cheese",
+"biscuits"
+],
 "rg": [
 "Bakery",
 "Dairy and eggs",
@@ -620,6 +690,9 @@
 "frying oil"
 ],
 "m": "deep-fry",
+"mn": [
+"chicken"
+],
 "rg": [
 "Dairy and eggs",
 "Dry goods",
@@ -651,6 +724,9 @@
 "butter"
 ],
 "m": "deep-fry",
+"mn": [
+"chicken"
+],
 "rg": [
 "Dairy and eggs",
 "Dry goods",
@@ -685,6 +761,9 @@
 "frying oil"
 ],
 "m": "deep-fry",
+"mn": [
+"potato"
+],
 "rg": [
 "Dry goods",
 "Fruit and veg"
@@ -719,12 +798,13 @@
 "sugar"
 ],
 "m": "varies",
+"mn": [
+"chocolate"
+],
 "rg": [
 "Dry goods"
 ],
-"usual": [
-"cream"
-]
+"usual": []
 }
 },
 "chocolate-fondant-and-lava-cake": {
@@ -749,6 +829,9 @@
 "flour"
 ],
 "m": "bake",
+"mn": [
+"chocolate"
+],
 "rg": [
 "Dairy and eggs",
 "Dry goods"
@@ -780,6 +863,9 @@
 "eggs"
 ],
 "m": "bake",
+"mn": [
+"chocolate"
+],
 "rg": [
 "Dairy and eggs",
 "Dry goods"
@@ -813,6 +899,9 @@
 "sugar"
 ],
 "m": "chill",
+"mn": [
+"chocolate"
+],
 "rg": [
 "Dairy and eggs",
 "Dry goods"
@@ -849,6 +938,9 @@
 "lemon"
 ],
 "m": "pan",
+"mn": [
+"white fish"
+],
 "rg": [
 "Dairy and eggs",
 "Fish and seafood",
@@ -881,6 +973,10 @@
 "eggs"
 ],
 "m": "bake",
+"mn": [
+"flour",
+"chocolate"
+],
 "rg": [
 "Dairy and eggs",
 "Dry goods"
@@ -916,13 +1012,15 @@
 "chillies"
 ],
 "m": "grill",
+"mn": [
+"sweetcorn"
+],
 "rg": [
 "Dairy and eggs",
 "Fruit and veg"
 ],
 "usual": [
-"cheese",
-"mayonnaise"
+"cheese"
 ]
 }
 },
@@ -957,6 +1055,9 @@
 "lemon"
 ],
 "m": "assemble",
+"mn": [
+"crab"
+],
 "rg": [
 "Dry goods",
 "Fish and seafood",
@@ -986,6 +1087,9 @@
 "lemon"
 ],
 "m": "assemble",
+"mn": [
+"crab"
+],
 "rg": [
 "Dairy and eggs",
 "Fish and seafood",
@@ -1020,6 +1124,9 @@
 "vanilla"
 ],
 "m": "bake",
+"mn": [
+"cream"
+],
 "rg": [
 "Dairy and eggs",
 "Dry goods"
@@ -1050,6 +1157,9 @@
 "herbs"
 ],
 "m": "roast",
+"mn": [
+"potato"
+],
 "rg": [
 "Dry goods",
 "Fruit and veg"
@@ -1075,6 +1185,9 @@
 "sugar"
 ],
 "m": "bake",
+"mn": [
+"pastry"
+],
 "rg": [
 "Bakery",
 "Dry goods"
@@ -1122,14 +1235,15 @@
 "oats"
 ],
 "m": "bake",
+"mn": [
+"apple"
+],
 "rg": [
 "Dairy and eggs",
 "Dry goods",
 "Fruit and veg"
 ],
-"usual": [
-"cream"
-]
+"usual": []
 }
 },
 "curry": {
@@ -1158,6 +1272,10 @@
 "ginger"
 ],
 "m": "simmer",
+"mn": [
+"tomato",
+"spices"
+],
 "rg": [
 "Dry goods",
 "Fruit and veg"
@@ -1186,6 +1304,9 @@
 "garlic"
 ],
 "m": "bake",
+"mn": [
+"potato"
+],
 "rg": [
 "Dairy and eggs",
 "Fruit and veg"
@@ -1235,6 +1356,9 @@
 "stock"
 ],
 "m": "roast",
+"mn": [
+"duck"
+],
 "rg": [
 "Dry goods",
 "Poultry"
@@ -1272,6 +1396,10 @@
 "ginger"
 ],
 "m": "steam",
+"mn": [
+"pork",
+"cabbage"
+],
 "rg": [
 "Dry goods",
 "Fresh meat",
@@ -1308,14 +1436,17 @@
 "frying oil"
 ],
 "m": "deep-fry",
+"mn": [
+"white fish",
+"potato"
+],
 "rg": [
 "Dry goods",
 "Fish and seafood",
 "Fruit and veg"
 ],
 "usual": [
-"peas",
-"mayonnaise"
+"peas"
 ]
 }
 },
@@ -1343,6 +1474,9 @@
 "herbs"
 ],
 "m": "bake",
+"mn": [
+"bread"
+],
 "rg": [
 "Bakery",
 "Dry goods",
@@ -1369,6 +1503,9 @@
 "frying oil"
 ],
 "m": "deep-fry",
+"mn": [
+"chicken"
+],
 "rg": [
 "Dry goods",
 "Poultry"
@@ -1398,12 +1535,13 @@
 "berries"
 ],
 "m": "assemble",
+"mn": [
+"berries"
+],
 "rg": [
 "Fruit and veg"
 ],
-"usual": [
-"cream"
-]
+"usual": []
 }
 },
 "game": {
@@ -1420,6 +1558,9 @@
 "game"
 ],
 "m": "roast",
+"mn": [
+"game"
+],
 "rg": [
 "Fresh meat"
 ],
@@ -1453,6 +1594,10 @@
 "garlic"
 ],
 "m": "bake",
+"mn": [
+"bread",
+"garlic"
+],
 "rg": [
 "Bakery",
 "Dairy and eggs",
@@ -1489,6 +1634,9 @@
 "garlic"
 ],
 "m": "pan",
+"mn": [
+"greens"
+],
 "rg": [
 "Dairy and eggs",
 "Fruit and veg"
@@ -1523,13 +1671,14 @@
 "frying oil"
 ],
 "m": "deep-fry",
+"mn": [
+"offal"
+],
 "rg": [
 "Dry goods",
 "Fresh meat"
 ],
-"usual": [
-"cream"
-]
+"usual": []
 }
 },
 "house-salad": {
@@ -1560,6 +1709,11 @@
 "vinegar"
 ],
 "m": "assemble",
+"mn": [
+"salad leaves",
+"tomato",
+"cucumber"
+],
 "rg": [
 "Dry goods",
 "Fruit and veg"
@@ -1599,6 +1753,9 @@
 "olive oil"
 ],
 "m": "assemble",
+"mn": [
+"chickpeas"
+],
 "rg": [
 "Dry goods",
 "Fruit and veg"
@@ -1635,6 +1792,9 @@
 "ice cream"
 ],
 "m": "freeze",
+"mn": [
+"ice cream"
+],
 "rg": [
 "Frozen"
 ],
@@ -1669,6 +1829,13 @@
 "yoghurt"
 ],
 "m": "grill",
+"mn": [
+"lamb",
+"bread",
+"salad leaves",
+"tomato",
+"yoghurt"
+],
 "rg": [
 "Bakery",
 "Dairy and eggs",
@@ -1698,6 +1865,10 @@
 "sugar"
 ],
 "m": "chill",
+"mn": [
+"lemon",
+"cream"
+],
 "rg": [
 "Dairy and eggs",
 "Dry goods",
@@ -1731,6 +1902,9 @@
 "garlic"
 ],
 "m": "ferment",
+"mn": [
+"cabbage"
+],
 "rg": [
 "Dry goods",
 "Fruit and veg"
@@ -1757,6 +1931,9 @@
 "sesame"
 ],
 "m": "varies",
+"mn": [
+"soy sauce"
+],
 "rg": [
 "Dry goods"
 ],
@@ -1792,6 +1969,9 @@
 "herbs"
 ],
 "m": "roast",
+"mn": [
+"lamb"
+],
 "rg": [
 "Fresh meat",
 "Fruit and veg"
@@ -1823,6 +2003,10 @@
 "sugar"
 ],
 "m": "bake",
+"mn": [
+"lemon",
+"pastry"
+],
 "rg": [
 "Bakery",
 "Dairy and eggs",
@@ -1862,6 +2046,9 @@
 "lemon"
 ],
 "m": "grill",
+"mn": [
+"lobster"
+],
 "rg": [
 "Dairy and eggs",
 "Fish and seafood",
@@ -1903,6 +2090,10 @@
 "flour"
 ],
 "m": "bake",
+"mn": [
+"pasta",
+"cheese"
+],
 "rg": [
 "Dairy and eggs",
 "Dry goods"
@@ -1934,6 +2125,9 @@
 "cream"
 ],
 "m": "boil",
+"mn": [
+"potato"
+],
 "rg": [
 "Dairy and eggs",
 "Fruit and veg"
@@ -1961,6 +2155,9 @@
 "beef"
 ],
 "m": "grill",
+"mn": [
+"beef"
+],
 "rg": [
 "Fresh meat"
 ],
@@ -1988,6 +2185,9 @@
 "frying oil"
 ],
 "m": "deep-fry",
+"mn": [
+"soft cheese"
+],
 "rg": [
 "Dairy and eggs",
 "Dry goods"
@@ -2025,6 +2225,9 @@
 "butter"
 ],
 "m": "pan",
+"mn": [
+"mushrooms"
+],
 "rg": [
 "Dairy and eggs",
 "Fruit and veg"
@@ -2067,13 +2270,15 @@
 "onion"
 ],
 "m": "steam",
+"mn": [
+"mussels"
+],
 "rg": [
 "Drinks",
 "Fish and seafood",
 "Fruit and veg"
 ],
 "usual": [
-"cream",
 "bread"
 ]
 }
@@ -2118,14 +2323,18 @@
 "chillies"
 ],
 "m": "bake",
+"mn": [
+"corn chips",
+"cheese",
+"tomato"
+],
 "rg": [
 "Dairy and eggs",
 "Dry goods",
 "Fruit and veg"
 ],
 "usual": [
-"avocado",
-"cream"
+"avocado"
 ]
 }
 },
@@ -2154,6 +2363,9 @@
 "stock"
 ],
 "m": "simmer",
+"mn": [
+"noodles"
+],
 "rg": [
 "Dry goods"
 ],
@@ -2180,6 +2392,9 @@
 "olives"
 ],
 "m": "assemble",
+"mn": [
+"olives"
+],
 "rg": [
 "Dry goods"
 ],
@@ -2210,6 +2425,9 @@
 "frying oil"
 ],
 "m": "deep-fry",
+"mn": [
+"onion"
+],
 "rg": [
 "Dry goods",
 "Fruit and veg"
@@ -2245,6 +2463,9 @@
 "vinegar"
 ],
 "m": "raw",
+"mn": [
+"oysters"
+],
 "rg": [
 "Dry goods",
 "Fish and seafood",
@@ -2268,6 +2489,9 @@
 "olive oil"
 ],
 "m": "pan",
+"mn": [
+"peppers"
+],
 "rg": [
 "Dry goods",
 "Fruit and veg"
@@ -2298,6 +2522,10 @@
 "frying oil"
 ],
 "m": "deep-fry",
+"mn": [
+"onion",
+"chickpeas"
+],
 "rg": [
 "Dry goods",
 "Fruit and veg"
@@ -2332,12 +2560,14 @@
 "butter"
 ],
 "m": "pan",
+"mn": [
+"flour"
+],
 "rg": [
 "Dairy and eggs",
 "Dry goods"
 ],
 "usual": [
-"sugar",
 "berries"
 ]
 }
@@ -2367,6 +2597,9 @@
 "vanilla"
 ],
 "m": "chill",
+"mn": [
+"cream"
+],
 "rg": [
 "Dairy and eggs",
 "Dry goods"
@@ -2406,6 +2639,9 @@
 "olive oil"
 ],
 "m": "boil",
+"mn": [
+"pasta"
+],
 "rg": [
 "Dry goods",
 "Fruit and veg"
@@ -2444,6 +2680,9 @@
 "butter"
 ],
 "m": "chill",
+"mn": [
+"liver"
+],
 "rg": [
 "Dairy and eggs",
 "Fresh meat"
@@ -2473,6 +2712,10 @@
 "berries"
 ],
 "m": "bake",
+"mn": [
+"eggs",
+"berries"
+],
 "rg": [
 "Dairy and eggs",
 "Dry goods",
@@ -2507,6 +2750,10 @@
 "olive oil"
 ],
 "m": "bake",
+"mn": [
+"tomato",
+"soft cheese"
+],
 "rg": [
 "Dairy and eggs",
 "Dry goods",
@@ -2540,6 +2787,9 @@
 "sugar"
 ],
 "m": "slow-cook",
+"mn": [
+"pork"
+],
 "rg": [
 "Dry goods",
 "Fresh meat"
@@ -2574,6 +2824,9 @@
 "butter"
 ],
 "m": "boil",
+"mn": [
+"potato"
+],
 "rg": [
 "Dairy and eggs",
 "Fruit and veg"
@@ -2608,6 +2861,11 @@
 "lemon"
 ],
 "m": "assemble",
+"mn": [
+"prawns",
+"salad leaves",
+"tomato"
+],
 "rg": [
 "Dry goods",
 "Fish and seafood",
@@ -2646,6 +2904,9 @@
 "lemon"
 ],
 "m": "grill",
+"mn": [
+"prawns"
+],
 "rg": [
 "Dairy and eggs",
 "Fish and seafood",
@@ -2683,6 +2944,10 @@
 "spices"
 ],
 "m": "slow-cook",
+"mn": [
+"pork",
+"tomato"
+],
 "rg": [
 "Dry goods",
 "Fresh meat",
@@ -2717,6 +2982,10 @@
 "spices"
 ],
 "m": "slow-cook",
+"mn": [
+"pork",
+"tomato"
+],
 "rg": [
 "Dry goods",
 "Fresh meat",
@@ -2754,6 +3023,9 @@
 "stock"
 ],
 "m": "roast",
+"mn": [
+"chicken"
+],
 "rg": [
 "Dairy and eggs",
 "Dry goods",
@@ -2781,6 +3053,9 @@
 "herbs"
 ],
 "m": "roast",
+"mn": [
+"potato"
+],
 "rg": [
 "Dry goods",
 "Fruit and veg"
@@ -2816,6 +3091,9 @@
 "herbs"
 ],
 "m": "roast",
+"mn": [
+"root veg"
+],
 "rg": [
 "Dairy and eggs",
 "Fruit and veg"
@@ -2843,6 +3121,9 @@
 "garlic"
 ],
 "m": "deep-fry",
+"mn": [
+"chillies"
+],
 "rg": [
 "Dry goods",
 "Fruit and veg"
@@ -2880,6 +3161,9 @@
 "lemon"
 ],
 "m": "pan",
+"mn": [
+"scallops"
+],
 "rg": [
 "Dairy and eggs",
 "Fish and seafood",
@@ -2930,6 +3214,9 @@
 "onion"
 ],
 "m": "slow-cook",
+"mn": [
+"beef"
+],
 "rg": [
 "Drinks",
 "Dry goods",
@@ -2937,8 +3224,7 @@
 "Fruit and veg"
 ],
 "usual": [
-"potato",
-"butter"
+"potato"
 ]
 }
 },
@@ -2971,6 +3257,9 @@
 "lemon"
 ],
 "m": "assemble",
+"mn": [
+"smoked fish"
+],
 "rg": [
 "Fish and seafood",
 "Fruit and veg"
@@ -3007,6 +3296,9 @@
 "stock"
 ],
 "m": "simmer",
+"mn": [
+"stock"
+],
 "rg": [
 "Dry goods",
 "Fruit and veg"
@@ -3044,6 +3336,9 @@
 "butter"
 ],
 "m": "bake",
+"mn": [
+"bread"
+],
 "rg": [
 "Bakery",
 "Dairy and eggs"
@@ -3084,6 +3379,10 @@
 "berries"
 ],
 "m": "bake",
+"mn": [
+"flour",
+"berries"
+],
 "rg": [
 "Dairy and eggs",
 "Dry goods",
@@ -3124,14 +3423,15 @@
 "lemon"
 ],
 "m": "deep-fry",
+"mn": [
+"squid"
+],
 "rg": [
 "Dry goods",
 "Fish and seafood",
 "Fruit and veg"
 ],
-"usual": [
-"mayonnaise"
-]
+"usual": []
 }
 },
 "steak": {
@@ -3161,13 +3461,15 @@
 "butter"
 ],
 "m": "grill",
+"mn": [
+"beef"
+],
 "rg": [
 "Dairy and eggs",
 "Fresh meat"
 ],
 "usual": [
-"potato",
-"frying oil"
+"potato"
 ]
 }
 },
@@ -3191,6 +3493,10 @@
 "onion"
 ],
 "m": "bake",
+"mn": [
+"beef",
+"pastry"
+],
 "rg": [
 "Bakery",
 "Dry goods",
@@ -3233,6 +3539,9 @@
 "mustard"
 ],
 "m": "raw",
+"mn": [
+"beef"
+],
 "rg": [
 "Dairy and eggs",
 "Dry goods",
@@ -3276,6 +3585,9 @@
 "cream"
 ],
 "m": "bake",
+"mn": [
+"dates"
+],
 "rg": [
 "Dairy and eggs",
 "Dry goods"
@@ -3308,6 +3620,12 @@
 "greens"
 ],
 "m": "roast",
+"mn": [
+"beef",
+"potato",
+"root veg",
+"greens"
+],
 "rg": [
 "Dairy and eggs",
 "Dry goods",
@@ -3344,6 +3662,10 @@
 "seaweed"
 ],
 "m": "raw",
+"mn": [
+"rice",
+"raw fish"
+],
 "rg": [
 "Dry goods",
 "Fish and seafood"
@@ -3369,6 +3691,9 @@
 "chillies"
 ],
 "m": "grill",
+"mn": [
+"tortilla"
+],
 "rg": [
 "Dry goods",
 "Fruit and veg"
@@ -3407,6 +3732,9 @@
 "soy sauce"
 ],
 "m": "deep-fry",
+"mn": [
+"flour"
+],
 "rg": [
 "Dry goods"
 ],
@@ -3441,6 +3769,9 @@
 "fish sauce"
 ],
 "m": "simmer",
+"mn": [
+"coconut milk"
+],
 "rg": [
 "Dry goods",
 "Fruit and veg"
@@ -3481,6 +3812,12 @@
 "spirits"
 ],
 "m": "chill",
+"mn": [
+"mascarpone",
+"coffee",
+"sponge fingers",
+"chocolate"
+],
 "rg": [
 "Bakery",
 "Dairy and eggs",
@@ -3517,6 +3854,12 @@
 "olive oil"
 ],
 "m": "assemble",
+"mn": [
+"tomato",
+"cucumber",
+"soft cheese",
+"olives"
+],
 "rg": [
 "Dairy and eggs",
 "Dry goods",
@@ -3544,6 +3887,9 @@
 "sugar"
 ],
 "m": "bake",
+"mn": [
+"flour"
+],
 "rg": [
 "Dairy and eggs",
 "Dry goods"
@@ -3579,6 +3925,10 @@
 "pulses"
 ],
 "m": "varies",
+"mn": [
+"root veg",
+"pulses"
+],
 "rg": [
 "Dry goods",
 "Fruit and veg"
@@ -3610,6 +3960,9 @@
 "wine"
 ],
 "m": "roast",
+"mn": [
+"game"
+],
 "rg": [
 "Drinks",
 "Dry goods",

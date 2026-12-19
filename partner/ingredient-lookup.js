@@ -17,11 +17,12 @@
   function draw() {
     var x = D.dishes.filter(function (r) { return r.c === course.value && r.l === dish.value; })[0];
     if (!x) return;
-    out.innerHTML = '<p class="il-say">' + esc(x.l) + ': named by ' + x.s.toFixed(1) + '% of guests as their dream ' + ONE[x.c] + ', and usually ' + (HOW[x.m] || 'cooked in more than one way') + '.</p>'
-      + '<div class="il-grid"><div><h4>Usually made with</h4>' + chips(x.core, 'core') + '</div>'
-      + '<div><h4>Usually served with</h4>' + chips(x.usual, '') + '</div>'
-      + '<div><h4>Ranges it draws on</h4>' + chips(x.rg, '') + '</div>'
-      + '<div><h4>Allergens it usually carries</h4>' + chips(x.al.concat(x.alu.map(function (a) { return a + ' (from what it is served with)'; })), 'al') + '</div></div>'
+    out.innerHTML = '<p class="il-say">' + esc(x.l) + ': chosen by ' + x.s.toFixed(1) + '% of guests as their ' + ONE[x.c] + '. Usually ' + (HOW[x.m] || 'cooked in more than one way') + '.</p>'
+      + '<div class="il-grid"><div><h4>Built on</h4>' + chips(x.main, 'core') + '</div>'
+      + '<div><h4>Kitchen basics it needs</h4>' + (x.basic.length ? chips(x.basic, '') : '<p class="il-none">None beyond what it is built on</p>') + '</div>'
+      + '<div><h4>Often served with</h4>' + (x.side.length ? chips(x.side, '') : '<p class="il-none">Nothing in particular</p>') + '</div>'
+      + '<div><h4>Wholesale ranges</h4>' + chips(x.rg, '') + '</div>'
+      + '<div><h4>Usually contains (allergens)</h4>' + chips(x.al.concat(x.alu.map(function (a) { return a + ' (from what it is served with)'; })), 'al') + '</div></div>'
       + '<p class="il-foot">A typical recipe, for range planning. It does not describe any venue’s dish and must not be used to label a menu.</p>';
   }
   course.addEventListener('change', function () { fill(); draw(); });

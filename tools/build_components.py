@@ -175,6 +175,30 @@ RAW = {'Butter chicken': '+chicken,+cream,+butter', 'Chicken tikka masala': '+ch
        'Lentil / pea / veg soup': '+pulses,+root veg', 'Tomato soup': '+tomato', 'Seafood soup / chowder / bisque': '+white fish,+cream,+potato', 'Ramen / pho / noodle soup': '+noodles',
        'Chicken liver pate / parfait': '+cream', 'Rack of lamb / lamb chops': '', 'Peking / crispy duck': '+soy sauce', 'Pavlova': '', 'Eton mess': '', 'Basque cheesecake': '+cream,-biscuits'}
 
+# v141 (19 Dec 2026, Gordon: the ingredients page is "all very confusing and unclear"). Adding every ingredient together put
+# butter, sugar and eggs at the top of every chart, which is true and useless. Each recipe is now read in two parts:
+# what the dish is BUILT ON (the thing a guest would recognise: beef, potato, chocolate) and the KITCHEN BASICS behind it.
+BASIC = set('butter,sugar,eggs,flour,garlic,frying oil,lemon,olive oil,onion,stock,herbs,spices,vinegar,cream,milk,soy sauce,chillies,ginger,'
+            'mayonnaise,breadcrumbs,wine,spirits,mustard,vanilla,gelatine,fish sauce,sesame,oats,seaweed'.split(','))
+# dishes whose character IS a basic (a lemon tart is built on lemon): named here, so they are not left with an odd lead
+MAIN_OVERRIDE = {
+    ('p', 'Victoria sponge / sponge cake'): ['flour'], ('p', 'Meringue'): ['eggs'], ('p', 'Pancakes / crepes'): ['flour'],
+    ('p', 'Cookies / cookie dough'): ['flour', 'chocolate'], ('p', 'Lemon tart'): ['lemon', 'pastry'], ('p', 'Key lime pie / lemon posset'): ['lemon', 'cream'],
+    ('p', 'Creme brulee / crema catalana'): ['cream'], ('p', 'Panna cotta'): ['cream'], ('p', 'Sticky toffee pudding'): ['dates'],
+    ('p', 'Traybakes / slices / Scottish bakes'): ['flour'], ('p', 'Bingsu / Asian desserts'): ['milk'],
+    ('m', 'Curry (other)'): ['spices', 'tomato'], ('m', 'Chinese dishes (other)'): ['soy sauce'], ('d', 'Korean / Japanese small dishes'): ['soy sauce'],
+    ('d', 'Salt and chilli (chicken, squid)'): ['chillies'], ('s', 'Soup (other)'): ['stock'], ('d', 'Onion rings'): ['onion'], ('s', 'Pakora / bhaji'): ['onion', 'chickpeas'],
+    ('d', 'Mash / pomme puree'): ['potato'], ('d', 'Garlic bread'): ['bread', 'garlic'], ('s', 'Tempura'): ['flour'], ('m', 'Tapas / small plates'): ['olive oil'],
+}
+def main_of(k, code, core, first=None):
+    """The ingredients a dish is built on. core: its ingredients (a set, after any adjustment for a precise version)."""
+    ov = MAIN_OVERRIDE.get((k, code))
+    if ov:
+        return (set(ov) & set(core)) | (set(core) - BASIC) if set(ov) & set(core) else set(core) - BASIC or set(list(core)[:1])
+    m = set(core) - BASIC
+    return m or ({first} if first and first in core else set(sorted(core)[:1]))
+
+
 def table():
     out = {}
     for k, txt in T.items():
@@ -195,17 +219,21 @@ def main():
         core = set(t['core'])
         for op in filter(None, RAW.get(r.get(k + 'r') or '', '').split(',')):
             (core.add if op[0] == '+' else core.discard)(op[1:])
-        return core, set(t['usual']) - core, t['method']
+        return core, set(t['usual']) - core, t['method'], main_of(k, r.get(k), core, t['core'][0] if t['core'] else None)
     early = lambda r: r['mo'] <= '2025-12'; late = lambda r: r['mo'] >= '2026-04'
     res = dict(courses={}, note=__doc__.split('\n\n')[1])
     LAB = dict(s='Starter', m='Main', d='Side', p='Dessert')
     guest = defaultdict(set); guest_al = defaultdict(set); n_guest = 0
+    guest_main = defaultdict(set); guest_basic = defaultdict(set)
     for k in 'smdp':
         ans = [r for r in RR if r.get(k)]; cov = [(r, parts(r, k)) for r in ans]; cov = [(r, p) for r, p in cov if p]
         n = len(cov); ing = Counter(); usual = Counter(); al = Counter(); al_u = Counter(); rng = Counter(); meth = Counter(); diet = Counter(); e = Counter(); l = Counter(); ne = nl = 0
         stated = Counter(); grp = defaultdict(Counter); gn = Counter()
-        for r, (core, us, how) in cov:
+        mainc = Counter(); basicc = Counter()
+        for r, (core, us, how, mn) in cov:
             for i in core: ing[i] += 1; guest[r['row']].add(i)
+            for i in mn: mainc[i] += 1; guest_main[r['row']].add(i)
+            for i in core - mn: basicc[i] += 1; guest_basic[r['row']].add(i)
             for i in us: usual[i] += 1
             a = {x for i in core for x in V[i][2]}; a2 = a | {x for i in us for x in V[i][2]}
             for x in a: al[x] += 1; guest_al[r['row']].add(x)
@@ -224,12 +252,13 @@ def main():
             return math.erfc(zz / math.sqrt(2))
         movers = sorted(((i, round(100 * e[i] / ne, 1), round(100 * l[i] / nl, 1), round(z(e[i], ne, l[i], nl), 3)) for i in ing if e[i] + l[i] >= 30), key=lambda x: x[3])[:8]
         pc = lambda c: [(i, round(100 * v / n, 1)) for i, v in c.most_common()]
-        res['courses'][k] = dict(label=LAB[k], answers=len(ans), covered=n, coverage=round(100 * n / len(ans), 1), ingredients=pc(ing)[:16], usual=pc(usual)[:8], allergens=pc(al), allergens_with_usual=pc(al_u),
+        res['courses'][k] = dict(label=LAB[k], answers=len(ans), covered=n, coverage=round(100 * n / len(ans), 1), ingredients=pc(ing)[:16], main=pc(mainc), basics=pc(basicc), usual=pc(usual)[:8], allergens=pc(al), allergens_with_usual=pc(al_u),
                                  ranges=pc(rng), methods=pc(meth), diet=pc(diet), early_n=ne, late_n=nl, movers=movers, stated=[(w, round(100 * v / len(ans), 1)) for w, v in stated.most_common(8)],
                                  by_group={g: [(i, round(100 * v / gn[g], 1)) for i, v in c.most_common(6)] for g, c in grp.items() if g in ('Industry', 'Creators', 'Enthusiasts')})
     rows = [r for r in RR if any(r.get(k) for k in 'smdp')]; ng = len(rows)
     gi = Counter(i for r in rows for i in guest.get(r['row'], ())); ga = Counter(a for r in rows for a in guest_al.get(r['row'], ()))
-    res['whole_menu'] = dict(guests=ng, ingredients=[(i, round(100 * v / ng, 1)) for i, v in gi.most_common(20)], allergens=[(a, round(100 * v / ng, 1)) for a, v in ga.most_common()])
+    gm = Counter(i for r in rows for i in guest_main.get(r['row'], ())); gb = Counter(i for r in rows for i in guest_basic.get(r['row'], ()))
+    res['whole_menu'] = dict(guests=ng, main=[(i, round(100 * v / ng, 1)) for i, v in gm.most_common()], basics=[(i, round(100 * v / ng, 1)) for i, v in gb.most_common()], ingredients=[(i, round(100 * v / ng, 1)) for i, v in gi.most_common(20)], allergens=[(a, round(100 * v / ng, 1)) for a, v in ga.most_common()])
     use = defaultdict(set)
     for (k, code), t in TB.items():
         for i in t['core']: use[i].add(code)

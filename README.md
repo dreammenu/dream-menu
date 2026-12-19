@@ -596,3 +596,21 @@ Note for later: do not colour hero text with `color-mix()`; the sweep's contrast
 - `build_generator.py` writes `tools/data/dish-layers.json`. A dish named on two courses (scallops, crab and others)
   takes the course most guests name it on, so the card matches the page.
 - The closing "Also in ..." heading on dish pages is smaller. NEXT_V is 20261219g; `dish-layers.js` stamp 20261219a.
+
+## v141 (19 Dec 2026): the ingredients page rebuilt for clarity (preview branch design/v141)
+
+Gordon: "The ingredients page seems wrong and confusing", then "It's all very confusing and unclear".
+What was wrong: every ingredient was added together, so butter, sugar and eggs led every chart; three ways of counting;
+nine chapters; "frying oil" shown as something a dish is served with; an "ingredients on the move" chart built on assumed recipes.
+
+- `tools/build_components.py`: each recipe is read in two parts. `BASIC` is the set of kitchen basics (butter, sugar, eggs,
+  flour, garlic, oils, lemon, stock, herbs and the like); `main_of()` gives what a dish is BUILT ON (everything else, with
+  `MAIN_OVERRIDE` for dishes whose point is a basic, such as lemon in a lemon tart). The roll-up gains `main` and `basics`
+  for each course and for the whole menu. Nothing else in the roll-up changed.
+- `/analysis/ingredients`: six parts instead of nine. Leads with what the menu is built on (potato 35.2%, beef 34.5%,
+  tomato 28.6%, chocolate 24.6%), one chart with tabs for the whole menu and each course; the basics sit apart, labelled
+  as a guide to scale. Removed: "ingredients on the move", "the workhorses", allergens course by course.
+- Dish look-up, the dish-page card and the generator panel: "Built on", "Kitchen basics it needs", "Often served with"
+  (basics such as frying oil no longer listed as served with).
+- Partner dashboard, supplier cards 2 and 3: now "Lead with potato, beef and tomato" and "Back the fryer lines for sides".
+- Stamps: NEXT_V 20261219h, generator.js 20261219a, dish-layers.js 20261219b, ingredient look-up 20261219a.

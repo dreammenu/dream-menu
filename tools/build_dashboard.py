@@ -37,7 +37,8 @@ moves = sorted([(k, x) for k, v in MV['d'].items() for x in v if x.get('sig') an
 up = moves[0] if moves and moves[0][1]['move'] > 0 else None
 down = moves[-1] if moves and moves[-1][1]['move'] < 0 else None
 gap, lead = MS.get('top_gap'), PS.get('lead')
-W = CR['whole_menu']['ingredients']
+W = CR['whole_menu']['main']   # v141: what dishes are built on, not the kitchen basics
+FRY = dict(CR['courses']['d']['methods']).get('deep-fry', 0)
 ing_moves = sorted([(k, m) for k, c in CR['courses'].items() for m in c['movers'] if m[3] < 0.01], key=lambda r: r[1][3])
 CN = {'s': 'starters', 'm': 'mains', 'd': 'sides', 'p': 'desserts'}
 cm = PS.get('course', {}).get('m') or {}
@@ -68,12 +69,10 @@ s = []
 s.append(card(1, f'Open calls with the {MS["gaps"]} opportunity dishes', MS['gaps'], f'dishes guests want that fewer than one menu in four lists',
               (f'Led by {esc(low(gap["l"]))}. ' if gap else '') + 'A venue can add these without competing with every menu in town, which makes them the easiest range conversation to start.',
               '/analysis/menus#gaps'))
-s.append(card(2, f'Protect the workhorse lines: {esc(W[0][0])}, {esc(W[1][0])}, {esc(W[2][0])}', f'{W[0][1]:.0f}%', f'of guests name a dish usually made with {esc(W[0][0])}',
-              'A short list of ingredients sits under most of what guests want. Quality and price on these reach further than any single dish.', '/analysis/ingredients#whole'))
-if ing_moves:
-    k, m = ing_moves[0]
-    s.append(card(3, f'Plan for {"less" if m[2] < m[1] else "more"} {esc(m[0])} in {CN[k]}', f'{m[1]:.1f}% to {m[2]:.1f}%', f'of {CN[k]} named usually use it',
-                  'The clearest ingredient move this year. It shifts which lines a venue reorders, before it shows up in what they ask you for.', '/analysis/ingredients#moving'))
+s.append(card(2, f'Lead with {esc(W[0][0])}, {esc(W[1][0])} and {esc(W[2][0])}', f'{W[0][1]:.0f}%', f'of guests chose a dish built on {esc(W[0][0])}',
+              'A short list of ingredients sits at the heart of most of what guests want. Quality and price on these reach further than any single dish.', '/analysis/ingredients#whole'))
+s.append(card(3, 'Back the fryer lines for sides', f'{FRY:.0f}%', 'of the sides guests chose are usually deep-fried',
+              'No other course leans on one piece of kit this much. Frying oil, coatings and frozen potato lines follow the sides.', '/analysis/ingredients#kitchen'))
 ROLES.append(('supplier', 'Supplier or brand', 'Where the demand is, and what to lead with.', s))
 # ---- investor or developer
 i = []

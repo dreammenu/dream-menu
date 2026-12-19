@@ -44,155 +44,126 @@ def tabbed(panes, label='Course'):
             + ''.join(f'<div class="pl-pane" data-course="{k}"><h4 class="pl-h">{esc(t)}</h4>{h}</div>' for k, t, h in panes) + '</div>')
 
 
-# ---------------------------------------------------------------- 1. the whole menu
-whole_rows = [(cap(i), v) for i, v in W['ingredients'][:16]]
-whole_ex = ex('The ingredients behind the dream menu', f'Share of guests whose four courses include at least one dish usually made with the ingredient. {fmt(N)} guests.',
-              hbar(whole_rows, on={r[0] for r in whole_rows[:5]}, unit='%', dec=1), SRC, act=False,
-              data=(['Ingredient', 'Share of guests %'], [[cap(i), f'{v:.1f}'] for i, v in W['ingredients']]))
+# v141 (19 Dec 2026). Gordon on the first version of this page: "It's all very confusing and unclear". It added every
+# ingredient together, so butter, sugar and eggs led every chart, and it counted three different ways across nine chapters.
+# Now: what each dish is BUILT ON leads, the kitchen basics sit apart, and the page has six short parts.
+MAIN, BASICS = W['main'], W['basics']
+bars = lambda rows, n_on=3: hbar(rows, on={r[0] for r in rows[:n_on]}, unit='%', dec=1)
 
-# ---------------------------------------------------------------- 2. course by course
-ing_panes = []
+# ---------------------------------------------------------------- 1. what the dishes are built on
+main_panes = [('all', 'Whole menu', bars([(cap(i), v) for i, v in MAIN[:14]])
+               + f'<p class="mn-note">How to read it: {MAIN[0][1]:.1f}% of the {fmt(N)} guests chose at least one dish built on {esc(MAIN[0][0])}.</p>')]
 for k, lab in ORDER:
-    rows = [(cap(i), v) for i, v in C[k]['ingredients'][:12]]
-    usual = ', '.join(f'{i} ({v:.0f}%)' for i, v in C[k]['usual'][:4])
-    ing_panes.append((k, lab, hbar(rows, on={r[0] for r in rows[:3]}, unit='%', dec=1)
-                      + (f'<p class="mn-note"><b>Usually served with:</b> {esc(usual)}. These are counted apart from the dish itself.</p>' if usual else '')))
-ing_ex = ex('What each course is made of', 'Share of the course’s answers whose dish usually contains the ingredient. Switch course with the buttons.',
-            tabbed(ing_panes), SRC, act=False,
-            data=(['Course', 'Ingredient', 'Share of answers %'], [[lab, cap(i), f'{v:.1f}'] for k, lab in ORDER for i, v in C[k]['ingredients']]))
+    rows = [(cap(i), v) for i, v in C[k]['main'][:10]]
+    main_panes.append((k, lab, bars(rows) + f'<p class="mn-note">How to read it: {rows[0][1]:.1f}% of the {lab.lower()} guests chose are built on {esc(rows[0][0].lower())}.</p>'))
+main_ex = ex('What the dream menu is built on', 'The ingredient at the heart of each dish. Switch between the whole menu and one course.',
+             tabbed(main_panes, 'View'), SRC, act=False,
+             data=(['View', 'Ingredient', 'Share %'], [['Whole menu', cap(i), f'{v:.1f}'] for i, v in MAIN] + [[lab, cap(i), f'{v:.1f}'] for k, lab in ORDER for i, v in C[k]['main']]))
+basic_ex = ex('The kitchen basics behind them', f'Share of the {fmt(N)} guests who chose at least one dish that usually needs the basic.',
+              bars([(cap(i), v) for i, v in BASICS[:10]]), SRC, act=False, data=(['Kitchen basic', 'Share of guests %'], [[cap(i), f'{v:.1f}'] for i, v in BASICS]))
 
-# ---------------------------------------------------------------- 3. the kitchen: methods
+# ---------------------------------------------------------------- 2. the kitchen: methods, and the ranges to stock
 meths = collections.OrderedDict()
 for k, _ in ORDER:
     for m, v in C[k]['methods']:
         meths.setdefault(m, {})[k] = v
 meth_rows = sorted(meths.items(), key=lambda kv: -max(kv[1].values()))
 meth_rows = [(cap(m), [vs.get(k, 0.0) for k, _ in ORDER]) for m, vs in meth_rows if m != 'varies' and max(vs.values()) >= 5]
-meth_ex = ex('How the dream menu is cooked', 'Share of each course’s answers by the main cooking method of the dish. Darker cells are larger shares.',
+meth_ex = ex('How the dream menu is cooked', 'Share of each course by the main way the dish is cooked. Darker cells are larger shares.',
              heat(['Method'] + [lab for _, lab in ORDER], meth_rows, fmt=lambda v: f'{v:.0f}%', key=('Smaller share', 'Larger share')), SRC, act=False,
              data=(['Method'] + [lab + ' %' for _, lab in ORDER], [[m] + [f'{v:.1f}' if v is not None else '' for v in vs] for m, vs in meth_rows]))
 fry = {k: dict(C[k]['methods']).get('deep-fry', 0) for k, _ in ORDER}
-
-# ---------------------------------------------------------------- 4. what to stock: wholesale ranges
 rngs = collections.OrderedDict()
 for k, _ in ORDER:
     for r, v in C[k]['ranges']:
         rngs.setdefault(r, {})[k] = v
 rng_rows = [(r, [vs.get(k, 0.0) for k, _ in ORDER]) for r, vs in sorted(rngs.items(), key=lambda kv: -sum(kv[1].values()))]
-rng_ex = ex('Which wholesale ranges each course draws on', 'Share of each course’s answers whose dish usually needs at least one product from the range.',
+rng_ex = ex('Which wholesale ranges each course draws on', 'Share of each course whose dish usually needs at least one product from the range.',
             heat(['Range'] + [lab for _, lab in ORDER], rng_rows, fmt=lambda v: f'{v:.0f}%', key=('Smaller share', 'Larger share')), SRC, act=False,
             data=(['Range'] + [lab + ' %' for _, lab in ORDER], [[r] + [f'{v:.1f}' if v is not None else '' for v in vs] for r, vs in rng_rows]))
-shared = R['shared'][:12]
-shared_ex = ex('The workhorses: one ingredient, many dishes', 'How many of the tracked dishes usually contain the ingredient. The note gives the share of guests who named at least one of them.',
-               hbar([(cap(i), n, f'{100 * g / N:.0f}% of guests') for i, n, g in shared], on={cap(shared[0][0]), cap(shared[1][0]), cap(shared[2][0])}, unit=' dishes', dec=0, tip_unit=' dishes'), SRC, act=False,
-               data=(['Ingredient', 'Dishes it is in', 'Share of guests %'], [[cap(i), str(n), f'{100 * g / N:.1f}'] for i, n, g in shared]))
 
-# ---------------------------------------------------------------- 5. allergens (range planning only)
+# ---------------------------------------------------------------- 3. allergens (range planning only)
 al_rows = [(cap(a), v) for a, v in W['allergens'] if v >= 1]
-al_ex = ex('Allergens the dream menu usually carries', f'Share of guests whose four courses include at least one dish that usually contains the allergen. For range planning only: a typical recipe says nothing about any one venue’s dish.',
+al_ex = ex('Allergens the dream menu usually carries', f'Share of the {fmt(N)} guests who chose at least one dish that usually contains the allergen. For range planning only: a typical recipe says nothing about any one venue’s dish.',
            hbar(al_rows, on={r[0] for r in al_rows[:3]}, unit='%', dec=1), SRC, act=False, data=(['Allergen', 'Share of guests %'], [[a, f'{v:.1f}'] for a, v in al_rows]))
-als = collections.OrderedDict()
-for k, _ in ORDER:
-    for a, v in C[k]['allergens_with_usual']:
-        als.setdefault(a, {})[k] = v
-al_c_rows = [(cap(a), [vs.get(k, 0.0) for k, _ in ORDER]) for a, vs in sorted(als.items(), key=lambda kv: -sum(kv[1].values())) if max(vs.values()) >= 3]
-al_c_ex = ex('Allergens course by course', 'Share of each course’s answers whose dish, with what it is usually served with, usually contains the allergen.',
-             heat(['Allergen'] + [lab for _, lab in ORDER], al_c_rows, fmt=lambda v: f'{v:.0f}%', key=('Smaller share', 'Larger share')), SRC, act=False,
-             data=(['Allergen'] + [lab + ' %' for _, lab in ORDER], [[a] + [f'{v:.1f}' if v is not None else '' for v in vs] for a, vs in al_c_rows]))
 
-# ---------------------------------------------------------------- 6. what is moving
-mv_panes, clear_all = [], []
-for k, lab in ORDER:
-    ms = [m for m in C[k]['movers'] if m[3] < 0.05][:6]
-    if not ms:
-        continue
-    sig = {cap(m[0]) for m in ms if m[3] < 0.01}
-    clear_all += [(k, m) for m in ms if m[3] < 0.01]
-    mv_panes.append((k, lab, dumbbell([(cap(i), a, b) for i, a, b, p in ms], sig=sig)
-                     + f'<p class="mn-note">{C[k]["early_n"]} answers in the earlier period and {C[k]["late_n"]} in the later one. Every move shown passes a one in twenty test; “clear” marks the ones that pass one in a hundred. Many ingredients are tested at once, so treat a move that is not marked clear as a lead, not a finding.</p>'))
-mv_ex = (ex('Ingredients on the move', 'Share of each course’s answers whose dish usually contains the ingredient, in the first six months against the latest period.',
-            tabbed(mv_panes), SRC, act=False,
-            data=(['Course', 'Ingredient', 'Jul to Dec 2025 %', 'Apr 2026 onward %', 'Chance of a move this size by luck'],
-                  [[lab, cap(i), f'{a:.1f}', f'{b:.1f}', f'{p:.3f}'] for k, lab in ORDER for i, a, b, p in C[k]['movers'] if p < 0.05])) if mv_panes else '')
-
-# ---------------------------------------------------------------- 7. the dish look-up (data in the partner folder)
+# ---------------------------------------------------------------- 4. the dish look-up (data in the partner folder)
 cnt = {k: collections.Counter(r.get(k) for r in RR if r.get(k)) for k, _ in ORDER}
 tot = {k: sum(cnt[k].values()) for k, _ in ORDER}
 LOOK = []
 for key, t in TB.items():
     k, dish = key.split('|', 1)
     core, usual = list(t['core']), [u for u in t['usual'] if u not in t['core']]
+    mn = BC.main_of(k, dish, set(core), core[0] if core else None)
     al = sorted({a for i in core for a in BC.V.get(i, ('', '', []))[2]})
     al_u = sorted({a for i in usual for a in BC.V.get(i, ('', '', []))[2]} - set(al))
     rg = sorted({BC.V[i][0] for i in core if i in BC.V})
-    LOOK.append(dict(c=k, l=dish, s=round(100 * cnt[k].get(dish, 0) / tot[k], 1), core=core, usual=usual, m=t['method'], al=al, alu=al_u, rg=rg))
+    LOOK.append(dict(c=k, l=dish, s=round(100 * cnt[k].get(dish, 0) / tot[k], 1), main=[i for i in core if i in mn], basic=[i for i in core if i not in mn],
+                     side=[u for u in usual if u not in BC.BASIC], m=t['method'], al=al, alu=al_u, rg=rg))
 LOOK.sort(key=lambda d: (-d['s'], d['l']))
 os.makedirs('partner', exist_ok=True)
 open('partner/ingredient-data.js', 'w', encoding='utf-8').write('/* Generated by tools/build_ingredients.py. Partners only. */\nwindow.DM_INGR=' + json.dumps(dict(dishes=LOOK), ensure_ascii=False, separators=(',', ':')) + ';\n')
 look_html = ('<div class="pc" id="il"><div class="pc-form"><label>Course<select id="il-course"></select></label><label>Dish<select id="il-dish"></select></label></div>'
              '<div class="pc-out" id="il-out" aria-live="polite"></div></div>'
-             '<script src="/partner/ingredient-data.js" defer></script><script src="/partner/ingredient-lookup.js" defer></script>')
+             '<script src="/partner/ingredient-data.js?v=20261219a" defer></script><script src="/partner/ingredient-lookup.js?v=20261219a" defer></script>')
 
 # ---------------------------------------------------------------- the page
-top = W['ingredients']
-g = dict(top)
 kp = lambda b, s: f'<div class=cs-kpi><b>{b}</b><span>{s}</span></div>'
-cover = (f'<section class="cs-cover"><div class="wrap"><div class="cs-series"><span class="no">Analysis</span><span>Dream Menu &middot; The ingredient layer</span></div>'
-         f'<h1>What is in the dream menu, <em>and what does a kitchen need?</em></h1>'
-         f'<p class="cs-stand">Guests name dishes. Kitchens buy ingredients. This page breaks the {N_DISH} most-named dishes into what they are usually made of, '
-         f'how they are cooked and which ranges they draw on, so the demand can be read the way a buyer reads it.</p>'
+cover = (f'<section class="cs-cover"><div class="wrap"><div class="cs-series"><span class="no">Analysis</span><span>Dream Menu &middot; Ingredients</span></div>'
+         f'<h1>What the dream menu <em>is made of</em></h1>'
+         f'<p class="cs-stand">Guests name dishes. Kitchens buy ingredients. We wrote down what each of the {N_DISH} most-named dishes is usually made from, then added it up: '
+         f'what the menu is built on, the basics behind it and how it is cooked.</p>'
          f'<dl class="cs-meta"><div><dt>The question</dt><dd>What do the dishes guests want ask of a kitchen and its suppliers?</dd></div>'
-         f'<div><dt>Evidence</dt><dd>{N_DISH} dishes with a typical recipe, {fmt(N)} guests, about {COV}% of all answers covered</dd></div>'
-         f'<div><dt>Basis</dt><dd>Typical recipes, not venue recipes</dd></div></dl>'
-         f'<div class="cs-kpis">{kp(N_DISH, "dishes broken down")}{kp(f"{top[0][1]:.0f}%", f"of guests name a dish made with {esc(top[0][0])}")}'
-         f'{kp(f"{fry["d"]:.0f}%", "of sides need the fryer")}{kp(f"{dict(W["allergens"]).get("milk", 0):.0f}%", "of dream menus usually carry milk")}{kp(f"{COV}%", "of answers covered")}</div></div></section>')
+         f'<div><dt>Evidence</dt><dd>{N_DISH} dishes, {fmt(N)} guests, about {COV}% of all answers covered</dd></div>'
+         f'<div><dt>Basis</dt><dd>One typical recipe per dish, not any venue’s recipe</dd></div></dl>'
+         f'<div class="cs-kpis">{kp(N_DISH, "dishes broken down")}{kp(f"{MAIN[0][1]:.0f}%", f"of guests chose a dish built on {esc(MAIN[0][0])}")}'
+         f'{kp(f"{MAIN[1][1]:.0f}%", f"chose a dish built on {esc(MAIN[1][0])}")}{kp(f"{fry["d"]:.0f}%", "of sides are deep-fried")}</div></div></section>')
 
-brief = '<ul class="mn-brief">'
-brief += (f'<li><b>{cap(top[0][0])} is in the dishes {top[0][1]:.1f}% of guests name.</b> {cap(top[1][0])} ({top[1][1]:.1f}%), {top[2][0]} ({top[2][1]:.1f}%) and {top[3][0]} ({top[3][1]:.1f}%) follow. '
-          'Guests rarely say these words; they are what the dishes are made of.</li>')
-brief += (f'<li><b>The fryer carries the sides.</b> {fry["d"]:.1f}% of sides are deep-fried, against {fry["s"]:.1f}% of starters and {fry["m"]:.1f}% of mains.</li>')
-if clear_all:
-    k0, m0 = sorted(clear_all, key=lambda x: x[1][3])[0]
-    brief += (f'<li><b>{cap(m0[0])} is {"falling" if m0[2] < m0[1] else "rising"} in {dict(ORDER)[k0].lower()}:</b> from {m0[1]:.1f}% of answers to {m0[2]:.1f}%. '
-              f'{len(clear_all)} ingredient moves across the four courses pass a one in a hundred test.</li>')
-brief += (f'<li><b>{cap(shared[0][0])} appears in {shared[0][1]} of the {N_DISH} dishes,</b> {shared[1][0]} in {shared[1][1]} and {shared[2][0]} in {shared[2][1]}. '
-          'A short list of workhorse ingredients sits behind most of what guests want.</li>')
-wa = dict(W['allergens'])
-brief += (f'<li><b>Milk, gluten and egg run through most dream menus:</b> {wa.get("milk", 0):.1f}%, {wa.get("gluten", 0):.1f}% and {wa.get("egg", 0):.1f}% of guests name at least one dish that usually contains them. '
-          'This is for range planning, never for labelling a menu.</li></ul>')
+tile = lambda big, line, sub: f'<div class="ig-tile"><b>{big}</b><strong>{line}</strong><span>{sub}</span></div>'
+brief = ('<div class="ig-tiles">'
+         + tile(f'{MAIN[0][1]:.0f}%', f'{cap(MAIN[0][0])} sits behind the most dream menus',
+                f'{MAIN[0][1]:.1f}% of guests chose at least one dish built on it. {cap(MAIN[1][0])} ({MAIN[1][1]:.1f}%), {MAIN[2][0]} ({MAIN[2][1]:.1f}%) and {MAIN[3][0]} ({MAIN[3][1]:.1f}%) follow.')
+         + tile(f'{BASICS[0][1]:.0f}%', f'{cap(BASICS[0][0])} is the basic most dishes need',
+                f'Guests rarely say the word, yet {BASICS[0][1]:.1f}% of them chose a dish that usually needs it. {cap(BASICS[1][0])} ({BASICS[1][1]:.1f}%) and {BASICS[2][0]} ({BASICS[2][1]:.1f}%) follow.')
+         + tile(f'{fry["d"]:.0f}%', 'Sides lean on the fryer',
+                f'{fry["d"]:.1f}% of sides are usually deep-fried, against {fry["s"]:.1f}% of starters and {fry["m"]:.1f}% of mains.')
+         + '</div>')
+warn = ('<p class="ig-warn"><b>How to read this page.</b> Each dish has one typical recipe, written by Dream Menu, in two parts: what the dish is built on, and the kitchen basics behind it. '
+        'It shows what the demand usually asks of a kitchen. It is not a record of any venue’s dish, and nothing here may be used to label a menu or advise a guest about allergens.</p>')
 
-secs = [('brief', 'In brief'), ('lookup', 'Dish look-up'), ('whole', 'The whole menu'), ('courses', 'Course by course'), ('kitchen', 'The kitchen'),
-        ('stock', 'What to stock'), ('allergens', 'Allergens'), ('moving', 'What is moving'), ('method', 'How it is built')]
+secs = [('brief', 'The short version'), ('whole', 'What it is built on'), ('kitchen', 'Cooking and stock'), ('lookup', 'Look up a dish'), ('allergens', 'Allergens'), ('method', 'How it is worked out')]
 toc = '<nav class="cs-toc" aria-label="Contents"><b>Contents</b><ol>' + ''.join(f'<li><a href="#{i}"><span>{n + 1:02d}</span>{esc(t)}</a></li>' for n, (i, t) in enumerate(secs)) + '</ol></nav>'
 sec = lambda i, n, kick, h2, lede, body: f'<section id="{i}"><p class="cs-kicker">{n:02d} · {kick}</p><h2>{h2}</h2><p class="cs-lede">{lede}</p>{body}</section>'
-warn = ('<p class="ig-warn"><b>Read this first.</b> Every figure on this page rests on a typical recipe for each dish, written by Dream Menu. It shows what the demand usually asks of a kitchen. '
-        'It does not describe any venue’s dish, and the allergen figures must never be used to label a menu or advise a guest.</p>')
-body = (sec('brief', 1, 'In brief', 'What the dishes are made of', f'{N_DISH} dishes, {fmt(N)} guests, about {COV}% of all answers covered.', warn + brief)
-        + sec('lookup', 2, 'Dish look-up', 'What is in a dish?', 'Pick a dish to see its typical recipe, how it is cooked, the ranges it draws on and the allergens it usually carries.', look_html)
-        + sec('whole', 3, 'The whole menu', 'The ingredients behind what guests want', 'Counted across all four courses: a guest counts once for an ingredient, however many of their dishes use it.',
-              whole_ex + sowhat('suppliers', 'These are the lines that sit under the most demand. Quality and price on the top five reach more of what guests want than any single dish does.'))
-        + sec('courses', 4, 'Course by course', 'What each course is made of', 'The same count inside each course.', ing_ex)
-        + sec('kitchen', 5, 'The kitchen', 'How the dream menu is cooked', 'Each dish has one main method. The table shows where each course puts its load.',
+body = (sec('brief', 1, 'The short version', 'Three things to know', f'{N_DISH} dishes, {fmt(N)} guests, about {COV}% of all answers covered.', brief + warn)
+        + sec('whole', 2, 'What it is built on', 'The ingredients guests are really ordering',
+              'Start with the ingredient at the heart of each dish. A guest counts once for an ingredient, however many of their dishes are built on it.',
+              main_ex + sowhat('suppliers', f'{cap(MAIN[0][0])}, {MAIN[1][0]} and {MAIN[2][0]} carry more of the demand than any single dish does. Quality and price on these lines reach the most guests.')
+              + '<h3 class="ig-h3">And the basics behind them</h3><p class="ig-p">These are the lines a kitchen reorders every week. They come from the typical recipes, so read them as a guide to scale, not a precise count.</p>'
+              + basic_ex)
+        + sec('kitchen', 3, 'Cooking and stock', 'How it is cooked, and what to stock', 'Each dish has one main way of cooking, and each ingredient belongs to one wholesale range.',
               meth_ex + sowhat('venues', 'Sides lean on the fryer more than any other course leans on one piece of kit. A second fryer, or sides that come off the grill or out of the oven, takes the pressure off the busiest station.')
-              + sowhat('suppliers', 'Frying oil, coatings and frozen potato lines follow the sides. Oven and chilled lines follow the desserts, where baking and chilling cover most of what guests name.'))
-        + sec('stock', 6, 'What to stock', 'The ranges the demand draws on', 'Each ingredient belongs to one wholesale range. A dish counts for a range when it usually needs at least one product from it.',
-              rng_ex + shared_ex)
-        + sec('allergens', 7, 'Allergens', 'What the dream menu usually carries', 'For range planning only. A typical recipe cannot tell you what is in a particular venue’s dish.', al_ex + al_c_ex
+              + sowhat('suppliers', 'Frying oil, coatings and frozen potato lines follow the sides. Oven and chilled lines follow the desserts, where baking and chilling cover most of what guests name.')
+              + rng_ex)
+        + sec('lookup', 4, 'Look up a dish', 'What is in a dish?', 'Pick a dish to see what it is built on, the basics it needs, how it is cooked and what it is often served with.', look_html)
+        + sec('allergens', 5, 'Allergens', 'What the dream menu usually carries', 'For range planning only. A typical recipe cannot tell you what is in a particular venue’s dish.', al_ex
               + sowhat('suppliers', 'Milk, gluten and egg sit in most of the demand, so a strong free-from line has to replace dishes guests already want rather than sit beside them.'))
-        + (sec('moving', 8, 'What is moving', 'Ingredients rising and falling', 'The first six months of interviews against the latest period. Only moves that pass a one in twenty test are shown.', mv_ex) if mv_ex else '')
-        + sec('method', 9, 'How it is built', 'The method',
-              f'<span>Each of the {N_DISH} dishes named 12 times or more on a course has a typical recipe: the ingredients every usual version shares, its main cooking method, and what it is usually served with. '
-              'Where a guest named a precise version (carbonara, butter chicken, Cullen skink) the recipe is adjusted for it. The recipes are Dream Menu’s own classification from general cookery knowledge; they are not guest data and have not been checked with venues. '
+        + sec('method', 6, 'How it is worked out', 'The method',
+              f'<span>Each of the {N_DISH} dishes named 12 times or more on a course has one typical recipe, written by Dream Menu from general cookery knowledge. It is not guest data and has not been checked with venues. '
+              'Each recipe is read in two parts. What the dish is built on is the ingredient a guest would recognise it by: beef in a steak, potato in chips, chocolate in a brownie. The kitchen basics are what most versions also need: butter, sugar, eggs, flour, garlic, oil, lemon, stock, herbs and the like. '
+              'Where a basic is the point of the dish, as lemon is in a lemon tart, it counts as what the dish is built on. Where a guest named a precise version (carbonara, butter chicken, Cullen skink) the recipe is adjusted for it. '
               f'About {COV}% of all answers fall on a dish with a recipe; the rest are spread over dishes named too rarely to break down, and drinks are not covered. '
-              'Shares are simple counts of covered answers, not weighted. Broad answers such as “steak” or “curry” carry only what every version shares, so they under-count ingredients that vary by version. '
-              'Each ingredient is mapped to the allergens it usually carries (oats count under gluten). '
-              'Movers compare interviews to December 2025 with those from April 2026. Each is tested against chance on its own; because dozens of ingredients are tested, a few would pass a one in twenty test by luck, which is why only the one in a hundred moves are called clear.</span>', ''))
+              'Shares are simple counts, not weighted. Broad answers such as “steak” or “curry” carry only what every version shares. Each ingredient is mapped to the allergens it usually carries (oats count under gluten).</span>', ''))
 
 PR = open('tools/build_prices.py', encoding='utf-8').read()
 TABJS = PR[PR.index('<script>\ndocument.addEventListener'):PR.index("</script>'''") + len('</script>')]
 CSS = '''<style>
 .mn .mn-brief{font-size:17px;line-height:1.5;padding-left:20px;max-width:72ch}.mn .mn-brief li{margin:0 0 12px}
 .mn .mn-note{font-size:13.5px;color:var(--muted);margin:10px 0 18px}
+.ig-tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:14px;margin:6px 0 20px}
+.ig-tile{border:1px solid var(--rule,#d9d6cf);border-radius:22px;padding:20px 20px 18px;background:var(--card,transparent);display:grid;gap:6px;align-content:start}
+.ig-tile b{font-family:var(--serif,inherit);font-weight:520;font-size:clamp(40px,4.4vw,60px);line-height:1;letter-spacing:-.02em;color:var(--nx-gold,var(--c2))}
+.ig-tile strong{font-size:17px;line-height:1.25}.ig-tile span{font-size:14px;line-height:1.45;color:var(--muted)}
+.ig-h3{margin:34px 0 6px}.ig-p{max-width:68ch;margin:0 0 14px;color:var(--muted)}
 .ig-warn{border-left:4px solid var(--c2);padding:10px 14px;margin:0 0 18px;font-size:14.5px;line-height:1.5;background:color-mix(in srgb,var(--c2) 10%,transparent);border-radius:0 10px 10px 0;max-width:72ch}
 .pl-bar{display:flex;flex-wrap:wrap;gap:10px 18px;justify-content:space-between;margin:4px 0 14px}.pl-tabs{display:flex;flex-wrap:wrap;gap:6px}
 .pl-tab{font:inherit;font-size:13.5px;padding:7px 13px;border-radius:999px;border:1px solid var(--rule,#d9d6cf);background:transparent;color:var(--ink);cursor:pointer;min-height:36px}
@@ -226,4 +197,4 @@ h = h.replace('<link rel="stylesheet" href="/brand.css">', '<link rel="styleshee
 h = h.replace('</head>', CSS + '\n</head>', 1)
 os.makedirs('analysis', exist_ok=True)
 open('analysis/ingredients.html', 'w', encoding='utf-8').write(h + '<main class="mn ig">\n' + cover + f'<div class="wrap cs-body">{toc}<article class="cs-art">{body}</article></div>\n</main>' + FOOT)
-print(f'analysis/ingredients.html: {N_DISH} dishes, {N} guests, {COV}% of answers covered, {len(clear_all)} clear moves')
+print(f'analysis/ingredients.html: {N_DISH} dishes, {N} guests, {COV}% of answers covered')
