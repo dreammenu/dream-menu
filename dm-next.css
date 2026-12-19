@@ -916,3 +916,16 @@ ol.pg-idx>li.nx-bar>span,ol.pg-idx>li.nx-bar>details>summary>span{font-family:va
   .nx-st-dots{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}.nx-st-dots button{padding:8px 11px;flex:none}
 }
 @media print{.nx-story{display:none}.nx-vh{position:static!important;width:auto;height:auto;clip:auto;clip-path:none;white-space:normal}}
+
+/* ================= v146 (19 Dec 2026): phone home hero, the title stays readable over the light map =================
+   Gordon: "I can't see the word themselves on the homepage on mobile due to the light map". On a phone the brightest
+   lights (Glasgow and Edinburgh) sat on the gold line of the title. The words now sit above the map, on a soft dark pad
+   that follows the title, and the map is a little dimmer behind the copy. The lights themselves are unchanged. */
+@media (max-width:900px){
+  .h-hero .h-copy{position:relative;z-index:2}
+  .h-hero canvas.nx-atlas{opacity:.62}
+  .h-hero h1{position:relative;isolation:isolate}
+  .h-hero h1::before{content:"";position:absolute;z-index:-1;inset:-18px -22px -16px -22px;border-radius:40px;
+    background:radial-gradient(ellipse at 50% 55%,rgba(24,28,84,.97) 0%,rgba(24,28,84,.9) 55%,rgba(24,28,84,0) 100%);filter:blur(7px);pointer-events:none}
+  :root[data-theme="light"] .h-hero h1::before{background:radial-gradient(ellipse at 50% 55%,rgba(24,28,84,.97) 0%,rgba(24,28,84,.9) 55%,rgba(24,28,84,0) 100%)}
+}

@@ -453,6 +453,200 @@
    "about": "A family-run Panjabi deli on Pollokshaws Road in the Southside, with a short menu of homemade dishes that changes with local produce.",
    "instagram": "https://instagram.com/ranjitskitchen",
    "checked": "2026-12-19"
+  },
+  "cocktails-and-steak-uddingston": {
+   "about": "A restaurant on Main Street in Uddingston built around Scotch beef steaks, wine and cocktails.",
+   "book": "https://cocktailsandsteaks.co.uk/book-a-table/",
+   "checked": "2026-12-19"
+  },
+  "elements-x": {
+   "about": "A fine dining restaurant in Bearsden with a seasonal tasting menu that keeps changing, an a la carte and a four-course lunch.",
+   "book": "https://www.sevenrooms.com/explore/elements/reservations/create/search/",
+   "instagram": "https://www.instagram.com/elementsgla/",
+   "checked": "2026-12-19"
+  },
+  "cibo-x": {
+   "about": "An Italian restaurant on Victoria Road in the Southside serving Roman-style pizza and pasta, with a deli alongside.",
+   "book": "https://ciboglasgow.co.uk/book-a-table/",
+   "instagram": "https://www.instagram.com/cibo_glasgow/",
+   "checked": "2026-12-19"
+  },
+  "chaophraya-x": {
+   "about": "Part of Chaophraya, the Thai restaurant group with venues in six UK cities.",
+   "book": "https://chaophraya.co.uk/reservations",
+   "instagram": "https://www.instagram.com/chaophrayathai/",
+   "checked": "2026-12-19"
+  },
+  "the-alchemist-glasgow-x": {
+   "about": "Part of The Alchemist, the cocktail bar group with all-day dining.",
+   "instagram": "https://www.instagram.com/thealchemistuk/",
+   "checked": "2026-12-19"
+  },
+  "babs-glasgow": {
+   "about": "A modern kebab house in the city centre: seasonal street food drawing on Greek, Turkish and Levantine cooking.",
+   "book": "https://www.resdiary.com/restaurant/babs",
+   "instagram": "https://www.instagram.com/babsglasgow",
+   "checked": "2026-12-19"
+  },
+  "cheese-box-glasgow-x": {
+   "about": "A street-food cheese counter in a converted 1930s police box on Wilson Street in the Merchant City: raclette sandwiches, zapiekanka and Basque cheesecake.",
+   "instagram": "https://www.instagram.com/cheeseboxglasgow/",
+   "checked": "2026-12-19"
+  },
+  "kultura-aberdeen": {
+   "about": "A Filipino and Asian restaurant and bar on Belmont Street, with Filipino dishes and all-you-can-eat tapas.",
+   "book": "https://www.kulturaaberdeen.com/book-table",
+   "instagram": "https://instagram.com/kultura_aberdeen",
+   "checked": "2026-12-19"
+  },
+  "mr-singh-s-india-glasgow": {
+   "about": "An Indian restaurant on Elderslie Street serving Punjabi-style curries, with Scottish touches such as haggis pakora.",
+   "book": "https://www.mistersinghsindia.com/book-now/",
+   "instagram": "https://www.instagram.com/mistersinghsindia",
+   "checked": "2026-12-19"
+  },
+  "murphy-s-pakora-glasgow": {
+   "about": "A restaurant in Finnieston with a long list of pakoras, small plates and drinks.",
+   "book": "https://booking.resdiary.com/widget/Standard/MurphysPakoraBar/32715?includeJquery=true",
+   "instagram": "https://www.instagram.com/murphys_pakora_bar/",
+   "checked": "2026-12-19"
+  },
+  "partick-duck-club-x": {
+   "about": "A neighbourhood restaurant in Partick serving comfort food all day, from breakfast to dinner, and drinks.",
+   "instagram": "https://www.instagram.com/partickduckclub/",
+   "checked": "2026-12-19"
+  },
+  "pickles-edinburgh": {
+   "about": "A relaxed bar on Broughton Street: wine, beer and spirits, with platters of Scottish cheese and pickles.",
+   "checked": "2026-12-19"
+  },
+  "stockbridge-eating-house-x": {
+   "about": "A restaurant in Stockbridge serving hearty, locally sourced food, open for lunch four days a week and supper on Fridays and Saturdays.",
+   "checked": "2026-12-19"
+  },
+  "stravaigin-x": {
+   "about": "A Scottish restaurant and bar on Gibson Street that sets dishes from around the world beside traditional Scottish cooking.",
+   "book": "https://stravaigin.co.uk/book-a-table",
+   "instagram": "https://www.instagram.com/stravaigin_g12/",
+   "checked": "2026-12-19"
+  },
+  "the-gilded-saloon-x": {
+   "about": "A community pub in the Old Town with pub classics and local draught beer, and a performance venue downstairs.",
+   "instagram": "https://www.instagram.com/thegildedsaloon/",
+   "checked": "2026-12-19"
+  },
+  "the-witchery-x": {
+   "about": "A hotel and fine-dining restaurant on the Royal Mile beside Edinburgh Castle, with a la carte, set lunch and afternoon tea menus.",
+   "book": "https://www.thewitchery.com/book-a-table",
+   "instagram": "https://www.instagram.com/thewitcheryedin/",
+   "checked": "2026-12-19"
+  },
+  "brel-x": {
+   "about": "A Belgian-themed bar and beer garden on Ashton Lane in the West End: Belgian food, fondue, craft beer and cocktails.",
+   "book": "https://www.brelbar.com/booking",
+   "checked": "2026-12-19"
+  },
+  "dulse-seafood-wine-edinburgh-west-end-x": {
+   "about": "A seafood and wine restaurant from chef Dean Banks, with a second venue in Leith: Scottish seafood, oysters and tasting menus.",
+   "book": "https://www.sevenrooms.com/explore/dulsewestend/reservations/create/search/",
+   "instagram": "https://instagram.com/dulseseafood",
+   "checked": "2026-12-19"
+  },
+  "gamba-x": {
+   "about": "A seafood restaurant on West George Street, serving fish and shellfish since 1998.",
+   "book": "https://www.gamba.co.uk/reservations",
+   "instagram": "https://instagram.com/gambaglasgow",
+   "checked": "2026-12-19"
+  },
+  "paloma-edinburgh": {
+   "about": "A neighbourhood taco restaurant on Henderson Street in Leith: hand-pressed corn tortillas, sharing plates and cocktails.",
+   "instagram": "https://www.instagram.com/palomatacobar/",
+   "checked": "2026-12-19"
+  },
+  "rickshaw-co-x": {
+   "about": "A Bengali and South Asian street food restaurant in Partick, with Indian and Bangladeshi dishes and a drinks list.",
+   "book": "https://rickshawandco.com/booking",
+   "instagram": "https://www.instagram.com/rickshawandco",
+   "checked": "2026-12-19"
+  },
+  "sub126-x": {
+   "about": "An Italian-American sub shop on West Regent Street in the city centre, with subs made fresh each day and a second kitchen at Max's Bar on Queen Street.",
+   "instagram": "https://www.instagram.com/sub126glasgow/",
+   "checked": "2026-12-19"
+  },
+  "the-basement-edinburgh": {
+   "about": "A Mexican-inspired bar on Broughton Street: tacos, fajitas and guacamole, with a long list of tequila, mezcal and cocktails.",
+   "book": "https://basement-bar-edinburgh.co.uk/bookings/",
+   "instagram": "https://www.instagram.com/the_basement_ed",
+   "checked": "2026-12-19"
+  },
+  "the-braided-fig-x": {
+   "about": "An informal restaurant and bar on Summer Street, with a seasonal menu of locally sourced dishes at lunch, pre-theatre and dinner.",
+   "checked": "2026-12-19"
+  },
+  "the-east-end-fox-glasgow": {
+   "about": "A gastro pub on Glasgow Road in Baillieston, serving food and drinks.",
+   "book": "https://www.theeastendfox.com/bookandcontact",
+   "checked": "2026-12-19"
+  },
+  "the-little-chartroom-x": {
+   "about": "A restaurant on Albert Place, open for lunch, pre-theatre and dinner.",
+   "checked": "2026-12-19"
+  },
+  "the-pizzaioli-ayr-x": {
+   "about": "A casual Italian restaurant on Sandgate: modern Italian cooking, Italian wines and cocktails.",
+   "book": "https://www.thepizzaioli.com/make-a-reservation",
+   "instagram": "https://www.instagram.com/pizzaioli_italian_eatery",
+   "checked": "2026-12-19"
+  },
+  "the-pot-still-x": {
+   "about": "A family-run whisky bar on Hope Street in the city centre, with more than 1,000 whiskies, cask ale and pies.",
+   "instagram": "https://www.instagram.com/thepotstill/",
+   "checked": "2026-12-19"
+  },
+  "casa-italian-kitchen-x": {
+   "about": "An independent, family-run Italian restaurant with venues in Strathaven and Bearsden: handmade pasta, pizza and focaccia baked in house.",
+   "book": "https://casaitaliankitchen.co.uk/reservation/",
+   "checked": "2026-12-19"
+  },
+  "baba-edinburgh": {
+   "about": "A mezze, charcoal grill and cocktail bar on George Street, drawing on the cooking of the Levant.",
+   "instagram": "https://instagram.com/babaedinburgh/",
+   "checked": "2026-12-19"
+  },
+  "dakhin-x": {
+   "about": "A South Indian restaurant in the Merchant City: dosas, Kerala fish curry and Chettinad dishes, from a kitchen that is gluten-free and nut-free.",
+   "book": "https://www.sevenrooms.com/explore/dakhin/reservations/create/search",
+   "instagram": "https://www.instagram.com/dakhinglasgow/",
+   "checked": "2026-12-19"
+  },
+  "alston-bar-beef-x": {
+   "about": "A steak restaurant and bar under the arches of Glasgow Central Station, serving Scottish beef from the Tweed Valley.",
+   "book": "https://alstonglasgow.co.uk/bookings/",
+   "instagram": "https://www.instagram.com/alstonglasgow/",
+   "checked": "2026-12-19"
+  },
+  "bothy-glasgow-x": {
+   "about": "A Scottish restaurant on Ruthven Lane in the West End: seasonal Scottish dishes, with whisky, gin and other local spirits.",
+   "book": "https://bothyglasgow.co.uk/book-now/",
+   "instagram": "https://www.instagram.com/bothyglasgow",
+   "checked": "2026-12-19"
+  },
+  "caprese-don-costanzo-x": {
+   "about": "An Italian family restaurant on Woodside Crescent, with swing and jazz on the last Friday of each month.",
+   "book": "https://www.doncostanzo.co.uk/bookings/",
+   "checked": "2026-12-19"
+  },
+  "chez-bruce-london": {
+   "about": "A restaurant on Wandsworth Common serving set lunch and dinner menus with a long wine list.",
+   "book": "https://www.chezbruce.co.uk/booking/online-booking/",
+   "checked": "2026-12-19"
+  },
+  "don-padrino-dundee": {
+   "about": "An Italian steak and seafood restaurant on Tay Square: fresh pasta, beef, East Coast seafood and cocktails.",
+   "book": "https://donpadrino.co.uk/booking/",
+   "instagram": "https://www.instagram.com/donpadrinodundee/",
+   "checked": "2026-12-19"
   }
  }
 }

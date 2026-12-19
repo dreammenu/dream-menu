@@ -654,3 +654,11 @@ NEXT_V 20261219n.
   venue's drinks list. Not started.
 - NEXT_V 20261219p. Checked: full build "All built and checked."; sweep 90 pages x3 clean; 38 page types at four widths
   clean; story checked at five scroll positions on desktop and phone.
+
+## v146 (19 Dec 2026): phone home title readable over the light map; 36 more venue descriptions (preview branch design/v146)
+
+- Gordon: "I can't see the word themselves on the homepage on mobile due to the light map". Up to 900px wide the hero
+  copy now sits above the map canvas, the title has a soft dark pad behind it, and the canvas is at 62% opacity.
+  Desktop is unchanged. CSS only (`dm-next.css`, section v146). NEXT_V 20261219q.
+- Venue descriptions: 104 of 194 (36 added). Skipped because the site gave nothing usable: tipo, Alby's, Pablo Eggs Go Bao
+  (address redirects), Duck & Waffle (not clear which venue). 90 left.
