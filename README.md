@@ -583,3 +583,16 @@ Gordon's note on v136 to v138: "These still look like the original version". Tho
 Checked: 38 page types at 390, 820 (day), 1440 and 1920: no sideways scroll, no title or figure leaving its
 column, no script errors (152 views); sweep 90 pages x3 clean. Not checked: real phone, Firefox, Safari.
 Note for later: do not colour hero text with `color-mix()`; the sweep's contrast check cannot read that format.
+
+## v140 (19 Dec 2026): price and recipe on dish pages (preview branch design/v139)
+
+- `tools/build_dish_layers.py` (new step in `refresh_all.py`, after `build_generator`): adds a card, "What it costs, and
+  what is in it", to each `/trends/<slug>` page with a price band or a typical recipe (110 of the dish pages).
+- The card in the page HTML is a locked teaser with no figure and no ingredient. Figures are in
+  `partner/dish-layers.js` (served only after sign-in); `/dish-layers.js` fills the card. Same pattern as "Is it rising?".
+- Shows: typical printed price, the middle half on a strip, where the dish sits against its course (a percentage),
+  how wide the spread is, the Glasgow to Edinburgh gap (a percentage), the typical recipe, cooking method, ranges and
+  allergens. Allergens carry the line "for range planning only, never for labelling a menu".
+- `build_generator.py` writes `tools/data/dish-layers.json`. A dish named on two courses (scallops, crab and others)
+  takes the course most guests name it on, so the card matches the page.
+- The closing "Also in ..." heading on dish pages is smaller. NEXT_V is 20261219g; `dish-layers.js` stamp 20261219a.

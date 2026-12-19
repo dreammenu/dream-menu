@@ -300,7 +300,9 @@ if os.path.exists('tools/data/dish-components.json'):
         _al = sorted({a for i in _core for a in _BC.V.get(i, ('', '', []))[2]})
         TR[(_k, _code)] = dict(core=_core, usual=_us, m=_t['method'], al=_al,
                                alu=sorted({a for i in _us for a in _BC.V.get(i, ('', '', []))[2]} - set(_al)), rg=sorted({_BC.V[i][0] for i in _core if i in _BC.V}))
+DLAYERS, DSEEN, PBAND, PCOURSE = {}, {}, {}, {}
 if os.path.exists('tools/data/prices-summary.json'):
+    PBAND, PCOURSE = J('prices-summary.json').get('bands_by', {}), J('prices-summary.json').get('course', {})
     CG = {(x['c'], x['l']): [round(x['g'], 2), round(x['e'], 2), round(x['d'])] for x in J('prices-summary.json').get('city', [])}
 
 # each food group's share of its course and its trend, as published
@@ -390,6 +392,12 @@ for k in 'smdp':
         e['rg'] = RANGE_OF.get(it.get('g') or PARENT(c))
         w[''] = {a: b for a, b in e.items() if b not in (None, [])}
         emit('dish', COURSE[k] + 's', k + '|' + s, lab(it), it['n'], w, c=COURSE[k], u='/trends/' + s if s in DISH_PAGES else '')
+        # v140: the same two layers, per dish page, for tools/build_dish_layers.py (partners only, never in page HTML)
+        DSEEN[s] = DSEEN.get(s, []) + [(it['n'], k)]
+        # a dish named on two courses has one page: the page takes the course most guests name it on
+        if s in DISH_PAGES and (e.get('tr') or PBAND.get(k + '|' + lab(it))) and it['n'] >= DLAYERS.get(s, {}).get('n', 0):
+            DLAYERS[s] = dict(n=it['n'], l=lab(it), cw=COURSE[k].lower(), cm=(PCOURSE.get(k) or {}).get('a'), tr=e.get('tr'),
+                              pb=PBAND.get(k + '|' + lab(it)), cg=e.get('cg'))
 dr_gap = []
 for k in 'ka':
     for i, it in enumerate(ITEMS[k]):
@@ -720,6 +728,10 @@ body = f'''<main class="pg">
 <script src="/generator.js?v=20261218a" defer></script>
 </main>'''
 open('generator.html', 'w', encoding='utf-8').write(h + body + FOOT)
+# drop a layer that belongs to a course other than the one most guests name the dish on
+DLAYERS = {a: b for a, b in DLAYERS.items() if b['n'] == max(x[0] for x in DSEEN[a])}
+print('dishes on two courses:', sorted(a for a, b in DSEEN.items() if len(b) > 1 and a in DISH_PAGES))
+json.dump(DLAYERS, open('tools/data/dish-layers.json', 'w', encoding='utf-8'), ensure_ascii=False, sort_keys=True, indent=0)
 sm = open('sitemap.xml', encoding='utf-8').read()
 sm = re.sub(r'\s*<url><loc>https://www\.dream-menu\.com/generator</loc>[^\n]*</url>', '', sm)
 open('sitemap.xml', 'w', encoding='utf-8').write(sm.replace('\n</urlset>', f'\n  <url><loc>https://www.dream-menu.com/generator</loc><lastmod>{P["last"]}</lastmod></url>\n</urlset>'))

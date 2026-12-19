@@ -85,6 +85,10 @@
      2.6
     ],
     [
+     "olives",
+     2.0
+    ],
+    [
      "cured pork",
      2.0
     ],
@@ -94,10 +98,6 @@
     ],
     [
      "potato",
-     2.0
-    ],
-    [
-     "olives",
      2.0
     ],
     [
@@ -741,13 +741,13 @@
    "late_n": 528,
    "movers": [
     [
-     "salad leaves",
+     "bread",
      9.3,
      3.8,
      0.002
     ],
     [
-     "bread",
+     "salad leaves",
      9.3,
      3.8,
      0.002
@@ -951,11 +951,11 @@
      8.4
     ],
     [
-     "cucumber",
+     "tomato",
      6.9
     ],
     [
-     "tomato",
+     "cucumber",
      6.9
     ],
     [
@@ -1345,7 +1345,7 @@
      16.8
     ],
     [
-     "spirits",
+     "mascarpone",
      14.6
     ],
     [
@@ -1353,7 +1353,7 @@
      14.6
     ],
     [
-     "mascarpone",
+     "spirits",
      14.6
     ],
     [
