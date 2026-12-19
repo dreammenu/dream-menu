@@ -631,3 +631,11 @@ nine chapters; "frying oil" shown as something a dish is served with; an "ingred
 - Drop-down lists on the generator, rankings and price check share one shape (rounded, gold on focus).
 - NEXT_V 20261219m. Checked: sweep 90 pages x3 clean; 38 page types at four widths clean; /trends signed in shows 154 bars,
   signed out shows none.
+
+## v144 (19 Dec 2026): home map without venue-name pop-ups (same preview branch, design/v143)
+
+Gordon: "I don't like the venue titles popping up randomly on the home page visual, remove that popping up element but
+retain the light map". Removed from `atlas()` in `dm-next.js`: the timer that called out a venue every 2.6 seconds, and
+the name shown under the pointer or a tap (with its click-through). Kept: the lights, the city names, the "Open the map"
+link. Checked on desktop and phone for 14 seconds, with and without the pointer over the map: no label appears.
+NEXT_V 20261219n.

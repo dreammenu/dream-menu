@@ -224,35 +224,9 @@ function atlas(){
     place(); cv.classList.add('on'); t0=performance.now(); tick();
     var rt=0; window.addEventListener('resize',function(){clearTimeout(rt);rt=setTimeout(function(){place();tick()},120)});
     if(doc.fonts&&doc.fonts.ready)doc.fonts.ready.then(function(){place();tick()});
-    /* the pointer finds the nearest named venue */
-    hero.addEventListener('pointerdown',function(e){
-      if(e.pointerType!=='touch'||e.target.closest('a,button,input,form,summary,label,.h-menu-in'))return;
-      var r=hero.getBoundingClientRect(), x=e.clientX-r.left, y=e.clientY-r.top, best=-1, bd=1600;
-      for(var j=0;j<NAMED.length;j++){var q=P[NAMED[j]], d=(q[0]-x)*(q[0]-x)+(q[1]-y)*(q[1]-y); if(d<bd){bd=d;best=NAMED[j]}}
-      if(best>=0){pulse={i:best,t0:performance.now(),t:0,a:0}; tick()}
-    });
-    hero.addEventListener('pointermove',function(e){
-      if(e.pointerType==='touch')return;
-      var r=hero.getBoundingClientRect(), x=e.clientX-r.left, y=e.clientY-r.top, best=-1, bd=900;
-      for(var j=0;j<NAMED.length;j++){var q=P[NAMED[j]], d=(q[0]-x)*(q[0]-x)+(q[1]-y)*(q[1]-y); if(d<bd){bd=d;best=NAMED[j]}}
-      if(best!==hot){hot=best;tick()}
-      hero.style.cursor=(hot>=0&&!e.target.closest('a,button,input,.h-menu-in'))?'pointer':'';
-    });
-    hero.addEventListener('pointerleave',function(){if(hot>=0){hot=-1;tick()}hero.style.cursor=''});
-    /* a click on a lit venue opens it on the map */
-    hero.addEventListener('click',function(e){
-      if(hot<0||e.target.closest('a,button,input,form,summary,label,.h-menu-in'))return;
-      var nm=A.names[A.pts[O[hot]][3]]; if(nm&&nm[2])location.href='/map#venue-'+nm[2];
-    });
-    /* left alone, it calls out a venue every few seconds while the hero is on screen */
-    if(!calm&&'IntersectionObserver' in window){
-      new IntersectionObserver(function(es){seen=es[0].isIntersecting},{threshold:0.25}).observe(hero);
-      setInterval(function(){
-        if(!seen||doc.hidden||hot>=0||pulse||!NAMED.length)return;
-        var j=NAMED[Math.floor(Math.random()*NAMED.length)];
-        pulse={i:j,t0:performance.now(),t:0,a:0}; tick();
-      },2600);
-    }
+    /* v144 (19 Dec 2026, Gordon: "I don't like the venue titles popping up randomly on the home page visual, remove that
+       popping up element but retain the light map"). The map no longer calls out a venue every few seconds, and no name
+       appears under the pointer or a tap. The lights, the city names and the "Open the map" link stay. */
   }
   loadAtlas(start);
 
