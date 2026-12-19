@@ -879,3 +879,40 @@ ol.pg-idx>li.nx-bar>span,ol.pg-idx>li.nx-bar>details>summary>span{font-family:va
 .gn-form select:hover,.controls select:hover,.pc-form select:hover{border-color:var(--nx-gold)!important}
 .gn-form select:focus-visible,.controls select:focus-visible,.pc-form select:focus-visible{outline:none;border-color:var(--nx-gold)!important;box-shadow:0 0 0 3px color-mix(in srgb,var(--nx-gold) 28%,transparent)}
 .controls select{padding:9px 32px 9px 12px!important;font-size:14px;background-position:right 11px center!important}
+
+/* ================= v145 (19 Dec 2026): "The dishes people choose" as a scroll story (story() in dm-next.js) ================= */
+.nx-vh{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);clip-path:inset(50%);white-space:nowrap}
+.nx-story{position:relative;height:calc(var(--steps,5)*52vh + min(620px,100vh - 96px));margin:10px 0 0}
+.nx-st-stage{position:sticky;top:78px;height:min(620px,calc(100vh - 96px));display:grid;grid-template-columns:minmax(0,.82fr) minmax(0,1.18fr);grid-template-rows:1fr auto;gap:18px 46px;align-items:center;
+  padding:clamp(22px,3vw,40px);border:1px solid color-mix(in srgb,var(--rule) 80%,transparent);border-radius:28px;overflow:hidden;
+  background:radial-gradient(700px 420px at 88% 0%,color-mix(in srgb,var(--nx-gold) 11%,transparent),transparent 62%),linear-gradient(180deg,color-mix(in srgb,var(--ink) 5%,transparent),transparent 50%),var(--card)}
+.nx-st-k{font-family:var(--display);font-size:11.5px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--nx-gold);margin:0 0 8px}
+.nx-st-h{font-family:var(--serif)!important;text-transform:none!important;font-weight:520!important;font-size:clamp(44px,6vw,88px)!important;line-height:.95!important;letter-spacing:-.03em!important;margin:0 0 12px!important}
+.nx-st-p{font-size:clamp(15.5px,1.35vw,18px);line-height:1.45;color:var(--muted);margin:0 0 22px;max-width:34ch}
+.nx-st-menu{list-style:none;margin:0;padding:14px 0 0;border-top:1px solid var(--rule);display:grid;gap:7px}
+.nx-st-menu li{display:grid;grid-template-columns:78px 1fr;gap:10px;align-items:baseline;opacity:.28;transition:opacity .45s}
+.nx-st-menu li.on{opacity:1}
+.nx-st-menu span{font-family:var(--display);font-size:10.5px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.nx-st-menu b{font-family:var(--serif);font-weight:540;font-size:17px;letter-spacing:-.01em;filter:blur(5px);transition:filter .5s,color .4s}
+.nx-st-menu li.on b{filter:none}.nx-st-menu li.now b{color:var(--nx-gold)}
+.nx-st-chart{display:grid;gap:clamp(12px,2vh,22px)}
+.nx-st-row{display:grid;grid-template-columns:1fr auto;gap:6px 12px;align-items:baseline}
+.nx-st-row .l{font-size:clamp(15px,1.35vw,18px);font-weight:600;line-height:1.2}
+.nx-st-row .v{font-family:var(--serif);font-weight:560;font-size:clamp(17px,1.6vw,22px);font-variant-numeric:tabular-nums}
+.nx-st-row .t{grid-column:1/-1;order:3;height:12px;border-radius:999px;background:color-mix(in srgb,var(--ink) 9%,transparent);overflow:hidden}
+.nx-st-row .t i{display:block;height:100%;width:0;border-radius:999px;background:color-mix(in srgb,var(--ink) 46%,transparent);transition:width .75s cubic-bezier(.2,.8,.2,1)}
+.nx-st-row.nx-st-top .t i{background:var(--nx-gold)}.nx-st-row.nx-st-top .l{font-size:clamp(18px,1.9vw,25px)}.nx-st-row.nx-st-top .v{font-size:clamp(22px,2.3vw,32px);color:var(--nx-gold)}
+.nx-st-in .nx-st-h,.nx-st-in .nx-st-p,.nx-st-in .nx-st-row .l,.nx-st-in .nx-st-row .v{animation:nx-st-up .5s both}
+.nx-st-in .nx-st-row:nth-child(2) .l,.nx-st-in .nx-st-row:nth-child(2) .v{animation-delay:.05s}.nx-st-in .nx-st-row:nth-child(3) .l,.nx-st-in .nx-st-row:nth-child(3) .v{animation-delay:.1s}
+.nx-st-in .nx-st-row:nth-child(4) .l,.nx-st-in .nx-st-row:nth-child(4) .v{animation-delay:.15s}.nx-st-in .nx-st-row:nth-child(5) .l,.nx-st-in .nx-st-row:nth-child(5) .v{animation-delay:.2s}
+@keyframes nx-st-up{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+.nx-st-dots{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:8px}
+.nx-st-dots button{font:700 11px/1 var(--display);letter-spacing:.09em;text-transform:uppercase;padding:9px 13px;border-radius:999px;border:1px solid var(--rule);background:none;color:var(--muted);cursor:pointer;transition:background .2s,color .2s,border-color .2s}
+.nx-st-dots button.on{background:var(--nx-gold);border-color:var(--nx-gold);color:#14142b}
+@media (max-width:760px){
+  .nx-story{height:calc(var(--steps,5)*46vh + min(560px,100vh - 80px))}
+  .nx-st-stage{top:64px;height:min(560px,calc(100vh - 80px));grid-template-columns:1fr;grid-template-rows:auto 1fr auto;gap:12px;padding:18px 16px;border-radius:22px;align-items:start}
+  .nx-st-menu{display:none}.nx-st-p{margin-bottom:4px}.nx-st-h{font-size:clamp(40px,13vw,58px)!important;margin-bottom:6px!important}
+  .nx-st-dots{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}.nx-st-dots button{padding:8px 11px;flex:none}
+}
+@media print{.nx-story{display:none}.nx-vh{position:static!important;width:auto;height:auto;clip:auto;clip-path:none;white-space:normal}}

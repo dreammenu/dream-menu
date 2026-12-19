@@ -396,7 +396,7 @@ APP_TAGS = ('<link rel="manifest" href="/manifest.webmanifest"><meta name="mobil
 VIS_TAGS = '<link rel="stylesheet" href="/dm-visual.css"><script src="/dm-visual.js" defer></script>'
 # the experience layer (18 Dec 2026): page transitions, navy mastheads, bars that draw, the home atlas. Loaded last.
 # Bump NEXT_V when dm-next.css or dm-next.js changes, so returning visitors get the new files together.
-NEXT_V = '20261219n'
+NEXT_V = '20261219p'
 # v131: the night theme is shown first; a visitor's own choice (the header switch) is kept in their browser as dm-theme.
 # The small script runs before the page is drawn, so nobody sees a flash of the other theme.
 THEME_TAG = '<script>(function(){var t="dark";try{t=localStorage.getItem("dm-theme")||"dark"}catch(e){}document.documentElement.setAttribute("data-theme",t==="light"?"light":"dark")})()</script>'

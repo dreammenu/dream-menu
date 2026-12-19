@@ -414,6 +414,49 @@ function localAtlas(){
   });
 }
 
+/* ---------- 4c. "The dishes people choose" as a scroll story (v145, home page) ----------
+   The five course cards become one pinned chart: as the page scrolls, the chart moves from starter to drink and the
+   dream menu fills in beside it. It reads the labels, bar widths and figures already printed in the cards, so it shows
+   nothing the page did not already show. Reduced motion, or a browser without sticky positioning, keeps the cards. */
+function story(){
+  var grid=$('#courses .cgrid'); if(!grid||calm||!window.CSS||!CSS.supports||!CSS.supports('position','sticky'))return;
+  var data=$$('.ccard',grid).map(function(c){var e=$('header .eyebrow',c), n=$('header .n',c);
+    return {c:e?e.textContent.trim():'', n:n?n.textContent.trim():'', rows:$$('ol.hb li',c).map(function(li){var i=$('.hb-t i',li), l=$('.hb-l',li), v=$('.hb-v',li);
+      return {l:l?l.textContent.trim():'', w:i?parseFloat(i.style.width)||0:0, v:v?v.textContent.trim():''}}).slice(0,5)}});
+  if(data.length<3||data.some(function(d){return d.rows.length<3||!d.c}))return;
+  var N=data.length, ROWS=Math.max.apply(null,data.map(function(d){return d.rows.length}));
+  function el(t,c,h){var e=doc.createElement(t); if(c)e.className=c; if(h!=null)e.innerHTML=h; return e}
+  function esc(x){return String(x).replace(/&/g,'&amp;').replace(/</g,'&lt;')}
+  var wrap=el('div','nx-story'); wrap.style.setProperty('--steps',N);
+  var stage=el('div','nx-st-stage'); stage.setAttribute('aria-hidden','true');
+  var copy=el('div','nx-st-copy','<p class="nx-st-k"></p><h3 class="nx-st-h"></h3><p class="nx-st-p"></p><ol class="nx-st-menu">'+data.map(function(d){return '<li><span>'+esc(d.c)+'</span><b>'+esc(d.rows[0].l)+'</b></li>'}).join('')+'</ol>');
+  var chart=el('div','nx-st-chart'), rows=[];
+  for(var r=0;r<ROWS;r++){var row=el('div','nx-st-row','<span class="l"></span><span class="t"><i></i></span><span class="v"></span>'); chart.appendChild(row); rows.push(row)}
+  var dots=el('div','nx-st-dots',data.map(function(d,i){return '<button type="button" tabindex="-1" data-i="'+i+'">'+esc(d.c)+'</button>'}).join(''));
+  stage.appendChild(copy); stage.appendChild(chart); stage.appendChild(dots); wrap.appendChild(stage);
+  grid.parentNode.insertBefore(wrap,grid); grid.classList.add('nx-vh');
+  var cur=-1, K=$('.nx-st-k',copy), H=$('.nx-st-h',copy), P=$('.nx-st-p',copy), M=$$('.nx-st-menu li',copy), D=$$('button',dots);
+  function show(i){
+    if(i===cur)return; cur=i; var d=data[i];
+    K.textContent='Course '+(i+1)+' of '+N; H.textContent=d.c; P.textContent='Most named: '+d.rows[0].l+', '+d.rows[0].v+' of '+d.n+'.';
+    stage.classList.remove('nx-st-in'); void stage.offsetWidth; stage.classList.add('nx-st-in');
+    rows.forEach(function(row,j){var x=d.rows[j]; row.style.visibility=x?'':'hidden'; if(!x)return;
+      row.firstChild.textContent=x.l; row.lastChild.textContent=x.v; row.children[1].firstChild.style.width=x.w+'%'; row.classList.toggle('nx-st-top',j===0)});
+    M.forEach(function(li,j){li.classList.toggle('on',j<=i); li.classList.toggle('now',j===i)});
+    D.forEach(function(b,j){b.classList.toggle('on',j===i)});
+  }
+  function span(){return Math.max(1,wrap.offsetHeight-stage.offsetHeight)}
+  var raf=0;
+  function tick(){raf=0; var top=parseFloat(getComputedStyle(stage).top)||0, p=(top-wrap.getBoundingClientRect().top)/span();
+    show(Math.max(0,Math.min(N-1,Math.floor(Math.max(0,Math.min(0.9999,p))*N))))}
+  window.addEventListener('scroll',function(){if(!raf)raf=requestAnimationFrame(tick)},{passive:true});
+  window.addEventListener('resize',function(){if(!raf)raf=requestAnimationFrame(tick)});
+  dots.addEventListener('click',function(e){var b=e.target.closest('button[data-i]'); if(!b)return;
+    var top=parseFloat(getComputedStyle(stage).top)||0, y=wrap.getBoundingClientRect().top+window.pageYOffset-top+span()*((+b.getAttribute('data-i')+0.15)/N);
+    window.scrollTo({top:y,behavior:'smooth'})});
+  show(0); tick();
+}
+
 /* ---------- 5. cards catch the light of the pointer (night theme) ---------- */
 function spotlight(){
   if(!window.matchMedia('(hover:hover)').matches)return;
@@ -847,7 +890,7 @@ function chapters(){
 }
 
 function go(){
-  themeSwitch(); dishLinks(); mixes(); dials(); infographics(); bars(); speculate(); atlas(); localAtlas(); spotlight();
+  themeSwitch(); dishLinks(); mixes(); dials(); infographics(); bars(); speculate(); atlas(); localAtlas(); story(); spotlight();
   chapters(); tocSpy(); idxBars(); tame(); counters(); heat(); reveal();
   if(doc.readyState==='complete')setTimeout(jump,300); else window.addEventListener('load',function(){setTimeout(jump,700)});
   /* the partner part of State of the Menu is drawn after load: give its sections the same chapter treatment */

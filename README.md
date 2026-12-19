@@ -639,3 +639,18 @@ retain the light map". Removed from `atlas()` in `dm-next.js`: the timer that ca
 the name shown under the pointer or a tap (with its click-through). Kept: the lights, the city names, the "Open the map"
 link. Checked on desktop and phone for 14 seconds, with and without the pointer over the map: no label appears.
 NEXT_V 20261219n.
+
+## v145 (19 Dec 2026): scroll story on the home page, 29 more venue descriptions (preview branch design/v145)
+
+- Home, "The dishes people choose": the five course cards become one pinned chart (`story()` in `dm-next.js`, styles in
+  `dm-next.css` section v145). As the page scrolls the chart moves from starter to drink and the dream menu fills in
+  beside it; the course buttons jump to a course. It reads the labels, bar widths and figures already printed in the
+  cards, so it shows nothing new. Reduced motion or no sticky support keeps the cards; the cards stay in the page for
+  screen readers and print. It is on the home page, not /quarterly, because /quarterly has no public figures to draw.
+- Venue descriptions: 68 of 194 venues with a menu on file now have one (29 added today, read from each venue's own
+  site and written in our own words). Not read: The Kinneuchar Inn (site needs scripts), Vinette (site does not say what
+  it serves). 126 left.
+- Drinks: the 254 menus on file are food menus (no drinks lists), so a drinks price band needs a new read of each
+  venue's drinks list. Not started.
+- NEXT_V 20261219p. Checked: full build "All built and checked."; sweep 90 pages x3 clean; 38 page types at four widths
+  clean; story checked at five scroll positions on desktop and phone.

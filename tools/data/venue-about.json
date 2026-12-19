@@ -286,6 +286,173 @@
   "table-twenty-eight-x": {
    "about": "A restaurant and cocktail bar in Merchant Square on Albion Street, with lunch, a Sunday roast and a weekend brunch on the balcony.",
    "checked": "2026-12-18"
+  },
+  "six-by-nico-x": {
+   "about": "Part of Six by Nico: a six-course tasting menu built around a theme or a place, with a new menu about every six weeks.",
+   "instagram": "https://www.instagram.com/sixbynico",
+   "checked": "2026-12-19"
+  },
+  "old-pal-bar-and-kitchen-x": {
+   "about": "A bar and kitchen on West Maitland Street in Haymarket, serving food and drinks.",
+   "book": "https://www.oldpal.co.uk/book-a-table",
+   "instagram": "https://www.instagram.com/oldpal_edin",
+   "checked": "2026-12-19"
+  },
+  "ardnamurchan-scottish-restaurant-bar-x": {
+   "about": "A Scottish restaurant and bar on Hope Street built on Highland and Island produce: venison, fish and shellfish, Speyside beef, and a whisky list.",
+   "instagram": "https://www.instagram.com/ardnamurchanglasgow/",
+   "checked": "2026-12-19"
+  },
+  "miller-carter-glasgow-x": {
+   "about": "Part of the Miller & Carter steakhouse chain: British and Irish beef matured for 30 days, in cuts from rump and sirloin to fillet and T-bone.",
+   "checked": "2026-12-19"
+  },
+  "the-ivy-buchanan-street-glasgow": {
+   "about": "Part of the Ivy Collection of brasseries: classic dishes, seasonal set menus and brunch.",
+   "instagram": "https://www.instagram.com/the_ivy_collection",
+   "checked": "2026-12-19"
+  },
+  "gaucho-edinburgh-x": {
+   "about": "Part of Gaucho, the Argentine steak group founded in 1994: steak cooked over open fire, with Argentine wines.",
+   "book": "https://gauchorestaurants.com/reserve",
+   "instagram": "https://instagram.com/gauchogroup",
+   "checked": "2026-12-19"
+  },
+  "chateau-x-steakhouse-glasgow-west-end-x": {
+   "about": "An independent steakhouse on Claremont Street in Finnieston: dry-aged cuts such as Chateaubriand, porterhouse and tomahawk, plus steak frites and a Sunday roast.",
+   "book": "https://chateaux-restaurant.co.uk/reserve-a-table/",
+   "instagram": "https://www.instagram.com/chateauxuk_",
+   "checked": "2026-12-19"
+  },
+  "civerinos-finnieston-x": {
+   "about": "A pizza restaurant and slice bar from the Edinburgh and Glasgow group: New York-style pizza, with New Haven, Detroit and Chicago styles too.",
+   "book": "https://www.civerinos.com/book-now/",
+   "instagram": "https://www.instagram.com/civerinos_official/",
+   "checked": "2026-12-19"
+  },
+  "kyloe-x": {
+   "about": "An independent steak restaurant on Rutland Street: Scottish beef, a Sunday roast and a long wine list.",
+   "book": "https://kyloerestaurant.com/bookings/",
+   "instagram": "https://www.instagram.com/kyloe.edinburgh/",
+   "checked": "2026-12-19"
+  },
+  "yorokobi-by-cj-x": {
+   "about": "A family-run Japanese restaurant on Huntly Street: sushi, Japanese and Korean dishes and cooking inspired by Japanese street food.",
+   "book": "https://www.yorokobibycj.co.uk/booking/",
+   "checked": "2026-12-19"
+  },
+  "madurai-x": {
+   "about": "A South Indian restaurant on St Vincent Street with a menu that is gluten-free throughout, including lunch and pre-theatre menus.",
+   "book": "https://www.madurai.co.uk/book-a-table/",
+   "instagram": "https://www.instagram.com/madurai.gla",
+   "checked": "2026-12-19"
+  },
+  "sarti-x": {
+   "about": "One of two Sarti Italian restaurants in the city centre, on Wellington Street and Bath Street: pizza, pasta, meat and seafood.",
+   "book": "https://www.sarti.co.uk/book-a-table/",
+   "instagram": "https://www.instagram.com/fratelli_sarti/",
+   "checked": "2026-12-19"
+  },
+  "the-delphine-glasgow-x": {
+   "about": "An all-day cafe bar and restaurant in the courtyard of Princes Square: breakfast through dinner and cocktails, with a European menu built around Scottish produce.",
+   "book": "https://thedelphine.com/reservations/",
+   "instagram": "https://www.instagram.com/thedelphineglasgow/",
+   "checked": "2026-12-19"
+  },
+  "the-keelson-edinburgh": {
+   "about": "A bar and kitchen on The Shore in Leith: classic cocktails, beer and wine, and rotisserie chicken.",
+   "book": "https://book.thekeelsonleith.com/",
+   "instagram": "https://www.instagram.com/thekeelsonleith/",
+   "checked": "2026-12-19"
+  },
+  "cafe-gandolfi-x": {
+   "about": "A family-run restaurant and bar on Albion Street in the Merchant City, serving seasonal Scottish dishes and cocktails.",
+   "book": "https://booking.resdiary.com/widget/Standard/CafeGandolfi/10604",
+   "instagram": "https://www.instagram.com/cafegandolfi/",
+   "checked": "2026-12-19"
+  },
+  "locanda-de-gusti-x": {
+   "about": "An Italian restaurant on Dalry Road cooking Southern Italian food from scratch, with gluten-free dishes and vegan options on request.",
+   "book": "https://www.locandadegusti.com/book",
+   "instagram": "https://www.instagram.com/LocandaDeGusti/",
+   "checked": "2026-12-19"
+  },
+  "number-16-x": {
+   "about": "A small restaurant at 16 Byres Road in the West End, serving modern Scottish cooking at lunch and dinner every day.",
+   "book": "https://number16.co.uk/book-a-table.html",
+   "instagram": "https://www.instagram.com/number16glasgow",
+   "checked": "2026-12-19"
+  },
+  "bar-dani-glasgow": {
+   "about": "A wine bar and grill on Argyle Street with Basque-style small plates, vermouth, cocktails and a wine list.",
+   "instagram": "https://www.instagram.com/_bar_dani/",
+   "checked": "2026-12-19"
+  },
+  "kelp-glasgow": {
+   "about": "A seafood restaurant on Cowcaddens Road built on sustainably sourced Scottish seafood, with dishes for other diets too.",
+   "instagram": "https://www.instagram.com/kelpglasgow/",
+   "checked": "2026-12-19"
+  },
+  "lychee-oriental-x": {
+   "about": "A Chinese restaurant and takeaway on Mitchell Street in the city centre, with Thai and Japanese dishes alongside.",
+   "book": "https://www.lycheeoriental.co.uk/book/#booking-availability",
+   "instagram": "https://www.instagram.com/lychee_glasgow/",
+   "checked": "2026-12-19"
+  },
+  "norah-edinburgh": {
+   "about": "A neighbourhood cafe and restaurant on Pier Place in Newhaven: breakfast, lunch, coffee and wine.",
+   "book": "https://www.norahnewhaven.co.uk/reservations",
+   "instagram": "https://instagram.com/norah.newhaven",
+   "checked": "2026-12-19"
+  },
+  "pomelo-edinburgh": {
+   "about": "A modern Asian restaurant on Sciennes Road with a Chinese focus, open for lunch, dinner and Sunday brunch.",
+   "book": "https://pomelocafeedin.resos.com/booking",
+   "instagram": "https://www.instagram.com/cafe_pomelo/",
+   "checked": "2026-12-19"
+  },
+  "sear-s-pizza-x": {
+   "about": "New York-style pizza by the slice or as an 18-inch pie, from a group of four shops across Glasgow and Edinburgh.",
+   "instagram": "https://www.instagram.com/searspizza/",
+   "checked": "2026-12-19"
+  },
+  "sisi-glasgow": {
+   "about": "A rooftop restaurant and bar on Candleriggs, with a sister venue in Barcelona, serving food and cocktails.",
+   "more": [
+    [
+     "The Glasgow venue",
+     "https://www.sisirooftop.com/gb/glasgow"
+    ]
+   ],
+   "checked": "2026-12-19"
+  },
+  "st-john-x": {
+   "about": "The London group known for nose-to-tail cooking, bread and wine, with restaurants in Smithfield, Marylebone and elsewhere in the city.",
+   "instagram": "https://www.instagram.com/st.john.restaurant/",
+   "checked": "2026-12-19"
+  },
+  "the-anchor-line-x": {
+   "about": "A restaurant and cocktail bar on St Vincent Place in the city centre: seafood, prime cuts of meat and Scottish produce.",
+   "book": "https://booking.resdiary.com/widget/CrossSell/AnchorLine/64141",
+   "instagram": "https://www.instagram.com/theanchorline/",
+   "checked": "2026-12-19"
+  },
+  "whirlybird-edinburgh": {
+   "about": "A bar and restaurant on Victoria Street in the Old Town, serving food, whisky, wine and beer.",
+   "book": "https://www.sevenrooms.com/explore/whirlybird/reservations/create/search/",
+   "instagram": "https://www.instagram.com/whirlybird_edinburgh/",
+   "checked": "2026-12-19"
+  },
+  "ubiquitous-chip-x": {
+   "about": "A restaurant and bar on Ashton Lane in the West End, cooking with Scottish ingredients.",
+   "book": "https://www.ubiquitouschip.co.uk/venues",
+   "instagram": "https://www.instagram.com/ubiquitous_chip/",
+   "checked": "2026-12-19"
+  },
+  "ranjit-s-kitchen-x": {
+   "about": "A family-run Panjabi deli on Pollokshaws Road in the Southside, with a short menu of homemade dishes that changes with local produce.",
+   "instagram": "https://instagram.com/ranjitskitchen",
+   "checked": "2026-12-19"
   }
  }
 }
