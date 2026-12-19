@@ -621,3 +621,13 @@ nine chapters; "frying oil" shown as something a dish is served with; an "ingred
 - City hub (/cities): each city is a card with its name in the serif, not a line in a ruled list.
 - CSS only (`dm-next.css`, section v142). NEXT_V 20261219k.
 - Still on their old layouts: /trends, /rankings, /site-index, the generator, the map.
+
+## v143 (19 Dec 2026): trends hub, rankings, generator, map, form controls (preview branch design/v143)
+
+- Trends hub (/trends): every row of a ranked list carries a bar sized by its own share (`idxBars()` in `dm-next.js`).
+  The width is read from the percentage printed in the row, so signed-out pages, where figures are masked, show no bars.
+- Rankings: the three headline figures use the serif. Generator: shorter opening so the form is on the first screen.
+- Map: the title uses the serif in sentence case, like every other page.
+- Drop-down lists on the generator, rankings and price check share one shape (rounded, gold on focus).
+- NEXT_V 20261219m. Checked: sweep 90 pages x3 clean; 38 page types at four widths clean; /trends signed in shows 154 bars,
+  signed out shows none.

@@ -846,7 +846,21 @@ function chapters(){
 }
 
 /* v138: on report pages the contents list marks the chapter being read */
-function tocSpy(){
+/* v143: every ranked list on the trends hub draws its own bar. The width comes from the percentage printed in the row,
+   so a signed-out page, where the figures are masked, simply shows no bars. */
+  function idxBars() {
+    document.querySelectorAll('ol.pg-idx').forEach(function (ol) {
+      var rows = [], max = 0;
+      [].forEach.call(ol.children, function (li) {
+        var sp = li.querySelector(':scope > span, :scope > details > summary > span');
+        var v = sp ? parseFloat(sp.textContent) : NaN;
+        if (sp && /^\s*[\d.]+%\s*$/.test(sp.textContent) && v > 0) { rows.push([li, v]); if (v > max) max = v; }
+      });
+      if (!max) return;
+      rows.forEach(function (r) { r[0].style.setProperty('--w', (r[1] / max * 100).toFixed(1) + '%'); r[0].classList.add('nx-bar'); });
+    });
+  }
+  function tocSpy(){
   var toc=$('.cs-toc'); if(!toc||!('IntersectionObserver' in window))return;
   var links={}, cur=null;
   $$('a[href^="#"]',toc).forEach(function(a){var id=a.getAttribute('href').slice(1), s=doc.getElementById(id); if(s)links[id]={li:a.parentNode,sec:s}});
@@ -860,7 +874,7 @@ function tocSpy(){
 
 function go(){
   themeSwitch(); dishLinks(); mixes(); dials(); infographics(); bars(); speculate(); atlas(); localAtlas(); spotlight();
-  chapters(); tocSpy(); tame(); counters(); heat(); reveal();
+  chapters(); tocSpy(); idxBars(); tame(); counters(); heat(); reveal();
   if(doc.readyState==='complete')setTimeout(jump,300); else window.addEventListener('load',function(){setTimeout(jump,700)});
   /* the partner part of State of the Menu is drawn after load: give its sections the same chapter treatment */
   window.addEventListener('load',function(){setTimeout(chapters,900);setTimeout(chapters,3200)});

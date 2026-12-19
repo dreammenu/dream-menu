@@ -858,3 +858,24 @@ main table td.n,main table td.num,main table td:last-child:not(:first-child){fon
 :root a.ct-card small{font-size:12.5px;color:var(--muted)}
 :root a.ct-card i{font-style:normal;justify-self:start;margin-top:6px;font-size:10.5px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;padding:3px 8px;border-radius:999px;border:1px dashed color-mix(in srgb,var(--ink) 40%,transparent);color:var(--muted)}
 @media (hover:hover){:root a.ct-card:hover{transform:translateY(-2px);border-color:var(--nx-gold)!important}}
+
+/* ================= v143 (19 Dec 2026): trends hub, rankings, generator, map and form controls ================= */
+/* trends hub: each row of a ranked list carries a bar sized by its own share (set by idxBars in dm-next.js) */
+ol.pg-idx>li.nx-bar{background:linear-gradient(to right,color-mix(in srgb,var(--nx-gold) 15%,transparent) var(--w),transparent var(--w));border-radius:9px;padding-left:6px!important;padding-right:8px!important;margin-left:-6px;margin-right:-8px}
+ol.pg-idx>li.nx-bar>span,ol.pg-idx>li.nx-bar>details>summary>span{font-family:var(--serif);font-weight:560;font-size:15px;color:var(--ink)}
+/* rankings: the three figures match the rest of the site */
+.rk-stats b{font-family:var(--serif)!important;font-weight:520!important;letter-spacing:-.02em;font-size:clamp(26px,2.6vw,36px)!important;font-variant-numeric:lining-nums tabular-nums}
+.rk-stats>div{border-radius:18px!important}
+/* generator: the form is the page, so the opening is shorter and the first question is on screen */
+:root:has(link[href*="generator.css"]) .pg-hero .wrap{padding-top:clamp(24px,3vw,44px)!important;padding-bottom:clamp(20px,2.4vw,34px)!important}
+:root:has(link[href*="generator.css"]) main h1{font-size:clamp(34px,4.6vw,62px)!important}
+:root:has(link[href*="generator.css"]) .pg-hero+.dm-div,:root:has(link[href*="generator.css"]) .pg-hero~section .dm-div:first-child{display:none}
+/* map: the title joins the new voice */
+:root section.hero h1#headline{font-family:var(--serif)!important;text-transform:none!important;font-weight:520!important;letter-spacing:-.025em!important;line-height:1.02!important}
+:root section.hero h1#headline em{font-style:italic!important;font-weight:440!important}
+/* form controls: one shape everywhere */
+.gn-form select,.controls select,.pc-form select{-webkit-appearance:none;appearance:none;border-radius:12px!important;padding:11px 38px 11px 14px!important;font-size:15px;line-height:1.2;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1.5l5 5 5-5' fill='none' stroke='%23a8adcc' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E")!important;background-repeat:no-repeat!important;background-position:right 14px center!important;transition:border-color .16s,box-shadow .16s}
+.gn-form select:hover,.controls select:hover,.pc-form select:hover{border-color:var(--nx-gold)!important}
+.gn-form select:focus-visible,.controls select:focus-visible,.pc-form select:focus-visible{outline:none;border-color:var(--nx-gold)!important;box-shadow:0 0 0 3px color-mix(in srgb,var(--nx-gold) 28%,transparent)}
+.controls select{padding:9px 32px 9px 12px!important;font-size:14px;background-position:right 11px center!important}
