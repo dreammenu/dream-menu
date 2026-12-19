@@ -845,9 +845,22 @@ function chapters(){
   window.addEventListener('scroll',function(){if(!pt)pt=requestAnimationFrame(upd)},{passive:true}); upd();
 }
 
+/* v138: on report pages the contents list marks the chapter being read */
+function tocSpy(){
+  var toc=$('.cs-toc'); if(!toc||!('IntersectionObserver' in window))return;
+  var links={}, cur=null;
+  $$('a[href^="#"]',toc).forEach(function(a){var id=a.getAttribute('href').slice(1), s=doc.getElementById(id); if(s)links[id]={li:a.parentNode,sec:s}});
+  var io=new IntersectionObserver(function(es){
+    es.forEach(function(e){links[e.target.id].on=e.isIntersecting});
+    var first=null; for(var id in links){if(links[id].on){first=id;break}}
+    if(first&&first!==cur){if(cur)links[cur].li.classList.remove('nx-here'); links[first].li.classList.add('nx-here'); cur=first}
+  },{rootMargin:'-18% 0px -62% 0px'});
+  for(var id in links)io.observe(links[id].sec);
+}
+
 function go(){
   themeSwitch(); dishLinks(); mixes(); dials(); infographics(); bars(); speculate(); atlas(); localAtlas(); spotlight();
-  chapters(); tame(); counters(); heat(); reveal();
+  chapters(); tocSpy(); tame(); counters(); heat(); reveal();
   if(doc.readyState==='complete')setTimeout(jump,300); else window.addEventListener('load',function(){setTimeout(jump,700)});
   /* the partner part of State of the Menu is drawn after load: give its sections the same chapter treatment */
   window.addEventListener('load',function(){setTimeout(chapters,900);setTimeout(chapters,3200)});

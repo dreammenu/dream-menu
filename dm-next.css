@@ -717,3 +717,21 @@ main :focus-visible{outline:2px solid var(--nx-gold);outline-offset:3px;border-r
   .vl:has(.vl-menu)>.vl-h3{grid-column:2;grid-row:1;margin-top:6px}
   .vl:has(.vl-menu)>.vl-menu{grid-column:2;grid-row:2/span 4;max-width:none}
 }
+
+/* ================= v138 (19 Dec 2026): template rebuild, second family: analysis, report and case-study pages ========= */
+/* 1. one title scale on every page: the page name is the largest thing on it */
+main h1{font-size:clamp(38px,6.2vw,84px)!important;line-height:.96!important}
+.cs-cover h1,.iv-hero h1{max-width:15ch}
+.cs-cover .cs-stand,.iv-hero .iv-sub{font-size:clamp(17px,1.5vw,20px);line-height:1.5;max-width:58ch}
+/* 2. chapters read as chapters: a gold label, a larger heading, room before the next one */
+.cs-art>section{padding-bottom:clamp(44px,6vw,76px)}
+.cs-art>section+section{padding-top:clamp(28px,4vw,48px)}
+.cs-art h2{font-size:clamp(28px,3.5vw,44px)!important;line-height:1.04!important;max-width:22ch}
+.cs-kicker{color:var(--nx-gold);font-size:12.5px;letter-spacing:.12em}
+.cs-kicker::before{content:"";width:28px;height:2px;background:var(--nx-gold);border-radius:2px;flex:none}
+.cs-lede{font-size:clamp(17.5px,1.45vw,19.5px);line-height:1.55}
+.iv-sec .iv-title{font-size:clamp(26px,3.3vw,42px)!important;line-height:1.05!important}
+/* 3. the contents list follows the reader (dm-next.js marks the chapter on screen) */
+.cs-toc a{transition:color .2s ease}
+.cs-toc li.nx-here>a{color:var(--nx-gold);font-weight:700}
+.cs-toc li.nx-here>a span{color:var(--nx-gold)}

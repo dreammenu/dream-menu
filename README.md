@@ -556,3 +556,13 @@ Branch `design/v137`. Gordon: "do a full rebuild of all pages and make them beau
 - **Venue block in two columns** on desktop: what the venue says and its links on the left, its priced dishes on the right.
 - Stamp `20261218i`.
 - Still on the old layout: the analysis, report and case-study pages, the home page, the hubs (trends, cities, rankings, site index), the generator and the map.
+
+## v138 (19 Dec 2026): template rebuild, second family (analysis, report and case-study pages)
+
+Branch `design/v138`. v137 went live first (Gordon: "Yes go"). CSS in `dm-next.css` section v138, plus `tocSpy()` in `dm-next.js`.
+
+- **One title scale on every page**: `main h1` runs up to 84px on wide screens and never below 38px (was 58px and 32px), so report, analysis, hub and tool pages match the venue, dish and city pages.
+- **Chapters read as chapters** on report pages: gold chapter label with a rule, larger chapter headings (up to 44px), more room between chapters, larger ledes.
+- **The contents list follows the reader**: the chapter on screen is marked in the side list.
+- Stamp `20261219a`.
+- Not rebuilt: the home page, the hubs' own layouts (trends, cities, rankings, site index), the generator and the map. They take the new title scale and the v136 panels but keep their layouts.
