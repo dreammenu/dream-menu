@@ -566,3 +566,20 @@ Branch `design/v138`. v137 went live first (Gordon: "Yes go"). CSS in `dm-next.c
 - **The contents list follows the reader**: the chapter on screen is marked in the side list.
 - Stamp `20261219a`.
 - Not rebuilt: the home page, the hubs' own layouts (trends, cities, rankings, site index), the generator and the map. They take the new title scale and the v136 panels but keep their layouts.
+
+## v139 (19 Dec 2026): a new look, "Night service" (preview branch design/v139)
+
+Gordon's note on v136 to v138: "These still look like the original version". Those passes kept the original voice
+(heavy capitals in League Spartan on ruled navy). v139 changes the voice, in `dm-next.css` section v139 only:
+
+- Headings and figures are set in Fraunces (open licence, self-hosted: `fonts/fraunces-latin-opsz-*.woff2`,
+  licence in `fonts/fraunces-OFL.txt`), in sentence case. The gold phrase in a title is italic. League Spartan
+  stays for the wordmark, labels and buttons. `build_nav.py` preloads the upright file (`FONT_TAG`).
+- Hero figures and report KPIs are a ledger (hairline above, large figure, label beneath), not boxed tiles.
+- Deeper night background with a faint grain; panels have softer corners and a light from above.
+- Chapter standfirsts in the serif; finer round-ended bars.
+- No page content, data or markup changed. NEXT_V is 20261219f.
+
+Checked: 38 page types at 390, 820 (day), 1440 and 1920: no sideways scroll, no title or figure leaving its
+column, no script errors (152 views); sweep 90 pages x3 clean. Not checked: real phone, Firefox, Safari.
+Note for later: do not colour hero text with `color-mix()`; the sweep's contrast check cannot read that format.

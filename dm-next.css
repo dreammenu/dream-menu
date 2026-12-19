@@ -735,3 +735,72 @@ main h1{font-size:clamp(38px,6.2vw,84px)!important;line-height:.96!important}
 .cs-toc a{transition:color .2s ease}
 .cs-toc li.nx-here>a{color:var(--nx-gold);font-weight:700}
 .cs-toc li.nx-here>a span{color:var(--nx-gold)}
+
+/* ================= v139 (19 Dec 2026): a new look. "Night service" =================
+   Gordon: "These still look like the original version ... many times more beautiful and slick". The earlier passes kept the
+   original voice (heavy capitals in League Spartan on ruled navy). This one changes the voice: headings and figures are
+   set in Fraunces, a warm high-contrast serif, in sentence case, the way a good menu is set; the gold phrase in a title
+   turns italic; pages open with more air and a warmer light; panels lose their hard edges. League Spartan stays for the
+   wordmark, small labels and buttons, so the brand mark is unchanged. Fraunces is open licence (fonts/fraunces-OFL.txt). */
+@font-face{font-family:"Fraunces";font-style:normal;font-weight:100 900;font-display:swap;src:url(/fonts/fraunces-latin-opsz-normal.woff2) format("woff2")}
+@font-face{font-family:"Fraunces";font-style:italic;font-weight:100 900;font-display:swap;src:url(/fonts/fraunces-latin-opsz-italic.woff2) format("woff2")}
+:root{--serif:"Fraunces","Iowan Old Style","Palatino Linotype",Georgia,"Times New Roman",serif}
+/* 1. headings: serif, sentence case, lighter weight, tighter */
+:root main h1,:root main h2,:root main h3,:root .mpanel h2{font-family:var(--serif)!important;text-transform:none!important;font-optical-sizing:auto;font-synthesis:none}
+:root main h1{font-weight:520!important;letter-spacing:-.028em!important;font-size:clamp(42px,7vw,104px)!important;line-height:.98!important}
+:root main h2{font-weight:540!important;letter-spacing:-.022em!important;line-height:1.06!important}
+:root main h3{font-weight:580!important;letter-spacing:-.012em!important}
+:root main h1 em,:root main h2 em{font-style:italic!important;font-weight:440!important;letter-spacing:-.02em!important}
+:root .cs-art h2{font-size:clamp(30px,3.7vw,50px)!important}
+:root .card h2,:root .card>h3:first-child{font-size:clamp(22px,2.1vw,29px)!important;line-height:1.1!important}
+/* 2. figures: the same serif, so a number reads as part of the story */
+.cs-kpi b,.pg-facts b,.h-stats b,.dmx-strip b,.gn-kpis b,.dbc-fig b,.pc-facts b,.gn-pbig,.ivb-tile b,.dmx-facts b,.facts b,.hb-card b{font-family:var(--serif)!important;font-weight:520!important;letter-spacing:-.02em;font-variant-numeric:lining-nums tabular-nums}
+/* 3. a warmer, deeper night, with a little grain so flat colour has some tooth */
+:root[data-theme="dark"]{--paper:#06071a;--card:#0d1030}
+:root[data-theme="dark"] body::before{background:
+  radial-gradient(1200px 700px at 92% -10%,rgba(86,96,214,.34),transparent 62%),
+  radial-gradient(900px 620px at -12% 18%,rgba(237,202,69,.10),transparent 60%),
+  radial-gradient(1000px 700px at 50% 118%,rgba(150,92,214,.12),transparent 62%)}
+body::after{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;opacity:.5;mix-blend-mode:soft-light;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 .55 0'/%3E%3C/filter%3E%3Crect width='180' height='180' filter='url(%23n)'/%3E%3C/svg%3E")}
+@media print{body::after{display:none}}
+/* 4. pages open with more air */
+.pg-hero .wrap,.cs-cover .wrap,.iv-hero .iv-wrap{padding-top:clamp(44px,7vw,104px)!important;padding-bottom:clamp(36px,5vw,72px)!important}
+.pg-hero .lede,.cs-cover .cs-stand,.iv-hero .iv-sub{font-size:clamp(17.5px,1.6vw,21px)!important;line-height:1.5}
+/* 5. panels: softer edges, quieter borders, a gold hairline where the pointer is */
+:root .card,:root .hf-card,:root .lcard,:root .ccard,:root .dcard{border-radius:24px!important;border-color:color-mix(in srgb,var(--rule) 70%,transparent)!important}
+:root .pg-facts div{border-radius:20px!important}
+.ex{border-radius:26px}
+:root .card{padding:22px 24px!important}
+@media (max-width:560px){:root .card{padding:18px 18px!important;border-radius:20px!important}.ex{border-radius:20px}}
+/* 6. small labels: lighter, wider, gold */
+.eyebrow,.cs-kicker,.iv-eyebrow,.ex .ex-n{font-weight:600}
+/* 7. charts: finer bars with round ends */
+.hb .t{height:10px;border-radius:999px;overflow:hidden}.hb .t i{border-radius:999px}
+.hb .v{font-family:var(--serif);font-weight:560;font-size:15px}
+.hb .l{font-size:14.5px}
+/* 8. figures as a ledger, not a row of boxes: a hairline above, the number large, the label beneath */
+:root .pg-hero .pg-facts div,:root main>section.hero .facts div,:root .pg-hero .facts div{background:none!important;border:0!important;border-top:1px solid color-mix(in srgb,var(--nx-gold) 55%,transparent)!important;border-radius:0!important;padding:14px 18px 4px 0!important;box-shadow:none!important}
+:root .pg-hero .pg-facts b,:root .pg-hero .facts b{font-size:clamp(30px,3.3vw,46px)!important;line-height:1!important;text-shadow:none!important}
+:root .pg-hero .pg-facts{gap:6px 26px!important}
+:root .cs-kpi{background:none!important;border:0!important;border-top:1px solid color-mix(in srgb,var(--nx-gold) 55%,transparent)!important;border-radius:0!important;padding:14px 14px 6px 0!important;box-shadow:none!important}
+:root .cs-kpi b{font-size:clamp(32px,3.4vw,50px)!important;line-height:1!important}
+:root[data-theme="dark"] .cs-kpi b,:root[data-theme="dark"] .gn-kpis b,:root[data-theme="dark"] .dbc-fig b{background:none!important;-webkit-background-clip:border-box!important;background-clip:border-box!important;color:var(--ink)!important}
+.h-stats b{font-size:clamp(34px,3.6vw,54px)!important;line-height:1!important;text-shadow:none!important}
+/* 9. panels catch a little light from above */
+:root[data-theme="dark"] .card,:root[data-theme="dark"] .ex,:root[data-theme="dark"] .hf-card{background:linear-gradient(180deg,rgba(255,255,255,.05),rgba(255,255,255,.012) 46%),var(--card)!important;box-shadow:inset 0 1px 0 rgba(255,255,255,.07),0 30px 60px -44px rgba(0,0,0,.9)!important}
+/* 10. home and hub section heads speak at the same size as report chapters */
+:root main>section>.wrap>h2,:root main>section h2.sec,:root .h-sec h2,:root .hub-sec h2{font-size:clamp(30px,3.9vw,54px)!important}
+/* 11. tables: serif figures, quieter header */
+main table td.n,main table td.num,main table td:last-child:not(:first-child){font-variant-numeric:lining-nums tabular-nums}
+/* 12. the first paragraph under a chapter head reads like a standfirst */
+.cs-art>section>h2+p,.iv-sec>h2+p{font-family:var(--serif);font-weight:400;font-size:clamp(18px,1.55vw,21.5px);line-height:1.46;letter-spacing:-.005em;color:color-mix(in srgb,var(--ink) 88%,transparent)}
+/* 13. ledger figures keep their own column: no figure may run into its neighbour */
+:root .pg-hero .pg-facts{display:grid!important;grid-template-columns:repeat(auto-fit,minmax(min(100%,148px),1fr))!important;max-width:none}
+:root .pg-hero .pg-facts b,:root .pg-hero .facts b{font-size:clamp(27px,2.7vw,40px)!important;white-space:nowrap}
+:root .pg-hero .pg-facts>div{min-width:0}
+@media (max-width:560px){:root .pg-hero .pg-facts{grid-template-columns:1fr 1fr!important}}
+:root .pg-hero .pg-facts b,:root .pg-hero .facts b{font-size:clamp(25px,2.2vw,33px)!important}
+:root .pg-hero .pg-facts>div:has(.nx-dial) b{font-size:clamp(23px,1.9vw,29px)!important}
+:root .pg-hero .pg-facts>div:has(.nx-dial){column-gap:10px!important}
+.h-stats b{font-size:clamp(25px,3.6vw,54px)!important}
