@@ -11,7 +11,7 @@ Allergens here are for range planning only, never for labelling a menu; the card
 import html, json, os, re
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 os.chdir(ROOT)
-V = '20261219b'   # bump when dish-layers.js changes
+V = '20261219d'   # bump when dish-layers.js changes
 D = json.load(open('tools/data/dish-layers.json', encoding='utf-8'))
 asof = json.load(open('tools/data/prices-summary.json', encoding='utf-8'))
 open('partner/dish-layers.js', 'w', encoding='utf-8').write(
@@ -27,8 +27,9 @@ for f in sorted(os.listdir('trends')):
     t = BLOCK.sub('', s)
     if slug in D and ANCHOR in t and SCRIPT_ANCHOR in t:
         name = html.escape(D[slug]['l'])
-        card = (f'<!--dl--><div class="card pg-lock dl-card" id="dm-layers" data-slug="{slug}"><h2>What it costs, and what is in it</h2>'
-                f'<p>The typical printed price, where it sits against its course, the Glasgow to Edinburgh gap and the typical recipe for {name} are for Dream Menu partners.</p>'
+        priced = bool(D[slug].get('pb'))
+        card = (f'<!--dl--><div class="card pg-lock dl-card" id="dm-layers" data-slug="{slug}"><h2>' + ('What it costs, and what is in it' if priced else 'What is in it') + '</h2>'
+                + (f'<p>The typical printed price, where it sits against its course, the Glasgow to Edinburgh gap and the typical recipe for {name} are for Dream Menu partners.</p>' if priced else f'<p>What a typical {name} is made of, how it is made and the ranges it draws on are for Dream Menu partners.</p>') +
                 f'<p><a class="go" href="/login?next=/trends/{slug}">Partner sign-in</a> · <a class="go" href="/for-business#work">Become a partner</a></p></div><!--/dl-->\n')
         t = t.replace(ANCHOR, card + ANCHOR, 1)
         t = t.replace(SCRIPT_ANCHOR, f'<!--dl--><script src="/partner/dish-layers.js?v={V}" defer></script><script src="/dish-layers.js?v={V}" defer></script><!--/dl-->\n' + SCRIPT_ANCHOR, 1)

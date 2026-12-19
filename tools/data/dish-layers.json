@@ -535,6 +535,32 @@
 },
 "tr": null
 },
+"champagne-and-fizz": {
+"cg": null,
+"cm": null,
+"cw": "alcoholic drink",
+"dk": 1,
+"l": "Champagne and fizz",
+"n": 44,
+"pb": null,
+"tr": {
+"al": [
+"sulphites"
+],
+"alu": [],
+"core": [
+"sparkling wine"
+],
+"m": "pour",
+"mn": [
+"sparkling wine"
+],
+"rg": [
+"Wine"
+],
+"usual": []
+}
+},
 "charcuterie-board": {
 "cg": [
 14.55,
@@ -951,6 +977,61 @@
 ]
 }
 },
+"coffee": {
+"cg": null,
+"cm": null,
+"cw": "soft drink",
+"dk": 1,
+"l": "Coffee",
+"n": 56,
+"pb": null,
+"tr": {
+"al": [],
+"alu": [
+"milk"
+],
+"core": [
+"coffee"
+],
+"m": "brew",
+"mn": [
+"coffee"
+],
+"rg": [
+"Hot drinks"
+],
+"usual": [
+"milk"
+]
+}
+},
+"coke-and-diet-coke": {
+"cg": null,
+"cm": null,
+"cw": "soft drink",
+"dk": 1,
+"l": "Coke and Diet Coke",
+"n": 59,
+"pb": null,
+"tr": {
+"al": [],
+"alu": [],
+"core": [
+"cola"
+],
+"m": "pour",
+"mn": [
+"cola"
+],
+"rg": [
+"Soft drinks"
+],
+"usual": [
+"ice",
+"lemon"
+]
+}
+},
 "cookies-and-cookie-dough": {
 "cg": null,
 "cm": 8.5,
@@ -1096,6 +1177,32 @@
 "Fruit and veg"
 ],
 "usual": []
+}
+},
+"cream-soda-and-root-beer": {
+"cg": null,
+"cm": null,
+"cw": "soft drink",
+"dk": 1,
+"l": "Cream soda and root beer",
+"n": 10,
+"pb": null,
+"tr": {
+"al": [],
+"alu": [],
+"core": [
+"cream soda or root beer"
+],
+"m": "pour",
+"mn": [
+"cream soda or root beer"
+],
+"rg": [
+"Soft drinks"
+],
+"usual": [
+"ice"
+]
 }
 },
 "creme-brulee": {
@@ -1485,6 +1592,30 @@
 "usual": []
 }
 },
+"fresh-juice": {
+"cg": null,
+"cm": null,
+"cw": "soft drink",
+"dk": 1,
+"l": "Fresh juice",
+"n": 17,
+"pb": null,
+"tr": {
+"al": [],
+"alu": [],
+"core": [
+"fresh fruit"
+],
+"m": "press",
+"mn": [
+"fresh fruit"
+],
+"rg": [
+"Fruit and veg"
+],
+"usual": []
+}
+},
 "fried-chicken-and-tenders": {
 "cg": null,
 "cm": 5.45,
@@ -1644,6 +1775,32 @@
 "usual": []
 }
 },
+"guinness-and-stout": {
+"cg": null,
+"cm": null,
+"cw": "alcoholic drink",
+"dk": 1,
+"l": "Guinness and stout",
+"n": 41,
+"pb": null,
+"tr": {
+"al": [
+"gluten"
+],
+"alu": [],
+"core": [
+"stout"
+],
+"m": "draught",
+"mn": [
+"stout"
+],
+"rg": [
+"Beer and cider"
+],
+"usual": []
+}
+},
 "haggis-bon-bons": {
 "cg": null,
 "cm": 8.75,
@@ -1677,6 +1834,35 @@
 "rg": [
 "Dry goods",
 "Fresh meat"
+],
+"usual": []
+}
+},
+"house-and-other-cocktails": {
+"cg": null,
+"cm": null,
+"cw": "alcoholic drink",
+"dk": 1,
+"l": "House and other cocktails",
+"n": 68,
+"pb": null,
+"tr": {
+"al": [],
+"alu": [],
+"core": [
+"spirits",
+"liqueurs",
+"citrus",
+"sugar syrup"
+],
+"m": "mix",
+"mn": [
+"spirits"
+],
+"rg": [
+"Spirits",
+"Liqueurs",
+"Fruit and veg"
 ],
 "usual": []
 }
@@ -1799,6 +1985,58 @@
 "Frozen"
 ],
 "usual": []
+}
+},
+"irn-bru": {
+"cg": null,
+"cm": null,
+"cw": "soft drink",
+"dk": 1,
+"l": "Irn Bru",
+"n": 28,
+"pb": null,
+"tr": {
+"al": [],
+"alu": [],
+"core": [
+"Irn-Bru"
+],
+"m": "pour",
+"mn": [
+"Irn-Bru"
+],
+"rg": [
+"Soft drinks"
+],
+"usual": [
+"ice"
+]
+}
+},
+"italian-and-craft-soda": {
+"cg": null,
+"cm": null,
+"cw": "soft drink",
+"dk": 1,
+"l": "Italian and craft soda",
+"n": 16,
+"pb": null,
+"tr": {
+"al": [],
+"alu": [],
+"core": [
+"flavoured soda"
+],
+"m": "pour",
+"mn": [
+"flavoured soda"
+],
+"rg": [
+"Soft drinks"
+],
+"usual": [
+"ice"
+]
 }
 },
 "kebab-and-souvlaki": {
@@ -1943,6 +2181,32 @@
 ]
 }
 },
+"lager-and-beer": {
+"cg": null,
+"cm": null,
+"cw": "alcoholic drink",
+"dk": 1,
+"l": "Lager and beer",
+"n": 70,
+"pb": null,
+"tr": {
+"al": [
+"gluten"
+],
+"alu": [],
+"core": [
+"lager or beer"
+],
+"m": "draught",
+"mn": [
+"lager or beer"
+],
+"rg": [
+"Beer and cider"
+],
+"usual": []
+}
+},
 "lamb": {
 "cg": [
 17.5,
@@ -2014,6 +2278,33 @@
 "Fruit and veg"
 ],
 "usual": []
+}
+},
+"lemonade": {
+"cg": null,
+"cm": null,
+"cw": "soft drink",
+"dk": 1,
+"l": "Lemonade",
+"n": 23,
+"pb": null,
+"tr": {
+"al": [],
+"alu": [],
+"core": [
+"lemonade"
+],
+"m": "pour",
+"mn": [
+"lemonade"
+],
+"rg": [
+"Soft drinks"
+],
+"usual": [
+"ice",
+"lemon"
+]
 }
 },
 "lobster": {
@@ -2101,6 +2392,65 @@
 "usual": []
 }
 },
+"margarita": {
+"cg": null,
+"cm": null,
+"cw": "alcoholic drink",
+"dk": 1,
+"l": "Margarita",
+"n": 104,
+"pb": null,
+"tr": {
+"al": [],
+"alu": [],
+"core": [
+"tequila",
+"orange liqueur",
+"lime",
+"salt"
+],
+"m": "shake",
+"mn": [
+"tequila"
+],
+"rg": [
+"Spirits",
+"Liqueurs",
+"Fruit and veg"
+],
+"usual": []
+}
+},
+"martini": {
+"cg": null,
+"cm": null,
+"cw": "alcoholic drink",
+"dk": 1,
+"l": "Martini",
+"n": 48,
+"pb": null,
+"tr": {
+"al": [
+"sulphites"
+],
+"alu": [],
+"core": [
+"gin or vodka",
+"dry vermouth"
+],
+"m": "stir",
+"mn": [
+"gin or vodka"
+],
+"rg": [
+"Spirits",
+"Vermouth and aperitifs"
+],
+"usual": [
+"olive or lemon twist"
+]
+}
+},
 "mash-and-pomme-puree": {
 "cg": null,
 "cm": 5.45,
@@ -2160,6 +2510,63 @@
 ],
 "rg": [
 "Fresh meat"
+],
+"usual": []
+}
+},
+"milkshake": {
+"cg": null,
+"cm": null,
+"cw": "soft drink",
+"dk": 1,
+"l": "Milkshake",
+"n": 14,
+"pb": null,
+"tr": {
+"al": [
+"milk"
+],
+"alu": [],
+"core": [
+"milk",
+"ice cream"
+],
+"m": "blend",
+"mn": [
+"milk",
+"ice cream"
+],
+"rg": [
+"Dairy and eggs",
+"Ice cream"
+],
+"usual": []
+}
+},
+"mocktails-and-alcohol-free": {
+"cg": null,
+"cm": null,
+"cw": "soft drink",
+"dk": 1,
+"l": "Mocktails and alcohol-free",
+"n": 48,
+"pb": null,
+"tr": {
+"al": [],
+"alu": [],
+"core": [
+"fruit juice",
+"soda water",
+"sugar syrup",
+"citrus"
+],
+"m": "shake",
+"mn": [
+"fruit juice"
+],
+"rg": [
+"Soft drinks",
+"Fruit and veg"
 ],
 "usual": []
 }
@@ -2338,6 +2745,37 @@
 ]
 }
 },
+"negroni": {
+"cg": null,
+"cm": null,
+"cw": "alcoholic drink",
+"dk": 1,
+"l": "Negroni",
+"n": 37,
+"pb": null,
+"tr": {
+"al": [
+"sulphites"
+],
+"alu": [],
+"core": [
+"gin",
+"sweet vermouth",
+"bitter aperitif"
+],
+"m": "stir",
+"mn": [
+"gin"
+],
+"rg": [
+"Spirits",
+"Vermouth and aperitifs"
+],
+"usual": [
+"orange"
+]
+}
+},
 "noodles-and-ramen": {
 "cg": null,
 "cm": 16.95,
@@ -2370,6 +2808,34 @@
 "Dry goods"
 ],
 "usual": []
+}
+},
+"old-fashioned": {
+"cg": null,
+"cm": null,
+"cw": "alcoholic drink",
+"dk": 1,
+"l": "Old Fashioned",
+"n": 24,
+"pb": null,
+"tr": {
+"al": [],
+"alu": [],
+"core": [
+"bourbon or rye whiskey",
+"sugar",
+"bitters"
+],
+"m": "stir",
+"mn": [
+"bourbon or rye whiskey"
+],
+"rg": [
+"Spirits"
+],
+"usual": [
+"orange twist"
+]
 }
 },
 "olives": {
@@ -2959,6 +3425,32 @@
 ]
 }
 },
+"red-wine": {
+"cg": null,
+"cm": null,
+"cw": "alcoholic drink",
+"dk": 1,
+"l": "Red wine",
+"n": 48,
+"pb": null,
+"tr": {
+"al": [
+"sulphites"
+],
+"alu": [],
+"core": [
+"red wine"
+],
+"m": "pour",
+"mn": [
+"red wine"
+],
+"rg": [
+"Wine"
+],
+"usual": []
+}
+},
 "ribs": {
 "cg": null,
 "cm": 8.75,
@@ -3391,6 +3883,39 @@
 "usual": []
 }
 },
+"spritz": {
+"cg": null,
+"cm": null,
+"cw": "alcoholic drink",
+"dk": 1,
+"l": "Spritz",
+"n": 44,
+"pb": null,
+"tr": {
+"al": [
+"sulphites"
+],
+"alu": [],
+"core": [
+"bitter aperitif",
+"prosecco",
+"soda water"
+],
+"m": "build",
+"mn": [
+"bitter aperitif",
+"prosecco"
+],
+"rg": [
+"Vermouth and aperitifs",
+"Wine",
+"Soft drinks"
+],
+"usual": [
+"orange"
+]
+}
+},
 "squid-and-octopus": {
 "cg": [
 10.0,
@@ -3701,6 +4226,34 @@
 "usual": []
 }
 },
+"tea": {
+"cg": null,
+"cm": null,
+"cw": "soft drink",
+"dk": 1,
+"l": "Tea",
+"n": 17,
+"pb": null,
+"tr": {
+"al": [],
+"alu": [
+"milk"
+],
+"core": [
+"tea"
+],
+"m": "brew",
+"mn": [
+"tea"
+],
+"rg": [
+"Hot drinks"
+],
+"usual": [
+"milk"
+]
+}
+},
 "tempura": {
 "cg": [
 9.4,
@@ -3972,6 +4525,83 @@
 "root veg",
 "berries"
 ]
+}
+},
+"water": {
+"cg": null,
+"cm": null,
+"cw": "soft drink",
+"dk": 1,
+"l": "Water",
+"n": 14,
+"pb": null,
+"tr": {
+"al": [],
+"alu": [],
+"core": [
+"still or sparkling water"
+],
+"m": "pour",
+"mn": [
+"still or sparkling water"
+],
+"rg": [
+"Soft drinks"
+],
+"usual": []
+}
+},
+"whisky": {
+"cg": null,
+"cm": null,
+"cw": "alcoholic drink",
+"dk": 1,
+"l": "Whisky",
+"n": 62,
+"pb": null,
+"tr": {
+"al": [],
+"alu": [],
+"core": [
+"Scotch whisky"
+],
+"m": "neat",
+"mn": [
+"Scotch whisky"
+],
+"rg": [
+"Spirits"
+],
+"usual": [
+"water",
+"ice"
+]
+}
+},
+"white-wine": {
+"cg": null,
+"cm": null,
+"cw": "alcoholic drink",
+"dk": 1,
+"l": "White wine",
+"n": 46,
+"pb": null,
+"tr": {
+"al": [
+"sulphites"
+],
+"alu": [],
+"core": [
+"white wine"
+],
+"m": "pour",
+"mn": [
+"white wine"
+],
+"rg": [
+"Wine"
+],
+"usual": []
 }
 }
 }

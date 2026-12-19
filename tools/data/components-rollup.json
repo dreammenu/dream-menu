@@ -321,15 +321,15 @@
      2.6
     ],
     [
+     "cured pork",
+     2.0
+    ],
+    [
      "olives",
      2.0
     ],
     [
      "potato",
-     2.0
-    ],
-    [
-     "cured pork",
      2.0
     ],
     [
@@ -811,11 +811,11 @@
      4.8
     ],
     [
-     "bread",
+     "salad leaves",
      4.7
     ],
     [
-     "salad leaves",
+     "bread",
      4.7
     ],
     [
@@ -1209,13 +1209,13 @@
    "late_n": 528,
    "movers": [
     [
-     "bread",
+     "salad leaves",
      9.3,
      3.8,
      0.002
     ],
     [
-     "salad leaves",
+     "bread",
      9.3,
      3.8,
      0.002
@@ -1533,11 +1533,11 @@
      1.4
     ],
     [
-     "hard cheese",
+     "cured fish",
      1.4
     ],
     [
-     "cured fish",
+     "hard cheese",
      1.4
     ],
     [
@@ -1989,7 +1989,7 @@
      16.8
     ],
     [
-     "sponge fingers",
+     "mascarpone",
      14.6
     ],
     [
@@ -1997,7 +1997,7 @@
      14.6
     ],
     [
-     "mascarpone",
+     "sponge fingers",
      14.6
     ],
     [
@@ -2095,11 +2095,11 @@
      1.9
     ],
     [
-     "banana",
+     "caramel",
      1.5
     ],
     [
-     "caramel",
+     "banana",
      1.5
     ],
     [
@@ -2502,11 +2502,11 @@
     13.8
    ],
    [
-    "sponge fingers",
+    "mascarpone",
     11.9
    ],
    [
-    "mascarpone",
+    "sponge fingers",
     11.9
    ],
    [
@@ -2538,11 +2538,11 @@
     10.5
    ],
    [
-    "prawns",
+    "flour",
     9.6
    ],
    [
-    "flour",
+    "prawns",
     9.6
    ],
    [

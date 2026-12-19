@@ -301,6 +301,7 @@ if os.path.exists('tools/data/dish-components.json'):
         _mn = _BC.main_of(_k, _code, set(_core), _core[0] if _core else None)
         TR[(_k, _code)] = dict(core=_core, mn=[i for i in _core if i in _mn], usual=[u for u in _us if u not in _BC.BASIC], m=_t['method'], al=_al,
                                alu=sorted({a for i in _us for a in _BC.V.get(i, ('', '', []))[2]} - set(_al)), rg=sorted({_BC.V[i][0] for i in _core if i in _BC.V}))
+from drink_recipes import DRINKS as DRINK_TR
 DLAYERS, DSEEN, PBAND, PCOURSE = {}, {}, {}, {}
 if os.path.exists('tools/data/prices-summary.json'):
     PBAND, PCOURSE = J('prices-summary.json').get('bands_by', {}), J('prices-summary.json').get('course', {})
@@ -419,10 +420,14 @@ for k in 'ka':
         e['st'], e['wy'] = said(mt, 'ka', 'st', lab(it).lower(), db), said(mt, 'ka', 'wy', '', db)
         e['ig2'] = said(mt, 'ka', 'i', lab(it).lower(), db)
         e['rg'] = RANGE_OF.get(it.get('g') or PARENT(c))
+        e['tr'] = DRINK_TR.get(s)                      # v147: how the drink is usually made (tools/drink_recipes.py); no price is on file for drinks
         if c in (T[k].get('parts') or {}):
             e['kd'] = [[lab(x), x['n']] for x in sorted(T[k]['parts'][c], key=lambda x: -x['n'])]
         w[''] = {a: b for a, b in e.items() if b not in (None, [])}
         emit('drink', COURSE[k] + 's', k + '|' + s, lab(it), it['n'], w, c=COURSE[k], u='/trends/' + s if s in DISH_PAGES else '')
+        if s in DISH_PAGES and e.get('tr') and it['n'] >= DLAYERS.get(s, {}).get('n', 0):
+            DSEEN[s] = DSEEN.get(s, []) + [(it['n'], k)]
+            DLAYERS[s] = dict(n=it['n'], l=lab(it), cw=COURSE[k].lower(), cm=None, tr=e.get('tr'), pb=None, cg=None, dk=1)
 
 # ---------------------------------------------------------------- ingredients
 FIELD = dict(s='Starters', m='Mains', d='Sides', p='Desserts', k='Drinks', a='Drinks', u='Guilty pleasures', h='Home cooking')
@@ -726,7 +731,7 @@ body = f'''<main class="pg">
 <script src="/partner/generator-data.js" defer></script>
 <script src="/generator-charts.js?v=20261216c" defer></script>
 <script src="/generator-plays.js?v=20261216c" defer></script>
-<script src="/generator.js?v=20261219a" defer></script>
+<script src="/generator.js?v=20261219d" defer></script>
 </main>'''
 open('generator.html', 'w', encoding='utf-8').write(h + body + FOOT)
 # drop a layer that belongs to a course other than the one most guests name the dish on

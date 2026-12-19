@@ -662,3 +662,16 @@ NEXT_V 20261219n.
   Desktop is unchanged. CSS only (`dm-next.css`, section v146). NEXT_V 20261219q.
 - Venue descriptions: 104 of 194 (36 added). Skipped because the site gave nothing usable: tipo, Alby's, Pablo Eggs Go Bao
   (address redirects), Duck & Waffle (not clear which venue). 90 left.
+
+## v147 (19 Dec 2026): drinks, generator results, map panel, site index (preview branch design/v147)
+
+Gordon, 12:31: "Skip the venue descriptions and focus on the others" (104 of 194 descriptions done; 90 parked).
+
+- Drinks: `tools/drink_recipes.py` holds a typical make-up for each of the 23 drink pages (what it is built on, what else
+  is in it, how it is made, the ranges it draws on, allergens for range planning only). `build_generator.py` attaches it
+  to each drink, so the generator panel and the dish-page card ("What is in it", partners only) show it. 133 dish and
+  drink pages now carry the card (was 110). No price: the menus on file are food menus, so no drink prices have been read.
+- Generator results: the answer sentence uses the serif; the share is the lead figure; panels share one corner radius.
+- Map: the side panel's figures use the serif. The map tool's layout and behaviour are unchanged.
+- Site index (/explore): every list of pages is a two-column grid of tiles from 720px up.
+- NEXT_V 20261219r, generator.js 20261219c, dish-layers.js 20261219d.

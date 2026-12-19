@@ -13,7 +13,7 @@
   var pc = function (x) { return x.toFixed(1) + '%'; }, num = function (x) { return x.toLocaleString('en-GB'); };
   var pts = function (x) { return (x > 0 ? '+' : x < 0 ? '−' : '') + Math.abs(x).toFixed(1) + ' pts'; };
   var and = function (a) { return a.length < 2 ? a[0] || '' : a.slice(0, -1).join(', ') + ' and ' + a[a.length - 1]; };
-  var HOW = { grill: 'usually grilled', bake: 'usually baked', 'deep-fry': 'usually deep-fried', roast: 'usually roasted', boil: 'usually boiled', simmer: 'usually simmered', pan: 'usually cooked in a pan', steam: 'usually steamed', chill: 'usually chilled', freeze: 'usually frozen', raw: 'usually served raw', assemble: 'usually assembled rather than cooked' };
+  var HOW = { grill: 'usually grilled', bake: 'usually baked', 'deep-fry': 'usually deep-fried', roast: 'usually roasted', boil: 'usually boiled', simmer: 'usually simmered', pan: 'usually cooked in a pan', steam: 'usually steamed', chill: 'usually chilled', freeze: 'usually frozen', raw: 'usually served raw', assemble: 'usually assembled rather than cooked', pour: 'usually poured over ice or straight from the bottle', brew: 'usually brewed to order', shake: 'usually shaken', stir: 'usually stirred', build: 'usually built over ice in the glass', draught: 'usually poured on draught or from the bottle', blend: 'usually blended', press: 'usually pressed or squeezed to order', mix: 'usually mixed more than one way', neat: 'usually poured neat' };
   var names = function (a, n) { return (a || []).slice(0, n || 2).map(function (x) { return x[0]; }); };
   // lower case for use mid-sentence, keeping names that always take a capital
   var CAPS = {}; ('Irn Bru Guinness Caesar Scottish British Coke Diet Aperol Negroni Yorkshire Indian Pakistani Italian Chinese Japanese Thai Mexican Middle Eastern Turkish Persian French Vietnamese Spanish African Caribbean Greek Korean Asian Sunday Basque Victoria Dubai TikTok ASMR AI Michelin Edinburgh Glasgow Basque BBQ BYOB Wellington Parmesan').split(' ').forEach(function (w) { CAPS[w.toLowerCase()] = w; });
@@ -160,11 +160,11 @@
   function made(S, A) {
     var s = el('div', 'gn-made'), cap = function (x) { return x.charAt(0).toUpperCase() + x.slice(1); };
     var chips = function (title, xs, cls) { if (!xs || !xs.length) return; var d = el('div', 'gn-mcol'); d.appendChild(el('h4', null, title)); var u = el('ul', 'gn-chips' + (cls ? ' ' + cls : '')); xs.forEach(function (x) { u.appendChild(el('li', null, cap(x))); }); d.appendChild(u); g.appendChild(d); };
-    s.appendChild(el('h3', null, 'What is in it, and what it costs'));
+    s.appendChild(el('h3', null, (A.pm && A.pm.q) ? 'What is in it, and what it costs' : 'What is in it'));
     var g = el('div', 'gn-mgrid');
     if (A.tr) {
-      chips('Built on', A.tr.mn || A.tr.core, 'core'); if (A.tr.mn) chips('Kitchen basics it needs', A.tr.core.filter(function (i) { return A.tr.mn.indexOf(i) < 0; })); chips('Often served with', A.tr.usual);
-      chips('How it is cooked', [(HOW[A.tr.m] || 'more than one way').replace(/^usually /, '')]); chips('Ranges it draws on', A.tr.rg);
+      chips('Built on', A.tr.mn || A.tr.core, 'core'); if (A.tr.mn) chips(/^(pour|brew|shake|stir|build|draught|blend|press|mix|neat)$/.test(A.tr.m) ? 'Also in it' : 'Kitchen basics it needs', A.tr.core.filter(function (i) { return A.tr.mn.indexOf(i) < 0; })); chips('Often served with', A.tr.usual);
+      chips(/drink/i.test(S.c || '') || /^(pour|brew|shake|stir|build|draught|blend|press|mix|neat)$/.test(A.tr.m) ? 'How it is made' : 'How it is cooked', [(HOW[A.tr.m] || 'more than one way').replace(/^usually /, '')]); chips('Ranges it draws on', A.tr.rg);
       chips('Allergens it usually carries', A.tr.al.concat((A.tr.alu || []).map(function (a) { return a + ' (from what it is served with)'; })), 'al');
     }
     if (A.pm && A.pm.q) {
@@ -205,7 +205,7 @@
     }); rs.appendChild(ol);
     var two = el('div', 'gn-two'); two.appendChild(rs); two.appendChild(plan(q, S, G)); box.appendChild(two);
     if (G.pitch) box.appendChild(pitch(q, S, G.pitch));
-    if (q.f === 'dish' && (A.tr || (A.pm && A.pm.q))) box.appendChild(made(S, A));
+    if ((q.f === 'dish' && (A.tr || (A.pm && A.pm.q))) || (q.f === 'drink' && A.tr)) box.appendChild(made(S, A));
     var fd = el('details', 'gn-finds'), ul = el('ul'); fd.open = true; fd.appendChild(el('summary', null, 'What the data says')); T.finds.forEach(function (t) { ul.appendChild(el('li', null, t)); }); fd.appendChild(ul); box.appendChild(fd);
 
     var cs = GNC.cards(q, S, W, A, D, low, find, C), paint = null;

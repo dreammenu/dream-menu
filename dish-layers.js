@@ -8,8 +8,8 @@
   if (!A) return;
   var esc = function (s) { return String(s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); };
   var gbp = function (v) { return '£' + Number(v).toFixed(2); };
-  var HOW = { grill: 'grilled', bake: 'baked', 'deep-fry': 'deep-fried', roast: 'roasted', boil: 'boiled', simmer: 'simmered', pan: 'cooked in a pan', steam: 'steamed', chill: 'chilled', freeze: 'frozen', raw: 'served raw', assemble: 'assembled rather than cooked' };
-  var name = A.l, h = '<h2>What it costs, and what is in it</h2>';
+  var HOW = { grill: 'grilled', bake: 'baked', 'deep-fry': 'deep-fried', roast: 'roasted', boil: 'boiled', simmer: 'simmered', pan: 'cooked in a pan', steam: 'steamed', chill: 'chilled', freeze: 'frozen', raw: 'served raw', assemble: 'assembled rather than cooked', pour: 'poured over ice or straight from the bottle', brew: 'brewed to order', shake: 'shaken', stir: 'stirred', build: 'built over ice in the glass', draught: 'poured on draught or from the bottle', blend: 'blended', press: 'pressed or squeezed to order', mix: 'mixed more than one way', neat: 'poured neat' };
+  var name = A.l, h = '<h2>' + (A.pb ? 'What it costs, and what is in it' : 'What is in it') + '</h2>';
   if (A.pb) {
     var b = A.pb, lead = '<b class="dl-big">' + gbp(b.med) + '</b><span>typical printed price</span>';
     h += '<div class="dl-price">' + lead + '</div>';
@@ -34,10 +34,10 @@
   }
   if (A.tr) {
     var t = A.tr, row = function (k, a, cls) { return a && a.length ? '<div><dt>' + k + '</dt><dd class="dl-chips' + (cls || '') + '">' + a.map(function (x) { return '<span>' + esc(x) + '</span>'; }).join('') + '</dd></div>' : ''; };
-    h += '<dl class="dl-rec">' + row('Built on', t.mn || t.core) + row('Kitchen basics it needs', t.mn ? t.core.filter(function (i) { return t.mn.indexOf(i) < 0; }) : []) + row('Often served with', t.usual) + row('How it is cooked', [HOW[t.m] || 'more than one way']) + row('Ranges it draws on', t.rg) + row('Usually contains', t.al, ' dl-al') + '</dl>';
-    h += '<p class="dl-n">A typical recipe for ' + esc(name) + ', written by Dream Menu: what guests are asking a kitchen for, not any venue\'s dish.' + (t.al && t.al.length ? ' Allergens are for range planning only, never for labelling a menu.' : '') + '</p>';
+    h += '<dl class="dl-rec">' + row('Built on', t.mn || t.core) + row(A.dk ? 'Also in it' : 'Kitchen basics it needs', t.mn ? t.core.filter(function (i) { return t.mn.indexOf(i) < 0; }) : []) + row('Often served with', t.usual) + row(A.dk ? 'How it is made' : 'How it is cooked', [HOW[t.m] || 'more than one way']) + row('Ranges it draws on', t.rg) + row('Usually contains', t.al, ' dl-al') + '</dl>';
+    h += '<p class="dl-n">A typical ' + (A.dk ? 'make-up' : 'recipe') + ' for ' + esc(name) + ', written by Dream Menu: what guests are asking for, not any venue\'s ' + (A.dk ? 'drink' : 'dish') + '.' + (t.al && t.al.length ? ' Allergens are for range planning only, never for labelling a menu.' : '') + '</p>';
   }
-  h += '<p><a class="go" href="/analysis/prices">Check a price</a> · <a class="go" href="/analysis/ingredients">Look up ingredients</a></p>';
+  h += A.dk ? '<p class="dl-n">No price is shown: the menus Dream Menu has read are food menus, so drink prices are not on file yet.</p>' : '<p><a class="go" href="/analysis/prices">Check a price</a> · <a class="go" href="/analysis/ingredients">Look up ingredients</a></p>';
   box.classList.remove('pg-lock');
   box.innerHTML = h;
 })();
