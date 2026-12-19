@@ -832,3 +832,29 @@ main table td.n,main table td.num,main table td:last-child:not(:first-child){fon
 .dl-chips.dl-al span{border-style:dashed}
 /* a dish page's closing "also in" list is a footnote, not a chapter */
 :root .pg-hero~section>.wrap>h2{font-size:clamp(24px,2.5vw,34px)!important}
+
+/* ================= v142 (19 Dec 2026): home page, tighter and less list-like =================
+   Each home section sat about 300px from the next, and "Two ways in" was two tall lists of links.
+   The sections close up, and each list becomes a grid of small tiles: half the height, easier to scan. */
+.h-sec>.wrap{padding-top:clamp(26px,3.2vw,40px)!important;padding-bottom:clamp(26px,3.2vw,40px)!important}
+.h-sec .dm-div{margin:0 auto 22px!important}
+.h-sec .h-head{margin-bottom:20px!important}
+@media (min-width:720px){
+  .hp ul{display:grid!important;grid-template-columns:1fr 1fr;gap:8px;list-style:none;padding:0!important;margin:14px 0 18px!important}
+  .hp ul li{margin:0!important;padding:0!important;border:0!important}
+  .hp ul li::before,.hp ul li::after{display:none!important}
+  .hp ul li a{display:grid!important;gap:3px;height:100%;padding:12px 14px!important;border:1px solid color-mix(in srgb,var(--rule) 80%,transparent)!important;border-radius:14px;text-decoration:none!important;background:color-mix(in srgb,var(--ink) 3%,transparent);transition:border-color .18s,background .18s,transform .18s}
+  .hp ul li a b{font-size:14.5px;line-height:1.25}
+  .hp ul li a span{font-size:12.5px;line-height:1.35;color:var(--muted);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+  .hp ul li a:hover{border-color:var(--nx-gold)!important;background:color-mix(in srgb,var(--nx-gold) 8%,transparent);transform:translateY(-1px)}
+}
+/* city hub: each city is a card, not a line in a list */
+:root .ct-grid{gap:12px!important;grid-template-columns:repeat(auto-fill,minmax(min(100%,220px),1fr))!important;margin-bottom:26px!important}
+:root a.ct-card{display:grid!important;gap:3px;align-content:start;padding:16px 18px 14px!important;border:1px solid color-mix(in srgb,var(--rule) 80%,transparent)!important;border-radius:20px!important;text-decoration:none!important;
+  background:linear-gradient(180deg,color-mix(in srgb,var(--ink) 5%,transparent),transparent 60%),var(--card);transition:transform .2s,border-color .2s}
+:root a.ct-card b{font-family:var(--serif);font-weight:540;font-size:23px;line-height:1.1;letter-spacing:-.015em;color:var(--ink)}
+:root a.ct-card span{font-family:var(--display);font-size:10.5px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--nx-gold)}
+:root a.ct-card em{font-style:normal;font-size:13.5px;color:var(--ink);margin-top:6px}
+:root a.ct-card small{font-size:12.5px;color:var(--muted)}
+:root a.ct-card i{font-style:normal;justify-self:start;margin-top:6px;font-size:10.5px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;padding:3px 8px;border-radius:999px;border:1px dashed color-mix(in srgb,var(--ink) 40%,transparent);color:var(--muted)}
+@media (hover:hover){:root a.ct-card:hover{transform:translateY(-2px);border-color:var(--nx-gold)!important}}

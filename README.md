@@ -614,3 +614,10 @@ nine chapters; "frying oil" shown as something a dish is served with; an "ingred
   (basics such as frying oil no longer listed as served with).
 - Partner dashboard, supplier cards 2 and 3: now "Lead with potato, beef and tomato" and "Back the fryer lines for sides".
 - Stamps: NEXT_V 20261219h, generator.js 20261219a, dish-layers.js 20261219b, ingredient look-up 20261219a.
+
+## v142 (19 Dec 2026): home page and city hub (same preview branch, design/v141)
+
+- Home: sections sit closer (about 150px less between each); "Two ways in" lists are grids of small tiles from 720px up.
+- City hub (/cities): each city is a card with its name in the serif, not a line in a ruled list.
+- CSS only (`dm-next.css`, section v142). NEXT_V 20261219k.
+- Still on their old layouts: /trends, /rankings, /site-index, the generator, the map.
