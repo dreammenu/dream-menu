@@ -21,7 +21,7 @@ V = {}
 def voc(rng, kind, names, al=''):
     for n in names.split(','):
         V[n.strip()] = (rng, kind, [a for a in al.split(',') if a])
-voc('Fresh meat', 'meat', 'beef,lamb,pork,game,offal,liver')
+voc('Fresh meat', 'meat', 'beef,lamb,pork,game,offal,liver,roast meat')   # 'roast meat': a roast dinner whose meat the guest did not state (v148 audit)
 voc('Fresh meat', 'meat', 'cured pork', 'sulphites')
 voc('Poultry', 'meat', 'chicken,duck')
 voc('Fish and seafood', 'fish', 'white fish,salmon,raw fish,smoked fish,cured fish', 'fish')
@@ -85,7 +85,7 @@ Noodles (other)|noodles,soy sauce,stock|simmer
 Curry (other)|onion,tomato,spices,garlic,ginger,~rice,~bread|simmer
 Pizza (other)|flour,tomato,soft cheese,olive oil|bake
 Cod / hake / white fish|white fish,butter,lemon,~potato|pan
-Sunday roast / roast dinner|beef,potato,root veg,flour,eggs,stock,greens|roast
+Sunday roast / roast dinner|roast meat,potato,root veg,flour,eggs,stock,greens|roast
 Burger (other)|beef,bread,cheese,salad leaves,tomato,~potato,~frying oil|grill
 Lamb (other)|lamb,garlic,herbs,~potato|roast
 Sushi / sashimi|rice,raw fish,soy sauce,seaweed|raw
@@ -179,7 +179,9 @@ RAW = {'Butter chicken': '+chicken,+cream,+butter', 'Chicken tikka masala': '+ch
 # butter, sugar and eggs at the top of every chart, which is true and useless. Each recipe is now read in two parts:
 # what the dish is BUILT ON (the thing a guest would recognise: beef, potato, chocolate) and the KITCHEN BASICS behind it.
 BASIC = set('butter,sugar,eggs,flour,garlic,frying oil,lemon,olive oil,onion,stock,herbs,spices,vinegar,cream,milk,soy sauce,chillies,ginger,'
-            'mayonnaise,breadcrumbs,wine,spirits,mustard,vanilla,gelatine,fish sauce,sesame,oats,seaweed'.split(','))
+            'mayonnaise,breadcrumbs,wine,spirits,mustard,vanilla,gelatine,fish sauce,sesame,oats,seaweed,tomato'.split(','))
+# tomato is a basic (v148 audit): it is a sauce base in pizza, curry, ragu and burgers far more often than the point of a dish.
+# Only 6% of guests name a tomato dish, yet it ranked third when counted as a lead. Where it is the point, MAIN_OVERRIDE says so.
 # dishes whose character IS a basic (a lemon tart is built on lemon): named here, so they are not left with an odd lead
 MAIN_OVERRIDE = {
     ('p', 'Victoria sponge / sponge cake'): ['flour'], ('p', 'Meringue'): ['eggs'], ('p', 'Pancakes / crepes'): ['flour'],
@@ -190,13 +192,33 @@ MAIN_OVERRIDE = {
     ('d', 'Salt and chilli (chicken, squid)'): ['chillies'], ('s', 'Soup (other)'): ['stock'], ('d', 'Onion rings'): ['onion'], ('s', 'Pakora / bhaji'): ['onion', 'chickpeas'],
     ('d', 'Mash / pomme puree'): ['potato'], ('d', 'Garlic bread'): ['bread', 'garlic'], ('s', 'Tempura'): ['flour'], ('m', 'Tapas / small plates'): ['olive oil'],
 }
-def main_of(k, code, core, first=None):
-    """The ingredients a dish is built on. core: its ingredients (a set, after any adjustment for a precise version)."""
+# v148 audit (19 Dec 2026, Gordon: "audit and self test the conclusions, for example why is chicken not a popular ingredient").
+# Three faults found and fixed here:
+#   a. "built on" was every ingredient that is not a basic, so a burger counted as built on tomato and a tiramisu as built on
+#      chocolate. Tomato came out third on the whole menu while only 6% of guests name a tomato dish. It is now the lead
+#      ingredients only: the non-basic ingredients among the first three of a recipe (recipes are written lead first).
+#   b. An ingredient the guest named was not counted when the dish's recipe did not carry it ("Korean fried chicken" filed
+#      under small dishes). NAMED credits what the answer itself names.
+#   c. A roast dinner was assumed to be beef. It is now "roast meat": the guest did not say which.
+import re as _re
+NAMED = [(_re.compile(p, _re.I), i) for p, i in [(r'\bchicken\b(?! liver)', 'chicken'), (r'\bpork\b|\bsausage', 'pork'), (r'chorizo|pancetta|\bbacon\b', 'cured pork'),
+         (r'\blamb\b', 'lamb'), (r'\bbeef\b', 'beef'), (r'prawn|langoustine', 'prawns'), (r'steak frites|steak and chips', 'potato'), (r'\bduck\b', 'duck')]]
+def named_in(label):
+    """Ingredients an answer names outright. Options listed in brackets, as in "Salt and chilli (chicken, squid)", are not a choice, so they are left out."""
+    t = _re.sub(r'\([^)]*\)', '', label or '')
+    return {i for rx, i in NAMED if rx.search(t)}
+MAIN_OVERRIDE.update({('s', 'Caprese / tomato salad'): ['tomato', 'soft cheese'], ('d', 'Greek / tomato salad'): ['tomato', 'cucumber', 'soft cheese'], ('s', 'Bruschetta / toast'): ['bread', 'tomato'],
+                      ('m', 'Pizza (other)'): ['flour', 'soft cheese', 'tomato'], ('m', 'Curry (other)'): ['spices'], ('s', 'Burrata / stracciatella'): ['soft cheese'],
+                      ('s', 'Ribs'): ['pork'], ('m', 'Pulled pork / BBQ ribs'): ['pork'], ('s', 'Nachos'): ['corn chips', 'cheese'], ('m', 'Kebab / souvlaki / gyros'): ['lamb', 'bread'],
+                      ('s', 'Prawn cocktail'): ['prawns'], ('m', 'Sunday roast / roast dinner'): ['roast meat', 'potato']})
+def main_of(k, code, core, order=(), added=()):
+    """The ingredients a dish is built on. core: its ingredients (a set); order: the recipe as written, lead first;
+    added: ingredients the guest's own answer named or a precise version brought in."""
+    core, order = set(core), list(order)
     ov = MAIN_OVERRIDE.get((k, code))
-    if ov:
-        return (set(ov) & set(core)) | (set(core) - BASIC) if set(ov) & set(core) else set(core) - BASIC or set(list(core)[:1])
-    m = set(core) - BASIC
-    return m or ({first} if first and first in core else set(sorted(core)[:1]))
+    lead = set(ov) & core if ov else {i for i in order[:3] if i in core and i not in BASIC}
+    m = lead | {a for a in added if a in core and a not in BASIC}
+    return m or ({order[0]} if order and order[0] in core else set(sorted(core)[:1]))
 
 
 def table():
@@ -216,10 +238,14 @@ def main():
     def parts(r, k):
         t = TB.get((k, r.get(k)))
         if not t: return None
-        core = set(t['core'])
+        core = set(t['core']); added = set()
         for op in filter(None, RAW.get(r.get(k + 'r') or '', '').split(',')):
             (core.add if op[0] == '+' else core.discard)(op[1:])
-        return core, set(t['usual']) - core, t['method'], main_of(k, r.get(k), core, t['core'][0] if t['core'] else None)
+            if op[0] == '+': added.add(op[1:])
+        nm = named_in(r.get(k + 'r'))
+        if 'roast meat' in core and nm & {'beef', 'chicken', 'lamb', 'pork'}: core.discard('roast meat')
+        core |= nm; added |= nm
+        return core, set(t['usual']) - core, t['method'], main_of(k, r.get(k), core, t['core'], added)
     early = lambda r: r['mo'] <= '2025-12'; late = lambda r: r['mo'] >= '2026-04'
     res = dict(courses={}, note=__doc__.split('\n\n')[1])
     LAB = dict(s='Starter', m='Main', d='Side', p='Dessert')
@@ -257,6 +283,10 @@ def main():
                                  by_group={g: [(i, round(100 * v / gn[g], 1)) for i, v in c.most_common(6)] for g, c in grp.items() if g in ('Industry', 'Creators', 'Enthusiasts')})
     rows = [r for r in RR if any(r.get(k) for k in 'smdp')]; ng = len(rows)
     gi = Counter(i for r in rows for i in guest.get(r['row'], ())); ga = Counter(a for r in rows for a in guest_al.get(r['row'], ()))
+    # an answer on a dish too rare to have a recipe still counts for the ingredient it names outright (v148 audit)
+    for r in RR:
+        for k in 'smdp':
+            if r.get(k) and not parts(r, k): guest_main[r['row']] |= named_in(r.get(k + 'r'))
     gm = Counter(i for r in rows for i in guest_main.get(r['row'], ())); gb = Counter(i for r in rows for i in guest_basic.get(r['row'], ()))
     res['whole_menu'] = dict(guests=ng, main=[(i, round(100 * v / ng, 1)) for i, v in gm.most_common()], basics=[(i, round(100 * v / ng, 1)) for i, v in gb.most_common()], ingredients=[(i, round(100 * v / ng, 1)) for i, v in gi.most_common(20)], allergens=[(a, round(100 * v / ng, 1)) for a, v in ga.most_common()])
     use = defaultdict(set)
@@ -264,6 +294,31 @@ def main():
         for i in t['core']: use[i].add(code)
     res['shared'] = sorted(((i, len(c), gi[i]) for i, c in use.items()), key=lambda x: -x[1])[:14]
     json.dump({f'{k}|{c}': t for (k, c), t in TB.items()}, open('tools/data/dish-components.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=0)
+    # ---- v148: the self-test. For each ingredient: the share of guests whose own answer names it, beside the share the
+    # recipes credit. A recipe figure far above the named figure rests on what we assumed; one below it is an undercount.
+    WORDS = {'beef': r'beef|steak|burger|brisket|short rib|wellington|ribeye|sirloin|fillet|tartare|carpaccio', 'chicken': r'chicken(?! liver)|wings|karaage|schnitzel',
+             'potato': r'(?<!sweet )potato|chips|(?<!potato )fries|mash|dauphinoise|gratin|frites', 'cheese': r'chees|burrata|mozzarella|halloumi|parmesan|feta',
+             'chocolate': r'chocolat|brownie|fondant', 'pork': r'pork|bacon|pancetta|chorizo|sausage|(?<!corn )ribs|carbonara', 'prawns': r'prawn|langoustine|scampi',
+             'lamb': r'lamb', 'tomato': r'tomato|caprese|bruschetta', 'pasta': r'pasta|lasagne|ravioli|gnocchi|carbonara|bolognese|ragu|mac and cheese|cacio'}
+    ALIAS = {'pork': {'pork', 'cured pork'}, 'cheese': {'cheese', 'soft cheese', 'hard cheese'}}
+    aud = []
+    for ing, pat in WORDS.items():
+        rx, al, named, cred = _re.compile(pat, _re.I), ALIAS.get(ing, {ing}), 0, 0
+        for r in rows:
+            n = c = False
+            for k in 'smdp':
+                if r.get(k) in (None, 'Other'): continue
+                n |= bool(rx.search(_re.sub(r'\([^)]*\)', '', (r.get(k + 'r') or '') + ' ' + r.get(k))))
+            c = bool(guest_main.get(r['row'], set()) & al)
+            named += n; cred += c
+        aud.append(dict(i=ing, named=round(100 * named / ng, 1), built=round(100 * cred / ng, 1)))
+    PROT = {'beef', 'chicken', 'lamb', 'pork', 'cured pork', 'duck', 'game', 'white fish', 'raw fish', 'smoked fish', 'prawns', 'lobster', 'crab', 'mussels', 'scallops', 'squid', 'offal', 'liver'}
+    mains = [r for r in RR if r.get('m')]; unstated = Counter()
+    for r in mains:
+        pr = parts(r, 'm')
+        if pr and not (pr[0] & PROT): unstated[r['m']] += 1
+    res['audit'] = dict(rows=sorted(aud, key=lambda x: -x['named']), mains=len(mains), unstated=round(100 * sum(unstated.values()) / len(mains), 1),
+                        unstated_top=[d for d, _ in unstated.most_common(6)])
     json.dump(res, open('tools/data/components-rollup.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
     for k, c in res['courses'].items():
         print(f"\n{c['label']}: {c['covered']} of {c['answers']} answers covered ({c['coverage']}%)")

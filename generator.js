@@ -163,7 +163,7 @@
     s.appendChild(el('h3', null, (A.pm && A.pm.q) ? 'What is in it, and what it costs' : 'What is in it'));
     var g = el('div', 'gn-mgrid');
     if (A.tr) {
-      chips('Built on', A.tr.mn || A.tr.core, 'core'); if (A.tr.mn) chips(/^(pour|brew|shake|stir|build|draught|blend|press|mix|neat)$/.test(A.tr.m) ? 'Also in it' : 'Kitchen basics it needs', A.tr.core.filter(function (i) { return A.tr.mn.indexOf(i) < 0; })); chips('Often served with', A.tr.usual);
+      chips('Built on', A.tr.mn || A.tr.core, 'core'); if (A.tr.mn) chips('Also in it', A.tr.core.filter(function (i) { return A.tr.mn.indexOf(i) < 0; })); chips('Often served with', A.tr.usual);
       chips(/drink/i.test(S.c || '') || /^(pour|brew|shake|stir|build|draught|blend|press|mix|neat)$/.test(A.tr.m) ? 'How it is made' : 'How it is cooked', [(HOW[A.tr.m] || 'more than one way').replace(/^usually /, '')]); chips('Ranges it draws on', A.tr.rg);
       chips('Allergens it usually carries', A.tr.al.concat((A.tr.alu || []).map(function (a) { return a + ' (from what it is served with)'; })), 'al');
     }

@@ -73,14 +73,6 @@
    ],
    "main": [
     [
-     "tomato",
-     11.6
-    ],
-    [
-     "bread",
-     10.3
-    ],
-    [
      "prawns",
      9.8
     ],
@@ -93,6 +85,10 @@
      9.6
     ],
     [
+     "bread",
+     8.9
+    ],
+    [
      "cheese",
      8.1
     ],
@@ -103,6 +99,10 @@
     [
      "pork",
      5.5
+    ],
+    [
+     "tomato",
+     4.5
     ],
     [
      "soft cheese",
@@ -169,10 +169,6 @@
      2.1
     ],
     [
-     "salad leaves",
-     2.1
-    ],
-    [
      "white fish",
      2.0
     ],
@@ -189,11 +185,11 @@
      1.6
     ],
     [
-     "cured pork",
+     "olives",
      1.5
     ],
     [
-     "olives",
+     "cured pork",
      1.5
     ],
     [
@@ -241,6 +237,10 @@
     [
      "eggs",
      7.7
+    ],
+    [
+     "tomato",
+     7.1
     ],
     [
      "flour",
@@ -295,12 +295,20 @@
      2.3
     ],
     [
+     "salad leaves",
+     2.1
+    ],
+    [
      "cream",
      1.8
     ],
     [
      "seaweed",
      1.6
+    ],
+    [
+     "bread",
+     1.5
     ],
     [
      "milk",
@@ -321,11 +329,11 @@
      2.6
     ],
     [
-     "cured pork",
+     "olives",
      2.0
     ],
     [
-     "olives",
+     "cheese",
      2.0
     ],
     [
@@ -333,7 +341,7 @@
      2.0
     ],
     [
-     "cheese",
+     "cured pork",
      2.0
     ],
     [
@@ -694,7 +702,7 @@
    "ingredients": [
     [
      "beef",
-     39.4
+     35.6
     ],
     [
      "butter",
@@ -753,18 +761,14 @@
      7.1
     ],
     [
-     "noodles",
-     6.8
+     "potato",
+     6.9
     ]
    ],
    "main": [
     [
      "beef",
-     39.4
-    ],
-    [
-     "tomato",
-     20.7
+     35.6
     ],
     [
      "pasta",
@@ -773,6 +777,10 @@
     [
      "white fish",
      7.1
+    ],
+    [
+     "potato",
+     6.9
     ],
     [
      "noodles",
@@ -795,31 +803,27 @@
      5.3
     ],
     [
-     "potato",
-     5.2
-    ],
-    [
      "spices",
      5.1
     ],
     [
-     "root veg",
-     5.0
+     "flour",
+     4.8
+    ],
+    [
+     "tomato",
+     4.8
     ],
     [
      "cheese",
      4.8
     ],
     [
-     "salad leaves",
-     4.7
-    ],
-    [
      "bread",
      4.7
     ],
     [
-     "greens",
+     "roast meat",
      3.8
     ],
     [
@@ -827,19 +831,15 @@
      3.5
     ],
     [
-     "cured pork",
-     2.8
-    ],
-    [
      "prawns",
      2.8
     ],
     [
-     "raw fish",
+     "rice",
      2.5
     ],
     [
-     "rice",
+     "raw fish",
      2.5
     ],
     [
@@ -859,16 +859,16 @@
      2.0
     ],
     [
-     "yoghurt",
-     1.9
-    ],
-    [
      "mussels",
      1.8
     ],
     [
      "duck",
      1.7
+    ],
+    [
+     "cured pork",
+     1.6
     ],
     [
      "olive oil",
@@ -880,6 +880,10 @@
     ],
     [
      "mushrooms",
+     1.2
+    ],
+    [
+     "root veg",
      1.2
     ],
     [
@@ -921,16 +925,16 @@
      18.2
     ],
     [
+     "tomato",
+     16.0
+    ],
+    [
      "onion",
      14.3
     ],
     [
      "eggs",
      11.7
-    ],
-    [
-     "flour",
-     11.0
     ],
     [
      "soy sauce",
@@ -949,6 +953,14 @@
      6.4
     ],
     [
+     "flour",
+     6.3
+    ],
+    [
+     "salad leaves",
+     4.7
+    ],
+    [
      "chillies",
      4.3
     ],
@@ -965,12 +977,24 @@
      3.8
     ],
     [
+     "root veg",
+     3.8
+    ],
+    [
+     "greens",
+     3.8
+    ],
+    [
      "seaweed",
      2.5
     ],
     [
      "milk",
      2.0
+    ],
+    [
+     "yoghurt",
+     1.9
     ],
     [
      "sugar",
@@ -987,12 +1011,16 @@
     [
      "cream",
      1.3
+    ],
+    [
+     "cured pork",
+     1.2
     ]
    ],
    "usual": [
     [
      "potato",
-     46.9
+     45.2
     ],
     [
      "frying oil",
@@ -1109,12 +1137,12 @@
    ],
    "ranges": [
     [
-     "Dry goods",
-     61.2
+     "Fruit and veg",
+     62.1
     ],
     [
-     "Fruit and veg",
-     60.5
+     "Dry goods",
+     61.2
     ],
     [
      "Dairy and eggs",
@@ -1227,16 +1255,16 @@
      0.021
     ],
     [
-     "potato",
-     7.7,
-     4.0,
-     0.03
-    ],
-    [
      "pork",
      3.6,
      7.6,
      0.035
+    ],
+    [
+     "potato",
+     8.9,
+     5.5,
+     0.077
     ],
     [
      "eggs",
@@ -1295,7 +1323,7 @@
     "Industry": [
      [
       "beef",
-      38.0
+      34.5
      ],
      [
       "butter",
@@ -1321,7 +1349,7 @@
     "Enthusiasts": [
      [
       "beef",
-      38.4
+      34.0
      ],
      [
       "garlic",
@@ -1347,7 +1375,7 @@
     "Creators": [
      [
       "beef",
-      42.0
+      38.4
      ],
      [
       "butter",
@@ -1419,11 +1447,11 @@
      8.4
     ],
     [
-     "cucumber",
+     "tomato",
      6.9
     ],
     [
-     "tomato",
+     "cucumber",
      6.9
     ],
     [
@@ -1439,7 +1467,7 @@
      6.4
     ],
     [
-     "pasta",
+     "milk",
      6.4
     ]
    ],
@@ -1465,10 +1493,6 @@
      6.9
     ],
     [
-     "tomato",
-     6.9
-    ],
-    [
      "salad leaves",
      6.7
     ],
@@ -1487,10 +1511,6 @@
     [
      "soft cheese",
      3.3
-    ],
-    [
-     "olives",
-     3.2
     ],
     [
      "cabbage",
@@ -1521,6 +1541,14 @@
      1.9
     ],
     [
+     "tomato",
+     1.6
+    ],
+    [
+     "olives",
+     1.6
+    ],
+    [
      "sweet potato",
      1.5
     ],
@@ -1530,10 +1558,6 @@
     ],
     [
      "crab",
-     1.4
-    ],
-    [
-     "cured fish",
      1.4
     ],
     [
@@ -1591,6 +1615,10 @@
      5.5
     ],
     [
+     "tomato",
+     5.3
+    ],
+    [
      "chillies",
      5.2
     ],
@@ -1617,6 +1645,14 @@
     [
      "soy sauce",
      2.0
+    ],
+    [
+     "olives",
+     1.6
+    ],
+    [
+     "cured fish",
+     1.4
     ]
    ],
    "usual": [
@@ -1989,15 +2025,15 @@
      16.8
     ],
     [
-     "mascarpone",
-     14.6
-    ],
-    [
      "spirits",
      14.6
     ],
     [
      "sponge fingers",
+     14.6
+    ],
+    [
+     "mascarpone",
      14.6
     ],
     [
@@ -2027,12 +2063,12 @@
    ],
    "main": [
     [
-     "chocolate",
-     30.1
-    ],
-    [
      "coffee",
      16.8
+    ],
+    [
+     "chocolate",
+     15.5
     ],
     [
      "sponge fingers",
@@ -2052,15 +2088,11 @@
     ],
     [
      "biscuits",
-     13.0
+     11.5
     ],
     [
      "flour",
      10.8
-    ],
-    [
-     "berries",
-     10.1
     ],
     [
      "cream cheese",
@@ -2085,6 +2117,10 @@
     [
      "lemon",
      3.0
+    ],
+    [
+     "berries",
+     2.0
     ],
     [
      "other fruit",
@@ -2137,6 +2173,14 @@
      14.6
     ],
     [
+     "chocolate",
+     14.6
+    ],
+    [
+     "berries",
+     8.1
+    ],
+    [
      "vanilla",
      5.1
     ],
@@ -2147,6 +2191,10 @@
     [
      "milk",
      1.7
+    ],
+    [
+     "biscuits",
+     1.5
     ],
     [
      "gelatine",
@@ -2471,19 +2519,11 @@
   "main": [
    [
     "potato",
-    35.2
+    36.1
    ],
    [
     "beef",
-    34.5
-   ],
-   [
-    "tomato",
-    28.6
-   ],
-   [
-    "chocolate",
-    24.6
+    31.9
    ],
    [
     "cheese",
@@ -2491,7 +2531,7 @@
    ],
    [
     "bread",
-    17.0
+    16.1
    ],
    [
     "pasta",
@@ -2502,20 +2542,36 @@
     13.8
    ],
    [
-    "mascarpone",
-    11.9
+    "chicken",
+    13.4
+   ],
+   [
+    "flour",
+    13.1
+   ],
+   [
+    "chocolate",
+    12.7
    ],
    [
     "sponge fingers",
     11.9
    ],
    [
-    "chicken",
-    11.3
+    "mascarpone",
+    11.9
+   ],
+   [
+    "pork",
+    11.4
    ],
    [
     "soft cheese",
     11.2
+   ],
+   [
+    "prawns",
+    11.0
    ],
    [
     "ice cream",
@@ -2527,35 +2583,15 @@
    ],
    [
     "biscuits",
-    10.6
+    9.4
+   ],
+   [
+    "tomato",
+    8.4
    ],
    [
     "greens",
-    10.5
-   ],
-   [
-    "salad leaves",
-    10.5
-   ],
-   [
-    "flour",
-    9.6
-   ],
-   [
-    "prawns",
-    9.6
-   ],
-   [
-    "pork",
-    9.5
-   ],
-   [
-    "root veg",
-    8.3
-   ],
-   [
-    "berries",
-    8.3
+    7.8
    ],
    [
     "scallops",
@@ -2590,8 +2626,20 @@
     5.3
    ],
    [
+    "root veg",
+    5.3
+   ],
+   [
     "cream",
     5.2
+   ],
+   [
+    "salad leaves",
+    5.1
+   ],
+   [
+    "lamb",
+    4.9
    ],
    [
     "rice",
@@ -2610,24 +2658,12 @@
     4.7
    ],
    [
-    "lamb",
-    4.4
-   ],
-   [
     "spices",
     4.2
    ],
    [
     "mussels",
     3.8
-   ],
-   [
-    "olives",
-    3.5
-   ],
-   [
-    "cured pork",
-    3.4
    ],
    [
     "crab",
@@ -2640,6 +2676,10 @@
    [
     "truffle",
     3.2
+   ],
+   [
+    "roast meat",
+    3.1
    ],
    [
     "pulses",
@@ -2658,11 +2698,19 @@
     2.7
    ],
    [
+    "cured pork",
+    2.7
+   ],
+   [
     "eggs",
     2.7
    ],
    [
     "lemon",
+    2.4
+   ],
+   [
+    "olives",
     2.4
    ],
    [
@@ -2694,16 +2742,16 @@
     1.7
    ],
    [
+    "berries",
+    1.6
+   ],
+   [
     "other fruit",
     1.6
    ],
    [
     "coconut milk",
     1.6
-   ],
-   [
-    "yoghurt",
-    1.5
    ],
    [
     "apple",
@@ -2739,10 +2787,6 @@
    ],
    [
     "milk",
-    1.1
-   ],
-   [
-    "cured fish",
     1.1
    ],
    [
@@ -2788,12 +2832,12 @@
     41.2
    ],
    [
-    "flour",
-    37.2
-   ],
-   [
     "lemon",
     36.1
+   ],
+   [
+    "flour",
+    34.2
    ],
    [
     "olive oil",
@@ -2806,6 +2850,10 @@
    [
     "onion",
     24.1
+   ],
+   [
+    "tomato",
+    21.5
    ],
    [
     "herbs",
@@ -2821,6 +2869,10 @@
    ],
    [
     "spirits",
+    11.9
+   ],
+   [
+    "chocolate",
     11.9
    ],
    [
@@ -2844,12 +2896,20 @@
     7.4
    ],
    [
+    "berries",
+    6.6
+   ],
+   [
     "spices",
     5.7
    ],
    [
     "wine",
     5.5
+   ],
+   [
+    "salad leaves",
+    5.4
    ],
    [
     "sesame",
@@ -2876,8 +2936,40 @@
     3.3
    ],
    [
+    "root veg",
+    3.1
+   ],
+   [
+    "greens",
+    3.1
+   ],
+   [
+    "yoghurt",
+    1.5
+   ],
+   [
+    "olives",
+    1.2
+   ],
+   [
+    "biscuits",
+    1.2
+   ],
+   [
     "fish sauce",
     1.1
+   ],
+   [
+    "bread",
+    1.1
+   ],
+   [
+    "cured fish",
+    1.1
+   ],
+   [
+    "cured pork",
+    1.0
    ],
    [
     "gelatine",
@@ -2915,15 +3007,15 @@
    ],
    [
     "potato",
-    35.2
-   ],
-   [
-    "beef",
-    34.5
+    36.1
    ],
    [
     "cream",
     31.9
+   ],
+   [
+    "beef",
+    31.5
    ],
    [
     "olive oil",
@@ -3084,9 +3176,73 @@
    319
   ],
   [
-   "beef",
+   "soy sauce",
    9,
-   451
+   205
   ]
- ]
+ ],
+ "audit": {
+  "rows": [
+   {
+    "i": "potato",
+    "named": 34.2,
+    "built": 36.1
+   },
+   {
+    "i": "beef",
+    "named": 27.7,
+    "built": 31.9
+   },
+   {
+    "i": "cheese",
+    "named": 21.8,
+    "built": 31.7
+   },
+   {
+    "i": "pasta",
+    "named": 18.0,
+    "built": 15.5
+   },
+   {
+    "i": "chicken",
+    "named": 13.4,
+    "built": 13.4
+   },
+   {
+    "i": "chocolate",
+    "named": 11.5,
+    "built": 12.7
+   },
+   {
+    "i": "prawns",
+    "named": 9.1,
+    "built": 11.0
+   },
+   {
+    "i": "pork",
+    "named": 7.5,
+    "built": 14.1
+   },
+   {
+    "i": "tomato",
+    "named": 5.9,
+    "built": 8.4
+   },
+   {
+    "i": "lamb",
+    "named": 3.4,
+    "built": 4.9
+   }
+  ],
+  "mains": 1302,
+  "unstated": 23.0,
+  "unstated_top": [
+   "Pasta (other)",
+   "Pizza (other)",
+   "Sunday roast / roast dinner",
+   "Curry (other)",
+   "Noodles (other)",
+   "Tacos"
+  ]
+ }
 }

@@ -298,7 +298,7 @@ if os.path.exists('tools/data/dish-components.json'):
         _k, _code = _key.split('|', 1)
         _core = list(_t['core']); _us = [u for u in _t['usual'] if u not in _core]
         _al = sorted({a for i in _core for a in _BC.V.get(i, ('', '', []))[2]})
-        _mn = _BC.main_of(_k, _code, set(_core), _core[0] if _core else None)
+        _mn = _BC.main_of(_k, _code, set(_core), _core)
         TR[(_k, _code)] = dict(core=_core, mn=[i for i in _core if i in _mn], usual=[u for u in _us if u not in _BC.BASIC], m=_t['method'], al=_al,
                                alu=sorted({a for i in _us for a in _BC.V.get(i, ('', '', []))[2]} - set(_al)), rg=sorted({_BC.V[i][0] for i in _core if i in _BC.V}))
 from drink_recipes import DRINKS as DRINK_TR
@@ -731,7 +731,7 @@ body = f'''<main class="pg">
 <script src="/partner/generator-data.js" defer></script>
 <script src="/generator-charts.js?v=20261216c" defer></script>
 <script src="/generator-plays.js?v=20261216c" defer></script>
-<script src="/generator.js?v=20261219d" defer></script>
+<script src="/generator.js?v=20261219e" defer></script>
 </main>'''
 open('generator.html', 'w', encoding='utf-8').write(h + body + FOOT)
 # drop a layer that belongs to a course other than the one most guests name the dish on

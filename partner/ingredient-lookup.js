@@ -19,7 +19,7 @@
     if (!x) return;
     out.innerHTML = '<p class="il-say">' + esc(x.l) + ': chosen by ' + x.s.toFixed(1) + '% of guests as their ' + ONE[x.c] + '. Usually ' + (HOW[x.m] || 'cooked in more than one way') + '.</p>'
       + '<div class="il-grid"><div><h4>Built on</h4>' + chips(x.main, 'core') + '</div>'
-      + '<div><h4>Kitchen basics it needs</h4>' + (x.basic.length ? chips(x.basic, '') : '<p class="il-none">None beyond what it is built on</p>') + '</div>'
+      + '<div><h4>Also in it</h4>' + (x.basic.length ? chips(x.basic, '') : '<p class="il-none">Nothing else of note</p>') + '</div>'
       + '<div><h4>Often served with</h4>' + (x.side.length ? chips(x.side, '') : '<p class="il-none">Nothing in particular</p>') + '</div>'
       + '<div><h4>Wholesale ranges</h4>' + chips(x.rg, '') + '</div>'
       + '<div><h4>Usually contains (allergens)</h4>' + chips(x.al.concat(x.alu.map(function (a) { return a + ' (from what it is served with)'; })), 'al') + '</div></div>'

@@ -11,7 +11,7 @@ Allergens here are for range planning only, never for labelling a menu; the card
 import html, json, os, re
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 os.chdir(ROOT)
-V = '20261219d'   # bump when dish-layers.js changes
+V = '20261219e'   # bump when dish-layers.js changes
 D = json.load(open('tools/data/dish-layers.json', encoding='utf-8'))
 asof = json.load(open('tools/data/prices-summary.json', encoding='utf-8'))
 open('partner/dish-layers.js', 'w', encoding='utf-8').write(

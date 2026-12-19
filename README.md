@@ -675,3 +675,25 @@ Gordon, 12:31: "Skip the venue descriptions and focus on the others" (104 of 194
 - Map: the side panel's figures use the serif. The map tool's layout and behaviour are unchanged.
 - Site index (/explore): every list of pages is a two-column grid of tiles from 720px up.
 - NEXT_V 20261219r, generator.js 20261219c, dish-layers.js 20261219d.
+
+## v148 (19 Dec 2026): audit of the ingredient conclusions (preview branch audit/v148)
+
+Gordon: "audit and self test the conclusions, for example why is chicken not a popular ingredient".
+
+The test (now part of every build, `res['audit']` in `tools/data/components-rollup.json`): count each ingredient a second
+way, using only the words in the guest's answer, and set it beside the recipe count.
+
+Faults found and fixed in `tools/build_components.py`:
+1. "Built on" was every ingredient that is not a basic. A burger counted as built on tomato; tiramisu as built on
+   chocolate. Tomato ranked third (28.6%) while 5.9% of guests name a tomato dish. Now: the non-basic ingredients among
+   the first three of a recipe, and tomato is a basic except where it is the point (tomato salad, bruschetta, pizza).
+2. Chicken was undercounted (11.3% counted, 13.4% named): an ingredient named in the answer was not counted when the
+   dish's recipe did not carry it. `NAMED` / `named_in()` now credit it, including on dishes too rare to have a recipe.
+3. A roast dinner was assumed to be beef. It is now "roast meat".
+After the fixes: potato 36.1%, beef 31.9% (was 34.5%), cheese 20.7%, bread 16.1%, pasta 15.5%, chicken 13.4% (was 11.3%).
+Still loose, and said so on the page: cheese (+9.9 points over named) and pork (+6.6) partly rest on our recipes.
+23% of mains do not state the meat (pasta, pizza, roast dinner, curry, noodles, tacos), so beef and chicken are floors.
+
+Page: a "Read the meats with care" note under the main chart; "The test" with an exhibit in the method part. The rest of
+each recipe is labelled "Also in it" everywhere (look-up, dish card, generator), not "Kitchen basics it needs".
+Stamps: NEXT_V 20261219t, generator.js 20261219e, dish-layers.js 20261219e, ingredient look-up 20261219b.
